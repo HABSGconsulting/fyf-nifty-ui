@@ -374,9 +374,12 @@
   </footer>
 
   <!--
-    D3 removed — app.js uses an inline _d3 shim for the 4 functions needed:
-    scaleLinear(), min(), max(), scale.ticks(). No CDN dependency.
+    D3 v7 — full bundle loaded as window.d3
+    app.js uses: d3.scaleLinear(), d3.min(), d3.max(), yScale.ticks()
+    The previous split-package approach (d3-scale + d3-array separately)
+    does NOT create window.d3 and breaks renderChart(). Use the full UMD bundle.
   -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 
   <!-- Main app -->
   <script src="app.js"></script>
