@@ -228,14 +228,26 @@
 
   function render(d) {
     hideSkeleton();
-    hideError(); // always dismiss any stale error overlay on successful load
+    hideError(); // dismiss any stale error overlay on successful data load
     updateStatus(d);
-    renderChart(d);
+
+    // Analytics panels first — they never depend on D3
     renderCardRow1(d);
     renderCardRow2(d);
     renderWeekdayMatrix(d);
     renderCardRow4(d);
     renderCardRow5(d);
+
+    // Chart last — isolated so a render crash cannot abort analytics or
+    // propagate into loadData()'s catch block (which would trigger retries
+    // and eventually show the full-page 'Data unavailable' error overlay
+    // even though the fetch and parse both succeeded).
+    try {
+      renderChart(d);
+    } catch (chartErr) {
+      console.error('[fyf-nifty] renderChart failed:', chartErr);
+      showChartError('Chart render failed', 'Could not draw the chart. Analytics data above is still accurate.');
+    }
   }
 
   /* ─────────────────────────────────────────────────────────────
@@ -269,6 +281,13 @@
   ───────────────────────────────────────────────────────────── */
 
   function renderChart(d) {
+    // FIX: Guard D3 availability. If the CDN script failed to load
+    // (network timeout, ad-blocker, offline), fail fast with a clear message
+    // instead of crashing mid-function with 'd3 is not defined'.
+    if (typeof d3 === 'undefined') {
+      throw new Error('D3 library not loaded — chart cannot render');
+    }
+
     const days = d.days;
     if (!days || days.length === 0) return;
 
@@ -278,7 +297,10 @@
 
     // ── Dimensions ────────────────────────────────────────────
     const wrapper = DOM.scrollWrapper;
-    const totalW  = Math.max(wrapper ? wrapper.clientWidth : 900, days.length * 22);
+    // FIX: clientWidth returns 0 when the element hasn't been laid out yet
+    // (e.g. first paint, display:none parent). Fall back to 900px minimum.
+    const wrapperWidth = wrapper ? wrapper.clientWidth : 0;
+    const totalW  = Math.max(wrapperWidth || 900, days.length * 22);
     const totalH  = 320;
     const { marginTop: mT, marginRight: mR, marginBottom: mB, marginLeft: mL } = CFG.chart;
     const innerW  = totalW - mL - mR;
@@ -462,7 +484,6 @@
     //   x2 = left edge of first trading column after the gap
     //        bridge.end_date is the last non-trading day (e.g. Sunday or holiday).
     //        The first trading day after the gap is at index (endIdx + 1).
-    //        Left edge of that column = mL + (endIdx + 1) * colW
     //        BUT we must resolve the NEXT trading day index properly, not assume
     //        it immediately follows end_date — find it explicitly.
     if (Array.isArray(d.bridges)) {
@@ -765,15 +786,15 @@
      CARD ROW 5 — Volatility Regime  (analytics.card_row_5)
   ───────────────────────────────────────────────────────────── */
 
-  const REGIME_ICONS  = { calm: '🟢', elevated: '🟡', high_volatility: '🔴' };
-  const REGIME_CLASS  = { calm: 'gain', elevated: 'warning', high_volatility: 'loss' };
+  const REGIME_ICONS  = { calm: '🟢', normal: '🟢', elevated: '🟡', high_volatility: '🔴' };
+  const REGIME_CLASS  = { calm: 'gain', normal: 'gain', elevated: 'warning', high_volatility: 'loss' };
 
   const VOL_TOOLTIPS = {
     'vol-avg-swing-label':  'Average intraday range (high minus low close-to-close) across all trading sessions in the window.',
     'vol-1y-norm-label':    'The 1-year historical average daily swing — used as a baseline to judge whether the current period is calm or volatile.',
-    'vol-high-days-label':  'Sessions where the day\'s swing exceeded 1.5× the 1-year norm. These are outlier moves that can distort intraday strategies.',
-    'vol-calm-days-label':  'Sessions where the day\'s swing was below 0.5× the 1-year norm. Low-activity days where range-based entries are less reliable.',
-    'vol-drawdown-label':   'The largest peak-to-trough decline within the 30-day window, measured on closing prices. Indicates worst-case short-term loss exposure.',
+    'vol-high-days-label':  'Sessions where the day\'s swing exceeded 1.5× the 1-year average.',
+    'vol-calm-days-label':  'Sessions where the day\'s swing was below 0.5× the 1-year average.',
+    'vol-drawdown-label':   'Largest peak-to-trough decline in closing price within this window.',
   };
 
   function renderCardRow5(d) {
@@ -786,31 +807,30 @@
       if (start && end) setText(DOM.volPeriod, `${start} – ${end}`);
     }
 
-    if (DOM.volRegimeIcon)   DOM.volRegimeIcon.textContent   = REGIME_ICONS[r.regime] || '⚪';
+    const regime = r.regime || 'normal';
+    if (DOM.volRegimeIcon)   DOM.volRegimeIcon.textContent   = REGIME_ICONS[regime]  || '⚪';
     if (DOM.volRegimeHeader) {
-      setText(DOM.volRegimeHeader, r.regime_label || r.regime || '—');
-      setColour(DOM.volRegimeHeader, REGIME_CLASS[r.regime] || 'neutral');
+      setText(DOM.volRegimeHeader, r.regime_label || regime);
+      setColour(DOM.volRegimeHeader, REGIME_CLASS[regime] || 'neutral');
     }
-    if (DOM.volRegimeCopy) setText(DOM.volRegimeCopy, r.regime_copy || '');
+    if (DOM.volRegimeCopy) {
+      setText(DOM.volRegimeCopy, r.regime_copy || '');
+      DOM.volRegimeCopy.classList.remove('skeleton');
+    }
 
-    if (DOM.volAvgSwing) {
-      setText(DOM.volAvgSwing,
-        r.avg_daily_swing_pts != null
-          ? `${formatPrice(r.avg_daily_swing_pts)} pts (${r.avg_daily_swing_pct}%)` : '—');
-    }
-    if (DOM.vol1yNorm) {
-      setText(DOM.vol1yNorm,
-        r.norm_1y_swing_pts != null ? `${formatPrice(r.norm_1y_swing_pts)} pts` : '—');
-    }
-    if (DOM.volHighDays)  setText(DOM.volHighDays,  r.high_vol_days != null ? `${r.high_vol_days}` : '—');
-    if (DOM.volCalmDays)  setText(DOM.volCalmDays,  r.calm_days     != null ? `${r.calm_days}`     : '—');
+    if (DOM.volAvgSwing)  setText(DOM.volAvgSwing,  r.avg_daily_swing_pts != null ? `${r.avg_daily_swing_pts} pts (${r.avg_daily_swing_pct}%)` : '—');
+    if (DOM.vol1yNorm)    setText(DOM.vol1yNorm,    r.norm_1y_swing_pts   != null ? `${r.norm_1y_swing_pts} pts` : '—');
+    if (DOM.volHighDays)  setText(DOM.volHighDays,  r.high_vol_days != null ? `${r.high_vol_days} sessions` : '—');
+    if (DOM.volCalmDays)  setText(DOM.volCalmDays,  r.calm_days     != null ? `${r.calm_days} sessions`     : '—');
+
     if (DOM.volDrawdown && r.intra_period_drawdown) {
       const dd = r.intra_period_drawdown;
       setText(DOM.volDrawdown,
-        `${sign(dd.pct)}${Math.abs(dd.pct).toFixed(2)}% (${sign(dd.points)}${Math.abs(dd.points).toFixed(0)} pts)`);
-      setColour(DOM.volDrawdown, 'loss');
+        dd.pct != null ? `${dd.pct.toFixed(2)}% (${dd.points.toFixed(0)} pts)` : '—');
+      setColour(DOM.volDrawdown, dd.pct < 0 ? 'loss' : 'neutral');
     }
 
+    // Wire up tooltip labels
     Object.entries(VOL_TOOLTIPS).forEach(([id, tip]) => {
       const el = $(id);
       if (el) el.title = tip;
@@ -818,7 +838,7 @@
   }
 
   /* ─────────────────────────────────────────────────────────────
-     SKELETON / ERROR HELPERS
+     UI HELPERS
   ───────────────────────────────────────────────────────────── */
 
   function showSkeleton() {
@@ -827,40 +847,43 @@
   }
 
   function hideSkeleton() {
-    if (DOM.chartSkeleton) {
-      DOM.chartSkeleton.setAttribute('hidden', '');
-      DOM.chartSkeleton.style.display = 'none';
-    }
-    if (DOM.chartSvg) DOM.chartSvg.style.display = '';
+    if (DOM.chartSkeleton) DOM.chartSkeleton.setAttribute('hidden', '');
+    if (DOM.chartSvg)      DOM.chartSvg.style.display = '';
   }
 
   function showError(title, body) {
-    hideSkeleton();
-    if (DOM.errorTitle) DOM.errorTitle.textContent = title || 'Error';
-    if (DOM.errorBody)  DOM.errorBody.textContent  = body  || 'An unexpected error occurred.';
-    if (DOM.chartError) DOM.chartError.removeAttribute('hidden');
-    if (DOM.chartSvg)   DOM.chartSvg.style.display = 'none';
-    setStatus('error', 'Error');
+    if (!DOM.chartError) return;
+    if (DOM.errorTitle) DOM.errorTitle.textContent = title;
+    if (DOM.errorBody)  DOM.errorBody.textContent  = body;
+    DOM.chartError.removeAttribute('hidden');
+  }
+
+  // Show an inline chart-only error (does NOT hide the SVG or abort analytics)
+  function showChartError(title, body) {
+    if (!DOM.chartError) return;
+    if (DOM.errorTitle) DOM.errorTitle.textContent = title;
+    if (DOM.errorBody)  DOM.errorBody.textContent  = body;
+    DOM.chartError.removeAttribute('hidden');
   }
 
   function hideError() {
-    if (DOM.chartError) DOM.chartError.setAttribute('hidden', '');
+    if (!DOM.chartError) return;
+    DOM.chartError.setAttribute('hidden', '');
   }
 
-  /* ─────────────────────────────────────────────────────────────
-     DOM HELPERS
-  ───────────────────────────────────────────────────────────── */
-
-  function setText(el, value) {
+  function setText(el, text) {
     if (!el) return;
-    el.textContent = value;
+    el.textContent = text;
     el.classList.remove('skeleton');
   }
 
-  function setColour(el, cls) {
+  function setColour(el, direction) {
     if (!el) return;
     el.classList.remove('gain', 'loss', 'neutral', 'warning');
-    if (cls) el.classList.add(cls);
+    if (direction === 'gain')            el.classList.add('gain');
+    else if (direction === 'loss')       el.classList.add('loss');
+    else if (direction === 'warning')    el.classList.add('warning');
+    else                                 el.classList.add('neutral');
   }
 
   /* ─────────────────────────────────────────────────────────────
@@ -878,56 +901,47 @@
   ───────────────────────────────────────────────────────────── */
 
   function formatPrice(v) {
-    if (v == null || isNaN(v)) return '—';
-    return new Intl.NumberFormat('en-IN', {
-      minimumFractionDigits: 2,
-      maximumFractionDigits: 2,
-    }).format(v);
+    if (v == null) return '—';
+    return Number(v).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   }
 
   function formatAxisPrice(v) {
-    if (v == null) return '';
-    return Math.abs(v) >= 1000 ? (v / 1000).toFixed(1) + 'k' : v.toFixed(0);
+    if (v >= 1000) return (v / 1000).toFixed(1) + 'k';
+    return String(v);
   }
 
   function formatBarDate(dateStr) {
     if (!dateStr) return '';
-    const parts = dateStr.split('-');
-    return parts[2] ? parts[2].replace(/^0/, '') : '';
-  }
-
-  function fmtDate(dateStr) {
-    if (!dateStr) return '';
-    try {
-      const dt = new Date(dateStr + 'T00:00:00');
-      return dt.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
-    } catch { return dateStr; }
+    const d = new Date(dateStr + 'T00:00:00');
+    return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`;
   }
 
   function formatTooltipDate(dateStr, weekday) {
     if (!dateStr) return '';
-    try {
-      const dt = new Date(dateStr + 'T00:00:00');
-      return dt.toLocaleDateString('en-IN', {
-        weekday: 'long', day: 'numeric', month: 'long',
-      });
-    } catch { return dateStr; }
+    const d = new Date(dateStr + 'T00:00:00');
+    const parts = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+    return weekday ? `${weekday}, ${parts}` : parts;
   }
 
   function formatDatetime(dt) {
-    try {
-      return dt.toLocaleString('en-IN', {
-        day: 'numeric', month: 'short',
-        hour: '2-digit', minute: '2-digit',
-        timeZone: 'Asia/Kolkata',
-      }) + ' IST';
-    } catch { return dt.toISOString(); }
+    return dt.toLocaleString('en-IN', {
+      day: 'numeric', month: 'short', year: 'numeric',
+      hour: '2-digit', minute: '2-digit',
+    });
   }
 
-  function sign(v) { return v > 0 ? '+' : ''; }
+  function fmtDate(dateStr) {
+    if (!dateStr) return '';
+    const d = new Date(dateStr + 'T00:00:00');
+    return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+  }
+
+  function sign(v) {
+    return v > 0 ? '+' : '';
+  }
 
   /* ─────────────────────────────────────────────────────────────
-     KICK OFF
+     INIT
   ───────────────────────────────────────────────────────────── */
 
   if (document.readyState === 'loading') {
