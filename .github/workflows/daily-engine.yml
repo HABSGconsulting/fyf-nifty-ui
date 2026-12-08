@@ -1,7 +1,4 @@
-name: Daily Engine
-
-# Runs every weekday at 4:05 PM IST (10:35 UTC)
-# Also triggerable manually via workflow_dispatch
+name: Daily NIFTY Engine (Direct Pages Update)
 
 on:
   schedule:
@@ -9,129 +6,78 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: daily-engine
+  group: daily-nifty-engine
   cancel-in-progress: false
 
 jobs:
-  run-pipeline:
-    name: Fetch → Build → Write KV
+  update-chart-data:
+    name: Fetch -> Build -> Commit chart-data.json
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      issues: write
 
     steps:
-      # 1. Checkout this repo (fyf-nifty-ui) — needed for runner context
-      - name: Checkout UI repo
+      - name: Checkout fyf-nifty-ui
         uses: actions/checkout@v4
 
-      # 2. Checkout private engine repo into ./engine/
-      - name: Checkout engine repo
+      - name: Checkout fyf-nifty-engine (public)
         uses: actions/checkout@v4
         with:
           repository: HABSGconsulting/fyf-nifty-engine
-          token: ${{ secrets.GH_PAT }}
           path: engine
 
-      # 3. Set up Python 3.12
-      - name: Set up Python
+      - name: Set up Python 3.12
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: 'pip'
           cache-dependency-path: engine/requirements.txt
 
-      # 4. Install dependencies
-      - name: Install dependencies
+      - name: Install Python dependencies
         run: pip install -r engine/requirements.txt
 
-      # 5. Configure git identity for engine repo commits
-      - name: Configure git
-        run: |
-          git -C engine config user.name "fyf-nifty-bot"
-          git -C engine config user.email "bot@fundyourfreedom.in"
-
-      # 6. Gap-fill: backfill any missing trading days between the last snapshot and yesterday.
-      #    Uses backfill_bulk.py (single yfinance call) — skips if no gap found.
-      - name: Gap-fill missing snapshots
+      - name: Backfill any gap since last snapshot
+        working-directory: engine
         run: |
           python - <<'EOF'
-          import os, glob, sys
+          import glob, os, subprocess, sys
           from datetime import date, timedelta
 
-          SNAPSHOT_DIR = "engine/data/snapshots"
+          snaps = sorted(glob.glob("data/snapshots/????-??-??.json"))
+          if not snaps:
+              start = (date.today() - timedelta(days=400)).isoformat()
+          else:
+              last_dt = date.fromisoformat(os.path.basename(snaps[-1]).replace(".json", ""))
+              start = (last_dt + timedelta(days=1)).isoformat()
 
-          # Find the most recent snapshot date on disk
-          files = sorted(glob.glob(os.path.join(SNAPSHOT_DIR, "????-??-??.json")))
-          if not files:
-              print("No snapshots found — skipping gap-fill (backfill needed first)")
-              sys.exit(0)
-
-          last_snap = date.fromisoformat(os.path.basename(files[-1]).replace(".json", ""))
-          yesterday = date.today() - timedelta(days=1)
-
-          if last_snap >= yesterday:
-              print(f"No gap: last snapshot is {last_snap}, yesterday is {yesterday}")
-              sys.exit(0)
-
-          gap_start = last_snap + timedelta(days=1)
-          print(f"Gap detected: {gap_start} → {yesterday}. Running backfill_bulk.py...")
-
-          # Write gap bounds to env file for next step
-          with open(os.environ["GITHUB_ENV"], "a") as f:
-              f.write(f"GAP_START={gap_start}\n")
-              f.write(f"GAP_END={yesterday}\n")
-              f.write("RUN_GAP_FILL=true\n")
+          end = date.today().isoformat()
+          if start <= end:
+              print(f"Backfilling {start} -> {end}...")
+              subprocess.run([sys.executable, "pipeline/backfill_bulk.py", "--start", start, "--end", end], check=False)
           EOF
 
-      - name: Run backfill_bulk.py for gap (if needed)
-        if: env.RUN_GAP_FILL == 'true'
+      - name: Fetch today's NIFTY 50 close (if trading day)
+        working-directory: engine
+        continue-on-error: true
+        run: python pipeline/fetch_nifty.py
+
+      - name: Build chart-data.json
+        working-directory: engine
+        run: python pipeline/build_chart_data.py
+
+      - name: Copy chart-data.json into public/
         run: |
-          echo "Backfilling $GAP_START → $GAP_END"
-          python engine/pipeline/backfill_bulk.py --start $GAP_START --end $GAP_END
+          cp engine/data/chart-data.json public/chart-data.json
+          rm -rf engine
 
-      # 7. Fetch OHLCV for today — holiday check + NSE primary + fallback chain + snapshot write
-      - name: Run fetch_nifty.py
-        env:
-          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
-          GH_PAT: ${{ secrets.GH_PAT }}
-        run: python engine/pipeline/fetch_nifty.py
-
-      # 8. Build analytics + assemble chart-data.json
-      - name: Run build_chart_data.py
-        run: python engine/pipeline/build_chart_data.py
-
-      # 9. Write chart-data.json to Cloudflare KV
-      - name: Run kv_writer.py
-        env:
-          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-        run: python engine/pipeline/kv_writer.py
-
-      # 10. Commit new snapshot (and any acquired holiday files) back to engine repo
-      - name: Commit to engine repo
+      - name: Commit & push updated chart-data.json
         run: |
-          cd engine
-          git add data/snapshots/ pipeline/nse_holidays_*.json data/chart-data.json
-          # Only commit if there are staged changes
-          git diff --cached --quiet || git commit -m "nifty-bot: snapshot $(date +%Y-%m-%d) [skip ci]"
-          git push https://x-access-token:${{ secrets.GH_PAT }}@github.com/HABSGconsulting/fyf-nifty-engine.git HEAD:master
-
-      # 11. Open a GitHub Issue on failure
-      - name: Alert on failure
-        if: failure()
-        uses: actions/github-script@v7
-        with:
-          github-token: ${{ secrets.GH_PAT }}
-          script: |
-            await github.rest.issues.create({
-              owner: 'HABSGconsulting',
-              repo: 'fyf-nifty-engine',
-              title: `[Engine] Pipeline failed — ${new Date().toISOString().slice(0,10)}`,
-              body: `## Daily pipeline failed\n\n**Run:** ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\n\nCheck the logs above for the failing step.`,
-              labels: ['bug']
-            })
+          git config user.name "fyf-nifty-bot"
+          git config user.email "bot@fundyourfreedom.in"
+          git add public/chart-data.json
+          if git diff --cached --quiet; then
+            echo "No changes to chart-data.json"
+            exit 0
+          fi
+          git commit -m "data: update NIFTY 50 chart-data.json ($(date -u +'%Y-%m-%d'))"
+          git push origin main
