@@ -20,22 +20,45 @@
 }
 
 [data-theme="light"] {
-  --bg: #F4F6F9;
+  --bg: #FAF7F2;
   --surface: #FFFFFF;
-  --surface-2: #F8FAFC;
-  --border: #E2E8F0;
-  --border-hi: #CBD5E1;
-  --ink: #0F172A;
-  --body: #334155;
-  --muted: #64748B;
-  --gain: #059669;
-  --gain-soft: rgba(5, 150, 105, 0.11);
-  --loss: #E11D48;
-  --loss-soft: rgba(225, 29, 72, 0.11);
+  --surface-2: #F4EFE6;
+  --border: #E4DDD0;
+  --border-hi: #D3C9B7;
+  --ink: #122B25;
+  --body: #3D524C;
+  --muted: #5B6E68;
+  --gain: #0F766E;
+  --gain-soft: #E6F4F1;
+  --loss: #C2410C;
+  --loss-soft: rgba(194, 65, 12, 0.11);
   --amber: #D97706;
-  --amber-soft: rgba(217, 119, 6, 0.13);
+  --amber-soft: #FCEFD9;
   --teal: #0F766E;
-  --off-day: rgba(100, 116, 139, 0.08);
+  --off-day: rgba(18, 43, 37, 0.055);
+}
+
+/* Match FYF forest-ink top strip & warm shadows in Light Mode */
+[data-theme="light"] .tm-strip {
+  background: #122B25;
+  color: #D7E6E1;
+  border-bottom-color: #0B4F4A;
+}
+[data-theme="light"] .tm-strip strong { color: #FFFFFF; }
+[data-theme="light"] .tm-strip a { color: #9EE6DA; }
+[data-theme="light"] .tm-panel {
+  box-shadow: 0 2px 10px rgba(18, 43, 37, 0.04);
+}
+[data-theme="light"] .tm-brand-mark {
+  background: linear-gradient(135deg, #122B25, #0F766E);
+}
+[data-theme="light"] .tm-instrument-pill {
+  background: #E6F4F1;
+  border-color: rgba(15, 118, 110, 0.25);
+  color: #0B4F4A;
+}
+[data-theme="light"] .tm-explore-dd ul {
+  box-shadow: 0 12px 30px rgba(18, 43, 37, 0.12);
 }
 
 * { box-sizing: border-box; }
