@@ -5,6 +5,8 @@
   var payload = null;
   var retMode = "pct";
   var wdMode = "1y";
+  var wfWin = "30d";
+  var dispWin = "30d";
 
   function $(id) { return document.getElementById(id); }
 
@@ -135,9 +137,13 @@
   }
 
   function renderWaterfall(data) {
-    var days = data.days || [];
-    var bridges = data.bridges || [];
-    var compA = (data.analytics && data.analytics.component_a) || {};
+    var winObj = (data.windows && data.windows[wfWin]) || null;
+    var days = winObj ? (winObj.days || []) : (data.days || []);
+    var bridges = winObj ? (winObj.bridges || []) : (data.bridges || []);
+    var compA = (winObj && winObj.component_a) || (data.analytics && data.analytics.component_a) || {};
+    if ($("chartWindowKicker")) {
+      $("chartWindowKicker").textContent = (wfWin === "90d" ? "90-DAY" : "30-DAY") + " WATERFALL CALENDAR";
+    }
     if (!days.length) return;
 
     if (compA.window_high && compA.window_low && compA.net_change) {
@@ -148,16 +154,22 @@
     }
 
     var weeks = [];
+    var preWeeks = (winObj && winObj.weekly_summary) || null;
     for (var s = 0; s < days.length; s += 7) {
       var slice = days.slice(s, s + 7);
-      var tr = slice.filter(function (x) { return x.type === "trading"; });
+      var wIdxCalc = Math.floor(s / 7);
       var wkPct = 0;
-      if (tr.length >= 2) {
-        var firstBase = tr[0].prev_close || tr[0].open || tr[0].close;
-        var lastClose = tr[tr.length - 1].close;
-        wkPct = firstBase ? ((lastClose - firstBase) / firstBase) * 100 : 0;
-      } else if (tr.length === 1) {
-        wkPct = Number(tr[0].pct_change || 0);
+      if (preWeeks && preWeeks[wIdxCalc] !== undefined) {
+        wkPct = Number(preWeeks[wIdxCalc].pct_change || 0);
+      } else {
+        var tr = slice.filter(function (x) { return x.type === "trading"; });
+        if (tr.length >= 2) {
+          var firstBase = tr[0].prev_close || tr[0].open || tr[0].close;
+          var lastClose = tr[tr.length - 1].close;
+          wkPct = firstBase ? ((lastClose - firstBase) / firstBase) * 100 : 0;
+        } else if (tr.length === 1) {
+          wkPct = Number(tr[0].pct_change || 0);
+        }
       }
       weeks.push({ startIdx: s, endIdx: s + slice.length - 1, label: fmtDateShort(slice[0].date) + "–" + fmtDateShort(slice[slice.length - 1].date), pct: wkPct });
     }
@@ -259,6 +271,29 @@
       );
     });
 
+    var showDd = $("chkDrawdown") && $("chkDrawdown").checked;
+    if (showDd) {
+      var ddSeries = (winObj && winObj.drawdown_series) || null;
+      var peakVal = null;
+      var ddPts = [];
+      days.forEach(function (d, i) {
+        if (d.type !== "trading" || d.close === null || d.close === undefined) return;
+        var ddPct;
+        if (ddSeries && ddSeries[i] && ddSeries[i].drawdown_pct !== null && ddSeries[i].drawdown_pct !== undefined) {
+          ddPct = Number(ddSeries[i].drawdown_pct);
+        } else {
+          var cVal = Number(d.close);
+          if (peakVal === null || cVal > peakVal) peakVal = cVal;
+          ddPct = peakVal ? ((cVal - peakVal) / peakVal) * 100 : 0;
+        }
+        var clamped = Math.max(-12, Math.min(0, ddPct));
+        var ddy = m.t + 10 + (Math.abs(clamped) / 12) * (ph * 0.42);
+        ddPts.push((m.l + i * colW + colW / 2).toFixed(1) + "," + ddy.toFixed(1));
+      });
+      if (ddPts.length > 1) {
+        parts.push('<polyline fill="none" stroke="#E11D48" stroke-width="2" stroke-dasharray="5 3" points="' + ddPts.join(" ") + '"/>');
+      }
+    }
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
     svg.innerHTML = parts.join("");
 
@@ -355,6 +390,40 @@
       '<div class="tm-kv-item"><span>200-Day Trend Line</span><strong class="mono">' + dist200 + ' vs SMA200</strong><small>' + (latest.above_sma_200 ? "Above" : "Below") + ' ' + fmtNum(sma200, 0) + '</small></div>' +
       '<div class="tm-kv-item"><span>30D Swing Breakdown</span><strong class="mono">' + (r5.high_vol_days || 0) + ' Wide / ' + (r5.calm_days || 0) + ' Quiet</strong><small>Relative to 1Y normal swing</small></div>' +
       '<div class="tm-kv-item"><span>Swing Ratio vs 1Y</span><strong class="mono">' + fmtNum(r5.swing_ratio, 2) + '×</strong><small>1.00× = 1-year average swing</small></div>';
+    renderDispersion(data);
+  }
+
+  function renderDispersion(data) {
+    var grid = $("dispersionGrid");
+    if (!grid) return;
+    var dispMap = (data.analytics && data.analytics.session_dispersion) || {};
+    var dObj = dispMap[dispWin];
+    var b = dObj && dObj.buckets ? dObj.buckets : null;
+    if (!b) {
+      var pool = dispWin === "1y"
+        ? (data.days || []).filter(function (x) { return x.type === "trading"; })
+        : (data.days || []).filter(function (x) { return x.type === "trading"; }).slice(-22);
+      b = { quiet: 0, normal: 0, active: 0, tail: 0 };
+      pool.forEach(function (x) {
+        var mVal = Math.abs(Number(x.pct_change || 0));
+        if (mVal < 0.5) b.quiet++;
+        else if (mVal < 1.0) b.normal++;
+        else if (mVal <= 2.0) b.active++;
+        else b.tail++;
+      });
+    }
+    var tot = (b.quiet + b.normal + b.active + b.tail) || 1;
+    var items = [
+      { k: "quiet", lbl: "< 0.5% Move", sub: "Quiet" },
+      { k: "normal", lbl: "0.5–1.0%", sub: "Normal" },
+      { k: "active", lbl: "1.0–2.0%", sub: "Active" },
+      { k: "tail", lbl: "> 2.0% Move", sub: "Tail" }
+    ];
+    grid.innerHTML = items.map(function (it) {
+      var cnt = b[it.k] || 0;
+      var share = Math.round((cnt / tot) * 100);
+      return '<div class="tm-disp-cell"><span>' + it.lbl + '</span><strong class="mono">' + cnt + 'd</strong><small class="mono">' + share + '% · ' + it.sub + '</small></div>';
+    }).join("");
   }
 
   var themeBtn = $("btnThemeToggle");
@@ -385,8 +454,22 @@
       if (payload) renderWeekdayMatrix(payload);
     });
   });
-  ["chkSma20", "chkSma50", "chkSma200"].forEach(function (id) {
-    $(id).addEventListener("change", function () { if (payload) renderWaterfall(payload); });
+  ["chkSma20", "chkSma50", "chkSma200", "chkDrawdown"].forEach(function (id) {
+    if ($(id)) $(id).addEventListener("change", function () { if (payload) renderWaterfall(payload); });
+  });
+  document.querySelectorAll("[data-wf-win]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      wfWin = btn.getAttribute("data-wf-win");
+      document.querySelectorAll("[data-wf-win]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+      if (payload) renderWaterfall(payload);
+    });
+  });
+  document.querySelectorAll("[data-disp-win]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      dispWin = btn.getAttribute("data-disp-win");
+      document.querySelectorAll("[data-disp-win]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+      if (payload) renderDispersion(payload);
+    });
   });
 
   fetch(DATA_URL)

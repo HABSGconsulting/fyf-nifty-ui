@@ -658,11 +658,46 @@ def build() -> str:
     }
 
     # 10. Assemble payload
+    first_90 = last_date - timedelta(days=89)
+    tr_90 = [s for s in all_snapshots if first_90.strftime("%Y-%m-%d") <= s["date"] <= last_date.strftime("%Y-%m-%d")]
+    tr_90_dates = {s["date"] for s in tr_90}
+    nt_90 = generate_non_trading_days(first_90, last_date, tr_90_dates)
+    days_90 = sorted(tr_90 + nt_90, key=lambda x: x["date"])
+    bridges_90 = compute_bridges(days_90)
+    comp_a_90 = compute_component_a(tr_90) if tr_90 else analytics.get("component_a")
+
+    analytics["session_dispersion"] = {
+        "30d": _build_dispersion(window_trading),
+        "1y": _build_dispersion(all_snapshots[-252:] if len(all_snapshots) > 252 else all_snapshots),
+    }
+
     payload = {
         "meta":      meta,
         "days":      all_days,
         "bridges":   bridges,
         "analytics": analytics,
+        "windows": {
+            "30d": {
+                "window_start": first_date.strftime("%Y-%m-%d"),
+                "window_end": last_date.strftime("%Y-%m-%d"),
+                "trading_days": len(window_trading),
+                "days": all_days,
+                "bridges": bridges,
+                "component_a": analytics.get("component_a"),
+                "weekly_summary": _build_weekly_summary(all_days),
+                "drawdown_series": _build_drawdown_series(all_days),
+            },
+            "90d": {
+                "window_start": first_90.strftime("%Y-%m-%d"),
+                "window_end": last_date.strftime("%Y-%m-%d"),
+                "trading_days": len(tr_90),
+                "days": days_90,
+                "bridges": bridges_90,
+                "component_a": comp_a_90,
+                "weekly_summary": _build_weekly_summary(days_90),
+                "drawdown_series": _build_drawdown_series(days_90),
+            },
+        },
     }
 
     # 11. Write output
@@ -676,6 +711,76 @@ def build() -> str:
 
     return OUTPUT_PATH
 
+
+
+
+def _build_weekly_summary(days_list: list) -> list:
+    out = []
+    for i in range(0, len(days_list), 7):
+        sl = days_list[i:i + 7]
+        if not sl:
+            continue
+        tr = [d for d in sl if d.get("type") == "trading"]
+        wk_pct = 0.0
+        if len(tr) >= 2:
+            base_v = tr[0].get("prev_close") or tr[0].get("open") or tr[0].get("close")
+            last_v = tr[-1].get("close")
+            if base_v and last_v:
+                wk_pct = round((float(last_v) - float(base_v)) / float(base_v) * 100, 2)
+        elif len(tr) == 1:
+            wk_pct = round(float(tr[0].get("pct_change") or 0.0), 2)
+        out.append({
+            "week": len(out) + 1,
+            "start_date": sl[0]["date"],
+            "end_date": sl[-1]["date"],
+            "pct_change": wk_pct,
+        })
+    return out
+
+
+def _build_drawdown_series(days_list: list) -> list:
+    peak = None
+    series = []
+    for d in days_list:
+        if d.get("type") != "trading" or d.get("close") is None:
+            series.append({"date": d["date"], "drawdown_pct": None})
+            continue
+        c = float(d["close"])
+        if peak is None or c > peak:
+            peak = c
+        dd_pct = round((c - peak) / peak * 100, 2) if peak else 0.0
+        series.append({"date": d["date"], "drawdown_pct": dd_pct})
+    return series
+
+
+def _build_dispersion(trading_list: list) -> dict:
+    buckets = {"quiet": 0, "normal": 0, "active": 0, "tail": 0}
+    best_day = None
+    worst_day = None
+    for d in trading_list:
+        pct = d.get("pct_change")
+        if pct is None:
+            continue
+        val = float(pct)
+        mag = abs(val)
+        if mag < 0.5:
+            buckets["quiet"] += 1
+        elif mag < 1.0:
+            buckets["normal"] += 1
+        elif mag <= 2.0:
+            buckets["active"] += 1
+        else:
+            buckets["tail"] += 1
+        if best_day is None or val > best_day["pct_change"]:
+            best_day = {"date": d["date"], "pct_change": round(val, 2), "close": d.get("close")}
+        if worst_day is None or val < worst_day["pct_change"]:
+            worst_day = {"date": d["date"], "pct_change": round(val, 2), "close": d.get("close")}
+    return {
+        "sessions_count": len(trading_list),
+        "buckets": buckets,
+        "best_day": best_day,
+        "worst_day": worst_day,
+    }
 
 if __name__ == "__main__":
     build()
