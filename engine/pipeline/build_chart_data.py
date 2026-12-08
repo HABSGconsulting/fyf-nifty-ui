@@ -27,8 +27,8 @@ from holiday_manager import load_trading_holidays, load_holiday_names
 
 PIPELINE_DIR    = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT       = os.path.dirname(PIPELINE_DIR)
-SNAPSHOT_DIR    = os.path.join(REPO_ROOT, "data", "snapshots")
-OUTPUT_PATH     = os.path.join(REPO_ROOT, "data", "chart-data.json")
+SNAPSHOT_DIR    = os.environ.get("FYF_SNAPSHOT_DIR") or os.path.join(REPO_ROOT, "data", "snapshots")
+OUTPUT_PATH     = os.environ.get("FYF_OUTPUT_PATH") or os.path.join(REPO_ROOT, "data", "chart-data.json")
 
 SCHEMA_VERSION  = "1.1"
 CHART_WINDOW_DAYS = 31   # calendar days shown in the UI window
@@ -88,7 +88,34 @@ def compute_rsi(closes: pd.Series, period: int = 14) -> pd.Series:
     rsi = 100 - (100 / (1 + rs))
     return rsi.round(2)
 
+def _reconcile_chain(snapshots: list) -> list:
+    prev_c = None
+    for s in snapshots:
+        c = s.get("close")
+        if c is None:
+            continue
+        c_val = round(float(c), 2)
+        if prev_c is not None and (s.get("prev_close") is None or s.get("direction") == "flat"):
+            s["prev_close"] = prev_c
+            if c_val > prev_c:
+                s["direction"] = "gain"
+                s["pct_change"] = round((c_val - prev_c) / prev_c * 100, 2)
+            elif c_val < prev_c:
+                s["direction"] = "loss"
+                s["pct_change"] = round((c_val - prev_c) / prev_c * 100, 2)
+            else:
+                s["direction"] = "flat"
+                s["pct_change"] = 0.0
+            s["bar_base"] = round(min(c_val, prev_c), 2)
+            s["bar_top"] = round(max(c_val, prev_c), 2)
+            if s.get("intraday_range_pts") is not None and prev_c:
+                s["intraday_range_pct"] = round(float(s["intraday_range_pts"]) / prev_c * 100, 2)
+        prev_c = c_val
+    return snapshots
+
+
 def enrich_with_technicals(snapshots: list) -> list:
+    snapshots = _reconcile_chain(snapshots)
     if not snapshots:
         return snapshots
     closes = pd.Series(
