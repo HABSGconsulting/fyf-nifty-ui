@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,10 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=2">
+  <link rel="stylesheet" href="./style.css?v=3">
 </head>
 <body>
-  <!-- Slim SEBI / AMFI Regulatory Strip -->
   <div class="tm-strip">
     <div class="tm-wrap tm-strip-inner">
       <span><strong>AMFI-registered Mutual Fund Distributor</strong> · ARN-76668 · EUIN E-136766</span>
@@ -20,7 +19,6 @@
     </div>
   </div>
 
-  <!-- Terminal Header -->
   <header class="tm-header">
     <div class="tm-wrap tm-header-bar">
       <div class="tm-brand-group">
@@ -54,16 +52,14 @@
           </ul>
         </details>
 
-        <button type="button" class="tm-theme-btn" id="btnThemeToggle" title="Toggle Dark / Light Terminal">☀ Light</button>
+        <button type="button" class="tm-theme-btn" id="btnThemeToggle" title="Toggle Dark / Light Terminal">☾ Dark</button>
       </div>
     </div>
   </header>
 
   <main class="tm-wrap tm-main">
-    <!-- Error / Loading Banner -->
     <div class="tm-alert" id="tmAlert" hidden></div>
 
-    <!-- TOP HERO DECK: Index Quote + 52W Range + Market Temperament Gauge -->
     <section class="tm-hero-deck">
       <div class="tm-panel tm-quote-panel">
         <div class="tm-panel-kicker">NIFTY 50 · CLOSING LEVEL</div>
@@ -75,14 +71,14 @@
 
         <div class="tm-range-box">
           <div class="tm-range-labels">
-            <span>52W Low <strong class="mono" id="val52Low">—</strong></span>
-            <span>52W High <strong class="mono" id="val52High">—</strong></span>
+            <span>52W Low <strong class="mono" id="val52Low">—</strong> <small id="date52Low"></small></span>
+            <span>52W High <strong class="mono" id="val52High">—</strong> <small id="date52High"></small></span>
           </div>
           <div class="tm-range-track">
             <div class="tm-range-fill" id="range52Fill" style="width:0%"></div>
             <div class="tm-range-dot" id="range52Dot" style="left:0%"></div>
           </div>
-          <div class="tm-range-foot mono" id="val52Dist">—</div>
+          <div class="tm-range-foot" id="val52Dist">—</div>
         </div>
       </div>
 
@@ -93,9 +89,19 @@
         </div>
         <h2 class="tm-regime-title" id="regimeLabel">Analyzing volatility regime…</h2>
         <p class="tm-regime-copy" id="regimeCopy">—</p>
+
+        <div class="tm-gauge-meter" aria-hidden="true">
+          <div class="tm-gauge-bar">
+            <span class="gz gz-calm">Calm (&lt;0.75×)</span>
+            <span class="gz gz-elev">Elevated (0.75–1.5×)</span>
+            <span class="gz gz-high">High (&gt;1.5×)</span>
+            <i class="tm-gauge-pointer" id="regimePointer" style="left:50%"></i>
+          </div>
+        </div>
+
         <div class="tm-regime-stats">
           <div>
-            <span>Avg Daily Swing</span>
+            <span>30D Avg Daily Swing</span>
             <strong class="mono" id="statAvgSwing">—</strong>
           </div>
           <div>
@@ -103,14 +109,13 @@
             <strong class="mono" id="statNormSwing">—</strong>
           </div>
           <div>
-            <span>30D Drawdown</span>
+            <span>30D Peak-to-Trough</span>
             <strong class="mono" id="statDrawdown">—</strong>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- MULTI-PERIOD RETURN STRIP WITH % vs ₹1 LAKH TOGGLE -->
     <section class="tm-panel tm-returns-panel">
       <div class="tm-section-head">
         <div>
@@ -123,14 +128,14 @@
         </div>
       </div>
       <div class="tm-returns-grid" id="returnsGrid"></div>
+      <p class="tm-foot-note" id="returnsFootnote">NIFTY 50 price index change across trailing periods (excludes dividends).</p>
     </section>
 
-    <!-- SIGNATURE WATERFALL CALENDAR CHART -->
     <section class="tm-panel tm-chart-panel">
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker" id="chartWindowKicker">30-DAY WATERFALL CALENDAR</span>
-          <h2>Daily Close Progression &amp; Bridges</h2>
+          <h2>Daily Close Progression, Weekly Bands &amp; Bridges</h2>
         </div>
         <div class="tm-chart-controls">
           <label class="tm-check-pill">
@@ -149,6 +154,7 @@
       </div>
 
       <div class="tm-chart-summary-bar mono" id="chartSummaryBar"></div>
+      <div class="tm-weekly-pills" id="weeklySummaryPills"></div>
 
       <div class="tm-svg-wrap" id="waterfallWrap">
         <svg id="waterfallSvg" role="img" aria-label="NIFTY 50 30-day waterfall calendar chart"></svg>
@@ -160,19 +166,21 @@
         <span><i class="lg-dot lg-loss"></i> Loss Session</span>
         <span><i class="lg-dot lg-off"></i> Weekend / Holiday</span>
         <span><i class="lg-line lg-bridge"></i> Close-to-Close Bridge</span>
+        <span><i class="lg-band"></i> Weekly Calendar Band</span>
       </div>
     </section>
 
-    <!-- TWO-COLUMN ANALYTICS: MONTHLY HEATMAP + WEEKDAY WIN-RATE MATRIX -->
     <section class="tm-two-col">
       <div class="tm-panel">
         <div class="tm-section-head">
           <div>
-            <span class="tm-panel-kicker">ROLLING 12 MONTHS</span>
+            <span class="tm-panel-kicker">ROLLING HISTORY</span>
             <h2>Monthly Returns Heatmap</h2>
+            <p class="tm-card-desc">Calendar-month returns showing how equity gains and drawdowns cluster over time.</p>
           </div>
         </div>
         <div class="tm-heatmap-grid" id="monthlyHeatmap"></div>
+        <div class="tm-card-summary-strip mono" id="monthlySummaryStrip"></div>
       </div>
 
       <div class="tm-panel">
@@ -180,6 +188,7 @@
           <div>
             <span class="tm-panel-kicker">SESSION BEHAVIOUR</span>
             <h2>Weekday Win-Rate Matrix</h2>
+            <p class="tm-card-desc">Share of trading sessions that closed higher on each weekday, paired with average daily return.</p>
           </div>
           <div class="tm-seg-switch" role="group" aria-label="Weekday window">
             <button type="button" class="tm-seg-btn is-active" data-wd-mode="1y">1 Year</button>
@@ -187,28 +196,27 @@
           </div>
         </div>
         <div class="tm-weekday-list" id="weekdayMatrix"></div>
+        <p class="tm-foot-note">Historical session distribution only — weekday patterns do not serve as a reliable timing signal.</p>
       </div>
     </section>
 
-    <!-- STREAKS, GAPS & VOLATILITY BREAKDOWN -->
     <section class="tm-two-col">
       <div class="tm-panel">
-        <div class="tm-panel-kicker">MOMENTUM &amp; GAPS (NAV BASIS)</div>
-        <h2 class="tm-sub-h2">Streaks &amp; Post-Break Behaviour</h2>
+        <div class="tm-panel-kicker">STREAKS &amp; WEEKEND / HOLIDAY GAPS</div>
+        <h2 class="tm-sub-h2">Momentum &amp; Post-Break Behaviour</h2>
         <div class="tm-kv-grid" id="streaksGrid"></div>
         <p class="tm-foot-note" id="gapDefNote"></p>
       </div>
 
       <div class="tm-panel">
-        <div class="tm-panel-kicker">SESSION DISTRIBUTION</div>
-        <h2 class="tm-sub-h2">Volatility &amp; Technical Snapshot</h2>
+        <div class="tm-panel-kicker">TREND &amp; SWING CONTEXT</div>
+        <h2 class="tm-sub-h2">Investor Trend &amp; Swing Snapshot</h2>
         <div class="tm-kv-grid" id="techGrid"></div>
-        <p class="tm-foot-note">All indicators are pre-computed daily from closing NIFTY 50 data for educational perspective.</p>
+        <p class="tm-foot-note">Pre-computed from daily closing levels for historical perspective — not investment advice.</p>
       </div>
     </section>
   </main>
 
-  <!-- SEBI / AMFI Compliant Footer -->
   <footer class="tm-footer">
     <div class="tm-wrap">
       <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
@@ -227,6 +235,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=1" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>

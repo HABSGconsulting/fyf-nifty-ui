@@ -43,30 +43,43 @@
     var trading = (data.days || []).filter(function (d) { return d.type === "trading"; });
     var latest = trading[trading.length - 1];
     if (!latest) return;
+    var prev = trading.length > 1 ? trading[trading.length - 2] : null;
+    var prevClose = (latest.prev_close !== null && latest.prev_close !== undefined)
+      ? Number(latest.prev_close)
+      : (prev ? Number(prev.close) : Number(latest.close));
 
-    $("metaUpdated").textContent = "As of " + latest.date + " · " + (data.meta && data.meta.trading_days_in_window ? data.meta.trading_days_in_window + " sessions" : "");
+    var pts = Number(latest.close) - prevClose;
+    var pctChg = (latest.pct_change !== null && latest.pct_change !== undefined && Math.abs(pts) > 0.001)
+      ? Number(latest.pct_change)
+      : (prevClose ? (pts / prevClose) * 100 : 0);
+
+    $("metaUpdated").textContent = "As of " + latest.date + (data.meta && data.meta.trading_days_in_window ? " · " + data.meta.trading_days_in_window + " sessions" : "");
     $("heroClose").textContent = fmtNum(latest.close, 2);
 
     var deltaEl = $("heroDelta");
-    var pts = latest.close - latest.prev_close;
-    deltaEl.textContent = fmtSignedPts(pts) + " (" + fmtSignedPct(latest.pct_change) + ")";
-    deltaEl.className = "tm-delta mono " + (latest.pct_change >= 0 ? "is-gain" : "is-loss");
-    $("heroDateLine").textContent = latest.weekday + ", " + latest.date + " · Prev Close " + fmtNum(latest.prev_close, 2);
+    deltaEl.textContent = fmtSignedPts(pts) + " (" + fmtSignedPct(pctChg) + ")";
+    deltaEl.className = "tm-delta mono " + (pctChg >= 0 ? "is-gain" : "is-loss");
+    $("heroDateLine").textContent = latest.weekday + ", " + latest.date + " · Prior Close " + fmtNum(prevClose, 2);
 
-    // 52W Range
     var roll = (data.analytics && data.analytics.rolling) || {};
-    var hi = roll["52w_high"] ? roll["52w_high"].value : null;
-    var lo = roll["52w_low"] ? roll["52w_low"].value : null;
+    var hiObj = roll["52w_high"] || {};
+    var loObj = roll["52w_low"] || {};
+    var hi = hiObj.value;
+    var lo = loObj.value;
     if (hi && lo && hi > lo) {
       $("val52Low").textContent = fmtNum(lo, 0);
       $("val52High").textContent = fmtNum(hi, 0);
-      var pct = Math.max(0, Math.min(100, ((latest.close - lo) / (hi - lo)) * 100));
-      $("range52Fill").style.width = pct.toFixed(1) + "%";
-      $("range52Dot").style.left = pct.toFixed(1) + "%";
-      $("val52Dist").textContent = fmtSignedPct(roll.distance_from_52w_high_pct) + " from 52W High  |  " + fmtSignedPct(roll.distance_from_52w_low_pct) + " above 52W Low";
+      if (loObj.date) $("date52Low").textContent = "(" + fmtDateShort(loObj.date) + ")";
+      if (hiObj.date) $("date52High").textContent = "(" + fmtDateShort(hiObj.date) + ")";
+      var posPct = Math.max(0, Math.min(100, ((latest.close - lo) / (hi - lo)) * 100));
+      $("range52Fill").style.width = posPct.toFixed(1) + "%";
+      $("range52Dot").style.left = posPct.toFixed(1) + "%";
+      $("val52Dist").textContent =
+        "At " + posPct.toFixed(0) + "% of 52W range · " +
+        fmtSignedPct(roll.distance_from_52w_high_pct) + " from high · " +
+        fmtSignedPct(roll.distance_from_52w_low_pct) + " above low";
     }
 
-    // Market Temperament Gauge
     var r5 = (data.analytics && data.analytics.card_row_5) || {};
     var regPanel = $("regimePanel");
     var reg = String(r5.regime || "elevated").toLowerCase();
@@ -77,9 +90,14 @@
     $("regimeBadge").textContent = reg.replace(/_/g, " ");
     $("regimeLabel").textContent = r5.regime_label || "Normal Market Regime";
     $("regimeCopy").textContent = r5.regime_copy || "";
+
+    var ratio = Number(r5.swing_ratio || 1.0);
+    var ptrPct = Math.max(4, Math.min(96, (ratio / 2.0) * 100));
+    if ($("regimePointer")) $("regimePointer").style.left = ptrPct.toFixed(1) + "%";
+
     $("statAvgSwing").textContent = fmtNum(r5.avg_daily_swing_pts, 0) + " pts (" + fmtNum(r5.avg_daily_swing_pct, 2) + "%)";
     $("statNormSwing").textContent = fmtNum(r5.norm_1y_swing_pts, 0) + " pts";
-    $("statDrawdown").textContent = r5.intra_period_drawdown ? (fmtSignedPct(r5.intra_period_drawdown.pct)) : "—";
+    $("statDrawdown").textContent = r5.intra_period_drawdown ? fmtSignedPct(r5.intra_period_drawdown.pct) : "—";
   }
 
   function renderReturns(data) {
@@ -111,6 +129,9 @@
         '</div>'
       );
     }).join("");
+    $("returnsFootnote").textContent = retMode === "lakh"
+      ? "Hypothetical value of ₹1,00,000 invested in the NIFTY 50 price index (excludes dividends and taxes)."
+      : "NIFTY 50 price index change across trailing periods (excludes dividends).";
   }
 
   function renderWaterfall(data) {
@@ -123,8 +144,27 @@
       $("chartSummaryBar").innerHTML =
         '<span>Window High: <strong>' + fmtNum(compA.window_high.value, 2) + '</strong> (' + fmtDateShort(compA.window_high.date) + ')</span>' +
         '<span>Window Low: <strong>' + fmtNum(compA.window_low.value, 2) + '</strong> (' + fmtDateShort(compA.window_low.date) + ')</span>' +
-        '<span>Net 30D Move: <strong>' + fmtSignedPts(compA.net_change.points) + ' (' + fmtSignedPct(compA.net_change.pct) + ')</strong></span>';
+        '<span>Net Window Move: <strong>' + fmtSignedPts(compA.net_change.points) + ' (' + fmtSignedPct(compA.net_change.pct) + ')</strong></span>';
     }
+
+    var weeks = [];
+    for (var s = 0; s < days.length; s += 7) {
+      var slice = days.slice(s, s + 7);
+      var tr = slice.filter(function (x) { return x.type === "trading"; });
+      var wkPct = 0;
+      if (tr.length >= 2) {
+        var firstBase = tr[0].prev_close || tr[0].open || tr[0].close;
+        var lastClose = tr[tr.length - 1].close;
+        wkPct = firstBase ? ((lastClose - firstBase) / firstBase) * 100 : 0;
+      } else if (tr.length === 1) {
+        wkPct = Number(tr[0].pct_change || 0);
+      }
+      weeks.push({ startIdx: s, endIdx: s + slice.length - 1, label: fmtDateShort(slice[0].date) + "–" + fmtDateShort(slice[slice.length - 1].date), pct: wkPct });
+    }
+    $("weeklySummaryPills").innerHTML = weeks.map(function (wObj, wIdx) {
+      var cls = wObj.pct > 0.01 ? "is-gain" : (wObj.pct < -0.01 ? "is-loss" : "");
+      return '<span class="tm-wk-pill ' + cls + '">W' + (wIdx + 1) + ' (' + wObj.label + '): ' + fmtSignedPct(wObj.pct) + '</span>';
+    }).join("");
 
     var svg = $("waterfallSvg");
     var W = 1120, H = 360;
@@ -157,7 +197,14 @@
     days.forEach(function (d, i) { dateToIdx[d.date] = i; });
 
     var parts = [];
-    // Horizontal grid lines
+    weeks.forEach(function (wObj, wIdx) {
+      if (wIdx % 2 === 1) {
+        var bx = m.l + wObj.startIdx * colW;
+        var bw = (wObj.endIdx - wObj.startIdx + 1) * colW;
+        parts.push('<rect x="' + bx.toFixed(1) + '" y="' + m.t + '" width="' + bw.toFixed(1) + '" height="' + ph + '" fill="var(--week-band)"/>');
+      }
+    });
+
     for (var g = 0; g <= 4; g++) {
       var gv = minV + ((maxV - minV) * g) / 4;
       var gy = yPos(gv);
@@ -165,7 +212,6 @@
       parts.push('<text x="' + (m.l - 8) + '" y="' + (gy + 4).toFixed(1) + '" text-anchor="end" fill="var(--muted)" font-family="var(--mono)" font-size="11">' + fmtNum(gv, 0) + '</text>');
     }
 
-    // Non-trading day columns
     days.forEach(function (d, i) {
       var x0 = m.l + i * colW;
       if (d.type !== "trading") {
@@ -176,7 +222,6 @@
       }
     });
 
-    // Weekend / Holiday Bridges
     bridges.forEach(function (b) {
       var sIdx = dateToIdx[b.start_date];
       var eIdx = dateToIdx[b.end_date];
@@ -187,7 +232,6 @@
       parts.push('<line x1="' + x1.toFixed(1) + '" y1="' + by.toFixed(1) + '" x2="' + x2.toFixed(1) + '" y2="' + by.toFixed(1) + '" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="4 3"/>');
     });
 
-    // SMA Lines
     function drawSma(field, color) {
       var pts = [];
       days.forEach(function (d, i) {
@@ -199,11 +243,10 @@
         parts.push('<polyline fill="none" stroke="' + color + '" stroke-width="1.8" points="' + pts.join(" ") + '"/>');
       }
     }
-    if (showSma20) drawSma("sma_20", "#38BDF8");
-    if (showSma50) drawSma("sma_50", "#F59E0B");
-    if (showSma200) drawSma("sma_200", "#A78BFA");
+    if (showSma20) drawSma("sma_20", "#0284C7");
+    if (showSma50) drawSma("sma_50", "#D97706");
+    if (showSma200) drawSma("sma_200", "#7C3AED");
 
-    // Waterfall Bars
     days.forEach(function (d, i) {
       if (d.type !== "trading") return;
       var cx = m.l + i * colW + colW / 2;
@@ -219,17 +262,16 @@
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
     svg.innerHTML = parts.join("");
 
-    // Tooltip wiring
     var tip = $("chartTooltip");
     var wrap = $("waterfallWrap");
     svg.querySelectorAll(".wf-bar").forEach(function (bar) {
-      bar.addEventListener("mouseenter", function (e) {
+      bar.addEventListener("mouseenter", function () {
         var d = days[parseInt(bar.getAttribute("data-idx"), 10)];
         if (!d) return;
         tip.innerHTML =
           '<div class="mono" style="font-weight:700;margin-bottom:4px">' + d.weekday_short + ', ' + d.date + '</div>' +
           '<div>Close: <strong class="mono">' + fmtNum(d.close, 2) + '</strong></div>' +
-          '<div>Change: <strong class="mono" style="color:' + (d.pct_change >= 0 ? '#10B981' : '#F43F5E') + '">' + fmtSignedPct(d.pct_change) + '</strong></div>' +
+          '<div>Change: <strong class="mono">' + fmtSignedPct(d.pct_change) + '</strong></div>' +
           '<div>Range: <span class="mono">' + fmtNum(d.low, 0) + ' – ' + fmtNum(d.high, 0) + '</span></div>' +
           '<div>RSI-14: <span class="mono">' + fmtNum(d.rsi_14, 1) + '</span> · SMA200: <span>' + (d.above_sma_200 ? 'Above' : 'Below') + '</span></div>';
         tip.hidden = false;
@@ -248,11 +290,15 @@
   function renderMonthlyHeatmap(data) {
     var mr = (data.analytics && data.analytics.rolling && data.analytics.rolling.monthly_returns) || {};
     var keys = Object.keys(mr).sort();
+    var upCnt = 0, dnCnt = 0, best = -Infinity, worst = Infinity;
     $("monthlyHeatmap").innerHTML = keys.map(function (ym) {
       var obj = mr[ym];
       var v = Number(obj.pct || 0);
-      var alpha = Math.min(0.45, Math.max(0.08, Math.abs(v) / 14));
-      var bg = v >= 0 ? ("rgba(16, 185, 129, " + alpha.toFixed(2) + ")") : ("rgba(244, 63, 94, " + alpha.toFixed(2) + ")");
+      if (v >= 0) upCnt++; else dnCnt++;
+      if (v > best) best = v;
+      if (v < worst) worst = v;
+      var alpha = Math.min(0.42, Math.max(0.08, Math.abs(v) / 14));
+      var bg = v >= 0 ? ("rgba(15, 118, 110, " + alpha.toFixed(2) + ")") : ("rgba(194, 65, 12, " + alpha.toFixed(2) + ")");
       var clr = v >= 0 ? "var(--gain)" : "var(--loss)";
       return (
         '<div class="tm-hm-cell" style="background:' + bg + '">' +
@@ -261,6 +307,10 @@
         '</div>'
       );
     }).join("");
+    if (keys.length && $("monthlySummaryStrip")) {
+      $("monthlySummaryStrip").textContent =
+        upCnt + " Gain Months · " + dnCnt + " Loss Months  |  Best: " + fmtSignedPct(best) + "  |  Worst: " + fmtSignedPct(worst);
+    }
   }
 
   function renderWeekdayMatrix(data) {
@@ -295,14 +345,18 @@
       '<div class="tm-kv-item"><span>Days Above 30D Avg</span><strong class="mono">' + fmtNum(r4.pct_days_above_30d_avg, 1) + '%</strong><small>Post-Holiday Avg: ' + fmtSignedPct(r4.post_holiday_avg_pct) + '</small></div>';
     $("gapDefNote").textContent = r4.gap_definition ? ("Gap Basis: " + r4.gap_definition) : "";
 
+    var rsi = Number(latest.rsi_14);
+    var rsiZone = isNaN(rsi) ? "" : (rsi >= 70 ? "Overbought zone (≥70)" : (rsi <= 30 ? "Oversold zone (≤30)" : "Neutral zone (30–70)"));
+    var sma200 = Number(latest.sma_200);
+    var dist200 = (latest.close && sma200) ? fmtSignedPct(((latest.close - sma200) / sma200) * 100) : "—";
+
     $("techGrid").innerHTML =
-      '<div class="tm-kv-item"><span>RSI (14-Day)</span><strong class="mono">' + fmtNum(latest.rsi_14, 1) + '</strong><small>30–70 neutral zone</small></div>' +
-      '<div class="tm-kv-item"><span>SMA 200 Status</span><strong class="mono">' + (latest.above_sma_200 ? "Above SMA 200" : "Below SMA 200") + '</strong><small>SMA 200: ' + fmtNum(latest.sma_200, 0) + '</small></div>' +
-      '<div class="tm-kv-item"><span>High-Vol Sessions (30D)</span><strong class="mono">' + (r5.high_vol_days !== undefined ? r5.high_vol_days : '—') + '</strong><small>Calm sessions: ' + (r5.calm_days !== undefined ? r5.calm_days : '—') + '</small></div>' +
-      '<div class="tm-kv-item"><span>Swing Ratio vs 1Y</span><strong class="mono">' + fmtNum(r5.swing_ratio, 2) + '×</strong><small>1.00× = historical norm</small></div>';
+      '<div class="tm-kv-item"><span>RSI (14-Day Momentum)</span><strong class="mono">' + fmtNum(latest.rsi_14, 1) + '</strong><small>' + rsiZone + '</small></div>' +
+      '<div class="tm-kv-item"><span>200-Day Trend Line</span><strong class="mono">' + dist200 + ' vs SMA200</strong><small>' + (latest.above_sma_200 ? "Above" : "Below") + ' ' + fmtNum(sma200, 0) + '</small></div>' +
+      '<div class="tm-kv-item"><span>30D Swing Breakdown</span><strong class="mono">' + (r5.high_vol_days || 0) + ' Wide / ' + (r5.calm_days || 0) + ' Quiet</strong><small>Relative to 1Y normal swing</small></div>' +
+      '<div class="tm-kv-item"><span>Swing Ratio vs 1Y</span><strong class="mono">' + fmtNum(r5.swing_ratio, 2) + '×</strong><small>1.00× = 1-year average swing</small></div>';
   }
 
-  // Theme toggle
   var themeBtn = $("btnThemeToggle");
   function setTheme(t) {
     document.documentElement.setAttribute("data-theme", t);
@@ -317,7 +371,6 @@
     setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
   });
 
-  // Wire segmented toggles & SMA checkboxes
   document.querySelectorAll("[data-ret-mode]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       retMode = btn.getAttribute("data-ret-mode");
@@ -336,7 +389,6 @@
     $(id).addEventListener("change", function () { if (payload) renderWaterfall(payload); });
   });
 
-  // Bootstrap
   fetch(DATA_URL)
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (data) {

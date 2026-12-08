@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "year": 2025,
+    "source": "NSE India Official Circular CMTR/65587",
+    "source_url": "https://nsearchives.nseindia.com/content/circulars/CMTR65587.pdf",
+    "verified_against": ["nseindia.com", "zerodha.com", "anandrathi.com"],
+    "last_reviewed": "2026-06-30",
+    "note": "Only weekday holidays are listed in trading_holidays. Weekend-falling holidays are in weekend_holidays_reference."
+  },
+
+  "trading_holidays": [
+    {"date": "2025-02-26", "weekday": "Wednesday", "name": "Mahashivratri",                          "name_short": "Mahashivratri"},
+    {"date": "2025-03-14", "weekday": "Friday",    "name": "Holi",                                    "name_short": "Holi"},
+    {"date": "2025-03-31", "weekday": "Monday",    "name": "Id-Ul-Fitr (Ramadan Eid)",                "name_short": "Eid"},
+    {"date": "2025-04-10", "weekday": "Thursday",  "name": "Shri Mahavir Jayanti",                   "name_short": "Mahavir Jayanti"},
+    {"date": "2025-04-14", "weekday": "Monday",    "name": "Dr. Baba Saheb Ambedkar Jayanti",        "name_short": "Ambedkar Jayanti"},
+    {"date": "2025-04-18", "weekday": "Friday",    "name": "Good Friday",                            "name_short": "Good Friday"},
+    {"date": "2025-05-01", "weekday": "Thursday",  "name": "Maharashtra Day",                        "name_short": "Maharashtra Day"},
+    {"date": "2025-08-15", "weekday": "Friday",    "name": "Independence Day",                       "name_short": "Independence Day"},
+    {"date": "2025-08-27", "weekday": "Wednesday", "name": "Ganesh Chaturthi",                       "name_short": "Ganesh Chaturthi"},
+    {"date": "2025-10-02", "weekday": "Thursday",  "name": "Mahatma Gandhi Jayanti / Dussehra",      "name_short": "Gandhi Jayanti"},
+    {"date": "2025-10-21", "weekday": "Tuesday",   "name": "Diwali Laxmi Pujan",                    "name_short": "Diwali"},
+    {"date": "2025-10-22", "weekday": "Wednesday", "name": "Diwali - Balipratipada",                 "name_short": "Balipratipada"},
+    {"date": "2025-11-05", "weekday": "Wednesday", "name": "Prakash Gurpurb Sri Guru Nanak Dev",     "name_short": "Guru Nanak Jayanti"},
+    {"date": "2025-12-25", "weekday": "Thursday",  "name": "Christmas",                              "name_short": "Christmas"}
+  ],
+
+  "weekend_holidays_reference": [
+    {"date": "2025-01-26", "weekday": "Sunday",   "name": "Republic Day",             "note": "Falls on Sunday — market already closed, no trading impact"},
+    {"date": "2025-04-06", "weekday": "Sunday",   "name": "Shri Ram Navami",          "note": "Falls on Sunday — market already closed, no trading impact"},
+    {"date": "2025-06-07", "weekday": "Saturday", "name": "Bakri Id",                 "note": "Falls on Saturday — market already closed, no trading impact"},
+    {"date": "2025-07-06", "weekday": "Sunday",   "name": "Muharram",                 "note": "Falls on Sunday — market already closed, no trading impact"}
+  ]
+}
