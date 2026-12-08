@@ -1,388 +1,232 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="NIFTY 50 daily waterfall chart — 30-day calendar view with weekday analytics. Updated every trading day at 4:05 PM IST." />
-  <meta name="theme-color" content="#0f172a" />
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://markets.fundyourfreedom.in" />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="NIFTY 50 Waterfall Chart" />
-  <meta property="og:description" content="30-day calendar view of NIFTY 50 daily moves with weekday win-rate analytics. Updated every trading day at 4:05 PM IST." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://markets.fundyourfreedom.in" />
-  <meta property="og:site_name" content="Fund Your Freedom" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="NIFTY 50 Waterfall Chart" />
-  <meta name="twitter:description" content="30-day calendar view of NIFTY 50 daily moves. Updated every trading day at 4:05 PM IST." />
-
-  <title>NIFTY 50 — Daily Waterfall Chart | Fund Your Freedom Markets</title>
-
-  <!-- Fonts: Satoshi (body) + Instrument Serif (display) -->
-  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NIFTY 50 Market Terminal | Fund Your Freedom</title>
+  <meta name="description" content="Visual NIFTY 50 daily waterfall calendar, multi-period returns, volatility temperament gauge, monthly heatmap, and 1-year weekday win-rate matrix by Fund Your Freedom (ARN-76668).">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=1">
 </head>
-
 <body>
-  <!-- Skip link for accessibility -->
-  <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+  <!-- Slim SEBI / AMFI Regulatory Strip -->
+  <div class="tm-strip">
+    <div class="tm-wrap tm-strip-inner">
+      <span><strong>AMFI-registered Mutual Fund Distributor</strong> · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a></span>
+    </div>
+  </div>
 
-  <!-- ═══════════════════════════════════════════════
-       SITE HEADER
-  ═══════════════════════════════════════════════ -->
-  <header class="site-header" role="banner">
-    <div class="header-inner">
-
-      <!-- Brand -->
-      <a href="https://fundyourfreedom.in" class="brand-link" target="_blank" rel="noopener noreferrer" aria-label="Fund Your Freedom — home">
-        <svg class="brand-logo" viewBox="0 0 32 32" fill="none" aria-hidden="true" focusable="false">
-          <rect x="2"  y="16" width="6" height="14" rx="1" fill="#22c55e" />
-          <rect x="10" y="10" width="6" height="20" rx="1" fill="#22c55e" opacity="0.8" />
-          <rect x="18" y="4"  width="6" height="26" rx="1" fill="#22c55e" opacity="0.6" />
-          <rect x="26" y="8"  width="4" height="22" rx="1" fill="#ef4444" opacity="0.7" />
-        </svg>
-        <span class="brand-name">Fund Your Freedom</span>
-      </a>
-
-      <!-- Chart title + status -->
-      <div class="header-title-group">
-        <h1 class="chart-title">NIFTY 50 <span class="title-accent">Waterfall</span></h1>
-        <p class="chart-subtitle">30-day calendar view &middot; Updated daily at 4:05 PM IST</p>
+  <!-- Terminal Header -->
+  <header class="tm-header">
+    <div class="tm-wrap tm-header-bar">
+      <div class="tm-brand-group">
+        <a class="tm-brand" href="https://fundyourfreedom.in/">
+          <span class="tm-brand-mark">FYF</span>
+          <span>
+            <strong>Markets</strong>
+            <small>Fund Your Freedom</small>
+          </span>
+        </a>
+        <span class="tm-instrument-pill">NSE · NIFTY 50</span>
       </div>
 
-      <!-- Live status badge + last updated -->
-      <div class="header-meta">
-        <span class="status-badge" id="status-badge" aria-live="polite">
-          <span class="status-dot"></span>
-          <span id="status-text">Loading&hellip;</span>
-        </span>
-        <span class="last-updated" id="last-updated" aria-label="Last updated">—</span>
-      </div>
+      <div class="tm-header-actions">
+        <span class="tm-updated-pill" id="metaUpdated">Loading data…</span>
 
+        <details class="tm-explore-dd">
+          <summary>Explore ▾</summary>
+          <ul>
+            <li class="tm-dd-grp">Learning Ecosystem</li>
+            <li><a href="https://learn.fundyourfreedom.in/" target="_blank" rel="noopener">The Study <span>↗</span></a></li>
+            <li><a href="https://storybooks.fundyourfreedom.in/" target="_blank" rel="noopener">Storybooks <span>↗</span></a></li>
+            <li><a href="https://math.fundyourfreedom.in/" target="_blank" rel="noopener">Math &amp; Tools <span>↗</span></a></li>
+            <li><a href="https://books.fundyourfreedom.in/" target="_blank" rel="noopener">Books <span>↗</span></a></li>
+            <li><a href="https://blog.fundyourfreedom.in/" target="_blank" rel="noopener">The Reading Room <span>↗</span></a></li>
+            <li><a href="https://library.fundyourfreedom.in/" target="_blank" rel="noopener">Deep Dive <span>↗</span></a></li>
+            <li class="tm-dd-grp tm-dd-sep">Live Markets &amp; Data</li>
+            <li><a href="https://news.fundyourfreedom.in/" target="_blank" rel="noopener">News <span>↗</span></a></li>
+            <li><a href="https://markets.fundyourfreedom.in/" aria-current="page">Markets <span>●</span></a></li>
+            <li><a href="https://data.fundyourfreedom.in/" target="_blank" rel="noopener">Data That Matters <span>↗</span></a></li>
+          </ul>
+        </details>
+
+        <button type="button" class="tm-theme-btn" id="btnThemeToggle" title="Toggle Dark / Light Terminal">☀ Light</button>
+      </div>
     </div>
   </header>
 
-  <!-- Schema version banner (hidden by default, shown on version mismatch) -->
-  <div id="schema-banner" class="schema-banner" hidden></div>
+  <main class="tm-wrap tm-main">
+    <!-- Error / Loading Banner -->
+    <div class="tm-alert" id="tmAlert" hidden></div>
 
-  <!-- ═══════════════════════════════════════════════
-       MAIN CONTENT
-  ═══════════════════════════════════════════════ -->
-  <main id="main-content">
-
-    <!-- ─────────────────────────────────────────────
-         ROW 1: WINDOW SNAPSHOT — Component A
-         stat-window-high, stat-window-low, stat-period-change
-    ────────────────────────────────────────────── -->
-    <section class="summary-stats" aria-label="Period summary statistics">
-      <div class="stats-inner">
-
-        <div class="stat-card" id="card-window-high">
-          <span class="stat-label">Window High</span>
-          <span class="stat-value skeleton" id="stat-window-high" aria-live="polite">—</span>
-          <span class="stat-date" id="stat-window-high-date"></span>
+    <!-- TOP HERO DECK: Index Quote + 52W Range + Market Temperament Gauge -->
+    <section class="tm-hero-deck">
+      <div class="tm-panel tm-quote-panel">
+        <div class="tm-panel-kicker">NIFTY 50 · CLOSING LEVEL</div>
+        <div class="tm-quote-row">
+          <span class="tm-price mono" id="heroClose">—</span>
+          <span class="tm-delta mono" id="heroDelta">—</span>
         </div>
+        <div class="tm-quote-sub" id="heroDateLine">—</div>
 
-        <div class="stat-card" id="card-window-low">
-          <span class="stat-label">Window Low</span>
-          <span class="stat-value skeleton" id="stat-window-low" aria-live="polite">—</span>
-          <span class="stat-date" id="stat-window-low-date"></span>
+        <div class="tm-range-box">
+          <div class="tm-range-labels">
+            <span>52W Low <strong class="mono" id="val52Low">—</strong></span>
+            <span>52W High <strong class="mono" id="val52High">—</strong></span>
+          </div>
+          <div class="tm-range-track">
+            <div class="tm-range-fill" id="range52Fill" style="width:0%"></div>
+            <div class="tm-range-dot" id="range52Dot" style="left:0%"></div>
+          </div>
+          <div class="tm-range-foot mono" id="val52Dist">—</div>
         </div>
-
-        <div class="stat-card" id="card-period-change">
-          <span class="stat-label">Period Change</span>
-          <span class="stat-value skeleton" id="stat-period-change" aria-live="polite">—</span>
-        </div>
-
       </div>
-    </section>
 
-    <!-- ─────────────────────────────────────────────
-         ROW 2–3: WATERFALL CHART
-    ────────────────────────────────────────────── -->
-    <section class="chart-section" aria-label="NIFTY 50 waterfall chart">
-      <div class="chart-outer">
-
-        <!-- Error state (hidden by default) -->
-        <div class="chart-error" id="chart-error" role="alert" hidden>
-          <svg class="error-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-            <circle cx="12" cy="12" r="10"/>
-            <line x1="12" y1="8"  x2="12"    y2="12"/>
-            <line x1="12" y1="16" x2="12.01" y2="16"/>
-          </svg>
-          <p class="error-title" id="error-title">Could not load data</p>
-          <p class="error-body"  id="error-body">The chart data is temporarily unavailable. Try refreshing in a moment.</p>
-          <button class="btn-retry" id="btn-retry" type="button">Retry</button>
+      <div class="tm-panel tm-regime-panel" id="regimePanel">
+        <div class="tm-regime-top">
+          <span class="tm-panel-kicker">MARKET TEMPERAMENT GAUGE</span>
+          <span class="tm-regime-badge" id="regimeBadge">—</span>
         </div>
-
-        <!-- Chart skeleton (visible while loading) -->
-        <div class="chart-skeleton" id="chart-skeleton" aria-hidden="true">
-          <div class="skeleton-bars">
-            <div class="skeleton-bar" style="height:45%"></div>
-            <div class="skeleton-bar" style="height:60%"></div>
-            <div class="skeleton-bar" style="height:30%"></div>
-            <div class="skeleton-bar" style="height:70%"></div>
-            <div class="skeleton-bar" style="height:50%"></div>
-            <div class="skeleton-bar non-trading"></div>
-            <div class="skeleton-bar non-trading"></div>
-            <div class="skeleton-bar" style="height:40%"></div>
-            <div class="skeleton-bar" style="height:65%"></div>
-            <div class="skeleton-bar" style="height:55%"></div>
+        <h2 class="tm-regime-title" id="regimeLabel">Analyzing volatility regime…</h2>
+        <p class="tm-regime-copy" id="regimeCopy">—</p>
+        <div class="tm-regime-stats">
+          <div>
+            <span>Avg Daily Swing</span>
+            <strong class="mono" id="statAvgSwing">—</strong>
           </div>
-        </div>
-
-        <!-- Chart scroll wrapper (horizontal scroll on mobile) -->
-        <div class="chart-scroll-wrapper" id="chart-scroll-wrapper">
-          <svg
-            id="nifty-chart"
-            class="chart-svg"
-            role="img"
-            aria-label="NIFTY 50 30-day waterfall chart"
-            aria-describedby="chart-desc"
-          >
-            <desc id="chart-desc">A waterfall bar chart showing NIFTY 50 daily closing moves over the last 30 calendar days. Green bars indicate gains, red bars indicate losses. Grey columns indicate weekends or NSE holidays.</desc>
-          </svg>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ─────────────────────────────────────────────
-         ROW 4: MULTI-PERIOD RETURNS — card_row_2
-         ret-1w, ret-2w, ret-1m, ret-3m, ret-6m, ret-1y, ret-ytd
-    ────────────────────────────────────────────── -->
-    <section class="returns-section" aria-label="Multi-period returns">
-      <div class="returns-inner">
-
-        <h2 class="section-title">Returns</h2>
-
-        <div class="returns-grid">
-
-          <div class="return-card" id="ret-1w" aria-label="1 week return">
-            <span class="ret-label">1 Week</span>
-            <span class="ret-pct skeleton">—</span>
-            <span class="ret-pts skeleton">—</span>
+          <div>
+            <span>1Y Normal Swing</span>
+            <strong class="mono" id="statNormSwing">—</strong>
           </div>
-
-          <div class="return-card" id="ret-2w" aria-label="2 week return">
-            <span class="ret-label">2 Weeks</span>
-            <span class="ret-pct skeleton">—</span>
-            <span class="ret-pts skeleton">—</span>
+          <div>
+            <span>30D Drawdown</span>
+            <strong class="mono" id="statDrawdown">—</strong>
           </div>
-
-          <div class="return-card" id="ret-1m" aria-label="1 month return">
-            <span class="ret-label">1 Month</span>
-            <span class="ret-pct skeleton">—</span>
-            <span class="ret-pts skeleton">—</span>
-          </div>
-
-          <div class="return-card" id="ret-3m" aria-label="3 month return">
-            <span class="ret-label">3 Months</span>
-            <span class="ret-pct skeleton">—</span>
-            <span class="ret-pts skeleton">—</span>
-          </div>
-
-          <div class="return-card" id="ret-6m" aria-label="6 month return">
-            <span class="ret-label">6 Months</span>
-            <span class="ret-pct skeleton">—</span>
-            <span class="ret-pts skeleton">—</span>
-          </div>
-
-          <div class="return-card" id="ret-1y" aria-label="1 year return">
-            <span class="ret-label">1 Year</span>
-            <span class="ret-pct skeleton">—</span>
-            <span class="ret-pts skeleton">—</span>
-          </div>
-
-          <div class="return-card" id="ret-ytd" aria-label="Year to date return">
-            <span class="ret-label">YTD</span>
-            <span class="ret-pct skeleton">—</span>
-            <span class="ret-pts skeleton">—</span>
-          </div>
-
         </div>
       </div>
     </section>
 
-    <!-- ─────────────────────────────────────────────
-         ROW 5: WEEKDAY INTELLIGENCE — Component B
-         wd-toggle-30d, wd-toggle-1y, wd-table-body, wd-warning
-    ────────────────────────────────────────────── -->
-    <section class="analytics-section" aria-label="Weekday intelligence">
-      <div class="analytics-inner">
-
-        <div class="analytics-header">
-          <h2 class="analytics-title">Weekday Intelligence</h2>
-          <div class="period-toggle" role="group" aria-label="Select lookback period">
-            <button class="period-btn" id="wd-toggle-30d" data-period="30d" type="button">30 Days</button>
-            <button class="period-btn active" id="wd-toggle-1y"  data-period="1y"  type="button">1 Year</button>
-          </div>
+    <!-- MULTI-PERIOD RETURN STRIP WITH % vs ₹1 LAKH TOGGLE -->
+    <section class="tm-panel tm-returns-panel">
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker">MULTI-PERIOD PERSPECTIVE</span>
+          <h2>Trailing Returns</h2>
         </div>
-
-        <!-- Warning: shown only on 30d view (low sample size) -->
-        <div class="wd-warning" id="wd-warning" role="note" hidden>
-          ⚠️ 30-day view has low sample size — treat win rates with caution.
+        <div class="tm-seg-switch" role="group" aria-label="Return display unit">
+          <button type="button" class="tm-seg-btn is-active" data-ret-mode="pct">% Return</button>
+          <button type="button" class="tm-seg-btn" data-ret-mode="lakh">₹1 Lakh Value</button>
         </div>
+      </div>
+      <div class="tm-returns-grid" id="returnsGrid"></div>
+    </section>
 
-        <div class="weekday-table-wrapper">
-          <table class="weekday-table" aria-label="Weekday performance matrix">
-            <thead>
-              <tr>
-                <th scope="col">Day</th>
-                <th scope="col">Sessions</th>
-                <th scope="col" class="gain">Green</th>
-                <th scope="col" class="loss">Red</th>
-                <th scope="col">Avg %</th>
-                <th scope="col" class="gain">Best</th>
-                <th scope="col" class="loss">Worst</th>
-                <th scope="col">vs 1Y</th>
-              </tr>
-            </thead>
-            <tbody id="wd-table-body">
-              <!-- Populated by app.js renderWeekdayMatrix() -->
-              <tr><td colspan="8" class="skeleton-row">Loading&hellip;</td></tr>
-            </tbody>
-          </table>
+    <!-- SIGNATURE WATERFALL CALENDAR CHART -->
+    <section class="tm-panel tm-chart-panel">
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker" id="chartWindowKicker">30-DAY WATERFALL CALENDAR</span>
+          <h2>Daily Close Progression &amp; Bridges</h2>
         </div>
+        <div class="tm-chart-controls">
+          <label class="tm-check-pill">
+            <input type="checkbox" id="chkSma20" checked>
+            <span>SMA 20</span>
+          </label>
+          <label class="tm-check-pill">
+            <input type="checkbox" id="chkSma50">
+            <span>SMA 50</span>
+          </label>
+          <label class="tm-check-pill">
+            <input type="checkbox" id="chkSma200">
+            <span>SMA 200</span>
+          </label>
+        </div>
+      </div>
 
+      <div class="tm-chart-summary-bar mono" id="chartSummaryBar"></div>
+
+      <div class="tm-svg-wrap" id="waterfallWrap">
+        <svg id="waterfallSvg" role="img" aria-label="NIFTY 50 30-day waterfall calendar chart"></svg>
+        <div class="tm-tooltip" id="chartTooltip" hidden></div>
+      </div>
+
+      <div class="tm-chart-legend">
+        <span><i class="lg-dot lg-gain"></i> Gain Session</span>
+        <span><i class="lg-dot lg-loss"></i> Loss Session</span>
+        <span><i class="lg-dot lg-off"></i> Weekend / Holiday</span>
+        <span><i class="lg-line lg-bridge"></i> Close-to-Close Bridge</span>
       </div>
     </section>
 
-    <!-- ─────────────────────────────────────────────
-         ROW 6: ANALYTICS CARDS
-         Gap Analysis (card_row_4) + Volatility Regime (card_row_5)
-    ────────────────────────────────────────────── -->
-    <section class="cards-section" aria-label="Additional analytics">
-      <div class="cards-inner">
-
-        <!-- Card: Gap Analysis (card_row_4) -->
-        <article class="analytics-card" id="card-gap" aria-label="Gap analysis">
-          <div class="card-title-row">
-            <h3 class="card-title">Gap Analysis</h3>
-            <span class="card-period" id="gap-period"></span>
+    <!-- TWO-COLUMN ANALYTICS: MONTHLY HEATMAP + WEEKDAY WIN-RATE MATRIX -->
+    <section class="tm-two-col">
+      <div class="tm-panel">
+        <div class="tm-section-head">
+          <div>
+            <span class="tm-panel-kicker">ROLLING 12 MONTHS</span>
+            <h2>Monthly Returns Heatmap</h2>
           </div>
-          <div class="card-body">
-            <div class="card-row">
-              <span class="card-label">Post-Weekend avg</span>
-              <span class="card-value skeleton" id="gap-post-weekend">—</span>
-            </div>
-            <div class="card-row">
-              <span class="card-label">Post-Holiday avg</span>
-              <span class="card-value skeleton" id="gap-post-holiday">—</span>
-            </div>
-            <div class="card-row">
-              <span class="card-label">Longest green run</span>
-              <span class="card-value skeleton" id="gap-green-streak">—</span>
-            </div>
-            <div class="card-row">
-              <span class="card-label">Longest red run</span>
-              <span class="card-value skeleton" id="gap-red-streak">—</span>
-            </div>
-            <div class="card-row">
-              <span class="card-label">Days above 30d avg</span>
-              <span class="card-value skeleton" id="gap-above-mean">—</span>
-            </div>
+        </div>
+        <div class="tm-heatmap-grid" id="monthlyHeatmap"></div>
+      </div>
+
+      <div class="tm-panel">
+        <div class="tm-section-head">
+          <div>
+            <span class="tm-panel-kicker">SESSION BEHAVIOUR</span>
+            <h2>Weekday Win-Rate Matrix</h2>
           </div>
-        </article>
-
-        <!-- Card: Volatility Regime (card_row_5) -->
-        <article class="analytics-card" id="card-volatility" aria-label="Volatility regime">
-          <div class="card-title-row">
-            <h3 class="card-title">Volatility Regime</h3>
-            <span class="card-period" id="vol-period"></span>
+          <div class="tm-seg-switch" role="group" aria-label="Weekday window">
+            <button type="button" class="tm-seg-btn is-active" data-wd-mode="1y">1 Year</button>
+            <button type="button" class="tm-seg-btn" data-wd-mode="30d">30 Days</button>
           </div>
-          <div class="card-body">
-
-            <!-- Regime summary row -->
-            <div class="vol-regime-row">
-              <span class="vol-regime-icon" id="vol-regime-icon" aria-hidden="true">⚪</span>
-              <span class="card-value skeleton" id="vol-regime-header">—</span>
-            </div>
-            <p class="vol-regime-copy skeleton" id="vol-regime-copy"></p>
-
-            <div class="card-row">
-              <span class="card-label" id="vol-avg-swing-label">Avg daily swing</span>
-              <span class="card-value skeleton" id="vol-avg-swing">—</span>
-            </div>
-            <div class="card-row">
-              <span class="card-label" id="vol-1y-norm-label">1Y norm swing</span>
-              <span class="card-value skeleton" id="vol-1y-norm">—</span>
-            </div>
-            <div class="card-row">
-              <span class="card-label" id="vol-high-days-label">High-vol days</span>
-              <span class="card-value skeleton" id="vol-high-days">—</span>
-            </div>
-            <div class="card-row">
-              <span class="card-label" id="vol-calm-days-label">Calm days</span>
-              <span class="card-value skeleton" id="vol-calm-days">—</span>
-            </div>
-            <div class="card-row">
-              <span class="card-label" id="vol-drawdown-label">Period drawdown</span>
-              <span class="card-value skeleton" id="vol-drawdown">—</span>
-            </div>
-          </div>
-        </article>
-
+        </div>
+        <div class="tm-weekday-list" id="weekdayMatrix"></div>
       </div>
     </section>
 
+    <!-- STREAKS, GAPS & VOLATILITY BREAKDOWN -->
+    <section class="tm-two-col">
+      <div class="tm-panel">
+        <div class="tm-panel-kicker">MOMENTUM &amp; GAPS (NAV BASIS)</div>
+        <h2 class="tm-sub-h2">Streaks &amp; Post-Break Behaviour</h2>
+        <div class="tm-kv-grid" id="streaksGrid"></div>
+        <p class="tm-foot-note" id="gapDefNote"></p>
+      </div>
+
+      <div class="tm-panel">
+        <div class="tm-panel-kicker">SESSION DISTRIBUTION</div>
+        <h2 class="tm-sub-h2">Volatility &amp; Technical Snapshot</h2>
+        <div class="tm-kv-grid" id="techGrid"></div>
+        <p class="tm-foot-note">All indicators are pre-computed daily from closing NIFTY 50 data for educational perspective.</p>
+      </div>
+    </section>
   </main>
 
-  <!-- ═══════════════════════════════════════════════
-       TOOLTIP
-  ═══════════════════════════════════════════════ -->
-  <div
-    class="chart-tooltip"
-    id="chart-tooltip"
-    role="tooltip"
-    aria-live="polite"
-    hidden
-  >
-    <div class="tooltip-date"   id="tooltip-date"></div>
-    <div class="tooltip-close"  id="tooltip-close"></div>
-    <div class="tooltip-change" id="tooltip-change"></div>
-  </div>
-
-  <!-- ═══════════════════════════════════════════════
-       SITE FOOTER
-  ═══════════════════════════════════════════════ -->
-  <footer class="site-footer" role="contentinfo">
-    <div class="footer-inner">
-      <p class="footer-disclaimer">
-        Data sourced from NSE. For informational purposes only &mdash; not investment advice.
+  <!-- SEBI / AMFI Compliant Footer -->
+  <footer class="tm-footer">
+    <div class="tm-wrap">
+      <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+      <p>
+        Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766.
+        This market data terminal is strictly for investor education and historical perspective — not investment advice or a recommendation of any scheme or security.
+        Past performance may or may not be sustained in the future.
       </p>
-      <p class="footer-links">
-        <a href="https://fundyourfreedom.in"          target="_blank" rel="noopener noreferrer">Fund Your Freedom</a>
-        &middot;
-        <a href="https://markets.fundyourfreedom.in"  target="_blank" rel="noopener noreferrer">Markets</a>
-        &middot;
-        <a href="https://github.com/HABSGconsulting/fyf-nifty-ui" target="_blank" rel="noopener noreferrer">View source</a>
-      </p>
-      <p class="footer-roadmap">
-        Coming soon on markets.fundyourfreedom.in &mdash; Sensex, Bank Nifty, Gold &amp; more.
+      <p class="tm-footer-links">
+        <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a> ·
+        <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a> ·
+        <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> ·
+        <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> ·
+        <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN ↗</a>
       </p>
     </div>
   </footer>
 
-  <!--
-    D3 v7 — full bundle loaded as window.d3
-    app.js uses: d3.scaleLinear(), d3.min(), d3.max(), yScale.ticks()
-    The previous split-package approach (d3-scale + d3-array separately)
-    does NOT create window.d3 and breaks renderChart(). Use the full UMD bundle.
-  -->
-  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-
-  <!-- Main app -->
-  <script src="app.js"></script>
-
+  <script src="./app.js?v=1" defer></script>
 </body>
 </html>

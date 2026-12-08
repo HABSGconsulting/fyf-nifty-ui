@@ -1,953 +1,356 @@
-/**
- * app.js — NIFTY 50 Waterfall Chart
- * Fetches chart-data.json from Cloudflare Pages Function (KV),
- * renders SVG waterfall, populates all analytics panels.
- *
- * Schema contract: fyf-nifty-engine/docs/05-json-schema.md (v1.1)
- * UI spec:         fyf-nifty-engine/docs/09-ui-chart-spec.md
- * Analytics spec:  fyf-nifty-engine/docs/08-analytics-cards-spec.md
- *
- * Depends on: D3 v7 (window.d3 via CDN — scale math only)
- * No localStorage. No external state. Pure in-memory.
- */
-
 (function () {
-  'use strict';
+  "use strict";
 
-  /* ─────────────────────────────────────────────────────────────
-     CONFIG
-  ───────────────────────────────────────────────────────────── */
+  var DATA_URL = "./chart-data.json?v=" + Math.floor(Date.now() / 300000);
+  var payload = null;
+  var retMode = "pct";
+  var wdMode = "1y";
 
-  const CFG = {
-    dataUrl:     '/api/nifty-data',
-    fallbackUrl: './chart-data.json',
+  function $(id) { return document.getElementById(id); }
 
-    // FIX #4: raised from 26h to 30h — pipeline runs at 4:05 PM IST;
-    // 26h threshold caused false-stale every morning before next run.
-    staleThresholdMs: 30 * 60 * 60 * 1000, // 30 hours
+  function fmtNum(n, dec) {
+    if (n === null || n === undefined || isNaN(n)) return "—";
+    return Number(n).toLocaleString("en-IN", { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
 
-    chart: {
-      marginTop:    24,
-      marginRight:  8,
-      marginBottom: 32,
-      marginLeft:   52,
-      barWidthRatio: 0.55,  // bar width = column_width * 0.55 (per doc 09)
-      bridgeStroke: 1,
-      cornerRadius: 2,
-      minBarHeight: 2,      // px — prevents zero-height bars on flat sessions
-    },
+  function fmtSignedPct(n) {
+    if (n === null || n === undefined || isNaN(n)) return "—";
+    var v = Number(n);
+    return (v > 0 ? "+" : "") + v.toFixed(2) + "%";
+  }
 
-    colours: {
-      green:      '#22c55e',
-      red:        '#ef4444',
-      flat:       '#94a3b8',
-      nonTrading: '#1e293b',
-      bridge:     '#94a3b8',
-      grid:       '#1e293b',
-      axisLabel:  '#64748b',
-      nonTradingLabel: '#475569',
-      greenAlpha: 'rgba(34,197,94,0.15)',
-      redAlpha:   'rgba(239,68,68,0.15)',
-    },
+  function fmtSignedPts(n) {
+    if (n === null || n === undefined || isNaN(n)) return "—";
+    var v = Number(n);
+    return (v > 0 ? "+" : "") + fmtNum(v, 2);
+  }
 
-    // Weekday badge colours per doc 09
-    weekdayBadge: {
-      Monday:    { bg: '#dbeafe', text: '#1e40af' },
-      Tuesday:   { bg: '#ede9fe', text: '#5b21b6' },
-      Wednesday: { bg: '#dcfce7', text: '#166534' },
-      Thursday:  { bg: '#fef9c3', text: '#854d0e' },
-      Friday:    { bg: '#ffedd5', text: '#9a3412' },
-      Saturday:  { bg: '#f1f5f9', text: '#475569' },
-      Sunday:    { bg: '#f1f5f9', text: '#475569' },
-      nse_holiday: { bg: '#fce7f3', text: '#9d174d' },
-    },
-  };
+  function fmtDateShort(iso) {
+    if (!iso) return "";
+    var parts = iso.split("-");
+    if (parts.length !== 3) return iso;
+    var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    return parseInt(parts[2], 10) + " " + (months[parseInt(parts[1], 10) - 1] || parts[1]);
+  }
 
-  /* ─────────────────────────────────────────────────────────────
-     DOM REFS
-  ───────────────────────────────────────────────────────────── */
+  function fmtMonth(ym) {
+    var parts = ym.split("-");
+    var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    return (months[parseInt(parts[1], 10) - 1] || parts[1]) + " '" + parts[0].slice(2);
+  }
 
-  const $ = id => document.getElementById(id);
+  function renderHero(data) {
+    var trading = (data.days || []).filter(function (d) { return d.type === "trading"; });
+    var latest = trading[trading.length - 1];
+    if (!latest) return;
 
-  const DOM = {
-    // Header
-    statusBadge:   $('status-badge'),
-    statusText:    $('status-text'),
-    lastUpdated:   $('last-updated'),
+    $("metaUpdated").textContent = "As of " + latest.date + " · " + (data.meta && data.meta.trading_days_in_window ? data.meta.trading_days_in_window + " sessions" : "");
+    $("heroClose").textContent = fmtNum(latest.close, 2);
 
-    // Chart
-    chartSkeleton: $('chart-skeleton'),
-    chartError:    $('chart-error'),
-    errorTitle:    $('error-title'),
-    errorBody:     $('error-body'),
-    retryBtn:      $('btn-retry'),
-    chartSvg:      $('nifty-chart'),
-    scrollWrapper: $('chart-scroll-wrapper'),
+    var deltaEl = $("heroDelta");
+    var pts = latest.close - latest.prev_close;
+    deltaEl.textContent = fmtSignedPts(pts) + " (" + fmtSignedPct(latest.pct_change) + ")";
+    deltaEl.className = "tm-delta mono " + (latest.pct_change >= 0 ? "is-gain" : "is-loss");
+    $("heroDateLine").textContent = latest.weekday + ", " + latest.date + " · Prev Close " + fmtNum(latest.prev_close, 2);
 
-    // Tooltip
-    tooltip:       $('chart-tooltip'),
-    tooltipDate:   $('tooltip-date'),
-    tooltipClose:  $('tooltip-close'),
-    tooltipChange: $('tooltip-change'),
-
-    // Card Row 1 — Window Snapshot (analytics.component_a)
-    windowHigh:      $('stat-window-high'),
-    windowHighDate:  $('stat-window-high-date'),
-    windowLow:       $('stat-window-low'),
-    windowLowDate:   $('stat-window-low-date'),
-    periodChange:    $('stat-period-change'),
-
-    // Card Row 2 — Multi-Period Returns (analytics.card_row_2)
-    ret1w:   $('ret-1w'),   ret2w:   $('ret-2w'),
-    ret1m:   $('ret-1m'),   ret3m:   $('ret-3m'),
-    ret6m:   $('ret-6m'),   ret1y:   $('ret-1y'),
-    retYtd:  $('ret-ytd'),
-
-    // Card Row 3 — Weekday Intelligence (analytics.component_b)
-    wdToggle30d: $('wd-toggle-30d'),
-    wdToggle1y:  $('wd-toggle-1y'),
-    wdTableBody: $('wd-table-body'),
-    wdWarning:   $('wd-warning'),
-
-    // Card Row 4 — Gap Analysis (analytics.card_row_4)
-    gapPeriod:       $('gap-period'),
-    gapPostWeekend:  $('gap-post-weekend'),
-    gapPostHoliday:  $('gap-post-holiday'),
-    gapGreenStreak:  $('gap-green-streak'),
-    gapRedStreak:    $('gap-red-streak'),
-    gapAboveMean:    $('gap-above-mean'),
-
-    // Card Row 5 — Volatility Regime (analytics.card_row_5)
-    volPeriod:       $('vol-period'),
-    volRegimeIcon:   $('vol-regime-icon'),
-    volRegimeHeader: $('vol-regime-header'),
-    volRegimeCopy:   $('vol-regime-copy'),
-    volAvgSwing:     $('vol-avg-swing'),
-    vol1yNorm:       $('vol-1y-norm'),
-    volHighDays:     $('vol-high-days'),
-    volCalmDays:     $('vol-calm-days'),
-    volDrawdown:     $('vol-drawdown'),
-  };
-
-  /* ─────────────────────────────────────────────────────────────
-     STATE
-  ───────────────────────────────────────────────────────────── */
-
-  let chartData   = null;
-  let wdLookback  = '1y';   // active weekday tab
-  let retryCount  = 0;
-  const MAX_RETRIES = 3;
-
-  /* ─────────────────────────────────────────────────────────────
-     BOOT
-  ───────────────────────────────────────────────────────────── */
-
-  function boot() {
-    if (DOM.retryBtn) {
-      DOM.retryBtn.addEventListener('click', () => {
-        retryCount = 0;
-        hideError();
-        showSkeleton();
-        loadData();
-      });
+    // 52W Range
+    var roll = (data.analytics && data.analytics.rolling) || {};
+    var hi = roll["52w_high"] ? roll["52w_high"].value : null;
+    var lo = roll["52w_low"] ? roll["52w_low"].value : null;
+    if (hi && lo && hi > lo) {
+      $("val52Low").textContent = fmtNum(lo, 0);
+      $("val52High").textContent = fmtNum(hi, 0);
+      var pct = Math.max(0, Math.min(100, ((latest.close - lo) / (hi - lo)) * 100));
+      $("range52Fill").style.width = pct.toFixed(1) + "%";
+      $("range52Dot").style.left = pct.toFixed(1) + "%";
+      $("val52Dist").textContent = fmtSignedPct(roll.distance_from_52w_high_pct) + " from 52W High  |  " + fmtSignedPct(roll.distance_from_52w_low_pct) + " above 52W Low";
     }
 
-    // Weekday toggle listeners
-    if (DOM.wdToggle30d) DOM.wdToggle30d.addEventListener('click', () => setWdLookback('30d'));
-    if (DOM.wdToggle1y)  DOM.wdToggle1y.addEventListener('click',  () => setWdLookback('1y'));
+    // Market Temperament Gauge
+    var r5 = (data.analytics && data.analytics.card_row_5) || {};
+    var regPanel = $("regimePanel");
+    var reg = String(r5.regime || "elevated").toLowerCase();
+    regPanel.classList.remove("is-calm", "is-high");
+    if (reg === "calm") regPanel.classList.add("is-calm");
+    else if (reg.indexOf("high") !== -1) regPanel.classList.add("is-high");
 
-    loadData();
+    $("regimeBadge").textContent = reg.replace(/_/g, " ");
+    $("regimeLabel").textContent = r5.regime_label || "Normal Market Regime";
+    $("regimeCopy").textContent = r5.regime_copy || "";
+    $("statAvgSwing").textContent = fmtNum(r5.avg_daily_swing_pts, 0) + " pts (" + fmtNum(r5.avg_daily_swing_pct, 2) + "%)";
+    $("statNormSwing").textContent = fmtNum(r5.norm_1y_swing_pts, 0) + " pts";
+    $("statDrawdown").textContent = r5.intra_period_drawdown ? (fmtSignedPct(r5.intra_period_drawdown.pct)) : "—";
   }
 
-  function setWdLookback(key) {
-    wdLookback = key;
-    if (DOM.wdToggle30d) DOM.wdToggle30d.classList.toggle('active', key === '30d');
-    if (DOM.wdToggle1y)  DOM.wdToggle1y.classList.toggle('active',  key === '1y');
-    if (chartData) renderWeekdayMatrix(chartData);
+  function renderReturns(data) {
+    var r2 = (data.analytics && data.analytics.card_row_2) || {};
+    var order = [
+      { k: "1w", lbl: "1 Week" },
+      { k: "2w", lbl: "2 Weeks" },
+      { k: "1m", lbl: "1 Month" },
+      { k: "3m", lbl: "3 Months" },
+      { k: "6m", lbl: "6 Months" },
+      { k: "1y", lbl: "1 Year" },
+      { k: "ytd", lbl: "YTD" }
+    ];
+    $("returnsGrid").innerHTML = order.map(function (it) {
+      var obj = r2[it.k];
+      if (!obj) return "";
+      var isGain = obj.pct >= 0;
+      var mainVal = retMode === "lakh"
+        ? "₹" + fmtNum(100000 * (1 + obj.pct / 100), 0)
+        : fmtSignedPct(obj.pct);
+      var subVal = retMode === "lakh"
+        ? fmtSignedPct(obj.pct)
+        : fmtSignedPts(obj.points) + " pts";
+      return (
+        '<div class="tm-ret-card ' + (isGain ? "is-gain" : "is-loss") + '">' +
+          '<span class="tm-ret-lbl">' + it.lbl + '</span>' +
+          '<span class="tm-ret-val mono">' + mainVal + '</span>' +
+          '<span class="tm-ret-sub mono">' + subVal + '</span>' +
+        '</div>'
+      );
+    }).join("");
   }
 
-  /* ─────────────────────────────────────────────────────────────
-     DATA FETCH
-  ───────────────────────────────────────────────────────────── */
+  function renderWaterfall(data) {
+    var days = data.days || [];
+    var bridges = data.bridges || [];
+    var compA = (data.analytics && data.analytics.component_a) || {};
+    if (!days.length) return;
 
-  async function loadData() {
-    try {
-      const res = await fetchWithFallback();
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      chartData = await res.json();
-      validatePayload(chartData);
-      render(chartData);
-    } catch (err) {
-      console.error('[fyf-nifty] load failed:', err);
-      if (retryCount < MAX_RETRIES) {
-        retryCount++;
-        setTimeout(loadData, 2000 * retryCount);
-      } else {
-        showError(
-          'Data unavailable',
-          'Could not load chart data. The pipeline may be running — try again in a few minutes.'
-        );
+    if (compA.window_high && compA.window_low && compA.net_change) {
+      $("chartSummaryBar").innerHTML =
+        '<span>Window High: <strong>' + fmtNum(compA.window_high.value, 2) + '</strong> (' + fmtDateShort(compA.window_high.date) + ')</span>' +
+        '<span>Window Low: <strong>' + fmtNum(compA.window_low.value, 2) + '</strong> (' + fmtDateShort(compA.window_low.date) + ')</span>' +
+        '<span>Net 30D Move: <strong>' + fmtSignedPts(compA.net_change.points) + ' (' + fmtSignedPct(compA.net_change.pct) + ')</strong></span>';
+    }
+
+    var svg = $("waterfallSvg");
+    var W = 1120, H = 360;
+    var m = { t: 24, r: 16, b: 36, l: 64 };
+    var pw = W - m.l - m.r;
+    var ph = H - m.t - m.b;
+
+    var showSma20 = $("chkSma20").checked;
+    var showSma50 = $("chkSma50").checked;
+    var showSma200 = $("chkSma200").checked;
+
+    var vals = [];
+    days.forEach(function (d) {
+      if (d.type === "trading") {
+        vals.push(d.bar_base, d.bar_top, d.close);
+        if (showSma20 && d.sma_20) vals.push(d.sma_20);
+        if (showSma50 && d.sma_50) vals.push(d.sma_50);
+        if (showSma200 && d.sma_200) vals.push(d.sma_200);
       }
-    }
-  }
+    });
+    var minV = Math.min.apply(null, vals);
+    var maxV = Math.max.apply(null, vals);
+    var pad = (maxV - minV) * 0.12 || 100;
+    minV -= pad; maxV += pad;
 
-  async function fetchWithFallback() {
-    try {
-      const r = await fetch(CFG.dataUrl, { cache: 'no-cache' });
-      if (r.ok) return r;
-      throw new Error(`primary ${r.status}`);
-    } catch {
-      return fetch(CFG.fallbackUrl, { cache: 'no-cache' });
-    }
-  }
+    function yPos(v) { return m.t + ((maxV - v) / (maxV - minV)) * ph; }
+    var colW = pw / days.length;
+    var barW = Math.max(8, colW * 0.58);
+    var dateToIdx = {};
+    days.forEach(function (d, i) { dateToIdx[d.date] = i; });
 
-  function validatePayload(d) {
-    // Schema v1.1: top-level keys are meta, days, bridges, analytics
-    if (!d || !Array.isArray(d.days) || d.days.length === 0) {
-      throw new Error('Invalid payload: missing days array');
-    }
-    const version = d.meta && d.meta.schema_version;
-    if (version && version !== '1.1') {
-      console.warn(`[fyf-nifty] unexpected schema version: ${version}`);
-      // Show banner but do not hard-fail
-      showSchemaBanner(version);
-    }
-  }
-
-  function showSchemaBanner(version) {
-    const banner = $('schema-banner');
-    if (banner) {
-      banner.textContent = 'Chart update in progress — please refresh shortly.';
-      banner.removeAttribute('hidden');
-    }
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     RENDER ORCHESTRATOR
-  ───────────────────────────────────────────────────────────── */
-
-  function render(d) {
-    hideSkeleton();
-    hideError(); // dismiss any stale error overlay on successful data load
-    updateStatus(d);
-
-    // Analytics panels first — they never depend on D3
-    renderCardRow1(d);
-    renderCardRow2(d);
-    renderWeekdayMatrix(d);
-    renderCardRow4(d);
-    renderCardRow5(d);
-
-    // Chart last — isolated so a render crash cannot abort analytics or
-    // propagate into loadData()'s catch block (which would trigger retries
-    // and eventually show the full-page 'Data unavailable' error overlay
-    // even though the fetch and parse both succeeded).
-    try {
-      renderChart(d);
-    } catch (chartErr) {
-      console.error('[fyf-nifty] renderChart failed:', chartErr);
-      showChartError('Chart render failed', 'Could not draw the chart. Analytics data above is still accurate.');
-    }
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     STATUS BADGE
-  ───────────────────────────────────────────────────────────── */
-
-  function updateStatus(d) {
-    const raw = d.meta && d.meta.last_updated;
-    const generatedAt = raw ? new Date(raw) : null;
-
-    if (!generatedAt || isNaN(generatedAt)) {
-      setStatus('neutral', 'Unknown');
-      if (DOM.lastUpdated) DOM.lastUpdated.textContent = '—';
-      return;
+    var parts = [];
+    // Horizontal grid lines
+    for (var g = 0; g <= 4; g++) {
+      var gv = minV + ((maxV - minV) * g) / 4;
+      var gy = yPos(gv);
+      parts.push('<line x1="' + m.l + '" y1="' + gy.toFixed(1) + '" x2="' + (W - m.r) + '" y2="' + gy.toFixed(1) + '" stroke="var(--border)" stroke-width="1"/>');
+      parts.push('<text x="' + (m.l - 8) + '" y="' + (gy + 4).toFixed(1) + '" text-anchor="end" fill="var(--muted)" font-family="var(--mono)" font-size="11">' + fmtNum(gv, 0) + '</text>');
     }
 
-    const ageMs   = Date.now() - generatedAt.getTime();
-    const isStale = ageMs > CFG.staleThresholdMs;
-    setStatus(isStale ? 'stale' : 'live', isStale ? 'Stale' : 'Live');
-
-    if (DOM.lastUpdated) DOM.lastUpdated.textContent = formatDatetime(generatedAt);
-  }
-
-  function setStatus(type, label) {
-    if (DOM.statusBadge) DOM.statusBadge.className = `status-badge ${type}`;
-    if (DOM.statusText)  DOM.statusText.textContent = label;
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     WATERFALL CHART  (doc 09)
-  ───────────────────────────────────────────────────────────── */
-
-  function renderChart(d) {
-    // FIX: Guard D3 availability. If the CDN script failed to load
-    // (network timeout, ad-blocker, offline), fail fast with a clear message
-    // instead of crashing mid-function with 'd3 is not defined'.
-    if (typeof d3 === 'undefined') {
-      throw new Error('D3 library not loaded — chart cannot render');
-    }
-
-    const days = d.days;
-    if (!days || days.length === 0) return;
-
-    const svg = DOM.chartSvg;
-    if (!svg) return;
-    svg.innerHTML = '';
-
-    // ── Dimensions ────────────────────────────────────────────
-    const wrapper = DOM.scrollWrapper;
-    // FIX: clientWidth returns 0 when the element hasn't been laid out yet
-    // (e.g. first paint, display:none parent). Fall back to 900px minimum.
-    const wrapperWidth = wrapper ? wrapper.clientWidth : 0;
-    const totalW  = Math.max(wrapperWidth || 900, days.length * 22);
-    const totalH  = 320;
-    const { marginTop: mT, marginRight: mR, marginBottom: mB, marginLeft: mL } = CFG.chart;
-    const innerW  = totalW - mL - mR;
-    const innerH  = totalH - mT - mB;
-
-    svg.setAttribute('width',   totalW);
-    svg.setAttribute('height',  totalH);
-    svg.setAttribute('viewBox', `0 0 ${totalW} ${totalH}`);
-
-    // ── Scales ─────────────────────────────────────────────
-    const colW = innerW / days.length;
-
-    const compA    = (d.analytics && d.analytics.component_a) || {};
-    const tradingDays = days.filter(b => b.type === 'trading');
-    const yDomainMin = compA.window_low  ? compA.window_low.value  * 0.995
-                     : d3.min(tradingDays, b => b.bar_base);
-    const yDomainMax = compA.window_high ? compA.window_high.value * 1.005
-                     : d3.max(tradingDays, b => b.bar_top);
-
-    if (yDomainMin == null || yDomainMax == null) return;
-
-    const yScale = d3.scaleLinear()
-      .domain([yDomainMin, yDomainMax])
-      .range([mT + innerH, mT]);
-
-    // ── Root group ────────────────────────────────────────────
-    const g = svgEl('g', {});
-    svg.appendChild(g);
-
-    // ── Grid lines ────────────────────────────────────────────
-    const ticks = yScale.ticks(6);
-    ticks.forEach(tick => {
-      g.appendChild(svgEl('line', {
-        x1: mL, x2: mL + innerW, y1: yScale(tick), y2: yScale(tick),
-        stroke: CFG.colours.grid,
-        'stroke-width': 1,
-        opacity: 0.5,
-      }));
+    // Non-trading day columns
+    days.forEach(function (d, i) {
+      var x0 = m.l + i * colW;
+      if (d.type !== "trading") {
+        parts.push('<rect x="' + x0.toFixed(1) + '" y="' + m.t + '" width="' + colW.toFixed(1) + '" height="' + ph + '" fill="var(--off-day)"/>');
+      }
+      if (i % 3 === 0 || i === days.length - 1) {
+        parts.push('<text x="' + (x0 + colW / 2).toFixed(1) + '" y="' + (H - 12) + '" text-anchor="middle" fill="var(--muted)" font-family="var(--mono)" font-size="10.5">' + fmtDateShort(d.date) + '</text>');
+      }
     });
 
-    // ── Y-axis labels ───────────────────────────────────────────
-    ticks.forEach(tick => {
-      const t = svgEl('text', {
-        x: mL - 6, y: yScale(tick),
-        'dominant-baseline': 'middle',
-        'text-anchor': 'end',
-        fill: CFG.colours.axisLabel,
-        'font-size': '11',
-        'font-family': 'Satoshi, system-ui, sans-serif',
-        'font-variant-numeric': 'tabular-nums',
-      });
-      t.textContent = formatAxisPrice(tick);
-      g.appendChild(t);
+    // Weekend / Holiday Bridges
+    bridges.forEach(function (b) {
+      var sIdx = dateToIdx[b.start_date];
+      var eIdx = dateToIdx[b.end_date];
+      if (sIdx === undefined || eIdx === undefined) return;
+      var x1 = m.l + Math.max(0, sIdx - 1) * colW + colW / 2;
+      var x2 = m.l + Math.min(days.length - 1, eIdx + 1) * colW + colW / 2;
+      var by = yPos(b.bridge_y);
+      parts.push('<line x1="' + x1.toFixed(1) + '" y1="' + by.toFixed(1) + '" x2="' + x2.toFixed(1) + '" y2="' + by.toFixed(1) + '" stroke="var(--muted)" stroke-width="1.2" stroke-dasharray="4 3"/>');
     });
 
-    // ── Columns ─────────────────────────────────────────────
-    days.forEach((day, i) => {
-      const bx = mL + i * colW;
-      const cx = bx + colW / 2;
-
-      if (day.type !== 'trading') {
-        // Non-trading column: full-height dark block
-        g.appendChild(svgEl('rect', {
-          x: bx, y: mT,
-          width: colW, height: innerH,
-          fill: CFG.colours.nonTrading,
-        }));
-
-        // FIX #5: use a short (max 3-char) label to avoid overflow in vertical SVG text
-        // holiday_name can be long; use first word max 3 chars, or SAT/SUN
-        let label;
-        if (day.type === 'nse_holiday') {
-          // Take the first word of the holiday name and cap at 3 chars for the vertical label
-          const firstWord = day.holiday_name ? day.holiday_name.split(' ')[0] : 'HOL';
-          label = firstWord.substring(0, 3).toUpperCase();
-        } else {
-          label = day.weekday_short || ''; // 'Sat' or 'Sun'
+    // SMA Lines
+    function drawSma(field, color) {
+      var pts = [];
+      days.forEach(function (d, i) {
+        if (d.type === "trading" && d[field]) {
+          pts.push((m.l + i * colW + colW / 2).toFixed(1) + "," + yPos(d[field]).toFixed(1));
         }
-
-        if (label) {
-          const lt = svgEl('text', {
-            x: cx, y: mT + innerH / 2,
-            'text-anchor': 'middle',
-            'dominant-baseline': 'middle',
-            fill: CFG.colours.nonTradingLabel,
-            'font-size': '9',
-            'font-family': 'Satoshi, system-ui, sans-serif',
-            'writing-mode': 'vertical-rl',
-            'text-orientation': 'mixed',
-          });
-          lt.textContent = label;
-          g.appendChild(lt);
-        }
-
-        // FIX #3: attach tooltip to non-trading columns (spec doc 09 requires it)
-        const nonTradingHit = svgEl('rect', {
-          x: bx, y: mT, width: colW, height: innerH,
-          fill: 'transparent',
-          style: 'cursor:default',
-        });
-        attachNonTradingTooltip(nonTradingHit, day);
-        g.appendChild(nonTradingHit);
-
-      } else {
-        // Trading column
-        const yBase = yScale(day.bar_base);
-        const yTop  = yScale(day.bar_top);
-        const barW  = colW * CFG.chart.barWidthRatio;
-        const barX  = bx + (colW - barW) / 2;
-        const barH  = Math.max(Math.abs(yBase - yTop), CFG.chart.minBarHeight);
-        const barY  = Math.min(yBase, yTop);
-
-        const isGain  = day.direction === 'gain';
-        const isFlat  = day.direction === 'flat';
-        const fill    = isFlat ? CFG.colours.flat : isGain ? CFG.colours.green : CFG.colours.red;
-        const fillBg  = isGain ? CFG.colours.greenAlpha : isFlat ? 'transparent' : CFG.colours.redAlpha;
-
-        // Column background tint
-        if (fillBg !== 'transparent') {
-          g.appendChild(svgEl('rect', {
-            x: bx, y: mT, width: colW, height: innerH,
-            fill: fillBg,
-          }));
-        }
-
-        // Main bar
-        const rect = svgEl('rect', {
-          x: barX, y: barY,
-          width: barW, height: barH,
-          fill: fill,
-          opacity: 0.85,
-          rx: CFG.chart.cornerRadius,
-          style: 'cursor:pointer',
-        });
-        g.appendChild(rect);
-
-        // Invisible full-height hit area for tooltip (per doc 09 spec)
-        const hitArea = svgEl('rect', {
-          x: bx, y: mT, width: colW, height: innerH,
-          fill: 'transparent',
-          style: 'cursor:pointer',
-        });
-        attachTooltip(hitArea, day);
-        g.appendChild(hitArea);
-      }
-
-      // ── X-axis weekday badge ──────────────────────────────
-      const badgeKey = day.type === 'nse_holiday' ? 'nse_holiday' : (day.weekday || '');
-      const badge    = CFG.weekdayBadge[badgeKey] || { bg: '#1e293b', text: '#64748b' };
-      const labelTxt = formatBarDate(day.date);
-
-      const badgeRect = svgEl('rect', {
-        x: bx + 1, y: mT + innerH + 4,
-        width: colW - 2, height: 16,
-        fill: badge.bg,
-        rx: 3,
       });
-      g.appendChild(badgeRect);
+      if (pts.length > 1) {
+        parts.push('<polyline fill="none" stroke="' + color + '" stroke-width="1.8" points="' + pts.join(" ") + '"/>');
+      }
+    }
+    if (showSma20) drawSma("sma_20", "#38BDF8");
+    if (showSma50) drawSma("sma_50", "#F59E0B");
+    if (showSma200) drawSma("sma_200", "#A78BFA");
 
-      const badgeText = svgEl('text', {
-        x: cx, y: mT + innerH + 12,
-        'text-anchor': 'middle',
-        'dominant-baseline': 'middle',
-        fill: badge.text,
-        'font-size': '9',
-        'font-family': 'Satoshi, system-ui, sans-serif',
-        'font-variant-numeric': 'tabular-nums',
+    // Waterfall Bars
+    days.forEach(function (d, i) {
+      if (d.type !== "trading") return;
+      var cx = m.l + i * colW + colW / 2;
+      var yTop = yPos(Math.max(d.bar_base, d.bar_top));
+      var yBot = yPos(Math.min(d.bar_base, d.bar_top));
+      var bh = Math.max(3, yBot - yTop);
+      var fill = d.direction === "gain" ? "var(--gain)" : (d.direction === "loss" ? "var(--loss)" : "var(--muted)");
+      parts.push(
+        '<rect class="wf-bar" data-idx="' + i + '" x="' + (cx - barW / 2).toFixed(1) + '" y="' + yTop.toFixed(1) + '" width="' + barW.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="2.5" fill="' + fill + '" style="cursor:pointer"/>'
+      );
+    });
+
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    svg.innerHTML = parts.join("");
+
+    // Tooltip wiring
+    var tip = $("chartTooltip");
+    var wrap = $("waterfallWrap");
+    svg.querySelectorAll(".wf-bar").forEach(function (bar) {
+      bar.addEventListener("mouseenter", function (e) {
+        var d = days[parseInt(bar.getAttribute("data-idx"), 10)];
+        if (!d) return;
+        tip.innerHTML =
+          '<div class="mono" style="font-weight:700;margin-bottom:4px">' + d.weekday_short + ', ' + d.date + '</div>' +
+          '<div>Close: <strong class="mono">' + fmtNum(d.close, 2) + '</strong></div>' +
+          '<div>Change: <strong class="mono" style="color:' + (d.pct_change >= 0 ? '#10B981' : '#F43F5E') + '">' + fmtSignedPct(d.pct_change) + '</strong></div>' +
+          '<div>Range: <span class="mono">' + fmtNum(d.low, 0) + ' – ' + fmtNum(d.high, 0) + '</span></div>' +
+          '<div>RSI-14: <span class="mono">' + fmtNum(d.rsi_14, 1) + '</span> · SMA200: <span>' + (d.above_sma_200 ? 'Above' : 'Below') + '</span></div>';
+        tip.hidden = false;
       });
-      badgeText.textContent = labelTxt;
-      g.appendChild(badgeText);
-    });
-
-    // ── Bridge connector lines (from bridges[] array) ──────────────────
-    // FIX #2: Per doc 09 spec:
-    //   x1 = right edge of last trading column before the gap
-    //        bridge.start_date is the first non-trading day (e.g. Saturday),
-    //        so the trading column before it is at index (startIdx - 1).
-    //        Right edge of that column = mL + startIdx * colW
-    //        (i.e. the left edge of start_date column, which equals the right edge of
-    //        the preceding trading column — correct).
-    //   x2 = left edge of first trading column after the gap
-    //        bridge.end_date is the last non-trading day (e.g. Sunday or holiday).
-    //        The first trading day after the gap is at index (endIdx + 1).
-    //        BUT we must resolve the NEXT trading day index properly, not assume
-    //        it immediately follows end_date — find it explicitly.
-    if (Array.isArray(d.bridges)) {
-      d.bridges.forEach(bridge => {
-        const startIdx = days.findIndex(day => day.date === bridge.start_date);
-        const endIdx   = days.findIndex(day => day.date === bridge.end_date);
-        if (startIdx < 0 || endIdx < 0) return;
-
-        // x1: right edge of the trading day before the non-trading band
-        // = left edge of start_date column (start_date is first non-trading day)
-        const x1 = mL + startIdx * colW;
-
-        // x2: left edge of the first trading day after the non-trading band
-        // Find the first trading day after endIdx
-        const nextTradingIdx = days.findIndex(
-          (day, idx) => idx > endIdx && day.type === 'trading'
-        );
-        // If no trading day follows (end of data), fall back to right edge of endIdx
-        const x2 = nextTradingIdx >= 0
-          ? mL + nextTradingIdx * colW
-          : mL + (endIdx + 1) * colW;
-
-        const y  = yScale(bridge.bridge_y);
-
-        g.appendChild(svgEl('line', {
-          x1, x2, y1: y, y2: y,
-          stroke: CFG.colours.bridge,
-          'stroke-width': CFG.chart.bridgeStroke,
-          'stroke-dasharray': '4,4',
-          'pointer-events': 'none',
-        }));
+      bar.addEventListener("mousemove", function (e) {
+        var rect = wrap.getBoundingClientRect();
+        var left = e.clientX - rect.left + 14;
+        if (left + 210 > rect.width) left = e.clientX - rect.left - 210;
+        tip.style.left = Math.max(8, left) + "px";
+        tip.style.top = Math.max(8, e.clientY - rect.top - 20) + "px";
       });
-    }
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     TOOLTIP  (doc 09)
-  ───────────────────────────────────────────────────────────── */
-
-  function attachTooltip(el, day) {
-    el.addEventListener('mouseenter', e => showTooltip(e, day));
-    el.addEventListener('mousemove',  e => moveTooltip(e));
-    el.addEventListener('mouseleave', hideTooltip);
-    el.addEventListener('touchstart', e => {
-      e.preventDefault();
-      showTooltip(e.touches[0], day);
-    }, { passive: false });
-    el.addEventListener('touchend', hideTooltip);
-  }
-
-  // FIX #3: separate handler for non-trading columns (spec doc 09)
-  // Shows "Market Closed (Weekend)" or "Market Closed (Holiday Name)"
-  function attachNonTradingTooltip(el, day) {
-    el.addEventListener('mouseenter', e => showNonTradingTooltip(e, day));
-    el.addEventListener('mousemove',  e => moveTooltip(e));
-    el.addEventListener('mouseleave', hideTooltip);
-    el.addEventListener('touchstart', e => {
-      e.preventDefault();
-      showNonTradingTooltip(e.touches[0], day);
-    }, { passive: false });
-    el.addEventListener('touchend', hideTooltip);
-  }
-
-  function showNonTradingTooltip(e, day) {
-    if (!DOM.tooltip) return;
-
-    if (DOM.tooltipDate) {
-      DOM.tooltipDate.textContent = formatTooltipDate(day.date, day.weekday);
-    }
-    if (DOM.tooltipClose) {
-      const reason = day.type === 'nse_holiday' && day.holiday_name
-        ? `Market Closed (${day.holiday_name})`
-        : 'Market Closed (Weekend)';
-      DOM.tooltipClose.textContent = reason;
-    }
-    if (DOM.tooltipChange) {
-      DOM.tooltipChange.textContent = '';
-      DOM.tooltipChange.className = 'tooltip-change neutral';
-    }
-
-    DOM.tooltip.removeAttribute('hidden');
-    moveTooltip(e);
-  }
-
-  function showTooltip(e, day) {
-    if (!DOM.tooltip) return;
-
-    if (DOM.tooltipDate)  DOM.tooltipDate.textContent  = formatTooltipDate(day.date, day.weekday);
-    if (DOM.tooltipClose) DOM.tooltipClose.textContent = `Close: ${formatPrice(day.close)}`;
-
-    if (DOM.tooltipChange) {
-      const pts = day.close - day.prev_close;
-      const pct = day.pct_change;
-      const arrow = day.direction === 'gain' ? '▲' : day.direction === 'loss' ? '▼' : '→';
-      DOM.tooltipChange.textContent =
-        `${arrow} ${sign(pts)}${Math.abs(pts).toFixed(2)} pts (${sign(pct)}${Math.abs(pct).toFixed(2)}%)`;
-      DOM.tooltipChange.className =
-        `tooltip-change ${day.direction === 'gain' ? 'gain' : day.direction === 'loss' ? 'loss' : 'neutral'}`;
-    }
-
-    DOM.tooltip.removeAttribute('hidden');
-    moveTooltip(e);
-  }
-
-  function moveTooltip(e) {
-    const t  = DOM.tooltip;
-    if (!t) return;
-    const vw = window.innerWidth;
-    const tw = t.offsetWidth  || 200;
-    const th = t.offsetHeight || 80;
-    let x = e.clientX + 14;
-    let y = e.clientY - th - 8;
-    if (x + tw > vw - 8) x = e.clientX - tw - 14;
-    if (y < 8) y = e.clientY + 20;
-    t.style.left = `${x}px`;
-    t.style.top  = `${y}px`;
-  }
-
-  function hideTooltip() {
-    if (DOM.tooltip) DOM.tooltip.setAttribute('hidden', '');
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     CARD ROW 1 — Window Snapshot  (analytics.component_a)
-  ───────────────────────────────────────────────────────────── */
-
-  function renderCardRow1(d) {
-    const a = d.analytics && d.analytics.component_a;
-    if (!a) return;
-
-    if (DOM.windowHigh && a.window_high) {
-      setText(DOM.windowHigh, formatPrice(a.window_high.value));
-      if (DOM.windowHighDate) setText(DOM.windowHighDate, fmtDate(a.window_high.date));
-    }
-    if (DOM.windowLow && a.window_low) {
-      setText(DOM.windowLow, formatPrice(a.window_low.value));
-      if (DOM.windowLowDate) setText(DOM.windowLowDate, fmtDate(a.window_low.date));
-    }
-    if (DOM.periodChange && a.net_change) {
-      const n = a.net_change;
-      const s = sign(n.points);
-      setText(DOM.periodChange,
-        `${s}${Math.abs(n.points).toFixed(2)} pts (${s}${Math.abs(n.pct).toFixed(2)}%)`);
-      setColour(DOM.periodChange, n.direction);
-    }
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     CARD ROW 2 — Multi-Period Returns  (analytics.card_row_2)
-  ───────────────────────────────────────────────────────────── */
-
-  function renderCardRow2(d) {
-    const r = d.analytics && d.analytics.card_row_2;
-    if (!r) return;
-
-    const map = {
-      '1w': DOM.ret1w, '2w': DOM.ret2w, '1m': DOM.ret1m,
-      '3m': DOM.ret3m, '6m': DOM.ret6m, '1y': DOM.ret1y,
-      'ytd': DOM.retYtd,
-    };
-
-    Object.entries(map).forEach(([key, el]) => {
-      if (!el) return;
-      const data = r[key];
-      if (!data) { setText(el, 'N/A'); return; }
-      const s = sign(data.pct);
-
-      const pctEl = el.querySelector('.ret-pct');
-      const ptsEl = el.querySelector('.ret-pts');
-      if (pctEl) {
-        pctEl.textContent = `${s}${Math.abs(data.pct).toFixed(2)}%`;
-        pctEl.classList.remove('skeleton');
-      }
-      if (ptsEl) {
-        ptsEl.textContent = `${s}${Math.abs(data.points).toFixed(0)} pts`;
-        ptsEl.classList.remove('skeleton');
-      }
-      setColour(el, data.direction);
+      bar.addEventListener("mouseleave", function () { tip.hidden = true; });
     });
   }
 
-  /* ─────────────────────────────────────────────────────────────
-     CARD ROW 3 — Weekday Intelligence  (analytics.component_b)
-  ───────────────────────────────────────────────────────────── */
+  function renderMonthlyHeatmap(data) {
+    var mr = (data.analytics && data.analytics.rolling && data.analytics.rolling.monthly_returns) || {};
+    var keys = Object.keys(mr).sort();
+    $("monthlyHeatmap").innerHTML = keys.map(function (ym) {
+      var obj = mr[ym];
+      var v = Number(obj.pct || 0);
+      var alpha = Math.min(0.45, Math.max(0.08, Math.abs(v) / 14));
+      var bg = v >= 0 ? ("rgba(16, 185, 129, " + alpha.toFixed(2) + ")") : ("rgba(244, 63, 94, " + alpha.toFixed(2) + ")");
+      var clr = v >= 0 ? "var(--gain)" : "var(--loss)";
+      return (
+        '<div class="tm-hm-cell" style="background:' + bg + '">' +
+          '<span class="tm-hm-month">' + fmtMonth(ym) + '</span>' +
+          '<span class="tm-hm-val mono" style="color:' + clr + '">' + fmtSignedPct(v) + '</span>' +
+        '</div>'
+      );
+    }).join("");
+  }
 
-  const WEEKDAYS = ['Monday','Tuesday','Wednesday','Thursday','Friday'];
+  function renderWeekdayMatrix(data) {
+    var compB = (data.analytics && data.analytics.component_b && data.analytics.component_b[wdMode]) || {};
+    var order = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+    $("weekdayMatrix").innerHTML = order.map(function (day) {
+      var s = compB[day];
+      if (!s) return "";
+      var winRate = s.total_sessions ? Math.round((s.positive_sessions / s.total_sessions) * 100) : 0;
+      var isGain = s.avg_pct_change >= 0;
+      return (
+        '<div class="tm-wd-row" title="' + s.positive_sessions + ' gain / ' + s.negative_sessions + ' loss out of ' + s.total_sessions + ' sessions">' +
+          '<span class="tm-wd-name">' + day.slice(0, 3) + '</span>' +
+          '<div class="tm-wd-bar-track"><div class="tm-wd-bar-fill" style="width:' + winRate + '%"></div></div>' +
+          '<span class="tm-wd-rate mono">' + winRate + '% win</span>' +
+          '<span class="tm-wd-avg mono ' + (isGain ? "is-gain" : "is-loss") + '">' + fmtSignedPct(s.avg_pct_change) + '</span>' +
+        '</div>'
+      );
+    }).join("");
+  }
 
-  function renderWeekdayMatrix(d) {
-    const compB = d.analytics && d.analytics.component_b;
-    if (!compB || !DOM.wdTableBody) return;
+  function renderBottomCards(data) {
+    var r4 = (data.analytics && data.analytics.card_row_4) || {};
+    var r5 = (data.analytics && data.analytics.card_row_5) || {};
+    var trading = (data.days || []).filter(function (d) { return d.type === "trading"; });
+    var latest = trading[trading.length - 1] || {};
 
-    const data = compB[wdLookback] || compB['1y'];
-    if (!data) return;
+    $("streaksGrid").innerHTML =
+      '<div class="tm-kv-item"><span>Longest Green Streak</span><strong class="mono">' + (r4.longest_green_streak ? r4.longest_green_streak.sessions + ' sessions' : '—') + '</strong><small>' + (r4.longest_green_streak ? fmtDateShort(r4.longest_green_streak.start_date) + ' – ' + fmtDateShort(r4.longest_green_streak.end_date) : '') + '</small></div>' +
+      '<div class="tm-kv-item"><span>Longest Red Streak</span><strong class="mono">' + (r4.longest_red_streak ? r4.longest_red_streak.sessions + ' sessions' : '—') + '</strong><small>' + (r4.longest_red_streak ? fmtDateShort(r4.longest_red_streak.start_date) + ' – ' + fmtDateShort(r4.longest_red_streak.end_date) : '') + '</small></div>' +
+      '<div class="tm-kv-item"><span>Post-Weekend Avg Gap</span><strong class="mono">' + fmtSignedPct(r4.post_weekend_avg_pct) + '</strong><small>Fri Close → Mon Close</small></div>' +
+      '<div class="tm-kv-item"><span>Days Above 30D Avg</span><strong class="mono">' + fmtNum(r4.pct_days_above_30d_avg, 1) + '%</strong><small>Post-Holiday Avg: ' + fmtSignedPct(r4.post_holiday_avg_pct) + '</small></div>';
+    $("gapDefNote").textContent = r4.gap_definition ? ("Gap Basis: " + r4.gap_definition) : "";
 
-    if (DOM.wdWarning) {
-      DOM.wdWarning.hidden = (wdLookback !== '30d');
-    }
+    $("techGrid").innerHTML =
+      '<div class="tm-kv-item"><span>RSI (14-Day)</span><strong class="mono">' + fmtNum(latest.rsi_14, 1) + '</strong><small>30–70 neutral zone</small></div>' +
+      '<div class="tm-kv-item"><span>SMA 200 Status</span><strong class="mono">' + (latest.above_sma_200 ? "Above SMA 200" : "Below SMA 200") + '</strong><small>SMA 200: ' + fmtNum(latest.sma_200, 0) + '</small></div>' +
+      '<div class="tm-kv-item"><span>High-Vol Sessions (30D)</span><strong class="mono">' + (r5.high_vol_days !== undefined ? r5.high_vol_days : '—') + '</strong><small>Calm sessions: ' + (r5.calm_days !== undefined ? r5.calm_days : '—') + '</small></div>' +
+      '<div class="tm-kv-item"><span>Swing Ratio vs 1Y</span><strong class="mono">' + fmtNum(r5.swing_ratio, 2) + '×</strong><small>1.00× = historical norm</small></div>';
+  }
 
-    DOM.wdTableBody.innerHTML = '';
+  // Theme toggle
+  var themeBtn = $("btnThemeToggle");
+  function setTheme(t) {
+    document.documentElement.setAttribute("data-theme", t);
+    themeBtn.textContent = t === "dark" ? "☀ Light" : "☾ Dark";
+    try { localStorage.setItem("fyf_markets_theme", t); } catch (e) {}
+  }
+  try {
+    var savedT = localStorage.getItem("fyf_markets_theme");
+    if (savedT === "light" || savedT === "dark") setTheme(savedT);
+  } catch (e) {}
+  themeBtn.addEventListener("click", function () {
+    setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+  });
 
-    WEEKDAYS.forEach(wd => {
-      const row = data[wd];
-      const tr  = document.createElement('tr');
-
-      if (!row || row.suppressed) {
-        tr.innerHTML = `
-          <td>${wd.substring(0,3)}</td>
-          <td colspan="6" class="suppressed">
-            ⛔ Insufficient data (${row ? row.total_sessions : 0} sessions) — stat suppressed
-          </td>`;
-      } else {
-        const dev = row.deviation_from_1y;
-        const devTxt = (wdLookback === '30d' && dev != null)
-          ? `${sign(dev)}${Math.abs(dev).toFixed(2)}%` : '—';
-        const avgClass = row.avg_pct_change > 0 ? 'gain' : row.avg_pct_change < 0 ? 'loss' : 'neutral';
-
-        tr.innerHTML = `
-          <td>${wd.substring(0,3)}</td>
-          <td>${row.total_sessions}</td>
-          <td class="gain">${row.positive_sessions}</td>
-          <td class="loss">${row.negative_sessions}</td>
-          <td class="${avgClass}">${sign(row.avg_pct_change)}${Math.abs(row.avg_pct_change).toFixed(2)}%</td>
-          <td class="gain">${row.best_session  ? `+${row.best_session.value.toFixed(2)}%`  : '—'}</td>
-          <td class="loss">${row.worst_session ? `${row.worst_session.value.toFixed(2)}%` : '—'}</td>
-          <td class="${dev != null ? (dev >= 0 ? 'gain' : 'loss') : ''}">${devTxt}</td>`;
-
-        if (wdLookback === '30d' && dev != null && Math.abs(dev) > 0.20) {
-          const signal = document.createElement('tr');
-          const ratio  = row.avg_pct_change !== 0 && (data[wd] || {})
-            ? (Math.abs(row.avg_pct_change / (row.avg_pct_change - dev))).toFixed(1)
-            : '—';
-          signal.innerHTML = `
-            <td colspan="8" class="divergence-signal">
-              📊 ${wd}'s current ${sign(row.avg_pct_change)}${row.avg_pct_change.toFixed(2)}%
-              is ${ratio}× vs its 1-year avg of
-              ${sign(row.avg_pct_change - dev)}${Math.abs(row.avg_pct_change - dev).toFixed(2)}%.
-              Likely driven by a recent macro event — treat with caution.
-            </td>`;
-          DOM.wdTableBody.appendChild(tr);
-          DOM.wdTableBody.appendChild(signal);
-          return;
-        }
-      }
-      DOM.wdTableBody.appendChild(tr);
+  // Wire segmented toggles & SMA checkboxes
+  document.querySelectorAll("[data-ret-mode]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      retMode = btn.getAttribute("data-ret-mode");
+      document.querySelectorAll("[data-ret-mode]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+      if (payload) renderReturns(payload);
     });
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     CARD ROW 4 — Gap Analysis  (analytics.card_row_4)
-  ───────────────────────────────────────────────────────────── */
-
-  function renderCardRow4(d) {
-    const r = d.analytics && d.analytics.card_row_4;
-    if (!r) return;
-
-    if (DOM.gapPeriod && d.meta) {
-      const start = d.meta.window_start ? fmtDate(d.meta.window_start) : null;
-      const end   = d.meta.window_end   ? fmtDate(d.meta.window_end)   : null;
-      if (start && end) setText(DOM.gapPeriod, `${start} – ${end}`);
-    }
-
-    if (DOM.gapPostWeekend) {
-      setText(DOM.gapPostWeekend,
-        r.post_weekend_avg_pct != null ? `${sign(r.post_weekend_avg_pct)}${Math.abs(r.post_weekend_avg_pct).toFixed(2)}%` : '—');
-      setColour(DOM.gapPostWeekend, r.post_weekend_avg_pct >= 0 ? 'gain' : 'loss');
-    }
-    if (DOM.gapPostHoliday) {
-      setText(DOM.gapPostHoliday,
-        r.post_holiday_avg_pct != null ? `${sign(r.post_holiday_avg_pct)}${Math.abs(r.post_holiday_avg_pct).toFixed(2)}%` : '—');
-      setColour(DOM.gapPostHoliday, r.post_holiday_avg_pct >= 0 ? 'gain' : 'loss');
-    }
-
-    if (DOM.gapGreenStreak && r.longest_green_streak) {
-      const gs = r.longest_green_streak;
-      const totalTradingDays = d.days ? d.days.filter(x => x.type === 'trading').length : null;
-      const greenDays = d.days ? d.days.filter(x => x.type === 'trading' && x.direction === 'gain').length : null;
-      const greenPct  = (totalTradingDays && greenDays != null) ? Math.round(greenDays / totalTradingDays * 100) : null;
-      const streakTxt = `${gs.sessions} sessions (${fmtDate(gs.start_date)}–${fmtDate(gs.end_date)})`;
-      const daysTxt   = greenDays != null ? ` · ${greenDays} green days${greenPct != null ? ` (${greenPct}%)` : ''}` : '';
-      setText(DOM.gapGreenStreak, streakTxt + daysTxt);
-      setColour(DOM.gapGreenStreak, 'gain');
-    }
-    if (DOM.gapRedStreak && r.longest_red_streak) {
-      const rs = r.longest_red_streak;
-      const totalTradingDays = d.days ? d.days.filter(x => x.type === 'trading').length : null;
-      const redDays  = d.days ? d.days.filter(x => x.type === 'trading' && x.direction === 'loss').length : null;
-      const redPct   = (totalTradingDays && redDays != null) ? Math.round(redDays / totalTradingDays * 100) : null;
-      const streakTxt = `${rs.sessions} sessions (${fmtDate(rs.start_date)}–${fmtDate(rs.end_date)})`;
-      const daysTxt   = redDays != null ? ` · ${redDays} red days${redPct != null ? ` (${redPct}%)` : ''}` : '';
-      setText(DOM.gapRedStreak, streakTxt + daysTxt);
-      setColour(DOM.gapRedStreak, 'loss');
-    }
-    if (DOM.gapAboveMean) {
-      setText(DOM.gapAboveMean,
-        r.pct_days_above_30d_avg != null ? `${r.pct_days_above_30d_avg}% of trading days` : '—');
-    }
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     CARD ROW 5 — Volatility Regime  (analytics.card_row_5)
-  ───────────────────────────────────────────────────────────── */
-
-  const REGIME_ICONS  = { calm: '🟢', normal: '🟢', elevated: '🟡', high_volatility: '🔴' };
-  const REGIME_CLASS  = { calm: 'gain', normal: 'gain', elevated: 'warning', high_volatility: 'loss' };
-
-  const VOL_TOOLTIPS = {
-    'vol-avg-swing-label':  'Average intraday range (high minus low close-to-close) across all trading sessions in the window.',
-    'vol-1y-norm-label':    'The 1-year historical average daily swing — used as a baseline to judge whether the current period is calm or volatile.',
-    'vol-high-days-label':  'Sessions where the day\'s swing exceeded 1.5× the 1-year average.',
-    'vol-calm-days-label':  'Sessions where the day\'s swing was below 0.5× the 1-year average.',
-    'vol-drawdown-label':   'Largest peak-to-trough decline in closing price within this window.',
-  };
-
-  function renderCardRow5(d) {
-    const r = d.analytics && d.analytics.card_row_5;
-    if (!r) return;
-
-    if (DOM.volPeriod && d.meta) {
-      const start = d.meta.window_start ? fmtDate(d.meta.window_start) : null;
-      const end   = d.meta.window_end   ? fmtDate(d.meta.window_end)   : null;
-      if (start && end) setText(DOM.volPeriod, `${start} – ${end}`);
-    }
-
-    const regime = r.regime || 'normal';
-    if (DOM.volRegimeIcon)   DOM.volRegimeIcon.textContent   = REGIME_ICONS[regime]  || '⚪';
-    if (DOM.volRegimeHeader) {
-      setText(DOM.volRegimeHeader, r.regime_label || regime);
-      setColour(DOM.volRegimeHeader, REGIME_CLASS[regime] || 'neutral');
-    }
-    if (DOM.volRegimeCopy) {
-      setText(DOM.volRegimeCopy, r.regime_copy || '');
-      DOM.volRegimeCopy.classList.remove('skeleton');
-    }
-
-    if (DOM.volAvgSwing)  setText(DOM.volAvgSwing,  r.avg_daily_swing_pts != null ? `${r.avg_daily_swing_pts} pts (${r.avg_daily_swing_pct}%)` : '—');
-    if (DOM.vol1yNorm)    setText(DOM.vol1yNorm,    r.norm_1y_swing_pts   != null ? `${r.norm_1y_swing_pts} pts` : '—');
-    if (DOM.volHighDays)  setText(DOM.volHighDays,  r.high_vol_days != null ? `${r.high_vol_days} sessions` : '—');
-    if (DOM.volCalmDays)  setText(DOM.volCalmDays,  r.calm_days     != null ? `${r.calm_days} sessions`     : '—');
-
-    if (DOM.volDrawdown && r.intra_period_drawdown) {
-      const dd = r.intra_period_drawdown;
-      setText(DOM.volDrawdown,
-        dd.pct != null ? `${dd.pct.toFixed(2)}% (${dd.points.toFixed(0)} pts)` : '—');
-      setColour(DOM.volDrawdown, dd.pct < 0 ? 'loss' : 'neutral');
-    }
-
-    // Wire up tooltip labels
-    Object.entries(VOL_TOOLTIPS).forEach(([id, tip]) => {
-      const el = $(id);
-      if (el) el.title = tip;
+  });
+  document.querySelectorAll("[data-wd-mode]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      wdMode = btn.getAttribute("data-wd-mode");
+      document.querySelectorAll("[data-wd-mode]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+      if (payload) renderWeekdayMatrix(payload);
     });
-  }
+  });
+  ["chkSma20", "chkSma50", "chkSma200"].forEach(function (id) {
+    $(id).addEventListener("change", function () { if (payload) renderWaterfall(payload); });
+  });
 
-  /* ─────────────────────────────────────────────────────────────
-     UI HELPERS
-  ───────────────────────────────────────────────────────────── */
-
-  function showSkeleton() {
-    if (DOM.chartSkeleton) DOM.chartSkeleton.removeAttribute('hidden');
-    if (DOM.chartSvg)      DOM.chartSvg.style.display = 'none';
-  }
-
-  function hideSkeleton() {
-    if (DOM.chartSkeleton) DOM.chartSkeleton.setAttribute('hidden', '');
-    if (DOM.chartSvg)      DOM.chartSvg.style.display = '';
-  }
-
-  function showError(title, body) {
-    if (!DOM.chartError) return;
-    if (DOM.errorTitle) DOM.errorTitle.textContent = title;
-    if (DOM.errorBody)  DOM.errorBody.textContent  = body;
-    DOM.chartError.removeAttribute('hidden');
-  }
-
-  // Show an inline chart-only error (does NOT hide the SVG or abort analytics)
-  function showChartError(title, body) {
-    if (!DOM.chartError) return;
-    if (DOM.errorTitle) DOM.errorTitle.textContent = title;
-    if (DOM.errorBody)  DOM.errorBody.textContent  = body;
-    DOM.chartError.removeAttribute('hidden');
-  }
-
-  function hideError() {
-    if (!DOM.chartError) return;
-    DOM.chartError.setAttribute('hidden', '');
-  }
-
-  function setText(el, text) {
-    if (!el) return;
-    el.textContent = text;
-    el.classList.remove('skeleton');
-  }
-
-  function setColour(el, direction) {
-    if (!el) return;
-    el.classList.remove('gain', 'loss', 'neutral', 'warning');
-    if (direction === 'gain')            el.classList.add('gain');
-    else if (direction === 'loss')       el.classList.add('loss');
-    else if (direction === 'warning')    el.classList.add('warning');
-    else                                 el.classList.add('neutral');
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     SVG HELPERS
-  ───────────────────────────────────────────────────────────── */
-
-  function svgEl(tag, attrs) {
-    const el = document.createElementNS('http://www.w3.org/2000/svg', tag);
-    Object.entries(attrs).forEach(([k, v]) => el.setAttribute(k, v));
-    return el;
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     FORMAT HELPERS
-  ───────────────────────────────────────────────────────────── */
-
-  function formatPrice(v) {
-    if (v == null) return '—';
-    return Number(v).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  }
-
-  function formatAxisPrice(v) {
-    if (v >= 1000) return (v / 1000).toFixed(1) + 'k';
-    return String(v);
-  }
-
-  function formatBarDate(dateStr) {
-    if (!dateStr) return '';
-    const d = new Date(dateStr + 'T00:00:00');
-    return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`;
-  }
-
-  function formatTooltipDate(dateStr, weekday) {
-    if (!dateStr) return '';
-    const d = new Date(dateStr + 'T00:00:00');
-    const parts = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
-    return weekday ? `${weekday}, ${parts}` : parts;
-  }
-
-  function formatDatetime(dt) {
-    return dt.toLocaleString('en-IN', {
-      day: 'numeric', month: 'short', year: 'numeric',
-      hour: '2-digit', minute: '2-digit',
+  // Bootstrap
+  fetch(DATA_URL)
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (data) {
+      payload = data;
+      renderHero(data);
+      renderReturns(data);
+      renderWaterfall(data);
+      renderMonthlyHeatmap(data);
+      renderWeekdayMatrix(data);
+      renderBottomCards(data);
+    })
+    .catch(function (err) {
+      var al = $("tmAlert");
+      al.textContent = "Unable to load NIFTY 50 chart-data.json (" + err.message + ").";
+      al.hidden = false;
     });
-  }
-
-  function fmtDate(dateStr) {
-    if (!dateStr) return '';
-    const d = new Date(dateStr + 'T00:00:00');
-    return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
-  }
-
-  function sign(v) {
-    return v > 0 ? '+' : '';
-  }
-
-  /* ─────────────────────────────────────────────────────────────
-     INIT
-  ───────────────────────────────────────────────────────────── */
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', boot);
-  } else {
-    boot();
-  }
-
 })();
