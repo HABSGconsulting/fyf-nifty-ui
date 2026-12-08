@@ -1,4 +1,4 @@
-name: Daily NIFTY Engine (Direct Pages Update)
+name: Daily NIFTY Engine (Option A · Self-Contained)
 
 on:
   schedule:
@@ -7,11 +7,11 @@ on:
 
 concurrency:
   group: daily-nifty-engine
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
-  update-chart-data:
-    name: Fetch -> Build -> Commit chart-data.json
+  update-nifty-data:
+    name: Backfill Gap -> Fetch Today -> Build Chart Data
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -19,12 +19,6 @@ jobs:
     steps:
       - name: Checkout fyf-nifty-ui
         uses: actions/checkout@v4
-
-      - name: Checkout fyf-nifty-engine (public)
-        uses: actions/checkout@v4
-        with:
-          repository: HABSGconsulting/fyf-nifty-engine
-          path: engine
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -36,14 +30,19 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r engine/requirements.txt
 
-      - name: Backfill any gap since last snapshot
-        working-directory: engine
+      - name: Stage snapshots into engine workspace
+        run: |
+          mkdir -p engine/data/snapshots
+          cp -rn data/snapshots/. engine/data/snapshots/ 2>/dev/null || true
+
+      - name: Backfill any missing dates since last snapshot
         run: |
           python - <<'EOF'
           import glob, os, subprocess, sys
           from datetime import date, timedelta
 
-          snaps = sorted(glob.glob("data/snapshots/????-??-??.json"))
+          snap_dir = "engine/data/snapshots"
+          snaps = sorted(glob.glob(os.path.join(snap_dir, "????-??-??.json")))
           if not snaps:
               start = (date.today() - timedelta(days=400)).isoformat()
           else:
@@ -53,31 +52,33 @@ jobs:
           end = date.today().isoformat()
           if start <= end:
               print(f"Backfilling {start} -> {end}...")
-              subprocess.run([sys.executable, "pipeline/backfill_bulk.py", "--start", start, "--end", end], check=False)
+              subprocess.run([sys.executable, "engine/pipeline/backfill_bulk.py", "--start", start, "--end", end], check=False)
+          else:
+              print("Snapshots already up to date.")
           EOF
 
       - name: Fetch today's NIFTY 50 close (if trading day)
-        working-directory: engine
         continue-on-error: true
-        run: python pipeline/fetch_nifty.py
+        run: python engine/pipeline/fetch_nifty.py
 
       - name: Build chart-data.json
-        working-directory: engine
-        run: python pipeline/build_chart_data.py
+        run: python engine/pipeline/build_chart_data.py
 
-      - name: Copy chart-data.json into public/
+      - name: Sync snapshots & public/chart-data.json
         run: |
+          mkdir -p data/snapshots public
+          cp -r engine/data/snapshots/. data/snapshots/
           cp engine/data/chart-data.json public/chart-data.json
           rm -rf engine
 
-      - name: Commit & push updated chart-data.json
+      - name: Commit & push updates
         run: |
           git config user.name "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          git add public/chart-data.json
+          git add data/snapshots/ public/chart-data.json
           if git diff --cached --quiet; then
-            echo "No changes to chart-data.json"
+            echo "No data changes to commit."
             exit 0
           fi
-          git commit -m "data: update NIFTY 50 chart-data.json ($(date -u +'%Y-%m-%d'))"
+          git commit -m "data: update NIFTY 50 snapshots & chart-data.json ($(date -u +'%Y-%m-%d'))"
           git push origin main
