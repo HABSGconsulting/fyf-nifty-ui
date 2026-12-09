@@ -336,6 +336,96 @@ def _compute_conditional_history(dates: list, closes: np.ndarray, dds: np.ndarra
     }
 
 
+
+
+def _compute_vol_cone(rets: np.ndarray) -> list:
+    """
+    Computes annualized realized volatility cone across 1M (21d), 3M (63d),
+    6M (126d), and 12M (252d) rolling windows.
+    """
+    specs = [("1M", 21), ("3M", 63), ("6M", 126), ("12M", 252)]
+    out = []
+    n = len(rets)
+    for lbl, w in specs:
+        if n < w + 20:
+            continue
+        # Strided rolling std for speed
+        vols = []
+        step = 1 if w <= 63 else 2
+        for i in range(w, n + 1, step):
+            vols.append(float(np.std(rets[i - w:i], ddof=1) * math.sqrt(252) * 100.0))
+        cur_v = float(np.std(rets[-w:], ddof=1) * math.sqrt(252) * 100.0)
+        a = np.array(vols, dtype=float)
+        out.append({
+            "window": lbl,
+            "days": w,
+            "current": round(cur_v, 1),
+            "min": round(float(np.min(a)), 1),
+            "p25": round(float(np.percentile(a, 25)), 1),
+            "median": round(float(np.median(a)), 1),
+            "p75": round(float(np.percentile(a, 75)), 1),
+            "max": round(float(np.max(a)), 1),
+            "percentile": _pctile_rank(a, cur_v),
+        })
+    return out
+
+
+def _compute_risk_adjusted(dates: list, closes: np.ndarray, rets: np.ndarray, rf_ann: float = 6.5) -> dict:
+    """
+    Computes 1Y, 3Y, 5Y Sharpe, Sortino, and Max Drawdown using an explicit
+    annualized risk-free rate assumption (default 6.5% T-Bill proxy).
+    """
+    rf_daily = (1.0 + rf_ann / 100.0) ** (1.0 / 252.0) - 1.0
+    horizons = {}
+    for key, td, yrs in [("1y", 252, 1.0), ("3y", 756, 3.0), ("5y", 1260, 5.0)]:
+        if len(rets) < td:
+            continue
+        sub_r = rets[-td:]
+        sub_c = closes[-(td + 1):]
+        cagr = ((float(sub_c[-1]) / float(sub_c[0])) ** (1.0 / yrs) - 1.0) * 100.0
+        vol_ann = float(np.std(sub_r, ddof=1) * math.sqrt(252) * 100.0)
+        sharpe = round((cagr - rf_ann) / vol_ann, 2) if vol_ann > 0 else None
+
+        down = np.minimum(0.0, sub_r - rf_daily)
+        down_dev = float(np.sqrt(np.mean(down ** 2)) * math.sqrt(252) * 100.0)
+        sortino = round((cagr - rf_ann) / down_dev, 2) if down_dev > 0 else None
+
+        peaks = np.maximum.accumulate(sub_c)
+        max_dd = round(float(np.min((sub_c - peaks) / peaks * 100.0)), 2)
+
+        horizons[key] = {
+            "years": int(yrs),
+            "cagr_pct": round(cagr, 2),
+            "vol_ann_pct": round(vol_ann, 1),
+            "sharpe": sharpe,
+            "sortino": sortino,
+            "max_dd_pct": max_dd,
+        }
+
+    # Best & worst calendar months across full history
+    by_m = defaultdict(list)
+    for d, c in zip(dates, closes):
+        by_m[d[:7]].append(float(c))
+    m_keys = sorted(by_m.keys())
+    best_m = worst_m = None
+    for idx in range(1, len(m_keys)):
+        prev_c = by_m[m_keys[idx - 1]][-1]
+        cur_c = by_m[m_keys[idx]][-1]
+        if prev_c > 0:
+            mp = round((cur_c - prev_c) / prev_c * 100.0, 2)
+            if best_m is None or mp > best_m["pct"]:
+                best_m = {"month": m_keys[idx], "pct": mp}
+            if worst_m is None or mp < worst_m["pct"]:
+                worst_m = {"month": m_keys[idx], "pct": mp}
+
+    return {
+        "risk_free_rate_pct": rf_ann,
+        "horizons": horizons,
+        "best_month": best_m,
+        "worst_month": worst_m,
+    }
+
+
 def compute_long_history(archive_rows: list, snapshots: list) -> dict:
     # Merge archive [date, close] with newer snapshots
     merged = {}
@@ -409,5 +499,7 @@ def compute_long_history(archive_rows: list, snapshots: list) -> dict:
         "drawdown_tracker": _compute_drawdown_tracker(dates, closes),
         "rolling_returns": _compute_rolling_returns(dates, closes),
         "missing_best_days": _compute_missing_best_days(dates, closes),
+        "vol_cone": _compute_vol_cone(rets),
+        "risk_adjusted": _compute_risk_adjusted(dates, closes, rets, rf_ann=6.5),
         "conditional_history": _compute_conditional_history(dates, closes, dds, vol20),
     }

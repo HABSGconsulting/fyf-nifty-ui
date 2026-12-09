@@ -32,10 +32,11 @@ REPO_ROOT     = os.path.dirname(PIPELINE_DIR)
 CONFIG_PATH   = os.environ.get("FYF_INDEX_CONFIG") or os.path.join(REPO_ROOT, "config", "index_config.json")
 SNAPSHOT_DIR  = os.environ.get("FYF_SNAPSHOT_DIR") or os.path.join(REPO_ROOT, "data", "snapshots")
 CONTEXT_PATH  = os.environ.get("FYF_CONTEXT_PATH") or os.path.join(REPO_ROOT, "data", "market_context.json")
-ARCHIVE_PATH  = os.environ.get("FYF_HISTORY_ARCHIVE") or os.path.join(REPO_ROOT, "data", "history_archive.json")
+ARCHIVE_PATH   = os.environ.get("FYF_HISTORY_ARCHIVE") or os.path.join(REPO_ROOT, "data", "history_archive.json")
+VALUATION_PATH = os.environ.get("FYF_VALUATION_ARCHIVE") or os.path.join(REPO_ROOT, "data", "valuation_archive.json")
 OUTPUT_PATH   = os.environ.get("FYF_OUTPUT_PATH")  or os.path.join(REPO_ROOT, "data", "chart-data.json")
 
-SCHEMA_VERSION    = "2.5"
+SCHEMA_VERSION    = "2.6"
 CHART_WINDOW_DAYS = 30
 ANALYTICS_1Y      = 252
 ANALYTICS_30D     = 30
@@ -718,6 +719,116 @@ def _slim_day(d: dict) -> dict:
     }
 
 
+
+
+def _compute_valuation(val_rows: list) -> dict:
+    """
+    Computes 3-pillar Valuation Context (P/E, P/B, Dividend Yield) against the
+    post-March 2021 consolidated median using 4 neutral percentile zones:
+      <25th: Compressed | 25-60th: Near Median | 60-85th: Above Median | >85th: Historically Stretched
+    """
+    clean = [r for r in (val_rows or []) if isinstance(r, list) and len(r) >= 4 and r[0] >= "2021-04-01" and r[1] and r[1] > 0]
+    if len(clean) < 20:
+        return {"available": False}
+    clean.sort(key=lambda x: x[0])
+    pes = np.array([float(r[1]) for r in clean], dtype=float)
+    pbs = np.array([float(r[2]) for r in clean if r[2] and r[2] > 0], dtype=float)
+    dys = np.array([float(r[3]) for r in clean if r[3] and r[3] > 0], dtype=float)
+
+    latest = clean[-1]
+    pe_now, pb_now, dy_now = float(latest[1]), float(latest[2]), float(latest[3])
+    pe_pctile = int(round(float(np.sum(pes <= pe_now)) / len(pes) * 100.0))
+    pb_pctile = int(round(float(np.sum(pbs <= pb_now)) / len(pbs) * 100.0)) if len(pbs) else None
+    dy_pctile = int(round(float(np.sum(dys <= dy_now)) / len(dys) * 100.0)) if len(dys) else None
+
+    if pe_pctile < 25:
+        zone = "Compressed"
+    elif pe_pctile < 60:
+        zone = "Near Median"
+    elif pe_pctile < 85:
+        zone = "Above Median"
+    else:
+        zone = "Historically Stretched"
+
+    return {
+        "available": True,
+        "as_of": latest[0],
+        "baseline_start": clean[0][0],
+        "sessions": len(clean),
+        "zone": zone,
+        "pe": {"current": round(pe_now, 2), "median": round(float(np.median(pes)), 2), "min": round(float(np.min(pes)), 2), "max": round(float(np.max(pes)), 2), "percentile": pe_pctile},
+        "pb": {"current": round(pb_now, 2), "median": round(float(np.median(pbs)), 2) if len(pbs) else None, "percentile": pb_pctile},
+        "div_yield": {"current": round(dy_now, 2), "median": round(float(np.median(dys)), 2) if len(dys) else None, "percentile": dy_pctile},
+    }
+
+
+def _enrich_returns_with_3y_and_pe(r2: dict, archive_rows: list, snapshots: list, val_rows: list) -> dict:
+    # Add 3Y annualized CAGR if merged history covers >= 3 years
+    merged = {}
+    for row in (archive_rows or []):
+        if isinstance(row, (list, tuple)) and len(row) >= 2 and row[1]:
+            merged[str(row[0])[:10]] = float(row[1])
+    for s in (snapshots or []):
+        if s.get("date") and s.get("close"):
+            merged[str(s["date"])[:10]] = float(s["close"])
+    m_dates = sorted(merged.keys())
+    if m_dates:
+        latest_dt = datetime.strptime(m_dates[-1], "%Y-%m-%d").date()
+        latest_c = merged[m_dates[-1]]
+        target_3y = (latest_dt - timedelta(days=1095)).strftime("%Y-%m-%d")
+        anc_idx = None
+        for idx, d in enumerate(m_dates):
+            if d <= target_3y:
+                anc_idx = idx
+            else:
+                break
+        if anc_idx is not None and anc_idx < len(m_dates) - 200:
+            base_d = m_dates[anc_idx]
+            base_c = merged[base_d]
+            total_pct = (latest_c - base_c) / base_c * 100.0
+            cagr_3y = ((latest_c / base_c) ** (1.0 / 3.0) - 1.0) * 100.0
+            slice_c = [merged[d] for d in m_dates[anc_idx:]]
+            r2["3y"] = {
+                "points": round(latest_c - base_c, 2),
+                "pct": round(cagr_3y, 2),
+                "total_pct": round(total_pct, 2),
+                "is_cagr": True,
+                "direction": "gain" if cagr_3y > 0 else ("loss" if cagr_3y < 0 else "flat"),
+                "base_date": base_d,
+                "base_close": round(base_c, 2),
+                "max_drawdown_pct": _max_dd_pct(slice_c),
+                "sparkline": _downsample_spark(slice_c, 22),
+            }
+
+    # Attach P/E shift & implied earnings contribution to 3m, 6m, 1y, 3y when valuation archive exists
+    v_clean = sorted([r for r in (val_rows or []) if isinstance(r, list) and len(r) >= 2 and r[1] and r[1] > 0], key=lambda x: x[0])
+    if v_clean:
+        pe_now = float(v_clean[-1][1])
+        for k in ("3m", "6m", "1y", "3y"):
+            obj = r2.get(k)
+            if not obj or not obj.get("base_date"):
+                continue
+            bd = obj["base_date"]
+            pe_base = None
+            for vr in v_clean:
+                if vr[0] <= bd:
+                    pe_base = float(vr[1])
+                else:
+                    break
+            if pe_base and pe_base > 0:
+                pe_chg_pct = (pe_now - pe_base) / pe_base * 100.0
+                price_chg_pct = obj.get("total_pct", obj["pct"])
+                # Implied EPS change: (1 + price) / (1 + pe_chg) - 1
+                eps_chg_pct = (((1.0 + price_chg_pct / 100.0) / (1.0 + pe_chg_pct / 100.0)) - 1.0) * 100.0
+                obj["pe_shift"] = {
+                    "base_pe": round(pe_base, 1),
+                    "current_pe": round(pe_now, 1),
+                    "pe_chg_pct": round(pe_chg_pct, 1),
+                    "eps_chg_pct": round(eps_chg_pct, 1),
+                }
+    return r2
+
+
 def build() -> str:
     cfg = load_config()
     ctx = load_market_context()
@@ -783,7 +894,17 @@ def build() -> str:
             archive_rows = json.loads(open(ARCHIVE_PATH, encoding="utf-8").read())
         except Exception as exc:
             log.warning("Could not load %s: %s", ARCHIVE_PATH, exc)
+    val_rows = []
+    if os.path.isfile(VALUATION_PATH):
+        try:
+            val_rows = json.loads(open(VALUATION_PATH, encoding="utf-8").read())
+        except Exception as exc:
+            log.warning("Could not load %s: %s", VALUATION_PATH, exc)
     long_hist = compute_long_history(archive_rows, all_snapshots)
+    analytics["valuation"] = _compute_valuation(val_rows)
+    analytics["card_row_2"] = _enrich_returns_with_3y_and_pe(analytics["card_row_2"], archive_rows, all_snapshots, val_rows)
+    hero_3m = all_snapshots[-63:] if len(all_snapshots) >= 63 else all_snapshots
+    analytics["hero_sparkline_3m"] = [[s["date"], round(float(s["close"]), 2)] for s in hero_3m]
 
     payload = {
         "meta": meta,

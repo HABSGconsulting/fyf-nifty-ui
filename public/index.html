@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=6">
+  <link rel="stylesheet" href="./style.css?v=7">
 </head>
 <body>
   <div class="tm-strip">
@@ -23,10 +23,17 @@
     <div class="tm-wrap tm-header-bar">
       <div class="tm-brand-group">
         <a class="tm-brand" href="https://fundyourfreedom.in/">
-          <span class="tm-brand-mark">FYF</span>
+          <span class="tm-brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="19" width="5" height="9" rx="1.5" fill="#9EE6DA"/>
+              <rect x="12.5" y="13" width="5" height="15" rx="1.5" fill="#FAF7F2"/>
+              <rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F59E0B"/>
+              <path d="M5 14L15 8.5L24.5 4" stroke="#9EE6DA" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
           <span>
             <strong>Markets</strong>
-            <small>Fund Your Freedom</small>
+            <small>By Fund Your Freedom</small>
           </span>
         </a>
         <span class="tm-instrument-pill" id="instrumentPill">NSE · NIFTY 50</span>
@@ -52,6 +59,8 @@
           </ul>
         </details>
 
+        <button type="button" class="tm-theme-btn" id="btnExportCsv" title="Download archived daily closes as CSV">↓ CSV</button>
+        <button type="button" class="tm-theme-btn" id="btnPrintPdf" title="Print or Save Market State PDF">⎙ PDF</button>
         <button type="button" class="tm-theme-btn" data-drawer-btn="methodology" title="Metric definitions, data sources &amp; compliance methodology">Methodology</button>
         <button type="button" class="tm-theme-btn" id="btnThemeToggle" title="Toggle Dark / Light Terminal">☾ Dark</button>
       </div>
@@ -80,6 +89,14 @@
           <span class="tm-sigma-text" id="sigmaText">Computing 1Y standard deviation…</span>
         </div>
 
+        <div class="tm-hero-chart-box" id="hero3mBox" hidden>
+          <div class="tm-hero-chart-head">
+            <span class="mono">3-MONTH CLOSING PATH (63 SESSIONS)</span>
+            <span class="mono" id="hero3mDelta"></span>
+          </div>
+          <svg id="hero3mSvg" viewBox="0 0 360 66" preserveAspectRatio="none" role="img" aria-label="3-month NIFTY 50 closing trend"></svg>
+        </div>
+
         <div class="tm-range-box">
           <div class="tm-range-labels">
             <span>52W Low <strong class="mono" id="val52Low">—</strong> <small id="date52Low"></small></span>
@@ -105,10 +122,15 @@
         <p class="tm-regime-copy" id="regimeCopy">—</p>
 
         <div class="tm-gauge-meter" aria-hidden="true">
+          <div class="tm-gauge-labels">
+            <span class="gz-lbl-calm">Calm (&lt;0.75×)</span>
+            <span class="gz-lbl-elev">Elevated (0.75–1.5×)</span>
+            <span class="gz-lbl-high">High (&gt;1.5×)</span>
+          </div>
           <div class="tm-gauge-bar">
-            <span class="gz gz-calm">Calm (&lt;0.75×)</span>
-            <span class="gz gz-elev">Elevated (0.75–1.5×)</span>
-            <span class="gz gz-high">High (&gt;1.5×)</span>
+            <span class="gz gz-calm"></span>
+            <span class="gz gz-elev"></span>
+            <span class="gz gz-high"></span>
             <i class="tm-gauge-pointer" id="regimePointer" style="left:50%"></i>
           </div>
         </div>
@@ -143,6 +165,31 @@
       <span class="tm-synth-dot"></span>
       <span id="synthesisText">Synthesizing current index state…</span>
     </div>
+
+
+    <!-- 3-PILLAR VALUATION CONTEXT (POST-MAR 2021 CONSOLIDATED BASELINE) -->
+    <section class="tm-panel tm-val-panel tm-clickable" id="valuationPanel" data-drawer="valuation" tabindex="0" role="button" hidden>
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker" id="valKicker">VALUATION CONTEXT · CONSOLIDATED EARNINGS BASELINE (POST-MAR 2021)</span>
+          <h2>3-Pillar Valuation Band — P/E, P/B &amp; Dividend Yield</h2>
+        </div>
+        <div class="tm-top-right-badges">
+          <span class="tm-val-zone-badge mono" id="valZoneBadge">—</span>
+          <span class="tm-card-cue">Read insight →</span>
+        </div>
+      </div>
+      <div class="tm-val-grid" id="valGrid"></div>
+      <div class="tm-val-zones" aria-hidden="true">
+        <span class="vz" data-vz="Compressed">Compressed (&lt;25th)</span>
+        <span class="vz" data-vz="Near Median">Near Median (25–60th)</span>
+        <span class="vz" data-vz="Above Median">Above Median (60–85th)</span>
+        <span class="vz" data-vz="Historically Stretched">Historically Stretched (&gt;85th)</span>
+      </div>
+      <div class="tm-inline-disclaimer">
+        <strong>Neutral percentile framing:</strong> Compared against the post-March 2021 consolidated earnings median (NSE shifted from standalone to consolidated earnings on 31 March 2021). Not a buy or sell signal.
+      </div>
+    </section>
 
     <!-- UNDER THE HOOD: SECTOR PULSE (AUTO-SHOWN WHEN SECTOR DATA AVAILABLE) -->
     <section class="tm-panel tm-sector-panel tm-clickable" id="sectorPanel" data-drawer="sectors" tabindex="0" role="button" hidden>
@@ -297,6 +344,63 @@
         <div class="tm-inline-disclaimer">
           <strong>Not a forecast or recommendation:</strong> Historical ranges reflect past cycles only; effective independent periods adjust for overlapping windows. Mutual fund investments are subject to market risks.
         </div>
+      </div>
+    </section>
+
+
+    <!-- PHASE 1 COMPLETION (v5.5): VOLATILITY CONE + RISK-ADJUSTED STATS -->
+    <section class="tm-two-col" id="volRiskSection" hidden>
+      <div class="tm-panel">
+        <div class="tm-section-head">
+          <div>
+            <span class="tm-panel-kicker">REALISED VOLATILITY CONE</span>
+            <h2>Volatility Range Across Horizons</h2>
+            <p class="tm-card-desc">Current annualized realized volatility compared against its full historical range across 1M, 3M, 6M, and 12M windows.</p>
+          </div>
+          <button type="button" class="tm-link-cue" data-drawer-btn="vol_cone">Read insight →</button>
+        </div>
+        <div class="tm-table-wrap">
+          <table class="tm-data-table">
+            <thead>
+              <tr>
+                <th>Window</th>
+                <th>Current</th>
+                <th>Min</th>
+                <th>Median</th>
+                <th>Max</th>
+                <th>Pctile</th>
+              </tr>
+            </thead>
+            <tbody id="volConeTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="tm-panel">
+        <div class="tm-section-head">
+          <div>
+            <span class="tm-panel-kicker">RISK-ADJUSTED &amp; TAIL SUMMARY</span>
+            <h2>Sharpe, Sortino &amp; Monthly Extremes</h2>
+            <p class="tm-card-desc" id="rfNote">Computed using a 6.5% annualized risk-free rate proxy (price index only; excludes dividends).</p>
+          </div>
+          <button type="button" class="tm-link-cue" data-drawer-btn="risk_adj">Read insight →</button>
+        </div>
+        <div class="tm-table-wrap">
+          <table class="tm-data-table">
+            <thead>
+              <tr>
+                <th>Horizon</th>
+                <th>CAGR</th>
+                <th>Vol</th>
+                <th>Sharpe</th>
+                <th>Sortino</th>
+                <th>Max DD</th>
+              </tr>
+            </thead>
+            <tbody id="riskAdjTbody"></tbody>
+          </table>
+        </div>
+        <div class="tm-card-summary-strip mono" id="monthExtremesStrip"></div>
       </div>
     </section>
 
@@ -467,6 +571,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=6" defer></script>
+  <script src="./app.js?v=7" defer></script>
 </body>
 </html>

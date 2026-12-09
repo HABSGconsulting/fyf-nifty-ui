@@ -181,6 +181,7 @@
       { k: "3m", lbl: "3 Months" },
       { k: "6m", lbl: "6 Months" },
       { k: "1y", lbl: "1 Year" },
+      { k: "3y", lbl: "3Y CAGR" },
       { k: "ytd", lbl: "YTD" }
     ];
     $("returnsGrid").innerHTML = order.map(function (it) {
@@ -208,6 +209,7 @@
           '<div class="tm-ret-spark-box">' +
             buildSparkSvg(obj.sparkline, isGain) +
             '<span class="tm-ret-dd mono">' + ddText + '</span>' +
+            (obj.pe_shift ? ('<span class="tm-ret-pe mono" title="P/E moved from ' + obj.pe_shift.base_pe + 'x to ' + obj.pe_shift.current_pe + 'x">P/E ' + (obj.pe_shift.pe_chg_pct >= 0 ? "+" : "") + obj.pe_shift.pe_chg_pct + '% · EPS ' + (obj.pe_shift.eps_chg_pct >= 0 ? "+" : "") + obj.pe_shift.eps_chg_pct + '%</span>') : '') +
           '</div>' +
         '</div>'
       );
@@ -571,6 +573,95 @@
   }
 
 
+
+  function renderHero3mChart(data) {
+    var pts = (data.analytics && data.analytics.hero_sparkline_3m) || [];
+    if (pts.length < 5) {
+      var tr = getHistory(data).filter(function (d) { return d.type === "trading"; }).slice(-63);
+      pts = tr.map(function (d) { return [d.date, d.close]; });
+    }
+    if (pts.length < 5 || !$("hero3mBox")) return;
+    $("hero3mBox").hidden = false;
+    var vals = pts.map(function (p) { return Number(p[1]); });
+    var minV = Math.min.apply(null, vals), maxV = Math.max.apply(null, vals);
+    var span = (maxV - minV) || 1;
+    var W = 360, H = 66, pad = 4;
+    var coords = vals.map(function (v, idx) {
+      var x = pad + (idx / (vals.length - 1)) * (W - pad * 2);
+      var y = pad + ((maxV - v) / span) * (H - pad * 2);
+      return x.toFixed(1) + "," + y.toFixed(1);
+    });
+    var firstV = vals[0], lastV = vals[vals.length - 1];
+    var pct = firstV ? ((lastV - firstV) / firstV) * 100 : 0;
+    var isUp = pct >= 0;
+    var stroke = isUp ? "var(--gain)" : "var(--loss)";
+    var fill = isUp ? "var(--gain-soft)" : "var(--loss-soft)";
+    var area = pad + "," + (H - pad) + " " + coords.join(" ") + " " + (W - pad) + "," + (H - pad);
+    $("hero3mSvg").innerHTML =
+      '<polygon points="' + area + '" fill="' + fill + '"/>' +
+      '<polyline fill="none" stroke="' + stroke + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="' + coords.join(" ") + '"/>';
+    $("hero3mDelta").textContent = fmtDateShort(pts[0][0]) + " → " + fmtDateShort(pts[pts.length - 1][0]) + " (" + fmtSignedPct(pct) + ")";
+    $("hero3mDelta").style.color = stroke;
+  }
+
+  function renderValuation(data) {
+    var v = data.analytics && data.analytics.valuation;
+    if (!v || !v.available || !$("valuationPanel")) return;
+    $("valuationPanel").hidden = false;
+    $("valKicker").textContent = "VALUATION CONTEXT · CONSOLIDATED BASELINE (" + v.baseline_start.slice(0, 4) + "–" + v.as_of.slice(0, 4) + " · AS OF " + v.as_of + ")";
+    $("valZoneBadge").textContent = v.zone + " (" + v.pe.percentile + "th pct)";
+    $("valGrid").innerHTML =
+      '<div class="tm-val-card"><span>Trailing P/E (Consolidated)</span><strong class="mono">' + fmtNum(v.pe.current, 2) + '×</strong><small>Post-2021 Median: ' + fmtNum(v.pe.median, 2) + '× · ' + v.pe.percentile + 'th pct</small></div>' +
+      '<div class="tm-val-card"><span>Price-to-Book (P/B)</span><strong class="mono">' + fmtNum(v.pb.current, 2) + '×</strong><small>Post-2021 Median: ' + fmtNum(v.pb.median, 2) + '×' + (v.pb.percentile !== null ? (' · ' + v.pb.percentile + 'th pct') : '') + '</small></div>' +
+      '<div class="tm-val-card"><span>Dividend Yield</span><strong class="mono">' + fmtNum(v.div_yield.current, 2) + '%</strong><small>Post-2021 Median: ' + fmtNum(v.div_yield.median, 2) + '%' + (v.div_yield.percentile !== null ? (' · ' + v.div_yield.percentile + 'th pct') : '') + '</small></div>';
+    document.querySelectorAll(".tm-val-zones .vz").forEach(function (el) {
+      el.classList.toggle("is-active", el.getAttribute("data-vz") === v.zone);
+    });
+  }
+
+  function renderVolConeAndRisk(data) {
+    var lh = data.long_history;
+    if (!lh || !lh.available || !$("volRiskSection")) return;
+    var cone = lh.vol_cone || [];
+    var ra = lh.risk_adjusted || {};
+    if (!cone.length && !(ra.horizons && Object.keys(ra.horizons).length)) return;
+    $("volRiskSection").hidden = false;
+
+    if (cone.length && $("volConeTbody")) {
+      $("volConeTbody").innerHTML = cone.map(function (c) {
+        return '<tr><td class="tm-td-lbl">' + c.window + '</td><td><strong>' + c.current.toFixed(1) + '%</strong></td><td>' + c.min.toFixed(1) + '%</td><td>' + c.median.toFixed(1) + '%</td><td>' + c.max.toFixed(1) + '%</td><td>' + c.percentile + 'th</td></tr>';
+      }).join("");
+    }
+    if (ra.horizons && $("riskAdjTbody")) {
+      var keys = ["1y", "3y", "5y"].filter(function (k) { return ra.horizons[k]; });
+      $("riskAdjTbody").innerHTML = keys.map(function (k) {
+        var h = ra.horizons[k];
+        return '<tr><td class="tm-td-lbl">' + h.years + 'Y</td><td class="' + (h.cagr_pct >= 0 ? "is-gain" : "is-loss") + '">' + fmtSignedPct(h.cagr_pct) + '</td><td>' + h.vol_ann_pct.toFixed(1) + '%</td><td>' + fmtNum(h.sharpe, 2) + '</td><td>' + fmtNum(h.sortino, 2) + '</td><td class="is-loss">' + fmtSignedPct(h.max_dd_pct) + '</td></tr>';
+      }).join("");
+      if (ra.best_month && ra.worst_month && $("monthExtremesStrip")) {
+        $("monthExtremesStrip").textContent = "Full History Monthly Extremes — Best: " + fmtSignedPct(ra.best_month.pct) + " (" + fmtMonth(ra.best_month.month) + ")  |  Worst: " + fmtSignedPct(ra.worst_month.pct) + " (" + fmtMonth(ra.worst_month.month) + ")";
+      }
+    }
+  }
+
+  function exportHistoryCsv() {
+    if (!payload) return;
+    var hist = getHistory(payload).filter(function (d) { return d.type === "trading"; });
+    var lines = ["date,open,high,low,close,prev_close,pct_change,sma_20,sma_50,sma_200,rsi_14"];
+    hist.forEach(function (d) {
+      lines.push([d.date, d.open, d.high, d.low, d.close, d.prev_close, d.pct_change, d.sma_20, d.sma_50, d.sma_200, d.rsi_14].map(function (v) { return v === null || v === undefined ? "" : v; }).join(","));
+    });
+    var blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = ((payload.meta && payload.meta.index_id) || "nifty50") + "-history-" + ((payload.meta && payload.meta.window_end) || "latest") + ".csv";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }
+
   function checkStaleData(data) {
     var endStr = data.meta && data.meta.window_end;
     if (!endStr || !$("staleAlert")) return;
@@ -698,12 +789,36 @@
     var boundaryHtml =
       '<div class="tm-drawer-boundary"><strong>Where personal context matters:</strong> An index reading can clarify market behaviour, but it cannot know your household cash flow, goal horizon, liquidity needs, or tax position. Treat these numbers as historical orientation rather than an action trigger.</div>';
 
+    var GUIDE_SLUGS = {
+      closing:          { href: "/guides/daily-standard-deviation-sigma/", label: "Read the full guide: Daily Standard Deviation & Sigma →" },
+      temperament:      { href: "/guides/direction-vs-width-market-temperament/", label: "Read the full guide: Direction vs Width →" },
+      valuation:        { href: "/guides/march-2021-nifty-pe-shift/", label: "Read the full guide: The March 2021 NIFTY P/E Shift →" },
+      sectors:          { href: "/guides/sector-rotation-and-market-breadth/", label: "Read the full guide: Why a Flat Index Is Rarely a Flat Market →" },
+      returns:          { href: "/guides/bogle-return-decomposition/", label: "Read the full guide: Bogle's Return Decomposition →" },
+      rolling:          { href: "/guides/rolling-returns-and-sip-xirr/", label: "Read the full guide: Rolling Distributions & SIP XIRR →" },
+      drawdown:         { href: "/guides/underwater-curves-intra-year-drawdowns/", label: "Read the full guide: Underwater Curves & Intra-Year Dips →" },
+      drawdown_tracker: { href: "/guides/underwater-curves-intra-year-drawdowns/", label: "Read the full guide: Underwater Curves & Intra-Year Dips →" },
+      conditional:      { href: "/guides/reading-conditional-historical-ranges/", label: "Read the full guide: Reading Conditional Historical Ranges →" },
+      vol_cone:         { href: "/guides/implied-vs-realised-volatility-india-vix/", label: "Read the full guide: Implied vs Realised Volatility →" },
+      risk_adj:         { href: "/guides/absolute-cagr-xirr/", label: "Read the full guide: How to Read a Return →" },
+      sma20:            { href: "/guides/waterfall-calendar-bridges-moving-averages/", label: "Read the full guide: Waterfall Calendar & Moving Averages →" },
+      sma50:            { href: "/guides/waterfall-calendar-bridges-moving-averages/", label: "Read the full guide: Waterfall Calendar & Moving Averages →" },
+      sma200:           { href: "/guides/waterfall-calendar-bridges-moving-averages/", label: "Read the full guide: Waterfall Calendar & Moving Averages →" },
+      monthly:          { href: "/guides/rolling-returns-and-sip-xirr/", label: "Read the full guide: Rolling Distributions & SIP XIRR →" },
+      weekday:          { href: "/guides/rsi-tail-days-streaks-weekday-patterns/", label: "Read the full guide: RSI, Tail Days & Weekday Patterns →" },
+      streaks:          { href: "/guides/rsi-tail-days-streaks-weekday-patterns/", label: "Read the full guide: RSI, Tail Days & Weekday Patterns →" },
+      dispersion:       { href: "/guides/rsi-tail-days-streaks-weekday-patterns/", label: "Read the full guide: RSI, Tail Days & Weekday Patterns →" },
+      methodology:      { href: "/methodology/", label: "Open full Methodology & Data Trust page →" }
+    };
+
     function compose(kicker, title, metrics, recognition, objection, mechanism, question) {
       var mHtml = metrics && metrics.length
         ? '<div class="tm-drawer-metrics">' + metrics.map(function (x) {
             return '<div class="tm-dm-box"><span>' + x[0] + '</span><strong class="mono">' + x[1] + '</strong></div>';
           }).join("") + '</div>'
         : "";
+      var g = GUIDE_SLUGS[topic];
+      var guideHtml = g ? '<a class="tm-drawer-guide-link" href="' + g.href + '">' + g.label + '</a>' : "";
       return {
         kicker: kicker,
         title: title,
@@ -712,10 +827,47 @@
           '<div class="tm-drawer-section"><h4>Why the headline can mislead</h4><p>' + objection + '</p></div>' +
           '<div class="tm-drawer-section"><h4>How the mechanism works</h4><p>' + mechanism + '</p></div>' +
           '<div class="tm-drawer-question">' + question + '</div>' +
+          guideHtml +
           boundaryHtml
       };
     }
 
+
+
+    if (topic === "valuation") {
+      var val = (data.analytics && data.analytics.valuation) || {};
+      return compose(
+        "3-PILLAR VALUATION CONTEXT",
+        "Reading P/E, P/B & Dividend Yield Together",
+        [
+          ["Trailing P/E", val.pe ? (fmtNum(val.pe.current, 2) + "× (" + val.pe.percentile + "th pct)") : "—"],
+          ["Post-2021 Median P/E", val.pe ? (fmtNum(val.pe.median, 2) + "×") : "—"],
+          ["Price-to-Book (P/B)", val.pb ? (fmtNum(val.pb.current, 2) + "×") : "—"],
+          ["Dividend Yield", val.div_yield ? (fmtNum(val.div_yield.current, 2) + "%") : "—"]
+        ],
+        "NIFTY 50 currently sits in the " + (val.zone || "current") + " zone against its post-March 2021 consolidated earnings baseline. Showing P/E, P/B, and Dividend Yield side by side prevents any single temporarily distorted metric from dominating the picture.",
+        "Comparing today's NIFTY P/E against a 15-year average that blends pre-March 2021 standalone earnings with post-March 2021 consolidated earnings can make current multiples look artificially low. Likewise, during earnings collapses (such as UK FTSE 100 in 2020), trailing P/E spikes right near market bottoms.",
+        "Valuation percentiles describe where today's multiple sits relative to its own apples-to-apples history — Compressed (<25th), Near Median (25–60th), Above Median (60–85th), or Historically Stretched (>85th) — without turning a multiple into a buy or sell signal.",
+        "When you see a headline P/E chart anywhere, do you check whether its earnings basis is apples-to-apples and whether P/B and dividend yield tell a consistent story?"
+      );
+    }
+
+    if (topic === "vol_cone" || topic === "risk_adj") {
+      return compose(
+        topic === "vol_cone" ? "REALISED VOLATILITY CONE" : "RISK-ADJUSTED & TAIL SUMMARY",
+        topic === "vol_cone" ? "Comparing Today's Volatility Across Time Horizons" : "Return Per Unit of Volatility (Sharpe & Sortino)",
+        [
+          ["Risk-Free Proxy", "6.5% p.a. (T-Bill)"],
+          ["History Depth", (data.long_history && data.long_history.meta) ? (data.long_history.meta.years_covered + " years") : "—"]
+        ],
+        topic === "vol_cone"
+          ? "Short-term 1-month volatility swings widely from quiet spells to sudden storms, whereas 12-month realized volatility clusters in a much tighter band. The volatility cone shows where each horizon sits against its own full historical range."
+          : "Sharpe compares excess return (above a 6.5% risk-free proxy) against total volatility, while Sortino penalizes only downside volatility. Together with Max Drawdown, they show how much turbulence accompanied historical returns.",
+        "A single high or low short-term ratio rarely persists unchanged; one strong or weak quarter can swing a 1-year Sharpe ratio dramatically.",
+        "Reading volatility across multiple horizons and pairing returns with downside risk keeps expectations grounded in the actual trade-off between compounding and discomfort.",
+        "Does your portfolio horizon match the multi-year window over which risk-adjusted equity behaviour becomes steadier?"
+      );
+    }
 
     if (topic === "methodology") {
       var lhM = (data.long_history && data.long_history.meta) || {};
@@ -924,6 +1076,8 @@
     setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
   });
 
+  if ($("btnExportCsv")) $("btnExportCsv").addEventListener("click", exportHistoryCsv);
+  if ($("btnPrintPdf")) $("btnPrintPdf").addEventListener("click", function () { window.print(); });
   $("btnDrawerClose").addEventListener("click", closeDrawer);
   $("drawerBackdrop").addEventListener("click", closeDrawer);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });
@@ -1035,7 +1189,10 @@
       renderWeekdayMatrix(data);
       renderBottomCards(data);
       checkStaleData(data);
+      renderHero3mChart(data);
+      renderValuation(data);
       renderLongHistory(data);
+      renderVolConeAndRisk(data);
     })
     .catch(function (err) {
       var al = $("tmAlert");
