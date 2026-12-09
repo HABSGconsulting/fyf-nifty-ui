@@ -1,6 +1,38 @@
-// FYF Markets Terminal — Drawer Insights & End-of-Insight Guide Links
+// FYF Markets Terminal — 2-Axis Temperament Polish & Drawer Guide CTAs
 (function () {
+  function syncTemperamentAxes() {
+    const dirEl = document.getElementById("axisDirVal");
+    const widthEl = document.getElementById("axisWidthVal");
+    const avgEl = document.getElementById("statAvgSwing");
+    const normEl = document.getElementById("statNormSwing");
+    const ddEl = document.getElementById("statDrawdown");
+    const copyEl = document.getElementById("regimeCopy");
+
+    if (dirEl && copyEl) {
+      const m = (copyEl.textContent || "").match(/moved\s+(?:up|down)?\s*([+-]?[0-9.]+%)/i);
+      const dip = ddEl ? (ddEl.textContent || "").trim() : "";
+      dirEl.textContent = (m ? "30D " + m[1] : "30D Path") + (dip ? " · Dip " + dip : "");
+    }
+    if (widthEl && avgEl && normEl) {
+      const aNum = parseFloat((avgEl.textContent || "").replace(/[^0-9.]/g, ""));
+      const nNum = parseFloat((normEl.textContent || "").replace(/[^0-9.]/g, ""));
+      if (aNum > 0 && nNum > 0) {
+        widthEl.textContent = (aNum / nNum).toFixed(2) + "× 1Y norm (" + Math.round(aNum) + " vs " + Math.round(nNum) + " pts)";
+      }
+    }
+  }
+
   const INSIGHT_SPECS = {
+    temperament: {
+      kicker: "2-AXIS MARKET TEMPERAMENT",
+      title: "Direction vs Swing Width Explained",
+      what: "Separates where the index went over 30 trading sessions (Direction & deepest dip) from how wide daily price swings were compared to the 1-year average (Width).",
+      mislead: "An 'Elevated Swings' reading does not mean a falling market—an index can advance over a month while still posting wider day-to-day ranges or interim pullbacks.",
+      mechanism: "Crossing 30-day direction with the swing multiple (30D average swing vs 1Y normal swing) clarifies whether the climb has been smooth or choppy.",
+      prompt: "When daily ranges are wider than normal even during an advance, how well does your time horizon match the routine bumps along the way?",
+      guideHref: "/guides/direction-vs-width-market-temperament/",
+      guideLabel: "Read the full guide: Direction vs Width →"
+    },
     missing_best: {
       kicker: "BEHAVIOURAL REALITY",
       title: "Cost of Missing the Best Days Explained",
@@ -80,13 +112,21 @@
   }
 
   document.addEventListener("click", function (ev) {
-    const trigger = ev.target.closest("[data-drawer-btn]");
+    const trigger = ev.target.closest("[data-drawer-btn], [data-drawer]");
     if (!trigger) return;
-    const key = trigger.getAttribute("data-drawer-btn");
+    const key = trigger.getAttribute("data-drawer-btn") || trigger.getAttribute("data-drawer");
     if (INSIGHT_SPECS[key]) {
       setTimeout(function () {
         renderDrawerContent(key);
-      }, 20);
+      }, 25);
     }
   });
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", syncTemperamentAxes);
+  } else {
+    syncTemperamentAxes();
+  }
+  setTimeout(syncTemperamentAxes, 500);
+  setTimeout(syncTemperamentAxes, 1500);
 })();
