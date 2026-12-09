@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>सामान्य हलचल बनाम बड़े उतार-चढ़ाव: दैनिक मानक विचलन को समझना — Markets by Fund Your Freedom</title>
+  <meta name="description" content="दैनिक मानक विचलन (सिग्मा) की सहायता से यह कैसे देखें कि आज की निफ्टी 50 हलचल सामान्य गति है या कोई असामान्य सत्र।" />
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/daily-standard-deviation-sigma/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=7" />
+  <link rel="stylesheet" href="/guides/guides.css?v=1" />
+</head>
+<body class="tm-body gd-page">
+  <div class="tm-strip">
+    <div class="tm-strip-inner">
+      <span><strong>Markets Knowledge Library</strong> · Independent Educational Guides for NIFTY 50 &amp; Market Data</span>
+      <span><a href="/">← Back to Live Terminal</a></span>
+    </div>
+  </div>
+  <header class="tm-header">
+    <div class="tm-header-inner">
+      <a class="tm-brand" href="/">
+        <span class="tm-brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="19" width="5" height="9" rx="1.5" fill="#9EE6DA"/>
+            <rect x="12.5" y="13" width="5" height="15" rx="1.5" fill="#FAF7F2"/>
+            <rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F59E0B"/>
+            <path d="M5 14L15 8.5L24.5 4" stroke="#9EE6DA" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>
+          <strong>Markets</strong>
+          <small>फ़ंड योर फ़्रीडम द्वारा</small>
+        </span>
+      </a>
+      <nav class="gd-nav" aria-label="Library navigation">
+        <a href="/hi/guides/">सभी मार्गदर्शिकाएँ</a>
+        <a href="/hi/methodology/">कार्यप्रणाली</a>
+        <a href="/hi/glossary/">शब्दकोश</a>
+        <a class="gd-lang-pill" href="/guides/daily-standard-deviation-sigma/">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="gd-main">
+    <article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Foundations</span><span>टर्मिनल: <a href="/#hero-quote">Closing Level &amp; Sigma</a></span><span>· समीक्षा 2026-12-09</span></div><h1>सामान्य हलचल बनाम बड़े उतार-चढ़ाव: दैनिक मानक विचलन को समझना</h1>
+<p><em></em></p>
+<p>आज निफ्टी 50 में 1.1% की गिरावट आई, और पारिवारिक वॉट्सऐप समूह में मोटे अक्षरों में "क्रैश!" लिखा फ़ॉरवर्ड आ गया जबकि लाल टिकर 280 अंक नीचे दिखा रहा है।</p>
+<p>उत्तर देने से पहले एक प्रश्न पर रुकें: <strong></strong></p>
+<p>दैनिक <a href=""></a>—जिसे <a href=""></a> (σ) लिखते हैं—यह मापता है कि दैनिक प्रतिशत बदलाव अपने औसत (जो दैनिक स्तर पर लगभग समतल रहता है) के आसपास सामान्यतः कितना फैलते हैं।</p>
+<h2>एक दिन के आकार को पढ़ना</h2>
+<p>सिग्मा को एक सामान्य दिन का पैमाना समझें। यदि हालिया दैनिक मानक विचलन लगभग 0.9% है, तो ±1σ सत्र लगभग −0.9% से +0.9% तक फैलता है—₹1,00,000 पर लगभग <strong></strong> ऊपर या नीचे (<em></em>)। 1.1% की गिरावट लगभग 1.2σ है: एक सक्रिय सत्र, पर अपने आप में क्रैश नहीं।</p>
+<ul>
+<li><strong></strong> रोज़ की स्वाभाविक गति (घंटाकार वक्र मानें तो लगभग तीन में से दो दिन)।</li>
+<li><strong></strong> सक्रिय सत्र जो सामान्यतः हर तिमाही में दिखते हैं (घंटाकार वक्र में लगभग चार में से एक दिन)।</li>
+<li><strong></strong> बड़े उतार-चढ़ाव (घंटाकार वक्र में लगभग बीस में एक दिन, यद्यपि वास्तविक झटकों में संख्या भिन्न हो सकती है)।</li>
+</ul>
+<p>टर्मिनल पर क्लोजिंग लेवल कार्ड के भीतर <strong></strong> आज की हलचल की तुलना 1-वर्षीय (252 सत्रों के) दैनिक मानक विचलन से करता है।</p>
+<h2>जहाँ सिग्मा भ्रमित कर सकता है</h2>
+<p>सिग्मा आकार बताता है, दिशा या सुरक्षा नहीं। पहला, <strong></strong>: क्योंकि बाजारों में <a href=""></a> होती है, 3σ या 4σ जैसे बड़े झटके अनुमान से अधिक बार आते हैं और अशांत दौर में पास-पास दिखते हैं। दूसरा, <strong></strong>: 0.7%, 0.8%, 0.6% और 0.9% की चार गिरावटें अलग-अलग सामान्य दिखती हैं, पर गुरुवार बंद होने तक मिलकर लगभग <strong></strong> हो जाती हैं।</p>
+<h2>वापस वॉट्सऐप फ़ॉरवर्ड पर</h2>
+<p>280 अंक बड़ा इसलिए दिखता है क्योंकि सूचकांक का स्तर ऊँचा है, और फ़ॉरवर्ड घबराहट मापता है, पैमाना नहीं। सामान्य दैनिक आकार से तुलना करने पर एक सक्रिय सत्र अपने सही अनुपात में दिखता है।</p>
+<h2>रखने योग्य एक प्रश्न</h2>
+<p><em></em></p>
+<p><strong></strong> सिग्मा हलचल का आकार मापता है, कल की दिशा या सुरक्षा नहीं। <strong></strong> <a href=""></a></p>
+<hr class="gd-hr"/>
+<p><em></em></p></article>
+  </main>
+  <footer class="tm-footer">
+    <div class="tm-footer-inner">
+      <p class="tm-disc">यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है। पिछला प्रदर्शन भविष्य में भी बना रहे, यह आवश्यक नहीं है। यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</p>
+      <p class="tm-sub"><strong>Akhilesh Gururani</strong> · AMFI-Registered Mutual Fund Distributor (ARN-76668 · EUIN E-136766) · <code>markets.fundyourfreedom.in</code></p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var t = localStorage.getItem("fyf_tm_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</body>
+</html>

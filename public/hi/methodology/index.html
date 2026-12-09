@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>कार्यप्रणाली — Markets by Fund Your Freedom</title>
+  <meta name="description" content="बाजार टर्मिनल की गणना विधि और सीमाएँ।" />
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/methodology/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=7" />
+  <link rel="stylesheet" href="/guides/guides.css?v=1" />
+</head>
+<body class="tm-body gd-page">
+  <div class="tm-strip">
+    <div class="tm-strip-inner">
+      <span><strong>Markets Knowledge Library</strong> · Independent Educational Guides for NIFTY 50 &amp; Market Data</span>
+      <span><a href="/">← Back to Live Terminal</a></span>
+    </div>
+  </div>
+  <header class="tm-header">
+    <div class="tm-header-inner">
+      <a class="tm-brand" href="/">
+        <span class="tm-brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="19" width="5" height="9" rx="1.5" fill="#9EE6DA"/>
+            <rect x="12.5" y="13" width="5" height="15" rx="1.5" fill="#FAF7F2"/>
+            <rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F59E0B"/>
+            <path d="M5 14L15 8.5L24.5 4" stroke="#9EE6DA" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>
+          <strong>Markets</strong>
+          <small>फ़ंड योर फ़्रीडम द्वारा</small>
+        </span>
+      </a>
+      <nav class="gd-nav" aria-label="Library navigation">
+        <a href="/hi/guides/">सभी मार्गदर्शिकाएँ</a>
+        <a href="/hi/methodology/">कार्यप्रणाली</a>
+        <a href="/hi/glossary/">शब्दकोश</a>
+        <a class="gd-lang-pill" href="/methodology/">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="gd-main">
+    <article class="gd-article">
+      <div class="gd-meta-bar"><span class="gd-badge">कार्यप्रणाली और विवरण</span><span>समीक्षा 2026-12-09</span></div>
+      <h1>कार्यप्रणाली, आँकड़ा स्रोत और सीमाएँ</h1>
+      <p><code>markets.fundyourfreedom.in</code> पर प्रदर्शित प्रत्येक आँकड़ा दैनिक अभिलेखों और ऐतिहासिक आँकड़ों से तय नियमों के अनुसार तैयार किया जाता है।</p>
+      <h2>प्रमुख माप और अवधियाँ</h2>
+      <ul>
+        <li><strong>सिग्मा नॉर्मलसी बैंड:</strong> आज के दैनिक प्रतिशत बदलाव की तुलना 1-वर्षीय (252 सत्रों के) दैनिक मानक विचलन से करता है।</li>
+        <li><strong>2-अक्षीय बाजार स्वभाव:</strong> 30-सत्रीय दिशा (बढ़त ≥ +0.5%, समतल −0.5% से +0.5% के बीच, गिरावट ≤ −0.5%) को 252-सत्रीय औसत की तुलना में 30-सत्रीय दैनिक विस्तार (शांत &lt;0.75×, उच्च विस्तार 0.75×–&lt;1.5×, अत्यधिक विस्तार ≥1.5×) के साथ जोड़ता है।</li>
+        <li><strong>मूल्यांकन संदर्भ (अप्रैल 2021 के बाद):</strong> पृथक और समेकित आय के अंतर से बचने के लिए अप्रैल 2021 के बाद के आँकड़ों का संदर्भ रखता है।</li>
+      </ul>
+      <p>यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है; यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</p>
+    </article>
+  </main>
+  <footer class="tm-footer">
+    <div class="tm-footer-inner">
+      <p class="tm-disc">यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है। पिछला प्रदर्शन भविष्य में भी बना रहे, यह आवश्यक नहीं है। यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</p>
+      <p class="tm-sub"><strong>Akhilesh Gururani</strong> · AMFI-Registered Mutual Fund Distributor (ARN-76668 · EUIN E-136766) · <code>markets.fundyourfreedom.in</code></p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var t = localStorage.getItem("fyf_tm_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market — Markets by Fund Your Freedom</title>
+  <meta name="description" content="How four market participants keep cash and futures prices aligned, why a futures premium is mostly a financing mechanic, and why direction-hedged spreads are not risk-free." />
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/futures-hedgers-speculators-arbitrageurs/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css?v=7" />
+  <link rel="stylesheet" href="/guides/guides.css?v=1" />
+</head>
+<body class="tm-body gd-page">
+  <div class="tm-strip">
+    <div class="tm-strip-inner">
+      <span><strong>Markets Knowledge Library</strong> · Independent Educational Guides for NIFTY 50 &amp; Market Data</span>
+      <span><a href="/">← Back to Live Terminal</a></span>
+    </div>
+  </div>
+  <header class="tm-header">
+    <div class="tm-header-inner">
+      <a class="tm-brand" href="/">
+        <span class="tm-brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="19" width="5" height="9" rx="1.5" fill="#9EE6DA"/>
+            <rect x="12.5" y="13" width="5" height="15" rx="1.5" fill="#FAF7F2"/>
+            <rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F59E0B"/>
+            <path d="M5 14L15 8.5L24.5 4" stroke="#9EE6DA" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>
+          <strong>Markets</strong>
+          <small>By Fund Your Freedom</small>
+        </span>
+      </a>
+      <nav class="gd-nav" aria-label="Library navigation">
+        <a href="/guides/">All Guides</a>
+        <a href="/methodology/">Methodology</a>
+        <a href="/glossary/">Glossary</a>
+        <a class="gd-lang-pill" href="/hi/guides/futures-hedgers-speculators-arbitrageurs/">हिंदी</a>
+      </nav>
+    </div>
+  </header>
+  <main class="gd-main">
+    <article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Volatility &amp; Risk</span><span>Terminal: <a href="/#volRiskSection">Volatility &amp; Risk</a></span><span>· Reviewed 2026-12-09</span></div><h1>Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market</h1>
+<p><em></em></p>
+<p>At morning chai, a colleague looks at the market screen and says, "If futures contracts are bets on where the index goes next, why does the futures price never wander far from the NIFTY 50 itself—and why is it usually sitting 100 or 120 points higher?"</p>
+<p>That raises a plain puzzle: <strong></strong></p>
+<p>The futures premium—also called the <a href=""></a>—is simply the futures price minus the spot price. In most sessions, that premium is mostly a financing mechanic called <a href=""></a>, held in place by four distinct groups sharing one price chain.</p>
+<h2>Four Participants, One Price Chain</h2>
+<p>Every day across the cash and derivatives markets, four groups interact:</p>
+<ul>
+<li><strong></strong> buy or sell shares in the cash market to own businesses over years.</li>
+<li><strong></strong> use futures to offset price risk on portfolios they already hold—for example, an institution selling index futures to cushion a portfolio for a month without selling its underlying shares.</li>
+<li><strong></strong> take directional positions on whether prices will rise or fall over short windows.</li>
+<li><strong></strong> watch for gaps between cash and futures prices, buying the cheaper leg and selling the dearer one at the same time.</li>
+</ul>
+<p>Hedgers and speculators often take opposite sides of price risk, while arbitrageurs keep the futures price tethered near spot plus carry.</p>
+<h2>Why Futures Usually Trade Above Spot</h2>
+<p>Buying shares in the cash market requires paying the full amount upfront. Buying a futures contract requires only a partial margin deposit, letting the futures buyer keep the remaining cash earning short-term interest until expiry. To keep both routes fair, futures usually trade above spot by roughly that short-term interest cost, minus any expected dividends before expiry.</p>
+<p>On an illustrative 25,000 spot index with 30 days to expiry and an assumed 6% annual short-term rate (<em></em>), one month of carry is <code>25,000 × 6% × (30 ÷ 365) ≈ 123 points</code> (expected dividends before expiry would trim a few points off fair value).</p>
+<p>In a single-stock example (<em></em>), suppose a share trades at <strong></strong> in cash while its one-month future trades at <strong></strong>. One month of funding costs roughly <strong></strong>, leaving about <strong></strong> above fair carry before brokerage, taxes, and margin costs. An arbitrageur buys the share at ₹1,000 and sells the future at ₹1,007: whether the share finishes at ₹1,150 (+₹150 cash, −₹143 future) or ₹900 (−₹100 cash, +₹107 future), the outcome is <strong></strong> before brokerage, taxes, and margin expenses.</p>
+<p>Higher short-term interest rates raise carry and widen fair premiums; <a href=""></a> is not inside the carry formula, yet choppy stretches often bring heavier demand for leveraged positions and tighter limits on arbitrage capital, which can push the basis either way. In India, some mutual fund schemes—arbitrage funds—use cash-futures spreads as one part of their strategy alongside short-term debt and cash held as margin. <em></em></p>
+<h2>Where Direction-Hedged Thinking Misleads</h2>
+<p>Direction-hedged does not mean risk-free. Because the short futures leg is marked to market daily, a sharp mid-month rally can trigger cash margin calls before the offsetting spot gain is realised. During sudden selloffs, futures can briefly trade below spot (a discount); while a held-to-expiry position still converges at expiry, anyone forced to unwind early or roll into the next month's contract when the new spread is narrower can earn far less than expected—alongside funding, brokerage, tax, and margin-instrument risks.</p>
+<h2>Back to the Morning Screen</h2>
+<p>That 120-point futures gap your colleague noticed is not a collective forecast of next month's market—it is mostly one month's financing cost kept in line by arbitrageurs, and it shrinks steadily toward zero as expiry approaches.</p>
+<h2>One Question to Keep</h2>
+<p><em></em></p>
+<p><strong></strong> Futures basis reflects financing and positioning mechanics; it cannot tell you where the index will close next month. <strong></strong> <a href=""></a> · <a href=""></a> <em></em>.</p>
+<hr class="gd-hr"/>
+<p><em></em></p></article>
+  </main>
+  <footer class="tm-footer">
+    <div class="tm-footer-inner">
+      <p class="tm-disc">For general educational purposes only. Past performance may or may not be sustained in the future. Not personalised financial, investment, or tax advice.</p>
+      <p class="tm-sub"><strong>Akhilesh Gururani</strong> · AMFI-Registered Mutual Fund Distributor (ARN-76668 · EUIN E-136766) · <code>markets.fundyourfreedom.in</code></p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var t = localStorage.getItem("fyf_tm_theme");
+      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</body>
+</html>
