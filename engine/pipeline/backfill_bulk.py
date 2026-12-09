@@ -1,7 +1,6 @@
 import os
 import io
 import json
-import sys
 import logging
 import argparse
 from datetime import datetime, date, timedelta
@@ -11,10 +10,10 @@ import requests
 import yfinance as yf
 import pandas as pd
 
-SNAPSHOT_DIR = os.path.join(
-    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-    "data", "snapshots"
-)
+PIPELINE_DIR = os.path.dirname(os.path.abspath(__file__))
+REPO_ROOT = os.path.dirname(PIPELINE_DIR)
+CONFIG_PATH = os.environ.get("FYF_INDEX_CONFIG") or os.path.join(REPO_ROOT, "config", "index_config.json")
+SNAPSHOT_DIR = os.environ.get("FYF_SNAPSHOT_DIR") or os.path.join(REPO_ROOT, "data", "snapshots")
 os.makedirs(SNAPSHOT_DIR, exist_ok=True)
 
 DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
@@ -28,9 +27,16 @@ logging.basicConfig(
 log = logging.getLogger("backfill_bulk")
 
 
-def _fetch_from_yfinance(start: date, end: date) -> pd.DataFrame:
+def load_config() -> dict:
+    if os.path.isfile(CONFIG_PATH):
+        with open(CONFIG_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    return {"ticker": "^NSEI", "stooq_symbol": "^nif", "display_name": "NIFTY 50"}
+
+
+def _fetch_from_yfinance(ticker_sym: str, start: date, end: date) -> pd.DataFrame:
     end_exclusive = end + timedelta(days=1)
-    ticker = yf.Ticker("^NSEI")
+    ticker = yf.Ticker(ticker_sym)
     df = ticker.history(
         start=start.strftime("%Y-%m-%d"),
         end=end_exclusive.strftime("%Y-%m-%d"),
@@ -49,9 +55,12 @@ def _fetch_from_yfinance(start: date, end: date) -> pd.DataFrame:
     return out
 
 
-def _fetch_from_stooq(start: date, end: date) -> pd.DataFrame:
-    url = f"https://stooq.com/q/d/l/?s=%5Enif&d1={start.strftime('%Y%m%d')}&d2={end.strftime('%Y%m%d')}&i=d"
-    log.info("[stooq] Fetching ^NIF bulk CSV: %s to %s", start, end)
+def _fetch_from_stooq(stooq_sym: str, start: date, end: date) -> pd.DataFrame:
+    if not stooq_sym:
+        return pd.DataFrame()
+    sym_enc = requests.utils.quote(stooq_sym, safe="")
+    url = f"https://stooq.com/q/d/l/?s={sym_enc}&d1={start.strftime('%Y%m%d')}&d2={end.strftime('%Y%m%d')}&i=d"
+    log.info("[stooq] Fetching %s bulk CSV: %s to %s", stooq_sym, start, end)
     resp = requests.get(
         url,
         timeout=20,
@@ -73,23 +82,25 @@ def _fetch_from_stooq(start: date, end: date) -> pd.DataFrame:
     return df[["Open", "High", "Low", "Close", "Volume"]]
 
 
-def fetch_bulk(start: date, end: date) -> tuple[pd.DataFrame, str]:
+def fetch_bulk(cfg: dict, start: date, end: date) -> tuple[pd.DataFrame, str]:
+    ticker_sym = cfg.get("ticker", "^NSEI")
+    stooq_sym = cfg.get("stooq_symbol", "^nif")
     try:
-        log.info("[yfinance] Fetching ^NSEI bulk: %s to %s", start, end)
-        df = _fetch_from_yfinance(start, end)
+        log.info("[yfinance] Fetching %s bulk: %s to %s", ticker_sym, start, end)
+        df = _fetch_from_yfinance(ticker_sym, start, end)
         if not df.empty:
             log.info("[yfinance] Got %d trading days", len(df))
             return df, "yfinance_bulk"
-        log.warning("[yfinance] Returned empty dataframe for %s to %s", start, end)
+        log.warning("[yfinance] Returned empty dataframe for %s (%s to %s)", ticker_sym, start, end)
     except Exception as exc:
         log.warning("[yfinance] Bulk fetch failed (%s); falling back to Stooq", exc)
 
-    df_stooq = _fetch_from_stooq(start, end)
+    df_stooq = _fetch_from_stooq(stooq_sym, start, end)
     if not df_stooq.empty:
         log.info("[stooq] Got %d trading days", len(df_stooq))
         return df_stooq, "stooq_bulk"
 
-    log.error("No bulk data returned for ^NSEI (%s to %s) from yfinance or Stooq", start, end)
+    log.error("No bulk data returned for %s (%s to %s)", ticker_sym, start, end)
     return pd.DataFrame(), "none"
 
 
@@ -167,21 +178,20 @@ def write_snapshot(
 
 
 def main():
-    parser = argparse.ArgumentParser(
-        description="Bulk-backfill NIFTY 50 snapshots with yfinance + Stooq fallback."
-    )
+    parser = argparse.ArgumentParser(description="Modular bulk-backfill for index snapshots.")
     parser.add_argument("--start", required=True, help="Start date YYYY-MM-DD (inclusive)")
     parser.add_argument("--end", required=True, help="End date YYYY-MM-DD (inclusive)")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
+    cfg = load_config()
     start = datetime.strptime(args.start, "%Y-%m-%d").date()
     end = datetime.strptime(args.end, "%Y-%m-%d").date()
     if start > end:
         log.info("Start date %s is after end date %s; nothing to backfill.", start, end)
         return
 
-    df, source_tag = fetch_bulk(start, end)
+    df, source_tag = fetch_bulk(cfg, start, end)
     if df.empty:
         log.warning("Bulk backfill skipped (no rows returned for %s to %s).", start, end)
         return
@@ -202,7 +212,6 @@ def main():
     for target_date, row in df.iterrows():
         snap_path = os.path.join(SNAPSHOT_DIR, f"{target_date.strftime('%Y-%m-%d')}.json")
         if os.path.exists(snap_path):
-            log.info("Already exists, skipping: %s", snap_path)
             with open(snap_path, encoding="utf-8") as f:
                 prev_close = json.load(f).get("close")
             skipped += 1
@@ -212,7 +221,7 @@ def main():
         prev_close = round(float(row["Close"]), 2)
         written += 1
 
-    log.info("Done. Written: %d  Skipped (already existed): %d", written, skipped)
+    log.info("Done. Written: %d  Skipped: %d", written, skipped)
 
 
 if __name__ == "__main__":

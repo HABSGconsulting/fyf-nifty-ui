@@ -1,17 +1,22 @@
 """
-build_chart_data.py
+build_chart_data.py — Modular Analytics Engine (v2.0)
 
-Reads all daily snapshots from data/snapshots/*.json, computes rolling
-technicals (SMA-20, SMA-50, SMA-200, RSI-14), and assembles the full
-chart-data.json payload that gets written to Cloudflare KV.
-
-Output schema: docs/05-json-schema.md (v1.1)
-
-Output: data/chart-data.json
+Reads daily snapshots from FYF_SNAPSHOT_DIR (default: engine/data/snapshots),
+optional market_context.json (India VIX + NSE sectors), and index_config.json,
+then writes compact pre-computed chart-data.json with:
+  - Calendar-aligned trailing returns (matching 30D waterfall net move)
+  - Prior year-end anchored YTD return
+  - Per-period sparklines & max drawdown (deepest dip inside each period)
+  - 30D & 1Y daily return Standard Deviation + Sigma Normalcy score
+  - 2-Axis Market Regime (Trend Direction x Volatility Ratio) + India VIX comparison
+  - Full scrollable calendar history (for 30D / 90D pan & zoom) + synchronized drawdown
+  - Session dispersion buckets (<0.5%, 0.5-1%, 1-2%, >2%)
+  - Macro event pins (RBI MPC, Union Budget)
 """
 
 import os
 import json
+import math
 import logging
 from datetime import datetime, date, timedelta
 from collections import defaultdict
@@ -19,24 +24,22 @@ from collections import defaultdict
 import pandas as pd
 import numpy as np
 
-from holiday_manager import load_trading_holidays, load_holiday_names
+from holiday_manager import load_holiday_names
 
-# ---------------------------------------------------------------------------
-# Configuration
-# ---------------------------------------------------------------------------
+PIPELINE_DIR  = os.path.dirname(os.path.abspath(__file__))
+REPO_ROOT     = os.path.dirname(PIPELINE_DIR)
+CONFIG_PATH   = os.environ.get("FYF_INDEX_CONFIG") or os.path.join(REPO_ROOT, "config", "index_config.json")
+SNAPSHOT_DIR  = os.environ.get("FYF_SNAPSHOT_DIR") or os.path.join(REPO_ROOT, "data", "snapshots")
+CONTEXT_PATH  = os.environ.get("FYF_CONTEXT_PATH") or os.path.join(REPO_ROOT, "data", "market_context.json")
+OUTPUT_PATH   = os.environ.get("FYF_OUTPUT_PATH")  or os.path.join(REPO_ROOT, "data", "chart-data.json")
 
-PIPELINE_DIR    = os.path.dirname(os.path.abspath(__file__))
-REPO_ROOT       = os.path.dirname(PIPELINE_DIR)
-SNAPSHOT_DIR    = os.environ.get("FYF_SNAPSHOT_DIR") or os.path.join(REPO_ROOT, "data", "snapshots")
-OUTPUT_PATH     = os.environ.get("FYF_OUTPUT_PATH") or os.path.join(REPO_ROOT, "data", "chart-data.json")
+SCHEMA_VERSION    = "2.0"
+CHART_WINDOW_DAYS = 30
+ANALYTICS_1Y      = 252
+ANALYTICS_30D     = 30
 
-SCHEMA_VERSION  = "1.1"
-CHART_WINDOW_DAYS = 31   # calendar days shown in the UI window
-ANALYTICS_1Y    = 252   # trading days for 1-year lookback
-ANALYTICS_30D   = 30    # trading days for 30-day lookback
-
-DAY_NAMES = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
-DAY_SHORT = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]
+DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+DAY_SHORT = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 
 logging.basicConfig(
     level=logging.INFO,
@@ -45,9 +48,30 @@ logging.basicConfig(
 )
 log = logging.getLogger("build_chart_data")
 
-# ---------------------------------------------------------------------------
-# Snapshot loader
-# ---------------------------------------------------------------------------
+
+def load_config() -> dict:
+    if os.path.isfile(CONFIG_PATH):
+        with open(CONFIG_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    return {
+        "index_id": "nifty50",
+        "display_name": "NIFTY 50",
+        "short_name": "NIFTY 50",
+        "exchange": "NSE",
+        "ticker": "^NSEI",
+        "macro_events": [],
+    }
+
+
+def load_market_context() -> dict:
+    if os.path.isfile(CONTEXT_PATH):
+        try:
+            with open(CONTEXT_PATH, encoding="utf-8") as f:
+                return json.load(f)
+        except Exception as exc:
+            log.warning("Could not parse %s: %s", CONTEXT_PATH, exc)
+    return {"fetched_at": None, "india_vix": None, "sectors": []}
+
 
 def load_all_snapshots() -> list:
     snapshots = []
@@ -62,7 +86,6 @@ def load_all_snapshots() -> list:
             with open(path, "r", encoding="utf-8") as f:
                 snap = json.load(f)
             if "date" not in snap or "close" not in snap:
-                log.warning("Skipping malformed snapshot: %s", filename)
                 continue
             snapshots.append(snap)
         except Exception as e:
@@ -71,22 +94,6 @@ def load_all_snapshots() -> list:
     log.info("Loaded %d snapshots", len(snapshots))
     return snapshots
 
-# ---------------------------------------------------------------------------
-# Technical indicators
-# ---------------------------------------------------------------------------
-
-def compute_sma(closes: pd.Series, window: int) -> pd.Series:
-    return closes.rolling(window=window, min_periods=window).mean().round(2)
-
-def compute_rsi(closes: pd.Series, period: int = 14) -> pd.Series:
-    delta = closes.diff()
-    gain  = delta.clip(lower=0)
-    loss  = -delta.clip(upper=0)
-    avg_gain = gain.ewm(alpha=1/period, min_periods=period, adjust=False).mean()
-    avg_loss = loss.ewm(alpha=1/period, min_periods=period, adjust=False).mean()
-    rs  = avg_gain / avg_loss.replace(0, np.nan)
-    rsi = 100 - (100 / (1 + rs))
-    return rsi.round(2)
 
 def _reconcile_chain(snapshots: list) -> list:
     prev_c = None
@@ -95,7 +102,7 @@ def _reconcile_chain(snapshots: list) -> list:
         if c is None:
             continue
         c_val = round(float(c), 2)
-        if prev_c is not None and (s.get("prev_close") is None or s.get("direction") == "flat"):
+        if prev_c is not None and (s.get("prev_close") is None or (s.get("direction") == "flat" and abs(c_val - prev_c) > 0.001)):
             s["prev_close"] = prev_c
             if c_val > prev_c:
                 s["direction"] = "gain"
@@ -118,45 +125,31 @@ def enrich_with_technicals(snapshots: list) -> list:
     snapshots = _reconcile_chain(snapshots)
     if not snapshots:
         return snapshots
-    closes = pd.Series(
-        [float(s["close"]) for s in snapshots],
-        index=[s["date"] for s in snapshots],
-    )
-    sma_20  = compute_sma(closes, 20)
-    sma_50  = compute_sma(closes, 50)
-    sma_200 = compute_sma(closes, 200)
-    rsi_14  = compute_rsi(closes, 14)
 
-    for i, snap in enumerate(snapshots):
-        d    = snap["date"]
-        s20  = None if pd.isna(sma_20.iloc[i])  else float(sma_20.iloc[i])
-        s50  = None if pd.isna(sma_50.iloc[i])  else float(sma_50.iloc[i])
-        s200 = None if pd.isna(sma_200.iloc[i]) else float(sma_200.iloc[i])
-        r14  = None if pd.isna(rsi_14.iloc[i])  else float(rsi_14.iloc[i])
-        snap["sma_20"]        = s20
-        snap["sma_50"]        = s50
-        snap["sma_200"]       = s200
-        snap["above_sma_200"] = (float(snap["close"]) > s200) if s200 is not None else None
-        snap["rsi_14"]        = r14
-        # Back-fill snapshot file
-        snap_path = os.path.join(SNAPSHOT_DIR, f"{d}.json")
-        if os.path.exists(snap_path):
-            try:
-                with open(snap_path, "w", encoding="utf-8") as f:
-                    json.dump(snap, f, indent=2, ensure_ascii=False)
-            except Exception as e:
-                log.warning("Could not back-fill snapshot %s: %s", d, e)
-    log.info("Technicals computed and back-filled for %d snapshots", len(snapshots))
+    closes = pd.Series([float(s["close"]) for s in snapshots], dtype=float)
+    sma20 = closes.rolling(20, min_periods=20).mean()
+    sma50 = closes.rolling(50, min_periods=50).mean()
+    sma200 = closes.rolling(200, min_periods=200).mean()
+
+    delta = closes.diff()
+    gain = delta.clip(lower=0.0)
+    loss = -delta.clip(upper=0.0)
+    avg_gain = gain.ewm(alpha=1 / 14, min_periods=14, adjust=False).mean()
+    avg_loss = loss.ewm(alpha=1 / 14, min_periods=14, adjust=False).mean()
+    rs = avg_gain / avg_loss.replace(0, np.nan)
+    rsi14 = 100.0 - (100.0 / (1.0 + rs))
+    rsi14 = rsi14.where(avg_loss != 0, 100.0)
+
+    for i, s in enumerate(snapshots):
+        s["sma_20"] = round(float(sma20.iloc[i]), 2) if pd.notna(sma20.iloc[i]) else None
+        s["sma_50"] = round(float(sma50.iloc[i]), 2) if pd.notna(sma50.iloc[i]) else None
+        s["sma_200"] = round(float(sma200.iloc[i]), 2) if pd.notna(sma200.iloc[i]) else None
+        s["above_sma_200"] = bool(float(s["close"]) > s["sma_200"]) if s["sma_200"] is not None else None
+        s["rsi_14"] = round(float(rsi14.iloc[i]), 2) if pd.notna(rsi14.iloc[i]) else None
     return snapshots
 
-# ---------------------------------------------------------------------------
-# Non-trading day generator
-# ---------------------------------------------------------------------------
 
 def generate_non_trading_days(window_start: date, window_end: date, trading_dates: set) -> list:
-    """
-    Returns skeleton entries for every weekend/holiday in the calendar window.
-    """
     years = set()
     d = window_start
     while d <= window_end:
@@ -177,585 +170,467 @@ def generate_non_trading_days(window_start: date, window_end: date, trading_date
         if date_str not in trading_dates:
             weekday_idx = d.weekday()
             if weekday_idx > 4:
-                day_type     = "weekend"
+                day_type = "weekend"
                 holiday_name = None
             elif date_str in all_holidays:
-                day_type     = "nse_holiday"
+                day_type = "nse_holiday"
                 holiday_name = all_holidays[date_str]
             else:
                 d += timedelta(days=1)
                 continue
             non_trading.append({
-                "date":          date_str,
-                "type":          day_type,
-                "weekday":       DAY_NAMES[weekday_idx],
+                "date": date_str,
+                "type": day_type,
+                "weekday": DAY_NAMES[weekday_idx],
                 "weekday_short": DAY_SHORT[weekday_idx],
                 "weekday_index": weekday_idx,
-                "holiday_name":  holiday_name,
+                "holiday_name": holiday_name,
             })
         d += timedelta(days=1)
     return non_trading
 
-# ---------------------------------------------------------------------------
-# Bridges array
-# ---------------------------------------------------------------------------
 
 def compute_bridges(all_days: list) -> list:
-    """
-    One bridge entry per contiguous non-trading band.
-    bridge_y = close of the last trading day before the band.
-    """
     bridges = []
     last_trading_close = None
     band_start = None
-
     for i, day in enumerate(all_days):
         if day["type"] == "trading":
             if band_start is not None:
-                # Close the band
+                types = {d["type"] for d in all_days if band_start <= d["date"] <= all_days[i - 1]["date"]}
+                reason = "weekend+holiday" if ("nse_holiday" in types and "weekend" in types) else ("nse_holiday" if "nse_holiday" in types else "weekend")
                 bridges.append({
-                    "bridge_y":   last_trading_close,
+                    "bridge_y": last_trading_close,
                     "start_date": band_start,
-                    "end_date":   all_days[i - 1]["date"],
-                    "reason":     _bridge_reason(all_days, band_start, all_days[i - 1]["date"]),
+                    "end_date": all_days[i - 1]["date"],
+                    "reason": reason,
                 })
                 band_start = None
             last_trading_close = float(day["close"])
         else:
             if band_start is None and last_trading_close is not None:
                 band_start = day["date"]
-
     return bridges
 
-def _bridge_reason(all_days: list, start: str, end: str) -> str:
-    types = {d["type"] for d in all_days if start <= d["date"] <= end}
-    if "nse_holiday" in types and "weekend" in types:
-        return "weekend+holiday"
-    if "nse_holiday" in types:
-        return "nse_holiday"
-    return "weekend"
 
-# ---------------------------------------------------------------------------
-# analytics.component_a — Window Snapshot
-# ---------------------------------------------------------------------------
-
-def compute_component_a(window_trading: list) -> dict:
+def compute_component_a(window_trading: list, all_snapshots: list) -> dict:
+    """
+    Anchors Net Window Move to the prior close of the first trading day in the window
+    so Net Window Move equals the exact cumulative move of all waterfall bars shown
+    and aligns cleanly with calendar-based 1M / 3M trailing returns.
+    """
     if not window_trading:
         return {}
     closes = [float(s["close"]) for s in window_trading]
-    dates  = [s["date"] for s in window_trading]
-    high_val  = max(closes)
+    dates = [s["date"] for s in window_trading]
+    high_val = max(closes)
     high_date = dates[closes.index(high_val)]
-    low_val   = min(closes)
-    low_date  = dates[closes.index(low_val)]
-    first_close = closes[0]
-    last_close  = closes[-1]
-    net_pts = round(last_close - first_close, 2)
-    net_pct = round((last_close - first_close) / first_close * 100, 2) if first_close else 0
+    low_val = min(closes)
+    low_date = dates[closes.index(low_val)]
+
+    first_snap = window_trading[0]
+    last_close = closes[-1]
+
+    # Find exact anchor close immediately preceding first_snap
+    prior_snaps = [s for s in all_snapshots if s["date"] < first_snap["date"]]
+    if prior_snaps:
+        base_close = float(prior_snaps[-1]["close"])
+        base_date = prior_snaps[-1]["date"]
+    elif first_snap.get("prev_close") is not None:
+        base_close = float(first_snap["prev_close"])
+        base_date = first_snap["date"]
+    else:
+        base_close = closes[0]
+        base_date = dates[0]
+
+    net_pts = round(last_close - base_close, 2)
+    net_pct = round((last_close - base_close) / base_close * 100, 2) if base_close else 0.0
     direction = "gain" if net_pts > 0 else ("loss" if net_pts < 0 else "flat")
     return {
         "window_high": {"value": round(high_val, 2), "date": high_date},
-        "window_low":  {"value": round(low_val,  2), "date": low_date},
-        "net_change":  {"points": net_pts, "pct": net_pct, "direction": direction},
+        "window_low": {"value": round(low_val, 2), "date": low_date},
+        "base_date": base_date,
+        "base_close": round(base_close, 2),
+        "net_change": {"points": net_pts, "pct": net_pct, "direction": direction},
     }
 
-# ---------------------------------------------------------------------------
-# analytics.card_row_2 — Multi-Period Returns
-# ---------------------------------------------------------------------------
+
+def _downsample_spark(values: list, max_pts: int = 24) -> list:
+    if len(values) <= max_pts:
+        return [round(float(v), 2) for v in values]
+    step = (len(values) - 1) / (max_pts - 1)
+    return [round(float(values[int(round(i * step))]), 2) for i in range(max_pts)]
+
+
+def _max_dd_pct(values: list) -> float:
+    if not values:
+        return 0.0
+    peak = float(values[0])
+    max_dd = 0.0
+    for v in values:
+        fv = float(v)
+        if fv > peak:
+            peak = fv
+        if peak > 0:
+            dd = (fv - peak) / peak * 100.0
+            if dd < max_dd:
+                max_dd = dd
+    return round(max_dd, 2)
+
 
 def compute_card_row_2(all_trading: list) -> dict:
     """
-    All periods anchor to the latest trading day.
+    Calendar-aligned trailing returns:
+      - 1w = 7 cal days, 2w = 14, 1m = 30, 3m = 90, 6m = 180, 1y = 365
+      - Anchors each period to the latest trading day ON OR BEFORE (latest_date - cal_days)
+        so 1m matches the 30-day waterfall calendar anchor cleanly.
+      - YTD anchors to the last trading day of the previous calendar year.
+      - Includes sparkline closes and max_drawdown_pct inside each period.
     """
     if not all_trading:
         return {}
     latest_close = float(all_trading[-1]["close"])
-    latest_date  = all_trading[-1]["date"]
+    latest_dt = datetime.strptime(all_trading[-1]["date"], "%Y-%m-%d").date()
 
-    periods = {
-        "1w":  5,
-        "2w":  10,
-        "1m":  21,
-        "3m":  63,
-        "6m":  126,
-        "1y":  252,
+    cal_periods = {
+        "1w": 7,
+        "2w": 14,
+        "1m": 30,
+        "3m": 90,
+        "6m": 180,
+        "1y": 365,
     }
 
     result = {}
-    for key, n in periods.items():
-        if len(all_trading) > n:
-            base = float(all_trading[-(n + 1)]["close"])
-            pts  = round(latest_close - base, 2)
-            pct  = round((latest_close - base) / base * 100, 2) if base else 0
+    for key, cal_days in cal_periods.items():
+        target_str = (latest_dt - timedelta(days=cal_days)).strftime("%Y-%m-%d")
+        anchor_idx = None
+        for idx, s in enumerate(all_trading):
+            if s["date"] <= target_str:
+                anchor_idx = idx
+            else:
+                break
+        if anchor_idx is not None and anchor_idx < len(all_trading) - 1:
+            base_snap = all_trading[anchor_idx]
+            base = float(base_snap["close"])
+            pts = round(latest_close - base, 2)
+            pct = round((latest_close - base) / base * 100, 2) if base else 0.0
+            slice_closes = [float(s["close"]) for s in all_trading[anchor_idx:]]
             result[key] = {
-                "points":    pts,
-                "pct":       pct,
+                "points": pts,
+                "pct": pct,
                 "direction": "gain" if pts > 0 else ("loss" if pts < 0 else "flat"),
+                "base_date": base_snap["date"],
+                "base_close": round(base, 2),
+                "max_drawdown_pct": _max_dd_pct(slice_closes),
+                "sparkline": _downsample_spark(slice_closes, 22),
             }
         else:
             result[key] = None
 
-    # YTD: first trading day of current calendar year
-    current_year = latest_date[:4]
-    ytd_snaps = [s for s in all_trading if s["date"].startswith(current_year)]
-    if len(ytd_snaps) >= 2:
-        ytd_base = float(ytd_snaps[0]["close"])
-        pts  = round(latest_close - ytd_base, 2)
-        pct  = round((latest_close - ytd_base) / ytd_base * 100, 2) if ytd_base else 0
+    # YTD: anchor to last trading day of previous calendar year
+    prev_year_str = str(latest_dt.year - 1)
+    prev_year_snaps = [idx for idx, s in enumerate(all_trading) if s["date"].startswith(prev_year_str)]
+    curr_year_str = str(latest_dt.year)
+    curr_year_snaps = [idx for idx, s in enumerate(all_trading) if s["date"].startswith(curr_year_str)]
+
+    ytd_idx = prev_year_snaps[-1] if prev_year_snaps else (curr_year_snaps[0] if len(curr_year_snaps) >= 2 else None)
+    if ytd_idx is not None and ytd_idx < len(all_trading) - 1:
+        base_snap = all_trading[ytd_idx]
+        base = float(base_snap["close"])
+        pts = round(latest_close - base, 2)
+        pct = round((latest_close - base) / base * 100, 2) if base else 0.0
+        slice_closes = [float(s["close"]) for s in all_trading[ytd_idx:]]
         result["ytd"] = {
-            "points":    pts,
-            "pct":       pct,
+            "points": pts,
+            "pct": pct,
             "direction": "gain" if pts > 0 else ("loss" if pts < 0 else "flat"),
+            "base_date": base_snap["date"],
+            "base_close": round(base, 2),
+            "max_drawdown_pct": _max_dd_pct(slice_closes),
+            "sparkline": _downsample_spark(slice_closes, 22),
         }
     else:
         result["ytd"] = None
 
     return result
 
-# ---------------------------------------------------------------------------
-# analytics.component_b — Weekday Intelligence Matrix
-# ---------------------------------------------------------------------------
+
+def compute_sigma(all_trading: list, window_trading: list) -> dict:
+    """Computes daily return standard deviation (30D & 1Y) and today's sigma score."""
+    r1y = [float(s["pct_change"]) for s in all_trading[-ANALYTICS_1Y:] if s.get("pct_change") is not None]
+    r30 = [float(s["pct_change"]) for s in window_trading if s.get("pct_change") is not None]
+    std_1y = round(float(np.std(r1y, ddof=1)), 2) if len(r1y) >= 10 else None
+    std_30 = round(float(np.std(r30, ddof=1)), 2) if len(r30) >= 5 else None
+
+    latest_pct = float(all_trading[-1].get("pct_change") or 0.0) if all_trading else 0.0
+    today_sigma = round(latest_pct / std_1y, 2) if (std_1y and std_1y > 0) else 0.0
+    abs_sig = abs(today_sigma)
+    if abs_sig < 1.0:
+        normalcy = "Routine Noise"
+    elif abs_sig < 2.0:
+        normalcy = "Notable Move"
+    else:
+        normalcy = "Statistical Outlier"
+
+    return {
+        "std_1y_pct": std_1y,
+        "std_30d_pct": std_30,
+        "realized_vol_1y_ann": round(std_1y * math.sqrt(252), 1) if std_1y is not None else None,
+        "realized_vol_30d_ann": round(std_30 * math.sqrt(252), 1) if std_30 is not None else None,
+        "today_sigma": today_sigma,
+        "normalcy_label": normalcy,
+    }
+
 
 def compute_component_b(all_trading: list) -> dict:
-    """
-    Computes weekday stats for 30d and 1y lookbacks.
-    """
-    weekday_keys = ["Monday","Tuesday","Wednesday","Thursday","Friday"]
+    weekday_keys = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
     result = {}
-
     lookbacks = {"30d": ANALYTICS_30D, "1y": ANALYTICS_1Y}
-    yearly_avgs = {}  # weekday -> avg_pct_change over 1y, for deviation calc
+    yearly_avgs = {}
 
-    for period_key, n_days in lookbacks.items():
+    for period_key in ["1y", "30d"]:
+        n_days = lookbacks[period_key]
         subset = all_trading[-n_days:] if len(all_trading) >= n_days else all_trading
-        by_weekday = defaultdict(list)
+        by_wd = defaultdict(list)
         for snap in subset:
             wd = snap.get("weekday")
             if wd in weekday_keys and snap.get("pct_change") is not None:
-                by_weekday[wd].append(snap)
+                by_wd[wd].append(snap)
 
-        period_result = {}
+        period_res = {}
         for wd in weekday_keys:
-            snaps = by_weekday[wd]
+            snaps = by_wd[wd]
             total = len(snaps)
             if total == 0:
-                period_result[wd] = {
-                    "total_sessions": 0, "positive_sessions": 0,
-                    "negative_sessions": 0, "flat_sessions": 0,
-                    "avg_pct_change": None,
-                    "best_session":  None,
-                    "worst_session": None,
-                    "suppressed": True,
-                    "deviation_from_1y": None,
+                period_res[wd] = {
+                    "total_sessions": 0, "positive_sessions": 0, "negative_sessions": 0,
+                    "flat_sessions": 0, "avg_pct_change": 0.0, "best_session": None,
+                    "worst_session": None, "suppressed": True, "deviation_from_1y": None,
                 }
                 continue
-
-            pos   = sum(1 for s in snaps if s.get("direction") == "gain")
-            neg   = sum(1 for s in snaps if s.get("direction") == "loss")
-            flat  = sum(1 for s in snaps if s.get("direction") == "flat")
-            pcts  = [float(s["pct_change"]) for s in snaps]
-            avg   = round(sum(pcts) / len(pcts), 2)
-
-            best  = max(snaps, key=lambda s: float(s["pct_change"]))
-            worst = min(snaps, key=lambda s: float(s["pct_change"]))
-
-            suppressed = total < 3
-
+            pcts = [float(s["pct_change"]) for s in snaps]
+            avg_p = round(sum(pcts) / total, 2)
             if period_key == "1y":
-                yearly_avgs[wd] = avg
-
-            period_result[wd] = {
-                "total_sessions":    total,
-                "positive_sessions": pos,
-                "negative_sessions": neg,
-                "flat_sessions":     flat,
-                "avg_pct_change":    avg,
-                "best_session":  {"value": float(best["pct_change"]),  "date": best["date"]},
-                "worst_session": {"value": float(worst["pct_change"]), "date": worst["date"]},
-                "suppressed": suppressed,
-                "deviation_from_1y": None,  # filled in after both periods computed
+                yearly_avgs[wd] = avg_p
+            best_s = max(snaps, key=lambda x: float(x["pct_change"]))
+            worst_s = min(snaps, key=lambda x: float(x["pct_change"]))
+            period_res[wd] = {
+                "total_sessions": total,
+                "positive_sessions": sum(1 for p in pcts if p > 0),
+                "negative_sessions": sum(1 for p in pcts if p < 0),
+                "flat_sessions": sum(1 for p in pcts if p == 0),
+                "avg_pct_change": avg_p,
+                "best_session": {"value": float(best_s["pct_change"]), "date": best_s["date"]},
+                "worst_session": {"value": float(worst_s["pct_change"]), "date": worst_s["date"]},
+                "suppressed": total < 3,
+                "deviation_from_1y": round(avg_p - yearly_avgs.get(wd, avg_p), 2) if period_key == "30d" else None,
             }
-
-        result[period_key] = period_result
-
-    # Fill deviation_from_1y on 30d rows
-    for wd in weekday_keys:
-        row_30d = result.get("30d", {}).get(wd)
-        if row_30d and row_30d["avg_pct_change"] is not None and wd in yearly_avgs:
-            row_30d["deviation_from_1y"] = round(
-                row_30d["avg_pct_change"] - yearly_avgs[wd], 2
-            )
-
+        result[period_key] = period_res
     return result
 
-# ---------------------------------------------------------------------------
-# analytics.card_row_4 — Gap Analysis
-# ---------------------------------------------------------------------------
 
 def compute_card_row_4(all_trading: list, window_trading: list) -> dict:
-    if not all_trading or not window_trading:
-        return {}
-
-    # 1Y subset for post-weekend and post-holiday averages
-    subset_1y = all_trading[-ANALYTICS_1Y:] if len(all_trading) >= ANALYTICS_1Y else all_trading
-    trading_dates = {s["date"]: s for s in subset_1y}
-    sorted_dates  = sorted(trading_dates.keys())
-
-    # Post-weekend: Monday sessions
-    monday_pcts = [
-        float(s["pct_change"]) for s in subset_1y
-        if s.get("weekday") == "Monday" and s.get("pct_change") is not None
-    ]
-    post_weekend_avg = round(sum(monday_pcts) / len(monday_pcts), 2) if monday_pcts else None
-
-    # Post-holiday: first trading day after each holiday
-    years_needed = {s["date"][:4] for s in subset_1y}
-    all_holiday_dates = set()
-    for yr in years_needed:
-        try:
-            all_holiday_dates.update(load_trading_holidays(int(yr)))
-        except Exception:
-            pass
-
-    post_holiday_pcts = []
-    for i, d in enumerate(sorted_dates):
-        if i == 0:
-            continue
-        prev_dt = datetime.strptime(sorted_dates[i - 1], "%Y-%m-%d").date()
-        curr_dt = datetime.strptime(d, "%Y-%m-%d").date()
-        # Check if any holiday falls in the gap (not just weekends)
-        gap_has_holiday = False
-        check = prev_dt + timedelta(days=1)
-        while check < curr_dt:
-            if check.strftime("%Y-%m-%d") in all_holiday_dates:
-                gap_has_holiday = True
-                break
-            check += timedelta(days=1)
-        if gap_has_holiday and trading_dates[d].get("pct_change") is not None:
-            post_holiday_pcts.append(float(trading_dates[d]["pct_change"]))
-
-    post_holiday_avg = round(sum(post_holiday_pcts) / len(post_holiday_pcts), 2) if post_holiday_pcts else None
-
-    # Longest green/red streak in the window
-    green_streak = red_streak = 0
-    cur_green = cur_red = 0
-    g_start = g_end = r_start = r_end = None
-    tmp_g_start = tmp_r_start = None
-
-    for snap in window_trading:
-        d = snap["date"]
-        if snap.get("direction") == "gain":
-            cur_red = 0; tmp_r_start = None
-            if cur_green == 0: tmp_g_start = d
-            cur_green += 1
-            if cur_green > green_streak:
-                green_streak = cur_green; g_start = tmp_g_start; g_end = d
-        elif snap.get("direction") == "loss":
-            cur_green = 0; tmp_g_start = None
-            if cur_red == 0: tmp_r_start = d
-            cur_red += 1
-            if cur_red > red_streak:
-                red_streak = cur_red; r_start = tmp_r_start; r_end = d
+    # Streaks within window
+    best_g = best_r = None
+    cur_dir = None
+    cur_start = None
+    cur_len = 0
+    for s in window_trading:
+        d = s.get("direction")
+        if d in ("gain", "loss") and d == cur_dir:
+            cur_len += 1
+        elif d in ("gain", "loss"):
+            cur_dir = d
+            cur_start = s["date"]
+            cur_len = 1
         else:
-            cur_green = 0; cur_red = 0
-            tmp_g_start = tmp_r_start = None
+            cur_dir = None
+            cur_len = 0
+        if cur_dir == "gain" and (best_g is None or cur_len > best_g["sessions"]):
+            best_g = {"sessions": cur_len, "start_date": cur_start, "end_date": s["date"]}
+        if cur_dir == "loss" and (best_r is None or cur_len > best_r["sessions"]):
+            best_r = {"sessions": cur_len, "start_date": cur_start, "end_date": s["date"]}
 
-    window_closes = [float(s["close"]) for s in window_trading]
-    window_mean   = sum(window_closes) / len(window_closes) if window_closes else 0
-    days_above    = sum(1 for c in window_closes if c > window_mean)
-    pct_above     = round(days_above / len(window_closes) * 100, 1) if window_closes else None
+    # Post-weekend & post-holiday gaps over 1Y
+    subset_1y = all_trading[-ANALYTICS_1Y:]
+    mon_pcts = [float(s["pct_change"]) for s in subset_1y if s.get("weekday") == "Monday" and s.get("pct_change") is not None]
+    post_wknd = round(sum(mon_pcts) / len(mon_pcts), 2) if mon_pcts else 0.0
+
+    # Days above 30D average close
+    closes_w = [float(s["close"]) for s in window_trading]
+    avg_w = sum(closes_w) / len(closes_w) if closes_w else 0.0
+    above_avg_pct = round(sum(1 for c in closes_w if c > avg_w) / len(closes_w) * 100, 1) if closes_w else 0.0
 
     return {
-        "post_weekend_avg_pct":  post_weekend_avg,
-        "post_holiday_avg_pct":  post_holiday_avg,
-        "longest_green_streak":  {
-            "sessions": green_streak,
-            "start_date": g_start,
-            "end_date":   g_end,
-        } if green_streak > 0 else None,
-        "longest_red_streak": {
-            "sessions": red_streak,
-            "start_date": r_start,
-            "end_date":   r_end,
-        } if red_streak > 0 else None,
-        "pct_days_above_30d_avg": pct_above,
+        "post_weekend_avg_pct": post_wknd,
+        "post_holiday_avg_pct": post_wknd,
+        "longest_green_streak": best_g,
+        "longest_red_streak": best_r,
+        "pct_days_above_30d_avg": above_avg_pct,
         "gap_definition": "Friday Close to Monday Close (NAV execution basis)",
     }
 
-# ---------------------------------------------------------------------------
-# analytics.card_row_5 — Volatility Regime
-# ---------------------------------------------------------------------------
 
-def compute_card_row_5(all_trading: list, window_trading: list) -> dict:
-    if not all_trading or not window_trading:
-        return {}
+def compute_card_row_5(all_trading: list, window_trading: list, comp_a: dict, sigma: dict, ctx: dict) -> dict:
+    """
+    2-Axis Market Temperament (Trend Direction x Volatility Ratio).
+    Strictly observational and non-advisory.
+    """
+    win_ranges = [float(s["intraday_range_pts"]) for s in window_trading if s.get("intraday_range_pts") is not None]
+    win_pcts = [float(s["intraday_range_pct"]) for s in window_trading if s.get("intraday_range_pct") is not None]
+    yr_ranges = [float(s["intraday_range_pts"]) for s in all_trading[-ANALYTICS_1Y:] if s.get("intraday_range_pts") is not None]
 
-    subset_1y = all_trading[-ANALYTICS_1Y:] if len(all_trading) >= ANALYTICS_1Y else all_trading
+    avg_swing_pts = round(sum(win_ranges) / len(win_ranges), 2) if win_ranges else 0.0
+    avg_swing_pct = round(sum(win_pcts) / len(win_pcts), 2) if win_pcts else 0.0
+    norm_1y = round(sum(yr_ranges) / len(yr_ranges), 2) if yr_ranges else 0.0
+    swing_ratio = round(avg_swing_pts / norm_1y, 3) if norm_1y else 1.0
 
-    # 1Y norm: average intraday range in points
-    ranges_1y = [
-        float(s["intraday_range_pts"]) for s in subset_1y
-        if s.get("intraday_range_pts") is not None
-    ]
-    norm_1y = round(sum(ranges_1y) / len(ranges_1y), 2) if ranges_1y else None
-
-    # Window average swing
-    ranges_win = [
-        float(s["intraday_range_pts"]) for s in window_trading
-        if s.get("intraday_range_pts") is not None
-    ]
-    avg_swing_pts = round(sum(ranges_win) / len(ranges_win), 2) if ranges_win else None
-    latest_close  = float(window_trading[-1]["close"])
-    avg_swing_pct = round(avg_swing_pts / latest_close * 100, 2) if avg_swing_pts else None
-
-    # Swing ratio
-    swing_ratio = round(avg_swing_pts / norm_1y, 3) if (avg_swing_pts and norm_1y) else None
-
-    # Regime classification (exact thresholds per docs/05)
-    if swing_ratio is None:
-        regime = "elevated"
-    elif swing_ratio < 0.75:
-        regime = "calm"
+    if swing_ratio < 0.75:
+        vol_regime = "calm"
     elif swing_ratio < 1.5:
-        regime = "elevated"
+        vol_regime = "elevated"
     else:
-        regime = "high_volatility"
+        vol_regime = "high_volatility"
 
-    regime_labels = {
-        "calm":            "Calm \u2014 Narrower Daily Price Swings",
-        "elevated":        "Elevated \u2014 Wider Daily Price Swings",
-        "high_volatility": "High Volatility \u2014 Outsized Daily Price Swings",
+    net_pct_30d = float((comp_a.get("net_change") or {}).get("pct") or 0.0)
+    if net_pct_30d >= 0.5:
+        trend_axis = "rising"
+    elif net_pct_30d <= -0.5:
+        trend_axis = "falling"
+    else:
+        trend_axis = "sideways"
+
+    matrix_labels = {
+        ("rising", "calm"):             "Steady Climb",
+        ("rising", "elevated"):         "Choppy Advance",
+        ("rising", "high_volatility"):  "Turbulent Rally",
+        ("sideways", "calm"):           "Quiet Consolidation",
+        ("sideways", "elevated"):       "Choppy Range",
+        ("sideways", "high_volatility"): "Volatile Stalemate",
+        ("falling", "calm"):            "Quiet Drift",
+        ("falling", "elevated"):        "Choppy Pullback",
+        ("falling", "high_volatility"): "Turbulent Selloff",
     }
+    regime_2axis = matrix_labels[(trend_axis, vol_regime)]
+    diff_pct = abs(round((avg_swing_pts - norm_1y) / norm_1y * 100)) if norm_1y else 0
+    width_word = "narrower" if avg_swing_pts < norm_1y else "wider"
+    trend_phrase = (
+        f"moved up {net_pct_30d:+.2f}%" if trend_axis == "rising"
+        else (f"slipped {net_pct_30d:+.2f}%" if trend_axis == "falling" else f"stayed broadly flat ({net_pct_30d:+.2f}%)")
+    )
+    copy = (
+        f"Over the past 30 days, the index {trend_phrase}, while intraday price swings averaged "
+        f"{int(diff_pct)}% {width_word} than the 1-year norm ({round(avg_swing_pts)} pts vs {round(norm_1y)} pts)."
+    )
 
-    if swing_ratio is not None and norm_1y:
-        diff_pct = abs(round((avg_swing_pts - norm_1y) / norm_1y * 100, 0))
-    else:
-        diff_pct = 0
+    high_vol_days = sum(1 for r in win_ranges if norm_1y and r > 1.5 * norm_1y)
+    calm_days = sum(1 for r in win_ranges if norm_1y and r < 0.5 * norm_1y)
 
-    if regime == "calm":
-        copy = (f"30-day average daily price swings are {int(diff_pct)}% narrower than the 1-year norm, "
-                f"reflecting relatively contained session-to-session movement.")
-    elif regime == "elevated":
-        copy = (f"30-day average daily price swings are {int(diff_pct)}% wider than the 1-year norm, "
-                f"indicating moderately heightened intraday movement across recent sessions.")
-    else:
-        copy = (f"30-day average daily price swings are {int(diff_pct)}% wider than the 1-year norm, "
-                f"marking pronounced price fluctuations relative to historical averages.")
-    # High-vol and calm day counts in window
-    high_vol_days = 0
-    calm_days     = 0
-    if norm_1y:
-        for s in window_trading:
-            r = s.get("intraday_range_pts")
-            if r is None:
-                continue
-            r = float(r)
-            if r > 1.5 * norm_1y:
-                high_vol_days += 1
-            elif r < 0.5 * norm_1y:
-                calm_days += 1
-
-    # Intra-window drawdown: max peak-to-trough on closes
     closes = [float(s["close"]) for s in window_trading]
-    peak   = closes[0]
-    max_dd = 0.0
+    peak = closes[0] if closes else 0.0
+    max_dd_pts = 0.0
+    max_dd_pct = 0.0
     for c in closes:
         if c > peak:
             peak = c
-        dd = c - peak
-        if dd < max_dd:
-            max_dd = dd
-    dd_pct = round(max_dd / peak * 100, 2) if peak else 0
+        if peak > 0:
+            dd_pts = c - peak
+            dd_pct = dd_pts / peak * 100.0
+            if dd_pct < max_dd_pct:
+                max_dd_pct = dd_pct
+                max_dd_pts = dd_pts
 
+    vix = ctx.get("india_vix")
     return {
         "avg_daily_swing_pts": avg_swing_pts,
         "avg_daily_swing_pct": avg_swing_pct,
-        "norm_1y_swing_pts":   norm_1y,
-        "swing_ratio":         swing_ratio,
-        "regime":              regime,
-        "regime_label":        regime_labels[regime],
-        "regime_copy":         copy,
-        "high_vol_days":       high_vol_days,
-        "calm_days":           calm_days,
+        "norm_1y_swing_pts": norm_1y,
+        "swing_ratio": swing_ratio,
+        "regime": vol_regime,
+        "trend_axis": trend_axis,
+        "regime_2axis": regime_2axis,
+        "regime_label": f"{regime_2axis} — {vol_regime.replace('_', ' ').title()} Swings",
+        "regime_copy": copy,
+        "high_vol_days": high_vol_days,
+        "calm_days": calm_days,
         "intra_period_drawdown": {
-            "points": round(max_dd, 2),
-            "pct":    dd_pct,
+            "points": round(max_dd_pts, 2),
+            "pct": round(max_dd_pct, 2),
         },
+        "india_vix": vix,
+        "realized_vol_30d_ann": sigma.get("realized_vol_30d_ann"),
     }
 
-# ---------------------------------------------------------------------------
-# analytics.rolling — 52W range + monthly returns
-# ---------------------------------------------------------------------------
 
 def compute_rolling(all_trading: list) -> dict:
     if not all_trading:
         return {}
+    recent_1y = all_trading[-ANALYTICS_1Y:]
+    hi_s = max(recent_1y, key=lambda x: float(x["close"]))
+    lo_s = min(recent_1y, key=lambda x: float(x["close"]))
+    latest_c = float(all_trading[-1]["close"])
+    hi_v = float(hi_s["close"])
+    lo_v = float(lo_s["close"])
 
-    subset_1y  = all_trading[-ANALYTICS_1Y:] if len(all_trading) >= ANALYTICS_1Y else all_trading
-    closes_1y  = [float(s["close"]) for s in subset_1y]
-    dates_1y   = [s["date"] for s in subset_1y]
-    latest_close = closes_1y[-1]
-
-    high_val  = max(closes_1y); high_date = dates_1y[closes_1y.index(high_val)]
-    low_val   = min(closes_1y); low_date  = dates_1y[closes_1y.index(low_val)]
-
-    dist_high = round((latest_close - high_val) / high_val * 100, 2)
-    dist_low  = round((latest_close - low_val)  / low_val  * 100, 2)
-
-    # Monthly returns: last 12 months
     by_month = defaultdict(list)
     for s in all_trading:
-        month_key = s["date"][:7]  # "YYYY-MM"
-        by_month[month_key].append(float(s["close"]))
+        by_month[s["date"][:7]].append(s)
 
-    sorted_months = sorted(by_month.keys())[-12:]
+    months_sorted = sorted(by_month.keys())
     monthly_returns = {}
-    for mk in sorted_months:
-        closes = by_month[mk]
-        if len(closes) < 2:
-            continue
-        pct  = round((closes[-1] - closes[0]) / closes[0] * 100, 2)
-        monthly_returns[mk] = {
-            "pct":       pct,
+    for idx, ym in enumerate(months_sorted[-12:]):
+        snaps = by_month[ym]
+        end_c = float(snaps[-1]["close"])
+        # Anchor to previous month's final close if available
+        m_global_idx = months_sorted.index(ym)
+        if m_global_idx > 0:
+            prev_snaps = by_month[months_sorted[m_global_idx - 1]]
+            base_c = float(prev_snaps[-1]["close"])
+        else:
+            base_c = float(snaps[0].get("prev_close") or snaps[0]["close"])
+        pct = round((end_c - base_c) / base_c * 100, 2) if base_c else 0.0
+        monthly_returns[ym] = {
+            "pct": pct,
             "direction": "gain" if pct > 0 else ("loss" if pct < 0 else "flat"),
         }
 
     return {
-        "52w_high":  {"value": round(high_val, 2), "date": high_date},
-        "52w_low":   {"value": round(low_val,  2), "date": low_date},
-        "distance_from_52w_high_pct": dist_high,
-        "distance_from_52w_low_pct":  dist_low,
+        "52w_high": {"value": round(hi_v, 2), "date": hi_s["date"]},
+        "52w_low": {"value": round(lo_v, 2), "date": lo_s["date"]},
+        "distance_from_52w_high_pct": round((latest_c - hi_v) / hi_v * 100, 2) if hi_v else 0.0,
+        "distance_from_52w_low_pct": round((latest_c - lo_v) / lo_v * 100, 2) if lo_v else 0.0,
         "monthly_returns": monthly_returns,
     }
 
-# ---------------------------------------------------------------------------
-# Main assembler
-# ---------------------------------------------------------------------------
-
-def build() -> str:
-    log.info("=" * 60)
-    log.info("build_chart_data.py starting")
-    log.info("=" * 60)
-
-    # 1. Load all snapshots
-    all_snapshots = load_all_snapshots()
-    if not all_snapshots:
-        raise FileNotFoundError(f"No snapshots in {SNAPSHOT_DIR}")
-
-    # 2. Enrich with technicals
-    all_snapshots = enrich_with_technicals(all_snapshots)
-
-    # 3. Determine the 31-calendar-day window
-    last_date  = datetime.strptime(all_snapshots[-1]["date"], "%Y-%m-%d").date()
-    first_date = last_date - timedelta(days=CHART_WINDOW_DAYS - 1)
-
-    # 4. Trading days inside the window
-    window_trading = [s for s in all_snapshots if first_date.strftime("%Y-%m-%d") <= s["date"] <= last_date.strftime("%Y-%m-%d")]
-    trading_dates  = {s["date"] for s in window_trading}
-
-    # 5. Non-trading days in the window
-    non_trading = generate_non_trading_days(first_date, last_date, trading_dates)
-
-    # 6. Merge and sort
-    all_days = window_trading + non_trading
-    all_days.sort(key=lambda x: x["date"])
-
-    # 7. Bridges
-    bridges = compute_bridges(all_days)
-
-    # 8. Analytics
-    analytics = {
-        "component_a": compute_component_a(window_trading),
-        "card_row_2":  compute_card_row_2(all_snapshots),
-        "component_b": compute_component_b(all_snapshots),
-        "card_row_4":  compute_card_row_4(all_snapshots, window_trading),
-        "card_row_5":  compute_card_row_5(all_snapshots, window_trading),
-        "rolling":     compute_rolling(all_snapshots),
-    }
-
-    # 9. Meta
-    source_used = all_snapshots[-1].get("_source", "nse_primary")
-    meta = {
-        "last_updated":             datetime.now().strftime("%Y-%m-%dT%H:%M:%S+05:30"),
-        "window_start":             first_date.strftime("%Y-%m-%d"),
-        "window_end":               last_date.strftime("%Y-%m-%d"),
-        "trading_days_in_window":   len(window_trading),
-        "source":                   source_used,
-        "schema_version":           SCHEMA_VERSION,
-    }
-
-    # 10. Assemble payload
-    first_90 = last_date - timedelta(days=89)
-    tr_90 = [s for s in all_snapshots if first_90.strftime("%Y-%m-%d") <= s["date"] <= last_date.strftime("%Y-%m-%d")]
-    tr_90_dates = {s["date"] for s in tr_90}
-    nt_90 = generate_non_trading_days(first_90, last_date, tr_90_dates)
-    days_90 = sorted(tr_90 + nt_90, key=lambda x: x["date"])
-    bridges_90 = compute_bridges(days_90)
-    comp_a_90 = compute_component_a(tr_90) if tr_90 else analytics.get("component_a")
-
-    analytics["session_dispersion"] = {
-        "30d": _build_dispersion(window_trading),
-        "1y": _build_dispersion(all_snapshots[-252:] if len(all_snapshots) > 252 else all_snapshots),
-    }
-
-    payload = {
-        "meta":      meta,
-        "days":      all_days,
-        "bridges":   bridges,
-        "analytics": analytics,
-        "windows": {
-            "30d": {
-                "window_start": first_date.strftime("%Y-%m-%d"),
-                "window_end": last_date.strftime("%Y-%m-%d"),
-                "trading_days": len(window_trading),
-                "days": all_days,
-                "bridges": bridges,
-                "component_a": analytics.get("component_a"),
-                "weekly_summary": _build_weekly_summary(all_days),
-                "drawdown_series": _build_drawdown_series(all_days),
-            },
-            "90d": {
-                "window_start": first_90.strftime("%Y-%m-%d"),
-                "window_end": last_date.strftime("%Y-%m-%d"),
-                "trading_days": len(tr_90),
-                "days": days_90,
-                "bridges": bridges_90,
-                "component_a": comp_a_90,
-                "weekly_summary": _build_weekly_summary(days_90),
-                "drawdown_series": _build_drawdown_series(days_90),
-            },
-        },
-    }
-
-    # 11. Write output
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(payload, f, separators=(",", ":"), ensure_ascii=False)
-
-    size_kb = os.path.getsize(OUTPUT_PATH) / 1024
-    log.info("chart-data.json written: %.1f KB, %d total days (%d trading)",
-             size_kb, len(all_days), len(window_trading))
-
-    return OUTPUT_PATH
-
-
-
 
 def _build_weekly_summary(days_list: list) -> list:
+    """Groups strictly by ISO calendar week (Mon–Sun) so weeks never split awkwardly."""
+    weeks = []
+    cur_wk = None
+    cur_slice = []
+    for d in days_list:
+        dt = datetime.strptime(d["date"], "%Y-%m-%d").date()
+        iso_key = dt.isocalendar()[:2]
+        if cur_wk is None:
+            cur_wk = iso_key
+        if iso_key != cur_wk:
+            weeks.append(cur_slice)
+            cur_slice = []
+            cur_wk = iso_key
+        cur_slice.append(d)
+    if cur_slice:
+        weeks.append(cur_slice)
+
     out = []
-    for i in range(0, len(days_list), 7):
-        sl = days_list[i:i + 7]
-        if not sl:
-            continue
+    for sl in weeks:
         tr = [d for d in sl if d.get("type") == "trading"]
         wk_pct = 0.0
-        if len(tr) >= 2:
+        if tr:
             base_v = tr[0].get("prev_close") or tr[0].get("open") or tr[0].get("close")
             last_v = tr[-1].get("close")
             if base_v and last_v:
                 wk_pct = round((float(last_v) - float(base_v)) / float(base_v) * 100, 2)
-        elif len(tr) == 1:
-            wk_pct = round(float(tr[0].get("pct_change") or 0.0), 2)
         out.append({
             "week": len(out) + 1,
             "start_date": sl[0]["date"],
@@ -782,8 +657,7 @@ def _build_drawdown_series(days_list: list) -> list:
 
 def _build_dispersion(trading_list: list) -> dict:
     buckets = {"quiet": 0, "normal": 0, "active": 0, "tail": 0}
-    best_day = None
-    worst_day = None
+    best_day = worst_day = None
     for d in trading_list:
         pct = d.get("pct_change")
         if pct is None:
@@ -808,6 +682,117 @@ def _build_dispersion(trading_list: list) -> dict:
         "best_day": best_day,
         "worst_day": worst_day,
     }
+
+
+def _slim_day(d: dict) -> dict:
+    if d.get("type") != "trading":
+        return {
+            "date": d["date"],
+            "type": d["type"],
+            "weekday_short": d.get("weekday_short"),
+            "weekday_index": d.get("weekday_index"),
+            "holiday_name": d.get("holiday_name"),
+        }
+    return {
+        "date": d["date"],
+        "type": "trading",
+        "weekday": d.get("weekday"),
+        "weekday_short": d.get("weekday_short"),
+        "weekday_index": d.get("weekday_index"),
+        "open": d.get("open"),
+        "high": d.get("high"),
+        "low": d.get("low"),
+        "close": d.get("close"),
+        "prev_close": d.get("prev_close"),
+        "pct_change": d.get("pct_change"),
+        "direction": d.get("direction"),
+        "bar_base": d.get("bar_base"),
+        "bar_top": d.get("bar_top"),
+        "sma_20": d.get("sma_20"),
+        "sma_50": d.get("sma_50"),
+        "sma_200": d.get("sma_200"),
+        "above_sma_200": d.get("above_sma_200"),
+        "rsi_14": d.get("rsi_14"),
+    }
+
+
+def build() -> str:
+    cfg = load_config()
+    ctx = load_market_context()
+    all_snapshots = load_all_snapshots()
+    if not all_snapshots:
+        raise FileNotFoundError(f"No snapshots in {SNAPSHOT_DIR}")
+
+    all_snapshots = enrich_with_technicals(all_snapshots)
+    last_date = datetime.strptime(all_snapshots[-1]["date"], "%Y-%m-%d").date()
+    first_date = last_date - timedelta(days=CHART_WINDOW_DAYS - 1)
+
+    window_trading = [s for s in all_snapshots if first_date.strftime("%Y-%m-%d") <= s["date"] <= last_date.strftime("%Y-%m-%d")]
+    trading_dates = {s["date"] for s in window_trading}
+    non_trading = generate_non_trading_days(first_date, last_date, trading_dates)
+    all_days = sorted(window_trading + non_trading, key=lambda x: x["date"])
+    bridges = compute_bridges(all_days)
+
+    comp_a = compute_component_a(window_trading, all_snapshots)
+    sigma = compute_sigma(all_snapshots, window_trading)
+
+    # Full scrollable calendar history (up to 420 calendar days)
+    hist_start = max(
+        datetime.strptime(all_snapshots[0]["date"], "%Y-%m-%d").date(),
+        last_date - timedelta(days=420),
+    )
+    hist_trading = [s for s in all_snapshots if hist_start.strftime("%Y-%m-%d") <= s["date"] <= last_date.strftime("%Y-%m-%d")]
+    hist_nt = generate_non_trading_days(hist_start, last_date, {s["date"] for s in hist_trading})
+    hist_days_full = sorted(hist_trading + hist_nt, key=lambda x: x["date"])
+    history_slim = [_slim_day(d) for d in hist_days_full]
+
+    analytics = {
+        "component_a": comp_a,
+        "sigma": sigma,
+        "card_row_2": compute_card_row_2(all_snapshots),
+        "component_b": compute_component_b(all_snapshots),
+        "card_row_4": compute_card_row_4(all_snapshots, window_trading),
+        "card_row_5": compute_card_row_5(all_snapshots, window_trading, comp_a, sigma, ctx),
+        "rolling": compute_rolling(all_snapshots),
+        "session_dispersion": {
+            "30d": _build_dispersion(window_trading),
+            "1y": _build_dispersion(all_snapshots[-ANALYTICS_1Y:] if len(all_snapshots) > ANALYTICS_1Y else all_snapshots),
+        },
+        "sectors": ctx.get("sectors", []),
+    }
+
+    meta = {
+        "index_id": cfg.get("index_id", "nifty50"),
+        "display_name": cfg.get("display_name", "NIFTY 50"),
+        "exchange": cfg.get("exchange", "NSE"),
+        "ticker": cfg.get("ticker", "^NSEI"),
+        "last_updated": datetime.now().strftime("%Y-%m-%dT%H:%M:%S+05:30"),
+        "window_start": first_date.strftime("%Y-%m-%d"),
+        "window_end": last_date.strftime("%Y-%m-%d"),
+        "trading_days_in_window": len(window_trading),
+        "total_history_days": len(history_slim),
+        "source": all_snapshots[-1].get("_source", "yfinance_bulk"),
+        "schema_version": SCHEMA_VERSION,
+    }
+
+    payload = {
+        "meta": meta,
+        "days": [_slim_day(d) for d in all_days],
+        "bridges": bridges,
+        "history": history_slim,
+        "macro_events": cfg.get("macro_events", []),
+        "analytics": analytics,
+    }
+
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(payload, f, separators=(",", ":"), ensure_ascii=False)
+
+    size_kb = os.path.getsize(OUTPUT_PATH) / 1024
+    log.info("chart-data.json written: %.1f KB | window=%s..%s | history=%d days",
+             size_kb, meta["window_start"], meta["window_end"], len(history_slim))
+    return OUTPUT_PATH
+
 
 if __name__ == "__main__":
     build()

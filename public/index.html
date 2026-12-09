@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NIFTY 50 Market Terminal | Fund Your Freedom</title>
-  <meta name="description" content="Visual NIFTY 50 daily waterfall calendar, multi-period returns, volatility temperament gauge, monthly heatmap, and 1-year weekday win-rate matrix by Fund Your Freedom (ARN-76668).">
+  <meta name="description" content="Investor-first NIFTY 50 market terminal: scrollable waterfall calendar, 2-axis market regime, sigma normalcy, multi-period sparklines, underwater drawdown, sector pulse, and interactive plain-English insight drawers by Fund Your Freedom (ARN-76668).">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=4">
+  <link rel="stylesheet" href="./style.css?v=5">
 </head>
 <body>
   <div class="tm-strip">
@@ -29,7 +29,7 @@
             <small>Fund Your Freedom</small>
           </span>
         </a>
-        <span class="tm-instrument-pill">NSE · NIFTY 50</span>
+        <span class="tm-instrument-pill" id="instrumentPill">NSE · NIFTY 50</span>
       </div>
 
       <div class="tm-header-actions">
@@ -60,14 +60,23 @@
   <main class="tm-wrap tm-main">
     <div class="tm-alert" id="tmAlert" hidden></div>
 
+    <!-- TOP HERO DECK -->
     <section class="tm-hero-deck">
-      <div class="tm-panel tm-quote-panel">
-        <div class="tm-panel-kicker">NIFTY 50 · CLOSING LEVEL</div>
+      <div class="tm-panel tm-quote-panel tm-clickable" data-drawer="closing" tabindex="0" role="button" aria-label="Open Closing Level and Standard Deviation insight">
+        <div class="tm-card-top-row">
+          <div class="tm-panel-kicker" id="heroKicker">NIFTY 50 · CLOSING LEVEL</div>
+          <span class="tm-card-cue">Read insight →</span>
+        </div>
         <div class="tm-quote-row">
           <span class="tm-price mono" id="heroClose">—</span>
           <span class="tm-delta mono" id="heroDelta">—</span>
         </div>
         <div class="tm-quote-sub" id="heroDateLine">—</div>
+
+        <div class="tm-sigma-strip" id="sigmaStrip">
+          <span class="tm-sigma-badge mono" id="sigmaBadge">—</span>
+          <span class="tm-sigma-text" id="sigmaText">Computing 1Y standard deviation…</span>
+        </div>
 
         <div class="tm-range-box">
           <div class="tm-range-labels">
@@ -82,12 +91,15 @@
         </div>
       </div>
 
-      <div class="tm-panel tm-regime-panel" id="regimePanel">
+      <div class="tm-panel tm-regime-panel tm-clickable" id="regimePanel" data-drawer="temperament" tabindex="0" role="button" aria-label="Open Market Temperament insight">
         <div class="tm-regime-top">
-          <span class="tm-panel-kicker">MARKET TEMPERAMENT GAUGE</span>
-          <span class="tm-regime-badge" id="regimeBadge">—</span>
+          <span class="tm-panel-kicker">2-AXIS MARKET TEMPERAMENT</span>
+          <div class="tm-top-right-badges">
+            <span class="tm-regime-badge" id="regimeBadge">—</span>
+            <span class="tm-card-cue">Read insight →</span>
+          </div>
         </div>
-        <h2 class="tm-regime-title" id="regimeLabel">Analyzing volatility regime…</h2>
+        <h2 class="tm-regime-title" id="regimeLabel">Analyzing market regime…</h2>
         <p class="tm-regime-copy" id="regimeCopy">—</p>
 
         <div class="tm-gauge-meter" aria-hidden="true">
@@ -109,98 +121,148 @@
             <strong class="mono" id="statNormSwing">—</strong>
           </div>
           <div>
-            <span>30D Peak-to-Trough</span>
+            <span>Deepest Dip in 30D</span>
             <strong class="mono" id="statDrawdown">—</strong>
+          </div>
+          <div id="vixStatCell" hidden>
+            <span>India VIX vs 30D Vol</span>
+            <strong class="mono" id="statVix">—</strong>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- 1-LINE SYNTHESIS STRIP -->
+    <div class="tm-synthesis-strip" id="synthesisStrip">
+      <span class="tm-synth-dot"></span>
+      <span id="synthesisText">Synthesizing current index state…</span>
+    </div>
+
+    <!-- UNDER THE HOOD: SECTOR PULSE (AUTO-SHOWN WHEN SECTOR DATA AVAILABLE) -->
+    <section class="tm-panel tm-sector-panel tm-clickable" id="sectorPanel" data-drawer="sectors" tabindex="0" role="button" hidden>
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker">UNDER THE HOOD · LATEST SESSION</span>
+          <h2>Sector Pulse — What Pulled &amp; What Dragged</h2>
+        </div>
+        <span class="tm-card-cue">Read insight →</span>
+      </div>
+      <div class="tm-sector-grid" id="sectorGrid"></div>
+    </section>
+
+    <!-- MULTI-PERIOD PERSPECTIVE WITH MINI SPARKLINES & WORST DIP -->
     <section class="tm-panel tm-returns-panel">
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker">MULTI-PERIOD PERSPECTIVE</span>
-          <h2>Trailing Returns</h2>
+          <h2>Trailing Returns &amp; Path Taken</h2>
         </div>
-        <div class="tm-seg-switch" role="group" aria-label="Return display unit">
-          <button type="button" class="tm-seg-btn is-active" data-ret-mode="pct">% Return</button>
-          <button type="button" class="tm-seg-btn" data-ret-mode="lakh">₹1 Lakh Value</button>
+        <div class="tm-head-right-group">
+          <button type="button" class="tm-link-cue" data-drawer-btn="returns">Read insight →</button>
+          <div class="tm-seg-switch" role="group" aria-label="Return display unit">
+            <button type="button" class="tm-seg-btn is-active" data-ret-mode="pct">% Return</button>
+            <button type="button" class="tm-seg-btn" data-ret-mode="lakh">₹1 Lakh Value</button>
+          </div>
         </div>
       </div>
       <div class="tm-returns-grid" id="returnsGrid"></div>
-      <p class="tm-foot-note" id="returnsFootnote">NIFTY 50 price index change across trailing periods (excludes dividends).</p>
+      <p class="tm-foot-note" id="returnsFootnote">Calendar-aligned price index change (excludes dividends). Each card pairs point-to-point return with its path sparkline and deepest temporary dip.</p>
     </section>
 
+    <!-- SCROLLABLE WATERFALL CALENDAR + SYNCHRONIZED UNDERWATER PANEL -->
     <section class="tm-panel tm-chart-panel">
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker" id="chartWindowKicker">30-DAY WATERFALL CALENDAR</span>
-          <h2>Daily Close Progression, Weekly Bands &amp; Bridges</h2>
+          <h2>Daily Close Progression &amp; Weekly Calendar</h2>
         </div>
         <div class="tm-chart-controls">
           <div class="tm-seg-switch" role="group" aria-label="Waterfall window">
-            <button type="button" class="tm-seg-btn is-active" data-wf-win="30d">30D</button>
-            <button type="button" class="tm-seg-btn" data-wf-win="90d">90D</button>
+            <button type="button" class="tm-seg-btn is-active" data-wf-win="30">30D</button>
+            <button type="button" class="tm-seg-btn" data-wf-win="90">90D</button>
           </div>
-          <label class="tm-check-pill">
-            <input type="checkbox" id="chkDrawdown">
-            <span>Drawdown %</span>
-          </label>
-          <label class="tm-check-pill">
-            <input type="checkbox" id="chkSma20" checked>
-            <span>SMA 20</span>
-          </label>
-          <label class="tm-check-pill">
-            <input type="checkbox" id="chkSma50">
-            <span>SMA 50</span>
-          </label>
-          <label class="tm-check-pill">
-            <input type="checkbox" id="chkSma200">
-            <span>SMA 200</span>
-          </label>
+          <span class="tm-chip-group">
+            <label class="tm-check-pill"><input type="checkbox" id="chkDrawdown"><span>Drawdown %</span></label>
+            <button type="button" class="tm-info-btn" data-drawer-btn="drawdown" title="What does Drawdown % mean?">ⓘ</button>
+          </span>
+          <span class="tm-chip-group">
+            <label class="tm-check-pill"><input type="checkbox" id="chkSma20"><span>SMA 20</span></label>
+            <button type="button" class="tm-info-btn" data-drawer-btn="sma20" title="What does SMA 20 mean?">ⓘ</button>
+          </span>
+          <span class="tm-chip-group">
+            <label class="tm-check-pill"><input type="checkbox" id="chkSma50"><span>SMA 50</span></label>
+            <button type="button" class="tm-info-btn" data-drawer-btn="sma50" title="What does SMA 50 mean?">ⓘ</button>
+          </span>
+          <span class="tm-chip-group">
+            <label class="tm-check-pill"><input type="checkbox" id="chkSma200"><span>SMA 200</span></label>
+            <button type="button" class="tm-info-btn" data-drawer-btn="sma200" title="What does SMA 200 mean?">ⓘ</button>
+          </span>
         </div>
       </div>
 
       <div class="tm-chart-summary-bar mono" id="chartSummaryBar"></div>
-      <div class="tm-weekly-pills" id="weeklySummaryPills"></div>
+      <div class="tm-weekly-strip" id="weeklySummaryPills"></div>
 
       <div class="tm-svg-wrap" id="waterfallWrap">
-        <svg id="waterfallSvg" role="img" aria-label="NIFTY 50 30-day waterfall calendar chart"></svg>
+        <svg id="waterfallSvg" role="img" aria-label="Scrollable NIFTY 50 waterfall calendar chart"></svg>
         <div class="tm-tooltip" id="chartTooltip" hidden></div>
+      </div>
+
+      <!-- Synchronized Underwater / Drawdown Chart -->
+      <div class="tm-dd-wrap" id="drawdownWrap" hidden>
+        <div class="tm-dd-header">
+          <span class="mono">UNDERWATER CURVE (% BELOW ROLLING PEAK IN VIEWPORT)</span>
+          <span class="mono" id="ddMinBadge"></span>
+        </div>
+        <svg id="drawdownSvg" role="img" aria-label="Synchronized drawdown underwater curve"></svg>
+      </div>
+
+      <!-- Continuous Timeline Scroller -->
+      <div class="tm-scroller-bar" id="timelineScroller">
+        <button type="button" class="tm-pan-btn" id="btnPanOlder">◀ Older</button>
+        <input type="range" id="panRange" min="0" max="100" value="100" aria-label="Scroll historical timeline">
+        <button type="button" class="tm-pan-btn" id="btnPanNewer">Newer ▶</button>
+        <button type="button" class="tm-pan-btn tm-pan-latest" id="btnPanLatest">Latest</button>
       </div>
 
       <div class="tm-chart-legend">
         <span><i class="lg-dot lg-gain"></i> Gain Session</span>
         <span><i class="lg-dot lg-loss"></i> Loss Session</span>
-        <span><i class="lg-dot lg-off"></i> Weekend / Holiday</span>
+        <span><i class="lg-wknd"></i> Sat–Sun Weekend Band</span>
+        <span><i class="lg-holiday"></i> Mid-Week NSE Holiday</span>
+        <span><i class="lg-macro"></i> RBI MPC / Budget Pin</span>
         <span><i class="lg-line lg-bridge"></i> Close-to-Close Bridge</span>
-        <span><i class="lg-band"></i> Weekly Calendar Band</span>
       </div>
     </section>
 
+    <!-- TWO-COLUMN ANALYTICS: MONTHLY HEATMAP + WEEKDAY WIN-RATE MATRIX -->
     <section class="tm-two-col">
-      <div class="tm-panel">
+      <div class="tm-panel tm-clickable" data-drawer="monthly" tabindex="0" role="button">
         <div class="tm-section-head">
           <div>
             <span class="tm-panel-kicker">ROLLING HISTORY</span>
             <h2>Monthly Returns Heatmap</h2>
             <p class="tm-card-desc">Calendar-month returns showing how equity gains and drawdowns cluster over time.</p>
           </div>
+          <span class="tm-card-cue">Read insight →</span>
         </div>
         <div class="tm-heatmap-grid" id="monthlyHeatmap"></div>
         <div class="tm-card-summary-strip mono" id="monthlySummaryStrip"></div>
       </div>
 
-      <div class="tm-panel">
+      <div class="tm-panel tm-clickable" data-drawer="weekday" tabindex="0" role="button">
         <div class="tm-section-head">
           <div>
             <span class="tm-panel-kicker">SESSION BEHAVIOUR</span>
             <h2>Weekday Win-Rate Matrix</h2>
-            <p class="tm-card-desc">Share of trading sessions that closed higher on each weekday, paired with average daily return.</p>
+            <p class="tm-card-desc">Share of sessions closing higher on each weekday, paired with average daily return.</p>
           </div>
-          <div class="tm-seg-switch" role="group" aria-label="Weekday window">
-            <button type="button" class="tm-seg-btn is-active" data-wd-mode="1y">1 Year</button>
-            <button type="button" class="tm-seg-btn" data-wd-mode="30d">30 Days</button>
+          <div class="tm-head-right-group" data-stop-drawer="1">
+            <span class="tm-card-cue" data-drawer-btn="weekday">Read insight →</span>
+            <div class="tm-seg-switch" role="group" aria-label="Weekday window">
+              <button type="button" class="tm-seg-btn is-active" data-wd-mode="1y">1 Year</button>
+              <button type="button" class="tm-seg-btn" data-wd-mode="30d">30 Days</button>
+            </div>
           </div>
         </div>
         <div class="tm-weekday-list" id="weekdayMatrix"></div>
@@ -208,19 +270,26 @@
       </div>
     </section>
 
+    <!-- STREAKS, GAPS & TREND / DISPERSION SNAPSHOT -->
     <section class="tm-two-col">
-      <div class="tm-panel">
-        <div class="tm-panel-kicker">STREAKS &amp; WEEKEND / HOLIDAY GAPS</div>
+      <div class="tm-panel tm-clickable" data-drawer="streaks" tabindex="0" role="button">
+        <div class="tm-card-top-row">
+          <div class="tm-panel-kicker">STREAKS &amp; WEEKEND / HOLIDAY GAPS</div>
+          <span class="tm-card-cue">Read insight →</span>
+        </div>
         <h2 class="tm-sub-h2">Momentum &amp; Post-Break Behaviour</h2>
         <div class="tm-kv-grid" id="streaksGrid"></div>
         <p class="tm-foot-note" id="gapDefNote"></p>
       </div>
 
-      <div class="tm-panel">
-        <div class="tm-panel-kicker">TREND, DISPERSION &amp; SWING CONTEXT</div>
+      <div class="tm-panel tm-clickable" data-drawer="dispersion" tabindex="0" role="button">
+        <div class="tm-card-top-row">
+          <div class="tm-panel-kicker">TREND, DISPERSION &amp; SWING CONTEXT</div>
+          <span class="tm-card-cue">Read insight →</span>
+        </div>
         <h2 class="tm-sub-h2">Investor Trend &amp; Session Dispersion</h2>
         <div class="tm-kv-grid" id="techGrid"></div>
-        <div class="tm-disp-block">
+        <div class="tm-disp-block" data-stop-drawer="1">
           <div class="tm-disp-head">
             <span class="mono">Daily Move Size Buckets</span>
             <div class="tm-seg-switch" role="group" aria-label="Dispersion window">
@@ -230,10 +299,23 @@
           </div>
           <div class="tm-disp-grid" id="dispersionGrid"></div>
         </div>
-        <p class="tm-foot-note">Pre-computed from daily closing levels for historical perspective — not investment advice.</p>
+        <p class="tm-foot-note">Click anywhere on this card for a plain-English walkthrough of RSI, the 200-day trend line, swing ratio, and daily move buckets.</p>
       </div>
     </section>
   </main>
+
+  <!-- SLIDE-OVER INSIGHT DRAWER -->
+  <div class="tm-drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="tm-drawer" id="insightDrawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <div class="tm-drawer-head">
+      <div>
+        <span class="tm-panel-kicker" id="drawerKicker">INSIGHT BRIEFING</span>
+        <h3 id="drawerTitle">—</h3>
+      </div>
+      <button type="button" class="tm-drawer-close" id="btnDrawerClose" aria-label="Close insight drawer">✕</button>
+    </div>
+    <div class="tm-drawer-body" id="drawerBody"></div>
+  </aside>
 
   <footer class="tm-footer">
     <div class="tm-wrap">
@@ -253,6 +335,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=4" defer></script>
+  <script src="./app.js?v=5" defer></script>
 </body>
 </html>
