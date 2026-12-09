@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>बोगल का प्रतिफल विभाजन: आय, लाभांश और गुणांक में बदलाव | बाजार मार्गदर्शिका</title>
+  <meta name="description" content="किसी सूचकांक का प्रतिफल आय वृद्धि, लाभांश और P/E गुणांक के बदलाव में कैसे बँटता है, और यह कैसे पढ़ें कि पिछली बढ़त किसने चलाई।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/bogle-return-decomposition/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+</head>
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-nav-in">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
+        <span>
+          <span class="fyf-brand-title">बाजार मार्गदर्शिका</span>
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">टर्मिनल</a>
+        <a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a>
+        <a href="/hi/methodology/">कार्यप्रणाली</a>
+        <a href="/hi/glossary/">शब्दकोश</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/bogle-return-decomposition/" aria-current="false">EN</a>
+          <a href="/hi/guides/bogle-return-decomposition/" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp करें</strong><small>स्कैन या क्लिक</small></span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="article-wrap">
+              <header class="article-head">
+                <span class="blog-kicker">प्रतिफल और चक्रवृद्धि</span>
+                <h1>बोगल का प्रतिफल विभाजन: आय, लाभांश और गुणांक में बदलाव</h1>
+                <div class="article-meta">
+                  <span>टर्मिनल: <a href="/#returnsGrid">पिछले प्रतिफल</a></span>
+                  <span>·</span>
+                  <span>समीक्षा 2026-12-09</span>
+                </div>
+              </header>
+              <div class="article-body">
+                <p><em>इस मार्गदर्शिका को पढ़ने के बाद आप सूचकांक के प्रतिफल के तीन इंजन जान जाएँगे, और यह पहचान सकेंगे कि बढ़त कंपनियों की अधिक कमाई से आई या लोगों के अधिक मूल्य चुकाने से।</em></p>
+<p>रोहन एक सुर्खी पढ़ता है: "पिछले वर्ष निफ्टी ने 14% दिया" (<em>उदाहरण संख्या</em>)। उसकी सहकर्मी स्नेहा कहती है, "तो कंपनियों ने 14% अधिक कमाया।" रोहन भौंहें सिकोड़ता है। "या लोगों ने उसी कमाई के लिए अधिक मूल्य चुका दिया।"</p>
+<p>कौन ठीक है? संभवतः दोनों, और उत्तर को अलग-अलग बाँटने का एक ढंग है।</p>
+<hr />
+<h2>मूल्य = आय × गुणांक</h2>
+<p><strong>सूचकांक स्तर दो चीज़ों का गुणनफल है: कंपनियाँ कितना कमाती हैं, और लोग उस कमाई के हर रुपये के लिए कितना चुकाते हैं।</strong> दूसरी संख्या मूल्य-से-आय अनुपात या <a href="/hi/glossary/#pe-ratio">P/E</a> है, जिसे <em>गुणांक</em> भी कहते हैं। 20 के P/E का अर्थ है हर ₹1 की वार्षिक आय के लिए ₹20 चुकाना।</p>
+<p>इसलिए मूल्य दो कारणों से बढ़ सकता है। आय बढ़े, या गुणांक बढ़े। लाभांश ऊपर से तीसरा स्रोत जोड़ता है।</p>
+<hr />
+<h2>तीन इंजन</h2>
+<p><strong>वैनगार्ड के संस्थापक जॉन बोगल ने शेयर प्रतिफल को भागों में बाँटा।</strong> उन्होंने पहले दो को "निवेश प्रतिफल" और तीसरे को "अनुमान आधारित प्रतिफल" कहा।</p>
+<ul>
+<li><strong>आय वृद्धि।</strong> कंपनियों ने अधिक कमाया।</li>
+<li><strong>लाभांश।</strong> कंपनियों ने कमाई का कुछ भाग नकद में बाँटा।</li>
+<li><strong>गुणांक में बदलाव।</strong> निवेशकों ने हर रुपये की कमाई के लिए अधिक या कम मूल्य चुकाया।</li>
+</ul>
+<p><strong>सरल नियम: कुल प्रतिफल ≈ आय वृद्धि + लाभांश प्रतिफल + गुणांक में बदलाव।</strong></p>
+<p><em>जिज्ञासु पाठकों के लिए: मूल्य प्रतिफल = (1 + आय वृद्धि) × (1 + गुणांक बदलाव) − 1। तीनों को सीधा जोड़ना एक निकट अनुमान है, क्योंकि दोनों प्रभाव एक-दूसरे पर भी जुड़ते हैं।</em></p>
+<hr />
+<h2>एक हल किया उदाहरण</h2>
+<p>*<em>गणना दिखाने के लिए यहाँ एक काल्पनिक वर्ष है (</em>केवल उदाहरण के लिए<em>)।</em>*</p>
+<div class="gd-table-wrap"><table><thead><tr><th>चरण</th><th>आरंभ</th><th>अंत</th><th>बदलाव</th></tr></thead><tbody><tr><td>सूचकांक आय (उदाहरण)</td><td>1,000</td><td>1,080</td><td>+8.0%</td></tr><tr><td>P/E गुणांक</td><td>20.00</td><td>21.11</td><td>+5.6%</td></tr><tr><td>सूचकांक स्तर</td><td>20,000</td><td>22,800</td><td><strong>+14.0%</strong></td></tr><tr><td>लाभांश प्रतिफल</td><td>—</td><td>—</td><td>लगभग +1.3%</td></tr><tr><td>कुल प्रतिफल</td><td>—</td><td>—</td><td>लगभग <strong>+15.3%</strong></td></tr></tbody></table></div>
+<p>तो 14% के दो स्रोत थे। आय ने 8.0 अंक दिए, और ऊँचे गुणांक ने 5.6। इनका जोड़ 13.6 है, और अंतिम 0.4 दोनों के संयुक्त प्रभाव से आता है। इस चाल का लगभग 40% भाग गुणांक से आया। फिर लाभांश ने लगभग 1.3 अंक जोड़े जो मूल्य सूचकांक नहीं दिखाता।</p>
+<hr />
+<h2>हर इंजन क्या बताता है</h2>
+<p><strong>आय और लाभांश बताते हैं कि व्यवसायों ने क्या दिया। गुणांक बताता है कि लोग कितना चुकाने को तैयार थे।</strong> गुणांक मनोदशा, ब्याज दरों और अपेक्षाओं के साथ बदलता है, इसलिए एक ही वर्ष में बहुत झूल सकता है। अमेरिकी शेयरों पर बोगल के अध्ययन में पाया गया कि लंबी अवधि में अधिकांश प्रतिफल आय और लाभांश से आया, जबकि भावनात्मक गुणांक बदलाव अधिकतर छोटी अवधियों में दिखे।</p>
+<p>निफ्टी पर यही पैटर्न किस सीमा तक बैठता है, यह अवधि पर निर्भर करता है। यह मार्गदर्शिका केवल पीछे देखती है। बोगल ने इन भागों का उपयोग अनुमान लगाने के लिए भी किया, पर यहाँ हम इन्हें आगे नहीं बढ़ा रहे।</p>
+<hr />
+<h2>यह कहाँ भ्रमित कर सकता है</h2>
+<p><strong>गुणांक बचा हुआ भाग है।</strong> आय गिनने के बाद जो बचता है वह इसमें आ जाता है — मनोदशा से लेकर ब्याज दरों और लेखांकन के बदलाव तक।</p>
+<p><strong>ऊँचे गुणांक का अर्थ सदैव उत्साह नहीं होता।</strong> मान लीजिए सूचकांक स्थिर है, पर आय 20% गिर जाए। गुणांक 25% बढ़ जाता है (1 ÷ 0.8), चाहे किसी का उत्साह न बढ़ा हो। यह इसलिए बढ़ा क्योंकि नीचे की आय सिकुड़ गई (<em>काल्पनिक संख्याएँ</em>)।</p>
+<p><strong>विभाजन परिभाषा पर निर्भर करता है।</strong> पिछली या आगे की आय, और पृथक या समेकित आँकड़े अलग विभाजन देते हैं। यदि अवधि में आय गिनने का ढंग बदल जाए, तो तुलना टूट सकती है। सदैव स्रोत की परिभाषा जाँचें।</p>
+<p><strong>अवधि से उत्तर बदलता है।</strong> एक वर्ष में गुणांक भारी पड़ सकता है, जबकि दस वर्षों में प्रायः आय और लाभांश प्रमुख रहते हैं। हर बार समान अवधि की तुलना करें।</p>
+<hr />
+<h2>कार्यालय में वापसी</h2>
+<p>स्नेहा तालिका देखती है। "तो आय लगभग 8% बढ़ी, और गुणांक ने लगभग 5.6 जोड़े।" रोहन सिर हिलाता है। "और लाभांश उसके ऊपर है।"</p>
+<p>स्नेहा कहती है, "अगली बार जब सुर्खी कहे 'निफ्टी ने 14% दिया', तो मुझे पूछना होगा कि वह कहाँ से आया।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब किसी प्रतिफल की सुर्खी दिखे, तो उसमें से कितना आय और लाभांश से आया, और कितना गुणांक के बदलाव से?</em></p>
+<p><strong>सीधी बात:</strong> तीनों इंजन बताते हैं कि पिछला प्रतिफल कहाँ से बना। वे यह नहीं बता सकते कि अगला प्रतिफल कौन-सा इंजन चलाएगा, या गुणांक बढ़ेगा या घटेगा।</p>
+<p><strong>टर्मिनल पर देखें:</strong> <a href="/#returnsGrid">पिछले प्रतिफल</a></p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह पिछले प्रतिफलों का वर्णन करती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/price-index-vs-tri-dividend-yield/">प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल</a> · <a href="/hi/guides/nifty-pe-march-2021-shift/">मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है</a> · <a href="/hi/guides/pe-denominator-trap/">हर का जाल: FTSE 100 पिछले P/E के बारे में क्या सिखाता है</a></li>
+<li><strong>शब्दकोश पद:</strong> <a href="/hi/glossary/#pe-ratio">P/E अनुपात</a> · <a href="/hi/glossary/#dividend-yield">डिविडेंड यील्ड</a> · <a href="/hi/glossary/#total-return">कुल प्रतिफल</a></li>
+</ul>
+              </div>
+            </article>
+  </main>
+  <footer class="fyf-footer">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/hi/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/hi/guides/">मार्गदर्शिकाएँ</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,53 +1,96 @@
 ---
 title: "Routine Noise vs Real Moves: Reading Daily Standard Deviation"
 slug: "daily-standard-deviation-sigma"
-description: "How to tell whether today's NIFTY 50 move is ordinary background motion or a genuinely unusual session using daily standard deviation (sigma)."
+description: "How to use daily standard deviation to judge whether a market move is routine or unusual, and why the answer depends on recent volatility."
 canonical: "https://markets.fundyourfreedom.in/guides/daily-standard-deviation-sigma/"
 track: "Foundations"
-wave: "A"
-terminal_section: "Closing Level & Sigma"
+terminal_section: "Closing level"
 terminal_anchor: "/#hero-quote"
 last_reviewed: "2026-12-09"
 ---
 
 # Routine Noise vs Real Moves: Reading Daily Standard Deviation
 
-*After reading this guide, you will look at any daily index move and know what to compare it against.*
+*By the end of this guide, you will know how big a "normal" daily move is, how to tell when a day is unusual, and why the answer changes with the mood of the market.*
 
-NIFTY 50 drops 1.1% today, and the family WhatsApp group already has a bold forward shouting "CRASH!" while a red ticker flashes 280 points down. A single red session on your screen can make an ordinary week feel like an emergency before dinner has even started.
+Isha opens her app and sees the Nifty down 1.8% in one day. Her WhatsApp group lights up. One friend writes, "Crash!" Another writes, "Relax, that's just a Tuesday."
 
-Before you hit reply, pause for one question: **is this a crash, or an ordinary weekday?**
-
-Daily [standard deviation](/glossary/#standard-deviation) -- written as [sigma](/glossary/#sigma) (sigma) -- measures how far daily percentage changes typically spread around their average (which on daily moves is close to flat).
-
-## Reading the Size of a Day
-
-Think of sigma as the size of a typical day. If recent daily standard deviation is around 0.9%, a +/-1sigma session spans roughly 0.9% to +0.9% -- about **Rs. 900** up or down on Rs. 1,00,000 (*illustration only; not a forecast*). A 1.1% drop is roughly 1.2sigma: a brisk session, not by itself a crash.
-
-Here is how daily moves look against that yardstick:
-
-- **Within +/-1sigma (Routine Noise):** Everyday background motion -- roughly two in three trading days if returns followed a bell curve.
-- **Between 1sigma and 2sigma (Notable Move):** Brisker sessions -- fairly common, roughly one in four trading days under a bell curve -- that show up regularly across quarters.
-- **Beyond +/-2sigma (Statistical Outlier):** Genuinely large moves -- roughly one trading day in twenty under a bell curve, though real-world market shocks can shift that count.
-
-Your forward measures panic. Sigma measures size. Raw points grow larger over time simply because the index level is larger, whereas sigma compares today's percentage move against recent history. On the terminal, the **[Sigma Normalcy Band](/#hero-quote)** inside the Closing Level card compares today's move against the 1-year (252-session) daily standard deviation.
-
-## Where Sigma Misleads
-
-Sigma measures size, not direction or safety -- and two real-world caveats matter every time you read it.
-
-First, **extreme days tend to cluster**. Because equity markets have [fat tails](/glossary/#fat-tails), sharp 3sigma or 4sigma shocks happen far more often than a neat bell curve predicts, and big up-days and big down-days often bunch together during turbulent stretches rather than arriving politely one per decade. Second, **one-day sigma misses slow drift**: four drops of 0.7%, 0.8%, 0.6%, and 0.9% look routine one session at a time yet add up to nearly **3%** by Thursday's close.
-
-## Back to the WhatsApp Forward
-
-Seen through sigma, a 1.1% fall (about 1.2sigma) is a brisk day -- larger than quiet background motion, yet ordinary enough to sit inside normal market variation rather than proving a crash. Treating every 1% swing as an alarm only wears out your attention.
-
-## One Question to Keep
-
-*Before you react to today's red or green screen, how many times has the index made a move this size in the past year?*
-
-**Honest reflection:** Sigma gauges swing size, not tomorrow's direction or whether a move is safe. **See it on the terminal:** [Closing Level & Sigma Normalcy Band](/#hero-quote)
+Who is right? The answer depends on what a normal day looks like right now.
 
 ---
 
-*This guide is for general educational purposes only. It explains how market statistics work and does not constitute personalised financial, investment, or tax advice.*
+## The Typical Size of a Day
+
+**Standard deviation (SD) is, roughly, the typical size of a daily move, ignoring direction.** Traders write it as σ (sigma). If the Nifty's daily SD is 1%, a typical day moves about 1% up or down. It is a yardstick, not a limit.
+
+We will use 1% as a round number (*illustration only*). Watch what happens to the same 1.8% fall as we change the yardstick, because that is the main idea of this guide.
+
+*For the curious: SD is the square root of the average squared gap between each day's move and the average move. It matches a "typical move" best when the average daily move is close to zero, which it usually is.*
+
+---
+
+## A Ruler for Surprise
+
+**A simple rule of thumb: about two days in three land within one SD, and about 19 in 20 within two SDs.** With a 1% SD, a bell curve would say:
+
+- Roughly 68% of days move less than ±1%.
+- Roughly 95% of days move less than ±2%.
+- Only about 0.3% of days, less than one a year, would move more than ±3%.
+
+A year has about 252 trading days, so a move beyond 2 SD would show up about 11 or 12 times a year. These are the "interesting" days. They are normal in small numbers.
+
+To judge a day, divide the move by the SD. Isha's 1.8% fall is 1.8 SD. A move that size, up or down, happens about one day in 14. It is a big day, but not a rare one.
+
+---
+
+## Which Baseline Are You Using?
+
+**The same move can be routine in one month and alarming in another.** What matters is the SD of the recent past, so you must choose how far back to look. The terminal's sigma band on the Closing Level card uses the past year, about 252 sessions. Here we contrast that with a shorter window: the last 20 trading days, about a month (*illustration only*).
+
+| Recent market mood | Last-20-day SD | Isha's -1.8% day equals |
+| --- | --- | --- |
+| Calm month | 0.6% | 3 SD: very unusual |
+| Turbulent month | 1.5% | 1.2 SD: an ordinary day |
+
+So "was that a big move?" has no answer until you ask "big compared with what?" A different window, such as 60 days, can give a different answer again.
+
+---
+
+## Where It Misleads
+
+**Real markets are not perfect bell curves.** Daily returns show "[fat tails](/glossary/#fat-tails)": more very quiet days and more very large moves than the bell curve predicts. So a 3 SD day happens more often than the bell curve's "less than once a year", and the bands understate surprises.
+
+**SD is not constant.** Volatility clusters: calm days tend to follow calm days, and turbulent days follow turbulent ones. A long-run average can mislead if the market has recently changed mood.
+
+**SD ignores direction.** A +2% day and a -2% day count the same. In many periods, equity falls have been sharper than rises, so the downside can be heavier than the SD suggests. This is common, not guaranteed.
+
+**A one-day SD misses slow drift.** Four small falls of 0.7%, 0.8%, 0.6% and 0.9% each look routine against a 1% SD, yet together they cost close to 3% (*invented numbers*). Judge the days one by one, but also add them up.
+
+For how SD connects to yearly volatility and India VIX, see [Implied vs Realised Volatility](/guides/implied-vs-realised-volatility-india-vix/).
+
+---
+
+## Back to the Group Chat
+
+Isha checks the last 20 days. Daily moves have mostly been small, around 0.6%. A 1.8% fall is three times the usual size. She writes back: "Not a crash, but it is a real jolt compared with this month. Let's see if the next few days are also big."
+
+Her friend replies with a thumbs up. The same -1.8% would be a jolt in a calm month and an ordinary day in a turbulent one. Both friends were right about different baselines.
+
+---
+
+## One Question to Keep
+
+*Big compared with what: the last month, the last year, or all history?*
+
+**Honest reflection:** Daily SD tells you how unusual a day is compared with a past baseline. It cannot tell you whether the next day will go up or down, or whether an unusual day is the start of something larger.
+
+**See it on the terminal:** [Closing Level](/#hero-quote)
+
+---
+
+*This guide is for general educational purposes only. It explains how market movements are measured and does not constitute personalised financial, investment, or tax advice.*
+
+### Continue Exploring
+
+- **Related Guides:** [Implied vs Realised Volatility: What India VIX Actually Measures](/guides/implied-vs-realised-volatility-india-vix/)
+- **Glossary Terms:** [Standard Deviation](/glossary/#standard-deviation) · [Fat Tails](/glossary/#fat-tails) · [Realised Volatility](/glossary/#realised-volatility)

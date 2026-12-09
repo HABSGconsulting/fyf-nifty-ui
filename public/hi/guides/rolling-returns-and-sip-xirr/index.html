@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं | बाजार मार्गदर्शिका</title>
+  <meta name="description" content="एक आरंभिक दिनांक कैसे भ्रमित कर सकता है, रोलिंग रिटर्न परिणामों का पूरा विस्तार कैसे दिखाते हैं, और एकमुश्त व मासिक निवेश एक ही मार्ग पर अलग कैसे बर्ताव करते हैं।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/rolling-returns-and-sip-xirr/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+</head>
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-nav-in">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
+        <span>
+          <span class="fyf-brand-title">बाजार मार्गदर्शिका</span>
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">टर्मिनल</a>
+        <a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a>
+        <a href="/hi/methodology/">कार्यप्रणाली</a>
+        <a href="/hi/glossary/">शब्दकोश</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/rolling-returns-and-sip-xirr/" aria-current="false">EN</a>
+          <a href="/hi/guides/rolling-returns-and-sip-xirr/" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp करें</strong><small>स्कैन या क्लिक</small></span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="article-wrap">
+              <header class="article-head">
+                <span class="blog-kicker">प्रतिफल और चक्रवृद्धि</span>
+                <h1>रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं</h1>
+                <div class="article-meta">
+                  <span>टर्मिनल: <a href="/#rollingSection">रोलिंग रिटर्न</a></span>
+                  <span>·</span>
+                  <span>समीक्षा 2026-12-09</span>
+                </div>
+              </header>
+              <div class="article-body">
+                <p><em>इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि एक आरंभिक दिनांक कैसे भ्रमित कर सकता है, रोलिंग रिटर्न परिणामों का पूरा विस्तार कैसे दिखाते हैं, और एकमुश्त व मासिक निवेश में क्या अंतर है।</em></p>
+<p>निखिल कहता है, "निफ्टी में पाँच वर्षों ने मुझे 13% प्रति वर्ष दिया।" उसकी मित्र पूजा कहती है, "मुझे 4% मिला।" दोनों ने पाँच वर्षों तक एक ही सूचकांक देखा, पर उनके आरंभिक दिनांक अलग थे (<em>काल्पनिक संख्याएँ</em>)।</p>
+<p>दोनों ठीक कह रहे हैं। आरंभिक दिनांक ने उत्तर बदल दिया।</p>
+<hr />
+<h2>आरंभिक दिनांक का संयोग</h2>
+<p><strong>पॉइंट-टू-पॉइंट प्रतिफल दो तिथियों पर निर्भर करता है: कब आरंभ किया और कब रोका।</strong> किसी भी एक दिनांक को खिसकाएँ, तो उत्तर बदल जाता है। एक पाँच-वर्षीय अवधि दिखाने वाला चार्ट अनेक संभावित परिणामों में से केवल एक परिणाम दिखा रहा होता है।</p>
+<p>केवल तिथियों के संयोग से वह परिणाम सामान्य से उत्तम या कमजोर दिख सकता है। यही आरंभिक दिनांक का संयोग है। एकल अवधि फिर भी उपयोगी है, पर वह एक उत्तर है, पूरी चित्र नहीं।</p>
+<hr />
+<h2>रोलिंग रिटर्न</h2>
+<p><strong>रोलिंग रिटर्न अवधि की खिड़की को आगे खिसकाता है और हर बार उत्तर दर्ज करता है।</strong> हर महीने से आरंभ होने वाली हर संभावित पाँच-वर्षीय अवधि लें और हर एक का वार्षिक प्रतिफल निकालें। एक के स्थान पर आपको अनेक उत्तर मिलते हैं।</p>
+<p>फिर आप विस्तार पढ़ते हैं: <strong>न्यूनतम</strong> (सबसे कमजोर अवधि), <strong>मध्यिका/मीडियन</strong> (बीच का परिणाम) और <strong>अधिकतम</strong> (सबसे ऊँचा)। न्यूनतम और अधिकतम के बीच बड़ा अंतर बताता है कि आरंभिक दिनांक का प्रभाव बड़ा था।</p>
+<p>यहाँ मूल्य सूचकांक पर 120 रोलिंग पाँच-वर्षीय अवधियों का एक काल्पनिक इतिहास है (<em>केवल उदाहरण के लिए</em>):</p>
+<div class="gd-table-wrap"><table><thead><tr><th>माप</th><th>वार्षिक प्रतिफल</th></tr></thead><tbody><tr><td>न्यूनतम</td><td>−2%</td></tr><tr><td>मध्यिका (मीडियन)</td><td>10%</td></tr><tr><td>अधिकतम</td><td>22%</td></tr></tbody></table></div>
+<p>मध्यिका बताती है कि एक सामान्य अवधि ने क्या दिया। न्यूनतम और अधिकतम बताते हैं कि आरंभिक दिनांक आपको दोनों ओर कितना दूर ले जा सकता था। निखिल का 13% और पूजा का 4% इसी सीमाएँ के दो बिंदु हैं।</p>
+<p><strong>कितना इतिहास चाहिए?</strong> 120 मासिक आरंभिक तिथियाँ 10 वर्ष लेती हैं, और हर अवधि फिर पाँच वर्ष और चलती है। इसलिए 120 अवधियों के लिए लगभग 15 वर्ष के आँकड़े चाहिए। पाँच वर्ष के आँकड़े केवल एक अवधि देते हैं।</p>
+<p>मूल्य सूचकांक लाभांश छोड़ देता है। टोटल रिटर्न संस्करण ऊपर रहेगा; देखें <a href="/hi/guides/price-index-vs-tri-dividend-yield/">प्राइस इंडेक्स बनाम TRI मार्गदर्शिका</a>।</p>
+<hr />
+<h2>एकमुश्त बनाम मासिक निवेश</h2>
+<p><strong>एकमुश्त निवेश सारा पैसा पहले दिन लगा देता है। मासिक SIP हर महीने एक निश्चित राशि लगाता है।</strong> मासिक निवेश को <a href="/hi/glossary/#xirr">XIRR</a> से मापा जाता है, क्योंकि हर किस्त अलग समय तक बाज़ार में रहती है।</p>
+<p><strong>रोलिंग SIP XIRR इसे हर आरंभिक महीने के लिए दोहराता है।</strong> एक आरंभिक महीना चुनें, पाँच वर्ष तक हर महीने समान राशि लगाएँ और XIRR निकालें। फिर अगले महीने से यही दोहराएँ। आपको हर आरंभिक महीने का एक XIRR सीमा मिलता है।</p>
+<p>दोनों विधियाँ मार्ग के प्रति अलग बर्ताव करती हैं। यहाँ दो काल्पनिक पाँच-वर्षीय मार्ग हैं (<em>केवल उदाहरण के लिए</em>)। सूचकांक स्तर हर वर्ष के अंत में दिखाया गया है। SIP हर महीने के आरंभ में ₹1,000 है, कुल ₹60,000।</p>
+<div class="gd-table-wrap"><table><thead><tr><th>वर्ष</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody><tr><td>मार्ग A: गिरावट, फिर सुधार</td><td>100</td><td>90</td><td>80</td><td>95</td><td>110</td><td>130</td></tr><tr><td>मार्ग B: स्थिर बढ़त</td><td>100</td><td>106</td><td>112</td><td>118</td><td>124</td><td>130</td></tr></tbody></table></div>
+<div class="gd-table-wrap"><table><thead><tr><th>मार्ग</th><th>एकमुश्त (वार्षिक)</th><th>मासिक निवेश (XIRR)</th></tr></thead><tbody><tr><td>A: गिरावट, फिर सुधार</td><td>लगभग 5.4%</td><td>लगभग 12.0%</td></tr><tr><td>B: स्थिर बढ़त</td><td>लगभग 5.4%</td><td>लगभग 5.2%</td></tr></tbody></table></div>
+<p>दोनों मार्ग 30% ऊपर समाप्त होते हैं। मार्ग A पर मासिक किस्तें निचले स्तरों पर अधिक इकाइयाँ खरीदती हैं, इसलिए XIRR ऊँचा है। मार्ग B पर बाद की किस्तें ऊँचे स्तर पर खरीदती हैं और बढ़ने के लिए कम समय पाती हैं, इसलिए एकमुश्त थोड़ा आगे रहता है। सामान्य रूप से कोई एक सदैव ऊपर नहीं रहता; दोनों परिणाम के अलग आकार देते हैं।</p>
+<hr />
+<h2>यह कहाँ भ्रमित कर सकता है</h2>
+<p><strong>रोलिंग सीमाएँ इतिहास हैं, भविष्यवाणी नहीं।</strong> न्यूनतम, मध्यिका और अधिकतम उस नमूने का वर्णन करते हैं जिसे आपने मापा। भविष्य की अवधि इनसे बाहर भी जा सकती है।</p>
+<p><strong>अतिव्यापी (ओवरलैपिंग) अवधियाँ स्वतंत्र नहीं होतीं।</strong> लगातार पाँच-वर्षीय अवधियाँ 60 में से 59 महीने साझा करती हैं, इसलिए 120 अवधियों का अर्थ 120 अलग अनुभव नहीं है। बीस वर्षों के इतिहास में केवल लगभग चार अलग पाँच-वर्षीय खंड आते हैं।</p>
+<p><strong>नमूना उत्तर निश्चित करता है।</strong> कौन-सा सूचकांक है, लाभांश जुड़ा है या नहीं, और कौन-सी तिथियाँ ली गईं — सब सीमाएँ को बदलते हैं। शांत युग का सीमा अस्थिर युग के बारे में बहुत कम बताता है।</p>
+<p><strong>मध्यिका कोई वचन नहीं है।</strong> आधी अवधियाँ उससे नीचे थीं, और न्यूनतम याद दिलाता है कि प्रतिकूल आरंभिक दिनांक भी आ सकता है।</p>
+<hr />
+<h2>अवधि बढ़ने से सीमा कैसे संकरा होता है</h2>
+<p><strong>अवधि लंबी होने पर वार्षिक प्रतिफलों का फैलाव प्रायः संकरा होता है।</strong> एक-वर्षीय अवधि अपने सर्वोत्तम और सबसे कमजोर के बीच बहुत झूल सकती है। दस-वर्षीय अवधि अधिक उतार-चढ़ाव को औसत करती है, इसलिए न्यूनतम और अधिकतम पास रहते हैं। यह बीती अवधियों का वर्णन है; यह नहीं कहता कि भविष्य की कोई अवधि क्या देगी।</p>
+<hr />
+<h2>निखिल और पूजा पर वापसी</h2>
+<p>पूजा तालिका देखती है। "तो 13% और 4% दोनों इसी सीमाएँ के भीतर हैं।" निखिल सिर हिलाता है। "और मध्यिका बीच में है।"</p>
+<p>पूजा कहती है, "अगली बार जब कोई एक चार्ट दिखाएगा, तो मैं पूछूँगी कि दूसरी आरंभिक तिथियों ने क्या दिया।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>यदि मैंने एक वर्ष पहले या बाद में आरंभ किया होता, तो यह उत्तर कितना बदल जाता?</em></p>
+<p><strong>सीधी बात:</strong> रोलिंग सीमा बताता है कि पिछली अवधियों ने क्या दिया। यह यह नहीं बता सकता कि आप किस अवधि से गुज़रेंगे, या भविष्य इसके भीतर रहेगा या नहीं।</p>
+<p><strong>टर्मिनल पर देखें:</strong> <a href="/#rollingSection">रोलिंग रिटर्न</a></p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बताती है कि प्रतिफल के सीमाएँ कैसे मापे जाते हैं और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/absolute-cagr-xirr/">प्रतिफल कैसे पढ़ें: पूर्ण प्रतिफल, CAGR और XIRR</a> · <a href="/hi/guides/price-index-vs-tri-dividend-yield/">प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल</a> · <a href="/hi/guides/real-returns-inflation/">वास्तविक प्रतिफल: महँगाई ₹1 लाख के साथ क्या करती है</a></li>
+<li><strong>शब्दकोश पद:</strong> <a href="/hi/glossary/#rolling-returns">रोलिंग रिटर्न</a> · <a href="/hi/glossary/#xirr">XIRR</a> · <a href="/hi/glossary/#sip">SIP</a></li>
+</ul>
+              </div>
+            </article>
+  </main>
+  <footer class="fyf-footer">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/hi/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/hi/guides/">मार्गदर्शिकाएँ</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
+</body>
+</html>

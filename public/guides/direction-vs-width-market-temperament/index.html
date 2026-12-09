@@ -4,52 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Direction vs Width: Why &#x27;Elevated Swings&#x27; Doesn&#x27;t Mean a Falling Market | Markets Guides</title>
-  <meta name="description" content="Why an &#x27;Elevated Swings&#x27; badge can appear during a rising month -- and how pairing direction with intraday width clarifies recent market behaviour.">
+  <meta name="description" content="How direction (which way the market moved) and width (how wide its swings were) are two separate questions, and how the terminal&#x27;s market temperament matrix shows both together.">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/direction-vs-width-market-temperament/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body class="fyf-body">
-  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
-    <div class="fyf-wrap">
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
       <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+    <div class="fyf-wrap fyf-nav-in">
       <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="Markets Guides logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
         <span>
-          Markets Guides
+          <span class="fyf-brand-title">Markets Guides</span>
           <span class="fyf-brand-sub">by Fund Your Freedom</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
-        <nav aria-label="Main Navigation">
-          <ul class="fyf-nav" style="flex-wrap:nowrap">
-            <li><a href="/">Terminal</a></li>
-            <li><a href="/guides/" aria-current="page">Guides</a></li>
-            <li><a href="/methodology/">Methodology</a></li>
-            <li><a href="/glossary/">Glossary</a></li>
-          </ul>
-        </nav>
-        <div class="fyf-lang-toggle" aria-label="Language">
-          <a href="/guides/direction-vs-width-market-temperament/" lang="en" aria-current="true">EN</a>
-          <a href="/hi/guides/direction-vs-width-market-temperament/" lang="hi" aria-current="false">हिंदी</a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">Terminal</a>
+        <a href="/guides/" aria-current="page">Guides</a>
+        <a href="/methodology/">Methodology</a>
+        <a href="/glossary/">Glossary</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/direction-vs-width-market-temperament/" aria-current="true">EN</a>
+          <a href="/hi/guides/direction-vs-width-market-temperament/" aria-current="false">हिंदी</a>
         </div>
-        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
-          <span class="fyf-wa-qr-text">
-            <span class="fyf-wa-qr-title">WhatsApp me</span>
-            <span class="fyf-wa-qr-sub">Scan or tap</span>
-          </span>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp me</strong><small>Scan or tap</small></span>
         </a>
       </div>
     </div>
@@ -60,55 +56,74 @@
             <span class="blog-kicker">Volatility &amp; Risk</span>
             <h1>Direction vs Width: Why &#x27;Elevated Swings&#x27; Doesn&#x27;t Mean a Falling Market</h1>
             <div class="article-meta">
-              <span>Terminal: <a href="/#regimePanel">2-Axis Market Temperament</a></span>
+              <span>Terminal: <a href="/#regimePanel">Market temperament</a></span>
               <span>·</span>
               <span>Reviewed 2026-12-09</span>
             </div>
           </header>
           <div class="article-body">
-            <p><em>After reading this guide, you will know how to separate where the index went from how wide the daily swings were.</em></p>
-<p>A business channel calls it a "volatile week," yet your monthly tracking screen shows the index up nearly 4% -- and right next to it sits an amber <strong>Elevated Swings</strong> chip. Seeing a warning-coloured label beside a green monthly gain can make a steady-looking month feel unsettling for no clear reason.</p>
-<p>That raises a fair question: <strong>are you looking at where the market went, or how widely it swung along the way?</strong></p>
-<p>Those are two separate axes on the terminal's <a href="/#regimePanel">2-Axis Market Temperament</a> card: <strong>30-day direction</strong> and <strong>intraday width</strong> (<a href="/glossary/#intraday-range">intraday range</a>, or High minus Low, not standard deviation or implied <a href="/glossary/#volatility">volatility</a>).</p>
-<h2>Two Axes, Nine Descriptive States</h2>
-<p>Suppose NIFTY 50 rises from 25,000 to 26,000 (+4.0%) against an illustrative 1-year (252-session) average daily range of <strong>244 points</strong> (<em>illustration only; not a forecast</em>):</p>
-<ul>
-<li><strong>Stretch A:</strong> Daily ranges average <strong>150 points</strong> (about  0.61x the 1-year average) -- Calm, so <strong>Steady Climb</strong>.</li>
-<li><strong>Stretch B:</strong> Daily ranges average <strong>300 points</strong> (about  1.23x the 1-year average) -- Elevated, so <strong>Choppy Advance</strong>.</li>
-</ul>
-<p>Width bands compare the 30-day average daily range against the 1-year average: <strong>Calm</strong> (< 0.75x), <strong>Elevated</strong> (0.75x to < 1.5x, active movement rather than a quiet session), and <strong>High</strong> (>= 1.5x). Direction is <strong>Rising</strong> (>= +0.5%), <strong>Sideways</strong> (between 0.5% and +0.5%), or <strong>Falling</strong> (<= 0.5%):</p>
-<table><thead><tr><th>30-Day Direction</th><th>Calm (< 0.75x)</th><th>Elevated (0.75x to < 1.5x)</th><th>High (>= 1.5x)</th></tr></thead><tbody><tr><td><strong>Rising (>= +0.5%)</strong></td><td>Steady Climb</td><td>Choppy Advance</td><td>Turbulent Rally</td></tr><tr><td><strong>Sideways (0.5% to +0.5%)</strong></td><td>Quiet Consolidation</td><td>Choppy Sideways</td><td>Volatile Stalemate</td></tr><tr><td><strong>Falling (<= 0.5%)</strong></td><td>Quiet Drift</td><td>Choppy Pullback</td><td>Turbulent Selloff</td></tr></tbody></table>
-<h2>Where It Misleads</h2>
-<p>Because intraday range is <em>High minus Low</em>, width has no plus or minus sign. Wide swings can show up on a rising market (<strong>Choppy Advance</strong>), so an elevated width label is not automatically a crash signal. Going the other way, a <strong>Calm</strong> chip during a 3% dip (<strong>Quiet Drift</strong>) still means a loss and a <a href="/glossary/#drawdown">drawdown</a>, so calm width is not the same as safety.</p>
-<h2>Back to the Screen</h2>
-<p>When the screen flashes "volatile week" alongside an <strong>Elevated Swings</strong> chip and a near-4% monthly gain, the two facts fit together cleanly: the index moved higher overall, but daily ranges were wider along the climb. Reading both axes together keeps a lively session from looking like a collapse.</p>
-<h2>One Question to Keep</h2>
-<p><em>When today's market feels stressful, is it because the index is falling, because the daily ride has grown wider, or both?</em></p>
-<p><strong>Honest reflection:</strong> Temperament labels describe the past 30 days; they do not indicate safety, risk level, or future direction. <strong>See it on the terminal:</strong> <a href="/#regimePanel">2-Axis Market Temperament</a></p>
+            <p><em>By the end of this guide, you will know the difference between which way the market moved and how wide its swings were, and how the terminal shows both together.</em></p>
+<p>On Friday evening, the business channel calls it a "volatile week." Neha opens her market app and sees the Nifty up just 0.05% since last Friday. Is the channel exaggerating, or is the app hiding something?</p>
+<p>Both can be true, because they are answering different questions.</p>
 <hr />
-<p><em>This guide is for general educational purposes only. Regime labels describe recent behaviour; they do not indicate safety, risk level, or future direction, and do not constitute personalised financial, investment, or tax advice.</em></p>
+<h2>Two Separate Questions</h2>
+<p><strong>Direction asks which way the market ended up. Width asks how wide its swings were along the way.</strong> They are independent. A market can swing wildly and end where it started, or creep downward without ever swinging.</p>
+<ul>
+<li><strong>Direction</strong> is the net change over a period. On the terminal, a move within ±0.5% counts as Sideways, above that as Rising, and below that as Falling.</li>
+<li><strong>Width</strong> is how big the daily swings were. The terminal measures the average gap between each day's High and Low, and compares it with the past year's average. It is a simple range, not standard deviation.</li>
+</ul>
+<p>"Volatile" is about width only. It says nothing on its own about direction. For simplicity, the examples below use one week. The terminal uses a 30-day window.</p>
+<hr />
+<h2>Two Weeks, Same Direction</h2>
+<p>*<em>Here are two invented weeks that both end almost where they began (</em>illustration only<em>).</em>* Say the past year's average daily range is 1.0%.</p>
+<div class="gd-table-wrap"><table><thead><tr><th></th><th>Daily moves</th><th>Net change</th><th>Average daily range</th></tr></thead><tbody><tr><td>Week A</td><td>+0.3, -0.2, +0.4, -0.3, +0.2</td><td>about +0.4%</td><td>0.6%, below normal</td></tr><tr><td>Week B</td><td>+1.8, -1.5, +1.2, -1.6, +0.2</td><td>about +0.05%</td><td>2.0%, twice normal</td></tr></tbody></table></div>
+<p>Both weeks sit in the Sideways row. Week A was calm. Week B was a rollercoaster. Neha's app shows direction, and the channel is describing width. Both are right.</p>
+<hr />
+<h2>Reading the Matrix</h2>
+<p><strong>Direction and width together give nine boxes.</strong> The terminal has three directions (Rising, Sideways, Falling) and three widths (Calm, Elevated, High), and each combination gets a name.</p>
+<div class="gd-table-wrap"><table><thead><tr><th></th><th>Calm</th><th>Elevated</th><th>High</th></tr></thead><tbody><tr><td><strong>Rising</strong></td><td>Rising, Calm</td><td>Rising, Elevated</td><td>Rising, High</td></tr><tr><td><strong>Sideways</strong></td><td>Sideways, Calm</td><td>Sideways, Elevated</td><td>Sideways, High</td></tr><tr><td><strong>Falling</strong></td><td>Falling, Calm</td><td>Falling, Elevated</td><td>Falling, High</td></tr></tbody></table></div>
+<p><strong>The headline case is a rising market with an Elevated chip.</strong> Say the index is up 4% over 30 days, and its average daily range is about 1.23 times its one-year average. That is Rising direction with Elevated width, which the terminal calls a <strong>Choppy Advance</strong>. The swings were wider than usual, yet the market rose.</p>
+<p>Elevated swings, then, do not mean a falling market. A box describes the window that just ended. It does not say what comes next, and it is not a signal to do anything.</p>
+<hr />
+<h2>Where It Misleads</h2>
+<p><strong>Wide swings and falling markets often travel together, which is why people mix them up.</strong> In many periods, sell-offs have come with bigger daily moves, so "volatile" gets heard as "falling." That is a tendency, not a rule.</p>
+<p><strong>"Elevated" is relative.</strong> It compares recent swings with this index's own past year, not with a fixed number. A year of unusually calm trading makes ordinary swings look wide.</p>
+<p><strong>An average can hide one big day.</strong> A "wide" window might be one huge day and many quiet ones, or many medium ones. The average range merges them.</p>
+<p><strong>Both axes depend on the window.</strong> A week, a month and a year can land in different boxes. Always ask which window someone means when they say "volatile."</p>
+<hr />
+<h2>The Hidden Layer</h2>
+<p><strong>A flat finish can hide a bumpy path.</strong> In Week B, the market was up 1.8% after day one, but was down about 0.15% by Thursday before recovering. Someone who checked on Thursday saw something different from someone who checked on Friday. The net change keeps only the endpoints.</p>
+<p>The reverse also holds. A quiet drift down can look unremarkable each day, yet add up to a larger fall than a wide, choppy week. Small steps count.</p>
+<p>So width tells you how bumpy the road was, and direction tells you where it ended. Neither alone describes the journey.</p>
+<hr />
+<h2>Back to Friday Evening</h2>
+<p>Neha looks again. The app says up 0.05%, and the daily ranges say a rollercoaster. She tells her flatmate: "It ended flat, but the days in between were big."</p>
+<p>Her flatmate shrugs. "So 'volatile' doesn't mean the market fell." Neha nods. "It means the ride was wide. The ending is a separate question."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>Next time you hear "volatile," ask two things: where did it end, and how wide was the ride?</em></p>
+<p><strong>Honest reflection:</strong> Direction and width describe a window that has already happened. They cannot tell you whether the next window will be calm or wide, up or down.</p>
+<p><strong>See it on the terminal:</strong> <a href="/#regimePanel">Market Temperament</a></p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how market movements are described and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Related Guides:</strong> <a href="/guides/daily-standard-deviation-sigma/">Routine Noise vs Real Moves: Reading Daily Standard Deviation</a> · <a href="/guides/implied-vs-realised-volatility-india-vix/">Implied vs Realised Volatility: What India VIX Actually Measures</a></li>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#daily-range">Daily Range</a> · <a href="/glossary/#market-temperament">Market Temperament</a></li>
+</ul>
           </div>
           
         </article>
   </main>
-  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+  <footer class="fyf-footer">
     <div class="fyf-wrap">
-      <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
-          <span>
-            Fund Your Freedom
-            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
-          </span>
-        </a>
-        <div class="fyf-footer-nav">
-          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
-          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
-          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
-          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
-        </div>
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/guides/">Guides</a>
+        <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
@@ -118,5 +133,18 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
 </body>
 </html>

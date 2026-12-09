@@ -3,53 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>सामान्य हलचल बनाम बड़े उतार-चढ़ाव: दैनिक मानक विचलन को समझना | बाजार मार्गदर्शिका</title>
-  <meta name="description" content="दैनिक मानक विचलन (सिग्मा) की सहायता से यह कैसे देखें कि आज की निफ्टी 50 हलचल सामान्य गति है या कोई असामान्य सत्र।">
+  <title>सामान्य शोर बनाम वास्तविक चाल: दैनिक मानक विचलन पढ़ना | बाजार मार्गदर्शिका</title>
+  <meta name="description" content="दैनिक मानक विचलन की सहायता से कैसे परखें कि किसी दिन की चाल सामान्य है या असामान्य, और यह उत्तर हालिया अस्थिरता के साथ क्यों बदलता है।">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/daily-standard-deviation-sigma/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body class="fyf-body">
-  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
-    <div class="fyf-wrap">
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
       <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+    <div class="fyf-wrap fyf-nav-in">
       <a class="fyf-brand" href="/hi/guides/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="बाजार मार्गदर्शिका logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
         <span>
-          बाजार मार्गदर्शिका
+          <span class="fyf-brand-title">बाजार मार्गदर्शिका</span>
           <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
-        <nav aria-label="Main Navigation">
-          <ul class="fyf-nav" style="flex-wrap:nowrap">
-            <li><a href="/">टर्मिनल</a></li>
-            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
-            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
-            <li><a href="/hi/glossary/">शब्दकोश</a></li>
-          </ul>
-        </nav>
-        <div class="fyf-lang-toggle" aria-label="Language">
-          <a href="/guides/daily-standard-deviation-sigma/" lang="en" aria-current="false">EN</a>
-          <a href="/hi/guides/daily-standard-deviation-sigma/" lang="hi" aria-current="true">हिंदी</a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">टर्मिनल</a>
+        <a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a>
+        <a href="/hi/methodology/">कार्यप्रणाली</a>
+        <a href="/hi/glossary/">शब्दकोश</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/daily-standard-deviation-sigma/" aria-current="false">EN</a>
+          <a href="/hi/guides/daily-standard-deviation-sigma/" aria-current="true">हिंदी</a>
         </div>
-        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
-          <span class="fyf-wa-qr-text">
-            <span class="fyf-wa-qr-title">WhatsApp करें</span>
-            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
-          </span>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp करें</strong><small>स्कैन या क्लिक</small></span>
         </a>
       </div>
     </div>
@@ -57,65 +53,94 @@
   <main>
     <article class="article-wrap">
               <header class="article-head">
-                <span class="blog-kicker">Foundations</span>
-                <h1>सामान्य हलचल बनाम बड़े उतार-चढ़ाव: दैनिक मानक विचलन को समझना</h1>
+                <span class="blog-kicker">आधारभूत बातें</span>
+                <h1>सामान्य शोर बनाम वास्तविक चाल: दैनिक मानक विचलन पढ़ना</h1>
                 <div class="article-meta">
-                  <span>टर्मिनल: <a href="/#hero-quote">Closing Level &amp; Sigma</a></span>
+                  <span>टर्मिनल: <a href="/#hero-quote">बंद स्तर</a></span>
                   <span>·</span>
                   <span>समीक्षा 2026-12-09</span>
                 </div>
               </header>
               <div class="article-body">
-                <p><em>इस मार्गदर्शिका को पढ़ने के बाद, आप किसी भी दैनिक सूचकांक हलचल को देखकर जान सकेंगे कि उसकी तुलना किस सामान्य सीमा से करनी चाहिए।</em></p>
-<p>आज निफ्टी 50 में 1.1% की गिरावट आई, और पारिवारिक वॉट्सऐप समूह में मोटे अक्षरों में "क्रैश!" लिखा फ़ॉरवर्ड आ गया जबकि लाल टिकर 280 अंक नीचे दिखा रहा है।</p>
-<p>उत्तर देने से पहले एक प्रश्न पर रुकें: <strong>क्या यह क्रैश है, या कोई सामान्य दिन?</strong></p>
-<p>दैनिक <a href="/hi/glossary/#standard-deviation">मानक विचलन</a> -- जिसे <a href="/hi/glossary/#sigma">सिग्मा</a> लिखते हैं -- यह मापता है कि दैनिक प्रतिशत बदलाव अपने औसत (जो दैनिक स्तर पर लगभग समतल रहता है) के आसपास सामान्यतः कितना फैलते हैं।</p>
-<h2>एक दिन के आकार को पढ़ना</h2>
-<p>सिग्मा को एक सामान्य दिन का पैमाना समझें। यदि हालिया दैनिक मानक विचलन लगभग 0.9% है, तो +/- 1 सिग्मा सत्र लगभग -0.9% से +0.9% तक फैलता है -- Rs. 1,00,000 पर लगभग <strong>Rs. 900</strong> ऊपर या नीचे (<em>केवल उदाहरण के लिए; कोई पूर्वानुमान नहीं</em>)। 1.1% की गिरावट लगभग 1.2 सिग्मा है: एक सक्रिय सत्र, पर अपने आप में क्रैश नहीं।</p>
-<ul>
-<li><strong>+/- 1 सिग्मा के भीतर (सामान्य हलचल):</strong> रोज़ की स्वाभाविक गति (घंटाकार वक्र मानें तो लगभग तीन में से दो दिन)।</li>
-<li><strong>1 सिग्मा और 2 सिग्मा के बीच (उल्लेखनीय हलचल):</strong> सक्रिय सत्र जो सामान्यतः हर तिमाही में दिखते हैं (घंटाकार वक्र में लगभग चार में से एक दिन)।</li>
-<li><strong>+/- 2 सिग्मा से बाहर (सांख्यिकीय अपवाद):</strong> बड़े उतार-चढ़ाव (घंटाकार वक्र में लगभग बीस में एक दिन, यद्यपि वास्तविक झटकों में संख्या भिन्न हो सकती है)।</li>
-</ul>
-<p>टर्मिनल पर क्लोजिंग लेवल कार्ड के भीतर <strong><a href="/#hero-quote">सिग्मा नॉर्मलसी बैंड</a></strong> आज की हलचल की तुलना 1-वर्षीय (252 सत्रों के) दैनिक मानक विचलन से करता है।</p>
-<h2>जहाँ सिग्मा भ्रमित कर सकता है</h2>
-<p>सिग्मा आकार बताता है, दिशा या सुरक्षा नहीं। पहला, <strong>असामान्य दिन समूह में आते हैं</strong>: क्योंकि बाजारों में <a href="/hi/glossary/#fat-tails">भारी पूँछ</a> होती है, 3 सिग्मा या 4 सिग्मा जैसे बड़े झटके अनुमान से अधिक बार आते हैं और अशांत दौर में पास-पास दिखते हैं। दूसरा, <strong>एक-दिन का सिग्मा धीमी गिरावट छिपा सकता है</strong>: 0.7%, 0.8%, 0.6% और 0.9% की चार गिरावटें अलग-अलग सामान्य दिखती हैं, पर गुरुवार बंद होने तक मिलकर लगभग <strong>-3%</strong> हो जाती हैं।</p>
-<h2>वापस वॉट्सऐप फ़ॉरवर्ड पर</h2>
-<p>280 अंक बड़ा इसलिए दिखता है क्योंकि सूचकांक का स्तर ऊँचा है, और फ़ॉरवर्ड घबराहट मापता है, पैमाना नहीं। सामान्य दैनिक आकार से तुलना करने पर एक सक्रिय सत्र अपने सही अनुपात में दिखता है।</p>
-<h2>रखने योग्य एक प्रश्न</h2>
-<p><em>आज की लाल या हरी स्क्रीन पर प्रतिक्रिया देने से पहले, क्या आपने यह देखा कि पिछले एक वर्ष में सूचकांक ने इस आकार की हलचल कितनी बार की है?</em></p>
-<p><strong>ईमानदार समीक्षा:</strong> सिग्मा हलचल का आकार मापता है, कल की दिशा या सुरक्षा नहीं। <strong>टर्मिनल पर देखें:</strong> <a href="/#hero-quote">क्लोजिंग लेवल और सिग्मा नॉर्मलसी बैंड</a></p>
+                <p><em>इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि "सामान्य" दैनिक चाल कितनी बड़ी होती है, कोई दिन कब असामान्य होता है, और बाज़ार के स्वभाव के साथ यह उत्तर क्यों बदलता है।</em></p>
+<p>ईशा अपना ऐप खोलती है और देखती है कि निफ्टी एक ही दिन में 1.8% गिर गया। उसका वॉट्सऐप समूह शीघ्र भर जाता है। एक मित्र लिखता है, "क्रैश!" दूसरा लिखता है, "शांत रहो, यह बस सामान्य मंगलवार है।"</p>
+<p>कौन ठीक कह रहा है? इसका उत्तर इस बात पर निर्भर करता है कि इस समय एक सामान्य दिन कैसा दिखता है।</p>
 <hr />
-<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाजार के आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h2>एक दिन का सामान्य आकार</h2>
+<p><strong>मानक विचलन (SD) मोटे तौर पर किसी दैनिक चाल का सामान्य आकार है, दिशा को छोड़े बिना देखे।</strong> बाज़ार में इसे σ (सिग्मा) लिखा जाता है। यदि निफ्टी का दैनिक SD 1% है, तो एक सामान्य दिन लगभग 1% ऊपर या नीचे चलता है। यह एक पैमाना है, कोई सीमा नहीं।</p>
+<p>हम सरलता के लिए 1% को गोल संख्या मान लेते हैं (<em>केवल उदाहरण के लिए</em>)। देखिए जैसे-जैसे हम पैमाना बदलते हैं, उसी 1.8% की गिरावट का अर्थ कैसे बदलता है — यही इस मार्गदर्शिका का मुख्य विचार है।</p>
+<p><em>जिज्ञासु पाठकों के लिए: SD हर दिन की चाल और औसत चाल के अंतर के वर्ग के औसत का वर्गमूल है। जब औसत दैनिक चाल शून्य के पास हो — जो प्रायः होती है — तो यह "सामान्य चाल" से बहुत मेल खाता है।</em></p>
+<hr />
+<h2>आश्चर्य मापने का पैमाना</h2>
+<p><strong>एक सरल नियम: लगभग तीन में से दो दिन एक SD के भीतर और लगभग 20 में से 19 दिन दो SD के भीतर रहते हैं।</strong> 1% SD पर, एक सामान्य घंटी वक्र कहेगा:</p>
+<ul>
+<li>लगभग 68% दिन ±1% के भीतर चलते हैं।</li>
+<li>लगभग 95% दिन ±2% के भीतर चलते हैं।</li>
+<li>केवल लगभग 0.3% दिन — वर्ष में एक से भी कम — ±3% से बाहर जाते हैं।</li>
+</ul>
+<p>एक वर्ष में लगभग 252 व्यापारिक दिन होते हैं, इसलिए 2 SD से बड़ी चाल वर्ष में लगभग 11 या 12 बार दिख सकती है। ये "चर्चित" दिन हैं, और सीमित संख्या में सामान्य हैं।</p>
+<p>किसी दिन को परखने के लिए चाल को SD से भाग दें। ईशा की 1.8% गिरावट 1.8 SD है। इतने बड़े आकार की चाल, ऊपर या नीचे, लगभग 14 दिनों में एक बार आती है। यह बड़ा दिन है, पर दुर्लभ नहीं।</p>
+<hr />
+<h2>आप कौन-सा आधार देख रहे हैं?</h2>
+<p><strong>वही चाल एक महीने में सामान्य और दूसरे में चौंकाने वाली हो सकती है।</strong> महत्वपूर्ण यह है कि वर्तमान दिनों का SD क्या रहा है, इसलिए आपको चुनना होता है कि कितना पीछे देखें। टर्मिनल के बंद स्तर कार्ड पर सिग्मा पट्टी पिछले एक वर्ष (लगभग 252 सत्रों) को देखती है। यहाँ हम इसकी तुलना एक छोटी अवधि — पिछले 20 व्यापारिक दिन, लगभग एक महीना — से करते हैं (<em>केवल उदाहरण के लिए</em>)।</p>
+<div class="gd-table-wrap"><table><thead><tr><th>हालिया बाज़ार का स्वभाव</th><th>पिछले 20 दिनों का SD</th><th>ईशा का −1.8% दिन बनता है</th></tr></thead><tbody><tr><td>शांत महीना</td><td>0.6%</td><td>3 SD: अत्यंत असामान्य</td></tr><tr><td>अस्थिर महीना</td><td>1.5%</td><td>1.2 SD: एक सामान्य दिन</td></tr></tbody></table></div>
+<p>इसलिए "क्या वह बड़ी चाल थी?" का कोई उत्तर नहीं जब तक आप न पूछें "किसकी तुलना में बड़ी?" कोई दूसरी अवधि, जैसे 60 दिन, फिर एक अलग उत्तर दे सकती है।</p>
+<hr />
+<h2>यह कहाँ भ्रमित कर सकता है</h2>
+<p><strong>वास्तविक बाज़ार आदर्श घंटी वक्र नहीं होते।</strong> दैनिक प्रतिफलों में "<a href="/hi/glossary/#fat-tails">भारी पूँछ</a>" होती है: घंटी वक्र के अनुमान से कहीं अधिक शांत दिन और कहीं अधिक बड़े झटके। इसलिए 3 SD वाला दिन वर्ष में एक बार से अधिक आ सकता है, और ये पट्टियाँ बड़े आश्चर्यों को कम आँकती हैं।</p>
+<p><strong>SD स्थिर नहीं रहता।</strong> अस्थिरता गुच्छों में आती है: शांत दिनों के बाद प्रायः शांत दिन और अस्थिर दिनों के बाद अस्थिर दिन आते हैं। यदि बाज़ार का स्वभाव अभी कुछ समय पहले बदला हो, तो लंबा औसत भ्रमित कर सकता है।</p>
+<p><strong>SD दिशा नहीं देखता।</strong> +2% और −2% दिन एक जैसे गिने जाते हैं। कई अवधियों में गिरावटें बढ़त से अधिक तेज़ रही हैं, इसलिए नीचे की ओर झटका SD के अनुमान से भारी हो सकता है। यह सामान्य पैटर्न है, कोई नियम नहीं।</p>
+<p><strong>एक दिन का SD धीमी फिसलन छोड़ देता है।</strong> 0.7%, 0.8%, 0.6% और 0.9% की चार छोटी गिरावटें 1% SD के सामने अलग-अलग सामान्य लगती हैं, पर मिलकर लगभग 3% हो जाती हैं (<em>काल्पनिक संख्याएँ</em>)। दिनों को अलग-अलग देखें, पर उन्हें जोड़कर भी देखें।</p>
+<p>SD वार्षिक अस्थिरता और इंडिया VIX से कैसे जुड़ता है, इसके लिए देखें <a href="/hi/guides/implied-vs-realised-volatility-india-vix/">इंप्लाइड बनाम रियलाइज़्ड वोलैटिलिटी</a>।</p>
+<hr />
+<h2>समूह संदेश पर वापसी</h2>
+<p>ईशा पिछले 20 दिन देखती है। दैनिक चालें अधिकतर छोटी, लगभग 0.6% के पास रही हैं। 1.8% की गिरावट सामान्य आकार का तीन गुना है। वह उत्तर लिखती है: "क्रैश नहीं है, पर इस महीने की तुलना में यह वास्तविक झटका है। देखते हैं अगले कुछ दिन भी बड़े रहते हैं या नहीं।"</p>
+<p>मित्र सहमति का संकेत भेजता है। वही −1.8% शांत महीने में झटका और अस्थिर महीने में सामान्य दिन होता है। दोनों मित्र अलग-अलग आधार से ठीक कह रहे थे।</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>किसकी तुलना में बड़ा: पिछला महीना, पिछला वर्ष, या पूरा इतिहास?</em></p>
+<p><strong>सीधी बात:</strong> दैनिक SD बताता है कि पिछली किसी अवधि की तुलना में आज का दिन कितना असामान्य है। यह यह नहीं बता सकता कि कल बाज़ार ऊपर जाएगा या नीचे, या कोई असामान्य दिन किसी बड़े बदलाव का आरंभ है।</p>
+<p><strong>टर्मिनल पर देखें:</strong> <a href="/#hero-quote">बंद स्तर</a></p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बताती है कि बाज़ार की चाल कैसे मापी जाती है और यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/implied-vs-realised-volatility-india-vix/">इंप्लाइड बनाम रियलाइज़्ड वोलैटिलिटी: इंडिया VIX वास्तव में क्या मापता है</a></li>
+<li><strong>शब्दकोश पद:</strong> <a href="/hi/glossary/#standard-deviation">मानक विचलन</a> · <a href="/hi/glossary/#fat-tails">भारी पूँछ</a> · <a href="/hi/glossary/#realised-volatility">रियलाइज़्ड वोलैटिलिटी</a></li>
+</ul>
               </div>
             </article>
   </main>
-  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+  <footer class="fyf-footer">
     <div class="fyf-wrap">
-      <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
-          <span>
-            Fund Your Freedom
-            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
-          </span>
-        </a>
-        <div class="fyf-footer-nav">
-          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
-          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
-          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
-          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
-        </div>
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/hi/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/hi/guides/">मार्गदर्शिकाएँ</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
-        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं हैं।</p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
         <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
         <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
 </body>
 </html>

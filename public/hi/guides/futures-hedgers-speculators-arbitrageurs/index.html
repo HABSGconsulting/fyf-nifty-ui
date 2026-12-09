@@ -3,53 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>निवेशक, जोखिम घटाने वाले, अनुमान लगाने वाले और मूल्य-अंतर साधने वाले: वायदा बाजार नकद का अनुसरण क्यों करता है | बाजार मार्गदर्शिका</title>
-  <meta name="description" content="चार बाजार प्रतिभागी नकद और वायदा मूल्यों को कैसे जोड़ते हैं, वायदा अंतर मुख्यतः वित्त व्यवस्था क्यों है, और दिशा-संतुलित अंतर जोखिम-मुक्त क्यों नहीं है।">
+  <title>निवेशक, हेजर, सट्टेबाज़ और आर्बिट्रेजर: फ्यूचर्स नकद बाज़ार के पास क्यों रहते हैं | बाजार मार्गदर्शिका</title>
+  <meta name="description" content="बाज़ार के चार प्रकार के प्रतिभागी क्या चाहते हैं, आर्बिट्रेजर फ्यूचर्स के मूल्य को निफ्टी के पास कैसे रखते हैं, और आर्बिट्रेज फंड इस संरचना पर कैसे बनते हैं।">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/futures-hedgers-speculators-arbitrageurs/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body class="fyf-body">
-  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
-    <div class="fyf-wrap">
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
       <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+    <div class="fyf-wrap fyf-nav-in">
       <a class="fyf-brand" href="/hi/guides/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="बाजार मार्गदर्शिका logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
         <span>
-          बाजार मार्गदर्शिका
+          <span class="fyf-brand-title">बाजार मार्गदर्शिका</span>
           <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
-        <nav aria-label="Main Navigation">
-          <ul class="fyf-nav" style="flex-wrap:nowrap">
-            <li><a href="/">टर्मिनल</a></li>
-            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
-            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
-            <li><a href="/hi/glossary/">शब्दकोश</a></li>
-          </ul>
-        </nav>
-        <div class="fyf-lang-toggle" aria-label="Language">
-          <a href="/guides/futures-hedgers-speculators-arbitrageurs/" lang="en" aria-current="false">EN</a>
-          <a href="/hi/guides/futures-hedgers-speculators-arbitrageurs/" lang="hi" aria-current="true">हिंदी</a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">टर्मिनल</a>
+        <a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a>
+        <a href="/hi/methodology/">कार्यप्रणाली</a>
+        <a href="/hi/glossary/">शब्दकोश</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/futures-hedgers-speculators-arbitrageurs/" aria-current="false">EN</a>
+          <a href="/hi/guides/futures-hedgers-speculators-arbitrageurs/" aria-current="true">हिंदी</a>
         </div>
-        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
-          <span class="fyf-wa-qr-text">
-            <span class="fyf-wa-qr-title">WhatsApp करें</span>
-            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
-          </span>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp करें</strong><small>स्कैन या क्लिक</small></span>
         </a>
       </div>
     </div>
@@ -57,71 +53,107 @@
   <main>
     <article class="article-wrap">
               <header class="article-head">
-                <span class="blog-kicker">Volatility &amp; Risk</span>
-                <h1>निवेशक, जोखिम घटाने वाले, अनुमान लगाने वाले और मूल्य-अंतर साधने वाले: वायदा बाजार नकद का अनुसरण क्यों करता है</h1>
+                <span class="blog-kicker">अस्थिरता और जोखिम</span>
+                <h1>निवेशक, हेजर, सट्टेबाज़ और आर्बिट्रेजर: फ्यूचर्स नकद बाज़ार के पास क्यों रहते हैं</h1>
                 <div class="article-meta">
-                  <span>टर्मिनल: <a href="/#volRiskSection">Volatility &amp; Risk</a></span>
+                  <span>टर्मिनल: <a href="/#volRiskSection">अस्थिरता और जोखिम</a></span>
                   <span>·</span>
                   <span>समीक्षा 2026-12-09</span>
                 </div>
               </header>
               <div class="article-body">
-                <p><em>इस मार्गदर्शिका को पढ़ने के बाद, आप जान सकेंगे कि सूचकांक वायदा सामान्यतः नकद मूल्य से ऊपर क्यों चलते हैं -- और यह अंतर मुख्यतः वित्त व्यवस्था क्यों है, भविष्यवाणी नहीं।</em></p>
-<p>सुबह की चाय पर एक सहकर्मी स्क्रीन देखकर कहते हैं, "यदि वायदा अनुबंध आगे की चाल पर दाँव हैं, तो वायदा मूल्य निफ्टी 50 से बहुत दूर क्यों नहीं जाता -- और प्रायः 100 या 120 अंक ऊपर क्यों रहता है?"</p>
-<p>यह एक सीधा प्रश्न उठाता है: <strong>जब सूचकांक वायदा नकद मूल्य से ऊपर चल रहा हो, तो क्या बड़े प्रतिभागी उछाल का अनुमान लगा रहे हैं -- या केवल धन की लागत जोड़ रहे हैं?</strong></p>
-<p>वायदा अंतर -- जिसे <a href="/hi/glossary/#basis">वायदा-नकद अंतर</a> भी कहते हैं -- वायदा मूल्य घटा नकद मूल्य है। अधिकांश सत्रों में यह मुख्यतः <a href="/hi/glossary/#cost-of-carry">वहन लागत</a> की व्यवस्था है, जिसे चार समूह एक मूल्य-श्रृंखला में साधते हैं।</p>
-<h2>चार प्रतिभागी, एक मूल्य-श्रृंखला</h2>
-<p>नकद और डेरिवेटिव बाजारों में प्रतिदिन चार समूह सक्रिय रहते हैं:</p>
-<ul>
-<li><strong>दीर्घकालिक निवेशक</strong> वर्षों तक व्यवसाय की हिस्सेदारी रखने के लिए नकद बाजार में शेयर खरीदते या बेचते हैं।</li>
-<li><strong>जोखिम घटाने वाले प्रतिभागी</strong> अपने पास मौजूद हिस्सेदारी का जोखिम कम करने के लिए वायदा का उपयोग करते हैं -- जैसे कोई संस्था अपने शेयर बेचे बिना एक माह के लिए सूचकांक वायदा बेचकर सुरक्षा जोड़े।</li>
-<li><strong>अनुमान लगाने वाले प्रतिभागी</strong> अल्पकालिक अवधि में दिशा के अनुमान पर स्थिति लेते हैं।</li>
-<li><strong>मूल्य-अंतर साधने वाले प्रतिभागी</strong> नकद और वायदा मूल्यों के बीच का अंतर देखकर सस्ता पक्ष खरीदते और महँगा पक्ष साथ-साथ बेचते हैं।</li>
-</ul>
-<p>जोखिम घटाने वाले और अनुमान लगाने वाले प्रायः विपरीत पक्ष लेते हैं, जबकि मूल्य-अंतर साधने वाले वायदा मूल्य को नकद धन वहन लागत के पास बनाए रखते हैं।</p>
-<h2>वायदा सामान्यतः नकद से ऊपर क्यों चलता है</h2>
-<p>नकद बाजार में शेयर खरीदने के लिए पूरी राशि आरंभ में देनी होती है, जबकि वायदा में आंशिक मार्जिन लगता है और शेष नकदी समाप्ति तक अल्पकालिक ब्याज कमा सकती है। इसलिए वायदा सामान्यतः नकद से ऊपर लगभग उस अल्पकालिक ब्याज लागत के बराबर चलता है, समाप्ति से पहले अपेक्षित लाभांश घटाकर।</p>
-<p>एक काल्पनिक 25,000 नकद सूचकांक और 30 दिन की समाप्ति पर मानी गई 6% वार्षिक अल्पकालिक दर (<em>केवल उदाहरण के लिए; मानी गई दर</em>) से एक माह की वहन लागत <code>25,000 x 6% x (30 / 365)</code> लगभग 123 अंक आती है (अपेक्षित लाभांश उचित मूल्य को कुछ अंक कम कर सकते हैं)।</p>
-<p>एक एकल शेयर के उदाहरण में (<em>केवल उदाहरण के लिए; मानी गई 6% वार्षिक दर</em>), मान लीजिए शेयर नकद में <strong>Rs. 1,000</strong> और एक-माह वायदा <strong>Rs. 1,007</strong> पर है। एक माह की वित्त लागत लगभग <strong>Rs. 5</strong> बैठती है, जिससे दलाली, कर और मार्जिन व्यय से पहले लगभग <strong>Rs. 2</strong> बचते हैं। प्रतिभागी Rs. 1,000 में शेयर खरीदकर Rs. 1,007 में वायदा बेचता है: चाहे शेयर Rs. 1,150 पर बंद हो (+Rs. 150 नकद, -Rs. 143 वायदा) या Rs. 900 पर (-Rs. 100 नकद, +Rs. 107 वायदा), परिणाम <strong>Rs. 7 सकल, और वित्त लागत के बाद लगभग Rs. 2</strong> रहता है (दलाली, कर और मार्जिन व्यय से पहले)।</p>
-<p>ऊँची अल्पकालिक दरें वहन लागत बढ़ाती हैं; <a href="/hi/glossary/#volatility">अस्थिरता</a> सीधे सूत्र में नहीं होती, पर अशांत दौर में उधार-बल की माँग और अंतर-पूंजी की सीमाएँ अंतर को किसी भी दिशा में धकेल सकती हैं। भारत में कुछ म्यूचुअल फ़ंड योजनाएँ -- आर्बिट्रेज फ़ंड -- अपनी रणनीति के एक भाग के रूप में नकद-वायदा अंतर के साथ अल्पकालिक ऋण और नकद साधन रखती हैं। <em>(केवल संरचना विवरण, अनुशंसा नहीं; म्यूचुअल फ़ंड निवेश बाजार जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ ध्यान से पढ़ें।)</em></p>
-<h2>जहाँ दिशा-संतुलित सोच भ्रमित कर सकती है</h2>
-<p>दिशा-संतुलित होना जोखिम-मुक्त होना नहीं है। चूँकि बेचे गए वायदा का प्रतिदिन समायोजन होता है, माह के बीच में तेज़ उछाल आने पर नकद शेयर का लाभ मिलने से पहले अतिरिक्त मार्जिन की माँग आ सकती है। अचानक गिरावट में वायदा नकद से नीचे (छूट पर) भी जा सकता है; समाप्ति तक रखने पर मूल्य आपस में मिलते हैं, पर समय से पहले निकासी या अगले माह में रोलओवर के समय अंतर संकुचित हो सकता है -- साथ ही वित्त लागत, दलाली, कर और मार्जिन साधनों के जोखिम भी रहते हैं।</p>
-<h2>वापस सुबह की स्क्रीन पर</h2>
-<p>आपके सहकर्मी ने जो 120 अंक का अंतर देखा, वह अगले माह की भविष्यवाणी नहीं है -- वह मुख्यतः एक माह की वित्त लागत है जो समाप्ति निकट आने पर शून्य की ओर घटती जाती है।</p>
-<h2>रखने योग्य एक प्रश्न</h2>
-<p><em>अगली बार जब आप वायदा को नकद से ऊपर देखें, तो क्या आप कल के बाजार का पूर्वानुमान देख रहे हैं -- या समाप्ति तक धन को बनाए रखने का मूल्य?</em></p>
-<p><strong>ईमानदार समीक्षा:</strong> वायदा अंतर वित्त और स्थिति-निर्माण की प्रक्रिया दिखाता है; यह अगले माह के बंद स्तर का अनुमान नहीं दे सकता। <strong>टर्मिनल पर देखें:</strong> <a href="/#vixStatCell">इंडिया वीआईएक्स</a> · <a href="/#volRiskSection">वास्तविक अस्थिरता शंकु</a> <em>(टर्मिनल पर वर्तमान में वायदा अंतर या अल्पकालिक दरें नहीं दिखतीं; इन्हें एक्सचेंज वायदा उद्धरणों और आरबीआई अल्पकालिक सरकारी बिल प्रतिफल में अलग से देखें)</em>।</p>
+                <p><em>इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि फ्यूचर्स में कौन और क्यों सौदे करता है, फ्यूचर्स का मूल्य निफ्टी के पास क्यों बना रहता है, और आर्बिट्रेज फंड इस कड़ी का उपयोग कैसे करते हैं।</em></p>
+<p>बाज़ार में नया देव अपनी मित्र तारा से पूछता है: "यदि फ्यूचर्स दांव हैं, तो फ्यूचर्स का मूल्य निफ्टी से बहुत दूर क्यों नहीं भटकता?"</p>
+<p>तारा मुस्कराती है। "क्योंकि बीच में एक अंतर बनता है, और उसे पाटने के लिए किसी को प्रतिफल मिलता है।"</p>
 <hr />
-<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाजार संरचना और डेरिवेटिव कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है। वायदा और अन्य डेरिवेटिव में हानि प्रारंभिक जमा मार्जिन से अधिक हो सकती है; यह मार्गदर्शिका कारोबार के लिए प्रेरित नहीं करती।</em></p>
+<h2>चार लोग, चार लक्ष्य</h2>
+<p><strong>एक ही बाज़ार के आसपास चार प्रकार के प्रतिभागी काम करते हैं, और सबका उद्देश्य अलग होता है।</strong></p>
+<ul>
+<li><strong>निवेशक</strong> वर्षों तक व्यवसाय में हिस्सेदारी रखने के लिए नकद बाज़ार में शेयर खरीदते हैं।</li>
+<li><strong>हेजर</strong> पहले से किसी संपत्ति के स्वामी होते हैं और उसका जोखिम घटाना चाहते हैं। उदाहरण के लिए, बड़े शेयर संग्रह का धारक संभावित गिरावट को संतुलित करने के लिए बिना शेयर बेचे निफ्टी फ्यूचर्स बेच सकता है।</li>
+<li><strong>सट्टेबाज़</strong> दिशा पर अनुमान लगाते हैं और संभावित लाभ के लिए जोखिम उठाते हैं। फ्यूचर्स में केवल मार्जिन (जमा राशि) लगती है, पर हानि उस जमा से भी अधिक हो सकती है।</li>
+<li><strong>आर्बिट्रेजर</strong> दिशा की चिंता नहीं करते। वे फ्यूचर्स और नकद बाज़ार के बीच मूल्य अंतर खोजते हैं और उसे साधने का प्रयास करते हैं।</li>
+</ul>
+<p>चौथा समूह ही वह कारण है कि फ्यूचर्स निफ्टी के पास बने रहते हैं।</p>
+<hr />
+<h2>उचित मूल्य का नियम</h2>
+<p><strong>फ्यूचर्स का मूल्य नकद मूल्य के साथ प्रतीक्षा की लागत जोड़कर बनता है।</strong> शेयर खरीदने से आपका पैसा आज ही बँध जाता है। फ्यूचर्स आपको बाद में भुगतान करने देता है, इसलिए फ्यूचर्स उस ब्याज से ऊपर रहता है, और इस बीच शेयरधारक को मिलने वाला संभावित लाभांश घटाया जाता है।</p>
+<p><strong>उचित फ्यूचर्स मूल्य ≈ निफ्टी + ब्याज लागत − अपेक्षित लाभांश।</strong> फ्यूचर्स और नकद के अंतर को <em>वायदा-नकद अंतर (बेसिस)</em> कहते हैं, और इस नियम को <em>वहन लागत (Cost of Carry)</em> कहते हैं।</p>
+<p>मान लीजिए निफ्टी 25,000 पर है, अल्पकालिक ब्याज 6% वार्षिक है, और समाप्ति (एक्सपायरी) 30 दिन दूर है (<em>केवल उदाहरण के लिए</em>)। ब्याज लागत लगभग 123 अंक है। यदि अपेक्षित लाभांश लगभग 20 अंक है, तो उचित फ्यूचर्स मूल्य लगभग 25,103 के पास है।</p>
+<hr />
+<h2>आर्बिट्रेजर अंतर कैसे पाटते हैं</h2>
+<p><strong>यदि फ्यूचर्स उचित मूल्य से ऊपर चला जाए, तो आर्बिट्रेजर शेयर खरीदते हैं और फ्यूचर्स बेचते हैं।</strong> मान लीजिए फ्यूचर्स 25,115 पर चल रहा है, उचित मूल्य से केवल 12 अंक ऊपर।</p>
+<p>एक आर्बिट्रेजर 25,000 पर निफ्टी बास्केट खरीदता है और 25,115 पर फ्यूचर्स बेचता है। समाप्ति पर दोनों मूल्य बराबर हो जाते हैं। यदि बाज़ार चढ़ा, तो शेयरों में लाभ और फ्यूचर्स में हानि होती है; यदि गिरा, तो इसका उल्टा। दोनों पक्ष एक-दूसरे को संतुलित करते हैं, और समाप्ति तक रखने पर 115 अंक का अंतर साध लिया जाता है। लगभग 103 अंक की शुद्ध वहन लागत (ब्याज घटा लाभांश) के बाद, सौदे की लागत से पहले लगभग 12 अंक बचते हैं।</p>
+<p>वास्तविक अंतर छोटे और क्षणिक होते हैं। हर आर्बिट्रेजर के ऐसा करने से दोनों मूल्य फिर पास आ जाते हैं। यही वह "गुरुत्वाकर्षण" है जिसकी बात तारा कर रही थी।</p>
+<hr />
+<h2>अंतर को क्या हिलाता है</h2>
+<ul>
+<li><strong>ब्याज दरें और लाभांश।</strong> ऊँची ब्याज दरें उचित अंतर चौड़ा करती हैं, और बड़े लाभांश इसे कम करते हैं।</li>
+<li><strong>समय।</strong> समाप्ति के पास अंतर शून्य की ओर सिमटता है, क्योंकि फ्यूचर्स सूचकांक स्तर पर निपटता है।</li>
+<li><strong>छूट (डिस्काउंट)।</strong> फ्यूचर्स निफ्टी से नीचे भी चल सकता है, जैसे जब अपेक्षित लाभांश ब्याज लागत से अधिक हो या बिकवाली का दबाव भारी हो।</li>
+</ul>
+<hr />
+<h2>यह कभी जोखिम-रहित नहीं होता</h2>
+<p><strong>अंतर साधना कोई गारंटी नहीं है।</strong> कई बातें इसे घटा सकती हैं:</p>
+<ul>
+<li><strong>अंतर का सिमटना।</strong> यदि प्रवेश या निकास से पहले अंतर संकरा हो जाए, तो लाभ घटता है।</li>
+<li><strong>आगे बढ़ाने (रोलओवर) की लागत।</strong> समाप्ति के बाद स्थिति बनाए रखने के लिए पुराना फ्यूचर्स बंद कर नया खोलना पड़ता है। हर रोल पर शुल्क लगता है और नया अंतर छोटा हो सकता है।</li>
+<li><strong>मार्जिन।</strong> फ्यूचर्स पक्ष के लिए मार्जिन चाहिए, और दैनिक लाभ-हानि नकद में निपटाए जाते हैं। कागज़ पर शेयर संतुलन दे रहे हों तब भी पैसा तैयार रखना पड़ता है।</li>
+<li><strong>लागत और क्रियान्वयन।</strong> दलाली शुल्क, कर और दोनों पक्षों के बीच मूल्य फिसलन (स्लिपेज) अंतर को कम करते हैं।</li>
+</ul>
+<hr />
+<h2>आर्बिट्रेज फंड कहाँ बैठते हैं</h2>
+<p><strong>आर्बिट्रेज फंड इसी संरचना पर बनी म्यूचुअल फंड श्रेणी है।</strong> SEBI इसे ऐसी योजना के रूप में परिभाषित करता है जो आर्बिट्रेज रणनीति अपनाती है और कम से कम 65% संपत्ति इक्विटी व इक्विटी-संबंधी साधनों में रखती है। फंड नकद बाज़ार में शेयर खरीदता है और मेल खाते फ्यूचर्स बेचता है। ऋण भाग SEBI के नियमों के अंतर्गत अल्पकालिक सरकारी प्रतिभूतियों और रेपो तक सीमित रहता है।</p>
+<p>इसका परिणाम अधिकतर इस बात पर निर्भर करता है कि समय के साथ फंड कितने बड़े अंतर साध पाया, न कि इस पर कि बाज़ार चढ़ा या गिरा। प्रतिफल की गारंटी नहीं होती, व्यय लागू होते हैं, और ऊपर बताए सभी जोखिम बने रहते हैं। यह मार्गदर्शिका केवल कार्यप्रणाली बताती है।</p>
+<hr />
+<h2>तारा और देव पर वापसी</h2>
+<p>देव सिर हिलाता है। "तो जब फ्यूचर्स निफ्टी से ऊपर चलता है, तब बाज़ार बढ़त की भविष्यवाणी नहीं कर रहा होता?" तारा सिर हिलाकर मना करती है। "अधिकतर यह वित्तपोषण है। अतिरिक्त भाग ब्याज है, लाभांश घटाकर। यह पूर्वानुमान नहीं है।"</p>
+<p>"और आर्बिट्रेजर बचा हुआ अंतर पाटते हैं?" "वे प्रयास करते हैं। पर यह कभी जोखिम-रहित नहीं होता: अंतर सिमटते हैं, रोलओवर में खर्च आता है, और मार्जिन चुकाना पड़ता है।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब फ्यूचर्स का मूल्य निफ्टी से अलग हो, तो उसमें से कितना वित्तपोषण है और कितना कुछ और?</em></p>
+<p><strong>सीधी बात:</strong> वहन लागत का नियम बताता है कि फ्यूचर्स और नकद बाज़ार पास क्यों रहते हैं। यह नहीं बता सकता कि कोई विशेष अंतर साधने योग्य होगा या कोई रणनीति सफल होगी।</p>
+<p><strong>टर्मिनल पर देखें:</strong> <a href="/#volRiskSection">अस्थिरता और जोखिम</a></p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है। फ्यूचर्स और अन्य डेरिवेटिव में हानि का जोखिम होता है, और यह मार्गदर्शिका व्यापार को प्रोत्साहित नहीं करती। म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ ध्यान से पढ़ें।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/implied-vs-realised-volatility-india-vix/">इंप्लाइड बनाम रियलाइज़्ड वोलैटिलिटी: इंडिया VIX वास्तव में क्या मापता है</a> · <a href="/hi/guides/direction-vs-width-market-temperament/">दिशा बनाम विस्तार: 'उच्च उतार-चढ़ाव' का अर्थ गिरता बाज़ार क्यों नहीं है</a></li>
+<li><strong>शब्दकोश पद:</strong> <a href="/hi/glossary/#futures">फ्यूचर्स</a> · <a href="/hi/glossary/#cost-of-carry">वहन लागत</a> · <a href="/hi/glossary/#basis">वायदा-नकद अंतर</a> · <a href="/hi/glossary/#arbitrage">आर्बिट्रेज</a> · <a href="/hi/glossary/#margin">मार्जिन</a></li>
+</ul>
               </div>
             </article>
   </main>
-  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+  <footer class="fyf-footer">
     <div class="fyf-wrap">
-      <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
-          <span>
-            Fund Your Freedom
-            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
-          </span>
-        </a>
-        <div class="fyf-footer-nav">
-          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
-          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
-          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
-          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
-        </div>
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/hi/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/hi/guides/">मार्गदर्शिकाएँ</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
-        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं हैं।</p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
         <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
         <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
 </body>
 </html>

@@ -4,52 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>What the NIFTY 50 Actually Is | Markets Guides</title>
-  <meta name="description" content="How companies enter the NIFTY 50, how free-float weighting works, and why a handful of large stocks can drive much of its movement.">
+  <meta name="description" content="How companies enter the NIFTY 50, how free-float weighting works, and why a few large stocks can drive much of its movement.">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/what-is-nifty-50/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body class="fyf-body">
-  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
-    <div class="fyf-wrap">
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
       <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+    <div class="fyf-wrap fyf-nav-in">
       <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="Markets Guides logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
         <span>
-          Markets Guides
+          <span class="fyf-brand-title">Markets Guides</span>
           <span class="fyf-brand-sub">by Fund Your Freedom</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
-        <nav aria-label="Main Navigation">
-          <ul class="fyf-nav" style="flex-wrap:nowrap">
-            <li><a href="/">Terminal</a></li>
-            <li><a href="/guides/" aria-current="page">Guides</a></li>
-            <li><a href="/methodology/">Methodology</a></li>
-            <li><a href="/glossary/">Glossary</a></li>
-          </ul>
-        </nav>
-        <div class="fyf-lang-toggle" aria-label="Language">
-          <a href="/guides/what-is-nifty-50/" lang="en" aria-current="true">EN</a>
-          <a href="/hi/guides/what-is-nifty-50/" lang="hi" aria-current="false">हिंदी</a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">Terminal</a>
+        <a href="/guides/" aria-current="page">Guides</a>
+        <a href="/methodology/">Methodology</a>
+        <a href="/glossary/">Glossary</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/what-is-nifty-50/" aria-current="true">EN</a>
+          <a href="/hi/guides/what-is-nifty-50/" aria-current="false">हिंदी</a>
         </div>
-        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
-          <span class="fyf-wa-qr-text">
-            <span class="fyf-wa-qr-title">WhatsApp me</span>
-            <span class="fyf-wa-qr-sub">Scan or tap</span>
-          </span>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp me</strong><small>Scan or tap</small></span>
         </a>
       </div>
     </div>
@@ -60,62 +56,76 @@
             <span class="blog-kicker">Foundations</span>
             <h1>What the NIFTY 50 Actually Is</h1>
             <div class="article-meta">
-              <span>Terminal: <a href="/#hero-quote">Closing Level</a></span>
+              <span>Terminal: <a href="/#hero-quote">Closing level</a></span>
               <span>·</span>
               <span>Reviewed 2026-12-09</span>
             </div>
           </header>
           <div class="article-body">
-            <p><em>After reading this guide, you will know what the headline NIFTY 50 number actually measures -- and what it leaves out.</em></p>
-<p>At evening chai, a relative says, "Nifty is up 300 points today, so everyone got richer." Yet when you check a watchlist of mid-cap pharma and engineering stocks, most barely moved -- and a couple even closed red. When you look across a broader set of stocks that regular households actually hold or watch, the headline index and the wider market often tell two different stories in the same afternoon.</p>
-<p>That leaves a plain puzzle: <strong>when people say the market moved today, which 50 companies are they actually talking about?</strong></p>
-<p>The NIFTY 50 is a <a href="/glossary/#market-cap-weighting">free-float market-cap weighted index</a> tracking 50 large, liquid companies on the National Stock Exchange (NSE). It is a measurement lens, not an investment product -- any fund or ETF that tracks it carries its own costs, tracking differences, and risks.</p>
-<h2>How Companies Enter and How Weights Work</h2>
-<p>A stock does not walk into the NIFTY 50 simply because people talk about it. NSE Indices reviews the index twice a year using six-month data, with changes taking effect around the end of March and September. To enter, a company needs to be large and liquid, with a <a href="/glossary/#free-float">free-float</a> size clearly ahead of the smallest existing member, while routine constituent changes are capped at no more than five companies in a calendar year so the basket is not constantly churned.</p>
-<p>Even among the 50 companies inside the index, each stock does not get an equal one-fiftieth vote. Weights follow <strong>free-float market capitalisation</strong> -- the value of shares available to public investors, excluding promoter, government, and other locked-in holdings. A company can have a large total share count, yet if a large chunk of equity is locked away, only the freely tradable portion counts toward its index weight.</p>
-<p>Suppose two fictional companies each have a Rs. 1,00,000 crore valuation (<em>illustration only; not a forecast</em>):</p>
-<ul>
-<li><strong>Company A</strong> has 75% promoter holding and 25% free float (Rs. 25,000 crore).</li>
-<li><strong>Company B</strong> has 25% promoter holding and 75% free float (Rs. 75,000 crore).</li>
-</ul>
-<p>Company B carries <strong>three times the weight</strong> of Company A inside the index. If both companies rise by the exact same percentage on a given day, Company B pushes the index three times as hard as Company A.</p>
-<h2>Where the Headline Can Mislead</h2>
-<p>Because free-float heavyweights carry outsized weight, sharp moves in a few large names -- or a heavy sector such as financial services, which accounts for more than a third of the index -- can pull the headline index even when many other stocks move differently. Check the current NSE factsheet or <a href="/#sectorPanel">Sector Pulse</a> for today's live sector breakdown rather than assuming any fixed percentage stays frozen.</p>
-<p>Three other limits are worth keeping in mind whenever you read an index level:</p>
-<ul>
-<li><strong>Most of the listed market sits outside:</strong> Hundreds of mid-cap and small-cap companies are not part of the NIFTY 50, so a quiet or red mid-cap list is completely possible on an up day.</li>
-<li><strong>The roster changes over time:</strong> Like a relay team swapping runners over the years, companies that shrink or lose liquidity can exit during reviews while larger, liquid ones step in.</li>
-<li><strong>Dividends are not in the price level:</strong> The headline NIFTY 50 level tracks share prices alone and leaves out dividends.</li>
-</ul>
-<h2>Back to Evening Chai</h2>
-<p>When your relative says Nifty jumped 300 points and everyone got richer, you now have a calmer lens. On an illustrative 25,000-level index, 300 points is roughly a 1.2% move -- a brisk session, not a broad windfall for every stock on the board. A few large free-float names can lift the index while your relative's or friend's specific stocks stay flat or slip.</p>
-<h2>One Question to Keep</h2>
-<p><em>When you hear that "the market" moved today, was the move broad -- or carried by a handful of heavyweights?</em></p>
-<p><strong>Honest reflection:</strong> An index shows how a specific basket moved; it cannot tell you how your own holdings or personal goals are faring. <strong>See it on the terminal:</strong> <a href="/#hero-quote">Closing Level</a>  <a href="/#sectorPanel">Sector Pulse</a></p>
+            <p><em>By the end of this guide, you will know what the NIFTY 50 measures, why a few big companies can move it more than the rest, and what it leaves out.</em></p>
+<p>At a family lunch, Aarav's uncle looks at the news and says, "Nifty is up 300 points today, so everyone got richer." Aarav checks his own shares. Two are up, three are flat, and one is down.</p>
+<p>So who exactly is inside that number?</p>
 <hr />
-<p><em>This guide is for general educational purposes only. It explains how stock market indices work and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h2>Fifty Companies, One Scoreboard</h2>
+<p><strong>The NIFTY 50 is a list of 50 large, heavily traded companies on the National Stock Exchange (NSE), combined into one number.</strong> When people say "the market," they usually mean this number.</p>
+<p>The number itself is just a scoreboard. NSE set it to 1,000 on 3 November 1995 and has tracked it since. So 25,000 is not a price you pay. It means the basket is worth 25 times what it was on that starting day.</p>
+<hr />
+<h2>Bigger Companies Get a Bigger Say</h2>
+<p><strong>The NIFTY 50 is like a weighted report card: some subjects count for more marks than others.</strong> A company's weight depends on its <a href="/glossary/#free-float">free-float</a> market value, which is the value of shares actually available for the public to trade. Shares held by promoters, the government or other long-term insiders are left out.</p>
+<p>Take two made-up companies, A and B, each worth ₹1,00,000 crore (<em>illustration only</em>):</p>
+<ul>
+<li><strong>A</strong> is 75% owned by its founders, so only ₹25,000 crore is free to trade.</li>
+<li><strong>B</strong> is 25% owned by its founders, so ₹75,000 crore is free to trade.</li>
+</ul>
+<p>Both are the same size on paper, but B counts <strong>three times</strong> as much in the index.</p>
+<p>The rule is simple: <strong>weight = a company's free-float value ÷ the total free-float value of all 50.</strong> Its push on the index is its weight × its move. So a stock with a 10% weight that rises 1% lifts the index by about 0.1%.</p>
+<hr />
+<h2>How a Company Gets In</h2>
+<p><strong>A stock does not earn a place just by being big.</strong> NSE checks that the stock trades easily (a large order should not move its price much), that it is allowed in futures and options, and that it ranks among the largest by free-float value of those that qualify.</p>
+<p>NSE reviews the list twice a year and gives four weeks' notice of changes. Growing companies can enter, and the smallest members can be replaced. So today's Nifty is not the same 50 companies as in 1996. It is a team that keeps refreshing itself.</p>
+<hr />
+<h2>Where It Misleads</h2>
+<p><strong>The Nifty is a slice of the market, not all of it.</strong> It covers 50 companies out of well over a thousand on the NSE. Small and mid-sized businesses, and every unlisted company, are outside it.</p>
+<p><strong>A few heavyweights can carry the score.</strong> Imagine five giant stocks that together make up 40% of the index. If they rise 2%, they add 0.8%. If the other 45 stocks, with 60% of the weight, slip 0.5%, they take off 0.3%. The index finishes up 0.5%, even though 45 of 50 stocks fell (<em>invented numbers, for illustration only</em>).</p>
+<p><strong>Sectors can tilt the score too.</strong> If one sector, such as banking, holds a large share of the weight, a strong day for it can lift the headline number even when many other sectors are quiet. NSE Indices' monthly factsheet shows the real, current weights.</p>
+<hr />
+<h2>Quiet Details Worth Knowing</h2>
+<ul>
+<li><strong>It counts price only.</strong> The standard Nifty ignores dividends. A separate "total return" version adds them back, and over many years that makes a visible difference.</li>
+<li><strong>Points are not percentages.</strong> 300 points on 25,000 is about 1.2%. The same 300 points on 10,000 would be 3%.</li>
+<li><strong>The number does not jump when shares change.</strong> When a company issues new shares or the list changes, NSE adjusts a hidden number (the divisor) so the index level does not move for no reason.</li>
+<li><strong>It is not the Sensex.</strong> The Sensex is BSE's index of 30 companies. Both follow large Indian companies, but the lists and weights differ, so their moves are similar, not identical.</li>
+<li><strong>Weights shape the story.</strong> Anyone whose portfolio mirrors the index also inherits its heavy weights. NSE also publishes an equal-weight version of the same 50 stocks, and comparing the two shows how much the big names matter.</li>
+</ul>
+<hr />
+<h2>Back to the Family Lunch</h2>
+<p>Aarav smiles at his uncle: "The Nifty is a weighted score of 50 big companies, and a few of them count for a lot. Up 300 points means that basket gained about 1.2%. It doesn't mean my shares, or yours, went up by the same amount."</p>
+<p>His uncle tops up his plate. "So 'everyone got richer' was a bit too much."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When I hear that "the market" moved, did most stocks move, or did a few heavyweights carry the number?</em></p>
+<p><strong>Honest reflection:</strong> The NIFTY 50 tells you how a weighted basket of 50 large companies did. It cannot tell you how your own shares did, how small companies did, or where the index goes next.</p>
+<p><strong>See it on the terminal:</strong> <a href="/#hero-quote">Closing Level</a></p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how a market index is built and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Related Guides:</strong> <a href="/guides/flat-index-active-market/">Why a Flat Index Is Rarely a Flat Market</a> · <a href="/guides/price-index-vs-tri-dividend-yield/">Price Index vs Total Return (TRI) and Dividend Yield Traps</a></li>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#free-float">Free-Float Market Cap</a> · <a href="/glossary/#index-rebalancing">Index Rebalancing</a></li>
+</ul>
           </div>
           
         </article>
   </main>
-  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+  <footer class="fyf-footer">
     <div class="fyf-wrap">
-      <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
-          <span>
-            Fund Your Freedom
-            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
-          </span>
-        </a>
-        <div class="fyf-footer-nav">
-          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
-          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
-          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
-          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
-        </div>
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/guides/">Guides</a>
+        <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
@@ -125,5 +135,18 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
 </body>
 </html>

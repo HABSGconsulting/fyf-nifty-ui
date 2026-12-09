@@ -4,52 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How to Read a Return: Absolute, CAGR and XIRR | Markets Guides</title>
-  <meta name="description" content="Why the same investment journey can produce three different percentage numbers -- and when Absolute, CAGR, and XIRR fit or mislead.">
+  <meta name="description" content="Why the same rupee outcome can be quoted as Absolute Return, CAGR, or XIRR, and how to match the right return measure to the way your money went in.">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/absolute-cagr-xirr/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body class="fyf-body">
-  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
-    <div class="fyf-wrap">
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
       <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+    <div class="fyf-wrap fyf-nav-in">
       <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="Markets Guides logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
         <span>
-          Markets Guides
+          <span class="fyf-brand-title">Markets Guides</span>
           <span class="fyf-brand-sub">by Fund Your Freedom</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
-        <nav aria-label="Main Navigation">
-          <ul class="fyf-nav" style="flex-wrap:nowrap">
-            <li><a href="/">Terminal</a></li>
-            <li><a href="/guides/" aria-current="page">Guides</a></li>
-            <li><a href="/methodology/">Methodology</a></li>
-            <li><a href="/glossary/">Glossary</a></li>
-          </ul>
-        </nav>
-        <div class="fyf-lang-toggle" aria-label="Language">
-          <a href="/guides/absolute-cagr-xirr/" lang="en" aria-current="true">EN</a>
-          <a href="/hi/guides/absolute-cagr-xirr/" lang="hi" aria-current="false">हिंदी</a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">Terminal</a>
+        <a href="/guides/" aria-current="page">Guides</a>
+        <a href="/methodology/">Methodology</a>
+        <a href="/glossary/">Glossary</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/absolute-cagr-xirr/" aria-current="true">EN</a>
+          <a href="/hi/guides/absolute-cagr-xirr/" aria-current="false">हिंदी</a>
         </div>
-        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
-          <span class="fyf-wa-qr-text">
-            <span class="fyf-wa-qr-title">WhatsApp me</span>
-            <span class="fyf-wa-qr-sub">Scan or tap</span>
-          </span>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp me</strong><small>Scan or tap</small></span>
         </a>
       </div>
     </div>
@@ -60,57 +56,78 @@
             <span class="blog-kicker">Foundations</span>
             <h1>How to Read a Return: Absolute, CAGR and XIRR</h1>
             <div class="article-meta">
-              <span>Terminal: <a href="/#returnsGrid">Trailing Returns</a></span>
+              <span>Terminal: <a href="/#returnsGrid">Trailing returns</a></span>
               <span>·</span>
               <span>Reviewed 2026-12-09</span>
             </div>
           </header>
           <div class="article-body">
-            <p><em>After reading this guide, you will know which return number fits a lump sum, which fits staggered deposits, and when a percentage can mislead.</em></p>
-<p>At a family gathering, one cousin says, "My money grew by about 61% over five years," another says, "Mine compounded at 10% a year," and a third -- who put money in every month -- quotes 28.6%. Each person sounds completely sure of their number, yet the room ends up confused about what "good" actually looked like over the same five-year stretch.</p>
-<p>That creates an immediate puzzle: <strong>how can the same 10% annual growth rate produce three different percentage numbers?</strong></p>
-<p>A percentage only makes sense once you account for <em>how long</em> money stayed invested and <em>when</em> each rupee entered. Without time and cash-flow dates, two percentages can look like rivals when they are describing the same pace.</p>
-<h2>Absolute, CAGR, and XIRR Side by Side</h2>
-<p>Different situations call for different return yardsticks:</p>
-<ul>
-<li><strong><a href="/glossary/#absolute-return">Absolute return</a></strong> is total gain divided by starting value, ignoring holding time. A Rs. 1,00,000 lump sum growing to Rs. 1,61,051 over five years is <strong>+61.05%</strong> (<em>illustration only; not a forecast</em>). Returns under one year are shown as absolute figures, matching <code>1W</code>-<code>6M</code> on <a href="/#returnsGrid">Trailing Returns</a>.</li>
-<li><strong><a href="/glossary/#cagr">CAGR</a></strong> (Compound Annual Growth Rate) turns a multi-year lump-sum gain into one steady annual rate. That same Rs. 1,00,000 growing to Rs. 1,61,051 over five years is <strong>10.0% CAGR</strong> (<em>illustration only; not a forecast</em>). Returns of one year or more are shown as compounded annualised figures.</li>
-<li><strong><a href="/glossary/#xirr">XIRR</a></strong> (Extended Internal Rate of Return) finds the single annual rate that fits deposits and withdrawals on their exact dates. Suppose you put in Rs. 10,000 at the start of each month for five years (Rs. 6,00,000 total) at a 10% annual pace (<em>illustration only; not a forecast</em>). Because the first Rs. 10,000 stays in for 60 months while the last Rs. 10,000 stays in for just 1 month, the ending value is roughly <strong>Rs. 7.72 lakh</strong>.</li>
-</ul>
-<table><thead><tr><th>Cash-Flow Pattern</th><th>Ending Value (<em>Illustration</em>)</th><th>Absolute Return</th><th>Annualised Rate</th></tr></thead><tbody><tr><td>Lump sum of Rs. 1,00,000 for 5 years</td><td>Rs. 1,61,051</td><td>+61.05%</td><td>10.0% CAGR</td></tr><tr><td>Monthly Rs. 10,000 for 5 years (Rs. 6,00,000 total)</td><td>~Rs. 7.72 lakh</td><td>~+28.6%</td><td>10.0% XIRR</td></tr></tbody></table>
-<p>In the monthly case, CAGR is not the right fit because there is no single starting lump sum on Day 1; XIRR lines up each deposit with its own calendar date.</p>
-<h2>Where Return Numbers Mislead</h2>
-<p>Every return summary has blind spots if you treat a single headline percentage as the whole story.</p>
-<p>First, <strong>CAGR smooths the ride</strong>. A five-year path of <strong>+28%, 12%, 0%, +25%, and +14.4%</strong> on Rs. 1,00,000 also compounds to Rs. 1,61,075 -- the exact same <strong>10.0% CAGR</strong> (<em>illustration only; not a forecast</em>) -- even though the investor had to sit through a 12% drop and a flat year along the way. Second, <strong>annualising short windows distorts reality</strong>: a 5% rise in 30 days looks like more than 75% a year if multiplied straight out, which is not a realistic multi-year assumption. <em>(All illustrations exclude fees, taxes, and inflation.)</em></p>
-<h2>Back to the Family Table</h2>
-<p>The three cousins are not living in different markets -- they are reading different clocks and deposit schedules. The 61.05% is five years of cumulative lump-sum gain, the 28.6% is total gain on monthly deposits that entered gradually, and the 10% is the underlying annual rate in both cases.</p>
-<h2>One Question to Keep</h2>
-<p><em>When someone quotes a return percentage, did you ask how long the money stayed in, whether it went in at once, and what costs came out?</em></p>
-<p><strong>Honest reflection:</strong> Historical return formulas describe past cash flows; they do not predict future returns or tell you which investment suits you. <strong>See it on the terminal:</strong> <a href="/#returnsGrid">Trailing Returns</a>  <a href="/#rollingSection">Rolling Returns & SIP XIRR</a></p>
+            <p><em>By the end of this guide, you will know which return number fits your situation, and when a percentage is quietly leaving out time.</em></p>
+<p>At a family function, Meera's cousin says, "My money doubled in seven years." Her friend says, "I made 12%." Her uncle adds, "I put in ₹50,000 a year for four years, and by year eight my money had doubled." Meera nods at all three, but she cannot tell who did best. Are they even talking about the same thing?</p>
+<p>They are not, and the difference is time.</p>
 <hr />
-<p><em>This guide is for general educational purposes only. Past performance may or may not be sustained in the future. It does not constitute personalised financial, investment, or tax advice.</em></p>
+<h2>Three Rulers for One Result</h2>
+<p><strong>A return can be measured in three ways, and each one answers a different question.</strong></p>
+<ul>
+<li><strong>Absolute return</strong> is the total change, start to finish. ₹1,00,000 growing to ₹2,00,000 is +100%.</li>
+<li><strong><a href="/glossary/#cagr">CAGR</a></strong> (compound annual growth rate) is the steady yearly rate that would give the same result. It answers: "how fast did this grow, per year?"</li>
+<li><strong><a href="/glossary/#xirr">XIRR</a></strong> is the yearly rate when money goes in or out on different dates. It answers the same question as CAGR, but for messy cash flows.</li>
+</ul>
+<p>Absolute return counts the distance. CAGR and XIRR check the watch.</p>
+<hr />
+<h2>One Lump Sum</h2>
+<p><strong>Meera's cousin put ₹1,00,000 in once, and it became ₹2,00,000 in seven years.</strong> That is +100% in absolute terms, but only about <strong>10.4% a year</strong>.</p>
+<p><em>For the curious: the formula is (end value ÷ start value) raised to the power 1 ÷ years, minus 1. Here, 2 raised to 1/7, minus 1, is 0.104.</em></p>
+<p>A handy shortcut is the <strong>rule of 72</strong>: divide 72 by the yearly rate to estimate the years needed to double. 72 ÷ 10.4 is about 7, and 12% a year doubles money in about six years. It is a rough guide, best for rates of about 6% to 12%.</p>
+<p>So the friend's "12%" means little until we know the time. If it was 12% a year, that is faster than the cousin's 10.4%. If it was 12% in total, it is far slower.</p>
+<hr />
+<h2>Money Going In Over Time</h2>
+<p><strong>The uncle's money went in over four years, so there is no single start date.</strong> Say he put ₹50,000 in at the start of each of years one to four, which is ₹2,00,000 in total. At the end of year eight it was worth ₹4,00,000 (<em>illustration only; ignores costs and taxes</em>). That is +100% in absolute terms, the same as the cousin's.</p>
+<p>A quick CAGR would say 2 raised to 1/8, minus 1, which is about <strong>9.1%</strong>. But that treats all ₹2,00,000 as if it sat there for eight years. The last ₹50,000 was in for only five. XIRR gives every payment its own clock, and it shows about <strong>11.1% a year</strong>.</p>
+<p>So the uncle's money took longer to double, yet grew faster each year than the cousin's 10.4%. In a spreadsheet, the XIRR function does this for you: you list each date and amount.</p>
+<p>For a single lump sum held for a year or more, <strong>CAGR and XIRR give the same answer</strong>. XIRR simply stretches CAGR to handle many dates.</p>
+<div class="gd-table-wrap"><table><thead><tr><th>Your money went in...</th><th>Best ruler</th></tr></thead><tbody><tr><td>Once, for less than a year</td><td>Absolute return</td></tr><tr><td>Once, for a year or more</td><td>CAGR</td></tr><tr><td>In several steps or with withdrawals</td><td>XIRR</td></tr></tbody></table></div>
+<hr />
+<h2>Where It Misleads</h2>
+<p><strong>Each number has blind spots.</strong></p>
+<ul>
+<li><strong>CAGR smooths the road.</strong> An index can rise 28%, fall 12%, stay flat, rise 25% and rise 14.4%, and still show a tidy 10% CAGR over five years (<em>invented numbers</em>). The number tells you where the journey ended, not how bumpy it was.</li>
+<li><strong>Short periods blow up when annualised.</strong> A 5% gain in 30 days works out to about 81% "a year" if you stretch it. No one actually earned that over a year, so use absolute return for anything under a year.</li>
+</ul>
+<hr />
+<h2>The Hidden Layer</h2>
+<p>*<em>XIRR measures </em>your<em> timing as well as the investment.</em>* Two people can hold the same stock and get different XIRRs, because one added more money just before a fall and the other just before a rise.</p>
+<p>Also, none of these numbers include taxes, fees or inflation unless the source says so, so a "10.4%" before costs is not 10.4% in your pocket.</p>
+<hr />
+<h2>Back to the Function</h2>
+<p>Meera turns to her cousin: "Seven years, doubled. That's about 10.4% a year." She asks her friend: "Is that 12% per year, or 12% overall?"</p>
+<p>Her friend pauses. "Good question. I'd have to check my statement." The gap matters: 12% a year doubles money in about six years, while 12% overall turns ₹1,00,000 into just ₹1,12,000.</p>
+<p>Then Meera asks her uncle: "Did it all go in at once?" "Over four years," he says. "Then your yearly rate is closer to 11%," Meera smiles, "which is better than 'doubled' sounds."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When someone quotes a return, did they say how long the money stayed in, and whether it went in all at once?</em></p>
+<p><strong>Honest reflection:</strong> Absolute return, CAGR and XIRR describe what already happened. They cannot tell you what a return will be, or whether it was good for your goals.</p>
+<p><strong>See it on the terminal:</strong> <a href="/#returnsGrid">Trailing Returns</a></p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how return measures are calculated and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Related Guides:</strong> <a href="/guides/rolling-returns-and-sip-xirr/">Rolling Returns and SIP XIRR</a> · <a href="/guides/real-returns-inflation/">Real Returns: What Inflation Does to ₹1 Lakh</a></li>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#absolute-return">Absolute Return</a> · <a href="/glossary/#cagr">CAGR</a> · <a href="/glossary/#xirr">XIRR</a></li>
+</ul>
           </div>
           
         </article>
   </main>
-  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+  <footer class="fyf-footer">
     <div class="fyf-wrap">
-      <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
-          <span>
-            Fund Your Freedom
-            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
-          </span>
-        </a>
-        <div class="fyf-footer-nav">
-          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
-          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
-          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
-          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
-        </div>
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/guides/">Guides</a>
+        <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
@@ -120,5 +137,18 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
 </body>
 </html>

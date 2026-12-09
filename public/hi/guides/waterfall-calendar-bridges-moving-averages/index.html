@@ -3,53 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>वॉटरफॉल कैलेंडर, सेतु और चलता औसत कैसे पढ़ें | बाजार मार्गदर्शिका</title>
-  <meta name="description" content="दैनिक बंद-से-बंद कदम, सप्ताहांत सेतु और 20-, 50- व 200-दिवसीय चलता औसत साथ कैसे काम करते हैं -- और 30-दिन के दृश्य में 200-दिवसीय रेखा लगभग समतल क्यों दिखती है।">
+  <title>वॉटरफॉल कैलेंडर, सेतु (ब्रिज) और चलते औसत कैसे पढ़ें | बाजार मार्गदर्शिका</title>
+  <meta name="description" content="वॉटरफॉल कैलेंडर और उसके सेतु कैसे पढ़ें, सप्ताहांत के बाद का कदम बड़ा क्यों दिख सकता है, और 30-दिन की खिड़की में 200-दिन का औसत लगभग समतल क्यों दिखता है।">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/waterfall-calendar-bridges-moving-averages/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body class="fyf-body">
-  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
-    <div class="fyf-wrap">
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
       <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+    <div class="fyf-wrap fyf-nav-in">
       <a class="fyf-brand" href="/hi/guides/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="बाजार मार्गदर्शिका logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
         <span>
-          बाजार मार्गदर्शिका
+          <span class="fyf-brand-title">बाजार मार्गदर्शिका</span>
           <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
-        <nav aria-label="Main Navigation">
-          <ul class="fyf-nav" style="flex-wrap:nowrap">
-            <li><a href="/">टर्मिनल</a></li>
-            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
-            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
-            <li><a href="/hi/glossary/">शब्दकोश</a></li>
-          </ul>
-        </nav>
-        <div class="fyf-lang-toggle" aria-label="Language">
-          <a href="/guides/waterfall-calendar-bridges-moving-averages/" lang="en" aria-current="false">EN</a>
-          <a href="/hi/guides/waterfall-calendar-bridges-moving-averages/" lang="hi" aria-current="true">हिंदी</a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">टर्मिनल</a>
+        <a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a>
+        <a href="/hi/methodology/">कार्यप्रणाली</a>
+        <a href="/hi/glossary/">शब्दकोश</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/waterfall-calendar-bridges-moving-averages/" aria-current="false">EN</a>
+          <a href="/hi/guides/waterfall-calendar-bridges-moving-averages/" aria-current="true">हिंदी</a>
         </div>
-        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
-          <span class="fyf-wa-qr-text">
-            <span class="fyf-wa-qr-title">WhatsApp करें</span>
-            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
-          </span>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp करें</strong><small>स्कैन या क्लिक</small></span>
         </a>
       </div>
     </div>
@@ -57,66 +53,107 @@
   <main>
     <article class="article-wrap">
               <header class="article-head">
-                <span class="blog-kicker">Internals &amp; Calendar</span>
-                <h1>वॉटरफॉल कैलेंडर, सेतु और चलता औसत कैसे पढ़ें</h1>
+                <span class="blog-kicker">चार्ट समझना</span>
+                <h1>वॉटरफॉल कैलेंडर, सेतु (ब्रिज) और चलते औसत कैसे पढ़ें</h1>
                 <div class="article-meta">
-                  <span>टर्मिनल: <a href="/#waterfallWrap">Waterfall Calendar &amp; SMAs</a></span>
+                  <span>टर्मिनल: <a href="/#waterfallWrap">वॉटरफॉल कैलेंडर</a></span>
                   <span>·</span>
                   <span>समीक्षा 2026-12-09</span>
                 </div>
               </header>
               <div class="article-body">
-                <p><em>इस मार्गदर्शिका को पढ़ने के बाद, आप दैनिक कदमों, सेतुओं और चलता औसत को पढ़ सकेंगे -- और जान सकेंगे कि 30-दिन के चार्ट पर 200-दिवसीय रेखा लगभग समतल क्यों दिखती है।</em></p>
-<p>समूह चैट में एक संदेश आता है: "निफ्टी ने अभी अपना 200-दिवसीय औसत पार किया -- तेज़ी का संकेत!" वहीं टर्मिनल के <a href="/#waterfallWrap">वॉटरफॉल कैलेंडर</a> पर <strong>SMA 20</strong>, <strong>SMA 50</strong> और <strong>SMA 200</strong> चालू करने पर हरे-लाल दैनिक स्तंभ तेज़ी से चलते हैं, सप्ताहांत पर पतले क्षैतिज सेतु दिखते हैं, और 200-दिवसीय रेखा लगभग समतल दिखती है -- या स्क्रीन से बाहर रहती है।</p>
-<p>यह एक सीधा प्रश्न जगाता है: <strong>सप्ताहांत पर क्षैतिज सेतु क्यों है, और 200-दिवसीय रेखा एक माह में लगभग स्थिर क्यों दिखती है?</strong></p>
-<p>दोनों बातें दैनिक बंद मूल्यों और चलते औसत की बनावट से निकलती हैं।</p>
-<h2>एक चार्ट पर तीन परतें</h2>
-<figure class="gd-chart-box"><svg viewBox="0 0 680 180" class="gd-svg" role="img" aria-label="30-session waterfall steps with SMA 20 and SMA 200"><line x1="58" y1="152" x2="664" y2="152" stroke="currentColor" stroke-opacity="0.16"/><rect x="61.6" y="52.0" width="12.9" height="2.0" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="81.8" y="53.3" width="12.9" height="7.3" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="102.0" y="60.6" width="12.9" height="2.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="122.2" y="61.4" width="12.9" height="2.0" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="142.4" y="61.4" width="12.9" height="6.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="162.6" y="67.6" width="12.9" height="7.4" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="182.8" y="75.0" width="12.9" height="10.5" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="203.0" y="83.1" width="12.9" height="2.4" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="223.2" y="83.1" width="12.9" height="4.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="243.4" y="87.2" width="12.9" height="14.4" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="263.6" y="96.5" width="12.9" height="5.1" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="283.8" y="93.8" width="12.9" height="2.7" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="304.0" y="89.9" width="12.9" height="3.9" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="324.2" y="86.4" width="12.9" height="3.5" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="344.4" y="86.4" width="12.9" height="4.4" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="364.6" y="84.7" width="12.9" height="6.1" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="384.8" y="84.7" width="12.9" height="19.8" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="405.0" y="100.5" width="12.9" height="4.0" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="425.2" y="100.5" width="12.9" height="18.6" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="445.4" y="119.1" width="12.9" height="3.3" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="465.6" y="122.4" width="12.9" height="4.9" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="485.8" y="127.4" width="12.9" height="10.2" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="506.0" y="130.7" width="12.9" height="6.9" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="526.2" y="119.3" width="12.9" height="11.4" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="546.4" y="119.3" width="12.9" height="8.9" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="566.6" y="128.3" width="12.9" height="19.2" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="586.8" y="132.5" width="12.9" height="14.9" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="607.0" y="132.5" width="12.9" height="8.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="627.2" y="122.1" width="12.9" height="18.5" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="647.4" y="122.1" width="12.9" height="5.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><polyline fill="none" stroke="#0284C7" stroke-width="1.8" points="68.1,40.0 88.3,41.8 108.5,43.8 128.7,45.6 148.9,47.6 169.1,49.8 189.3,52.4 209.5,54.7 229.7,57.2 249.9,60.3 270.1,62.7 290.3,64.8 310.5,67.1 330.7,69.2 350.9,71.5 371.1,73.8 391.3,76.8 411.5,79.2 431.7,82.8 451.9,86.3 472.1,90.0 492.3,93.9 512.5,97.3 532.7,100.2 552.9,103.2 573.1,106.8 593.3,109.2 613.5,112.1 633.7,113.8 653.9,115.1"/><polyline fill="none" stroke="#D97706" stroke-width="2.2" points="68.1,23.1 88.3,23.5 108.5,24.1 128.7,24.6 148.9,25.1 169.1,25.7 189.3,26.4 209.5,27.0 229.7,27.8 249.9,28.5 270.1,29.2 290.3,29.9 310.5,30.6 330.7,31.4 350.9,32.1 371.1,32.8 391.3,33.6 411.5,34.3 431.7,35.2 451.9,36.0 472.1,36.9 492.3,37.8 512.5,38.6 532.7,39.4 552.9,40.3 573.1,41.3 593.3,42.2 613.5,43.0 633.7,43.8 653.9,44.7"/><text x="52" y="24" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">24,739</text><text x="52" y="152" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">22,143</text><text x="58" y="172" font-size="10" fill="currentColor" fill-opacity="0.7">2026-09-01 (Blue = SMA 20, Amber = SMA 200)</text><text x="664" y="172" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">2026-10-14</text></svg><figcaption>Frozen historical slice (2026-09-01 to 2026-10-14, 30 sessions, NIFTY 50 close-to-close): daily steps vs. SMA 20 (blue) and SMA 200 (amber).</figcaption></figure>
-<ul>
-<li><strong>बंद-से-बंद दैनिक कदम:</strong> साधारण दैनिक-बदलाव स्तंभ चार्ट के विपरीत, प्रत्येक <a href="/hi/glossary/#trading-day">कारोबारी दिन</a> का कदम <strong>पिछले कारोबारी दिन के बंद मूल्य</strong> से शुरू होकर <strong>आज के बंद मूल्य</strong> पर समाप्त होता है (<a href="/hi/glossary/#close-to-close">बंद-से-बंद</a>)।</li>
-<li><strong>सप्ताहांत और अवकाश सेतु:</strong> पतली क्षैतिज रेखाएँ शनिवार, रविवार और एनएसई अवकाशों को जोड़ती हैं ताकि कैलेंडर समय स्पष्ट रहे। चूँकि यह चार्ट बंद-से-बंद कदम दिखाता है, सोमवार का स्तंभ शुक्रवार के बंद से शुरू होता है और सप्ताहांत की घटनाओं का प्रभाव उसी कदम में समाहित रहता है।</li>
-<li><strong>सरल चलता औसत (<a href="/hi/glossary/#sma">SMA</a> 20, 50, 200):</strong> प्रत्येक <a href="/hi/glossary/#moving-average">चलता औसत</a> पिछले <em>N</em> बंद मूल्यों का सामान्य औसत है। 30 सत्रों में <code>SMA 200</code> इसलिए लगभग समतल दिखता है क्योंकि इसके अधिकतर पुराने मूल्य बने रहते हैं:</li>
-</ul>
-<table><thead><tr><th>औसत</th><th>प्रत्येक नए बंद मूल्य का भार</th><th>30 सत्रों में बदले गए मूल्यों का अंश</th></tr></thead><tbody><tr><td><strong>SMA 20</strong></td><td>5.0% (1 / 20)</td><td>100% (सभी 20 बंद मूल्य बदले)</td></tr><tr><td><strong>SMA 50</strong></td><td>2.0% (1 / 50)</td><td>60% (50 में से 30 बंद मूल्य बदले)</td></tr><tr><td><strong>SMA 200</strong></td><td>0.5% (1 / 200)</td><td>15% (200 में से 170 पुराने मूल्य कायम)</td></tr></tbody></table>
-<p>मान लीजिए आज का बंद मूल्य 200 कारोबारी दिन पहले हटने वाले मूल्य से <strong>2,000 अंक अधिक</strong> है -- एक काल्पनिक 25,000 सूचकांक पर दस माह में लगभग 8% का अंतर (<em>केवल उदाहरण के लिए; कोई पूर्वानुमान नहीं</em>)। इससे <code>SMA 200</code> एक दिन में केवल <code>2,000 / 200 = 10 अंक</code> बदलता है -- या 30 सत्रों में लगभग 300 अंक (लगभग 1.2%), <em>यदि यह 2,000 अंक का अंतर प्रतिदिन बना रहे</em>। चूँकि ऊर्ध्वाधर अक्ष दिखने वाले 30-दिन के विस्तार के अनुसार समायोजित होता है, 1.2% बदलाव लगभग समतल दिखता है।</p>
-<h2>जहाँ चलता औसत भ्रमित कर सकता है</h2>
-<p>हर चलता औसत एक <strong>पिछला दर्पण</strong> है: यह मोड़ के बिंदुओं से पीछे चलता है, और समतल बाजार में दैनिक बंद मूल्य बार-बार <code>SMA 20</code> और <code>SMA 50</code> के ऊपर-नीचे जाकर भ्रामक संकेत दे सकते हैं। इन्हें संदर्भ रेखा मानें, क्रय-विक्रय संकेत नहीं।</p>
-<h2>वापस संदेश पर</h2>
-<p>वह संदेश रेखा पार होने को निश्चित उछाल मान लेता है, जबकि औसत केवल पिछले बंद मूल्यों का देरी से बना सारांश है -- और 30-सत्रीय दृश्य में 200-दिवसीय रेखा अब भी महीनों पहले के 170 बंद मूल्य लिए हुए है।</p>
-<h2>रखने योग्य एक प्रश्न</h2>
-<p><em>जब आप किसी ऐसी चार्ट रेखा को देखते हैं जिसे बाजार ने अभी पार किया है, तो क्या आप आगे के मूल्य का पूर्वानुमान देख रहे हैं -- या केवल उस यात्रा का सारांश जो हो चुकी है?</em></p>
-<p><strong>ईमानदार समीक्षा:</strong> चलता औसत देरी से पिछले बंद मूल्यों का सारांश देता है; रेखा पार होने का कोई निश्चित भविष्यसूचक अर्थ नहीं होता। <strong>टर्मिनल पर देखें:</strong> <a href="/#waterfallWrap">वॉटरफॉल कैलेंडर और चलता औसत</a> · <a href="/#drawdownWrap">शिखर से नीचे का पैनल</a></p>
+                <p><em>इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि वॉटरफॉल कैलेंडर और उसके सेतु कैसे पढ़ें, सप्ताहांत के बाद का कदम बड़ा क्यों दिख सकता है, और 30-दिन की खिड़की में 200-दिन का औसत लगभग समतल क्यों दिखता है।</em></p>
+<p>नील चार्ट खोलता है और दो प्रश्न पूछता है। "सप्ताहांत के बाद एक बड़ा कदम क्यों दिखता है? और जब मूल्य उछल-कूद कर रहा है, तब 200-दिन की रेखा लगभग सीधी क्यों है?"</p>
 <hr />
-<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। चलता औसत और चार्ट परतें ऐतिहासिक मूल्य व्यवहार का वर्णन करती हैं; वे क्रय, विक्रय या समय-निर्धारण के संकेत नहीं हैं और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं हैं।</em></p>
+<h2>वॉटरफॉल कैलेंडर कैसे पढ़ें</h2>
+<p><strong>इस मार्गदर्शिका में वॉटरफॉल कैलेंडर हर व्यापारिक दिन के बंद-से-बंद कदम को स्तंभ के रूप में कैलेंडर दिनांक पर सजाता है।</strong> ऊपर का कदम एक रंग में और नीचे का कदम दूसरे रंग में। सभी स्तंभ मिलकर अवधि का कुल बदलाव बनाते हैं।</p>
+<p><strong>सेतु (Bridge) उन दिनों को चिह्नित करता है जब दो स्तंभों के बीच बाज़ार बंद था।</strong> इसके तीन रूप हैं:</p>
+<ul>
+<li><strong>सप्ताहांत सेतु:</strong> शुक्रवार और सोमवार के बीच शनिवार और रविवार।</li>
+<li><strong>अवकाश सेतु:</strong> दो व्यापारिक दिनों के बीच बाज़ार का अवकाश।</li>
+<li><strong>विशेष सत्र टिप्पणी:</strong> सप्ताहांत या अवकाश का विशेष सत्र, जैसे बजट का रविवार। सेतु उसके दोनों ओर बँट जाता है।</li>
+</ul>
+<p>सेतु याद दिलाता है कि पास-पास के दो स्तंभ सदैव समान कैलेंडर समय के नहीं होते।</p>
+<hr />
+<h2>कदम आपस में जुड़ते हैं</h2>
+<p><strong>बंद-से-बंद कदम एक व्यापारिक दिन के बंद मूल्य और पिछले व्यापारिक दिन के बंद मूल्य का अंतर है।</strong> यहाँ निफ्टी 50 का वास्तविक उदाहरण है:</p>
+<div class="gd-table-wrap"><table><thead><tr><th>बंद दिनांक</th><th>स्तर</th><th>कदम (अंक)</th><th>कदम (%)</th></tr></thead><tbody><tr><td>शुक्र 4 दिस 2026</td><td>25,698.90</td><td>लागू नहीं</td><td>लागू नहीं</td></tr><tr><td>सोम 7 दिस</td><td>25,921.20</td><td>+222.30</td><td>+0.87%</td></tr><tr><td>मंगल 8 दिस</td><td>25,935.35</td><td>+14.15</td><td>+0.05%</td></tr><tr><td>बुध 9 दिस</td><td>25,963.35</td><td>+28.00</td><td>+0.11%</td></tr></tbody></table></div>
+<p>तीनों कदम मिलकर +264.45 अंक बनते हैं, जो ठीक 25,963.35 − 25,698.90 है। अलग वर्षों के बीच तुलना के लिए प्रतिशत अधिक उपयोगी होते हैं।</p>
+<hr />
+<h2>सप्ताहांत के बाद का कदम बड़ा क्यों दिखता है</h2>
+<p><strong>सप्ताहांत कदम एक व्यापारिक कदम है जो तीन कैलेंडर दिन समेटता है।</strong> शुक्रवार के बंद से सोमवार के बंद तक शनिवार और रविवार आते हैं, जब बाज़ार बंद रहता है। इस बीच हुई किसी भी घटना को दर्शाने का पहला अवसर सोमवार का कदम होता है।</p>
+<p>क्या इससे सप्ताहांत कदम बड़े हो जाते हैं? सितंबर से दिसंबर 2026 के निफ्टी 50 आँकड़ों में 11 नियमित शुक्रवार-से-सोमवार कदमों का औसत आकार 1.08% रहा, जबकि सभी 67 कदमों का औसत 0.77% था। दिशाएँ मिली-जुली रहीं। केवल 11 सप्ताहांत होने से यह एक अवधि का विवरण है, कोई नियम नहीं।</p>
+<hr />
+<h2>200-दिन का औसत क्या होता है</h2>
+<p><strong>200-दिन का सरल चलता औसत (SMA 200) पिछले 200 बंद स्तरों का औसत है।</strong> हर व्यापारिक दिन सबसे नया बंद जुड़ता है और सबसे पुराना बाहर निकलता है।</p>
+<p><strong>सरल नियम: रेखा नए जुड़ने वाले और बाहर निकलने वाले दिन के अंतर के 1/200वें भाग से हिलती है।</strong> यदि आज का बंद बाहर निकलने वाले बंद से 2,000 अंक ऊपर है, तो औसत केवल 10 अंक चढ़ता है।</p>
+<p>यह रेखा पीछे भी चलती है। 200-दिन के औसत के बंद स्तरों की औसत आयु लगभग 100 दिन होती है, इसलिए यह आज को नहीं, वरन पिछले 200 दिनों के मध्य को दर्शाती है।</p>
+<hr />
+<h2>30 दिनों में यह सीधी क्यों दिखती है</h2>
+<p><strong>30 दिनों में 200 में से केवल 30 बंद स्तर बदलते हैं।</strong> शेष 170 औसत में बने रहते हैं। इसलिए मूल्य के उछलने पर भी रेखा धीरे हिलती है।</p>
+<p>निफ्टी 50 का वास्तविक उदाहरण, 1 जनवरी से 9 दिसंबर 2026 के 232 दैनिक बंद स्तरों से (9 दिसंबर 2026 को प्राप्त):</p>
+<ul>
+<li>9 दिसंबर तक के 30 सत्रों में सूचकांक लगभग 14% चढ़ा — लगभग 22,750 से 25,963 तक। उस अवधि में यह 22,699 से 26,151 के बीच रहा।</li>
+<li>उन्हीं 30 सत्रों में SMA 200 लगभग 24,084 से लगभग 24,004 पर आया — 0.33% की कमी।</li>
+<li>उस अवधि में रेखा का कुल फैलाव लगभग 0.3% था, जबकि मूल्य का लगभग 15%।</li>
+</ul>
+<p>मूल्य चढ़ने के बावजूद रेखा हल्की नीचे आई। जो 30 पुराने बंद बाहर निकले (5 जनवरी से मध्य फरवरी) उनका औसत लगभग 25,600 था। जो 30 नए बंद जुड़े उनका औसत लगभग 25,065 था। ऊँचा पुराना खंड बाहर गया और थोड़ा नीचा नया खंड जुड़ा, इसलिए औसत हल्का नीचे सरका।</p>
+<p>मूल्य के पैमाने पर बने चार्ट में 0.3% की हलचल सीधी रेखा जैसी दिखती है।</p>
+<hr />
+<h2>वर्णनात्मक, कोई संकेत नहीं</h2>
+<p><strong>चलता औसत बताता है कि मूल्य औसत रूप से कहाँ रहे हैं।</strong> 9 दिसंबर 2026 को निफ्टी अपने लगभग 24,000 के 200-दिन के औसत से लगभग 8% ऊपर बंद हुआ। यह केवल बताता है कि मूल्य अपने हालिया इतिहास के सामने कहाँ बैठा है।</p>
+<p>यह खरीदने या बेचने का संकेत नहीं है। यह मार्गदर्शिका क्रॉसओवर का उपयोग नहीं करती और आगे क्या होगा इस पर कुछ नहीं कहती।</p>
+<hr />
+<h2>जिज्ञासु पाठकों के लिए</h2>
+<p>नया SMA = पुराना SMA + (नया बंद − सबसे पुराना बंद) ÷ 200। 30 दिनों में SMA ऐसे 30 पदों के जोड़ से बदलता है। उदाहरण में (25,065 − 25,602) × 30 ÷ 200 ≈ −80 अंक, जो 24,084 का −0.33% है।</p>
+<hr />
+<h2>नील पर वापसी</h2>
+<p>नील फिर देखता है। सोमवार का स्तंभ सप्ताहांत सेतु के पार एक कदम है। सीधी रेखा में 170 बंद स्तर वही रहते हैं और केवल 30 बदलते हैं। वह कहता है, "तो रेखा धीरे इसलिए हिलती है क्योंकि उसका अधिकतर भाग वहीं टिका रहता है।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब कोई स्तंभ ऊँचा दिखे या लंबा चलता औसत सीधा दिखे, तो क्या मैं स्तंभ के पीछे का सेतु और औसत में टिके पुराने बंद स्तर देख रहा हूँ?</em></p>
+<p><strong>सीधी बात:</strong> बंद-से-बंद कदम, कैलेंडर सेतु और चलते औसत बताते हैं कि मूल्य कहाँ रहे हैं; ये खरीदने या बेचने के संकेत नहीं हैं।</p>
+<p><strong>टर्मिनल पर देखें:</strong> <a href="/#waterfallWrap">वॉटरफॉल कैलेंडर</a></p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बताती है कि चार्ट के तत्व कैसे निकाले जाते हैं और मूल्यों की भविष्यवाणी या व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/flat-index-active-market/">समतल सूचकांक, सक्रिय बाज़ार</a> · <a href="/hi/guides/reading-historical-ranges/">ऐतिहासिक सीमाएँ को भविष्यवाणी बनाए बिना कैसे पढ़ें</a></li>
+<li><strong>शब्दकोश पद:</strong> <a href="/hi/glossary/#close-to-close">बंद-से-बंद</a> · <a href="/hi/glossary/#sma">सरल चलता औसत</a> · <a href="/hi/glossary/#bridge">सप्ताहांत सेतु</a></li>
+</ul>
               </div>
             </article>
   </main>
-  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+  <footer class="fyf-footer">
     <div class="fyf-wrap">
-      <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
-          <span>
-            Fund Your Freedom
-            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
-          </span>
-        </a>
-        <div class="fyf-footer-nav">
-          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
-          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
-          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
-          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
-        </div>
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/hi/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/hi/guides/">मार्गदर्शिकाएँ</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
-        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं हैं।</p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
         <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
         <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
 </body>
 </html>

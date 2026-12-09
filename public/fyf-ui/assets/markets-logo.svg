@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Markets Guides by Fund Your Freedom">
+  <rect x="0" y="0" width="36" height="36" rx="8" fill="#0B4F4A"/>
+  <rect x="5" y="21" width="5.5" height="10" rx="1.5" fill="#9EE6DA"/>
+  <rect x="15.25" y="14.5" width="5.5" height="16.5" rx="1.5" fill="#FAF7F2"/>
+  <rect x="25.5" y="7.5" width="5.5" height="23.5" rx="1.5" fill="#F59E0B"/>
+  <path d="M6.5 16.5 L17.5 10.5 L29 4.8" fill="none" stroke="#9EE6DA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29" cy="4.8" r="2" fill="#F59E0B"/>
+</svg>

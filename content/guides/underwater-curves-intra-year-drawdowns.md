@@ -1,10 +1,9 @@
 ---
 title: "Underwater Curves and Intra-Year Dips: The Admission Price of Equity"
 slug: "underwater-curves-intra-year-drawdowns"
-description: "Why temporary pullbacks inside positive calendar years happen regularly in equity markets -- and how to read underwater curves, recovery math, and time horizons."
+description: "Why a year can end up and still contain a deep fall, how an underwater curve shows depth and duration, and how to read recovery time as a range."
 canonical: "https://markets.fundyourfreedom.in/guides/underwater-curves-intra-year-drawdowns/"
 track: "Volatility & Risk"
-wave: "A"
 terminal_section: "ATH & Drawdown Tracker"
 terminal_anchor: "/#drawdownTrackerSection"
 last_reviewed: "2026-12-09"
@@ -12,42 +11,93 @@ last_reviewed: "2026-12-09"
 
 # Underwater Curves and Intra-Year Dips: The Admission Price of Equity
 
-*After reading this guide, you will know how to read an underwater curve -- and why a sharp mid-year dip does not contradict a positive calendar year.*
+*By the end of this guide, you will know why a year can end "up" and still contain a deep fall, how an underwater curve shows that fall, and how to read recovery time as a range.*
 
-Your year-end statement shows a clean green bar: +12% for the calendar year. Yet you still remember how uneasy July felt, when the index sat 10% below its spring peak and headlines wondered whether the rally had broken.
+Farhan opens his year-end statement. The Nifty was up about 15% for 2020, and the statement says so. But he still remembers March, when the screen turned red and the news used the word "crash."
 
-That leaves a plain question: **how often does a positive calendar year contain at least a 5% mid-year dip?**
-
-In the 18 full calendar years from 2008 to 2025 in our archived NIFTY 50 price history (as of December 2026), **15 years finished positive**, and **14 of those 15 positive years** still saw an intra-year dip of 5% or deeper (median intra-year [drawdown](/glossary/#drawdown) across 2008-2025: **12.7%**). That gap between the smooth year-end bar and the bumpy path beneath it is what the [underwater curve](/glossary/#underwater-curve) makes visible.
-
-## Reading Depth and Duration Together
-
-<figure class="gd-chart-box"><svg viewBox="0 0 680 175" class="gd-svg" role="img" aria-label="NIFTY 50 underwater curve 2007 to 2026"><line x1="48" y1="18" x2="664" y2="18" stroke="currentColor" stroke-opacity="0.22"/><line x1="48" y1="82.5" x2="664" y2="82.5" stroke="currentColor" stroke-opacity="0.10" stroke-dasharray="3,3"/><line x1="48" y1="147.0" x2="664" y2="147.0" stroke="currentColor" stroke-opacity="0.14"/><polygon points="48.0,18.0 48.0,18.0 50.5,18.0 52.9,29.4 55.4,18.0 57.9,18.0 60.4,51.2 62.8,52.3 65.3,71.1 67.8,55.4 70.3,64.8 72.7,89.7 75.2,90.8 77.7,82.8 80.2,93.7 82.6,112.7 85.1,135.6 87.6,133.1 90.1,139.1 92.5,132.7 95.0,143.5 97.5,117.3 100.0,108.7 102.4,77.4 104.9,90.6 107.4,74.5 109.8,72.7 112.3,62.5 114.8,67.3 117.3,58.9 119.7,63.7 122.2,54.5 124.7,65.9 127.2,53.6 129.6,55.1 132.1,58.8 134.6,59.3 137.1,53.8 139.5,47.0 142.0,47.8 144.5,26.6 147.0,25.6 149.4,27.9 151.9,30.1 154.4,40.1 156.9,51.8 159.3,47.2 161.8,32.2 164.3,43.6 166.7,44.3 169.2,41.0 171.7,46.0 174.2,71.0 176.6,68.0 179.1,59.1 181.6,72.3 184.1,72.2 186.5,60.8 189.0,41.7 191.5,53.0 194.0,52.2 196.4,67.2 198.9,58.3 201.4,50.6 203.9,52.8 206.3,54.7 208.8,35.5 211.3,38.6 213.8,32.1 216.2,28.5 218.7,26.6 221.2,33.2 223.6,40.2 226.1,33.9 228.6,25.1 231.1,34.6 233.5,27.2 236.0,41.5 238.5,31.8 241.0,30.7 243.4,21.1 245.9,23.0 248.4,22.8 250.9,26.2 253.3,22.2 255.8,18.0 258.3,21.9 260.8,19.4 263.2,22.6 265.7,21.4 268.2,18.0 270.7,21.5 273.1,29.2 275.6,18.1 278.1,27.2 280.5,25.2 283.0,27.3 285.5,25.1 288.0,23.2 290.4,34.0 292.9,39.1 295.4,31.2 297.9,32.8 300.3,44.7 302.8,46.3 305.3,35.8 307.8,45.2 310.2,47.5 312.7,57.3 315.2,61.8 317.7,52.8 320.1,48.8 322.6,44.2 325.1,35.3 327.6,33.8 330.0,26.9 332.5,23.0 335.0,27.7 337.4,26.6 339.9,38.8 342.4,42.1 344.9,31.4 347.3,23.2 349.8,18.0 352.3,20.9 354.8,18.0 357.2,18.2 359.7,18.2 362.2,20.1 364.7,21.0 367.1,26.1 369.6,18.4 372.1,20.1 374.6,18.4 377.0,18.0 379.5,31.1 382.0,36.1 384.4,29.6 386.9,24.3 389.4,25.0 391.9,25.4 394.3,18.2 396.8,19.1 399.3,32.8 401.8,45.2 404.2,37.3 406.7,37.7 409.2,32.9 411.7,38.8 414.1,21.8 416.6,18.6 419.1,18.0 421.6,25.4 424.0,27.5 426.5,36.8 429.0,37.3 431.5,31.8 433.9,19.4 436.4,20.3 438.9,18.0 441.3,22.0 443.8,29.9 446.3,88.3 448.8,71.6 451.2,76.0 453.7,53.7 456.2,43.4 458.7,36.5 461.1,36.9 463.6,28.8 466.1,27.5 468.6,18.0 471.0,18.0 473.5,27.9 476.0,26.5 478.5,25.0 480.9,31.7 483.4,20.0 485.9,20.4 488.4,18.3 490.8,18.2 493.3,18.3 495.8,20.5 498.2,25.5 500.7,30.5 503.2,32.7 505.7,32.0 508.1,34.1 510.6,32.3 513.1,30.6 515.6,49.0 518.0,50.4 520.5,46.1 523.0,29.1 525.5,27.9 527.9,32.0 530.4,22.6 532.9,18.0 535.4,25.8 537.8,25.9 540.3,29.1 542.8,38.8 545.3,31.6 547.7,25.8 550.2,18.6 552.7,19.2 555.1,22.4 557.6,22.4 560.1,26.1 562.6,30.8 565.0,18.6 567.5,18.0 570.0,25.2 572.5,18.0 574.9,22.6 577.4,21.6 579.9,19.5 582.4,18.4 584.8,18.0 587.3,25.5 589.8,20.0 592.3,27.9 594.7,36.2 597.2,32.4 599.7,39.1 602.2,45.8 604.6,45.1 607.1,41.5 609.6,33.5 612.0,29.5 614.5,29.2 617.0,27.3 619.5,33.2 621.9,29.8 624.4,27.3 626.9,21.7 629.4,18.3 631.8,20.2 634.3,27.4 636.8,23.0 639.3,49.2 641.7,35.6 644.2,39.8 646.7,35.6 649.2,36.4 651.6,33.5 654.1,40.0 656.6,48.4 659.1,37.3 661.5,23.6 664.0,21.3 664.0,18.0" fill="#DC2626" fill-opacity="0.16"/><polyline fill="none" stroke="#DC2626" stroke-width="1.6" points="48.0,18.0 50.5,18.0 52.9,29.4 55.4,18.0 57.9,18.0 60.4,51.2 62.8,52.3 65.3,71.1 67.8,55.4 70.3,64.8 72.7,89.7 75.2,90.8 77.7,82.8 80.2,93.7 82.6,112.7 85.1,135.6 87.6,133.1 90.1,139.1 92.5,132.7 95.0,143.5 97.5,117.3 100.0,108.7 102.4,77.4 104.9,90.6 107.4,74.5 109.8,72.7 112.3,62.5 114.8,67.3 117.3,58.9 119.7,63.7 122.2,54.5 124.7,65.9 127.2,53.6 129.6,55.1 132.1,58.8 134.6,59.3 137.1,53.8 139.5,47.0 142.0,47.8 144.5,26.6 147.0,25.6 149.4,27.9 151.9,30.1 154.4,40.1 156.9,51.8 159.3,47.2 161.8,32.2 164.3,43.6 166.7,44.3 169.2,41.0 171.7,46.0 174.2,71.0 176.6,68.0 179.1,59.1 181.6,72.3 184.1,72.2 186.5,60.8 189.0,41.7 191.5,53.0 194.0,52.2 196.4,67.2 198.9,58.3 201.4,50.6 203.9,52.8 206.3,54.7 208.8,35.5 211.3,38.6 213.8,32.1 216.2,28.5 218.7,26.6 221.2,33.2 223.6,40.2 226.1,33.9 228.6,25.1 231.1,34.6 233.5,27.2 236.0,41.5 238.5,31.8 241.0,30.7 243.4,21.1 245.9,23.0 248.4,22.8 250.9,26.2 253.3,22.2 255.8,18.0 258.3,21.9 260.8,19.4 263.2,22.6 265.7,21.4 268.2,18.0 270.7,21.5 273.1,29.2 275.6,18.1 278.1,27.2 280.5,25.2 283.0,27.3 285.5,25.1 288.0,23.2 290.4,34.0 292.9,39.1 295.4,31.2 297.9,32.8 300.3,44.7 302.8,46.3 305.3,35.8 307.8,45.2 310.2,47.5 312.7,57.3 315.2,61.8 317.7,52.8 320.1,48.8 322.6,44.2 325.1,35.3 327.6,33.8 330.0,26.9 332.5,23.0 335.0,27.7 337.4,26.6 339.9,38.8 342.4,42.1 344.9,31.4 347.3,23.2 349.8,18.0 352.3,20.9 354.8,18.0 357.2,18.2 359.7,18.2 362.2,20.1 364.7,21.0 367.1,26.1 369.6,18.4 372.1,20.1 374.6,18.4 377.0,18.0 379.5,31.1 382.0,36.1 384.4,29.6 386.9,24.3 389.4,25.0 391.9,25.4 394.3,18.2 396.8,19.1 399.3,32.8 401.8,45.2 404.2,37.3 406.7,37.7 409.2,32.9 411.7,38.8 414.1,21.8 416.6,18.6 419.1,18.0 421.6,25.4 424.0,27.5 426.5,36.8 429.0,37.3 431.5,31.8 433.9,19.4 436.4,20.3 438.9,18.0 441.3,22.0 443.8,29.9 446.3,88.3 448.8,71.6 451.2,76.0 453.7,53.7 456.2,43.4 458.7,36.5 461.1,36.9 463.6,28.8 466.1,27.5 468.6,18.0 471.0,18.0 473.5,27.9 476.0,26.5 478.5,25.0 480.9,31.7 483.4,20.0 485.9,20.4 488.4,18.3 490.8,18.2 493.3,18.3 495.8,20.5 498.2,25.5 500.7,30.5 503.2,32.7 505.7,32.0 508.1,34.1 510.6,32.3 513.1,30.6 515.6,49.0 518.0,50.4 520.5,46.1 523.0,29.1 525.5,27.9 527.9,32.0 530.4,22.6 532.9,18.0 535.4,25.8 537.8,25.9 540.3,29.1 542.8,38.8 545.3,31.6 547.7,25.8 550.2,18.6 552.7,19.2 555.1,22.4 557.6,22.4 560.1,26.1 562.6,30.8 565.0,18.6 567.5,18.0 570.0,25.2 572.5,18.0 574.9,22.6 577.4,21.6 579.9,19.5 582.4,18.4 584.8,18.0 587.3,25.5 589.8,20.0 592.3,27.9 594.7,36.2 597.2,32.4 599.7,39.1 602.2,45.8 604.6,45.1 607.1,41.5 609.6,33.5 612.0,29.5 614.5,29.2 617.0,27.3 619.5,33.2 621.9,29.8 624.4,27.3 626.9,21.7 629.4,18.3 631.8,20.2 634.3,27.4 636.8,23.0 639.3,49.2 641.7,35.6 644.2,39.8 646.7,35.6 649.2,36.4 651.6,33.5 654.1,40.0 656.6,48.4 659.1,37.3 661.5,23.6 664.0,21.3"/><text x="42" y="22" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">0%</text><text x="42" y="85.5" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">-30%</text><text x="42" y="150.0" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">-60%</text><text x="48" y="167" font-size="10" fill="currentColor" fill-opacity="0.7">2007</text><text x="263.6" y="167" text-anchor="middle" font-size="10" fill="currentColor" fill-opacity="0.7">2013</text><text x="466.9" y="167" text-anchor="middle" font-size="10" fill="currentColor" fill-opacity="0.7">2020</text><text x="664.0" y="167" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">Dec 2026</text></svg><figcaption>Frozen historical chart (NIFTY 50 price index, 17 September 2007 to 7 December 2026): distance below prior all-time high. Oct 2008 trough reached -59.9%; longest peak-to-new-high recovery ran 1,088 calendar days (about 3.0 years, Nov 2010 to Nov 2013).</figcaption></figure>
-
-An **underwater curve** tracks how far the index currently sits below its running [all-time high](/glossary/#all-time-high) (ATH), measured in percent. Every fresh record close touches **0%**, and any drop below that peak dips into negative territory until a new high is reached.
-
-Consider an illustrative calendar year starting at **20,000** (assumed ATH), rising to **21,000** by April, dipping **10.0%** to **18,900** in July, and finishing December at **22,400** (*illustration only; not a forecast*): the calendar-year return is **+12.0%**, while the intra-year drawdown is **10.0%**. (An intra-year drawdown measures from an in-year peak, whereas an underwater curve measures from the all-time high; they match here only because the year set new highs.)
-
-Annual returns tell you the destination. Drawdowns tell you the terrain. Both **depth** (peak to trough) and **duration** -- both time to trough and **days to recover**, measured from peak to a new high -- matter. In our NIFTY 50 price-index archive from 17 September 2007 to 7 December 2026 (as of December 2026), the 2008-2010 fall reached **59.9%** (requiring roughly **+149.4%** to regain the peak, taking 1,036 calendar days from peak to new high), and the longest peak-to-new-high recovery ran **1,088 calendar days (~3.0 years)** from November 2010 to November 2013.
-
-## Where Drawdown Numbers Mislead
-
-Three realities keep drawdown charts from being simple comfort stories:
-
-- **Recovery math is asymmetric:** Because recovery starts from a smaller base, a 10% drop needs **+11.1%** to break even, 20% needs **+25.0%**, 30% needs **+42.9%**, and 50% needs **+100.0%** (`gain needed = 1 / (1  fall)  1`; *illustration only*).
-- **Index drawdowns hide deeper single-stock falls:** A 50-stock index only partly cushions losses, and unlike a periodically reviewed index, an individual company is not guaranteed to regain its old peak.
-- **Historical recovery is never a personal deadline:** Past recoveries ranged from weeks to roughly three years; if you need cash during a slump, a temporary dip becomes a permanent loss. *(Terminal drawdowns also track the price index and exclude dividends; an index has no fees, whereas actual holdings carry costs and taxes.)*
-
-## Back to the Year-End Statement
-
-That July 10% drop was not an error on your statement -- it was the normal terrain underneath a +12% calendar year. Looking at the path under the bar prepares you for the bumps that happen even inside positive years.
-
-## One Question to Keep
-
-*If your equity-linked money sat 15% below its peak for twelve months, would your financial plan still work without forcing you to sell?*
-
-**Honest reflection:** Underwater curves show historical depth and recovery times; they cannot promise when the next pullback will end. **See it on the terminal:** [ATH & Drawdown Tracker](/#drawdownTrackerSection)  [Underwater Panel](/#drawdownWrap)
+Both memories are true. A year-end number keeps only the endpoints, and the dips in between are what people call the "admission price" of equity: the discomfort that can come with owning it. It is not a fee that buys any particular result.
 
 ---
 
-*This guide is for general educational purposes only. Past performance and historical recovery patterns may or may not be sustained in the future. It does not constitute personalised financial, investment, or tax advice.*
+## Two Numbers for One Year
+
+**A calendar-year return compares the first day with the last day. A drawdown measures the fall from a peak to the lowest point after it.** They answer different questions.
+
+An *intra-year dip* happens inside one calendar year. Some drawdowns last longer and stretch across years, as in 2008.
+
+In 2020, the Nifty 50 price index closed about 14.9% above its level at the end of 2019. Yet it fell about 38.4% from its 14 January close of 12,362 to its 23 March close of 7,610. The year ended "up" with a deep dip in the middle.
+
+---
+
+## The Underwater Curve
+
+**An underwater curve shows, for every day, how far the index is below its previous high.** On a day at a new high, the curve sits at zero. When the index falls, the curve drops below zero, and it stays there until a new high is reached.
+
+*For the curious: drawdown = (current level ÷ previous peak) − 1. A fall from 100 to 62 is −38%.*
+
+The curve shows two things at once. **Depth** is how far down it went. **Duration** is how long it stayed under water. A deep dip that recovers quickly and a shallow one that lingers look very different on this curve.
+
+---
+
+## Why Falls Cost More to Undo
+
+**The gain needed to get back is bigger than the fall.** After a 38.4% drop, the index must rise about 62% to return to the old high (12,362 ÷ 7,610 ≈ 1.62). A 60% fall needs about a 150% rise.
+
+This is why the underwater curve is useful. It keeps the depth in view, which a simple yearly return can hide.
+
+---
+
+## Recovery Time as a Range
+
+**Past falls took very different lengths of time to get back to the old peak.** Here are three, using daily closing levels of the Nifty 50 price index. These figures exclude dividends.
+
+| Peak close | Lowest close | Fall | First close above the old peak | Peak to recovery |
+| --- | --- | --- | --- | --- |
+| 8 Jan 2008 (6,288) | 27 Oct 2008 (2,524) | −59.9% | Nov 2010 | about 2 years 10 months |
+| 9 Nov 2010 (6,302) | 20 Dec 2011 (4,544) | −27.9% | 1 Nov 2013 (6,307) | about 3 years |
+| 14 Jan 2020 (12,362) | 23 Mar 2020 (7,610) | −38.4% | 9 Nov 2020 | about 10 months |
+
+So the recovery times run from under a year to about three years. Three episodes are a small sample, and they say what happened, not what will happen. A different index, a single stock or a different era can look quite different, and some falls never fully recover.
+
+---
+
+## Where It Misleads
+
+**Past recovery is not a promise.** Every fall in the table was later regained. That describes the past, and it gives no guarantee that the next one will follow the same pattern or timing.
+
+**The data frequency matters.** A chart of month-end values can miss the lowest point. Daily closes catch more of the dip, and intraday lows go lower still.
+
+**Dividends shorten the climb.** Counting dividends would bring recoveries slightly earlier. See [price index vs TRI](/guides/price-index-vs-tri-dividend-yield/).
+
+**Seeing it is different from living it.** The curve shows what the index did. It does not show what any person did during the fall, and each person's result depends on their own timing and choices.
+
+---
+
+## Why a Good Year Still Feels Rough
+
+**Memory records the lows, while a statement records the finish.** This is the same point as in the [direction vs width guide](/guides/direction-vs-width-market-temperament/): the endpoint can hide a bumpy road.
+
+---
+
+## Back to the Statement
+
+Farhan looks at the underwater curve for 2020. It dropped to −38% by late March and was back at zero by November. "So the statement was right," he says. "And so was my memory of March."
+
+---
+
+## A Question for Your Own Statement
+
+*Besides how a year ended, how far below its peak did it go, and for how long?*
+
+**What the curve cannot tell you:** when the next fall will come, how deep it will be, or whether and when it will recover.
+
+**See it on the terminal:** [Drawdown](/#drawdownTrackerSection)
+
+---
+
+*This guide is for general educational purposes only. It describes past market falls and does not constitute personalised financial, investment, or tax advice.*
+
+### Continue Exploring
+
+- **Related Guides:** [Direction vs Width: Why "Elevated Swings" Doesn't Mean a Falling Market](/guides/direction-vs-width-market-temperament/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/) · [Why Rolling Returns and SIP XIRR Give a Fuller Picture](/guides/rolling-returns-and-sip-xirr/)
+- **Glossary Terms:** [Drawdown](/glossary/#drawdown) · [Underwater Curve](/glossary/#underwater-curve)

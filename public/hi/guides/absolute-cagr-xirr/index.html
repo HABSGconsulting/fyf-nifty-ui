@@ -3,53 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>प्रतिफल कैसे पढ़ें: कुल प्रतिशत, चक्रवृद्धि वार्षिक दर और एक्सआईआरआर | बाजार मार्गदर्शिका</title>
-  <meta name="description" content="एक ही निवेश यात्रा से तीन अलग-अलग प्रतिशत संख्याएँ कैसे बन सकती हैं -- और कुल प्रतिशत, चक्रवृद्धि वार्षिक दर व एक्सआईआरआर कब उपयुक्त या भ्रामक होते हैं।">
+  <title>प्रतिफल कैसे पढ़ें: पूर्ण प्रतिफल, CAGR और XIRR | बाजार मार्गदर्शिका</title>
+  <meta name="description" content="एक ही रुपये के परिणाम को पूर्ण प्रतिफल, CAGR या XIRR के रूप में क्यों कहा जाता है, और अपने निवेश के ढंग के अनुसार सही माप कैसे चुनें।">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/absolute-cagr-xirr/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body class="fyf-body">
-  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
-    <div class="fyf-wrap">
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
       <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+    <div class="fyf-wrap fyf-nav-in">
       <a class="fyf-brand" href="/hi/guides/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="बाजार मार्गदर्शिका logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
         <span>
-          बाजार मार्गदर्शिका
+          <span class="fyf-brand-title">बाजार मार्गदर्शिका</span>
           <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
-        <nav aria-label="Main Navigation">
-          <ul class="fyf-nav" style="flex-wrap:nowrap">
-            <li><a href="/">टर्मिनल</a></li>
-            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
-            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
-            <li><a href="/hi/glossary/">शब्दकोश</a></li>
-          </ul>
-        </nav>
-        <div class="fyf-lang-toggle" aria-label="Language">
-          <a href="/guides/absolute-cagr-xirr/" lang="en" aria-current="false">EN</a>
-          <a href="/hi/guides/absolute-cagr-xirr/" lang="hi" aria-current="true">हिंदी</a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">टर्मिनल</a>
+        <a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a>
+        <a href="/hi/methodology/">कार्यप्रणाली</a>
+        <a href="/hi/glossary/">शब्दकोश</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/absolute-cagr-xirr/" aria-current="false">EN</a>
+          <a href="/hi/guides/absolute-cagr-xirr/" aria-current="true">हिंदी</a>
         </div>
-        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
-          <span class="fyf-wa-qr-text">
-            <span class="fyf-wa-qr-title">WhatsApp करें</span>
-            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
-          </span>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp करें</strong><small>स्कैन या क्लिक</small></span>
         </a>
       </div>
     </div>
@@ -57,64 +53,101 @@
   <main>
     <article class="article-wrap">
               <header class="article-head">
-                <span class="blog-kicker">Foundations</span>
-                <h1>प्रतिफल कैसे पढ़ें: कुल प्रतिशत, चक्रवृद्धि वार्षिक दर और एक्सआईआरआर</h1>
+                <span class="blog-kicker">आधारभूत बातें</span>
+                <h1>प्रतिफल कैसे पढ़ें: पूर्ण प्रतिफल, CAGR और XIRR</h1>
                 <div class="article-meta">
-                  <span>टर्मिनल: <a href="/#returnsGrid">Trailing Returns</a></span>
+                  <span>टर्मिनल: <a href="/#returnsGrid">पिछले प्रतिफल</a></span>
                   <span>·</span>
                   <span>समीक्षा 2026-12-09</span>
                 </div>
               </header>
               <div class="article-body">
-                <p><em>इस मार्गदर्शिका को पढ़ने के बाद, आप जान सकेंगे कि एकमुश्त राशि, क्रमिक जमा और विभिन्न तिथियों के लिए कौन-सा प्रतिफल माप उपयुक्त है।</em></p>
-<p>एक पारिवारिक मिलन में एक चचेरे भाई कहते हैं, "पाँच वर्ष में मेरा धन लगभग 61% बढ़ा," दूसरे कहते हैं, "मेरा 10% वार्षिक दर से बढ़ा," और तीसरे -- जो हर माह निवेश करते थे -- 28.6% बताते हैं।</p>
-<p>यहाँ एक सीधा प्रश्न बनता है: <strong>एक ही 10% वार्षिक वृद्धि दर से तीन भिन्न प्रतिशत संख्याएँ कैसे बन सकती हैं?</strong></p>
-<p>कोई भी प्रतिशत तभी स्पष्ट अर्थ देता है जब यह देखा जाए कि धन <em>कितने समय</em> तक लगा रहा और प्रत्येक रुपया <em>किस तिथि</em> को लगाया गया।</p>
-<h2>कुल प्रतिशत, चक्रवृद्धि वार्षिक दर और एक्सआईआरआर साथ-साथ</h2>
-<ul>
-<li><strong><a href="/hi/glossary/#absolute-return">कुल प्रतिशत प्रतिफल</a></strong> प्रारंभिक मूल्य की तुलना में कुल वृद्धि है। पाँच वर्ष में Rs. 1,00,000 से Rs. 1,61,051 होने पर यह <strong>+61.05%</strong> है (<em>केवल उदाहरण के लिए; कोई पूर्वानुमान नहीं</em>)। एक वर्ष से कम अवधि के आँकड़े कुल प्रतिशत में दिखाए जाते हैं, जैसे <a href="/#returnsGrid">पिछली अवधि के प्रतिफल</a> में <code>1W</code>-<code>6M</code>।</li>
-<li><strong><a href="/hi/glossary/#cagr">चक्रवृद्धि वार्षिक वृद्धि दर</a></strong> बहु-वर्षीय एकमुश्त वृद्धि को एक समान वार्षिक दर में बदलती है: पाँच वर्ष में Rs. 1,00,000 से Rs. 1,61,051 होने पर <strong>10.0% वार्षिक दर</strong> (<em>केवल उदाहरण के लिए; कोई पूर्वानुमान नहीं</em>)। एक वर्ष या अधिक के प्रतिफल वार्षिक चक्रवृद्धि रूप में दिखाए जाते हैं।</li>
-<li><strong><a href="/hi/glossary/#xirr">विस्तारित आंतरिक प्रतिफल दर</a></strong> अलग-अलग तिथियों के जमा और निकासी पर सटीक बैठने वाली एक वार्षिक दर निकालती है। पाँच वर्ष तक हर माह की शुरुआत में Rs. 10,000 (कुल Rs. 6,00,000) 10% वार्षिक गति से बढ़ने पर अंतिम राशि लगभग <strong>Rs. 7.72 लाख</strong> होती है (<em>केवल उदाहरण के लिए; कोई पूर्वानुमान नहीं</em>): कुल प्रतिशत लगभग <strong>+28.6%</strong>, जबकि वार्षिक दर <strong>10.0%</strong> रहती है।</li>
-</ul>
-<table><thead><tr><th>नकदी प्रवाह का रूप</th><th>अंतिम राशि (<em>उदाहरण</em>)</th><th>कुल प्रतिशत प्रतिफल</th><th>वार्षिक दर</th></tr></thead><tbody><tr><td>Rs. 1,00,000 एकमुश्त (5 वर्ष)</td><td>Rs. 1,61,051</td><td>+61.05%</td><td>10.0% (वार्षिक दर)</td></tr><tr><td>Rs. 10,000 प्रति माह (5 वर्ष, कुल Rs. 6,00,000)</td><td>लगभग Rs. 7.72 लाख</td><td>लगभग +28.6%</td><td>10.0% (एक्सआईआरआर)</td></tr></tbody></table>
-<h2>जहाँ प्रतिफल संख्याएँ भ्रमित कर सकती हैं</h2>
-<p>वार्षिक औसत दर बीच के उतार-चढ़ाव छिपा देती है: <strong>+28%, -12%, 0%, +25% और +14.4%</strong> का पाँच-वर्षीय पथ भी Rs. 1,00,000 को Rs. 1,61,075 बनाता है (<strong>10.0% वार्षिक दर</strong>; <em>केवल उदाहरण के लिए</em>), यद्यपि बीच में 12% की गिरावट आई। बहुत छोटी अवधि को पूरे वर्ष पर फैलाना (जैसे 30 दिन की 5% बढ़त को 75% से अधिक वार्षिक मानना) भी अव्यावहारिक है। <em>(सभी उदाहरणों में शुल्क, कर और महँगाई शामिल नहीं हैं।)</em></p>
-<h2>वापस पारिवारिक मेज़ पर</h2>
-<p>तीनों चचेरे भाई-बहन अलग-अलग बाजारों में नहीं थे -- वे अलग घड़ियों और जमा क्रम को पढ़ रहे थे। समय और तिथि मिलाते ही तीनों संख्याएँ एक ही गति को दर्शाती हैं।</p>
-<h2>रखने योग्य एक प्रश्न</h2>
-<p><em>जब कोई प्रतिफल प्रतिशत बताए, तो क्या आपने पूछा कि धन कितने समय तक लगा रहा, एक साथ लगा या किश्तों में, और क्या शुल्क घटाए गए?</em></p>
-<p><strong>ईमानदार समीक्षा:</strong> ऐतिहासिक प्रतिफल सूत्र पिछले नकदी प्रवाह का विवरण देते हैं; वे भविष्य का प्रतिफल नहीं बताते। <strong>टर्मिनल पर देखें:</strong> <a href="/#returnsGrid">पिछली अवधि के प्रतिफल</a> · <a href="/#rollingSection">रोलिंग प्रतिफल और क्रमिक निवेश दर</a></p>
+                <p><em>इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि आपकी स्थिति में कौन-सी प्रतिफल संख्या ठीक बैठती है, और कब कोई प्रतिशत चुपचाप समय को छोड़ देता है।</em></p>
+<p>एक पारिवारिक समारोह में मीरा का चचेरा भाई कहता है, "मेरा पैसा सात वर्ष में दोगुना हो गया।" उसकी सहेली कहती है, "मुझे 12% मिला।" उसके चाचा जोड़ते हैं, "मैंने चार वर्ष तक हर वर्ष ₹50,000 लगाए, और आठवें वर्ष तक मेरा पैसा दोगुना हो गया।" मीरा तीनों की बात सुनकर सिर हिलाती है, पर बता नहीं पाती कि किसका परिणाम सबसे उत्तम रहा। क्या वे एक ही चीज़ की बात कर रहे हैं?</p>
+<p>नहीं, और अंतर समय का है।</p>
 <hr />
-<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। पिछला प्रदर्शन भविष्य में भी बना रहे, यह आवश्यक नहीं है। यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h2>एक परिणाम के तीन पैमाने</h2>
+<p><strong>प्रतिफल को तीन ढंग से मापा जा सकता है, और हर एक अलग प्रश्न का उत्तर देता है।</strong></p>
+<ul>
+<li><strong>पूर्ण प्रतिफल (Absolute return)</strong> आरंभ से अंत तक का कुल बदलाव है। ₹1,00,000 का ₹2,00,000 बनना +100% है।</li>
+<li><strong><a href="/hi/glossary/#cagr">CAGR</a></strong> (चक्रवृद्धि वार्षिक वृद्धि दर) वह स्थिर वार्षिक दर है जो वही परिणाम देगी। यह बताता है: "प्रति वर्ष यह कितनी गति से बढ़ा?"</li>
+<li><strong><a href="/hi/glossary/#xirr">XIRR</a></strong> वह वार्षिक दर है जब पैसा अलग-अलग दिनांक पर भीतर आए या बाहर जाए। यह CAGR जैसा ही प्रश्न पूछता है, पर अलग-अलग तिथियों के लिए।</li>
+</ul>
+<p>पूर्ण प्रतिफल दूरी गिनता है। CAGR और XIRR घड़ी भी देखते हैं।</p>
+<hr />
+<h2>एक एकमुश्त राशि</h2>
+<p><strong>मीरा के चचेरे भाई ने एक बार ₹1,00,000 लगाए, और वे सात वर्ष में ₹2,00,000 हो गए।</strong> पूर्ण रूप में यह +100% है, पर प्रति वर्ष केवल लगभग <strong>10.4%</strong> है।</p>
+<p><em>जिज्ञासु पाठकों के लिए: सूत्र है (अंतिम मूल्य ÷ आरंभिक मूल्य) की घात (1 ÷ वर्ष), घटा 1। यहाँ 2 की घात 1/7, घटा 1, लगभग 0.104 आता है।</em></p>
+<p>एक सरल उपाय <strong>72 का नियम</strong> है: दोगुना होने के वर्षों का अनुमान लगाने के लिए 72 को वार्षिक दर से भाग दें। 72 ÷ 10.4 लगभग 7 है, और 12% वार्षिक दर लगभग छह वर्ष में पैसा दोगुना करती है। यह मोटा अनुमान है, जो लगभग 6% से 12% की दरों पर सबसे ठीक बैठता है।</p>
+<p>इसलिए सहेली का "12%" तब तक अधूरा है जब तक समय ज्ञात न हो। यदि यह 12% प्रति वर्ष था, तो यह चचेरे भाई के 10.4% से तेज़ है। यदि यह कुल मिलाकर 12% था, तो बहुत धीमा है।</p>
+<hr />
+<h2>समय के साथ लगाया गया पैसा</h2>
+<p><strong>चाचा का पैसा चार वर्षों में धीरे-धीरे लगा, इसलिए कोई एक आरंभिक दिनांक नहीं है।</strong> मान लीजिए उन्होंने पहले से चौथे वर्ष के आरंभ में ₹50,000 प्रत्येक वर्ष लगाए, अर्थात कुल ₹2,00,000। आठवें वर्ष के अंत में यह ₹4,00,000 हो गया (<em>केवल उदाहरण; शुल्क और कर नहीं जोड़े गए</em>)। पूर्ण रूप में यह भी +100% है, पूरी तरह चचेरे भाई जैसा।</p>
+<p>सीधा CAGR कहेगा 2 की घात 1/8 घटा 1, अर्थात लगभग <strong>9.1%</strong>। पर यह मान लेता है कि पूरा ₹2,00,000 आठ वर्ष तक लगा रहा। अंतिम ₹50,000 केवल पाँच वर्ष लगा था। XIRR हर किस्त को उसकी अपनी घड़ी देता है, और लगभग <strong>11.1% वार्षिक</strong> दिखाता है।</p>
+<p>अतः चाचा का पैसा दोगुना होने में अधिक समय लगा, फिर भी वह प्रति वर्ष चचेरे भाई के 10.4% से अधिक गति से बढ़ा। स्प्रेडशीट में XIRR सूत्र यह अपने-आप कर देता है: आप हर दिनांक और राशि लिख देते हैं।</p>
+<p>एक वर्ष या अधिक समय तक रखी एकमुश्त राशि के लिए <strong>CAGR और XIRR एक ही उत्तर देते हैं</strong>। XIRR बस अनेक तिथियों के लिए CAGR का विस्तार है।</p>
+<div class="gd-table-wrap"><table><thead><tr><th>आपका पैसा कैसे लगा...</th><th>उपयुक्त पैमाना</th></tr></thead><tbody><tr><td>एक बार, एक वर्ष से कम समय के लिए</td><td>पूर्ण प्रतिफल</td></tr><tr><td>एक बार, एक वर्ष या अधिक के लिए</td><td>CAGR</td></tr><tr><td>कई किस्तों में या निकासी के साथ</td><td>XIRR</td></tr></tbody></table></div>
+<hr />
+<h2>यह कहाँ भ्रमित कर सकता है</h2>
+<p><strong>हर संख्या की अपनी सीमाएँ हैं।</strong></p>
+<ul>
+<li><strong>CAGR मार्ग के उतार-चढ़ाव छिपा देता है।</strong> कोई सूचकांक +28% चढ़े, −12% गिरे, 0% स्थिर रहे, +25% चढ़े और +14.4% चढ़े, फिर भी पाँच वर्ष में सीधा 10% CAGR दिखा सकता है (<em>काल्पनिक संख्याएँ</em>)। यह संख्या बताती है कि यात्रा कहाँ समाप्त हुई, यह नहीं कि मार्ग कितना ऊबड़-खाबड़ था।</li>
+<li><strong>छोटी अवधि को वार्षिक बनाने से आँकड़ा बढ़-चढ़कर दिखता है।</strong> 30 दिनों की 5% बढ़त को पूरे वर्ष तक खींचने पर लगभग 81% "वार्षिक" दिखता है। वास्तव में किसी ने पूरे वर्ष इतना नहीं कमाया, इसलिए एक वर्ष से कम अवधि के लिए पूर्ण प्रतिफल ही देखें।</li>
+</ul>
+<hr />
+<h2>छिपी हुई परत</h2>
+<p>*<em>XIRR निवेश के साथ-साथ </em>आपके<em> समय को भी मापता है।</em>* दो लोग एक ही शेयर रखें और फिर भी अलग XIRR पाएँ, क्योंकि एक ने गिरावट से ठीक पहले और दूसरे ने बढ़त से ठीक पहले अतिरिक्त राशि लगाई।</p>
+<p>साथ ही, इनमें से कोई संख्या कर, शुल्क या महँगाई नहीं घटाती जब तक स्रोत स्पष्ट न कहे, इसलिए खर्च से पहले का "10.4%" आपकी जेब में आया 10.4% नहीं होता।</p>
+<hr />
+<h2>समारोह में वापसी</h2>
+<p>मीरा अपने चचेरे भाई से कहती है: "सात वर्ष में दोगुना — यह लगभग 10.4% वार्षिक है।" वह सहेली से पूछती है: "क्या यह 12% प्रति वर्ष है, या कुल मिलाकर 12%?"</p>
+<p>सहेली रुकती है। "उत्तम प्रश्न है। मुझे विवरण देखना होगा।" अंतर बड़ा है: 12% वार्षिक लगभग छह वर्ष में पैसा दोगुना करता है, जबकि कुल 12% ₹1,00,000 को केवल ₹1,12,000 बनाता है।</p>
+<p>फिर मीरा चाचा से पूछती है: "क्या सारा पैसा एक साथ लगा था?" वे कहते हैं, "चार वर्षों में।" मीरा मुस्कराती है: "तब आपकी वार्षिक दर लगभग 11% के पास है, जो केवल 'दोगुना' सुनने से कहीं अधिक स्पष्ट है।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब कोई प्रतिफल बताए, तो क्या उसने यह भी बताया कि पैसा कितने समय तक लगा रहा और एक साथ लगा या किस्तों में?</em></p>
+<p><strong>सीधी बात:</strong> पूर्ण प्रतिफल, CAGR और XIRR बताते हैं कि पहले क्या हो चुका है। वे यह नहीं बता सकते कि आगे प्रतिफल क्या होगा, या वह आपके लक्ष्यों के लिए पर्याप्त था या नहीं।</p>
+<p><strong>टर्मिनल पर देखें:</strong> <a href="/#returnsGrid">पिछले प्रतिफल</a></p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बताती है कि प्रतिफल के माप कैसे निकाले जाते हैं और यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/rolling-returns-and-sip-xirr/">रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं</a> · <a href="/hi/guides/real-returns-inflation/">वास्तविक प्रतिफल: महँगाई ₹1 लाख के साथ क्या करती है</a></li>
+<li><strong>शब्दकोश पद:</strong> <a href="/hi/glossary/#absolute-return">पूर्ण प्रतिफल</a> · <a href="/hi/glossary/#cagr">CAGR</a> · <a href="/hi/glossary/#xirr">XIRR</a></li>
+</ul>
               </div>
             </article>
   </main>
-  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+  <footer class="fyf-footer">
     <div class="fyf-wrap">
-      <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
-          <span>
-            Fund Your Freedom
-            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
-          </span>
-        </a>
-        <div class="fyf-footer-nav">
-          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
-          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
-          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
-          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
-        </div>
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/hi/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/hi/guides/">मार्गदर्शिकाएँ</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
-        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं हैं।</p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
         <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
         <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
 </body>
 </html>

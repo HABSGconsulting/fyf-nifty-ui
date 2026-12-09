@@ -4,52 +4,48 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market | Markets Guides</title>
-  <meta name="description" content="How four market participants keep cash and futures prices aligned, why a futures premium is mostly a financing mechanic, and why direction-hedged spreads are not risk-free.">
+  <meta name="description" content="What each kind of market participant wants, how arbitrageurs keep futures prices close to the Nifty, and how the arbitrage fund category is built on that structure.">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/futures-hedgers-speculators-arbitrageurs/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body class="fyf-body">
-  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
-    <div class="fyf-wrap">
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
       <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+    <div class="fyf-wrap fyf-nav-in">
       <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="Markets Guides logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
         <span>
-          Markets Guides
+          <span class="fyf-brand-title">Markets Guides</span>
           <span class="fyf-brand-sub">by Fund Your Freedom</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
-        <nav aria-label="Main Navigation">
-          <ul class="fyf-nav" style="flex-wrap:nowrap">
-            <li><a href="/">Terminal</a></li>
-            <li><a href="/guides/" aria-current="page">Guides</a></li>
-            <li><a href="/methodology/">Methodology</a></li>
-            <li><a href="/glossary/">Glossary</a></li>
-          </ul>
-        </nav>
-        <div class="fyf-lang-toggle" aria-label="Language">
-          <a href="/guides/futures-hedgers-speculators-arbitrageurs/" lang="en" aria-current="true">EN</a>
-          <a href="/hi/guides/futures-hedgers-speculators-arbitrageurs/" lang="hi" aria-current="false">हिंदी</a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">Terminal</a>
+        <a href="/guides/" aria-current="page">Guides</a>
+        <a href="/methodology/">Methodology</a>
+        <a href="/glossary/">Glossary</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/futures-hedgers-speculators-arbitrageurs/" aria-current="true">EN</a>
+          <a href="/hi/guides/futures-hedgers-speculators-arbitrageurs/" aria-current="false">हिंदी</a>
         </div>
-        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
-          <span class="fyf-wa-qr-text">
-            <span class="fyf-wa-qr-title">WhatsApp me</span>
-            <span class="fyf-wa-qr-sub">Scan or tap</span>
-          </span>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp me</strong><small>Scan or tap</small></span>
         </a>
       </div>
     </div>
@@ -60,61 +56,84 @@
             <span class="blog-kicker">Volatility &amp; Risk</span>
             <h1>Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market</h1>
             <div class="article-meta">
-              <span>Terminal: <a href="/#volRiskSection">Volatility &amp; Risk</a></span>
+              <span>Terminal: <a href="/#volRiskSection">Volatility and Risk</a></span>
               <span>·</span>
               <span>Reviewed 2026-12-09</span>
             </div>
           </header>
           <div class="article-body">
-            <p><em>After reading this guide, you will know why index futures usually trade above the spot price -- and why that gap is mostly a financing mechanic, not a forecast.</em></p>
-<p>At morning chai, a colleague looks at the market screen and says, "If futures contracts are bets on where the index goes next, why does the futures price never wander far from the NIFTY 50 itself -- and why is it usually sitting 100 or 120 points higher?"</p>
-<p>That raises a plain puzzle: <strong>when index futures trade above the cash price, are big traders predicting a rally -- or simply pricing the cost of money?</strong></p>
-<p>The futures premium -- also called the <a href="/glossary/#basis">basis</a> -- is simply the futures price minus the spot price. In most sessions, that premium is mostly a financing mechanic called <a href="/glossary/#cost-of-carry">cost of carry</a>, held in place by four distinct groups sharing one price chain.</p>
-<h2>Four Participants, One Price Chain</h2>
-<p>Every day across the cash and derivatives markets, four groups interact:</p>
-<ul>
-<li><strong>Long-term investors</strong> buy or sell shares in the cash market to own businesses over years.</li>
-<li><strong>Hedgers</strong> use futures to offset price risk on portfolios they already hold -- for example, an institution selling index futures to cushion a portfolio for a month without selling its underlying shares.</li>
-<li><strong>Speculators</strong> take directional positions on whether prices will rise or fall over short windows.</li>
-<li><strong>Arbitrageurs</strong> watch for gaps between cash and futures prices, buying the cheaper leg and selling the dearer one at the same time.</li>
-</ul>
-<p>Hedgers and speculators often take opposite sides of price risk, while arbitrageurs keep the futures price tethered near spot plus carry.</p>
-<h2>Why Futures Usually Trade Above Spot</h2>
-<p>Buying shares in the cash market requires paying the full amount upfront. Buying a futures contract requires only a partial margin deposit, letting the futures buyer keep the remaining cash earning short-term interest until expiry. To keep both routes fair, futures usually trade above spot by roughly that short-term interest cost, minus any expected dividends before expiry.</p>
-<p>On an illustrative 25,000 spot index with 30 days to expiry and an assumed 6% annual short-term rate (<em>illustration only; assumed rate</em>), one month of carry is <code>25,000 x 6% x (30 / 365) about  123 points</code> (expected dividends before expiry would trim a few points off fair value).</p>
-<p>In a single-stock example (<em>illustration only; assumed 6% annual rate</em>), suppose a share trades at <strong>Rs. 1,000</strong> in cash while its one-month future trades at <strong>Rs. 1,007</strong>. One month of funding costs roughly <strong>Rs. 5</strong>, leaving about <strong>Rs. 2</strong> above fair carry before brokerage, taxes, and margin costs. An arbitrageur buys the share at Rs. 1,000 and sells the future at Rs. 1,007: whether the share finishes at Rs. 1,150 (+Rs. 150 cash, Rs. 143 future) or Rs. 900 (Rs. 100 cash, +Rs. 107 future), the outcome is <strong>Rs. 7 gross, about Rs. 2 after funding</strong> before brokerage, taxes, and margin expenses.</p>
-<p>Higher short-term interest rates raise carry and widen fair premiums; <a href="/glossary/#volatility">volatility</a> is not inside the carry formula, yet choppy stretches often bring heavier demand for leveraged positions and tighter limits on arbitrage capital, which can push the basis either way. In India, some mutual fund schemes -- arbitrage funds -- use cash-futures spreads as one part of their strategy alongside short-term debt and cash held as margin. <em>(Structural description only, not a recommendation; Mutual Fund investments are subject to market risks, read all scheme related documents carefully.)</em></p>
-<h2>Where Direction-Hedged Thinking Misleads</h2>
-<p>Direction-hedged does not mean risk-free. Because the short futures leg is marked to market daily, a sharp mid-month rally can trigger cash margin calls before the offsetting spot gain is realised. During sudden selloffs, futures can briefly trade below spot (a discount); while a held-to-expiry position still converges at expiry, anyone forced to unwind early or roll into the next month's contract when the new spread is narrower can earn far less than expected -- alongside funding, brokerage, tax, and margin-instrument risks.</p>
-<h2>Back to the Morning Screen</h2>
-<p>That 120-point futures gap your colleague noticed is not a collective forecast of next month's market -- it is mostly one month's financing cost kept in line by arbitrageurs, and it shrinks steadily toward zero as expiry approaches.</p>
-<h2>One Question to Keep</h2>
-<p><em>The next time you see futures trading above spot, are you looking at a forecast of tomorrow's market -- or simply the price of carrying money until expiry?</em></p>
-<p><strong>Honest reflection:</strong> Futures basis reflects financing and positioning mechanics; it cannot tell you where the index will close next month. <strong>See it on the terminal:</strong> <a href="/#vixStatCell">India VIX</a>  <a href="/#volRiskSection">Realised Volatility Cone</a> <em>(the terminal does not currently show futures basis or short-term rates; check exchange futures quotes and RBI short-term government bill yields separately)</em>.</p>
+            <p><em>By the end of this guide, you will know who trades futures and why, why the futures price stays close to the Nifty itself, and how an arbitrage fund uses that link.</em></p>
+<p>Dev, new to markets, asks his friend Tara: "If futures are bets, why does the futures price never wander far from the Nifty itself?"</p>
+<p>Tara smiles. "Because there is a gap, and someone is paid to close it."</p>
 <hr />
-<p><em>This guide is for general educational purposes only. It explains market structure and derivatives mechanics and does not constitute personalised financial, investment, or tax advice. Futures and other derivatives involve risk of loss that can exceed the initial margin deposited; this guide does not encourage trading.</em></p>
+<h2>Four People, Four Goals</h2>
+<p><strong>Four kinds of participants trade around the same market, each wanting something different.</strong></p>
+<ul>
+<li><strong>Investors</strong> buy shares in the cash market to own businesses for years.</li>
+<li><strong>Hedgers</strong> already own something and want to reduce its risk. For example, a holder of a large share portfolio can sell Nifty futures to offset a possible fall, without selling the shares.</li>
+<li><strong>Speculators</strong> take a view on direction and accept the risk for a possible gain. Futures need only a margin, which is a deposit, but losses can exceed that deposit.</li>
+<li><strong>Arbitrageurs</strong> do not care about direction. They look for price gaps between the futures and the cash market, and try to capture them.</li>
+</ul>
+<p>The fourth group is the reason futures stay close to the Nifty.</p>
+<hr />
+<h2>The Fair Price Rule</h2>
+<p><strong>A futures price is the cash price plus the cost of waiting.</strong> Buying shares ties up your money today. Buying a future lets you pay later, so the future is priced higher by that interest, less the dividends a shareholder collects meanwhile.</p>
+<p><strong>Fair futures price ≈ Nifty + interest cost − expected dividends.</strong> The gap between futures and cash is called the <em>basis</em>, and this rule is the <em>cost of carry</em>.</p>
+<p>Say the Nifty is at 25,000, short-term interest is 6% a year, and expiry is 30 days away (<em>illustration only</em>). The interest cost is about 123 points. If expected dividends are about 20 points, the fair futures price is near 25,103.</p>
+<hr />
+<h2>How Arbitrageurs Close the Gap</h2>
+<p><strong>If the futures price drifts above fair value, arbitrageurs buy the shares and sell the futures.</strong> Say the futures trade at 25,115, only 12 points above fair value.</p>
+<p>An arbitrageur buys the Nifty basket at 25,000 and sells the futures at 25,115. At expiry, the two prices become equal. If the market has risen, the shares gain and the futures lose, and the reverse if it has fallen. The two legs offset, and the 115-point gap is captured if held to expiry. After about 103 points of net carry cost (interest less dividends), roughly 12 points remain, before trading costs.</p>
+<p>Real gaps are small and short-lived. Every arbitrageur doing this pushes the two prices back together. That is the "gravity" Tara meant.</p>
+<hr />
+<h2>What Moves the Gap</h2>
+<ul>
+<li><strong>Interest rates and dividends.</strong> Higher rates widen the fair gap, and larger dividends shrink it.</li>
+<li><strong>Time.</strong> The gap shrinks toward zero at expiry, because the futures settle at the index level.</li>
+<li><strong>Discounts.</strong> Futures can also trade below the Nifty, for example when expected dividends exceed interest costs or selling pressure is heavy.</li>
+</ul>
+<hr />
+<h2>It Is Never Risk-Free</h2>
+<p><strong>Capturing a gap is not a guarantee.</strong> Several things can eat into it:</p>
+<ul>
+<li><strong>Spread compression.</strong> If the gap narrows before you enter or exit, the profit shrinks.</li>
+<li><strong>Rollover costs.</strong> To stay in the trade past expiry, you must close the old futures and open new ones. Each roll costs fees, and the new gap may be smaller.</li>
+<li><strong>Margin.</strong> The futures leg needs margin, and daily gains and losses are settled in cash. You must have money ready, even when the shares offset it on paper.</li>
+<li><strong>Costs and execution.</strong> Brokerage, taxes and slippage between the two legs reduce the gap.</li>
+</ul>
+<hr />
+<h2>Where Arbitrage Funds Fit</h2>
+<p><strong>An arbitrage fund is a mutual fund category built on this structure.</strong> SEBI defines it as a scheme following an arbitrage strategy, with at least 65% of assets in equity and equity-related instruments. The fund buys shares in the cash market and sells matching futures. Debt is limited to short-term government securities and repos, within SEBI's rules.</p>
+<p>Its result depends mostly on the size of the gaps the fund can capture over time, not on whether the market rises or falls. Returns are not guaranteed, expenses apply, and all the risks above remain. This guide describes only the mechanics.</p>
+<hr />
+<h2>Back to Tara and Dev</h2>
+<p>Dev nods. "So when futures trade above the Nifty, the market isn't predicting a rise?" Tara shakes her head. "Mostly it's financing. The extra is interest, less dividends. It is not a forecast."</p>
+<p>"And arbitrageurs close any leftover gap?" "They try. But it is never risk-free: gaps shrink, rolling costs money, and margin must be paid."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When a futures price differs from the Nifty, how much is financing, and how much is something else?</em></p>
+<p><strong>Honest reflection:</strong> The cost-of-carry rule explains why futures and the cash market stay close. It cannot tell you whether any particular gap will be worth capturing, or whether any strategy will work.</p>
+<p><strong>See it on the terminal:</strong> <a href="/#volRiskSection">Volatility and Risk</a></p>
+<hr />
+<p><em>This guide is for general educational purposes only and does not constitute personalised financial, investment, or tax advice. Futures and other derivatives involve risk of loss, and this guide does not encourage trading. Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Related Guides:</strong> <a href="/guides/implied-vs-realised-volatility-india-vix/">Implied vs Realised Volatility: What India VIX Actually Measures</a> · <a href="/guides/direction-vs-width-market-temperament/">Direction vs Width: Why "Elevated Swings" Doesn't Mean a Falling Market</a></li>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#futures">Futures</a> · <a href="/glossary/#cost-of-carry">Cost of Carry</a> · <a href="/glossary/#basis">Basis</a> · <a href="/glossary/#arbitrage">Arbitrage</a> · <a href="/glossary/#margin">Margin</a></li>
+</ul>
           </div>
           
         </article>
   </main>
-  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+  <footer class="fyf-footer">
     <div class="fyf-wrap">
-      <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
-          <span>
-            Fund Your Freedom
-            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
-          </span>
-        </a>
-        <div class="fyf-footer-nav">
-          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
-          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
-          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
-          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
-        </div>
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/guides/">Guides</a>
+        <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
@@ -124,5 +143,18 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
 </body>
 </html>

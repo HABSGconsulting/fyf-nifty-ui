@@ -1,20 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="The Reading Room fountain pen logo">
-  <g transform="translate(32 32) rotate(-42) translate(-32 -32)">
-    <!-- Dark ink barrel (top-right section) -->
-    <path d="M35 20 H66 C69 20 71 22.5 71 25.5 V38.5 C71 41.5 69 44 66 44 H35 Z" fill="#122B25"/>
-    <!-- Subtle teal barrel sheen -->
-    <rect x="37" y="23" width="30" height="4.5" rx="2" fill="#0F766E" opacity="0.55"/>
-    <!-- Gold collar ring -->
-    <rect x="30" y="19" width="6.5" height="26" rx="2" fill="#D97706"/>
-    <rect x="31.5" y="21" width="1.8" height="22" rx="0.9" fill="#FEF3C7" opacity="0.7"/>
-    <!-- Gold fountain pen nib tapering to bottom-left -->
-    <path d="M30 22.5 L14 25.5 L3 32 L14 38.5 L30 41.5 Z" fill="#D97706"/>
-    <!-- Lighter gold nib highlight -->
-    <path d="M30 22.5 L14 25.5 L3 32 L30 32 Z" fill="#F59E0B"/>
-    <!-- Silver/cream iridium tip -->
-    <path d="M11 27.3 L3 32 L11 36.7 L13.5 32 Z" fill="#E4DDD0"/>
-    <!-- Nib slit & breather hole -->
-    <line x1="3.5" y1="32" x2="18.5" y2="32" stroke="#122B25" stroke-width="1.6" stroke-linecap="round"/>
-    <circle cx="19.5" cy="32" r="2.2" fill="#122B25"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Markets Guides by Fund Your Freedom">
+  <rect x="0" y="0" width="36" height="36" rx="8" fill="#0B4F4A"/>
+  <rect x="5" y="21" width="5.5" height="10" rx="1.5" fill="#9EE6DA"/>
+  <rect x="15.25" y="14.5" width="5.5" height="16.5" rx="1.5" fill="#FAF7F2"/>
+  <rect x="25.5" y="7.5" width="5.5" height="23.5" rx="1.5" fill="#F59E0B"/>
+  <path d="M6.5 16.5 L17.5 10.5 L29 4.8" fill="none" stroke="#9EE6DA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29" cy="4.8" r="2" fill="#F59E0B"/>
 </svg>

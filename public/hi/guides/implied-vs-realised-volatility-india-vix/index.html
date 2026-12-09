@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>इंप्लाइड बनाम रियलाइज़्ड वोलैटिलिटी: इंडिया VIX वास्तव में क्या मापता है | बाजार मार्गदर्शिका</title>
+  <meta name="description" content="इंडिया VIX किस बात का मूल्य निश्चित करता है, इसे सरल दैनिक और मासिक संख्याओं में कैसे बदलें, और अपेक्षित अस्थिरता वास्तविक अस्थिरता से कैसे भिन्न है।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/implied-vs-realised-volatility-india-vix/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+</head>
+<body>
+  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="fyf-strip">
+    <div class="fyf-wrap fyf-strip-in">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-nav-in">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
+        <span>
+          <span class="fyf-brand-title">बाजार मार्गदर्शिका</span>
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <nav class="fyf-nav" aria-label="Main navigation">
+        <a href="/">टर्मिनल</a>
+        <a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a>
+        <a href="/hi/methodology/">कार्यप्रणाली</a>
+        <a href="/hi/glossary/">शब्दकोश</a>
+      </nav>
+      <div class="fyf-nav-right">
+        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
+          <a href="/guides/implied-vs-realised-volatility-india-vix/" aria-current="false">EN</a>
+          <a href="/hi/guides/implied-vs-realised-volatility-india-vix/" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
+          <span><strong>WhatsApp करें</strong><small>स्कैन या क्लिक</small></span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="article-wrap">
+              <header class="article-head">
+                <span class="blog-kicker">अस्थिरता और जोखिम</span>
+                <h1>इंप्लाइड बनाम रियलाइज़्ड वोलैटिलिटी: इंडिया VIX वास्तव में क्या मापता है</h1>
+                <div class="article-meta">
+                  <span>टर्मिनल: <a href="/#volRiskSection">अस्थिरता और जोखिम</a></span>
+                  <span>·</span>
+                  <span>समीक्षा 2026-12-09</span>
+                </div>
+              </header>
+              <div class="article-body">
+                <p><em>इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि इंडिया VIX किस चीज़ का मूल्य निश्चित कर रहा है, इसे सरल संख्याओं में कैसे बदलें, और यह वास्तव में हुई अस्थिरता से कैसे भिन्न है।</em></p>
+<p>रात्रि भोजन पर कबीर के पिता समाचार से दृष्टि उठाते हैं। "VIX चढ़ गया, डर लौट आया है।" कबीर अपने फ़ोन पर देखता है। इंडिया VIX 16 दिखा रहा है (<em>उदाहरण संख्या</em>)। वह पूछता है, "क्या यह ऊँचा है? और यह माप क्या रहा है?"</p>
+<hr />
+<h2>सुरक्षा का मूल्य</h2>
+<p><strong>इंडिया VIX वह मूल्य है जो ऑप्शंस बाज़ार अगले लगभग एक महीने में निफ्टी की बड़ी चालों से सुरक्षा के लिए माँगता है।</strong> यह वार्षिक प्रतिशत में दिखाया जाता है। यह यह नहीं बताता कि बाज़ार किधर जाएगा। यह इस बात का मूल्य निश्चित करता है कि ऑप्शंस बाज़ार यात्रा को कितना ऊबड़-खाबड़ मान रहा है।</p>
+<p>एक <a href="/hi/glossary/#options">ऑप्शन</a> खरीदार को निश्चित मूल्य पर खरीदने या बेचने का अधिकार देता है, बाध्यता नहीं। इसे बीमा की तरह समझें। जब मार्ग अधिक जोखिम भरा दिखता है, तो बीमाकर्ता अधिक प्रीमियम माँगते हैं। जब मार्ग शांत दिखता है, तो प्रीमियम घटता है। VIX वह प्रीमियम है, और <a href="/hi/glossary/#implied-volatility">इंप्लाइड वोलैटिलिटी</a> उसके भीतर छिपा अपेक्षित उतार-चढ़ाव है।</p>
+<hr />
+<h2>VIX को सरल संख्याओं में बदलना</h2>
+<p><strong>दो सरल नियम VIX को पढ़ने योग्य बनाते हैं।</strong> VIX वार्षिक आँकड़ा है, इसलिए इसे नीचे बाँटें:</p>
+<ul>
+<li><strong>मासिक:</strong> VIX ÷ 3.5। 16 पर यह लगभग 4.6% होता है।</li>
+<li><strong>दैनिक:</strong> VIX ÷ 16। 16 पर यह लगभग 1% होता है।</li>
+</ul>
+<p>अतः 16 का VIX संकेत देता है कि लगभग तीन में से दो महीनों में निफ्टी अपने आरंभिक स्तर से लगभग ±4.6% के भीतर बंद हो सकता है, और लगभग तीन में से एक महीना इससे बड़ा हो सकता है। दैनिक चाल का सामान्य आकार लगभग 1% है।</p>
+<p><em>जिज्ञासु पाठकों के लिए: अस्थिरता समय के वर्गमूल के साथ बढ़ती है। 12 महीनों का वर्गमूल लगभग 3.5 है, और 252 व्यापारिक दिनों का वर्गमूल लगभग 16 है।</em></p>
+<hr />
+<h2>वास्तव में क्या हुआ</h2>
+<p><strong>रियलाइज़्ड वोलैटिलिटी वही माप है, पर बीते समय पर ली गई।</strong> यह देखती है कि निफ्टी वास्तव में कितना हिला। मान लीजिए पिछले महीने की दैनिक चालों का औसत आकार 0.9% था। इसे 16 से गुणा करें तो लगभग 14% वार्षिक मिलता है।</p>
+<div class="gd-table-wrap"><table><thead><tr><th></th><th>इंप्लाइड (VIX)</th><th>रियलाइज़्ड</th></tr></thead><tbody><tr><td>देखता है</td><td>आगे की ओर</td><td>पीछे की ओर</td></tr><tr><td>उदाहरण</td><td>16</td><td>14</td></tr><tr><td>स्रोत</td><td>ऑप्शन मूल्य</td><td>वास्तविक मूल्य चालें</td></tr></tbody></table></div>
+<p><strong>यह तालिका प्रीमियम की जाँच नहीं है।</strong> यह आज के आगे देखने वाले VIX को पिछले महीने की पीछे देखने वाली चाल के सामने रखती है। उचित जाँच एक तिथि के VIX की तुलना अगले महीने में हुई वास्तविक अस्थिरता से करती है। साइट पर अवधियाँ भी अलग हैं: यह मार्गदर्शिका लगभग एक महीना लेती है, दैनिक मानक विचलन मार्गदर्शिका 20 सत्र लेती है, और टर्मिनल का शंकु अपनी अवधियाँ उपयोग करता है।</p>
+<hr />
+<h2>प्रीमियम का विचार</h2>
+<p><strong>बीमा प्रायः औसत दावे से अधिक महँगा होता है, और VIX भी प्रायः ऐसा ही व्यवहार करता है।</strong> ऑप्शन बेचने वाले अचानक झटकों के लिए अतिरिक्त मूल्य चाहते हैं, इसलिए इंप्लाइड वोलैटिलिटी कई बार बाद में हुई वास्तविक अस्थिरता से ऊपर रही है। यह एक सामान्य पैटर्न है, हर अवधि का नियम नहीं। किसी वास्तविक झटके में रियलाइज़्ड वोलैटिलिटी इससे आगे निकल सकती है। इसे परखने का पैटर्न मानें, निर्भर रहने का नियम नहीं।</p>
+<hr />
+<h2>VIX क्या नहीं बता सकता</h2>
+<ul>
+<li><strong>दिशा।</strong> VIX बताता है कितना चौड़ा, यह नहीं कि किधर। देखें <a href="/hi/guides/direction-vs-width-market-temperament/">दिशा बनाम विस्तार</a>।</li>
+<li><strong>भारी पूँछ।</strong> "तीन में से दो" का आँकड़ा सरल घंटी वक्र मानता है। वास्तविक बाज़ार में उससे अधिक बड़े झटके आते हैं, इसलिए ये पट्टियाँ <a href="/hi/glossary/#fat-tails">भारी पूँछ</a> को कम आँकती हैं।</li>
+<li><strong>घटना की अवधियाँ।</strong> बजट जैसी ज्ञात घटना से पहले सुरक्षा अधिक महँगी होती है क्योंकि अनिश्चितता एक दिन में सिमट जाती है। घटना से पहले VIX चढ़ सकता है और बाद में गिर सकता है, भले ही बाज़ार में बहुत कुछ न बदले।</li>
+</ul>
+<hr />
+<h2>भोजन की मेज़ पर वापसी</h2>
+<p>कबीर पिता से कहता है। "VIX अगले महीने की सुरक्षा का मूल्य मापता है। 16 पर यह किसी भी दिशा में लगभग 4.6% का सीमा दिखाता है। 'डर' तो केवल समाचार वाचक का नाम है।"</p>
+<p>पिता मुस्कराते हैं। "तो यह प्रीमियम है, भविष्यवाणी नहीं।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब कोई कहे कि VIX चढ़ा है, तो कौन-सा मूल्य बदला, और वह कितना आगे देख रहा है?</em></p>
+<p><strong>सीधी बात:</strong> VIX बताता है कि ऑप्शंस बाज़ार आज क्या मूल्य ले रहा है। यह नहीं बता सकता कि आगे क्या होगा, या वह मूल्य उचित सिद्ध होगा या नहीं।</p>
+<p><strong>टर्मिनल पर देखें:</strong> <a href="/#volRiskSection">अस्थिरता और जोखिम</a></p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है। ऑप्शंस और अन्य डेरिवेटिव में हानि का जोखिम होता है, और यह मार्गदर्शिका व्यापार को प्रोत्साहित नहीं करती।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/daily-standard-deviation-sigma/">सामान्य शोर बनाम वास्तविक चाल: दैनिक मानक विचलन पढ़ना</a> · <a href="/hi/guides/futures-hedgers-speculators-arbitrageurs/">निवेशक, हेजर, सट्टेबाज़ और आर्बिट्रेजर: फ्यूचर्स नकद बाज़ार के पास क्यों रहते हैं</a></li>
+<li><strong>शब्दकोश पद:</strong> <a href="/hi/glossary/#options">ऑप्शन</a> · <a href="/hi/glossary/#implied-volatility">इंप्लाइड वोलैटिलिटी</a> · <a href="/hi/glossary/#realised-volatility">रियलाइज़्ड वोलैटिलिटी</a> · <a href="/hi/glossary/#india-vix">इंडिया VIX</a> · <a href="/hi/glossary/#fat-tails">भारी पूँछ</a></li>
+</ul>
+              </div>
+            </article>
+  </main>
+  <footer class="fyf-footer">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-links">
+        <a href="https://fundyourfreedom.in/hi/">Fund Your Freedom</a>
+        <a href="/">Markets Terminal</a>
+        <a href="/hi/guides/">मार्गदर्शिकाएँ</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+        <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+        <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var bar = document.getElementById("blogProgress");
+      if (bar) {
+        window.addEventListener("scroll", function () {
+          var h = document.documentElement;
+          var sc = h.scrollTop || document.body.scrollTop;
+          var tot = (h.scrollHeight || 1) - h.clientHeight;
+          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
+        }, { passive: true });
+      }
+    })();
+  </script>
+</body>
+</html>

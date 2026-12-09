@@ -460,3 +460,207 @@ html, body {
     padding: 32px 18px 28px !important;
   }
 }
+
+
+/* ---------- Duck-AI Inspired Editorial Reading Layout & Clean Hub Filter ---------- */
+.article-wrap {
+  width: 100%;
+  max-width: 820px !important;
+  margin: 0 auto !important;
+  padding: 48px 36px 40px !important;
+}
+.article-head {
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: none;
+}
+.article-head h1 {
+  font-family: var(--fyf-serif);
+  color: var(--fyf-ink);
+  font-size: clamp(1.95rem, 3.8vw, 2.55rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 8px 0 12px;
+}
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--fyf-muted);
+  font-weight: 500;
+}
+.article-meta a {
+  color: var(--fyf-teal-dark);
+  text-decoration: none;
+  font-weight: 600;
+}
+.article-meta a:hover { text-decoration: underline; }
+
+.article-body {
+  font-size: 17px;
+  line-height: 1.74;
+  color: var(--fyf-body);
+}
+html[lang="hi"] .article-body {
+  font-size: 17.2px;
+  line-height: 1.88;
+}
+.article-body > p:first-child em {
+  display: block;
+  font-size: 1.04rem;
+  line-height: 1.65;
+  color: var(--fyf-muted);
+  margin-bottom: 6px;
+}
+.article-body hr {
+  border: 0;
+  border-top: 1px solid rgba(18, 43, 37, 0.13);
+  margin: 34px 0;
+}
+.article-body h2 {
+  font-family: var(--fyf-serif);
+  color: var(--fyf-ink);
+  font-size: 1.46rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin: 0 0 14px;
+  line-height: 1.28;
+}
+.article-body h3 {
+  font-family: var(--fyf-serif);
+  color: var(--fyf-ink);
+  font-size: 1.22rem;
+  font-weight: 700;
+  margin: 26px 0 12px;
+}
+.article-body p {
+  margin: 0 0 16px;
+}
+.article-body strong {
+  color: var(--fyf-ink);
+  font-weight: 700;
+}
+.article-body a {
+  color: var(--fyf-teal-dark);
+  text-decoration: none;
+  font-weight: 500;
+}
+.article-body a:hover {
+  text-decoration: underline;
+}
+
+/* Structured bullets */
+.article-body ul,
+.article-body ol {
+  margin: 0 0 20px;
+  padding-left: 24px;
+}
+.article-body li {
+  margin-bottom: 11px;
+  line-height: 1.72;
+  padding-left: 4px;
+}
+.article-body ul li::marker {
+  color: rgba(18, 43, 37, 0.45);
+}
+
+/* Minimalist Editorial Tables (Duck-AI style) */
+.gd-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 22px 0 24px;
+}
+.article-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  font-size: 15.2px;
+  line-height: 1.55;
+}
+.article-body thead th {
+  background: transparent;
+  color: var(--fyf-ink);
+  font-weight: 700;
+  padding: 10px 16px 10px 0;
+  border-bottom: 2px solid var(--fyf-ink);
+  text-align: left;
+  white-space: nowrap;
+}
+.article-body tbody td {
+  padding: 12px 16px 12px 0;
+  border-bottom: 1px solid rgba(18, 43, 37, 0.12);
+  color: var(--fyf-body);
+  text-align: left;
+  vertical-align: top;
+}
+.article-body tbody tr:last-child td {
+  border-bottom: 1px solid rgba(18, 43, 37, 0.12);
+}
+.article-body tbody td:first-child {
+  font-weight: 600;
+  color: var(--fyf-ink);
+}
+
+/* Hub Topic Filter Bar & Clean Clickable Cards */
+.gd-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 24px;
+}
+.gd-filter-btn {
+  appearance: none;
+  border: 1px solid var(--fyf-line);
+  background: var(--fyf-card);
+  color: var(--fyf-body);
+  font: 600 13.5px/1.2 var(--fyf-sans);
+  padding: 8px 15px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.gd-filter-btn:hover {
+  border-color: var(--fyf-teal);
+  color: var(--fyf-teal-dark);
+}
+.gd-filter-btn.is-active {
+  background: var(--fyf-teal);
+  border-color: var(--fyf-teal);
+  color: #fff;
+}
+.gd-hub-card {
+  position: relative;
+  background: var(--fyf-card);
+  border: 1px solid var(--fyf-line);
+  border-radius: var(--fyf-radius);
+  padding: 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.gd-hub-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--fyf-teal);
+  box-shadow: var(--fyf-shadow);
+}
+.gd-hub-card h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--fyf-radius);
+}
+.gd-hub-card[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 640px) {
+  .article-wrap {
+    padding: 32px 18px 28px !important;
+  }
+}
