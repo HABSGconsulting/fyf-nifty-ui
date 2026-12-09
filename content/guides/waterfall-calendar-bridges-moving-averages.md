@@ -1,7 +1,7 @@
 ---
 title: "How to Read the Waterfall Calendar, Bridges and Moving Averages"
 slug: "waterfall-calendar-bridges-moving-averages"
-description: "How daily close-to-close waterfall steps, weekend bridges, and 20-, 50-, and 200-day moving averages work together—and why SMA 200 looks nearly flat on a 30-day view."
+description: "How daily close-to-close waterfall steps, weekend bridges, and 20-, 50-, and 200-day moving averages work together -- and why SMA 200 looks nearly flat on a 30-day view."
 canonical: "https://markets.fundyourfreedom.in/guides/waterfall-calendar-bridges-moving-averages/"
 track: "Internals & Calendar"
 wave: "A"
@@ -12,9 +12,9 @@ last_reviewed: "2026-12-09"
 
 # How to Read the Waterfall Calendar, Bridges and Moving Averages
 
-*After reading this guide, you will know how to read daily waterfall steps, calendar bridges, and moving averages—and why the 200-day line looks almost flat on a 30-day chart.*
+*After reading this guide, you will know how to read daily waterfall steps, calendar bridges, and moving averages -- and why the 200-day line looks almost flat on a 30-day chart.*
 
-A forward pops into your group chat: "Nifty just crossed its 200-day average—bullish!" Meanwhile, on the terminal's [Waterfall Calendar](/#waterfallWrap) with **SMA 20**, **SMA 50**, and **SMA 200** toggled on, the green and red daily bars step briskly across the screen, thin horizontal bridges span the weekends, and the 200-day line sits almost flat—or off-screen altogether.
+A forward pops into your group chat: "Nifty just crossed its 200-day average -- bullish!" Meanwhile, on the terminal's [Waterfall Calendar](/#waterfallWrap) with **SMA 20**, **SMA 50**, and **SMA 200** toggled on, the green and red daily bars step briskly across the screen, thin horizontal bridges span the weekends, and the 200-day line sits almost flat -- or off-screen altogether.
 
 That sparks a plain question: **why is there a horizontal bridge across the weekend, and why does a 200-day line barely move over a month?**
 
@@ -34,7 +34,7 @@ Both details come directly from how daily closes and rolling averages are constr
 | **SMA 50** | 2.0% (1 / 50) | 60% (30 of 50 closes replaced) |
 | **SMA 200** | 0.5% (1 / 200) | 15% (keeps 170 of 200 old closes) |
 
-Suppose today closes **2,000 points higher** than the close dropping off from 200 trading days ago—roughly an 8% difference over ten months on an illustrative 25,000 index (*illustration only; not a forecast*). `SMA 200` shifts by just `2,000 / 200 = 10 points` a day—or roughly 300 points (~1.2%) across 30 sessions *assuming that 2,000-point gap holds each day*. Because the vertical axis scales to the visible 30-day range, a 1.2% drift looks nearly flat—and if `SMA 200` sits far from current prices, it lies outside the visible vertical frame.
+Suppose today closes **2,000 points higher** than the close dropping off from 200 trading days ago -- roughly an 8% difference over ten months on an illustrative 25,000 index (*illustration only; not a forecast*). `SMA 200` shifts by just `2,000 / 200 = 10 points` a day -- or roughly 300 points (~1.2%) across 30 sessions *assuming that 2,000-point gap holds each day*. Because the vertical axis scales to the visible 30-day range, a 1.2% drift looks nearly flat -- and if `SMA 200` sits far from current prices, it lies outside the visible vertical frame.
 
 ## Where Moving Averages Mislead
 
@@ -42,13 +42,13 @@ Every moving average is a **rear-view mirror**: it lags turning points, crossing
 
 ## Back to the Forward
 
-That chat forward treats a moving-average crossing as an automatic bullish signal, yet an average only summarises past closes with a lag—and on a 30-session view, the 200-day line is still carrying 170 older closes from months earlier.
+That chat forward treats a moving-average crossing as an automatic bullish signal, yet an average only summarises past closes with a lag -- and on a 30-session view, the 200-day line is still carrying 170 older closes from months earlier.
 
 ## One Question to Keep
 
-*When you look at a chart line that the market just crossed, are you seeing a forecast of where prices must go next—or simply a summary of where prices have already been?*
+*When you look at a chart line that the market just crossed, are you seeing a forecast of where prices must go next -- or simply a summary of where prices have already been?*
 
-**Honest reflection:** Moving averages summarise past closes with a lag; crossings and positions carry no fixed predictive meaning. **See it on the terminal:** [Waterfall Calendar & SMAs](/#waterfallWrap) · [Underwater Panel](/#drawdownWrap)
+**Honest reflection:** Moving averages summarise past closes with a lag; crossings and positions carry no fixed predictive meaning. **See it on the terminal:** [Waterfall Calendar & SMAs](/#waterfallWrap)  [Underwater Panel](/#drawdownWrap)
 
 ---
 

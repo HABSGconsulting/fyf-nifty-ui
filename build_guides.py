@@ -16,7 +16,7 @@ GUIDES_META = [
     {"num": 6, "slug": "futures-hedgers-speculators-arbitrageurs", "title": "Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market", "track": "Volatility & Risk", "brief": "How four market participants interact, how direction-hedged spreads keep cash and futures aligned, and why basis is not risk-free."},
     {"num": 7, "slug": "bogle-return-decomposition", "title": "Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts", "track": "Returns & Compounding", "brief": "Splitting index returns into corporate profit growth, dividends, and changes in the P/E multiple."},
     {"num": 8, "slug": "price-index-vs-tri-dividend-yield", "title": "Price Index vs Total Return (TRI) and Dividend Yield Traps", "track": "Returns & Compounding", "brief": "Why price-only charts understate long-term compounding, and when a rising dividend yield reflects falling prices."},
-    {"num": 9, "slug": "real-returns-inflation", "title": "Real Returns: What Inflation Does to Rs 1 Lakh", "track": "Returns & Compounding", "brief": "Nominal and inflation-adjusted growth compared over long periods."},
+    {"num": 9, "slug": "real-returns-inflation", "title": "Real Returns: What Inflation Does to Rs. 1 Lakh", "track": "Returns & Compounding", "brief": "Nominal and inflation-adjusted growth compared over long periods."},
     {"num": 10, "slug": "rolling-returns-and-sip-xirr", "title": "Why Rolling Distributions and SIP XIRR Beat Point-to-Point Charts", "track": "Returns & Compounding", "brief": "Replacing start-date luck with the full historical distribution of lump-sum and monthly SIP outcomes."},
     {"num": 11, "slug": "underwater-curves-intra-year-drawdowns", "title": "Underwater Curves and Intra-Year Dips: The Admission Price of Equity", "track": "Volatility & Risk", "brief": "Why temporary pullbacks inside positive calendar years are routine terrain rather than anomalies."},
     {"num": 12, "slug": "cost-of-missing-best-days", "title": "Why the Best and Worst Market Days Cluster Together", "track": "Returns & Compounding", "brief": "The behavioural cost of stepping out during turbulent weeks when large up-days and down-days occur close together."},
@@ -180,9 +180,9 @@ def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_ur
         "<b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766"
     )
     verify_lbl = "AMFI पर ARN सत्यापित करें" if is_hi else "Verify ARN on AMFI"
-    brand_title = "Markets" if not is_hi else "बाजार मार्गदर्शिका"
-    brand_sub = "By Fund Your Freedom · NIFTY 50 Terminal" if not is_hi else "फ़ंड योर फ़्रीडम · निफ्टी 50 टर्मिनल"
-    nav_term = "Live Terminal" if not is_hi else "लाइव टर्मिनल"
+    brand_title = "Markets Guides" if not is_hi else "बाजार मार्गदर्शिका"
+    brand_sub = "by Fund Your Freedom" if not is_hi else "फ़ंड योर फ़्रीडम द्वारा"
+    nav_term = "Terminal" if not is_hi else "टर्मिनल"
     nav_guides = "Guides" if not is_hi else "मार्गदर्शिकाएँ"
     nav_meth = "Methodology" if not is_hi else "कार्यप्रणाली"
     nav_gloss = "Glossary" if not is_hi else "शब्दकोश"
@@ -191,10 +191,22 @@ def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_ur
     gloss_href = "/hi/glossary/" if is_hi else "/glossary/"
     en_cls = "" if is_hi else " is-active"
     hi_cls = " is-active" if is_hi else ""
-    disc_txt = (
-        "यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है। पिछला प्रदर्शन भविष्य में भी बना रहे, यह आवश्यक नहीं है। यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।"
+    wa_title = "WhatsApp me" if not is_hi else "WhatsApp करें"
+    wa_sub = "Scan or tap" if not is_hi else "स्कैन या टैप करें"
+    mf_warn = (
+        "म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।"
         if is_hi else
-        "For general educational purposes only. Past performance may or may not be sustained in the future. Not personalised financial, investment, or tax advice."
+        "Mutual Fund investments are subject to market risks, read all scheme related documents carefully."
+    )
+    about_mfd = (
+        "अखिलेश गुरुरानी AMFI-पंजीकृत म्यूचुअल फंड वितरक (ARN-76668, 14 जनवरी 2028 तक मान्य, EUIN E-136766) हैं। यह सामग्री केवल निवेशक शिक्षा के लिए है और निवेश परामर्श या प्रतिफल की गारंटी नहीं है।"
+        if is_hi else
+        "Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns."
+    )
+    grievance_txt = (
+        "निवेशक शिकायतें:"
+        if is_hi else
+        "Investor grievances:"
     )
     return f"""<!DOCTYPE html>
 <html lang="{lang_attr}">
@@ -211,16 +223,16 @@ def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_ur
   <link rel="stylesheet" href="/fyf-ui/components.css" />
 </head>
 <body class="fyf-body">
-  <div class="fyf-strip">
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
     <div class="fyf-wrap">
       <span>{arn_text}</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">{verify_lbl}</a></span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">{verify_lbl}</a></span>
     </div>
   </div>
   <header class="fyf-header">
     <div class="fyf-wrap fyf-bar">
-      <a class="fyf-brand" href="/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="Fund Your Freedom" width="38" height="38" onerror="this.style.display='none'" />
+      <a class="fyf-brand" href="/guides/">
+        <img src="/fyf-ui/assets/blog-logo.svg" alt="Fund Your Freedom" width="40" height="40" onerror="this.style.display='none'" />
         <span>
           {html.escape(brand_title)}
           <span class="fyf-brand-sub">{html.escape(brand_sub)}</span>
@@ -234,37 +246,50 @@ def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_ur
           <li><a href="{gloss_href}">{nav_gloss}</a></li>
         </ul>
         <div class="fyf-lang-toggle" role="group" aria-label="Language toggle">
-          <a href="{html.escape(en_url)}" class="{en_cls.strip()}">English</a>
+          <a href="{html.escape(en_url)}" class="{en_cls.strip()}">EN</a>
           <a href="{html.escape(hi_url)}" class="{hi_cls.strip()}">हिंदी</a>
         </div>
+        <a href="https://wa.me/918881851022" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:4px 10px;border:1px solid var(--fyf-line);border-radius:10px;background:var(--fyf-card);text-decoration:none;color:var(--fyf-ink)">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28" onerror="this.style.display='none'" />
+          <span style="line-height:1.15">
+            <strong style="display:block;font-size:12px">{html.escape(wa_title)}</strong>
+            <small style="font-size:10.5px;color:var(--fyf-muted)">{html.escape(wa_sub)}</small>
+          </span>
+        </a>
       </div>
     </div>
   </header>
   <main class="gd-main">
     {body_inner}
   </main>
-  <footer class="fyf-footer">
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
     <div class="fyf-wrap">
       <div class="fyf-footer-top">
-        <div>
-          <strong style="color:#FFFFFF;font-family:var(--fyf-serif);font-size:1.2rem">Fund Your Freedom</strong>
-          <div style="color:#9EE6DA;font-size:0.85rem">Win Back Your Tomorrows.</div>
-        </div>
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" target="_blank" rel="noopener" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto" onerror="this.style.display='none'" />
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
         <div class="fyf-footer-nav">
-          <a href="/">Terminal</a>
-          <a href="{guides_href}">Guides</a>
-          <a href="{meth_href}">Methodology</a>
-          <a href="{gloss_href}">Glossary</a>
-          <a href="https://fundyourfreedom.in/" target="_blank" rel="noopener">fundyourfreedom.in</a>
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
         </div>
+      </div>
+      <div class="fyf-footer-disc">
+        <strong>{html.escape(mf_warn)}</strong>
       </div>
       <div class="fyf-footer-mid">
-        <strong>Akhilesh Gururani</strong> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766 · info@fundyourfreedom.in
+        {html.escape(about_mfd)}
       </div>
-      <div class="fyf-footer-disc">{html.escape(disc_txt)}</div>
       <div class="fyf-footer-bot">
-        <span>markets.fundyourfreedom.in</span>
-        <span>Independent NIFTY 50 Educational Guides</span>
+        <span>{html.escape(grievance_txt)} <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI</a> · <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/" target="_blank" rel="noopener">X</a></span>
+        <span>2026 Fund Your Freedom. All rights reserved.</span>
       </div>
     </div>
   </footer>
@@ -315,7 +340,7 @@ def main():
 
         meta_bar_en = f'<div class="gd-meta-bar"><span class="gd-badge">{html.escape(g["track"])}</span><span>Terminal: <a href="{html.escape(meta_en.get("terminal_anchor", "/"))}">{html.escape(meta_en.get("terminal_section", "Live View"))}</a></span><span>· Reviewed {html.escape(meta_en.get("last_reviewed", "2026-12-09"))}</span></div>'
         page_en = fyf_page_shell(
-            title=f'{meta_en.get("title", g["title"])} — Markets by Fund Your Freedom',
+            title=f'{meta_en.get("title", g["title"])} — Markets Guides by Fund Your Freedom',
             description=meta_en.get("description", g["brief"]),
             canonical=meta_en.get("canonical", f"https://markets.fundyourfreedom.in/guides/{slug}/"),
             body_inner=f'<article class="gd-article">{meta_bar_en}{html_body_en}{study_en_html}</article>',
@@ -330,7 +355,7 @@ def main():
             html_body_hi = md_to_html(body_hi)
             meta_bar_hi = f'<div class="gd-meta-bar"><span class="gd-badge">{html.escape(g["track"])}</span><span>टर्मिनल: <a href="{html.escape(meta_hi.get("terminal_anchor", "/"))}">{html.escape(meta_hi.get("terminal_section", "Live View"))}</a></span><span>· समीक्षा {html.escape(meta_hi.get("last_reviewed", "2026-12-09"))}</span></div>'
             page_hi = fyf_page_shell(
-                title=f'{meta_hi.get("title", g["title"])} — Markets by Fund Your Freedom',
+                title=f'{meta_hi.get("title", g["title"])} — Markets Guides by Fund Your Freedom',
                 description=meta_hi.get("description", g["brief"]),
                 canonical=meta_hi.get("canonical", f"https://markets.fundyourfreedom.in/hi/guides/{slug}/"),
                 body_inner=f'<article class="gd-article">{meta_bar_hi}{html_body_hi}</article>',
@@ -374,7 +399,7 @@ def main():
       <h2>Non-Advisory Boundary</h2>
       <p>All tools and guides are strictly educational and descriptive. Nothing on this site is personalised investment, tax, or legal advice, nor a recommendation to buy, sell, or hold any security or scheme.</p>
     </article>"""
-    write_page("methodology/index.html", fyf_page_shell("Methodology — Markets by Fund Your Freedom", "Data sources, formulas, windows, and non-advisory boundaries for Markets Terminal.", "https://markets.fundyourfreedom.in/methodology/", meth_en, False, "/methodology/", "/hi/methodology/"))
+    write_page("methodology/index.html", fyf_page_shell("Methodology — Markets Guides by Fund Your Freedom", "Data sources, formulas, windows, and non-advisory boundaries for Markets Terminal.", "https://markets.fundyourfreedom.in/methodology/", meth_en, False, "/methodology/", "/hi/methodology/"))
 
     meth_hi = """<article class="gd-article">
       <div class="gd-meta-bar"><span class="gd-badge">कार्यप्रणाली और विवरण</span><span>समीक्षा 2026-12-09</span></div>
@@ -388,17 +413,17 @@ def main():
       </ul>
       <p>यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है; यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</p>
     </article>"""
-    write_page("hi/methodology/index.html", fyf_page_shell("कार्यप्रणाली — Markets by Fund Your Freedom", "बाजार टर्मिनल की गणना विधि और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/", "/hi/methodology/"))
+    write_page("hi/methodology/index.html", fyf_page_shell("कार्यप्रणाली — Markets Guides by Fund Your Freedom", "बाजार टर्मिनल की गणना विधि और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/", "/hi/methodology/"))
 
     g_items_en, g_items_hi = [], []
     for anchor, term_en, term_hi, def_en, g_slug in GLOSSARY_TERMS:
         g_items_en.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_en)}</h3><p>{html.escape(def_en)}</p><a href="/guides/{g_slug}/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div>')
         g_items_hi.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_hi)} <span style="font-size:12.5px;color:var(--fyf-muted);font-weight:500">({html.escape(term_en)})</span></h3><p>{html.escape(def_en)}</p><a href="/hi/guides/{g_slug}/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">संबंधित मार्गदर्शिका</a></div>')
 
-    write_page("glossary/index.html", fyf_page_shell("Glossary — Markets by Fund Your Freedom", "Plain definitions of statistical and market terms used across Markets Terminal guides.", "https://markets.fundyourfreedom.in/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Starter Glossary</span><span>{len(GLOSSARY_TERMS)} Terms</span></div><h1>Markets Glossary</h1><div class="gd-hub-grid">{"".join(g_items_en)}</div></article>', False, "/glossary/", "/hi/glossary/"))
-    write_page("hi/glossary/index.html", fyf_page_shell("शब्दकोश — Markets by Fund Your Freedom", "बाजार टर्मिनल मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">शब्दकोश</span><span>{len(GLOSSARY_TERMS)} पद</span></div><h1>बाजार शब्दकोश</h1><div class="gd-hub-grid">{"".join(g_items_hi)}</div></article>', True, "/glossary/", "/hi/glossary/"))
+    write_page("glossary/index.html", fyf_page_shell("Glossary — Markets Guides by Fund Your Freedom", "Plain definitions of statistical and market terms used across Markets Terminal guides.", "https://markets.fundyourfreedom.in/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Starter Glossary</span><span>{len(GLOSSARY_TERMS)} Terms</span></div><h1>Markets Glossary</h1><div class="gd-hub-grid">{"".join(g_items_en)}</div></article>', False, "/glossary/", "/hi/glossary/"))
+    write_page("hi/glossary/index.html", fyf_page_shell("शब्दकोश — Markets Guides by Fund Your Freedom", "बाजार टर्मिनल मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">शब्दकोश</span><span>{len(GLOSSARY_TERMS)} पद</span></div><h1>बाजार शब्दकोश</h1><div class="gd-hub-grid">{"".join(g_items_hi)}</div></article>', True, "/glossary/", "/hi/glossary/"))
 
-    print("Compiled v6.1 FYF-UI guides, hub, methodology, and glossary.")
+    print("Compiled v6.2 FYF-UI guides, hub, methodology, and glossary.")
 
 
 if __name__ == "__main__":
