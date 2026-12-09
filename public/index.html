@@ -55,12 +55,14 @@
             <li class="tm-dd-grp tm-dd-sep">Live Markets &amp; Data</li>
             <li><a href="https://news.fundyourfreedom.in/" target="_blank" rel="noopener">News <span>↗</span></a></li>
             <li><a href="https://markets.fundyourfreedom.in/" aria-current="page">Markets <span>●</span></a></li>
+            <li><a href="/guides/">Markets Guides <span>→</span></a></li>
             <li><a href="https://data.fundyourfreedom.in/" target="_blank" rel="noopener">Data That Matters <span>↗</span></a></li>
           </ul>
         </details>
 
         <button type="button" class="tm-theme-btn" id="btnExportCsv" title="Download archived daily closes as CSV">↓ CSV</button>
         <button type="button" class="tm-theme-btn" id="btnPrintPdf" title="Print or Save Market State PDF">⎙ PDF</button>
+        <a href="/guides/" class="tm-theme-btn" style="text-decoration:none">Guides</a>
         <button type="button" class="tm-theme-btn" data-drawer-btn="methodology" title="Metric definitions, data sources &amp; compliance methodology">Methodology</button>
         <button type="button" class="tm-theme-btn" id="btnThemeToggle" title="Toggle Dark / Light Terminal">☾ Dark</button>
       </div>
@@ -310,6 +312,7 @@
           </div>
         </div>
         <div class="tm-mb-grid" id="missingBestGrid"></div>
+      <div class="tm-read-inside-bar" style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--line, #e2e8f0);font-size:0.88rem;"><a href="/guides/cost-of-missing-best-days/" style="font-weight:600;text-decoration:none;">Read inside: Cost of Missing the Best Days →</a></div>
         <p class="tm-foot-note" id="missingBestClusterNote"></p>
         <div class="tm-inline-disclaimer">
           <strong>Historical illustration:</strong> Price index only (excludes dividends/taxes). Past clustering of best and worst days is observational, not a forecast.
@@ -341,6 +344,7 @@
             <tbody id="condTbody"></tbody>
           </table>
         </div>
+      <div class="tm-read-inside-bar" style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--line, #e2e8f0);font-size:0.88rem;"><a href="/guides/direction-vs-width-market-temperament/" style="font-weight:600;text-decoration:none;">Read inside: Past Ranges After Comparable Regimes →</a></div>
         <div class="tm-inline-disclaimer">
           <strong>Not a forecast or recommendation:</strong> Historical ranges reflect past cycles only; effective independent periods adjust for overlapping windows. Mutual fund investments are subject to market risks.
         </div>
@@ -374,6 +378,7 @@
             <tbody id="volConeTbody"></tbody>
           </table>
         </div>
+      <div class="tm-read-inside-bar" style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--line, #e2e8f0);font-size:0.88rem;"><a href="/guides/daily-standard-deviation-sigma/" style="font-weight:600;text-decoration:none;">Read inside: Volatile Range Across Horizons →</a></div>
       </div>
 
       <div class="tm-panel">
@@ -401,6 +406,7 @@
           </table>
         </div>
         <div class="tm-card-summary-strip mono" id="monthExtremesStrip"></div>
+      <div class="tm-read-inside-bar" style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--line, #e2e8f0);font-size:0.88rem;"><a href="/guides/absolute-cagr-xirr/" style="font-weight:600;text-decoration:none;">Read inside: Sharpe, Sortino &amp; Monthly Extremes →</a></div>
       </div>
     </section>
 
@@ -437,6 +443,7 @@
 
       <div class="tm-chart-summary-bar mono" id="chartSummaryBar"></div>
       <div class="tm-weekly-strip" id="weeklySummaryPills"></div>
+      <div class="tm-read-inside-bar" style="margin-top:10px;padding-top:8px;border-top:1px dashed var(--line, #e2e8f0);font-size:0.88rem;"><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="font-weight:600;text-decoration:none;">Read inside: Daily Close Progression &amp; Weekly Calendar →</a></div>
 
       <div class="tm-svg-wrap" id="waterfallWrap">
         <svg id="waterfallSvg" role="img" aria-label="Scrollable NIFTY 50 waterfall calendar chart"></svg>
@@ -571,6 +578,7 @@
     </div>
   </footer>
 
+  <script src="./terminal-guides-patch.js" defer></script>
   <script src="./app.js?v=7" defer></script>
 </body>
 </html>
