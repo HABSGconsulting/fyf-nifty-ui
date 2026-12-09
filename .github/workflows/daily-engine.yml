@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   update-nifty-data:
-    name: Backfill Gap -> Fetch Context & Today -> Build Chart Data
+    name: Archive -> Backfill -> Context & Today -> Build Chart Data
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -30,11 +30,18 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r engine/requirements.txt
 
-      - name: Stage snapshots into engine workspace
+      - name: Stage snapshots & long-history archive into engine workspace
         run: |
           mkdir -p engine/data/snapshots
           cp -r data/snapshots/. engine/data/snapshots/ 2>/dev/null || true
-          echo "Staged snapshots before backfill: $(ls -1 engine/data/snapshots/*.json 2>/dev/null | wc -l)"
+          if [ -f data/history_archive.json ]; then
+            cp data/history_archive.json engine/data/history_archive.json
+          fi
+
+      - name: Ensure 2007-present compact history archive exists
+        env:
+          FYF_HISTORY_ARCHIVE: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/history_archive.json
+        run: python engine/pipeline/fetch_history_archive.py
 
       - name: Backfill any missing dates since last snapshot
         run: |
@@ -69,9 +76,10 @@ jobs:
         continue-on-error: true
         run: python engine/pipeline/fetch_context.py
 
-      - name: Build chart-data.json from all snapshots
+      - name: Build chart-data.json (including 15Y+ Phase 1 analytics)
         env:
           FYF_SNAPSHOT_DIR: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/snapshots
+          FYF_HISTORY_ARCHIVE: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/history_archive.json
           FYF_CONTEXT_PATH: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/market_context.json
           FYF_OUTPUT_PATH: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/chart-data.json
         run: |
@@ -80,29 +88,30 @@ jobs:
           import json
           with open("engine/data/chart-data.json", encoding="utf-8") as f:
               d = json.load(f)
-          print("Built chart-data.json -> window_start:", d["meta"].get("window_start"),
-                "| window_end:", d["meta"].get("window_end"),
-                "| history_days:", d["meta"].get("total_history_days"),
-                "| sectors:", len(d["analytics"].get("sectors", [])))
+          lh = d.get("long_history") or {}
+          print("Built chart-data.json -> window_end:", d["meta"].get("window_end"),
+                "| long_history:", lh.get("available"),
+                "| years:", (lh.get("meta") or {}).get("years_covered"))
           EOF
 
-      - name: Sync snapshots & public/chart-data.json
+      - name: Sync snapshots, history archive & public/chart-data.json
         run: |
           mkdir -p data/snapshots public
           cp -f engine/data/snapshots/*.json data/snapshots/
+          if [ -f engine/data/history_archive.json ]; then
+            cp -f engine/data/history_archive.json data/history_archive.json
+          fi
           cp -f engine/data/chart-data.json public/chart-data.json
-          echo "Total snapshots in repo data/snapshots: $(ls -1 data/snapshots/*.json | wc -l)"
           rm -rf engine
 
       - name: Commit & push updates
         run: |
           git config user.name "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          git add data/snapshots public/chart-data.json
-          git status --short
+          git add data/snapshots data/history_archive.json public/chart-data.json
           if git diff --cached --quiet; then
             echo "No data changes to commit."
             exit 0
           fi
-          git commit -m "data: update NIFTY 50 snapshots & chart-data.json ($(date -u +'%Y-%m-%d'))"
+          git commit -m "data: update NIFTY 50 snapshots, history archive & chart-data.json ($(date -u +'%Y-%m-%d'))"
           git push origin main
