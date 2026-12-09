@@ -1,56 +1,72 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>प्रतिफल कैसे पढ़ें: कुल प्रतिशत, चक्रवृद्धि वार्षिक दर और एक्सआईआरआर -- Markets Guides by Fund Your Freedom</title>
-  <meta name="description" content="एक ही निवेश यात्रा से तीन अलग-अलग प्रतिशत संख्याएँ कैसे बन सकती हैं -- और कुल प्रतिशत, चक्रवृद्धि वार्षिक दर व एक्सआईआरआर कब उपयुक्त या भ्रामक होते हैं।" />
-  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/absolute-cagr-xirr/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/fyf-ui/tokens.css" />
-  <link rel="stylesheet" href="/fyf-ui/components.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>प्रतिफल कैसे पढ़ें: कुल प्रतिशत, चक्रवृद्धि वार्षिक दर और एक्सआईआरआर | बाजार मार्गदर्शिका</title>
+  <meta name="description" content="एक ही निवेश यात्रा से तीन अलग-अलग प्रतिशत संख्याएँ कैसे बन सकती हैं -- और कुल प्रतिशत, चक्रवृद्धि वार्षिक दर व एक्सआईआरआर कब उपयुक्त या भ्रामक होते हैं।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/absolute-cagr-xirr/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
 </head>
 <body class="fyf-body">
   <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
     <div class="fyf-wrap">
-      <span><b>अखिलेश गुरुरानी</b> | AMFI-पंजीकृत म्यूचुअल फंड वितरक | ARN-76668 | EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें</a></span>
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar">
-      <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/logo.webp" alt="Fund Your Freedom" width="40" height="40" onerror="this.style.display='none'" />
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/blog-logo.svg" alt="बाजार मार्गदर्शिका logo" width="42" height="42">
         <span>
           बाजार मार्गदर्शिका
           <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
-        <ul class="fyf-nav">
-          <li><a href="/">टर्मिनल</a></li>
-          <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
-          <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
-          <li><a href="/hi/glossary/">शब्दकोश</a></li>
-        </ul>
-        <div class="fyf-lang-toggle" role="group" aria-label="Language toggle">
-          <a href="/guides/absolute-cagr-xirr/" class="">EN</a>
-          <a href="/hi/guides/absolute-cagr-xirr/" class="is-active">हिंदी</a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/absolute-cagr-xirr/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/absolute-cagr-xirr/" lang="hi" aria-current="true">हिंदी</a>
         </div>
-        <a href="https://wa.me/918881851022" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:4px 10px;border:1px solid #E4DDD0;border-radius:10px;background:#FAF7F2;text-decoration:none;color:#122B25">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28" onerror="this.style.display='none'" />
-          <span style="line-height:1.15">
-            <strong style="display:block;font-size:12px">WhatsApp करें</strong>
-            <small style="font-size:10.5px;color:#5B6E68">स्कैन या टैप करें</small>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
           </span>
         </a>
       </div>
     </div>
   </header>
-  <main class="gd-main">
-    <article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Foundations</span><span>टर्मिनल: <a href="/#returnsGrid">Trailing Returns</a></span><span>| समीक्षा 2026-12-09</span></div><h1>प्रतिफल कैसे पढ़ें: कुल प्रतिशत, चक्रवृद्धि वार्षिक दर और एक्सआईआरआर</h1>
+  <main>
+    <article class="article-wrap">
+              <header class="article-head">
+                <span class="blog-kicker">Foundations</span>
+                <h1>प्रतिफल कैसे पढ़ें: कुल प्रतिशत, चक्रवृद्धि वार्षिक दर और एक्सआईआरआर</h1>
+                <div class="article-meta">
+                  <span>टर्मिनल: <a href="/#returnsGrid">Trailing Returns</a></span>
+                  <span>·</span>
+                  <span>समीक्षा 2026-12-09</span>
+                </div>
+              </header>
+              <div class="article-body">
+                <h1>प्रतिफल कैसे पढ़ें: कुल प्रतिशत, चक्रवृद्धि वार्षिक दर और एक्सआईआरआर</h1>
 <p><em></em></p>
 <p>एक पारिवारिक मिलन में एक चचेरे भाई कहते हैं, "पाँच वर्ष में मेरा धन लगभग 61% बढ़ा," दूसरे कहते हैं, "मेरा 10% वार्षिक दर से बढ़ा," और तीसरे -- जो हर माह निवेश करते थे -- 28.6% बताते हैं।</p>
 <p>यहाँ एक सीधा प्रश्न बनता है: <strong></strong></p>
@@ -61,7 +77,7 @@
 <li><strong></strong> बहु-वर्षीय एकमुश्त वृद्धि को एक समान वार्षिक दर में बदलती है: पाँच वर्ष में Rs. 1,00,000 से Rs. 1,61,051 होने पर <strong></strong> (<em></em>)। एक वर्ष या अधिक के प्रतिफल वार्षिक चक्रवृद्धि रूप में दिखाए जाते हैं।</li>
 <li><strong></strong> अलग-अलग तिथियों के जमा और निकासी पर सटीक बैठने वाली एक वार्षिक दर निकालती है। पाँच वर्ष तक हर माह की शुरुआत में Rs. 10,000 (कुल Rs. 6,00,000) 10% वार्षिक गति से बढ़ने पर अंतिम राशि लगभग <strong></strong> होती है (<em></em>): कुल प्रतिशत लगभग <strong></strong>, जबकि वार्षिक दर <strong></strong> रहती है।</li>
 </ul>
-<div class="gd-table-wrap"><table class="gd-table"><thead><tr><th>नकदी प्रवाह का रूप</th><th>अंतिम राशि (<em></em>)</th><th>कुल प्रतिशत प्रतिफल</th><th>वार्षिक दर</th></tr></thead><tbody><tr><td>Rs. 1,00,000 एकमुश्त (5 वर्ष)</td><td>Rs. 1,61,051</td><td>+61.05%</td><td>10.0% (वार्षिक दर)</td></tr><tr><td>Rs. 10,000 प्रति माह (5 वर्ष, कुल Rs. 6,00,000)</td><td>लगभग Rs. 7.72 लाख</td><td>लगभग +28.6%</td><td>10.0% (एक्सआईआरआर)</td></tr></tbody></table></div>
+<table><thead><tr><th>नकदी प्रवाह का रूप</th><th>अंतिम राशि (<em></em>)</th><th>कुल प्रतिशत प्रतिफल</th><th>वार्षिक दर</th></tr></thead><tbody><tr><td>Rs. 1,00,000 एकमुश्त (5 वर्ष)</td><td>Rs. 1,61,051</td><td>+61.05%</td><td>10.0% (वार्षिक दर)</td></tr><tr><td>Rs. 10,000 प्रति माह (5 वर्ष, कुल Rs. 6,00,000)</td><td>लगभग Rs. 7.72 लाख</td><td>लगभग +28.6%</td><td>10.0% (एक्सआईआरआर)</td></tr></tbody></table>
 <h2>जहाँ प्रतिफल संख्याएँ भ्रमित कर सकती हैं</h2>
 <p>वार्षिक औसत दर बीच के उतार-चढ़ाव छिपा देती है: <strong></strong> का पाँच-वर्षीय पथ भी Rs. 1,00,000 को Rs. 1,61,075 बनाता है (<strong></strong>; <em></em>), यद्यपि बीच में 12% की गिरावट आई। बहुत छोटी अवधि को पूरे वर्ष पर फैलाना (जैसे 30 दिन की 5% बढ़त को 75% से अधिक वार्षिक मानना) भी अव्यावहारिक है। <em></em></p>
 <h2>वापस पारिवारिक मेज़ पर</h2>
@@ -69,37 +85,35 @@
 <h2>रखने योग्य एक प्रश्न</h2>
 <p><em></em></p>
 <p><strong></strong> ऐतिहासिक प्रतिफल सूत्र पिछले नकदी प्रवाह का विवरण देते हैं; वे भविष्य का प्रतिफल नहीं बताते। <strong></strong> <a href=""></a> · <a href=""></a></p>
-<hr class="gd-hr"/>
-<p><em></em></p></article>
+<hr />
+<p><em></em></p>
+              </div>
+            </article>
   </main>
   <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
     <div class="fyf-wrap">
       <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/" target="_blank" rel="noopener" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto" onerror="this.style.display='none'" />
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
           <span>
             Fund Your Freedom
             <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
           </span>
         </a>
         <div class="fyf-footer-nav">
-          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
-          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
-          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
-          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
         </div>
       </div>
-      <div class="fyf-footer-disc">
-        <strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong>
-      </div>
-      <div class="fyf-footer-mid">
-        अखिलेश गुरुरानी AMFI-पंजीकृत म्यूचुअल फंड वितरक (ARN-76668, 14 जनवरी 2028 तक मान्य, EUIN E-136766) हैं। यह सामग्री केवल निवेशक शिक्षा के लिए है और निवेश परामर्श या प्रतिफल की गारंटी नहीं है।
-      </div>
-      <div class="fyf-footer-bot">
-        <span>निवेशक शिकायतें: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> | <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> | <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI</a> | <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a> | <a href="https://x.com/" target="_blank" rel="noopener">X</a></span>
-        <span>2026 Fund Your Freedom. All rights reserved.</span>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं हैं।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
       </div>
     </div>
   </footer>

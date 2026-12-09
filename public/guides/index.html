@@ -1,62 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Markets Guides -- By Fund Your Freedom</title>
-  <meta name="description" content="20-guide curriculum explaining NIFTY 50 data, volatility, drawdowns, and valuation mechanics." />
-  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/fyf-ui/tokens.css" />
-  <link rel="stylesheet" href="/fyf-ui/components.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markets Guides | Fund Your Freedom</title>
+  <meta name="description" content="20-guide curriculum explaining NIFTY 50 data, volatility, drawdowns, and valuation mechanics.">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
 </head>
 <body class="fyf-body">
   <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
     <div class="fyf-wrap">
-      <span><b>Akhilesh Gururani</b> | AMFI-registered Mutual Fund Distributor | ARN-76668 | EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI</a></span>
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
       <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/logo.webp" alt="Fund Your Freedom" width="40" height="40" onerror="this.style.display='none'" />
+        <img src="/fyf-ui/assets/blog-logo.svg" alt="Markets Guides logo" width="42" height="42">
         <span>
           Markets Guides
           <span class="fyf-brand-sub">by Fund Your Freedom</span>
         </span>
       </a>
-      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
-        <ul class="fyf-nav">
-          <li><a href="/">Terminal</a></li>
-          <li><a href="/guides/" aria-current="page">Guides</a></li>
-          <li><a href="/methodology/">Methodology</a></li>
-          <li><a href="/glossary/">Glossary</a></li>
-        </ul>
-        <div class="fyf-lang-toggle" role="group" aria-label="Language toggle">
-          <a href="/guides/" class="is-active">EN</a>
-          <a href="/hi/guides/" class="">हिंदी</a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/" lang="hi" aria-current="false">हिंदी</a>
         </div>
-        <a href="https://wa.me/918881851022" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:4px 10px;border:1px solid #E4DDD0;border-radius:10px;background:#FAF7F2;text-decoration:none;color:#122B25">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28" onerror="this.style.display='none'" />
-          <span style="line-height:1.15">
-            <strong style="display:block;font-size:12px">WhatsApp me</strong>
-            <small style="font-size:10.5px;color:#5B6E68">Scan or tap</small>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
           </span>
         </a>
       </div>
     </div>
   </header>
-  <main class="gd-main">
-    <article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">20-Guide Curriculum</span><span>Wave A (8 Guides) Live</span></div><h1>Markets Knowledge Guides</h1><p>Evergreen, non-advisory guides showing how to read NIFTY 50 price action, volatility, drawdowns, valuation context, and market mechanics alongside the live terminal.</p><div class="gd-hub-grid"><div class="gd-hub-card"><div><span class="gd-badge">Guide 1 | Foundations</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/what-is-nifty-50/" style="color:inherit;text-decoration:none">What the NIFTY 50 Actually Is</a></h3><p>How companies enter the index, free-float weighting, and why a few large stocks can drive much of its movement.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 2 | Foundations</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/absolute-cagr-xirr/" style="color:inherit;text-decoration:none">How to Read a Return: Absolute, CAGR and XIRR</a></h3><p>The same investment measured three ways, and when each one can mislead.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 3 | Foundations</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/daily-standard-deviation-sigma/" style="color:inherit;text-decoration:none">Routine Noise vs Real Moves: Reading Daily Standard Deviation</a></h3><p>Why most daily moves sit inside +/- 1 sigma and represent ordinary background motion.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 4 | Volatility &amp; Risk</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/direction-vs-width-market-temperament/" style="color:inherit;text-decoration:none">Direction vs Width: Why &#x27;Elevated Swings&#x27; Doesn&#x27;t Mean a Falling Market</a></h3><p>Elevated volatility describes how wide intraday moves are, not which way the market is heading.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 5 | Volatility &amp; Risk</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Implied vs Realised Volatility: What India VIX Actually Measures</a></h3><p>How options-implied expectations compare with the last 30 days of actual movement.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 6 | Volatility &amp; Risk</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/futures-hedgers-speculators-arbitrageurs/" style="color:inherit;text-decoration:none">Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market</a></h3><p>How four market participants interact, how direction-hedged spreads keep cash and futures aligned, and why basis is not risk-free.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 7 | Returns &amp; Compounding</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Bogle&#x27;s Return Decomposition: Earnings, Dividends and Multiple Shifts</a></h3><p>Splitting index returns into corporate profit growth, dividends, and changes in the P/E multiple.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 8 | Returns &amp; Compounding</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Price Index vs Total Return (TRI) and Dividend Yield Traps</a></h3><p>Why price-only charts understate long-term compounding, and when a rising dividend yield reflects falling prices.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 9 | Returns &amp; Compounding</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Real Returns: What Inflation Does to Rs. 1 Lakh</a></h3><p>Nominal and inflation-adjusted growth compared over long periods.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 10 | Returns &amp; Compounding</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Why Rolling Distributions and SIP XIRR Beat Point-to-Point Charts</a></h3><p>Replacing start-date luck with the full historical distribution of lump-sum and monthly SIP outcomes.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 11 | Volatility &amp; Risk</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/underwater-curves-intra-year-drawdowns/" style="color:inherit;text-decoration:none">Underwater Curves and Intra-Year Dips: The Admission Price of Equity</a></h3><p>Why temporary pullbacks inside positive calendar years are routine terrain rather than anomalies.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 12 | Returns &amp; Compounding</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/cost-of-missing-best-days/" style="color:inherit;text-decoration:none">Why the Best and Worst Market Days Cluster Together</a></h3><p>The behavioural cost of stepping out during turbulent weeks when large up-days and down-days occur close together.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 13 | Valuation</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">The March 2021 Shift: Why Apples-to-Apples NIFTY P/E Starts Here (Part 1 of 2)</a></h3><p>Standalone vs consolidated earnings, why medians beat means when reading P/E history, and what to check on long-horizon P/E charts.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 14 | Valuation</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">The Denominator Trap: What the FTSE 100 Teaches About Trailing P/E (Part 2 of 2)</a></h3><p>Why trailing P/E spikes during earnings collapses, and why P/B and dividend yield belong beside it.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 15 | Valuation</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Reading Historical Ranges Without Turning Them Into Forecasts</a></h3><p>Why quartiles, ranges, and effective independent periods matter when reading conditional history.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 16 | Internals &amp; Calendar</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Why a Flat Index Is Rarely a Flat Market</a></h3><p>How opposing sectors cancel out inside the headline index on Sector Pulse.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 17 | Internals &amp; Calendar</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Reading FII, DII and SIP Flows Without Guessing Why</a></h3><p>What flow data shows and cannot show, and why one daily number often attracts opposite explanations.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 18 | Internals &amp; Calendar</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Budgets, RBI Meetings and Elections: How the Market Behaved Around Them</a></h3><p>Past index behaviour around scheduled policy and fiscal events shown as historical ranges, not predictions.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 19 | Internals &amp; Calendar</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="color:inherit;text-decoration:none">How to Read the Waterfall Calendar, Bridges and Moving Averages</a></h3><p>Reading daily close-to-close steps, weekend bridges, and why SMA 200 looks nearly flat inside a 30-day window.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 20 | Internals &amp; Calendar</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">RSI, Tail Days, Streaks and the Illusion of Weekday Timing</a></h3><p>Putting momentum speed, &gt;2% tail days, multi-day streaks, and weekday win-rates in proportion.</p></div></div></article>
+  <main>
+    <div class="fyf-wrap" style="padding-top:40px;padding-bottom:32px">
+      <section class="blog-hero" style="padding-top:12px;padding-bottom:24px">
+        <span class="blog-kicker">20-Guide Curriculum · Wave A (8 Guides) Live</span>
+        <h1>Markets Knowledge Guides</h1>
+        <p>Evergreen, non-advisory guides showing how to read NIFTY 50 price action, volatility, drawdowns, valuation context, and market mechanics alongside the live terminal.</p>
+      </section>
+      <div class="gd-hub-grid"><div class="gd-hub-card"><div><span class="gd-badge">Guide 1 · Foundations</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/what-is-nifty-50/" style="color:inherit;text-decoration:none">What the NIFTY 50 Actually Is</a></h3><p>How companies enter the index, free-float weighting, and why a few large stocks can drive much of its movement.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 2 · Foundations</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/absolute-cagr-xirr/" style="color:inherit;text-decoration:none">How to Read a Return: Absolute, CAGR and XIRR</a></h3><p>The same investment measured three ways, and when each one can mislead.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 3 · Foundations</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/daily-standard-deviation-sigma/" style="color:inherit;text-decoration:none">Routine Noise vs Real Moves: Reading Daily Standard Deviation</a></h3><p>Why most daily moves sit inside +/- 1 sigma and represent ordinary background motion.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 4 · Volatility &amp; Risk</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/direction-vs-width-market-temperament/" style="color:inherit;text-decoration:none">Direction vs Width: Why &#x27;Elevated Swings&#x27; Doesn&#x27;t Mean a Falling Market</a></h3><p>Elevated volatility describes how wide intraday moves are, not which way the market is heading.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 5 · Volatility &amp; Risk</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Implied vs Realised Volatility: What India VIX Actually Measures</a></h3><p>How options-implied expectations compare with the last 30 days of actual movement.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 6 · Volatility &amp; Risk</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/futures-hedgers-speculators-arbitrageurs/" style="color:inherit;text-decoration:none">Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market</a></h3><p>How four market participants interact, how direction-hedged spreads keep cash and futures aligned, and why basis is not risk-free.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 7 · Returns &amp; Compounding</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Bogle&#x27;s Return Decomposition: Earnings, Dividends and Multiple Shifts</a></h3><p>Splitting index returns into corporate profit growth, dividends, and changes in the P/E multiple.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 8 · Returns &amp; Compounding</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Price Index vs Total Return (TRI) and Dividend Yield Traps</a></h3><p>Why price-only charts understate long-term compounding, and when a rising dividend yield reflects falling prices.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 9 · Returns &amp; Compounding</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Real Returns: What Inflation Does to Rs. 1 Lakh</a></h3><p>Nominal and inflation-adjusted growth compared over long periods.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 10 · Returns &amp; Compounding</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Why Rolling Distributions and SIP XIRR Beat Point-to-Point Charts</a></h3><p>Replacing start-date luck with the full historical distribution of lump-sum and monthly SIP outcomes.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 11 · Volatility &amp; Risk</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/underwater-curves-intra-year-drawdowns/" style="color:inherit;text-decoration:none">Underwater Curves and Intra-Year Dips: The Admission Price of Equity</a></h3><p>Why temporary pullbacks inside positive calendar years are routine terrain rather than anomalies.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 12 · Returns &amp; Compounding</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/cost-of-missing-best-days/" style="color:inherit;text-decoration:none">Why the Best and Worst Market Days Cluster Together</a></h3><p>The behavioural cost of stepping out during turbulent weeks when large up-days and down-days occur close together.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 13 · Valuation</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">The March 2021 Shift: Why Apples-to-Apples NIFTY P/E Starts Here (Part 1 of 2)</a></h3><p>Standalone vs consolidated earnings, why medians beat means when reading P/E history, and what to check on long-horizon P/E charts.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 14 · Valuation</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">The Denominator Trap: What the FTSE 100 Teaches About Trailing P/E (Part 2 of 2)</a></h3><p>Why trailing P/E spikes during earnings collapses, and why P/B and dividend yield belong beside it.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 15 · Valuation</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Reading Historical Ranges Without Turning Them Into Forecasts</a></h3><p>Why quartiles, ranges, and effective independent periods matter when reading conditional history.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 16 · Internals &amp; Calendar</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Why a Flat Index Is Rarely a Flat Market</a></h3><p>How opposing sectors cancel out inside the headline index on Sector Pulse.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 17 · Internals &amp; Calendar</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Reading FII, DII and SIP Flows Without Guessing Why</a></h3><p>What flow data shows and cannot show, and why one daily number often attracts opposite explanations.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 18 · Internals &amp; Calendar</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">Budgets, RBI Meetings and Elections: How the Market Behaved Around Them</a></h3><p>Past index behaviour around scheduled policy and fiscal events shown as historical ranges, not predictions.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 19 · Internals &amp; Calendar</span> <span class="gd-tag-live">Wave A Live</span></div><h3><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="color:inherit;text-decoration:none">How to Read the Waterfall Calendar, Bridges and Moving Averages</a></h3><p>Reading daily close-to-close steps, weekend bridges, and why SMA 200 looks nearly flat inside a 30-day window.</p></div><div class="gd-hub-card"><div><span class="gd-badge">Guide 20 · Internals &amp; Calendar</span> <span class="gd-tag-plan">Upcoming</span></div><h3><a href="/guides/" style="color:inherit;text-decoration:none">RSI, Tail Days, Streaks and the Illusion of Weekday Timing</a></h3><p>Putting momentum speed, &gt;2% tail days, multi-day streaks, and weekday win-rates in proportion.</p></div></div>
+    </div>
   </main>
   <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
     <div class="fyf-wrap">
       <div class="fyf-footer-top">
-        <a class="fyf-brand" href="https://fundyourfreedom.in/" target="_blank" rel="noopener" style="color:#FFFFFF">
-          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto" onerror="this.style.display='none'" />
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
           <span>
             Fund Your Freedom
             <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
@@ -71,15 +83,11 @@
           <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
         </div>
       </div>
-      <div class="fyf-footer-disc">
-        <strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong>
-      </div>
-      <div class="fyf-footer-mid">
-        Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.
-      </div>
-      <div class="fyf-footer-bot">
-        <span>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> | <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> | <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI</a> | <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a> | <a href="https://x.com/" target="_blank" rel="noopener">X</a></span>
-        <span>2026 Fund Your Freedom. All rights reserved.</span>
+      <div class="fyf-footer-legal">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 Fund Your Freedom. All rights reserved.</p>
       </div>
     </div>
   </footer>
