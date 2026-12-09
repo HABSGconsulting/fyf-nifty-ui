@@ -65,7 +65,10 @@ def parse_frontmatter(raw: str):
                     k, v = line.split(":", 1)
                     meta[k.strip()] = v.strip().strip('"')
             body = parts[2].strip()
-    return meta, body
+    lines = body.splitlines()
+    if lines and lines[0].lstrip().startswith("# "):
+        lines = lines[1:]
+    return meta, "\n".join(lines).strip()
 
 
 def inline_md(text: str) -> str:
@@ -74,9 +77,9 @@ def inline_md(text: str) -> str:
         tokens.append(m.group(0))
         return "@@T" + str(len(tokens) - 1) + "@@"
     s = re.sub(r"`[^`]+`", _tok, text)
-    s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", '<a href="\2">\1</a>', s)
-    s = re.sub(r"\*\*([^*]+)\*\*", "<strong>\1</strong>", s)
-    s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", "<em>\1</em>", s)
+    s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<!\*)\*([^*]+)\*(?!\*)", r"<em>\1</em>", s)
     for i, t in enumerate(tokens):
         rep = "<code>" + html.escape(t[1:-1]) + "</code>" if t.startswith("`") and t.endswith("`") else t
         s = s.replace("@@T" + str(i) + "@@", rep)
@@ -156,7 +159,7 @@ def md_to_html(body: str) -> str:
             out.append("<h2>" + inline_md(st[3:]) + "</h2>")
         elif st.startswith("# "):
             flush_para(); flush_ul()
-            out.append("<h1>" + inline_md(st[2:]) + "</h1>")
+            out.append("<h2>" + inline_md(st[2:]) + "</h2>")
         elif st.startswith("- "):
             flush_para()
             if not in_ul:
@@ -471,7 +474,7 @@ def main():
     write_page("glossary/index.html", blog_page_shell("Glossary | Markets Guides", "Plain definitions of statistical and market terms used across Markets Terminal guides.", "https://markets.fundyourfreedom.in/glossary/", f'<div class="fyf-wrap" style="padding-top:40px;padding-bottom:32px"><section class="blog-hero" style="padding-top:12px;padding-bottom:24px"><span class="blog-kicker">{len(GLOSSARY_TERMS)} Terms</span><h1>Markets Glossary</h1><p>Plain definitions of statistical and market terms used across the guides.</p></section><div class="gd-hub-grid">{"".join(g_items_en)}</div></div>', False, "/glossary/", "/hi/glossary/", "glossary"))
     write_page("hi/glossary/index.html", blog_page_shell("शब्दकोश | बाजार मार्गदर्शिका", "बाजार टर्मिनल मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<div class="fyf-wrap" style="padding-top:40px;padding-bottom:32px"><section class="blog-hero" style="padding-top:12px;padding-bottom:24px"><span class="blog-kicker">{len(GLOSSARY_TERMS)} पद</span><h1>बाजार शब्दकोश</h1><p>मार्गदर्शिकाओं में प्रयुक्त प्रमुख सांख्यिकीय और बाजार पदों के सरल अर्थ।</p></section><div class="gd-hub-grid">{"".join(g_items_hi)}</div></div>', True, "/glossary/", "/hi/glossary/", "glossary"))
 
-    print("Compiled v6.4 blog-matched FYF-UI guides, hub, methodology, and glossary.")
+    print("Compiled v6.5 clean blog-matched FYF-UI guides, hub, methodology, and glossary.")
 
 
 if __name__ == "__main__":
