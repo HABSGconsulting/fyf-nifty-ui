@@ -10,42 +10,47 @@
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body>
+<body class="fyf-body">
   <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
-  <div class="fyf-strip">
-    <div class="fyf-wrap fyf-strip-in">
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
       <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
-      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-nav-in">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
       <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides logo" width="42" height="42">
         <span>
-          <span class="fyf-brand-title">Markets Guides</span>
+          Markets Guides
           <span class="fyf-brand-sub">by Fund Your Freedom</span>
         </span>
       </a>
-      <nav class="fyf-nav" aria-label="Main navigation">
-        <a href="/">Terminal</a>
-        <a href="/guides/" aria-current="page">Guides</a>
-        <a href="/methodology/">Methodology</a>
-        <a href="/glossary/">Glossary</a>
-      </nav>
-      <div class="fyf-nav-right">
-        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
-          <a href="/guides/waterfall-calendar-bridges-moving-averages/" aria-current="true">EN</a>
-          <a href="/hi/guides/waterfall-calendar-bridges-moving-averages/" aria-current="false">हिंदी</a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/waterfall-calendar-bridges-moving-averages/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/waterfall-calendar-bridges-moving-averages/" lang="hi" aria-current="false">हिंदी</a>
         </div>
-        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
-          <span><strong>WhatsApp me</strong><small>Scan or tap</small></span>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
         </a>
       </div>
     </div>
@@ -125,15 +130,24 @@
           
         </article>
   </main>
-  <footer class="fyf-footer">
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
     <div class="fyf-wrap">
-      <div class="fyf-footer-links">
-        <a href="https://fundyourfreedom.in/">Fund Your Freedom</a>
-        <a href="/">Markets Terminal</a>
-        <a href="/guides/">Guides</a>
-        <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-        <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-        <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>

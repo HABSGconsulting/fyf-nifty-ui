@@ -426,7 +426,7 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
 
     footer_body = (
         """<p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
-        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं हैं।</p>
         <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
         <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>"""
         if is_hi else
@@ -448,42 +448,47 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body>
+<body class="fyf-body">
   <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
-  <div class="fyf-strip">
-    <div class="fyf-wrap fyf-strip-in">
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
       <span>{arn_line}</span>
-      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">{verify_lbl}</a>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">{verify_lbl}</a></span>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-nav-in">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
       <a class="fyf-brand" href="{guides_href}">
-        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="{html.escape(site_title)} logo" width="42" height="42">
         <span>
-          <span class="fyf-brand-title">{site_title}</span>
-          <span class="fyf-brand-sub">{site_sub}</span>
+          {html.escape(site_title)}
+          <span class="fyf-brand-sub">{html.escape(site_sub)}</span>
         </span>
       </a>
-      <nav class="fyf-nav" aria-label="Main navigation">
-        <a href="/">{n_term}</a>
-        <a href="{guides_href}"{' aria-current="page"' if active_nav == 'guides' else ''}>{n_guides}</a>
-        <a href="{meth_href}"{' aria-current="page"' if active_nav == 'methodology' else ''}>{n_meth}</a>
-        <a href="{gloss_href}"{' aria-current="page"' if active_nav == 'glossary' else ''}>{n_gloss}</a>
-      </nav>
-      <div class="fyf-nav-right">
-        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
-          <a href="{en_url}"{en_cur}>EN</a>
-          <a href="{hi_url}"{hi_cur}>हिंदी</a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/"{' aria-current="page"' if active_nav == "terminal" else ""}>{n_term}</a></li>
+            <li><a href="{guides_href}"{' aria-current="page"' if active_nav == "guides" else ""}>{n_guides}</a></li>
+            <li><a href="{meth_href}"{' aria-current="page"' if active_nav == "methodology" else ""}>{n_meth}</a></li>
+            <li><a href="{gloss_href}"{' aria-current="page"' if active_nav == "glossary" else ""}>{n_gloss}</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="{html.escape(en_url)}" lang="en"{en_cur}>EN</a>
+          <a href="{html.escape(hi_url)}" lang="hi"{hi_cur}>हिंदी</a>
         </div>
-        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
-          <span><strong>{wa_lbl}</strong><small>{wa_sub}</small></span>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="{html.escape(wa_lbl)}">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">{html.escape(wa_lbl)}</span>
+            <span class="fyf-wa-qr-sub">{html.escape(wa_sub)}</span>
+          </span>
         </a>
       </div>
     </div>
@@ -491,15 +496,24 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
   <main>
     {main_html}
   </main>
-  <footer class="fyf-footer">
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
     <div class="fyf-wrap">
-      <div class="fyf-footer-links">
-        <a href="{home_url}">Fund Your Freedom</a>
-        <a href="/">Markets Terminal</a>
-        <a href="{guides_href}">{n_guides}</a>
-        <a href="{legal_base}/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-        <a href="{legal_base}/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-        <a href="{contact_url}" target="_blank" rel="noopener">Contact</a>
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="{home_url}" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="{legal_base}/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="{legal_base}/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="{legal_base}/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="{legal_base}/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="{legal_base}/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="{contact_url}" target="_blank" rel="noopener">Contact</a>
+        </div>
       </div>
       <div class="fyf-footer-legal">
         {footer_body}

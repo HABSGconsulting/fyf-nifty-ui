@@ -10,42 +10,47 @@
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
 </head>
-<body>
+<body class="fyf-body">
   <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
-  <div class="fyf-strip">
-    <div class="fyf-wrap fyf-strip-in">
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
       <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
-      <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
     </div>
   </div>
   <header class="fyf-header">
-    <div class="fyf-wrap fyf-nav-in">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
       <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides" width="36" height="36" style="width:36px;height:36px;border-radius:8px;display:block;flex-shrink:0">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides logo" width="42" height="42">
         <span>
-          <span class="fyf-brand-title">Markets Guides</span>
+          Markets Guides
           <span class="fyf-brand-sub">by Fund Your Freedom</span>
         </span>
       </a>
-      <nav class="fyf-nav" aria-label="Main navigation">
-        <a href="/">Terminal</a>
-        <a href="/guides/">Guides</a>
-        <a href="/methodology/">Methodology</a>
-        <a href="/glossary/" aria-current="page">Glossary</a>
-      </nav>
-      <div class="fyf-nav-right">
-        <div class="fyf-lang-toggle" role="group" aria-label="Language switcher">
-          <a href="/glossary/" aria-current="true">EN</a>
-          <a href="/hi/glossary/" aria-current="false">हिंदी</a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/" aria-current="page">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/glossary/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/glossary/" lang="hi" aria-current="false">हिंदी</a>
         </div>
-        <a class="fyf-wa-pill" href="https://wa.me/917060000181" target="_blank" rel="noopener">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28">
-          <span><strong>WhatsApp me</strong><small>Scan or tap</small></span>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
         </a>
       </div>
     </div>
@@ -53,15 +58,24 @@
   <main>
     <div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px"><section class="blog-hero" style="padding-top:12px;padding-bottom:20px"><span class="blog-kicker">45 Terms</span><h1>Markets Glossary</h1><p>Plain definitions of statistical and market terms used across the guides.</p></section><div class="gd-hub-grid"><div class="gd-hub-card" id="free-float"><h3>Free-Float Market Cap</h3><p>Total value of a company&#x27;s shares readily available for public trading, excluding promoter and insider holdings.</p><a href="/guides/what-is-nifty-50/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="index-rebalancing"><h3>Index Rebalancing</h3><p>Periodic review in which index constituents and weights are updated based on liquidity and free-float criteria.</p><a href="/guides/what-is-nifty-50/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="index-weight"><h3>Index Weight</h3><p>The percentage share a company holds in an index, determining how much its move affects the headline level.</p><a href="/guides/flat-index-active-market/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="absolute-return"><h3>Absolute Return</h3><p>Total percentage gain or loss from start to end without adjusting for the time period held.</p><a href="/guides/absolute-cagr-xirr/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="cagr"><h3>CAGR</h3><p>Compound Annual Growth Rate: the steady annualised rate that connects a starting lump sum to its ending value.</p><a href="/guides/absolute-cagr-xirr/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="xirr"><h3>XIRR</h3><p>Extended Internal Rate of Return: the annualised return rate accounting for exact dates of multiple cash inflows or outflows.</p><a href="/guides/absolute-cagr-xirr/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="standard-deviation"><h3>Standard Deviation</h3><p>A measure of how far daily returns typically spread around their average over a chosen window.</p><a href="/guides/daily-standard-deviation-sigma/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="fat-tails"><h3>Fat Tails</h3><p>The tendency of real financial markets to experience more extreme daily moves than a tidy bell curve predicts.</p><a href="/guides/daily-standard-deviation-sigma/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="daily-range"><h3>Daily Range</h3><p>The gap between a session&#x27;s intraday high and intraday low.</p><a href="/guides/direction-vs-width-market-temperament/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="market-temperament"><h3>Market Temperament</h3><p>A 2-axis view combining 30-day direction (Rising, Sideways, Falling) with intraday swing width (Calm, Elevated, High).</p><a href="/guides/direction-vs-width-market-temperament/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="options"><h3>Options</h3><p>Contracts giving the buyer the right, but not the obligation, to buy or sell an underlying asset at a set price.</p><a href="/guides/implied-vs-realised-volatility-india-vix/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="implied-volatility"><h3>Implied Volatility</h3><p>Expected future price swing implied by current option prices.</p><a href="/guides/implied-vs-realised-volatility-india-vix/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="realised-volatility"><h3>Realised Volatility</h3><p>Actual historical price dispersion recorded over a past window.</p><a href="/guides/implied-vs-realised-volatility-india-vix/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="india-vix"><h3>India VIX</h3><p>An annualised index derived from NIFTY option prices reflecting expected volatility over the next 30 calendar days.</p><a href="/guides/implied-vs-realised-volatility-india-vix/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="futures"><h3>Futures</h3><p>Standardised exchange contracts to buy or sell an underlying asset at a predetermined price on a future expiry date.</p><a href="/guides/futures-hedgers-speculators-arbitrageurs/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="cost-of-carry"><h3>Cost of Carry</h3><p>The net financing cost of holding an underlying position until futures expiry, adjusted for expected dividends.</p><a href="/guides/futures-hedgers-speculators-arbitrageurs/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="basis"><h3>Basis</h3><p>The price difference between a futures contract and the underlying cash market level.</p><a href="/guides/futures-hedgers-speculators-arbitrageurs/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="arbitrage"><h3>Arbitrage</h3><p>Simultaneously taking offsetting positions in cash and futures markets to capture pricing gaps.</p><a href="/guides/futures-hedgers-speculators-arbitrageurs/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="margin"><h3>Margin</h3><p>Collateral deposit required to hold a derivatives position, with daily mark-to-market cash settlement.</p><a href="/guides/futures-hedgers-speculators-arbitrageurs/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="pe-ratio"><h3>P/E Ratio</h3><p>Price-to-Earnings ratio: market value divided by trailing or forward earnings.</p><a href="/guides/bogle-return-decomposition/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="pb-ratio"><h3>P/B Ratio</h3><p>Price-to-Book ratio: market price divided by net book value per share.</p><a href="/guides/pe-denominator-trap/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="dividend-yield"><h3>Dividend Yield</h3><p>Annual dividend per share divided by current share price.</p><a href="/guides/price-index-vs-tri-dividend-yield/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="total-return"><h3>Total Return</h3><p>Combined return from both price changes and reinvested dividends.</p><a href="/guides/bogle-return-decomposition/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="tri"><h3>Total Return Index (TRI)</h3><p>An index variant that assumes all constituent dividends are reinvested back into the index.</p><a href="/guides/price-index-vs-tri-dividend-yield/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="compounding"><h3>Compounding</h3><p>Earning returns on previously earned returns or reinvested dividends over time.</p><a href="/guides/price-index-vs-tri-dividend-yield/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="inflation"><h3>Inflation</h3><p>The sustained rise in the general price level of goods and services over time.</p><a href="/guides/real-returns-inflation/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="cpi"><h3>CPI</h3><p>Consumer Price Index: the benchmark measure of retail inflation across a basket of household goods and services.</p><a href="/guides/real-returns-inflation/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="real-return"><h3>Real Return</h3><p>Investment return adjusted for inflation to reflect true change in purchasing power.</p><a href="/guides/real-returns-inflation/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="rolling-returns"><h3>Rolling Returns</h3><p>Returns calculated across every overlapping window of a fixed length to show start-date sensitivity.</p><a href="/guides/rolling-returns-and-sip-xirr/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="sip"><h3>SIP</h3><p>Systematic Investment Plan: investing a fixed amount at regular intervals.</p><a href="/guides/rolling-returns-and-sip-xirr/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="drawdown"><h3>Drawdown</h3><p>Percentage decline from a prior peak to a subsequent trough before a new high is reached.</p><a href="/guides/underwater-curves-intra-year-drawdowns/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="underwater-curve"><h3>Underwater Curve</h3><p>A chart tracking how far below its previous peak an index sits on every trading day.</p><a href="/guides/underwater-curves-intra-year-drawdowns/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="volatility-clustering"><h3>Volatility Clustering</h3><p>The observed market pattern where large moves tend to be followed by more large moves, and calm by calm.</p><a href="/guides/cost-of-missing-best-days/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="standalone-consolidated"><h3>Standalone vs Consolidated</h3><p>Standalone accounts count only the parent company&#x27;s profits; consolidated accounts include subsidiaries as well.</p><a href="/guides/nifty-pe-march-2021-shift/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="median"><h3>Median</h3><p>The middle value in a sorted dataset, less distorted by extreme outliers than a simple average.</p><a href="/guides/nifty-pe-march-2021-shift/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="quartile"><h3>Quartile</h3><p>Values dividing a sorted dataset into four equal quarters (25th, 50th, and 75th percentiles).</p><a href="/guides/reading-historical-ranges/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="market-breadth"><h3>Market Breadth</h3><p>The proportion of constituent stocks advancing versus declining beneath a headline index move.</p><a href="/guides/flat-index-active-market/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="fii"><h3>FII / FPI</h3><p>Foreign Institutional / Portfolio Investors participating in Indian securities markets.</p><a href="/guides/reading-fii-dii-sip-flows/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="dii"><h3>DII</h3><p>Domestic Institutional Investors such as Indian mutual funds, insurers, banks, and pension funds.</p><a href="/guides/reading-fii-dii-sip-flows/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="sample-size"><h3>Sample Size</h3><p>The number of independent observations behind a statistic or historical range.</p><a href="/guides/budgets-rbi-elections-market-behaviour/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="close-to-close"><h3>Close-to-Close Step</h3><p>The change from one trading session&#x27;s closing level to the next session&#x27;s closing level.</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="sma"><h3>Simple Moving Average (SMA)</h3><p>The arithmetic average of closing levels over a fixed number of recent trading sessions.</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="bridge"><h3>Weekend / Holiday Bridge</h3><p>Calendar non-trading days spanning between two consecutive trading-session bars.</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="rsi"><h3>RSI</h3><p>A momentum oscillator comparing average recent up-session gains against average down-session losses over 14 sessions.</p><a href="/guides/rsi-tail-days-streaks-weekdays/" class="fyf-cta-link">Related guide →</a></div><div class="gd-hub-card" id="tail-day"><h3>Tail Day</h3><p>A trading session with an unusually large percentage move (such as beyond ±2%).</p><a href="/guides/rsi-tail-days-streaks-weekdays/" class="fyf-cta-link">Related guide →</a></div></div></div>
   </main>
-  <footer class="fyf-footer">
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
     <div class="fyf-wrap">
-      <div class="fyf-footer-links">
-        <a href="https://fundyourfreedom.in/">Fund Your Freedom</a>
-        <a href="/">Markets Terminal</a>
-        <a href="/guides/">Guides</a>
-        <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
-        <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
-        <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
       </div>
       <div class="fyf-footer-legal">
         <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>

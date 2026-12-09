@@ -462,25 +462,39 @@ html, body {
 }
 
 
-/* ---------- Duck-AI Inspired Editorial Reading Layout & Clean Hub Filter ---------- */
+/* ---------- Duck.ai-Inspired Wide Editorial Reading Layout on FYF Cream (#FAF7F2) ---------- */
+html, body, body.fyf-body {
+  background-color: #FAF7F2;
+}
+
 .article-wrap {
   width: 100%;
-  max-width: 820px !important;
+  max-width: 938px !important;
   margin: 0 auto !important;
-  padding: 48px 36px 40px !important;
+  padding: 44px 56px 44px !important;
+  font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
 }
+html[lang="hi"] .article-wrap {
+  font-family: 'Noto Sans Devanagari', 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
 .article-head {
-  margin-bottom: 24px;
-  padding-bottom: 18px;
+  margin-bottom: 20px;
+  padding-bottom: 0;
   border-bottom: none;
 }
 .article-head h1 {
-  font-family: var(--fyf-serif);
-  color: var(--fyf-ink);
-  font-size: clamp(1.95rem, 3.8vw, 2.55rem);
-  line-height: 1.2;
-  letter-spacing: -0.02em;
-  margin: 8px 0 12px;
+  font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: rgba(0, 0, 0, 0.92);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  margin: 8px 0 10px;
+}
+html[lang="hi"] .article-head h1 {
+  font-family: 'Noto Sans Devanagari', 'Noto Sans', sans-serif;
+  line-height: 1.35;
 }
 .article-meta {
   display: flex;
@@ -488,62 +502,43 @@ html, body {
   align-items: center;
   gap: 10px;
   font-size: 13.5px;
-  color: var(--fyf-muted);
+  color: rgba(0, 0, 0, 0.58);
   font-weight: 500;
+  margin-bottom: 18px;
 }
 .article-meta a {
-  color: var(--fyf-teal-dark);
+  color: #0B4F4A;
   text-decoration: none;
   font-weight: 600;
 }
 .article-meta a:hover { text-decoration: underline; }
 
 .article-body {
-  font-size: 17px;
-  line-height: 1.74;
-  color: var(--fyf-body);
+  font-size: 16px;
+  line-height: 1.65;
+  color: rgba(0, 0, 0, 0.90);
 }
 html[lang="hi"] .article-body {
-  font-size: 17.2px;
-  line-height: 1.88;
+  font-size: 16.5px;
+  line-height: 1.82;
 }
 .article-body > p:first-child em {
   display: block;
-  font-size: 1.04rem;
-  line-height: 1.65;
-  color: var(--fyf-muted);
-  margin-bottom: 6px;
-}
-.article-body hr {
-  border: 0;
-  border-top: 1px solid rgba(18, 43, 37, 0.13);
-  margin: 34px 0;
-}
-.article-body h2 {
-  font-family: var(--fyf-serif);
-  color: var(--fyf-ink);
-  font-size: 1.46rem;
-  font-weight: 700;
-  letter-spacing: -0.015em;
-  margin: 0 0 14px;
-  line-height: 1.28;
-}
-.article-body h3 {
-  font-family: var(--fyf-serif);
-  color: var(--fyf-ink);
-  font-size: 1.22rem;
-  font-weight: 700;
-  margin: 26px 0 12px;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(0, 0, 0, 0.78);
+  margin-bottom: 4px;
 }
 .article-body p {
   margin: 0 0 16px;
 }
 .article-body strong {
-  color: var(--fyf-ink);
-  font-weight: 700;
+  color: rgba(0, 0, 0, 0.96);
+  font-weight: 600;
 }
 .article-body a {
-  color: var(--fyf-teal-dark);
+  color: #0B4F4A;
   text-decoration: none;
   font-weight: 500;
 }
@@ -551,26 +546,59 @@ html[lang="hi"] .article-body {
   text-decoration: underline;
 }
 
-/* Structured bullets */
-.article-body ul,
-.article-body ol {
-  margin: 0 0 20px;
-  padding-left: 24px;
-}
-.article-body li {
-  margin-bottom: 11px;
-  line-height: 1.72;
-  padding-left: 4px;
-}
-.article-body ul li::marker {
-  color: rgba(18, 43, 37, 0.45);
+/* Subtle full-width section dividers (my-6, rgba(0,0,0,0.12)) */
+.article-body hr {
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  margin: 28px 0;
 }
 
-/* Minimalist Editorial Tables (Duck-AI style) */
+/* Clean semibold headings matching Duck.ai scale */
+.article-body h2 {
+  font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: rgba(0, 0, 0, 0.94);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin: 24px 0 12px;
+}
+.article-body h3 {
+  font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: rgba(0, 0, 0, 0.94);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 24px 0 10px;
+}
+html[lang="hi"] .article-body h2,
+html[lang="hi"] .article-body h3 {
+  font-family: 'Noto Sans Devanagari', 'Noto Sans', sans-serif;
+}
+
+/* Clean disc bullets with comfortable breathing room */
+.article-body ul,
+.article-body ol {
+  margin: 0 0 16px;
+  padding-left: 24px;
+}
+.article-body ul {
+  list-style-type: disc;
+}
+.article-body li {
+  padding: 4px 0;
+  margin-bottom: 4px;
+  line-height: 1.65;
+}
+.article-body ul li::marker {
+  color: rgba(0, 0, 0, 0.42);
+}
+
+/* Minimalist Duck.ai-style tables */
 .gd-table-wrap {
   width: 100%;
   overflow-x: auto;
-  margin: 22px 0 24px;
+  margin: 20px 0 22px;
 }
 .article-body table {
   width: 100%;
@@ -579,31 +607,28 @@ html[lang="hi"] .article-body {
   background: transparent;
   border: none;
   border-radius: 0;
-  font-size: 15.2px;
-  line-height: 1.55;
+  font-size: 14.5px;
+  line-height: 1.5;
 }
 .article-body thead th {
   background: transparent;
-  color: var(--fyf-ink);
-  font-weight: 700;
+  color: rgba(0, 0, 0, 0.92);
+  font-weight: 600;
   padding: 10px 16px 10px 0;
-  border-bottom: 2px solid var(--fyf-ink);
+  border-bottom: 1.5px solid rgba(0, 0, 0, 0.85);
   text-align: left;
   white-space: nowrap;
 }
 .article-body tbody td {
-  padding: 12px 16px 12px 0;
-  border-bottom: 1px solid rgba(18, 43, 37, 0.12);
-  color: var(--fyf-body);
+  padding: 10px 16px 10px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  color: rgba(0, 0, 0, 0.88);
   text-align: left;
   vertical-align: top;
 }
-.article-body tbody tr:last-child td {
-  border-bottom: 1px solid rgba(18, 43, 37, 0.12);
-}
 .article-body tbody td:first-child {
   font-weight: 600;
-  color: var(--fyf-ink);
+  color: rgba(0, 0, 0, 0.94);
 }
 
 /* Hub Topic Filter Bar & Clean Clickable Cards */
@@ -659,8 +684,14 @@ html[lang="hi"] .article-body {
   display: none !important;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .article-wrap {
-    padding: 32px 18px 28px !important;
+    padding: 32px 20px 32px !important;
+  }
+  .article-head h1 {
+    font-size: 25px;
+  }
+  .article-body h2 {
+    font-size: 21px;
   }
 }
