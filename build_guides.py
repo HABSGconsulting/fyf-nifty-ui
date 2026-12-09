@@ -175,9 +175,9 @@ def md_to_html(body: str) -> str:
 def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_url="/guides/", hi_url="/hi/guides/"):
     lang_attr = "hi" if is_hi else "en"
     arn_text = (
-        "<b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766"
+        "<b>अखिलेश गुरुरानी</b> | AMFI-पंजीकृत म्यूचुअल फंड वितरक | ARN-76668 | EUIN E-136766"
         if is_hi else
-        "<b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766"
+        "<b>Akhilesh Gururani</b> | AMFI-registered Mutual Fund Distributor | ARN-76668 | EUIN E-136766"
     )
     verify_lbl = "AMFI पर ARN सत्यापित करें" if is_hi else "Verify ARN on AMFI"
     brand_title = "Markets Guides" if not is_hi else "बाजार मार्गदर्शिका"
@@ -203,11 +203,7 @@ def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_ur
         if is_hi else
         "Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns."
     )
-    grievance_txt = (
-        "निवेशक शिकायतें:"
-        if is_hi else
-        "Investor grievances:"
-    )
+    grievance_txt = "निवेशक शिकायतें:" if is_hi else "Investor grievances:"
     return f"""<!DOCTYPE html>
 <html lang="{lang_attr}">
 <head>
@@ -232,7 +228,7 @@ def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_ur
   <header class="fyf-header">
     <div class="fyf-wrap fyf-bar">
       <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/blog-logo.svg" alt="Fund Your Freedom" width="40" height="40" onerror="this.style.display='none'" />
+        <img src="/fyf-ui/assets/logo.webp" alt="Fund Your Freedom" width="40" height="40" onerror="this.style.display='none'" />
         <span>
           {html.escape(brand_title)}
           <span class="fyf-brand-sub">{html.escape(brand_sub)}</span>
@@ -249,11 +245,11 @@ def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_ur
           <a href="{html.escape(en_url)}" class="{en_cls.strip()}">EN</a>
           <a href="{html.escape(hi_url)}" class="{hi_cls.strip()}">हिंदी</a>
         </div>
-        <a href="https://wa.me/918881851022" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:4px 10px;border:1px solid var(--fyf-line);border-radius:10px;background:var(--fyf-card);text-decoration:none;color:var(--fyf-ink)">
+        <a href="https://wa.me/918881851022" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:4px 10px;border:1px solid #E4DDD0;border-radius:10px;background:#FAF7F2;text-decoration:none;color:#122B25">
           <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR" width="28" height="28" onerror="this.style.display='none'" />
           <span style="line-height:1.15">
             <strong style="display:block;font-size:12px">{html.escape(wa_title)}</strong>
-            <small style="font-size:10.5px;color:var(--fyf-muted)">{html.escape(wa_sub)}</small>
+            <small style="font-size:10.5px;color:#5B6E68">{html.escape(wa_sub)}</small>
           </span>
         </a>
       </div>
@@ -288,7 +284,7 @@ def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_ur
         {html.escape(about_mfd)}
       </div>
       <div class="fyf-footer-bot">
-        <span>{html.escape(grievance_txt)} <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI</a> · <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/" target="_blank" rel="noopener">X</a></span>
+        <span>{html.escape(grievance_txt)} <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> | <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> | <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI</a> | <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a> | <a href="https://x.com/" target="_blank" rel="noopener">X</a></span>
         <span>2026 Fund Your Freedom. All rights reserved.</span>
       </div>
     </div>
@@ -338,9 +334,9 @@ def main():
             if lis:
                 study_en_html = f'<section class="gd-hub-card" style="margin-top:20px"><h3>Go Deeper in The Study</h3><ul>{"".join(lis)}</ul></section>'
 
-        meta_bar_en = f'<div class="gd-meta-bar"><span class="gd-badge">{html.escape(g["track"])}</span><span>Terminal: <a href="{html.escape(meta_en.get("terminal_anchor", "/"))}">{html.escape(meta_en.get("terminal_section", "Live View"))}</a></span><span>· Reviewed {html.escape(meta_en.get("last_reviewed", "2026-12-09"))}</span></div>'
+        meta_bar_en = f'<div class="gd-meta-bar"><span class="gd-badge">{html.escape(g["track"])}</span><span>Terminal: <a href="{html.escape(meta_en.get("terminal_anchor", "/"))}">{html.escape(meta_en.get("terminal_section", "Live View"))}</a></span><span>| Reviewed {html.escape(meta_en.get("last_reviewed", "2026-12-09"))}</span></div>'
         page_en = fyf_page_shell(
-            title=f'{meta_en.get("title", g["title"])} — Markets Guides by Fund Your Freedom',
+            title=f'{meta_en.get("title", g["title"])} -- Markets Guides by Fund Your Freedom',
             description=meta_en.get("description", g["brief"]),
             canonical=meta_en.get("canonical", f"https://markets.fundyourfreedom.in/guides/{slug}/"),
             body_inner=f'<article class="gd-article">{meta_bar_en}{html_body_en}{study_en_html}</article>',
@@ -353,9 +349,9 @@ def main():
         if has_hi:
             meta_hi, body_hi = parse_frontmatter(hi_md_path.read_text(encoding="utf-8"))
             html_body_hi = md_to_html(body_hi)
-            meta_bar_hi = f'<div class="gd-meta-bar"><span class="gd-badge">{html.escape(g["track"])}</span><span>टर्मिनल: <a href="{html.escape(meta_hi.get("terminal_anchor", "/"))}">{html.escape(meta_hi.get("terminal_section", "Live View"))}</a></span><span>· समीक्षा {html.escape(meta_hi.get("last_reviewed", "2026-12-09"))}</span></div>'
+            meta_bar_hi = f'<div class="gd-meta-bar"><span class="gd-badge">{html.escape(g["track"])}</span><span>टर्मिनल: <a href="{html.escape(meta_hi.get("terminal_anchor", "/"))}">{html.escape(meta_hi.get("terminal_section", "Live View"))}</a></span><span>| समीक्षा {html.escape(meta_hi.get("last_reviewed", "2026-12-09"))}</span></div>'
             page_hi = fyf_page_shell(
-                title=f'{meta_hi.get("title", g["title"])} — Markets Guides by Fund Your Freedom',
+                title=f'{meta_hi.get("title", g["title"])} -- Markets Guides by Fund Your Freedom',
                 description=meta_hi.get("description", g["brief"]),
                 canonical=meta_hi.get("canonical", f"https://markets.fundyourfreedom.in/hi/guides/{slug}/"),
                 body_inner=f'<article class="gd-article">{meta_bar_hi}{html_body_hi}</article>',
@@ -372,17 +368,17 @@ def main():
         live_hi = (CONTENT_GUIDES / f"{s}.hi.md").is_file()
         tag_en = '<span class="gd-tag-live">Wave A Live</span>' if live_en else '<span class="gd-tag-plan">Upcoming</span>'
         href_en = f"/guides/{s}/" if live_en else "/guides/"
-        cards_en.append(f'<div class="gd-hub-card"><div><span class="gd-badge">Guide {g["num"]} · {html.escape(g["track"])}</span> {tag_en}</div><h3><a href="{href_en}" style="color:inherit;text-decoration:none">{html.escape(g["title"])}</a></h3><p>{html.escape(g["brief"])}</p></div>')
+        cards_en.append(f'<div class="gd-hub-card"><div><span class="gd-badge">Guide {g["num"]} | {html.escape(g["track"])}</span> {tag_en}</div><h3><a href="{href_en}" style="color:inherit;text-decoration:none">{html.escape(g["title"])}</a></h3><p>{html.escape(g["brief"])}</p></div>')
 
         tag_hi = '<span class="gd-tag-live">उपलब्ध</span>' if live_hi else ('<span class="gd-tag-live">अंग्रेज़ी में उपलब्ध</span>' if live_en else '<span class="gd-tag-plan">आगामी</span>')
         href_hi = f"/hi/guides/{s}/" if live_hi else (f"/guides/{s}/" if live_en else "/hi/guides/")
         cards_hi.append(f'<div class="gd-hub-card"><div><span class="gd-badge">मार्गदर्शिका {g["num"]}</span> {tag_hi}</div><h3><a href="{href_hi}" style="color:inherit;text-decoration:none">{html.escape(g["title"])}</a></h3><p>{html.escape(g["brief"])}</p></div>')
 
     hub_en_inner = f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">20-Guide Curriculum</span><span>Wave A (8 Guides) Live</span></div><h1>Markets Knowledge Guides</h1><p>Evergreen, non-advisory guides showing how to read NIFTY 50 price action, volatility, drawdowns, valuation context, and market mechanics alongside the live terminal.</p><div class="gd-hub-grid">{"".join(cards_en)}</div></article>'
-    write_page("guides/index.html", fyf_page_shell("Markets Guides — By Fund Your Freedom", "20-guide curriculum explaining NIFTY 50 data, volatility, drawdowns, and valuation mechanics.", "https://markets.fundyourfreedom.in/guides/", hub_en_inner, False, "/guides/", "/hi/guides/"))
+    write_page("guides/index.html", fyf_page_shell("Markets Guides -- By Fund Your Freedom", "20-guide curriculum explaining NIFTY 50 data, volatility, drawdowns, and valuation mechanics.", "https://markets.fundyourfreedom.in/guides/", hub_en_inner, False, "/guides/", "/hi/guides/"))
 
     hub_hi_inner = f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">20-मार्गदर्शिका पाठ्यक्रम</span><span>शुद्ध हिन्दी</span></div><h1>बाजार ज्ञान मार्गदर्शिकाएँ</h1><p>निफ्टी 50 आँकड़ों, अस्थिरता, शिखर से गिरावट और मूल्यांकन संदर्भ को समझने के लिए स्वतंत्र शैक्षिक मार्गदर्शिकाएँ।</p><div class="gd-hub-grid">{"".join(cards_hi)}</div></article>'
-    write_page("hi/guides/index.html", fyf_page_shell("बाजार ज्ञान मार्गदर्शिकाएँ — By Fund Your Freedom", "निफ्टी 50 आँकड़ों और बाजार कार्यप्रणाली पर मार्गदर्शिकाएँ।", "https://markets.fundyourfreedom.in/hi/guides/", hub_hi_inner, True, "/guides/", "/hi/guides/"))
+    write_page("hi/guides/index.html", fyf_page_shell("बाजार ज्ञान मार्गदर्शिकाएँ -- By Fund Your Freedom", "निफ्टी 50 आँकड़ों और बाजार कार्यप्रणाली पर मार्गदर्शिकाएँ।", "https://markets.fundyourfreedom.in/hi/guides/", hub_hi_inner, True, "/guides/", "/hi/guides/"))
 
     meth_en = """<article class="gd-article">
       <div class="gd-meta-bar"><span class="gd-badge">Methodology &amp; Audit Trail</span><span>Reviewed 2026-12-09</span></div>
@@ -399,7 +395,7 @@ def main():
       <h2>Non-Advisory Boundary</h2>
       <p>All tools and guides are strictly educational and descriptive. Nothing on this site is personalised investment, tax, or legal advice, nor a recommendation to buy, sell, or hold any security or scheme.</p>
     </article>"""
-    write_page("methodology/index.html", fyf_page_shell("Methodology — Markets Guides by Fund Your Freedom", "Data sources, formulas, windows, and non-advisory boundaries for Markets Terminal.", "https://markets.fundyourfreedom.in/methodology/", meth_en, False, "/methodology/", "/hi/methodology/"))
+    write_page("methodology/index.html", fyf_page_shell("Methodology -- Markets Guides by Fund Your Freedom", "Data sources, formulas, windows, and non-advisory boundaries for Markets Terminal.", "https://markets.fundyourfreedom.in/methodology/", meth_en, False, "/methodology/", "/hi/methodology/"))
 
     meth_hi = """<article class="gd-article">
       <div class="gd-meta-bar"><span class="gd-badge">कार्यप्रणाली और विवरण</span><span>समीक्षा 2026-12-09</span></div>
@@ -413,17 +409,17 @@ def main():
       </ul>
       <p>यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है; यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</p>
     </article>"""
-    write_page("hi/methodology/index.html", fyf_page_shell("कार्यप्रणाली — Markets Guides by Fund Your Freedom", "बाजार टर्मिनल की गणना विधि और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/", "/hi/methodology/"))
+    write_page("hi/methodology/index.html", fyf_page_shell("कार्यप्रणाली -- Markets Guides by Fund Your Freedom", "बाजार टर्मिनल की गणना विधि और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/", "/hi/methodology/"))
 
     g_items_en, g_items_hi = [], []
     for anchor, term_en, term_hi, def_en, g_slug in GLOSSARY_TERMS:
-        g_items_en.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_en)}</h3><p>{html.escape(def_en)}</p><a href="/guides/{g_slug}/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div>')
-        g_items_hi.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_hi)} <span style="font-size:12.5px;color:var(--fyf-muted);font-weight:500">({html.escape(term_en)})</span></h3><p>{html.escape(def_en)}</p><a href="/hi/guides/{g_slug}/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">संबंधित मार्गदर्शिका</a></div>')
+        g_items_en.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_en)}</h3><p>{html.escape(def_en)}</p><a href="/guides/{g_slug}/" style="font-size:13px;font-weight:700;color:#0B4F4A;text-decoration:none">Related guide</a></div>')
+        g_items_hi.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_hi)} <span style="font-size:12.5px;color:#5B6E68;font-weight:500">({html.escape(term_en)})</span></h3><p>{html.escape(def_en)}</p><a href="/hi/guides/{g_slug}/" style="font-size:13px;font-weight:700;color:#0B4F4A;text-decoration:none">संबंधित मार्गदर्शिका</a></div>')
 
-    write_page("glossary/index.html", fyf_page_shell("Glossary — Markets Guides by Fund Your Freedom", "Plain definitions of statistical and market terms used across Markets Terminal guides.", "https://markets.fundyourfreedom.in/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Starter Glossary</span><span>{len(GLOSSARY_TERMS)} Terms</span></div><h1>Markets Glossary</h1><div class="gd-hub-grid">{"".join(g_items_en)}</div></article>', False, "/glossary/", "/hi/glossary/"))
-    write_page("hi/glossary/index.html", fyf_page_shell("शब्दकोश — Markets Guides by Fund Your Freedom", "बाजार टर्मिनल मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">शब्दकोश</span><span>{len(GLOSSARY_TERMS)} पद</span></div><h1>बाजार शब्दकोश</h1><div class="gd-hub-grid">{"".join(g_items_hi)}</div></article>', True, "/glossary/", "/hi/glossary/"))
+    write_page("glossary/index.html", fyf_page_shell("Glossary -- Markets Guides by Fund Your Freedom", "Plain definitions of statistical and market terms used across Markets Terminal guides.", "https://markets.fundyourfreedom.in/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Starter Glossary</span><span>{len(GLOSSARY_TERMS)} Terms</span></div><h1>Markets Glossary</h1><div class="gd-hub-grid">{"".join(g_items_en)}</div></article>', False, "/glossary/", "/hi/glossary/"))
+    write_page("hi/glossary/index.html", fyf_page_shell("शब्दकोश -- Markets Guides by Fund Your Freedom", "बाजार टर्मिनल मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">शब्दकोश</span><span>{len(GLOSSARY_TERMS)} पद</span></div><h1>बाजार शब्दकोश</h1><div class="gd-hub-grid">{"".join(g_items_hi)}</div></article>', True, "/glossary/", "/hi/glossary/"))
 
-    print("Compiled v6.2 FYF-UI guides, hub, methodology, and glossary.")
+    print("Compiled v6.3 single-background FYF-UI guides, hub, methodology, and glossary.")
 
 
 if __name__ == "__main__":
