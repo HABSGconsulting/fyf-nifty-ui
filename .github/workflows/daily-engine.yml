@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   update-nifty-data:
-    name: Backfill Gap -> Fetch Today -> Build Chart Data
+    name: Backfill Gap -> Fetch Context & Today -> Build Chart Data
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -33,7 +33,8 @@ jobs:
       - name: Stage snapshots into engine workspace
         run: |
           mkdir -p engine/data/snapshots
-          cp -rn data/snapshots/. engine/data/snapshots/ 2>/dev/null || true
+          cp -r data/snapshots/. engine/data/snapshots/ 2>/dev/null || true
+          echo "Staged snapshots before backfill: $(ls -1 engine/data/snapshots/*.json 2>/dev/null | wc -l)"
 
       - name: Backfill any missing dates since last snapshot
         run: |
@@ -50,9 +51,12 @@ jobs:
               start = (last_dt + timedelta(days=1)).isoformat()
 
           end = date.today().isoformat()
+          print(f"Last snapshot: {snaps[-1] if snaps else 'none'} | Backfill range: {start} -> {end}")
           if start <= end:
-              print(f"Backfilling {start} -> {end}...")
-              subprocess.run([sys.executable, "engine/pipeline/backfill_bulk.py", "--start", start, "--end", end], check=False)
+              subprocess.run(
+                  [sys.executable, "engine/pipeline/backfill_bulk.py", "--start", start, "--end", end],
+                  check=True,
+              )
           else:
               print("Snapshots already up to date.")
           EOF
@@ -61,21 +65,41 @@ jobs:
         continue-on-error: true
         run: python engine/pipeline/fetch_nifty.py
 
-      - name: Build chart-data.json
-        run: python engine/pipeline/build_chart_data.py
+      - name: Fetch India VIX & NSE Sectoral Context
+        continue-on-error: true
+        run: python engine/pipeline/fetch_context.py
+
+      - name: Build chart-data.json from all snapshots
+        env:
+          FYF_SNAPSHOT_DIR: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/snapshots
+          FYF_CONTEXT_PATH: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/market_context.json
+          FYF_OUTPUT_PATH: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/chart-data.json
+        run: |
+          python engine/pipeline/build_chart_data.py
+          python - <<'EOF'
+          import json
+          with open("engine/data/chart-data.json", encoding="utf-8") as f:
+              d = json.load(f)
+          print("Built chart-data.json -> window_start:", d["meta"].get("window_start"),
+                "| window_end:", d["meta"].get("window_end"),
+                "| history_days:", d["meta"].get("total_history_days"),
+                "| sectors:", len(d["analytics"].get("sectors", [])))
+          EOF
 
       - name: Sync snapshots & public/chart-data.json
         run: |
           mkdir -p data/snapshots public
-          cp -r engine/data/snapshots/. data/snapshots/
-          cp engine/data/chart-data.json public/chart-data.json
+          cp -f engine/data/snapshots/*.json data/snapshots/
+          cp -f engine/data/chart-data.json public/chart-data.json
+          echo "Total snapshots in repo data/snapshots: $(ls -1 data/snapshots/*.json | wc -l)"
           rm -rf engine
 
       - name: Commit & push updates
         run: |
           git config user.name "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          git add data/snapshots/ public/chart-data.json
+          git add data/snapshots public/chart-data.json
+          git status --short
           if git diff --cached --quiet; then
             echo "No data changes to commit."
             exit 0
