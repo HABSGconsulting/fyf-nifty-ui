@@ -6,7 +6,8 @@
   var retMode = "pct";
   var wdMode = "1y";
   var dispWin = "30d";
-  var wfSpan = 30;      // 30 or 90 calendar days in viewport
+  var wfSpan = 30;
+  var mbWin = "10y";      // 30 or 90 calendar days in viewport
   var wfEndIdx = null;  // index in payload.history marking right edge of viewport
 
   function $(id) { return document.getElementById(id); }
@@ -569,6 +570,117 @@
     }).join("");
   }
 
+
+  function checkStaleData(data) {
+    var endStr = data.meta && data.meta.window_end;
+    if (!endStr || !$("staleAlert")) return;
+    var parts = endStr.split("-");
+    var endDt = new Date(Date.UTC(parseInt(parts[0], 10), parseInt(parts[1], 10) - 1, parseInt(parts[2], 10)));
+    var diffDays = Math.floor((Date.now() - endDt.getTime()) / 86400000);
+    if (diffDays > 4) {
+      $("staleAlert").textContent = "Data freshness notice: Latest archived closing level is " + endStr + " (" + diffDays + " days ago). Check the daily GitHub Action if this is unexpected.";
+      $("staleAlert").hidden = false;
+    }
+  }
+
+  function renderMissingBest(lh) {
+    var mb = lh.missing_best_days || {};
+    var obj = mb[mbWin] || mb["10y"] || mb["15y"];
+    if (!obj || !$("missingBestGrid")) return;
+    var items = [
+      { lbl: "Stayed Invested (" + obj.years + "Y)", d: obj.stayed_invested, prim: true },
+      { lbl: "Missed 5 Best Days", d: obj.missed_5, prim: false },
+      { lbl: "Missed 10 Best Days", d: obj.missed_10, prim: false },
+      { lbl: "Missed 20 Best Days", d: obj.missed_20, prim: false }
+    ];
+    $("missingBestGrid").innerHTML = items.map(function (it) {
+      return '<div class="tm-mb-card ' + (it.prim ? "is-primary" : "") + '"><span>' + it.lbl + '</span><strong class="mono">' + fmtSignedPct(it.d.cagr_pct) + ' p.a.</strong><small class="mono">₹1L → ₹' + fmtNum(it.d.lakh_value, 0) + '</small></div>';
+    }).join("");
+    if ($("missingBestClusterNote")) {
+      $("missingBestClusterNote").textContent = "Clustering observation (" + obj.start_date.slice(0, 4) + "–" + obj.end_date.slice(0, 4) + "): " + obj.best_near_worst_count + " of the 10 best single days occurred within 14 calendar days of the 10 worst days.";
+    }
+  }
+
+  function renderLongHistory(data) {
+    var lh = data.long_history;
+    if (!lh || !lh.available) return;
+
+    // 10Y+ Volatility Percentile in Temperament card
+    if (lh.percentiles && lh.percentiles.vol_20d_percentile !== null && $("volPctileCell")) {
+      $("volPctileCell").hidden = false;
+      $("statVolPctile").textContent = lh.percentiles.vol_20d_percentile + "th pct (±" + fmtNum(lh.percentiles.expected_1sigma_monthly_pct, 1) + "% 1σ/mo)";
+    }
+
+    // Rolling Returns & SIP XIRR
+    var rr = lh.rolling_returns || {};
+    var rrKeys = ["1y", "3y", "5y", "10y"].filter(function (k) { return rr[k]; });
+    if (rrKeys.length && $("rollingSection")) {
+      $("rollingSection").hidden = false;
+      $("lhKicker").textContent = "LONG-HISTORY DISTRIBUTION (" + lh.meta.start_date.slice(0, 4) + "–" + lh.meta.end_date.slice(0, 4) + " · " + lh.meta.years_covered + " YRS)";
+      var rows = [];
+      rrKeys.forEach(function (k) {
+        var r = rr[k];
+        var ls = r.lumpsum;
+        rows.push(
+          '<tr><td class="tm-td-lbl">' + r.years + ' Year</td><td>Lump-sum</td>' +
+          '<td class="' + (ls.min >= 0 ? "is-gain" : "is-loss") + '">' + fmtSignedPct(ls.min) + '</td>' +
+          '<td>' + fmtSignedPct(ls.p25) + '</td><td class="is-gain"><strong>' + fmtSignedPct(ls.median) + '</strong></td>' +
+          '<td>' + fmtSignedPct(ls.p75) + '</td><td class="is-gain">' + fmtSignedPct(ls.max) + '</td>' +
+          '<td>' + ls.pct_positive.toFixed(0) + '%</td></tr>'
+        );
+        if (r.sip) {
+          var sp = r.sip;
+          rows.push(
+            '<tr><td class="tm-td-lbl"></td><td>Monthly SIP</td>' +
+            '<td class="' + (sp.min >= 0 ? "is-gain" : "is-loss") + '">' + fmtSignedPct(sp.min) + '</td>' +
+            '<td>' + fmtSignedPct(sp.p25) + '</td><td class="is-gain"><strong>' + fmtSignedPct(sp.median) + '</strong></td>' +
+            '<td>' + fmtSignedPct(sp.p75) + '</td><td class="is-gain">' + fmtSignedPct(sp.max) + '</td>' +
+            '<td>' + sp.pct_positive.toFixed(0) + '%</td></tr>'
+          );
+        }
+      });
+      $("rollingTbody").innerHTML = rows.join("");
+    }
+
+    // ATH & Intra-Year Drawdown Tracker
+    var dt = lh.drawdown_tracker;
+    if (dt && $("drawdownTrackerSection")) {
+      $("drawdownTrackerSection").hidden = false;
+      $("athStrip").innerHTML =
+        '<div class="tm-ath-box"><span>All-Time High</span><strong class="mono">' + fmtNum(dt.ath_value, 2) + '</strong><small>' + dt.ath_date + '</small></div>' +
+        '<div class="tm-ath-box"><span>Current Drawdown</span><strong class="mono">' + fmtSignedPct(dt.current_dd_pct) + '</strong><small>Below ATH</small></div>' +
+        '<div class="tm-ath-box"><span>Days Since Peak</span><strong class="mono">' + dt.days_since_ath + ' days</strong><small>Calendar days</small></div>' +
+        '<div class="tm-ath-box"><span>Tail Days (±3%)</span><strong class="mono">' + (lh.tail_risk ? lh.tail_risk.days_beyond_3pct + 'd (' + lh.tail_risk.pct_beyond_3pct + '%)' : '—') + '</strong><small>Since ' + lh.meta.start_date.slice(0, 4) + '</small></div>';
+
+      $("intraYearGrid").innerHTML = (dt.intra_year || []).map(function (y) {
+        var rCls = y.return_pct >= 0 ? "is-gain" : "is-loss";
+        return '<div class="tm-iy-col"><span class="tm-iy-yr">' + y.year + '</span><span class="tm-iy-dd">' + y.max_dd_pct.toFixed(1) + '%</span><span class="tm-iy-ret ' + rCls + '">' + (y.return_pct >= 0 ? "+" : "") + y.return_pct.toFixed(1) + '%</span></div>';
+      }).join("");
+
+      $("topDdTbody").innerHTML = (dt.top_drawdowns || []).map(function (ep) {
+        return '<tr><td class="is-loss">' + fmtSignedPct(ep.depth_pct) + '</td><td>' + ep.peak_date + '</td><td>' + ep.trough_date + '</td><td>' + ep.recovery_date + '</td><td>' + ep.days_to_trough + 'd</td><td>' + (ep.days_to_recover !== null ? ep.days_to_recover + 'd' : 'Ongoing') + '</td></tr>';
+      }).join("");
+    }
+
+    // Missing Best Days + Conditional History
+    var ch = lh.conditional_history;
+    if ((lh.missing_best_days && Object.keys(lh.missing_best_days).length) || (ch && ch.available)) {
+      $("implicationsRow").hidden = false;
+      renderMissingBest(lh);
+      if (ch && ch.available) {
+        $("condStateDesc").textContent = "Current State: " + ch.state_label + ". Historical subsequent annualized return ranges after comparable states:";
+        var hOrder = [{ k: "1y", lbl: "1 Year" }, { k: "3y", lbl: "3 Years" }, { k: "5y", lbl: "5 Years" }];
+        $("condTbody").innerHTML = hOrder.map(function (h) {
+          var o = ch.horizons && ch.horizons[h.k];
+          if (!o || o.suppressed) {
+            return '<tr><td class="tm-td-lbl">' + h.lbl + '</td><td colspan="6" style="color:var(--muted)">Suppressed — fewer than 3 independent historical periods</td></tr>';
+          }
+          return '<tr><td class="tm-td-lbl">' + h.lbl + '</td><td class="' + (o.min >= 0 ? "is-gain" : "is-loss") + '">' + fmtSignedPct(o.min) + '</td><td>' + fmtSignedPct(o.p25) + '</td><td class="is-gain"><strong>' + fmtSignedPct(o.median) + '</strong></td><td>' + fmtSignedPct(o.p75) + '</td><td class="is-gain">' + fmtSignedPct(o.max) + '</td><td>~' + o.effective_periods + '</td></tr>';
+        }).join("");
+      }
+    }
+  }
+
   // -------------------------------------------------------------------------
   // Live-Number Insight Drawer (AI_NARRATIVE_EXEMPLARS.md editorial doctrine)
   // -------------------------------------------------------------------------
@@ -602,6 +714,40 @@
           '<div class="tm-drawer-question">' + question + '</div>' +
           boundaryHtml
       };
+    }
+
+
+    if (topic === "methodology") {
+      var lhM = (data.long_history && data.long_history.meta) || {};
+      return compose(
+        "METHODOLOGY & DATA TRUST",
+        "How Every Metric Is Computed & Sourced",
+        [
+          ["Data As Of", (data.meta && data.meta.window_end) || "—"],
+          ["Long Archive Span", lhM.start_date ? (lhM.start_date + " – " + lhM.end_date) : "Daily snapshots"],
+          ["Schema Version", (data.meta && data.meta.schema_version) || "2.5"],
+          ["Audit Trail", "Daily Git JSON Snapshots"]
+        ],
+        "All numbers on this terminal are pre-computed daily after market close in Python from archived closing levels — zero live third-party browser scraping. Short-term analytics use daily snapshots; long-horizon rolling returns, drawdowns, and percentiles merge the 2007–present archive.",
+        "Price-index returns exclude dividends (unlike Total Return Index / TRI), which understates long-term equity compounding by roughly 1–1.5% annually. Overlapping rolling windows are not independent observations, so conditional history explicitly reports effective independent periods.",
+        "Every calculation follows transparent rules: Trailing 1M/3M/6M/1Y anchor to calendar lookbacks (aligning 1M with the 30D waterfall); YTD anchors to the prior year-end close; Volatility uses 20D/60D annualized standard deviation; SIP XIRR models equal monthly instalments on the first trading day of each month.",
+        "Transparency builds trust: if any daily job misses a weekday, a stale-data banner surfaces automatically at the top of the page."
+      );
+    }
+
+    if (topic === "rolling" || topic === "drawdown_tracker" || topic === "conditional") {
+      return compose(
+        "LONG-HISTORY IMPLICATIONS",
+        topic === "rolling" ? "Why Rolling Distributions Beat Point-to-Point Returns" : (topic === "drawdown_tracker" ? "Normalising Intra-Year Declines" : "Reading Conditional Historical Ranges"),
+        [
+          ["History Depth", (data.long_history && data.long_history.meta) ? (data.long_history.meta.years_covered + " years") : "—"],
+          ["ATH Drawdown", (data.long_history && data.long_history.drawdown_tracker) ? fmtSignedPct(data.long_history.drawdown_tracker.current_dd_pct) : "—"]
+        ],
+        "Point-to-point returns depend heavily on the single start date you happen to pick. Looking across thousands of rolling 1-, 3-, 5-, and 10-year windows — and across every calendar year's largest temporary dip — shows the true range of historical outcomes.",
+        "Even a strong 10-year historical median does not eliminate the possibility of a negative 1-year or 3-year stretch, and a favourable historical range after a comparable regime is never a promise of what happens next.",
+        "Use these panels to calibrate expectations rather than predict direction: notice how dispersion narrows as holding periods lengthen, how temporary intra-year dips occur in almost every calendar year, and how conditional ranges always display min, quartiles, median, max, and independent sample counts.",
+        "Does your investment horizon match the timeframe over which historical equity return ranges have been steadier, or are you expecting short-term certainty from a long-term asset?"
+      );
     }
 
     if (topic === "closing") {
@@ -819,6 +965,14 @@
     });
   });
 
+  document.querySelectorAll("[data-mb-win]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      mbWin = btn.getAttribute("data-mb-win");
+      document.querySelectorAll("[data-mb-win]").forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+      if (payload && payload.long_history) renderMissingBest(payload.long_history);
+    });
+  });
+
   document.querySelectorAll("[data-disp-win]").forEach(function (btn) {
     btn.addEventListener("click", function (e) {
       e.stopPropagation();
@@ -880,6 +1034,8 @@
       renderMonthlyHeatmap(data);
       renderWeekdayMatrix(data);
       renderBottomCards(data);
+      checkStaleData(data);
+      renderLongHistory(data);
     })
     .catch(function (err) {
       var al = $("tmAlert");

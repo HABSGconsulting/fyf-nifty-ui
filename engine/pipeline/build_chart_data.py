@@ -25,15 +25,17 @@ import pandas as pd
 import numpy as np
 
 from holiday_manager import load_holiday_names
+from long_history_analytics import compute_long_history
 
 PIPELINE_DIR  = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT     = os.path.dirname(PIPELINE_DIR)
 CONFIG_PATH   = os.environ.get("FYF_INDEX_CONFIG") or os.path.join(REPO_ROOT, "config", "index_config.json")
 SNAPSHOT_DIR  = os.environ.get("FYF_SNAPSHOT_DIR") or os.path.join(REPO_ROOT, "data", "snapshots")
 CONTEXT_PATH  = os.environ.get("FYF_CONTEXT_PATH") or os.path.join(REPO_ROOT, "data", "market_context.json")
+ARCHIVE_PATH  = os.environ.get("FYF_HISTORY_ARCHIVE") or os.path.join(REPO_ROOT, "data", "history_archive.json")
 OUTPUT_PATH   = os.environ.get("FYF_OUTPUT_PATH")  or os.path.join(REPO_ROOT, "data", "chart-data.json")
 
-SCHEMA_VERSION    = "2.0"
+SCHEMA_VERSION    = "2.5"
 CHART_WINDOW_DAYS = 30
 ANALYTICS_1Y      = 252
 ANALYTICS_30D     = 30
@@ -775,8 +777,17 @@ def build() -> str:
         "schema_version": SCHEMA_VERSION,
     }
 
+    archive_rows = []
+    if os.path.isfile(ARCHIVE_PATH):
+        try:
+            archive_rows = json.loads(open(ARCHIVE_PATH, encoding="utf-8").read())
+        except Exception as exc:
+            log.warning("Could not load %s: %s", ARCHIVE_PATH, exc)
+    long_hist = compute_long_history(archive_rows, all_snapshots)
+
     payload = {
         "meta": meta,
+        "long_history": long_hist,
         "days": [_slim_day(d) for d in all_days],
         "bridges": bridges,
         "history": history_slim,

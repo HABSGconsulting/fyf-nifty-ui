@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="./style.css?v=6">
 </head>
 <body>
   <div class="tm-strip">
@@ -52,6 +52,7 @@
           </ul>
         </details>
 
+        <button type="button" class="tm-theme-btn" data-drawer-btn="methodology" title="Metric definitions, data sources &amp; compliance methodology">Methodology</button>
         <button type="button" class="tm-theme-btn" id="btnThemeToggle" title="Toggle Dark / Light Terminal">☾ Dark</button>
       </div>
     </div>
@@ -59,6 +60,7 @@
 
   <main class="tm-wrap tm-main">
     <div class="tm-alert" id="tmAlert" hidden></div>
+    <div class="tm-stale-alert" id="staleAlert" hidden></div>
 
     <!-- TOP HERO DECK -->
     <section class="tm-hero-deck">
@@ -128,6 +130,10 @@
             <span>India VIX vs 30D Vol</span>
             <strong class="mono" id="statVix">—</strong>
           </div>
+          <div id="volPctileCell" hidden>
+            <span>Long-Run Vol Percentile</span>
+            <strong class="mono" id="statVolPctile">—</strong>
+          </div>
         </div>
       </div>
     </section>
@@ -167,6 +173,131 @@
       </div>
       <div class="tm-returns-grid" id="returnsGrid"></div>
       <p class="tm-foot-note" id="returnsFootnote">Calendar-aligned price index change (excludes dividends). Each card pairs point-to-point return with its path sparkline and deepest temporary dip.</p>
+    </section>
+
+
+    <!-- PHASE 1 (v5): LONG-HISTORY IMPLICATIONS — ROLLING RETURNS & SIP XIRR -->
+    <section class="tm-panel" id="rollingSection" hidden>
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker" id="lhKicker">LONG-HISTORY DISTRIBUTION (15+ YEARS)</span>
+          <h2>Rolling Returns &amp; Rolling SIP XIRR</h2>
+          <p class="tm-card-desc">Distribution of annualized returns across all historical rolling windows — replacing point-to-point snapshots with full range and consistency.</p>
+        </div>
+        <button type="button" class="tm-link-cue" data-drawer-btn="rolling">Read insight →</button>
+      </div>
+      <div class="tm-table-wrap">
+        <table class="tm-data-table" id="rollingTable">
+          <thead>
+            <tr>
+              <th>Horizon</th>
+              <th>Type</th>
+              <th>Min</th>
+              <th>25th Pct</th>
+              <th>Median</th>
+              <th>75th Pct</th>
+              <th>Max</th>
+              <th>% Positive</th>
+            </tr>
+          </thead>
+          <tbody id="rollingTbody"></tbody>
+        </table>
+      </div>
+      <div class="tm-inline-disclaimer">
+        <strong>Historical context only:</strong> Based on NIFTY 50 price index closes (excludes dividends). Past return ranges do not indicate or guarantee future performance.
+      </div>
+    </section>
+
+    <!-- PHASE 1 (v5): ATH DRAWDOWN TRACKER & INTRA-YEAR DRAWDOWNS -->
+    <section class="tm-panel" id="drawdownTrackerSection" hidden>
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker">RISK &amp; DRAWDOWN REALITY</span>
+          <h2>All-Time High &amp; Calendar-Year Drawdown Tracker</h2>
+          <p class="tm-card-desc">Every calendar year experiences temporary declines from its peak — even years that finish strongly positive.</p>
+        </div>
+        <button type="button" class="tm-link-cue" data-drawer-btn="drawdown_tracker">Read insight →</button>
+      </div>
+      <div class="tm-ath-strip" id="athStrip"></div>
+      <div class="tm-intra-wrap">
+        <div class="tm-sub-kicker mono">LARGEST TEMPORARY DECLINE INSIDE EACH CALENDAR YEAR (RED) VS CALENDAR YEAR RETURN (TEAL/AMBER)</div>
+        <div class="tm-intra-grid" id="intraYearGrid"></div>
+      </div>
+      <details class="tm-sub-collapse">
+        <summary>View Top 10 Largest Historical Drawdowns &amp; Recovery Times ▾</summary>
+        <div class="tm-table-wrap" style="margin-top:10px">
+          <table class="tm-data-table">
+            <thead>
+              <tr>
+                <th>Depth</th>
+                <th>Peak Date</th>
+                <th>Trough Date</th>
+                <th>Recovery Date</th>
+                <th>Days to Trough</th>
+                <th>Total Recovery</th>
+              </tr>
+            </thead>
+            <tbody id="topDdTbody"></tbody>
+          </table>
+        </div>
+      </details>
+      <div class="tm-inline-disclaimer">
+        <strong>Educational perspective:</strong> Historical drawdown depths and recovery durations vary widely across market cycles and do not predict future recovery timelines.
+      </div>
+    </section>
+
+    <!-- PHASE 1 (v5): COST OF MISSING BEST DAYS + CONDITIONAL HISTORY -->
+    <section class="tm-two-col" id="implicationsRow" hidden>
+      <div class="tm-panel">
+        <div class="tm-section-head">
+          <div>
+            <span class="tm-panel-kicker">BEHAVIOURAL REALITY</span>
+            <h2>Cost of Missing the Best Days</h2>
+            <p class="tm-card-desc">How stepping out during turbulence can alter long-term compounding.</p>
+          </div>
+          <div class="tm-head-right-group">
+            <div class="tm-seg-switch" role="group" aria-label="Missing best days horizon">
+              <button type="button" class="tm-seg-btn is-active" data-mb-win="10y">10Y</button>
+              <button type="button" class="tm-seg-btn" data-mb-win="15y">15Y</button>
+            </div>
+          </div>
+        </div>
+        <div class="tm-mb-grid" id="missingBestGrid"></div>
+        <p class="tm-foot-note" id="missingBestClusterNote"></p>
+        <div class="tm-inline-disclaimer">
+          <strong>Historical illustration:</strong> Price index only (excludes dividends/taxes). Past clustering of best and worst days is observational, not a forecast.
+        </div>
+      </div>
+
+      <div class="tm-panel">
+        <div class="tm-section-head">
+          <div>
+            <span class="tm-panel-kicker">CONDITIONAL HISTORY (STATE → IMPLICATION)</span>
+            <h2>Past Ranges After Comparable Regimes</h2>
+            <p class="tm-card-desc" id="condStateDesc">Subsequent annualized return ranges following historical sessions with a similar drawdown &amp; volatility state.</p>
+          </div>
+          <button type="button" class="tm-link-cue" data-drawer-btn="conditional">Read insight →</button>
+        </div>
+        <div class="tm-table-wrap">
+          <table class="tm-data-table">
+            <thead>
+              <tr>
+                <th>Forward</th>
+                <th>Min</th>
+                <th>25th</th>
+                <th>Median</th>
+                <th>75th</th>
+                <th>Max</th>
+                <th>Indep. Periods</th>
+              </tr>
+            </thead>
+            <tbody id="condTbody"></tbody>
+          </table>
+        </div>
+        <div class="tm-inline-disclaimer">
+          <strong>Not a forecast or recommendation:</strong> Historical ranges reflect past cycles only; effective independent periods adjust for overlapping windows. Mutual fund investments are subject to market risks.
+        </div>
+      </div>
     </section>
 
     <!-- SCROLLABLE WATERFALL CALENDAR + SYNCHRONIZED UNDERWATER PANEL -->
@@ -235,39 +366,18 @@
       </div>
     </section>
 
-    <!-- TWO-COLUMN ANALYTICS: MONTHLY HEATMAP + WEEKDAY WIN-RATE MATRIX -->
-    <section class="tm-two-col">
-      <div class="tm-panel tm-clickable" data-drawer="monthly" tabindex="0" role="button">
-        <div class="tm-section-head">
-          <div>
-            <span class="tm-panel-kicker">ROLLING HISTORY</span>
-            <h2>Monthly Returns Heatmap</h2>
-            <p class="tm-card-desc">Calendar-month returns showing how equity gains and drawdowns cluster over time.</p>
-          </div>
-          <span class="tm-card-cue">Read insight →</span>
+    <!-- MONTHLY RETURNS HEATMAP -->
+    <section class="tm-panel tm-clickable" data-drawer="monthly" tabindex="0" role="button">
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker">ROLLING 12 MONTHS</span>
+          <h2>Monthly Returns Heatmap</h2>
+          <p class="tm-card-desc">Calendar-month returns showing how equity gains and drawdowns cluster over time.</p>
         </div>
-        <div class="tm-heatmap-grid" id="monthlyHeatmap"></div>
-        <div class="tm-card-summary-strip mono" id="monthlySummaryStrip"></div>
+        <span class="tm-card-cue">Read insight →</span>
       </div>
-
-      <div class="tm-panel tm-clickable" data-drawer="weekday" tabindex="0" role="button">
-        <div class="tm-section-head">
-          <div>
-            <span class="tm-panel-kicker">SESSION BEHAVIOUR</span>
-            <h2>Weekday Win-Rate Matrix</h2>
-            <p class="tm-card-desc">Share of sessions closing higher on each weekday, paired with average daily return.</p>
-          </div>
-          <div class="tm-head-right-group" data-stop-drawer="1">
-            <span class="tm-card-cue" data-drawer-btn="weekday">Read insight →</span>
-            <div class="tm-seg-switch" role="group" aria-label="Weekday window">
-              <button type="button" class="tm-seg-btn is-active" data-wd-mode="1y">1 Year</button>
-              <button type="button" class="tm-seg-btn" data-wd-mode="30d">30 Days</button>
-            </div>
-          </div>
-        </div>
-        <div class="tm-weekday-list" id="weekdayMatrix"></div>
-        <p class="tm-foot-note">Historical session distribution only — weekday patterns do not serve as a reliable timing signal.</p>
-      </div>
+      <div class="tm-heatmap-grid tm-heatmap-wide" id="monthlyHeatmap"></div>
+      <div class="tm-card-summary-strip mono" id="monthlySummaryStrip"></div>
     </section>
 
     <!-- STREAKS, GAPS & TREND / DISPERSION SNAPSHOT -->
@@ -302,6 +412,28 @@
         <p class="tm-foot-note">Click anywhere on this card for a plain-English walkthrough of RSI, the 200-day trend line, swing ratio, and daily move buckets.</p>
       </div>
     </section>
+
+    <!-- DEMOTED / COLLAPSED WEEKDAY WIN-RATE MATRIX -->
+    <details class="tm-panel tm-collapse-panel">
+      <summary>
+        <span><strong>Weekday Win-Rate Matrix</strong> <small>(Historical curiosity only — collapsed by default)</small></span>
+        <span class="tm-card-cue">Expand ▾</span>
+      </summary>
+      <div style="margin-top:14px">
+        <div class="tm-section-head">
+          <p class="tm-card-desc" style="margin:0">Share of sessions closing higher on each weekday, paired with average daily return.</p>
+          <div class="tm-head-right-group">
+            <button type="button" class="tm-link-cue" data-drawer-btn="weekday">Read insight →</button>
+            <div class="tm-seg-switch" role="group" aria-label="Weekday window">
+              <button type="button" class="tm-seg-btn is-active" data-wd-mode="1y">1 Year</button>
+              <button type="button" class="tm-seg-btn" data-wd-mode="30d">30 Days</button>
+            </div>
+          </div>
+        </div>
+        <div class="tm-weekday-list" id="weekdayMatrix"></div>
+        <p class="tm-foot-note">Historical session distribution only — weekday patterns do not serve as a reliable timing signal.</p>
+      </div>
+    </details>
   </main>
 
   <!-- SLIDE-OVER INSIGHT DRAWER -->
@@ -335,6 +467,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=5" defer></script>
+  <script src="./app.js?v=6" defer></script>
 </body>
 </html>
