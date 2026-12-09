@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,39 +8,38 @@
   <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/direction-vs-width-market-temperament/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=7" />
-  <link rel="stylesheet" href="/guides/guides.css?v=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/fyf-ui/tokens.css" />
+  <link rel="stylesheet" href="/fyf-ui/components.css" />
 </head>
-<body class="tm-body gd-page">
-  <div class="tm-strip">
-    <div class="tm-strip-inner">
-      <span><strong>Markets Knowledge Library</strong> · Independent Educational Guides for NIFTY 50 &amp; Market Data</span>
-      <span><a href="/">← Back to Live Terminal</a></span>
+<body class="fyf-body">
+  <div class="fyf-strip">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI</a></span>
     </div>
   </div>
-  <header class="tm-header">
-    <div class="tm-header-inner">
-      <a class="tm-brand" href="/">
-        <span class="tm-brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="4" y="19" width="5" height="9" rx="1.5" fill="#9EE6DA"/>
-            <rect x="12.5" y="13" width="5" height="15" rx="1.5" fill="#FAF7F2"/>
-            <rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F59E0B"/>
-            <path d="M5 14L15 8.5L24.5 4" stroke="#9EE6DA" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-        </span>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar">
+      <a class="fyf-brand" href="/">
+        <img src="/fyf-ui/assets/blog-logo.svg" alt="Fund Your Freedom" width="38" height="38" onerror="this.style.display='none'" />
         <span>
-          <strong>Markets</strong>
-          <small>By Fund Your Freedom</small>
+          Markets
+          <span class="fyf-brand-sub">By Fund Your Freedom · NIFTY 50 Terminal</span>
         </span>
       </a>
-      <nav class="gd-nav" aria-label="Library navigation">
-        <a href="/guides/">All Guides</a>
-        <a href="/methodology/">Methodology</a>
-        <a href="/glossary/">Glossary</a>
-        <a class="gd-lang-pill" href="/hi/guides/direction-vs-width-market-temperament/">हिंदी</a>
-      </nav>
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+        <ul class="fyf-nav">
+          <li><a href="/">Live Terminal</a></li>
+          <li><a href="/guides/" aria-current="page">Guides</a></li>
+          <li><a href="/methodology/">Methodology</a></li>
+          <li><a href="/glossary/">Glossary</a></li>
+        </ul>
+        <div class="fyf-lang-toggle" role="group" aria-label="Language toggle">
+          <a href="/guides/direction-vs-width-market-temperament/" class="is-active">English</a>
+          <a href="/hi/guides/direction-vs-width-market-temperament/" class="">हिंदी</a>
+        </div>
+      </div>
     </div>
   </header>
   <main class="gd-main">
@@ -52,11 +51,11 @@
 <h2>Two Axes, Nine Descriptive States</h2>
 <p>Suppose NIFTY 50 rises from 25,000 to 26,000 (+4.0%) against an illustrative 1-year (252-session) average daily range of <strong></strong> (<em></em>):</p>
 <ul>
-<li><strong></strong> Daily ranges average <strong></strong> (≈ 0.61× the 1-year average)—Calm, so <strong></strong>.</li>
-<li><strong></strong> Daily ranges average <strong></strong> (≈ 1.23× the 1-year average)—Elevated, so <strong></strong>.</li>
+<li><strong></strong> Daily ranges average <strong></strong> (about  0.61x the 1-year average)—Calm, so <strong></strong>.</li>
+<li><strong></strong> Daily ranges average <strong></strong> (about  1.23x the 1-year average)—Elevated, so <strong></strong>.</li>
 </ul>
-<p>Width bands compare the 30-day average daily range against the 1-year average: <strong></strong> (< 0.75×), <strong></strong> (0.75× to < 1.5×, active movement rather than a quiet session), and <strong></strong> (≥ 1.5×). Direction is <strong></strong> (≥ +0.5%), <strong></strong> (between −0.5% and +0.5%), or <strong></strong> (≤ −0.5%):</p>
-<div class="tm-table-wrap"><table class="tm-data-table"><thead><tr><th>30-Day Direction</th><th>Calm (< 0.75×)</th><th>Elevated (0.75× to < 1.5×)</th><th>High (≥ 1.5×)</th></tr></thead><tbody><tr><td><strong></strong></td><td>Steady Climb</td><td>Choppy Advance</td><td>Turbulent Rally</td></tr><tr><td><strong></strong></td><td>Quiet Consolidation</td><td>Choppy Sideways</td><td>Volatile Stalemate</td></tr><tr><td><strong></strong></td><td>Quiet Drift</td><td>Choppy Pullback</td><td>Turbulent Selloff</td></tr></tbody></table></div>
+<p>Width bands compare the 30-day average daily range against the 1-year average: <strong></strong> (< 0.75x), <strong></strong> (0.75x to < 1.5x, active movement rather than a quiet session), and <strong></strong> (>= 1.5x). Direction is <strong></strong> (>= +0.5%), <strong></strong> (between −0.5% and +0.5%), or <strong></strong> (<= −0.5%):</p>
+<div class="gd-table-wrap"><table class="gd-table"><thead><tr><th>30-Day Direction</th><th>Calm (< 0.75x)</th><th>Elevated (0.75x to < 1.5x)</th><th>High (>= 1.5x)</th></tr></thead><tbody><tr><td><strong></strong></td><td>Steady Climb</td><td>Choppy Advance</td><td>Turbulent Rally</td></tr><tr><td><strong></strong></td><td>Quiet Consolidation</td><td>Choppy Sideways</td><td>Volatile Stalemate</td></tr><tr><td><strong></strong></td><td>Quiet Drift</td><td>Choppy Pullback</td><td>Turbulent Selloff</td></tr></tbody></table></div>
 <h2>Where It Misleads</h2>
 <p>Because intraday range is <em></em>, width has no plus or minus sign. Wide swings can show up on a rising market (<strong></strong>), so an elevated width label is not automatically a crash signal. Going the other way, a <strong></strong> chip during a 3% dip (<strong></strong>) still means a loss and a <a href=""></a>, so calm width is not the same as safety.</p>
 <h2>Back to the Screen</h2>
@@ -67,17 +66,30 @@
 <hr class="gd-hr"/>
 <p><em></em></p></article>
   </main>
-  <footer class="tm-footer">
-    <div class="tm-footer-inner">
-      <p class="tm-disc">For general educational purposes only. Past performance may or may not be sustained in the future. Not personalised financial, investment, or tax advice.</p>
-      <p class="tm-sub"><strong>Akhilesh Gururani</strong> · AMFI-Registered Mutual Fund Distributor (ARN-76668 · EUIN E-136766) · <code>markets.fundyourfreedom.in</code></p>
+  <footer class="fyf-footer">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <div>
+          <strong style="color:#FFFFFF;font-family:var(--fyf-serif);font-size:1.2rem">Fund Your Freedom</strong>
+          <div style="color:#9EE6DA;font-size:0.85rem">Win Back Your Tomorrows.</div>
+        </div>
+        <div class="fyf-footer-nav">
+          <a href="/">Terminal</a>
+          <a href="/guides/">Guides</a>
+          <a href="/methodology/">Methodology</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="https://fundyourfreedom.in/" target="_blank" rel="noopener">fundyourfreedom.in</a>
+        </div>
+      </div>
+      <div class="fyf-footer-mid">
+        <strong>Akhilesh Gururani</strong> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766 · info@fundyourfreedom.in
+      </div>
+      <div class="fyf-footer-disc">For general educational purposes only. Past performance may or may not be sustained in the future. Not personalised financial, investment, or tax advice.</div>
+      <div class="fyf-footer-bot">
+        <span>markets.fundyourfreedom.in</span>
+        <span>Independent NIFTY 50 Educational Guides</span>
+      </div>
     </div>
   </footer>
-  <script>
-    (function () {
-      var t = localStorage.getItem("fyf_tm_theme");
-      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
-    })();
-  </script>
 </body>
 </html>

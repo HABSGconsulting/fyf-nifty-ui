@@ -24,16 +24,16 @@ Those are two separate axes on the terminal's [2-Axis Market Temperament](/#regi
 
 Suppose NIFTY 50 rises from 25,000 to 26,000 (+4.0%) against an illustrative 1-year (252-session) average daily range of **244 points** (*illustration only; not a forecast*):
 
-- **Stretch A:** Daily ranges average **150 points** (≈ 0.61× the 1-year average)—Calm, so **Steady Climb**.
-- **Stretch B:** Daily ranges average **300 points** (≈ 1.23× the 1-year average)—Elevated, so **Choppy Advance**.
+- **Stretch A:** Daily ranges average **150 points** (about  0.61x the 1-year average)—Calm, so **Steady Climb**.
+- **Stretch B:** Daily ranges average **300 points** (about  1.23x the 1-year average)—Elevated, so **Choppy Advance**.
 
-Width bands compare the 30-day average daily range against the 1-year average: **Calm** (< 0.75×), **Elevated** (0.75× to < 1.5×, active movement rather than a quiet session), and **High** (≥ 1.5×). Direction is **Rising** (≥ +0.5%), **Sideways** (between −0.5% and +0.5%), or **Falling** (≤ −0.5%):
+Width bands compare the 30-day average daily range against the 1-year average: **Calm** (< 0.75x), **Elevated** (0.75x to < 1.5x, active movement rather than a quiet session), and **High** (>= 1.5x). Direction is **Rising** (>= +0.5%), **Sideways** (between −0.5% and +0.5%), or **Falling** (<= −0.5%):
 
-| 30-Day Direction | Calm (< 0.75×) | Elevated (0.75× to < 1.5×) | High (≥ 1.5×) |
+| 30-Day Direction | Calm (< 0.75x) | Elevated (0.75x to < 1.5x) | High (>= 1.5x) |
 | --- | --- | --- | --- |
-| **Rising (≥ +0.5%)** | Steady Climb | Choppy Advance | Turbulent Rally |
+| **Rising (>= +0.5%)** | Steady Climb | Choppy Advance | Turbulent Rally |
 | **Sideways (−0.5% to +0.5%)** | Quiet Consolidation | Choppy Sideways | Volatile Stalemate |
-| **Falling (≤ −0.5%)** | Quiet Drift | Choppy Pullback | Turbulent Selloff |
+| **Falling (<= −0.5%)** | Quiet Drift | Choppy Pullback | Turbulent Selloff |
 
 ## Where It Misleads
 

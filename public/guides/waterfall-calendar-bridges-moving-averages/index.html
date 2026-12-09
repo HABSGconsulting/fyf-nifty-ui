@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,39 +8,38 @@
   <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/waterfall-calendar-bridges-moving-averages/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=7" />
-  <link rel="stylesheet" href="/guides/guides.css?v=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/fyf-ui/tokens.css" />
+  <link rel="stylesheet" href="/fyf-ui/components.css" />
 </head>
-<body class="tm-body gd-page">
-  <div class="tm-strip">
-    <div class="tm-strip-inner">
-      <span><strong>Markets Knowledge Library</strong> · Independent Educational Guides for NIFTY 50 &amp; Market Data</span>
-      <span><a href="/">← Back to Live Terminal</a></span>
+<body class="fyf-body">
+  <div class="fyf-strip">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI</a></span>
     </div>
   </div>
-  <header class="tm-header">
-    <div class="tm-header-inner">
-      <a class="tm-brand" href="/">
-        <span class="tm-brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="4" y="19" width="5" height="9" rx="1.5" fill="#9EE6DA"/>
-            <rect x="12.5" y="13" width="5" height="15" rx="1.5" fill="#FAF7F2"/>
-            <rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F59E0B"/>
-            <path d="M5 14L15 8.5L24.5 4" stroke="#9EE6DA" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-        </span>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar">
+      <a class="fyf-brand" href="/">
+        <img src="/fyf-ui/assets/blog-logo.svg" alt="Fund Your Freedom" width="38" height="38" onerror="this.style.display='none'" />
         <span>
-          <strong>Markets</strong>
-          <small>By Fund Your Freedom</small>
+          Markets
+          <span class="fyf-brand-sub">By Fund Your Freedom · NIFTY 50 Terminal</span>
         </span>
       </a>
-      <nav class="gd-nav" aria-label="Library navigation">
-        <a href="/guides/">All Guides</a>
-        <a href="/methodology/">Methodology</a>
-        <a href="/glossary/">Glossary</a>
-        <a class="gd-lang-pill" href="/hi/guides/waterfall-calendar-bridges-moving-averages/">हिंदी</a>
-      </nav>
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+        <ul class="fyf-nav">
+          <li><a href="/">Live Terminal</a></li>
+          <li><a href="/guides/" aria-current="page">Guides</a></li>
+          <li><a href="/methodology/">Methodology</a></li>
+          <li><a href="/glossary/">Glossary</a></li>
+        </ul>
+        <div class="fyf-lang-toggle" role="group" aria-label="Language toggle">
+          <a href="/guides/waterfall-calendar-bridges-moving-averages/" class="is-active">English</a>
+          <a href="/hi/guides/waterfall-calendar-bridges-moving-averages/" class="">हिंदी</a>
+        </div>
+      </div>
     </div>
   </header>
   <main class="gd-main">
@@ -50,14 +49,14 @@
 <p>That sparks a plain question: <strong></strong></p>
 <p>Both details come directly from how daily closes and rolling averages are constructed.</p>
 <h2>Three Layers on One Chart</h2>
-<figure class="gd-chart-box"><svg viewBox="0 0 680 180" class="gd-svg" role="img" aria-label="30-session waterfall steps with SMA 20 and SMA 200"><line x1="56" y1="152" x2="664" y2="152" stroke="currentColor" stroke-opacity="0.16"/><rect x="59.6" y="52.0" width="13.0" height="2.0" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="79.9" y="53.3" width="13.0" height="7.3" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="100.2" y="60.6" width="13.0" height="2.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="120.4" y="61.4" width="13.0" height="2.0" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="140.7" y="61.4" width="13.0" height="6.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="161.0" y="67.6" width="13.0" height="7.4" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="181.2" y="75.0" width="13.0" height="10.5" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="201.5" y="83.1" width="13.0" height="2.4" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="221.8" y="83.1" width="13.0" height="4.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="242.0" y="87.2" width="13.0" height="14.4" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="262.3" y="96.5" width="13.0" height="5.1" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="282.6" y="93.8" width="13.0" height="2.7" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="302.8" y="89.9" width="13.0" height="3.9" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="323.1" y="86.4" width="13.0" height="3.5" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="343.4" y="86.4" width="13.0" height="4.4" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="363.6" y="84.7" width="13.0" height="6.1" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="383.9" y="84.7" width="13.0" height="19.8" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="404.2" y="100.5" width="13.0" height="4.0" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="424.4" y="100.5" width="13.0" height="18.6" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="444.7" y="119.1" width="13.0" height="3.3" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="465.0" y="122.4" width="13.0" height="4.9" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="485.2" y="127.4" width="13.0" height="10.2" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="505.5" y="130.7" width="13.0" height="6.9" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="525.8" y="119.3" width="13.0" height="11.4" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="546.0" y="119.3" width="13.0" height="8.9" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="566.3" y="128.3" width="13.0" height="19.2" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="586.6" y="132.5" width="13.0" height="14.9" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="606.8" y="132.5" width="13.0" height="8.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="627.1" y="122.1" width="13.0" height="18.5" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="647.4" y="122.1" width="13.0" height="5.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><polyline fill="none" stroke="#0284C7" stroke-width="1.8" points="66.1,40.0 86.4,41.8 106.7,43.8 126.9,45.6 147.2,47.6 167.5,49.8 187.7,52.4 208.0,54.7 228.3,57.2 248.5,60.3 268.8,62.7 289.1,64.8 309.3,67.1 329.6,69.2 349.9,71.5 370.1,73.8 390.4,76.8 410.7,79.2 430.9,82.8 451.2,86.3 471.5,90.0 491.7,93.9 512.0,97.3 532.3,100.2 552.5,103.2 572.8,106.8 593.1,109.2 613.3,112.1 633.6,113.8 653.9,115.1"/><polyline fill="none" stroke="#D97706" stroke-width="2.2" points="66.1,23.1 86.4,23.5 106.7,24.1 126.9,24.6 147.2,25.1 167.5,25.7 187.7,26.4 208.0,27.0 228.3,27.8 248.5,28.5 268.8,29.2 289.1,29.9 309.3,30.6 329.6,31.4 349.9,32.1 370.1,32.8 390.4,33.6 410.7,34.3 430.9,35.2 451.2,36.0 471.5,36.9 491.7,37.8 512.0,38.6 532.3,39.4 552.5,40.3 572.8,41.3 593.1,42.2 613.3,43.0 633.6,43.8 653.9,44.7"/><text x="50" y="24" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.65">24,739</text><text x="50" y="152" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.65">22,143</text><text x="56" y="172" font-size="10" fill="currentColor" fill-opacity="0.65">2026-09-01 (Blue = SMA 20 · Amber = SMA 200)</text><text x="664" y="172" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.65">2026-10-14</text></svg><figcaption>Frozen historical slice (2026-09-01 to 2026-10-14, 30 sessions, NIFTY 50 close-to-close): daily steps vs. SMA 20 (blue) and SMA 200 (amber).</figcaption></figure>
+<figure class="gd-chart-box"><svg viewBox="0 0 680 180" class="gd-svg" role="img" aria-label="30-session waterfall steps with SMA 20 and SMA 200"><line x1="58" y1="152" x2="664" y2="152" stroke="currentColor" stroke-opacity="0.16"/><rect x="61.6" y="52.0" width="12.9" height="2.0" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="81.8" y="53.3" width="12.9" height="7.3" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="102.0" y="60.6" width="12.9" height="2.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="122.2" y="61.4" width="12.9" height="2.0" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="142.4" y="61.4" width="12.9" height="6.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="162.6" y="67.6" width="12.9" height="7.4" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="182.8" y="75.0" width="12.9" height="10.5" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="203.0" y="83.1" width="12.9" height="2.4" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="223.2" y="83.1" width="12.9" height="4.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="243.4" y="87.2" width="12.9" height="14.4" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="263.6" y="96.5" width="12.9" height="5.1" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="283.8" y="93.8" width="12.9" height="2.7" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="304.0" y="89.9" width="12.9" height="3.9" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="324.2" y="86.4" width="12.9" height="3.5" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="344.4" y="86.4" width="12.9" height="4.4" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="364.6" y="84.7" width="12.9" height="6.1" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="384.8" y="84.7" width="12.9" height="19.8" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="405.0" y="100.5" width="12.9" height="4.0" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="425.2" y="100.5" width="12.9" height="18.6" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="445.4" y="119.1" width="12.9" height="3.3" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="465.6" y="122.4" width="12.9" height="4.9" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="485.8" y="127.4" width="12.9" height="10.2" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="506.0" y="130.7" width="12.9" height="6.9" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="526.2" y="119.3" width="12.9" height="11.4" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="546.4" y="119.3" width="12.9" height="8.9" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="566.6" y="128.3" width="12.9" height="19.2" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="586.8" y="132.5" width="12.9" height="14.9" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="607.0" y="132.5" width="12.9" height="8.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><rect x="627.2" y="122.1" width="12.9" height="18.5" rx="1.5" fill="#15803D" fill-opacity="0.82"/><rect x="647.4" y="122.1" width="12.9" height="5.1" rx="1.5" fill="#DC2626" fill-opacity="0.82"/><polyline fill="none" stroke="#0284C7" stroke-width="1.8" points="68.1,40.0 88.3,41.8 108.5,43.8 128.7,45.6 148.9,47.6 169.1,49.8 189.3,52.4 209.5,54.7 229.7,57.2 249.9,60.3 270.1,62.7 290.3,64.8 310.5,67.1 330.7,69.2 350.9,71.5 371.1,73.8 391.3,76.8 411.5,79.2 431.7,82.8 451.9,86.3 472.1,90.0 492.3,93.9 512.5,97.3 532.7,100.2 552.9,103.2 573.1,106.8 593.3,109.2 613.5,112.1 633.7,113.8 653.9,115.1"/><polyline fill="none" stroke="#D97706" stroke-width="2.2" points="68.1,23.1 88.3,23.5 108.5,24.1 128.7,24.6 148.9,25.1 169.1,25.7 189.3,26.4 209.5,27.0 229.7,27.8 249.9,28.5 270.1,29.2 290.3,29.9 310.5,30.6 330.7,31.4 350.9,32.1 371.1,32.8 391.3,33.6 411.5,34.3 431.7,35.2 451.9,36.0 472.1,36.9 492.3,37.8 512.5,38.6 532.7,39.4 552.9,40.3 573.1,41.3 593.3,42.2 613.5,43.0 633.7,43.8 653.9,44.7"/><text x="52" y="24" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">24,739</text><text x="52" y="152" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">22,143</text><text x="58" y="172" font-size="10" fill="currentColor" fill-opacity="0.7">2026-09-01 (Blue = SMA 20, Amber = SMA 200)</text><text x="664" y="172" text-anchor="end" font-size="10" fill="currentColor" fill-opacity="0.7">2026-10-14</text></svg><figcaption>Frozen historical slice (2026-09-01 to 2026-10-14, 30 sessions, NIFTY 50 close-to-close): daily steps vs. SMA 20 (blue) and SMA 200 (amber).</figcaption></figure>
 <ul>
 <li><strong></strong> Unlike a plain daily-change bar chart where every bar starts at zero, each <a href=""></a> step starts at the <strong></strong> and ends at <strong></strong> (<a href=""></a>), showing whether a month's move came from steady steps or one or two large days.</li>
 <li><strong></strong> Thin horizontal lines bridge Saturdays, Sundays, and NSE holidays so elapsed calendar time stays honest. Because the waterfall plots close-to-close steps rather than opening prices, Monday's bar starts at Friday's close and already contains any weekend news inside that single step.</li>
 <li><strong></strong> Each <a href=""></a> is the unweighted mean of the last <em></em> closes. Over 30 sessions, <code>SMA 200</code> looks nearly flat because of <strong></strong>:</li>
 </ul>
-<div class="tm-table-wrap"><table class="tm-data-table"><thead><tr><th>Average</th><th>Weight of Each New Close</th><th>Share of Inputs Replaced in 30 Sessions</th></tr></thead><tbody><tr><td><strong></strong></td><td>5.0% (1 ÷ 20)</td><td>100% (all 20 closes replaced)</td></tr><tr><td><strong></strong></td><td>2.0% (1 ÷ 50)</td><td>60% (30 of 50 closes replaced)</td></tr><tr><td><strong></strong></td><td>0.5% (1 ÷ 200)</td><td>15% (keeps 170 of 200 old closes)</td></tr></tbody></table></div>
-<p>Suppose today closes <strong></strong> than the close dropping off from 200 trading days ago—roughly an 8% difference over ten months on an illustrative 25,000 index (<em></em>). <code>SMA 200</code> shifts by just <code>2,000 ÷ 200 = 10 points</code> a day—or roughly 300 points (~1.2%) across 30 sessions <em></em>. Because the vertical axis scales to the visible 30-day range, a 1.2% drift looks nearly flat—and if <code>SMA 200</code> sits far from current prices, it lies outside the visible vertical frame.</p>
+<div class="gd-table-wrap"><table class="gd-table"><thead><tr><th>Average</th><th>Weight of Each New Close</th><th>Share of Inputs Replaced in 30 Sessions</th></tr></thead><tbody><tr><td><strong></strong></td><td>5.0% (1 / 20)</td><td>100% (all 20 closes replaced)</td></tr><tr><td><strong></strong></td><td>2.0% (1 / 50)</td><td>60% (30 of 50 closes replaced)</td></tr><tr><td><strong></strong></td><td>0.5% (1 / 200)</td><td>15% (keeps 170 of 200 old closes)</td></tr></tbody></table></div>
+<p>Suppose today closes <strong></strong> than the close dropping off from 200 trading days ago—roughly an 8% difference over ten months on an illustrative 25,000 index (<em></em>). <code>SMA 200</code> shifts by just <code>2,000 / 200 = 10 points</code> a day—or roughly 300 points (~1.2%) across 30 sessions <em></em>. Because the vertical axis scales to the visible 30-day range, a 1.2% drift looks nearly flat—and if <code>SMA 200</code> sits far from current prices, it lies outside the visible vertical frame.</p>
 <h2>Where Moving Averages Mislead</h2>
 <p>Every moving average is a <strong></strong>: it lags turning points, crossing only <em></em> a trend has already shifted, and in sideways markets daily closes repeatedly hop above and below <code>SMA 20</code> and <code>SMA 50</code> in false whipsaws. Treat moving averages as descriptive reference lines, never as support walls or buy/sell cues.</p>
 <h2>Back to the Forward</h2>
@@ -68,17 +67,30 @@
 <hr class="gd-hr"/>
 <p><em></em></p></article>
   </main>
-  <footer class="tm-footer">
-    <div class="tm-footer-inner">
-      <p class="tm-disc">For general educational purposes only. Past performance may or may not be sustained in the future. Not personalised financial, investment, or tax advice.</p>
-      <p class="tm-sub"><strong>Akhilesh Gururani</strong> · AMFI-Registered Mutual Fund Distributor (ARN-76668 · EUIN E-136766) · <code>markets.fundyourfreedom.in</code></p>
+  <footer class="fyf-footer">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <div>
+          <strong style="color:#FFFFFF;font-family:var(--fyf-serif);font-size:1.2rem">Fund Your Freedom</strong>
+          <div style="color:#9EE6DA;font-size:0.85rem">Win Back Your Tomorrows.</div>
+        </div>
+        <div class="fyf-footer-nav">
+          <a href="/">Terminal</a>
+          <a href="/guides/">Guides</a>
+          <a href="/methodology/">Methodology</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="https://fundyourfreedom.in/" target="_blank" rel="noopener">fundyourfreedom.in</a>
+        </div>
+      </div>
+      <div class="fyf-footer-mid">
+        <strong>Akhilesh Gururani</strong> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766 · info@fundyourfreedom.in
+      </div>
+      <div class="fyf-footer-disc">For general educational purposes only. Past performance may or may not be sustained in the future. Not personalised financial, investment, or tax advice.</div>
+      <div class="fyf-footer-bot">
+        <span>markets.fundyourfreedom.in</span>
+        <span>Independent NIFTY 50 Educational Guides</span>
+      </div>
     </div>
   </footer>
-  <script>
-    (function () {
-      var t = localStorage.getItem("fyf_tm_theme");
-      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
-    })();
-  </script>
 </body>
 </html>

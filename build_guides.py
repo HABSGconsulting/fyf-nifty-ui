@@ -10,13 +10,13 @@ RELATED_JSON = ROOT / "data" / "guide_related_posts.json"
 GUIDES_META = [
     {"num": 1, "slug": "what-is-nifty-50", "title": "What the NIFTY 50 Actually Is", "track": "Foundations", "brief": "How companies enter the index, free-float weighting, and why a few large stocks can drive much of its movement."},
     {"num": 2, "slug": "absolute-cagr-xirr", "title": "How to Read a Return: Absolute, CAGR and XIRR", "track": "Foundations", "brief": "The same investment measured three ways, and when each one can mislead."},
-    {"num": 3, "slug": "daily-standard-deviation-sigma", "title": "Routine Noise vs Real Moves: Reading Daily Standard Deviation", "track": "Foundations", "brief": "Why most daily moves sit inside ±1σ and represent ordinary background motion."},
+    {"num": 3, "slug": "daily-standard-deviation-sigma", "title": "Routine Noise vs Real Moves: Reading Daily Standard Deviation", "track": "Foundations", "brief": "Why most daily moves sit inside +/- 1 sigma and represent ordinary background motion."},
     {"num": 4, "slug": "direction-vs-width-market-temperament", "title": "Direction vs Width: Why 'Elevated Swings' Doesn't Mean a Falling Market", "track": "Volatility & Risk", "brief": "Elevated volatility describes how wide intraday moves are, not which way the market is heading."},
     {"num": 5, "slug": "implied-vs-realised-volatility-india-vix", "title": "Implied vs Realised Volatility: What India VIX Actually Measures", "track": "Volatility & Risk", "brief": "How options-implied expectations compare with the last 30 days of actual movement."},
     {"num": 6, "slug": "futures-hedgers-speculators-arbitrageurs", "title": "Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market", "track": "Volatility & Risk", "brief": "How four market participants interact, how direction-hedged spreads keep cash and futures aligned, and why basis is not risk-free."},
     {"num": 7, "slug": "bogle-return-decomposition", "title": "Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts", "track": "Returns & Compounding", "brief": "Splitting index returns into corporate profit growth, dividends, and changes in the P/E multiple."},
     {"num": 8, "slug": "price-index-vs-tri-dividend-yield", "title": "Price Index vs Total Return (TRI) and Dividend Yield Traps", "track": "Returns & Compounding", "brief": "Why price-only charts understate long-term compounding, and when a rising dividend yield reflects falling prices."},
-    {"num": 9, "slug": "real-returns-inflation", "title": "Real Returns: What Inflation Does to ₹1 Lakh", "track": "Returns & Compounding", "brief": "Nominal and inflation-adjusted growth compared over long periods."},
+    {"num": 9, "slug": "real-returns-inflation", "title": "Real Returns: What Inflation Does to Rs 1 Lakh", "track": "Returns & Compounding", "brief": "Nominal and inflation-adjusted growth compared over long periods."},
     {"num": 10, "slug": "rolling-returns-and-sip-xirr", "title": "Why Rolling Distributions and SIP XIRR Beat Point-to-Point Charts", "track": "Returns & Compounding", "brief": "Replacing start-date luck with the full historical distribution of lump-sum and monthly SIP outcomes."},
     {"num": 11, "slug": "underwater-curves-intra-year-drawdowns", "title": "Underwater Curves and Intra-Year Dips: The Admission Price of Equity", "track": "Volatility & Risk", "brief": "Why temporary pullbacks inside positive calendar years are routine terrain rather than anomalies."},
     {"num": 12, "slug": "cost-of-missing-best-days", "title": "Why the Best and Worst Market Days Cluster Together", "track": "Returns & Compounding", "brief": "The behavioural cost of stepping out during turbulent weeks when large up-days and down-days occur close together."},
@@ -32,7 +32,7 @@ GUIDES_META = [
 
 GLOSSARY_TERMS = [
     ("standard-deviation", "Standard Deviation", "मानक विचलन", "How far daily percentage changes typically spread around their average over a chosen window (252 sessions on the terminal).", "daily-standard-deviation-sigma"),
-    ("sigma", "Sigma (σ)", "सिग्मा (σ)", "Standard-deviation units used to gauge whether a daily move is routine (±1σ), notable (1σ–2σ), or an outlier (>2σ).", "daily-standard-deviation-sigma"),
+    ("sigma", "Sigma", "सिग्मा", "Standard-deviation units used to gauge whether a daily move is routine (+/- 1 sigma), notable (1 to 2 sigma), or an outlier (> 2 sigma).", "daily-standard-deviation-sigma"),
     ("fat-tails", "Fat Tails", "भारी पूँछ", "When extreme market moves occur more often than a textbook bell curve predicts.", "daily-standard-deviation-sigma"),
     ("market-cap-weighting", "Market-Cap Weighting", "बाजार पूंजीकरण भार", "Assigning index weights in proportion to constituent market value rather than equal shares.", "what-is-nifty-50"),
     ("free-float", "Free-Float Market Cap", "मुक्त-प्रवाह बाजार पूंजीकरण", "Index weighting based only on shares readily available to public investors, excluding locked-in holdings.", "what-is-nifty-50"),
@@ -114,7 +114,7 @@ def md_to_html(body: str) -> str:
             for r in body_rows:
                 cells = [c.strip() for c in r.strip("|").split("|")]
                 tbody_html.append("<tr>" + "".join("<td>" + inline_md(c) + "</td>" for c in cells) + "</tr>")
-            out.append('<div class="tm-table-wrap"><table class="tm-data-table">' + thead + "<tbody>" + "".join(tbody_html) + "</tbody></table></div>")
+            out.append('<div class="gd-table-wrap"><table class="gd-table">' + thead + "<tbody>" + "".join(tbody_html) + "</tbody></table></div>")
         in_table = False
         table_rows = []
 
@@ -172,23 +172,32 @@ def md_to_html(body: str) -> str:
     return "\n".join(out)
 
 
-def page_shell(title, description, canonical, body_inner, is_hi=False, alt_url="/"):
+def fyf_page_shell(title, description, canonical, body_inner, is_hi=False, en_url="/guides/", hi_url="/hi/guides/"):
     lang_attr = "hi" if is_hi else "en"
-    brand_sub = "फ़ंड योर फ़्रीडम द्वारा" if is_hi else "By Fund Your Freedom"
-    hub_lbl = "सभी मार्गदर्शिकाएँ" if is_hi else "All Guides"
-    meth_lbl = "कार्यप्रणाली" if is_hi else "Methodology"
-    gloss_lbl = "शब्दकोश" if is_hi else "Glossary"
-    hub_href = "/hi/guides/" if is_hi else "/guides/"
+    arn_text = (
+        "<b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766"
+        if is_hi else
+        "<b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766"
+    )
+    verify_lbl = "AMFI पर ARN सत्यापित करें" if is_hi else "Verify ARN on AMFI"
+    brand_title = "Markets" if not is_hi else "बाजार मार्गदर्शिका"
+    brand_sub = "By Fund Your Freedom · NIFTY 50 Terminal" if not is_hi else "फ़ंड योर फ़्रीडम · निफ्टी 50 टर्मिनल"
+    nav_term = "Live Terminal" if not is_hi else "लाइव टर्मिनल"
+    nav_guides = "Guides" if not is_hi else "मार्गदर्शिकाएँ"
+    nav_meth = "Methodology" if not is_hi else "कार्यप्रणाली"
+    nav_gloss = "Glossary" if not is_hi else "शब्दकोश"
+    guides_href = "/hi/guides/" if is_hi else "/guides/"
     meth_href = "/hi/methodology/" if is_hi else "/methodology/"
     gloss_href = "/hi/glossary/" if is_hi else "/glossary/"
-    switch_lbl = "English" if is_hi else "हिंदी"
-    disc = (
+    en_cls = "" if is_hi else " is-active"
+    hi_cls = " is-active" if is_hi else ""
+    disc_txt = (
         "यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है। पिछला प्रदर्शन भविष्य में भी बना रहे, यह आवश्यक नहीं है। यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।"
         if is_hi else
         "For general educational purposes only. Past performance may or may not be sustained in the future. Not personalised financial, investment, or tax advice."
     )
     return f"""<!DOCTYPE html>
-<html lang="{lang_attr}" data-theme="light">
+<html lang="{lang_attr}">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -197,56 +206,68 @@ def page_shell(title, description, canonical, body_inner, is_hi=False, alt_url="
   <link rel="canonical" href="{html.escape(canonical)}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=7" />
-  <link rel="stylesheet" href="/guides/guides.css?v=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/fyf-ui/tokens.css" />
+  <link rel="stylesheet" href="/fyf-ui/components.css" />
 </head>
-<body class="tm-body gd-page">
-  <div class="tm-strip">
-    <div class="tm-strip-inner">
-      <span><strong>Markets Knowledge Library</strong> · Independent Educational Guides for NIFTY 50 &amp; Market Data</span>
-      <span><a href="/">← Back to Live Terminal</a></span>
+<body class="fyf-body">
+  <div class="fyf-strip">
+    <div class="fyf-wrap">
+      <span>{arn_text}</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">{verify_lbl}</a></span>
     </div>
   </div>
-  <header class="tm-header">
-    <div class="tm-header-inner">
-      <a class="tm-brand" href="/">
-        <span class="tm-brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="4" y="19" width="5" height="9" rx="1.5" fill="#9EE6DA"/>
-            <rect x="12.5" y="13" width="5" height="15" rx="1.5" fill="#FAF7F2"/>
-            <rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F59E0B"/>
-            <path d="M5 14L15 8.5L24.5 4" stroke="#9EE6DA" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-        </span>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar">
+      <a class="fyf-brand" href="/">
+        <img src="/fyf-ui/assets/blog-logo.svg" alt="Fund Your Freedom" width="38" height="38" onerror="this.style.display='none'" />
         <span>
-          <strong>Markets</strong>
-          <small>{html.escape(brand_sub)}</small>
+          {html.escape(brand_title)}
+          <span class="fyf-brand-sub">{html.escape(brand_sub)}</span>
         </span>
       </a>
-      <nav class="gd-nav" aria-label="Library navigation">
-        <a href="{hub_href}">{hub_lbl}</a>
-        <a href="{meth_href}">{meth_lbl}</a>
-        <a href="{gloss_href}">{gloss_lbl}</a>
-        <a class="gd-lang-pill" href="{html.escape(alt_url)}">{switch_lbl}</a>
-      </nav>
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+        <ul class="fyf-nav">
+          <li><a href="/">{nav_term}</a></li>
+          <li><a href="{guides_href}" aria-current="page">{nav_guides}</a></li>
+          <li><a href="{meth_href}">{nav_meth}</a></li>
+          <li><a href="{gloss_href}">{nav_gloss}</a></li>
+        </ul>
+        <div class="fyf-lang-toggle" role="group" aria-label="Language toggle">
+          <a href="{html.escape(en_url)}" class="{en_cls.strip()}">English</a>
+          <a href="{html.escape(hi_url)}" class="{hi_cls.strip()}">हिंदी</a>
+        </div>
+      </div>
     </div>
   </header>
   <main class="gd-main">
     {body_inner}
   </main>
-  <footer class="tm-footer">
-    <div class="tm-footer-inner">
-      <p class="tm-disc">{html.escape(disc)}</p>
-      <p class="tm-sub"><strong>Akhilesh Gururani</strong> · AMFI-Registered Mutual Fund Distributor (ARN-76668 · EUIN E-136766) · <code>markets.fundyourfreedom.in</code></p>
+  <footer class="fyf-footer">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <div>
+          <strong style="color:#FFFFFF;font-family:var(--fyf-serif);font-size:1.2rem">Fund Your Freedom</strong>
+          <div style="color:#9EE6DA;font-size:0.85rem">Win Back Your Tomorrows.</div>
+        </div>
+        <div class="fyf-footer-nav">
+          <a href="/">Terminal</a>
+          <a href="{guides_href}">Guides</a>
+          <a href="{meth_href}">Methodology</a>
+          <a href="{gloss_href}">Glossary</a>
+          <a href="https://fundyourfreedom.in/" target="_blank" rel="noopener">fundyourfreedom.in</a>
+        </div>
+      </div>
+      <div class="fyf-footer-mid">
+        <strong>Akhilesh Gururani</strong> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766 · info@fundyourfreedom.in
+      </div>
+      <div class="fyf-footer-disc">{html.escape(disc_txt)}</div>
+      <div class="fyf-footer-bot">
+        <span>markets.fundyourfreedom.in</span>
+        <span>Independent NIFTY 50 Educational Guides</span>
+      </div>
     </div>
   </footer>
-  <script>
-    (function () {{
-      var t = localStorage.getItem("fyf_tm_theme");
-      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
-    }})();
-  </script>
 </body>
 </html>
 """
@@ -259,41 +280,6 @@ def write_page(rel_html_path: str, content_str: str):
 
 
 def main():
-    guides_css = """
-.gd-nav { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.gd-nav a { color: var(--body); text-decoration: none; font-size: 13px; font-weight: 600; }
-.gd-nav a:hover { color: var(--teal); }
-.gd-lang-pill { padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border-hi); background: var(--surface-2); font-size: 12px !important; }
-.gd-main { max-width: 820px; margin: 26px auto 52px; padding: 0 18px; }
-.gd-article { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 30px 34px; box-shadow: var(--shadow-sm); }
-.gd-meta-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 11.5px; color: var(--muted); margin-bottom: 14px; }
-.gd-badge { padding: 2px 9px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); font-weight: 700; color: var(--teal); }
-.gd-article h1 { font-family: var(--font-serif); font-size: clamp(26px, 3.6vw, 35px); line-height: 1.2; margin: 0 0 12px; color: var(--ink); }
-.gd-article h2 { font-family: var(--font-serif); font-size: 22px; line-height: 1.3; margin: 28px 0 10px; color: var(--ink); }
-.gd-article h3 { font-size: 16px; font-weight: 700; margin: 20px 0 8px; color: var(--ink); }
-.gd-article p { font-size: 16px; line-height: 1.72; color: var(--body); margin: 0 0 14px; }
-.gd-article ul { margin: 0 0 16px 22px; color: var(--body); }
-.gd-article li { font-size: 15.5px; line-height: 1.65; margin-bottom: 6px; }
-.gd-hr { border: 0; border-top: 1px solid var(--border); margin: 24px 0; }
-.gd-chart-box { margin: 18px 0; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
-.gd-svg { width: 100%; height: auto; display: block; color: var(--ink); }
-.gd-chart-box figcaption { font-size: 12px; color: var(--muted); margin-top: 8px; line-height: 1.45; }
-.gd-study-box { margin-top: 24px; padding: 18px 20px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border-hi); }
-.gd-study-box h3 { margin: 0 0 8px; font-size: 15px; }
-.gd-study-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
-.gd-study-list a { font-weight: 600; color: var(--teal); text-decoration: none; }
-.gd-study-list a:hover { text-decoration: underline; }
-.gd-study-track { font-size: 11px; color: var(--muted); margin-left: 6px; }
-.gd-hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 16px; }
-.gd-hub-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
-.gd-hub-card h3 { margin: 6px 0 6px; font-size: 16px; }
-.gd-hub-card p { font-size: 13.5px; color: var(--body); line-height: 1.5; margin: 0 0 10px; }
-.gd-tag-live { font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--gain-soft); color: var(--gain); }
-.gd-tag-plan { font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
-@media (max-width: 680px) { .gd-article { padding: 20px 18px; } }
-"""
-    write_page("guides/guides.css", guides_css.lstrip())
-
     related_data = {}
     if RELATED_JSON.is_file():
         try:
@@ -311,7 +297,7 @@ def main():
 
         hi_md_path = CONTENT_GUIDES / f"{slug}.hi.md"
         has_hi = hi_md_path.is_file()
-        alt_en_to_hi = f"/hi/guides/{slug}/" if has_hi else "/hi/guides/"
+        hi_target = f"/hi/guides/{slug}/" if has_hi else "/hi/guides/"
 
         rel_items = related_data.get(slug, [])
         study_en_html = ""
@@ -323,18 +309,19 @@ def main():
                     sep = "&" if "?" in u else "?"
                     u_reader = f"{u}{sep}mode=reader"
                     tr = html.escape(str(it.get("track_label", "Study Note")))
-                    lis.append(f'<li><a href="{html.escape(u_reader)}">{html.escape(it.get("title", "Read Companion Post"))} →</a><span class="gd-study-track">({tr})</span></li>')
+                    lis.append(f'<li><a href="{html.escape(u_reader)}">{html.escape(it.get("title", "Read Companion Post"))}</a> <span>({tr})</span></li>')
             if lis:
-                study_en_html = f'<section class="gd-study-box"><h3>Go Deeper in The Study</h3><ul class="gd-study-list">{"".join(lis)}</ul></section>'
+                study_en_html = f'<section class="gd-hub-card" style="margin-top:20px"><h3>Go Deeper in The Study</h3><ul>{"".join(lis)}</ul></section>'
 
         meta_bar_en = f'<div class="gd-meta-bar"><span class="gd-badge">{html.escape(g["track"])}</span><span>Terminal: <a href="{html.escape(meta_en.get("terminal_anchor", "/"))}">{html.escape(meta_en.get("terminal_section", "Live View"))}</a></span><span>· Reviewed {html.escape(meta_en.get("last_reviewed", "2026-12-09"))}</span></div>'
-        page_en = page_shell(
+        page_en = fyf_page_shell(
             title=f'{meta_en.get("title", g["title"])} — Markets by Fund Your Freedom',
             description=meta_en.get("description", g["brief"]),
             canonical=meta_en.get("canonical", f"https://markets.fundyourfreedom.in/guides/{slug}/"),
             body_inner=f'<article class="gd-article">{meta_bar_en}{html_body_en}{study_en_html}</article>',
             is_hi=False,
-            alt_url=alt_en_to_hi,
+            en_url=f"/guides/{slug}/",
+            hi_url=hi_target,
         )
         write_page(f"guides/{slug}/index.html", page_en)
 
@@ -342,13 +329,14 @@ def main():
             meta_hi, body_hi = parse_frontmatter(hi_md_path.read_text(encoding="utf-8"))
             html_body_hi = md_to_html(body_hi)
             meta_bar_hi = f'<div class="gd-meta-bar"><span class="gd-badge">{html.escape(g["track"])}</span><span>टर्मिनल: <a href="{html.escape(meta_hi.get("terminal_anchor", "/"))}">{html.escape(meta_hi.get("terminal_section", "Live View"))}</a></span><span>· समीक्षा {html.escape(meta_hi.get("last_reviewed", "2026-12-09"))}</span></div>'
-            page_hi = page_shell(
+            page_hi = fyf_page_shell(
                 title=f'{meta_hi.get("title", g["title"])} — Markets by Fund Your Freedom',
                 description=meta_hi.get("description", g["brief"]),
                 canonical=meta_hi.get("canonical", f"https://markets.fundyourfreedom.in/hi/guides/{slug}/"),
                 body_inner=f'<article class="gd-article">{meta_bar_hi}{html_body_hi}</article>',
                 is_hi=True,
-                alt_url=f"/guides/{slug}/",
+                en_url=f"/guides/{slug}/",
+                hi_url=f"/hi/guides/{slug}/",
             )
             write_page(f"hi/guides/{slug}/index.html", page_hi)
 
@@ -357,19 +345,19 @@ def main():
         s = g["slug"]
         live_en = (CONTENT_GUIDES / f"{s}.md").is_file()
         live_hi = (CONTENT_GUIDES / f"{s}.hi.md").is_file()
-        tag_en = '<span class="gd-tag-live">Live</span>' if live_en else '<span class="gd-tag-plan">Roadmap</span>'
+        tag_en = '<span class="gd-tag-live">Wave A Live</span>' if live_en else '<span class="gd-tag-plan">Upcoming</span>'
         href_en = f"/guides/{s}/" if live_en else "/guides/"
         cards_en.append(f'<div class="gd-hub-card"><div><span class="gd-badge">Guide {g["num"]} · {html.escape(g["track"])}</span> {tag_en}</div><h3><a href="{href_en}" style="color:inherit;text-decoration:none">{html.escape(g["title"])}</a></h3><p>{html.escape(g["brief"])}</p></div>')
 
-        tag_hi = '<span class="gd-tag-live">उपलब्ध (हिन्दी)</span>' if live_hi else ('<span class="gd-tag-live">अंग्रेज़ी में उपलब्ध</span>' if live_en else '<span class="gd-tag-plan">आगामी</span>')
+        tag_hi = '<span class="gd-tag-live">उपलब्ध</span>' if live_hi else ('<span class="gd-tag-live">अंग्रेज़ी में उपलब्ध</span>' if live_en else '<span class="gd-tag-plan">आगामी</span>')
         href_hi = f"/hi/guides/{s}/" if live_hi else (f"/guides/{s}/" if live_en else "/hi/guides/")
         cards_hi.append(f'<div class="gd-hub-card"><div><span class="gd-badge">मार्गदर्शिका {g["num"]}</span> {tag_hi}</div><h3><a href="{href_hi}" style="color:inherit;text-decoration:none">{html.escape(g["title"])}</a></h3><p>{html.escape(g["brief"])}</p></div>')
 
     hub_en_inner = f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">20-Guide Curriculum</span><span>Wave A (8 Guides) Live</span></div><h1>Markets Knowledge Guides</h1><p>Evergreen, non-advisory guides showing how to read NIFTY 50 price action, volatility, drawdowns, valuation context, and market mechanics alongside the live terminal.</p><div class="gd-hub-grid">{"".join(cards_en)}</div></article>'
-    write_page("guides/index.html", page_shell("Markets Guides — By Fund Your Freedom", "20-guide curriculum explaining NIFTY 50 data, volatility, drawdowns, and valuation mechanics.", "https://markets.fundyourfreedom.in/guides/", hub_en_inner, False, "/hi/guides/"))
+    write_page("guides/index.html", fyf_page_shell("Markets Guides — By Fund Your Freedom", "20-guide curriculum explaining NIFTY 50 data, volatility, drawdowns, and valuation mechanics.", "https://markets.fundyourfreedom.in/guides/", hub_en_inner, False, "/guides/", "/hi/guides/"))
 
     hub_hi_inner = f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">20-मार्गदर्शिका पाठ्यक्रम</span><span>शुद्ध हिन्दी</span></div><h1>बाजार ज्ञान मार्गदर्शिकाएँ</h1><p>निफ्टी 50 आँकड़ों, अस्थिरता, शिखर से गिरावट और मूल्यांकन संदर्भ को समझने के लिए स्वतंत्र शैक्षिक मार्गदर्शिकाएँ।</p><div class="gd-hub-grid">{"".join(cards_hi)}</div></article>'
-    write_page("hi/guides/index.html", page_shell("बाजार ज्ञान मार्गदर्शिकाएँ — By Fund Your Freedom", "निफ्टी 50 आँकड़ों और बाजार कार्यप्रणाली पर मार्गदर्शिकाएँ।", "https://markets.fundyourfreedom.in/hi/guides/", hub_hi_inner, True, "/guides/"))
+    write_page("hi/guides/index.html", fyf_page_shell("बाजार ज्ञान मार्गदर्शिकाएँ — By Fund Your Freedom", "निफ्टी 50 आँकड़ों और बाजार कार्यप्रणाली पर मार्गदर्शिकाएँ।", "https://markets.fundyourfreedom.in/hi/guides/", hub_hi_inner, True, "/guides/", "/hi/guides/"))
 
     meth_en = """<article class="gd-article">
       <div class="gd-meta-bar"><span class="gd-badge">Methodology &amp; Audit Trail</span><span>Reviewed 2026-12-09</span></div>
@@ -378,15 +366,15 @@ def main():
       <h2>Key Formulas &amp; Windows</h2>
       <ul>
         <li><strong>Sigma Normalcy Band:</strong> Compares today's daily percentage return against the 1-year (252-session) sample standard deviation of daily returns.</li>
-        <li><strong>2-Axis Market Temperament:</strong> Pairs 30-session net percentage direction (Rising ≥ +0.5%, Sideways between −0.5% and +0.5%, Falling ≤ −0.5%) with 30-session average intraday range relative to the 252-session average (Calm &lt; 0.75×, Elevated 0.75×–&lt;1.5×, High ≥ 1.5×).</li>
-        <li><strong>Drawdown &amp; Missing Best Days Archive (17 September 2007 to 7 December 2026):</strong> Intra-year drawdowns measure peak-to-trough declines within each calendar year (2008–2025: 15/18 positive years, 14/15 with ≥5% dips, −12.7% median); ATH recovery measures calendar days from prior peak to a new high. Missing Best Days evaluates 2,520-session (~10Y at 252 sessions/year) and 3,780-session (~15Y) price-index windows and counts top-10 gain days within 14 calendar days of top-10 loss days.</li>
-        <li><strong>Valuation Context (Post-March 2021):</strong> Evaluates P/E, P/B, and Dividend Yield from April 2021 onward to avoid blending standalone and consolidated earnings baselines, using four neutral percentile bands (Compressed &lt;25th, Near Median 25–60th, Above Median 60–85th, Historically Stretched &gt;85th).</li>
+        <li><strong>2-Axis Market Temperament:</strong> Pairs 30-session net percentage direction (Rising &gt;= +0.5%, Sideways between -0.5% and +0.5%, Falling &lt;= -0.5%) with 30-session average intraday range relative to the 252-session average (Calm &lt; 0.75x, Elevated 0.75x to &lt; 1.5x, High &gt;= 1.5x).</li>
+        <li><strong>Drawdown &amp; Missing Best Days Archive (17 September 2007 to 7 December 2026):</strong> Intra-year drawdowns measure peak-to-trough declines within each calendar year (2008-2025: 15/18 positive years, 14/15 with &gt;=5% dips, -12.7% median); ATH recovery measures calendar days from prior peak to a new high. Missing Best Days evaluates 2,520-session (~10Y at 252 sessions/year) and 3,780-session (~15Y) price-index windows and counts top-10 gain days within 14 calendar days of top-10 loss days.</li>
+        <li><strong>Valuation Context (Post-March 2021):</strong> Evaluates P/E, P/B, and Dividend Yield from April 2021 onward to avoid blending standalone and consolidated earnings baselines, using four neutral percentile bands (Compressed &lt;25th, Near Median 25-60th, Above Median 60-85th, Historically Stretched &gt;85th).</li>
         <li><strong>Volatility Cone &amp; Risk-Adjusted Ratios:</strong> Realized volatility across 21-, 63-, 126-, and 252-session windows; 1Y/3Y/5Y Sharpe and Sortino computed against an explicit 6.5% annualized risk-free proxy on price-index closes.</li>
       </ul>
       <h2>Non-Advisory Boundary</h2>
       <p>All tools and guides are strictly educational and descriptive. Nothing on this site is personalised investment, tax, or legal advice, nor a recommendation to buy, sell, or hold any security or scheme.</p>
     </article>"""
-    write_page("methodology/index.html", page_shell("Methodology — Markets by Fund Your Freedom", "Data sources, formulas, windows, and non-advisory boundaries for Markets Terminal.", "https://markets.fundyourfreedom.in/methodology/", meth_en, False, "/hi/methodology/"))
+    write_page("methodology/index.html", fyf_page_shell("Methodology — Markets by Fund Your Freedom", "Data sources, formulas, windows, and non-advisory boundaries for Markets Terminal.", "https://markets.fundyourfreedom.in/methodology/", meth_en, False, "/methodology/", "/hi/methodology/"))
 
     meth_hi = """<article class="gd-article">
       <div class="gd-meta-bar"><span class="gd-badge">कार्यप्रणाली और विवरण</span><span>समीक्षा 2026-12-09</span></div>
@@ -395,22 +383,22 @@ def main():
       <h2>प्रमुख माप और अवधियाँ</h2>
       <ul>
         <li><strong>सिग्मा नॉर्मलसी बैंड:</strong> आज के दैनिक प्रतिशत बदलाव की तुलना 1-वर्षीय (252 सत्रों के) दैनिक मानक विचलन से करता है।</li>
-        <li><strong>2-अक्षीय बाजार स्वभाव:</strong> 30-सत्रीय दिशा (बढ़त ≥ +0.5%, समतल −0.5% से +0.5% के बीच, गिरावट ≤ −0.5%) को 252-सत्रीय औसत की तुलना में 30-सत्रीय दैनिक विस्तार (शांत &lt;0.75×, उच्च विस्तार 0.75×–&lt;1.5×, अत्यधिक विस्तार ≥1.5×) के साथ जोड़ता है।</li>
+        <li><strong>2-अक्षीय बाजार स्वभाव:</strong> 30-सत्रीय दिशा (बढ़त +0.5% या अधिक, समतल -0.5% से +0.5% के बीच, गिरावट -0.5% या कम) को 252-सत्रीय औसत की तुलना में 30-सत्रीय दैनिक विस्तार (शांत 0.75 गुना से कम, उच्च विस्तार 0.75 से 1.5 गुना, अत्यधिक विस्तार 1.5 गुना या अधिक) के साथ जोड़ता है।</li>
         <li><strong>मूल्यांकन संदर्भ (अप्रैल 2021 के बाद):</strong> पृथक और समेकित आय के अंतर से बचने के लिए अप्रैल 2021 के बाद के आँकड़ों का संदर्भ रखता है।</li>
       </ul>
       <p>यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है; यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</p>
     </article>"""
-    write_page("hi/methodology/index.html", page_shell("कार्यप्रणाली — Markets by Fund Your Freedom", "बाजार टर्मिनल की गणना विधि और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/"))
+    write_page("hi/methodology/index.html", fyf_page_shell("कार्यप्रणाली — Markets by Fund Your Freedom", "बाजार टर्मिनल की गणना विधि और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/", "/hi/methodology/"))
 
     g_items_en, g_items_hi = [], []
     for anchor, term_en, term_hi, def_en, g_slug in GLOSSARY_TERMS:
-        g_items_en.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_en)}</h3><p>{html.escape(def_en)}</p><a href="/guides/{g_slug}/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div>')
-        g_items_hi.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_hi)} <span style="font-size:12px;color:var(--muted);font-weight:500">({html.escape(term_en)})</span></h3><p>{html.escape(def_en)}</p><a href="/hi/guides/{g_slug}/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">संबंधित मार्गदर्शिका →</a></div>')
+        g_items_en.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_en)}</h3><p>{html.escape(def_en)}</p><a href="/guides/{g_slug}/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div>')
+        g_items_hi.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_hi)} <span style="font-size:12.5px;color:var(--fyf-muted);font-weight:500">({html.escape(term_en)})</span></h3><p>{html.escape(def_en)}</p><a href="/hi/guides/{g_slug}/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">संबंधित मार्गदर्शिका</a></div>')
 
-    write_page("glossary/index.html", page_shell("Glossary — Markets by Fund Your Freedom", "Plain definitions of statistical and market terms used across Markets Terminal guides.", "https://markets.fundyourfreedom.in/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Starter Glossary</span><span>{len(GLOSSARY_TERMS)} Terms</span></div><h1>Markets Glossary</h1><div class="gd-hub-grid">{"".join(g_items_en)}</div></article>', False, "/hi/glossary/"))
-    write_page("hi/glossary/index.html", page_shell("शब्दकोश — Markets by Fund Your Freedom", "बाजार टर्मिनल मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">शब्दकोश</span><span>{len(GLOSSARY_TERMS)} पद</span></div><h1>बाजार शब्दकोश</h1><div class="gd-hub-grid">{"".join(g_items_hi)}</div></article>', True, "/glossary/"))
+    write_page("glossary/index.html", fyf_page_shell("Glossary — Markets by Fund Your Freedom", "Plain definitions of statistical and market terms used across Markets Terminal guides.", "https://markets.fundyourfreedom.in/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Starter Glossary</span><span>{len(GLOSSARY_TERMS)} Terms</span></div><h1>Markets Glossary</h1><div class="gd-hub-grid">{"".join(g_items_en)}</div></article>', False, "/glossary/", "/hi/glossary/"))
+    write_page("hi/glossary/index.html", fyf_page_shell("शब्दकोश — Markets by Fund Your Freedom", "बाजार टर्मिनल मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">शब्दकोश</span><span>{len(GLOSSARY_TERMS)} पद</span></div><h1>बाजार शब्दकोश</h1><div class="gd-hub-grid">{"".join(g_items_hi)}</div></article>', True, "/glossary/", "/hi/glossary/"))
 
-    print("Compiled all guides, hub, methodology, and glossary successfully.")
+    print("Compiled v6.1 FYF-UI guides, hub, methodology, and glossary.")
 
 
 if __name__ == "__main__":

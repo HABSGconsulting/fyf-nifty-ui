@@ -35,7 +35,7 @@ Hedgers and speculators often take opposite sides of price risk, while arbitrage
 
 Buying shares in the cash market requires paying the full amount upfront. Buying a futures contract requires only a partial margin deposit, letting the futures buyer keep the remaining cash earning short-term interest until expiry. To keep both routes fair, futures usually trade above spot by roughly that short-term interest cost, minus any expected dividends before expiry.
 
-On an illustrative 25,000 spot index with 30 days to expiry and an assumed 6% annual short-term rate (*illustration only; assumed rate*), one month of carry is `25,000 × 6% × (30 ÷ 365) ≈ 123 points` (expected dividends before expiry would trim a few points off fair value).
+On an illustrative 25,000 spot index with 30 days to expiry and an assumed 6% annual short-term rate (*illustration only; assumed rate*), one month of carry is `25,000 x 6% x (30 / 365) about  123 points` (expected dividends before expiry would trim a few points off fair value).
 
 In a single-stock example (*illustration only; assumed 6% annual rate*), suppose a share trades at **₹1,000** in cash while its one-month future trades at **₹1,007**. One month of funding costs roughly **₹5**, leaving about **₹2** above fair carry before brokerage, taxes, and margin costs. An arbitrageur buys the share at ₹1,000 and sells the future at ₹1,007: whether the share finishes at ₹1,150 (+₹150 cash, −₹143 future) or ₹900 (−₹100 cash, +₹107 future), the outcome is **₹7 gross, about ₹2 after funding** before brokerage, taxes, and margin expenses.
 

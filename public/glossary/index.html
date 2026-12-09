@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,55 +8,67 @@
   <link rel="canonical" href="https://markets.fundyourfreedom.in/glossary/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css?v=7" />
-  <link rel="stylesheet" href="/guides/guides.css?v=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/fyf-ui/tokens.css" />
+  <link rel="stylesheet" href="/fyf-ui/components.css" />
 </head>
-<body class="tm-body gd-page">
-  <div class="tm-strip">
-    <div class="tm-strip-inner">
-      <span><strong>Markets Knowledge Library</strong> · Independent Educational Guides for NIFTY 50 &amp; Market Data</span>
-      <span><a href="/">← Back to Live Terminal</a></span>
+<body class="fyf-body">
+  <div class="fyf-strip">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI</a></span>
     </div>
   </div>
-  <header class="tm-header">
-    <div class="tm-header-inner">
-      <a class="tm-brand" href="/">
-        <span class="tm-brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="4" y="19" width="5" height="9" rx="1.5" fill="#9EE6DA"/>
-            <rect x="12.5" y="13" width="5" height="15" rx="1.5" fill="#FAF7F2"/>
-            <rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F59E0B"/>
-            <path d="M5 14L15 8.5L24.5 4" stroke="#9EE6DA" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-        </span>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar">
+      <a class="fyf-brand" href="/">
+        <img src="/fyf-ui/assets/blog-logo.svg" alt="Fund Your Freedom" width="38" height="38" onerror="this.style.display='none'" />
         <span>
-          <strong>Markets</strong>
-          <small>By Fund Your Freedom</small>
+          Markets
+          <span class="fyf-brand-sub">By Fund Your Freedom · NIFTY 50 Terminal</span>
         </span>
       </a>
-      <nav class="gd-nav" aria-label="Library navigation">
-        <a href="/guides/">All Guides</a>
-        <a href="/methodology/">Methodology</a>
-        <a href="/glossary/">Glossary</a>
-        <a class="gd-lang-pill" href="/hi/glossary/">हिंदी</a>
-      </nav>
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+        <ul class="fyf-nav">
+          <li><a href="/">Live Terminal</a></li>
+          <li><a href="/guides/" aria-current="page">Guides</a></li>
+          <li><a href="/methodology/">Methodology</a></li>
+          <li><a href="/glossary/">Glossary</a></li>
+        </ul>
+        <div class="fyf-lang-toggle" role="group" aria-label="Language toggle">
+          <a href="/glossary/" class="is-active">English</a>
+          <a href="/hi/glossary/" class="">हिंदी</a>
+        </div>
+      </div>
     </div>
   </header>
   <main class="gd-main">
-    <article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Starter Glossary</span><span>20 Terms</span></div><h1>Markets Glossary</h1><div class="gd-hub-grid"><div class="gd-hub-card" id="standard-deviation"><h3>Standard Deviation</h3><p>How far daily percentage changes typically spread around their average over a chosen window (252 sessions on the terminal).</p><a href="/guides/daily-standard-deviation-sigma/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="sigma"><h3>Sigma (σ)</h3><p>Standard-deviation units used to gauge whether a daily move is routine (±1σ), notable (1σ–2σ), or an outlier (&gt;2σ).</p><a href="/guides/daily-standard-deviation-sigma/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="fat-tails"><h3>Fat Tails</h3><p>When extreme market moves occur more often than a textbook bell curve predicts.</p><a href="/guides/daily-standard-deviation-sigma/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="market-cap-weighting"><h3>Market-Cap Weighting</h3><p>Assigning index weights in proportion to constituent market value rather than equal shares.</p><a href="/guides/what-is-nifty-50/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="free-float"><h3>Free-Float Market Cap</h3><p>Index weighting based only on shares readily available to public investors, excluding locked-in holdings.</p><a href="/guides/what-is-nifty-50/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="breadth"><h3>Market Breadth</h3><p>Comparing how many stocks or sectors advance versus decline rather than relying on the headline index alone.</p><a href="/guides/what-is-nifty-50/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="absolute-return"><h3>Absolute Return</h3><p>Total percentage change from start to end without annualising for holding duration.</p><a href="/guides/absolute-cagr-xirr/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="cagr"><h3>CAGR</h3><p>Compound Annual Growth Rate: the steady annual rate that links a starting lump sum to an ending value over N years.</p><a href="/guides/absolute-cagr-xirr/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="xirr"><h3>XIRR</h3><p>Extended Internal Rate of Return: annualised return accounting for exact dates of multiple cash inflows and outflows.</p><a href="/guides/absolute-cagr-xirr/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="intraday-range"><h3>Intraday Range</h3><p>The difference between a session&#x27;s high and low, used on the terminal&#x27;s 2-Axis Temperament card.</p><a href="/guides/direction-vs-width-market-temperament/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="volatility"><h3>Volatility</h3><p>Dispersion or swing size of prices or returns over time; width is not the same as direction.</p><a href="/guides/direction-vs-width-market-temperament/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="drawdown"><h3>Drawdown</h3><p>Percentage decline from a prior peak close to a subsequent trough close.</p><a href="/guides/underwater-curves-intra-year-drawdowns/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="underwater-curve"><h3>Underwater Curve</h3><p>A time series showing how far the index sits below its running all-time high at each point.</p><a href="/guides/underwater-curves-intra-year-drawdowns/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="all-time-high"><h3>All-Time High (ATH)</h3><p>The highest recorded closing level in the available historical series.</p><a href="/guides/underwater-curves-intra-year-drawdowns/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="basis"><h3>Basis</h3><p>The price difference between a futures contract and the underlying cash (spot) price.</p><a href="/guides/futures-hedgers-speculators-arbitrageurs/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="cost-of-carry"><h3>Cost of Carry</h3><p>Financing cost minus expected dividends before expiry that tethers futures prices to spot.</p><a href="/guides/futures-hedgers-speculators-arbitrageurs/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="sma"><h3>Simple Moving Average (SMA)</h3><p>Unweighted arithmetic mean of the last N closing prices, rolling forward one session at a time.</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="moving-average"><h3>Moving Average</h3><p>A rolling price average that smooths daily noise and lags turning points.</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="close-to-close"><h3>Close-to-Close</h3><p>Measuring each trading day&#x27;s step from the previous session&#x27;s closing price to today&#x27;s closing price.</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div><div class="gd-hub-card" id="trading-day"><h3>Trading Day</h3><p>A session when the exchange is open for regular trading (excluding weekends and exchange holidays).</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="font-size:12.5px;font-weight:700;color:var(--teal);text-decoration:none">Related guide →</a></div></div></article>
+    <article class="gd-article"><div class="gd-meta-bar"><span class="gd-badge">Starter Glossary</span><span>20 Terms</span></div><h1>Markets Glossary</h1><div class="gd-hub-grid"><div class="gd-hub-card" id="standard-deviation"><h3>Standard Deviation</h3><p>How far daily percentage changes typically spread around their average over a chosen window (252 sessions on the terminal).</p><a href="/guides/daily-standard-deviation-sigma/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="sigma"><h3>Sigma</h3><p>Standard-deviation units used to gauge whether a daily move is routine (+/- 1 sigma), notable (1 to 2 sigma), or an outlier (&gt; 2 sigma).</p><a href="/guides/daily-standard-deviation-sigma/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="fat-tails"><h3>Fat Tails</h3><p>When extreme market moves occur more often than a textbook bell curve predicts.</p><a href="/guides/daily-standard-deviation-sigma/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="market-cap-weighting"><h3>Market-Cap Weighting</h3><p>Assigning index weights in proportion to constituent market value rather than equal shares.</p><a href="/guides/what-is-nifty-50/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="free-float"><h3>Free-Float Market Cap</h3><p>Index weighting based only on shares readily available to public investors, excluding locked-in holdings.</p><a href="/guides/what-is-nifty-50/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="breadth"><h3>Market Breadth</h3><p>Comparing how many stocks or sectors advance versus decline rather than relying on the headline index alone.</p><a href="/guides/what-is-nifty-50/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="absolute-return"><h3>Absolute Return</h3><p>Total percentage change from start to end without annualising for holding duration.</p><a href="/guides/absolute-cagr-xirr/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="cagr"><h3>CAGR</h3><p>Compound Annual Growth Rate: the steady annual rate that links a starting lump sum to an ending value over N years.</p><a href="/guides/absolute-cagr-xirr/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="xirr"><h3>XIRR</h3><p>Extended Internal Rate of Return: annualised return accounting for exact dates of multiple cash inflows and outflows.</p><a href="/guides/absolute-cagr-xirr/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="intraday-range"><h3>Intraday Range</h3><p>The difference between a session&#x27;s high and low, used on the terminal&#x27;s 2-Axis Temperament card.</p><a href="/guides/direction-vs-width-market-temperament/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="volatility"><h3>Volatility</h3><p>Dispersion or swing size of prices or returns over time; width is not the same as direction.</p><a href="/guides/direction-vs-width-market-temperament/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="drawdown"><h3>Drawdown</h3><p>Percentage decline from a prior peak close to a subsequent trough close.</p><a href="/guides/underwater-curves-intra-year-drawdowns/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="underwater-curve"><h3>Underwater Curve</h3><p>A time series showing how far the index sits below its running all-time high at each point.</p><a href="/guides/underwater-curves-intra-year-drawdowns/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="all-time-high"><h3>All-Time High (ATH)</h3><p>The highest recorded closing level in the available historical series.</p><a href="/guides/underwater-curves-intra-year-drawdowns/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="basis"><h3>Basis</h3><p>The price difference between a futures contract and the underlying cash (spot) price.</p><a href="/guides/futures-hedgers-speculators-arbitrageurs/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="cost-of-carry"><h3>Cost of Carry</h3><p>Financing cost minus expected dividends before expiry that tethers futures prices to spot.</p><a href="/guides/futures-hedgers-speculators-arbitrageurs/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="sma"><h3>Simple Moving Average (SMA)</h3><p>Unweighted arithmetic mean of the last N closing prices, rolling forward one session at a time.</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="moving-average"><h3>Moving Average</h3><p>A rolling price average that smooths daily noise and lags turning points.</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="close-to-close"><h3>Close-to-Close</h3><p>Measuring each trading day&#x27;s step from the previous session&#x27;s closing price to today&#x27;s closing price.</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div><div class="gd-hub-card" id="trading-day"><h3>Trading Day</h3><p>A session when the exchange is open for regular trading (excluding weekends and exchange holidays).</p><a href="/guides/waterfall-calendar-bridges-moving-averages/" style="font-size:13px;font-weight:700;color:var(--fyf-teal-dark);text-decoration:none">Related guide</a></div></div></article>
   </main>
-  <footer class="tm-footer">
-    <div class="tm-footer-inner">
-      <p class="tm-disc">For general educational purposes only. Past performance may or may not be sustained in the future. Not personalised financial, investment, or tax advice.</p>
-      <p class="tm-sub"><strong>Akhilesh Gururani</strong> · AMFI-Registered Mutual Fund Distributor (ARN-76668 · EUIN E-136766) · <code>markets.fundyourfreedom.in</code></p>
+  <footer class="fyf-footer">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <div>
+          <strong style="color:#FFFFFF;font-family:var(--fyf-serif);font-size:1.2rem">Fund Your Freedom</strong>
+          <div style="color:#9EE6DA;font-size:0.85rem">Win Back Your Tomorrows.</div>
+        </div>
+        <div class="fyf-footer-nav">
+          <a href="/">Terminal</a>
+          <a href="/guides/">Guides</a>
+          <a href="/methodology/">Methodology</a>
+          <a href="/glossary/">Glossary</a>
+          <a href="https://fundyourfreedom.in/" target="_blank" rel="noopener">fundyourfreedom.in</a>
+        </div>
+      </div>
+      <div class="fyf-footer-mid">
+        <strong>Akhilesh Gururani</strong> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766 · info@fundyourfreedom.in
+      </div>
+      <div class="fyf-footer-disc">For general educational purposes only. Past performance may or may not be sustained in the future. Not personalised financial, investment, or tax advice.</div>
+      <div class="fyf-footer-bot">
+        <span>markets.fundyourfreedom.in</span>
+        <span>Independent NIFTY 50 Educational Guides</span>
+      </div>
     </div>
   </footer>
-  <script>
-    (function () {
-      var t = localStorage.getItem("fyf_tm_theme");
-      if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
-    })();
-  </script>
 </body>
 </html>
