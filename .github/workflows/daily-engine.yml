@@ -37,6 +37,9 @@ jobs:
           if [ -f data/history_archive.json ]; then
             cp data/history_archive.json engine/data/history_archive.json
           fi
+          if [ -f data/valuation_archive.json ]; then
+            cp data/valuation_archive.json engine/data/valuation_archive.json
+          fi
 
       - name: Ensure 2007-present compact history archive exists
         env:
@@ -76,10 +79,17 @@ jobs:
         continue-on-error: true
         run: python engine/pipeline/fetch_context.py
 
+      - name: Fetch Post-Mar 2021 Consolidated Valuation Archive (P/E, P/B, Div Yield)
+        continue-on-error: true
+        env:
+          FYF_VALUATION_ARCHIVE: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/valuation_archive.json
+        run: python engine/pipeline/fetch_valuation.py
+
       - name: Build chart-data.json (including 15Y+ Phase 1 analytics)
         env:
           FYF_SNAPSHOT_DIR: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/snapshots
           FYF_HISTORY_ARCHIVE: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/history_archive.json
+          FYF_VALUATION_ARCHIVE: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/valuation_archive.json
           FYF_CONTEXT_PATH: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/market_context.json
           FYF_OUTPUT_PATH: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/chart-data.json
         run: |
@@ -101,6 +111,9 @@ jobs:
           if [ -f engine/data/history_archive.json ]; then
             cp -f engine/data/history_archive.json data/history_archive.json
           fi
+          if [ -f engine/data/valuation_archive.json ]; then
+            cp -f engine/data/valuation_archive.json data/valuation_archive.json
+          fi
           cp -f engine/data/chart-data.json public/chart-data.json
           rm -rf engine
 
@@ -108,7 +121,7 @@ jobs:
         run: |
           git config user.name "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          git add data/snapshots data/history_archive.json public/chart-data.json
+          git add data/snapshots data/history_archive.json data/valuation_archive.json public/chart-data.json 2>/dev/null || git add data/snapshots data/history_archive.json public/chart-data.json
           if git diff --cached --quiet; then
             echo "No data changes to commit."
             exit 0
