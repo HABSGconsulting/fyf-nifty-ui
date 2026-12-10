@@ -10,7 +10,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["arithmetic-vs-geometric-returns", "probability-plain-words", "samples-windows-overlap"]
-also_covers: []
+also_covers: ["Volatility Clustering in Equities", "Market Timing Risk", "Best and Worst Trading Days"]
 ---
 
 # Why the Best and Worst Market Days Often Cluster Together

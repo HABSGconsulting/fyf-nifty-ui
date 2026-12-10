@@ -11,7 +11,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["average-median-mode", "bogle-return-decomposition"]
-also_covers: []
+also_covers: ["Standalone vs Consolidated NIFTY P/E", "NSE P/E Methodology Change", "Like-for-Like Valuation History"]
 ---
 
 # मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है (भाग 1 / 2)

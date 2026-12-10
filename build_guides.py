@@ -282,9 +282,19 @@ def parse_frontmatter(raw: str):
     fm_block, body = m.group(1), m.group(2)
     meta = {}
     for line in fm_block.splitlines():
-        kv = re.match(r'^([A-Za-z0-9_]+):\s*"(.*)"\s*$', line.strip())
+        s = line.strip()
+        kv = re.match(r'^([A-Za-z0-9_]+):\s*"(.*)"\s*$', s)
         if kv:
             meta[kv.group(1)] = kv.group(2)
+            continue
+        kl = re.match(r'^([A-Za-z0-9_]+):\s*(\[.*\])\s*$', s)
+        if kl:
+            try:
+                parsed_list = json.loads(kl.group(2))
+                meta[kl.group(1)] = [str(x).strip() for x in parsed_list if str(x).strip()] if isinstance(parsed_list, list) else []
+            except Exception:
+                inner = kl.group(2).strip("[]").strip()
+                meta[kl.group(1)] = [x.strip().strip('"').strip("'") for x in inner.split(",") if x.strip()] if inner else []
     return meta, body.strip()
 
 
@@ -653,7 +663,7 @@ def main():
                 "track": m_hi.get("track", parsed_en[slug]["track"]),
                 "level": lvl,
                 "prerequisites": prereqs,
-                "also_covers": aliases,
+                "also_covers": (m_hi.get("also_covers") if isinstance(m_hi.get("also_covers"), list) and m_hi.get("also_covers") else aliases),
                 "terminal_section": m_hi.get("terminal_section", "टर्मिनल"),
                 "terminal_anchor": m_hi.get("terminal_anchor", parsed_en[slug]["terminal_anchor"]),
                 "last_reviewed": m_hi.get("last_reviewed", parsed_en[slug]["last_reviewed"]),
@@ -781,9 +791,14 @@ def main():
                 if lis_h:
                     study_hi_html = f'<aside class="practice-bridge"><h3>आगे विस्तार से पढ़ें</h3><ul>{"".join(lis_h)}</ul></aside>'
 
+            also_html_hi = (
+                f'<p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> {html.escape(" · ".join(g_hi["also_covers"]))}</p>'
+                if g_hi.get("also_covers") else ""
+            )
             art_hi = f"""<article class="duck-prose" lang="hi">
               <span class="duck-kicker">{html.escape(dom_label_hi)} · {html.escape(track_hi)}</span>
               <h1>{html.escape(g_hi["title"])}</h1>
+              {also_html_hi}
               <div class="duck-meta">
                 <span>लाइव देखें: <a href="{html.escape(g_hi["terminal_anchor"])}">{html.escape(g_hi["terminal_section"])}</a></span>
                 <span>·</span>
@@ -804,7 +819,7 @@ def main():
                 hi_url=f"/hi/guides/{slug}/",
             ))
 
-            search_blob_hi = f'{g_hi["title"]} {g_en["title"]} {track_hi}'.lower()
+            search_blob_hi = f'{g_hi["title"]} {g_en["title"]} {track_hi} {" ".join(g_hi.get("also_covers", []))} {" ".join(g_en.get("also_covers", []))}'.lower()
             cards_hi.append(
                 f'<div class="gd-hub-card" data-domain="{html.escape(g_hi["domain"])}" data-level="{html.escape(g_hi["level"])}" data-search="{html.escape(search_blob_hi)}">'
                 f'<div><span class="gd-badge">{html.escape(dom_label_hi)} · {html.escape(track_hi)}</span></div>'

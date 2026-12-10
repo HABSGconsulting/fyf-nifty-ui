@@ -11,7 +11,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["time-value-of-money", "percentiles-quartiles-ranges", "samples-windows-overlap", "sip-mechanics"]
-also_covers: []
+also_covers: ["Start-Date Luck in Investing", "Consistency of Returns Over Time", "Rolling SIP Performance"]
 ---
 
 # रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं

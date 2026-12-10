@@ -11,7 +11,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["arithmetic-vs-geometric-returns", "risk-volatility-and-loss"]
-also_covers: []
+also_covers: ["Peak-to-Trough Market Fall", "Maximum Drawdown & Recovery Time", "Intra-Year Market Corrections"]
 ---
 
 # शिखर से नीचे के वक्र और वर्ष के भीतर गिरावट: इक्विटी का प्रवेश मूल्य

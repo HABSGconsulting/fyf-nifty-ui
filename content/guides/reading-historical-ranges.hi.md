@@ -11,7 +11,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["average-median-mode", "probability-plain-words", "percentiles-quartiles-ranges", "samples-windows-overlap"]
-also_covers: []
+also_covers: ["Quartiles & Historical Return Bands", "Overlapping Return Windows", "History as Description Not Forecast"]
 ---
 
 # ऐतिहासिक सीमाएँ को भविष्यवाणी बनाए बिना कैसे पढ़ें

@@ -11,7 +11,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["what-is-nifty-50"]
-also_covers: []
+also_covers: ["Sector Rotation Inside NIFTY 50", "Market Breadth vs Index Level", "Index Divergence"]
 ---
 
 # समतल सूचकांक, सक्रिय बाज़ार

@@ -11,7 +11,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["how-a-stock-exchange-works", "market-participants", "sip-mechanics"]
-also_covers: []
+also_covers: ["Foreign vs Domestic Institutional Flows", "FII Selling and DII Buying", "Flow Data vs Market Direction"]
 ---
 
 # FII, DII और SIP प्रवाह को कारण का अनुमान लगाए बिना कैसे पढ़ें

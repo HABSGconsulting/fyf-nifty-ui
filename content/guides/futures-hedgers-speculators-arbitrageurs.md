@@ -10,7 +10,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["market-participants", "hedging-basics", "futures-basics", "leverage-and-margin"]
-also_covers: []
+also_covers: ["Spot vs Futures Pricing", "Cost of Carry & Arbitrage Spread", "How Arbitrage Funds Work"]
 ---
 
 # Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market

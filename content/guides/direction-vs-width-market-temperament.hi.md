@@ -11,7 +11,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["percent-percentage-points-basis-points", "spread-and-standard-deviation", "risk-volatility-and-loss"]
-also_covers: []
+also_covers: ["Sideways vs Trending Markets", "Intraday Range Expansion", "2-Axis Market Regime Matrix"]
 ---
 
 # दिशा बनाम विस्तार: 'उच्च उतार-चढ़ाव' का अर्थ गिरता बाज़ार क्यों नहीं है

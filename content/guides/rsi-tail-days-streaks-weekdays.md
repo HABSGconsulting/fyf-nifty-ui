@@ -10,7 +10,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["probability-plain-words", "fat-tails-and-skew", "samples-windows-overlap"]
-also_covers: []
+also_covers: ["Relative Strength Index (RSI)", "2% Tail Days & Winning Streaks", "Day-of-Week Market Myths"]
 ---
 
 # RSI, Tail Days, Streaks and Weekday Claims

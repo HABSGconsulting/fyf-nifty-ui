@@ -10,7 +10,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["arithmetic-vs-geometric-returns", "risk-volatility-and-loss"]
-also_covers: []
+also_covers: ["Peak-to-Trough Market Fall", "Maximum Drawdown & Recovery Time", "Intra-Year Market Corrections"]
 ---
 
 # Underwater Curves and Intra-Year Dips: The Admission Price of Equity

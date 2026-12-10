@@ -6,9 +6,17 @@
       "domain": "markets",
       "track": "Foundations",
       "level": "core",
-      "prerequisites": [],
-      "also_covers": [],
-      "leads_to": [],
+      "prerequisites": [
+        "how-a-stock-exchange-works"
+      ],
+      "also_covers": [
+        "What a Stock Index Is",
+        "Market Cap and Free-Float Weighting"
+      ],
+      "leads_to": [
+        "price-index-vs-tri-dividend-yield",
+        "flat-index-active-market"
+      ],
       "url_en": "https://markets.fundyourfreedom.in/guides/what-is-nifty-50/"
     },
     "absolute-cagr-xirr": {
@@ -16,8 +24,16 @@
       "domain": "markets",
       "track": "Foundations",
       "level": "core",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "percent-percentage-points-basis-points",
+        "simple-vs-compound-interest",
+        "time-value-of-money"
+      ],
+      "also_covers": [
+        "Point-to-Point Return vs Annualised Return",
+        "SIP Return Calculation (XIRR)",
+        "Compounded Annual Growth Rate"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/absolute-cagr-xirr/"
     },
@@ -26,8 +42,17 @@
       "domain": "markets",
       "track": "Foundations",
       "level": "core",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "average-median-mode",
+        "probability-plain-words",
+        "spread-and-standard-deviation",
+        "bell-curve-normal-distribution"
+      ],
+      "also_covers": [
+        "1-Sigma Daily Move",
+        "Market Noise vs Significant Move",
+        "Daily Return Volatility"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/daily-standard-deviation-sigma/"
     },
@@ -36,8 +61,16 @@
       "domain": "markets",
       "track": "Volatility & Risk",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "percent-percentage-points-basis-points",
+        "spread-and-standard-deviation",
+        "risk-volatility-and-loss"
+      ],
+      "also_covers": [
+        "Sideways vs Trending Markets",
+        "Intraday Range Expansion",
+        "2-Axis Market Regime Matrix"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/direction-vs-width-market-temperament/"
     },
@@ -46,8 +79,17 @@
       "domain": "markets",
       "track": "Volatility & Risk",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "annualising-returns-and-volatility",
+        "bell-curve-normal-distribution",
+        "options-basics",
+        "risk-volatility-and-loss"
+      ],
+      "also_covers": [
+        "India VIX Explained",
+        "Fear Gauge vs Historical Volatility",
+        "30-Day Expected Market Swing"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/implied-vs-realised-volatility-india-vix/"
     },
@@ -56,8 +98,17 @@
       "domain": "markets",
       "track": "Volatility & Risk",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "market-participants",
+        "hedging-basics",
+        "futures-basics",
+        "leverage-and-margin"
+      ],
+      "also_covers": [
+        "Spot vs Futures Pricing",
+        "Cost of Carry & Arbitrage Spread",
+        "How Arbitrage Funds Work"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/futures-hedgers-speculators-arbitrageurs/"
     },
@@ -66,9 +117,15 @@
       "domain": "markets",
       "track": "Returns & Compounding",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
-      "leads_to": [],
+      "prerequisites": [
+        "arithmetic-vs-geometric-returns"
+      ],
+      "also_covers": [
+        "Earnings, EPS and the P/E Ratio"
+      ],
+      "leads_to": [
+        "nifty-pe-march-2021-shift"
+      ],
       "url_en": "https://markets.fundyourfreedom.in/guides/bogle-return-decomposition/"
     },
     "price-index-vs-tri-dividend-yield": {
@@ -76,8 +133,13 @@
       "domain": "markets",
       "track": "Returns & Compounding",
       "level": "core",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "simple-vs-compound-interest",
+        "what-is-nifty-50"
+      ],
+      "also_covers": [
+        "Dividends: Yield, Payout and Ex-Date"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/price-index-vs-tri-dividend-yield/"
     },
@@ -86,8 +148,16 @@
       "domain": "markets",
       "track": "Returns & Compounding",
       "level": "core",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "percent-percentage-points-basis-points",
+        "time-value-of-money",
+        "what-is-inflation"
+      ],
+      "also_covers": [
+        "Inflation-Adjusted Returns",
+        "Purchasing Power Erosion",
+        "Nominal vs Real Wealth"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/real-returns-inflation/"
     },
@@ -96,8 +166,17 @@
       "domain": "markets",
       "track": "Returns & Compounding",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "time-value-of-money",
+        "percentiles-quartiles-ranges",
+        "samples-windows-overlap",
+        "sip-mechanics"
+      ],
+      "also_covers": [
+        "Start-Date Luck in Investing",
+        "Consistency of Returns Over Time",
+        "Rolling SIP Performance"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/rolling-returns-and-sip-xirr/"
     },
@@ -106,8 +185,15 @@
       "domain": "markets",
       "track": "Volatility & Risk",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "arithmetic-vs-geometric-returns",
+        "risk-volatility-and-loss"
+      ],
+      "also_covers": [
+        "Peak-to-Trough Market Fall",
+        "Maximum Drawdown & Recovery Time",
+        "Intra-Year Market Corrections"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/underwater-curves-intra-year-drawdowns/"
     },
@@ -116,8 +202,16 @@
       "domain": "markets",
       "track": "Volatility & Risk",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "arithmetic-vs-geometric-returns",
+        "probability-plain-words",
+        "samples-windows-overlap"
+      ],
+      "also_covers": [
+        "Volatility Clustering in Equities",
+        "Market Timing Risk",
+        "Best and Worst Trading Days"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/cost-of-missing-best-days/"
     },
@@ -126,9 +220,18 @@
       "domain": "markets",
       "track": "Valuation",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
-      "leads_to": [],
+      "prerequisites": [
+        "average-median-mode",
+        "bogle-return-decomposition"
+      ],
+      "also_covers": [
+        "Standalone vs Consolidated NIFTY P/E",
+        "NSE P/E Methodology Change",
+        "Like-for-Like Valuation History"
+      ],
+      "leads_to": [
+        "pe-denominator-trap"
+      ],
       "url_en": "https://markets.fundyourfreedom.in/guides/nifty-pe-march-2021-shift/"
     },
     "pe-denominator-trap": {
@@ -136,8 +239,12 @@
       "domain": "markets",
       "track": "Valuation",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "nifty-pe-march-2021-shift"
+      ],
+      "also_covers": [
+        "P/B and Other Valuation Ratios"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/pe-denominator-trap/"
     },
@@ -146,8 +253,17 @@
       "domain": "markets",
       "track": "Returns & Compounding",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "average-median-mode",
+        "probability-plain-words",
+        "percentiles-quartiles-ranges",
+        "samples-windows-overlap"
+      ],
+      "also_covers": [
+        "Quartiles & Historical Return Bands",
+        "Overlapping Return Windows",
+        "History as Description Not Forecast"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/reading-historical-ranges/"
     },
@@ -156,8 +272,14 @@
       "domain": "markets",
       "track": "Market Structure",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "what-is-nifty-50"
+      ],
+      "also_covers": [
+        "Sector Rotation Inside NIFTY 50",
+        "Market Breadth vs Index Level",
+        "Index Divergence"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/flat-index-active-market/"
     },
@@ -166,8 +288,16 @@
       "domain": "markets",
       "track": "Market Structure",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "how-a-stock-exchange-works",
+        "market-participants",
+        "sip-mechanics"
+      ],
+      "also_covers": [
+        "Foreign vs Domestic Institutional Flows",
+        "FII Selling and DII Buying",
+        "Flow Data vs Market Direction"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/reading-fii-dii-sip-flows/"
     },
@@ -176,8 +306,16 @@
       "domain": "markets",
       "track": "Market Structure",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "percentiles-quartiles-ranges",
+        "what-the-rbi-does",
+        "budget-and-fiscal-deficit"
+      ],
+      "also_covers": [
+        "Event-Day Volatility",
+        "Union Budget & Election Market Moves",
+        "Scheduled Policy Events"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/budgets-rbi-elections-market-behaviour/"
     },
@@ -186,8 +324,15 @@
       "domain": "markets",
       "track": "Charts",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "average-median-mode",
+        "reading-charts-axes-scales"
+      ],
+      "also_covers": [
+        "200-Day Moving Average (SMA 200)",
+        "Weekend Price Gaps",
+        "Monthly Return Waterfall Charts"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/waterfall-calendar-bridges-moving-averages/"
     },
@@ -196,8 +341,16 @@
       "domain": "markets",
       "track": "Charts",
       "level": "applied",
-      "prerequisites": [],
-      "also_covers": [],
+      "prerequisites": [
+        "probability-plain-words",
+        "fat-tails-and-skew",
+        "samples-windows-overlap"
+      ],
+      "also_covers": [
+        "Relative Strength Index (RSI)",
+        "2% Tail Days & Winning Streaks",
+        "Day-of-Week Market Myths"
+      ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/rsi-tail-days-streaks-weekdays/"
     }

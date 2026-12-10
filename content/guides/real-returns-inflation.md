@@ -10,7 +10,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "core"
 prerequisites: ["percent-percentage-points-basis-points", "time-value-of-money", "what-is-inflation"]
-also_covers: []
+also_covers: ["Inflation-Adjusted Returns", "Purchasing Power Erosion", "Nominal vs Real Wealth"]
 ---
 
 # Real Returns: What Inflation Does to ₹1 Lakh

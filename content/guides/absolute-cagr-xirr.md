@@ -10,7 +10,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "core"
 prerequisites: ["percent-percentage-points-basis-points", "simple-vs-compound-interest", "time-value-of-money"]
-also_covers: []
+also_covers: ["Point-to-Point Return vs Annualised Return", "SIP Return Calculation (XIRR)", "Compounded Annual Growth Rate"]
 ---
 
 # How to Read a Return: Absolute, CAGR and XIRR

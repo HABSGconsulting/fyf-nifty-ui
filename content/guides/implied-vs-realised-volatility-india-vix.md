@@ -10,7 +10,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["annualising-returns-and-volatility", "bell-curve-normal-distribution", "options-basics", "risk-volatility-and-loss"]
-also_covers: []
+also_covers: ["India VIX Explained", "Fear Gauge vs Historical Volatility", "30-Day Expected Market Swing"]
 ---
 
 # Implied vs Realised Volatility: What India VIX Actually Measures

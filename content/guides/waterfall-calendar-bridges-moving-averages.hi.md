@@ -11,7 +11,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["average-median-mode", "reading-charts-axes-scales"]
-also_covers: []
+also_covers: ["200-Day Moving Average (SMA 200)", "Weekend Price Gaps", "Monthly Return Waterfall Charts"]
 ---
 
 # वॉटरफॉल कैलेंडर, सेतु (ब्रिज) और चलते औसत कैसे पढ़ें

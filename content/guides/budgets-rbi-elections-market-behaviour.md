@@ -10,7 +10,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["percentiles-quartiles-ranges", "what-the-rbi-does", "budget-and-fiscal-deficit"]
-also_covers: []
+also_covers: ["Event-Day Volatility", "Union Budget & Election Market Moves", "Scheduled Policy Events"]
 ---
 
 # Budgets, RBI Meetings and Elections: How the Market Behaved Around Them

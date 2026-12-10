@@ -11,7 +11,7 @@ last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
 prerequisites: ["market-participants", "hedging-basics", "futures-basics", "leverage-and-margin"]
-also_covers: []
+also_covers: ["Spot vs Futures Pricing", "Cost of Carry & Arbitrage Spread", "How Arbitrage Funds Work"]
 ---
 
 # निवेशक, हेजर, सट्टेबाज़ और आर्बिट्रेजर: फ्यूचर्स नकद बाज़ार के पास क्यों रहते हैं
