@@ -7,6 +7,10 @@ track: "Returns & Compounding"
 terminal_section: "Rolling returns"
 terminal_anchor: "/#rollingSection"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["time-value-of-money", "percentiles-quartiles-ranges", "samples-windows-overlap", "sip-mechanics"]
+also_covers: []
 ---
 
 # Why Rolling Returns and SIP XIRR Give a Fuller Picture

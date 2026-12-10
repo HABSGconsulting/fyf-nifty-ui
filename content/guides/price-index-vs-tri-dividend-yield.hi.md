@@ -8,6 +8,10 @@ track: "Returns & Compounding"
 terminal_section: "पिछले प्रतिफल"
 terminal_anchor: "/#returnsGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "core"
+prerequisites: ["simple-vs-compound-interest", "what-is-nifty-50"]
+also_covers: ["Dividends: Yield, Payout and Ex-Date"]
 ---
 
 # प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल

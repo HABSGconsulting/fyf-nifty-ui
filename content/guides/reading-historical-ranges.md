@@ -7,6 +7,10 @@ track: "Returns & Compounding"
 terminal_section: "Past Ranges After Comparable Regimes"
 terminal_anchor: "/#implicationsRow"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["average-median-mode", "probability-plain-words", "percentiles-quartiles-ranges", "samples-windows-overlap"]
+also_covers: []
 ---
 
 # Reading Historical Ranges Without Turning Them Into Forecasts

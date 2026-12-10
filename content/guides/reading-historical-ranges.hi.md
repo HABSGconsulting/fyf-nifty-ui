@@ -8,6 +8,10 @@ track: "Returns & Compounding"
 terminal_section: "समान अवस्थाओं के बाद पिछले सीमाएँ"
 terminal_anchor: "/#implicationsRow"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["average-median-mode", "probability-plain-words", "percentiles-quartiles-ranges", "samples-windows-overlap"]
+also_covers: []
 ---
 
 # ऐतिहासिक सीमाएँ को भविष्यवाणी बनाए बिना कैसे पढ़ें

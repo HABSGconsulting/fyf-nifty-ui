@@ -7,6 +7,10 @@ track: "Volatility & Risk"
 terminal_section: "Market temperament"
 terminal_anchor: "/#regimePanel"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["percent-percentage-points-basis-points", "spread-and-standard-deviation", "risk-volatility-and-loss"]
+also_covers: []
 ---
 
 # Direction vs Width: Why 'Elevated Swings' Doesn't Mean a Falling Market

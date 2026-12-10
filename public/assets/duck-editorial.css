@@ -1,0 +1,302 @@
+/* ==========================================================================
+   duck-editorial.css
+   Scoped editorial reading styles (.duck-prose) inspired by Duck.ai.
+   Safe to drop into any site without colliding with your header or footer.
+   ========================================================================== */
+
+/* Optional top reading progress bar */
+.duck-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: var(--de-progress);
+  z-index: 999;
+  transition: width 0.08s linear;
+  pointer-events: none;
+}
+
+/* Main Reading Container */
+.duck-prose {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--de-max-width);
+  margin: 0 auto;
+  padding: var(--de-pad-y) var(--de-pad-x);
+  background-color: var(--de-bg);
+  color: var(--de-text-body);
+  font-family: var(--de-font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.duck-prose *,
+.duck-prose *::before,
+.duck-prose *::after {
+  box-sizing: border-box;
+}
+
+/* Hindi / Devanagari tuning */
+html[lang="hi"] .duck-prose,
+.duck-prose[lang="hi"] {
+  font-family: var(--de-font-hi);
+  font-size: 16.5px;
+  line-height: 1.82;
+}
+
+.duck-prose > :first-child {
+  margin-top: 0;
+}
+.duck-prose > :last-child {
+  margin-bottom: 0;
+}
+
+/* Kicker & Meta (optional article header helpers) */
+.duck-kicker {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--de-link);
+  margin-bottom: 6px;
+}
+
+.duck-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--de-text-muted);
+  margin: 8px 0 20px;
+}
+
+/* Headings (Clean Semibold 600 scale) */
+.duck-prose h1 {
+  color: var(--de-text-primary);
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  margin: 0 0 12px;
+}
+
+.duck-prose h2 {
+  color: var(--de-text-primary);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin: 24px 0 10px;
+}
+
+.duck-prose h3 {
+  color: var(--de-text-primary);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 24px 0 8px;
+}
+
+.duck-prose h4 {
+  color: var(--de-text-primary);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 20px 0 6px;
+}
+
+/* Paragraphs & Inline Emphasis */
+.duck-prose p {
+  margin: 0 0 16px;
+}
+
+.duck-prose .duck-lead,
+.duck-prose > h1 + p > em:only-child {
+  display: block;
+  font-style: italic;
+  color: var(--de-text-muted);
+  margin-bottom: 16px;
+}
+
+.duck-prose strong,
+.duck-prose b {
+  color: var(--de-text-strong);
+  font-weight: 600;
+}
+
+.duck-prose a {
+  color: var(--de-link);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.duck-prose a:hover {
+  color: var(--de-link-hover);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Horizontal Section Dividers */
+.duck-prose hr {
+  border: 0;
+  border-top: 1px solid var(--de-border);
+  margin: 26px 0;
+}
+
+/* Lists */
+.duck-prose ul,
+.duck-prose ol {
+  margin: 0 0 16px;
+  padding-left: 24px;
+}
+
+.duck-prose ul {
+  list-style-type: disc;
+}
+
+.duck-prose ol {
+  list-style-type: decimal;
+}
+
+.duck-prose li {
+  padding: 4px 0;
+  margin-bottom: 4px;
+  line-height: 1.65;
+}
+
+.duck-prose li > p {
+  margin: 0;
+  display: inline;
+}
+
+.duck-prose ul li::marker,
+.duck-prose ol li::marker {
+  color: var(--de-marker);
+}
+
+/* Minimalist Borderless Tables */
+.duck-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 20px 0 22px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.duck-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0 22px;
+  background: transparent;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.duck-table-wrap table {
+  margin: 0;
+}
+
+.duck-prose thead th {
+  background: transparent;
+  color: var(--de-text-primary);
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+  padding: 8px 16px 8px 0;
+  border-bottom: 1.5px solid var(--de-border-strong);
+}
+
+.duck-prose tbody td {
+  padding: 10px 16px 10px 0;
+  border-bottom: 1px solid var(--de-border);
+  color: var(--de-text-body);
+  text-align: left;
+  vertical-align: top;
+}
+
+.duck-prose tbody td:first-child {
+  font-weight: 600;
+  color: var(--de-text-primary);
+}
+
+/* Blockquotes & Callouts */
+.duck-prose blockquote {
+  margin: 20px 0;
+  padding: 12px 18px;
+  border-left: 3px solid var(--de-link);
+  background: var(--de-bg-subtle);
+  border-radius: 0 var(--de-radius) var(--de-radius) 0;
+  color: var(--de-text-body);
+}
+
+.duck-prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* Code */
+.duck-prose code {
+  font-family: var(--de-font-mono);
+  font-size: 0.875em;
+  background: var(--de-bg-code);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.duck-prose pre {
+  margin: 20px 0;
+  padding: 16px 18px;
+  background: var(--de-bg-code);
+  border: 1px solid var(--de-border);
+  border-radius: var(--de-radius);
+  overflow-x: auto;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.duck-prose pre code {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+}
+
+/* Images & Figures */
+.duck-prose figure {
+  margin: 22px 0;
+}
+
+.duck-prose img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--de-radius);
+}
+
+.duck-prose figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--de-text-muted);
+}
+
+/* Responsive adjustments */
+@media (max-width: 760px) {
+  .duck-prose {
+    padding: 28px 20px;
+  }
+  .duck-prose h1 {
+    font-size: 25px;
+  }
+  .duck-prose h2 {
+    font-size: 21px;
+  }
+  .duck-prose h3 {
+    font-size: 18px;
+  }
+}

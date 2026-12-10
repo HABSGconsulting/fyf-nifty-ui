@@ -8,6 +8,10 @@ track: "Charts"
 terminal_section: "लगातार सत्र और फैलाव"
 terminal_anchor: "/#streaksGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["probability-plain-words", "fat-tails-and-skew", "samples-windows-overlap"]
+also_covers: []
 ---
 
 # RSI, बड़े चाल वाले दिन, लगातार सत्र और वार-आधारित दावे

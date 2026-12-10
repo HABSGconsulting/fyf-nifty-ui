@@ -1,0 +1,205 @@
+{
+  "count": 20,
+  "guides": {
+    "what-is-nifty-50": {
+      "title": "What the NIFTY 50 Actually Is",
+      "domain": "markets",
+      "track": "Foundations",
+      "level": "core",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/what-is-nifty-50/"
+    },
+    "absolute-cagr-xirr": {
+      "title": "How to Read a Return: Absolute, CAGR and XIRR",
+      "domain": "markets",
+      "track": "Foundations",
+      "level": "core",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/absolute-cagr-xirr/"
+    },
+    "daily-standard-deviation-sigma": {
+      "title": "Routine Noise vs Real Moves: Reading Daily Standard Deviation",
+      "domain": "markets",
+      "track": "Foundations",
+      "level": "core",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/daily-standard-deviation-sigma/"
+    },
+    "direction-vs-width-market-temperament": {
+      "title": "Direction vs Width: Why 'Elevated Swings' Doesn't Mean a Falling Market",
+      "domain": "markets",
+      "track": "Volatility & Risk",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/direction-vs-width-market-temperament/"
+    },
+    "implied-vs-realised-volatility-india-vix": {
+      "title": "Implied vs Realised Volatility: What India VIX Actually Measures",
+      "domain": "markets",
+      "track": "Volatility & Risk",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/implied-vs-realised-volatility-india-vix/"
+    },
+    "futures-hedgers-speculators-arbitrageurs": {
+      "title": "Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market",
+      "domain": "markets",
+      "track": "Volatility & Risk",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/futures-hedgers-speculators-arbitrageurs/"
+    },
+    "bogle-return-decomposition": {
+      "title": "Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts",
+      "domain": "markets",
+      "track": "Returns & Compounding",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/bogle-return-decomposition/"
+    },
+    "price-index-vs-tri-dividend-yield": {
+      "title": "Price Index vs Total Return (TRI) and Dividend Yield Traps",
+      "domain": "markets",
+      "track": "Returns & Compounding",
+      "level": "core",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/price-index-vs-tri-dividend-yield/"
+    },
+    "real-returns-inflation": {
+      "title": "Real Returns: What Inflation Does to ₹1 Lakh",
+      "domain": "markets",
+      "track": "Returns & Compounding",
+      "level": "core",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/real-returns-inflation/"
+    },
+    "rolling-returns-and-sip-xirr": {
+      "title": "Why Rolling Returns and SIP XIRR Give a Fuller Picture",
+      "domain": "markets",
+      "track": "Returns & Compounding",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/rolling-returns-and-sip-xirr/"
+    },
+    "underwater-curves-intra-year-drawdowns": {
+      "title": "Underwater Curves and Intra-Year Dips: The Admission Price of Equity",
+      "domain": "markets",
+      "track": "Volatility & Risk",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/underwater-curves-intra-year-drawdowns/"
+    },
+    "cost-of-missing-best-days": {
+      "title": "Why the Best and Worst Market Days Often Cluster Together",
+      "domain": "markets",
+      "track": "Volatility & Risk",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/cost-of-missing-best-days/"
+    },
+    "nifty-pe-march-2021-shift": {
+      "title": "The March 2021 Shift: Why Apples-to-Apples NIFTY P/E Starts Here (Part 1 of 2)",
+      "domain": "markets",
+      "track": "Valuation",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/nifty-pe-march-2021-shift/"
+    },
+    "pe-denominator-trap": {
+      "title": "The Denominator Trap: What the FTSE 100 Teaches About Trailing P/E (Part 2 of 2)",
+      "domain": "markets",
+      "track": "Valuation",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/pe-denominator-trap/"
+    },
+    "reading-historical-ranges": {
+      "title": "Reading Historical Ranges Without Turning Them Into Forecasts",
+      "domain": "markets",
+      "track": "Returns & Compounding",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/reading-historical-ranges/"
+    },
+    "flat-index-active-market": {
+      "title": "A Flat Index, an Active Market",
+      "domain": "markets",
+      "track": "Market Structure",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/flat-index-active-market/"
+    },
+    "reading-fii-dii-sip-flows": {
+      "title": "Reading FII, DII and SIP Flows Without Guessing Why",
+      "domain": "markets",
+      "track": "Market Structure",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/reading-fii-dii-sip-flows/"
+    },
+    "budgets-rbi-elections-market-behaviour": {
+      "title": "Budgets, RBI Meetings and Elections: How the Market Behaved Around Them",
+      "domain": "markets",
+      "track": "Market Structure",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/budgets-rbi-elections-market-behaviour/"
+    },
+    "waterfall-calendar-bridges-moving-averages": {
+      "title": "How to Read the Waterfall Calendar, Bridges and Moving Averages",
+      "domain": "markets",
+      "track": "Charts",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/waterfall-calendar-bridges-moving-averages/"
+    },
+    "rsi-tail-days-streaks-weekdays": {
+      "title": "RSI, Tail Days, Streaks and Weekday Claims",
+      "domain": "markets",
+      "track": "Charts",
+      "level": "applied",
+      "prerequisites": [],
+      "also_covers": [],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/rsi-tail-days-streaks-weekdays/"
+    }
+  }
+}

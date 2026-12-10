@@ -7,6 +7,10 @@ track: "Foundations"
 terminal_section: "Closing level"
 terminal_anchor: "/#hero-quote"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "core"
+prerequisites: ["how-a-stock-exchange-works"]
+also_covers: ["What a Stock Index Is", "Market Cap and Free-Float Weighting"]
 ---
 
 # What the NIFTY 50 Actually Is

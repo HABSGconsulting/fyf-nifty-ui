@@ -7,6 +7,10 @@ track: "Market Structure"
 terminal_section: "Waterfall Calendar"
 terminal_anchor: "/#waterfallWrap"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["percentiles-quartiles-ranges", "what-the-rbi-does", "budget-and-fiscal-deficit"]
+also_covers: []
 ---
 
 # Budgets, RBI Meetings and Elections: How the Market Behaved Around Them

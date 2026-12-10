@@ -245,6 +245,17 @@ GLOSSARY_TERMS = [
     ("bridge", "Weekend / Holiday Bridge", "सप्ताहांत / अवकाश सेतु", "Calendar non-trading days spanning between two consecutive trading-session bars.", "waterfall-calendar-bridges-moving-averages"),
     ("rsi", "RSI", "रिलेटिव स्ट्रेंथ इंडेक्स (RSI)", "A momentum oscillator comparing average recent up-session gains against average down-session losses over 14 sessions.", "rsi-tail-days-streaks-weekdays"),
     ("tail-day", "Tail Day", "बड़े चाल वाला दिन", "A trading session with an unusually large percentage move (such as beyond ±2%).", "rsi-tail-days-streaks-weekdays"),
+    ("cpi-inflation", "CPI Inflation", "उपभोक्ता मूल्य सूचकांक (CPI)", "Measures retail price changes for a representative Indian household basket; published monthly by MoSPI.", "cpi-vs-wpi"),
+    ("wpi-inflation", "WPI Inflation", "थोक मूल्य सूचकांक (WPI)", "Tracks wholesale goods prices before retail markups; excludes services.", "cpi-vs-wpi"),
+    ("base-effect", "Base Effect", "आधार प्रभाव", "When an unusually high or low reading a year ago shifts today's year-on-year growth rate even if current prices barely moved.", "base-effects"),
+    ("repo-rate", "Repo Rate", "रेपो दर", "The policy interest rate at which the RBI lends short-term funds to banks against government securities.", "repo-rate-explained"),
+    ("real-interest-rate", "Real Interest Rate", "वास्तविक ब्याज दर", "Nominal interest rate minus inflation, showing the actual return after accounting for price rise.", "real-interest-rates"),
+    ("yield-curve", "Yield Curve", "प्रतिफल वक्र (Yield Curve)", "A plot of government bond yields across maturities (1Y, 3Y, 5Y, 10Y) showing how borrowing costs vary with time.", "yield-curve-explained"),
+    ("bond-duration", "Duration", "अवधि (Duration)", "Measures how sensitive a bond's price is to a change in interest rates; longer-duration bonds move more.", "duration-in-plain-words"),
+    ("forex-reserves", "Forex Reserves", "विदेशी मुद्रा भंडार", "Foreign currency assets, gold, and SDRs held by the RBI to cushion external shocks and currency volatility.", "forex-reserves-explained"),
+    ("mf-aum", "Assets Under Management (AUM)", "प्रबंधनाधीन परिसंपत्ति (AUM)", "Total market value of assets managed by mutual funds; rises from both fresh inflows and market gains.", "aum-growth-flows-vs-markets"),
+    ("folios-vs-investors", "Folios vs Unique Investors", "फोलियो बनाम निवेशक", "One person can hold multiple folios across schemes, so folio counts are always higher than unique investors.", "folios-vs-investors"),
+
 ]
 
 
@@ -410,12 +421,14 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
         "<b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766"
     )
     verify_lbl = "AMFI पर ARN सत्यापित करें ↗" if is_hi else "Verify ARN on AMFI ↗"
-    site_title = "बाजार मार्गदर्शिका" if is_hi else "Markets Guides"
+    site_title = "बाज़ार और अर्थव्यवस्था" if is_hi else "Markets & Economy"
     site_sub = "फ़ंड योर फ़्रीडम द्वारा" if is_hi else "by Fund Your Freedom"
     n_term = "टर्मिनल" if is_hi else "Terminal"
+    n_econ = "अर्थव्यवस्था" if is_hi else "Economy"
     n_guides = "मार्गदर्शिकाएँ" if is_hi else "Guides"
     n_meth = "कार्यप्रणाली" if is_hi else "Methodology"
     n_gloss = "शब्दकोश" if is_hi else "Glossary"
+    econ_href = "/hi/economy/" if is_hi else "/economy/"
     guides_href = "/hi/guides/" if is_hi else "/guides/"
     meth_href = "/hi/methodology/" if is_hi else "/methodology/"
     gloss_href = "/hi/glossary/" if is_hi else "/glossary/"
@@ -426,18 +439,18 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
 
     footer_body = (
         """<p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
-        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं हैं।</p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
         <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
         <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>"""
         if is_hi else
         """<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
-        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
         <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
         <p>© 2026 Fund Your Freedom. All rights reserved.</p>"""
     )
 
     return f"""<!DOCTYPE html>
-<html lang="{lang_attr}">
+<html lang="{lang_attr}" data-theme="cream">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -448,13 +461,34 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body {{ background: #FAF7F2; }}
+    .gd-prereq-box {{ background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }}
+    .gd-prereq-title {{ font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }}
+    .gd-pill-row {{ display:flex; flex-wrap:wrap; gap:8px; }}
+    .gd-pill {{ display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }}
+    .gd-pill:hover {{ background:#0B4F4A; color:#FFFFFF; text-decoration:none; }}
+    .gd-also-covers {{ font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }}
+    .gd-search-input {{ width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }}
+    .gd-path-grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }}
+    .gd-path-card {{ background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }}
+    .gd-path-card h4 {{ margin:0 0 6px; font-size:15px; color:#122B25; }}
+    .gd-path-card p {{ margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }}
+    .econ-grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }}
+    .econ-tile {{ background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }}
+    .econ-tile .kicker {{ font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }}
+    .econ-tile h3 {{ margin:6px 0; font-size:17px; color:#122B25; }}
+    .econ-tile p {{ margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }}
+  </style>
 </head>
 <body class="fyf-body">
-  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="duck-progress" aria-hidden="true"></div>
   <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
     <div class="fyf-wrap">
       <span>{arn_line}</span>
@@ -474,6 +508,7 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
         <nav aria-label="Main Navigation">
           <ul class="fyf-nav" style="flex-wrap:nowrap">
             <li><a href="/"{' aria-current="page"' if active_nav == "terminal" else ""}>{n_term}</a></li>
+            <li><a href="{econ_href}"{' aria-current="page"' if active_nav == "economy" else ""}>{n_econ}</a></li>
             <li><a href="{guides_href}"{' aria-current="page"' if active_nav == "guides" else ""}>{n_guides}</a></li>
             <li><a href="{meth_href}"{' aria-current="page"' if active_nav == "methodology" else ""}>{n_meth}</a></li>
             <li><a href="{gloss_href}"{' aria-current="page"' if active_nav == "glossary" else ""}>{n_gloss}</a></li>
@@ -520,19 +555,7 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
       </div>
     </div>
   </footer>
-  <script>
-    (function () {{
-      var bar = document.getElementById("blogProgress");
-      if (bar) {{
-        window.addEventListener("scroll", function () {{
-          var h = document.documentElement;
-          var sc = h.scrollTop || document.body.scrollTop;
-          var tot = (h.scrollHeight || 1) - h.clientHeight;
-          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
-        }}, {{ passive: true }});
-      }}
-    }})();
-  </script>
+  <script src="/assets/duck-editorial.js" defer></script>
 </body>
 </html>
 """
@@ -542,6 +565,23 @@ def write_page(rel_html_path: str, content_str: str):
     out = PUBLIC_DIR / rel_html_path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(content_str, encoding="utf-8", newline="\n")
+
+
+def detect_cycles(prereq_map: dict):
+    state = {}
+    def dfs(node, path):
+        state[node] = 1
+        for nxt in prereq_map.get(node, []):
+            if nxt not in prereq_map:
+                continue
+            if state.get(nxt) == 1:
+                raise RuntimeError(f"Circular prerequisite detected: {' -> '.join(path + [nxt])}")
+            if state.get(nxt, 0) == 0:
+                dfs(nxt, path + [nxt])
+        state[node] = 2
+    for n in prereq_map:
+        if state.get(n, 0) == 0:
+            dfs(n, [n])
 
 
 def main():
@@ -554,22 +594,117 @@ def main():
         except Exception:
             related_data = {}
 
-    cards_en, cards_hi = [], []
-    tracks_order = ["Foundations", "Volatility & Risk", "Returns & Compounding", "Valuation", "Market Structure", "Charts"]
-
-    for g in GUIDES_META:
-        slug = g["slug"]
-        track_en = g["track"]
-        track_hi = TRACKS_HI.get(track_en, track_en)
-        en_md_path = CONTENT_GUIDES / f"{slug}.md"
-        if not en_md_path.is_file():
+    # Discover all guides: start with GUIDES_META order, then append any new .md files in content/guides/
+    meta_by_slug = {g["slug"]: dict(g) for g in GUIDES_META}
+    ordered_slugs = [g["slug"] for g in GUIDES_META]
+    for fp in sorted(CONTENT_GUIDES.glob("*.md")):
+        if fp.name.endswith(".hi.md"):
             continue
-        meta_en, body_en = parse_frontmatter(en_md_path.read_text(encoding="utf-8"))
-        html_body_en = md_to_html(body_en)
+        sl = fp.stem
+        if sl not in meta_by_slug:
+            meta_by_slug[sl] = {"slug": sl, "title": sl, "track": "Foundations", "brief": ""}
+            ordered_slugs.append(sl)
 
-        hi_md_path = CONTENT_GUIDES / f"{slug}.hi.md"
-        has_hi = hi_md_path.is_file()
+    # First pass: parse all existing EN/HI guides to build the prerequisite graph
+    parsed_en = {}
+    parsed_hi = {}
+    prereq_map = {}
+    reverse_map = {}
+    pending_prereqs = set()
+
+    for slug in ordered_slugs:
+        en_md = CONTENT_GUIDES / f"{slug}.md"
+        if not en_md.is_file():
+            continue
+        m_en, b_en = parse_frontmatter(en_md.read_text(encoding="utf-8"))
+        base = meta_by_slug[slug]
+        dom = m_en.get("domain") or ("markets" if slug in {g["slug"] for g in GUIDES_META} else "data")
+        lvl = m_en.get("level") or "core"
+        prereqs = m_en.get("prerequisites") if isinstance(m_en.get("prerequisites"), list) else []
+        aliases = m_en.get("also_covers") if isinstance(m_en.get("also_covers"), list) else []
+        if len(prereqs) > 4:
+            print(f"  [WARN] {slug} has {len(prereqs)} direct prerequisites (recommended max 4).")
+        parsed_en[slug] = {
+            "slug": slug,
+            "title": m_en.get("title", base["title"]),
+            "description": m_en.get("description", base.get("brief", "")),
+            "canonical": m_en.get("canonical", f"https://markets.fundyourfreedom.in/guides/{slug}/"),
+            "domain": dom,
+            "track": m_en.get("track", base.get("track", "Foundations")),
+            "level": lvl,
+            "prerequisites": prereqs,
+            "also_covers": aliases,
+            "terminal_section": m_en.get("terminal_section", "Live View"),
+            "terminal_anchor": m_en.get("terminal_anchor", "/"),
+            "last_reviewed": m_en.get("last_reviewed", "2026-12-10"),
+            "body_html": md_to_html(b_en),
+        }
+        prereq_map[slug] = prereqs
+
+        hi_md = CONTENT_GUIDES / f"{slug}.hi.md"
+        if hi_md.is_file():
+            m_hi, b_hi = parse_frontmatter(hi_md.read_text(encoding="utf-8"))
+            parsed_hi[slug] = {
+                "slug": slug,
+                "title": m_hi.get("title", parsed_en[slug]["title"]),
+                "description": m_hi.get("description", parsed_en[slug]["description"]),
+                "canonical": m_hi.get("canonical", f"https://markets.fundyourfreedom.in/hi/guides/{slug}/"),
+                "domain": dom,
+                "track": m_hi.get("track", parsed_en[slug]["track"]),
+                "level": lvl,
+                "prerequisites": prereqs,
+                "also_covers": aliases,
+                "terminal_section": m_hi.get("terminal_section", "टर्मिनल"),
+                "terminal_anchor": m_hi.get("terminal_anchor", parsed_en[slug]["terminal_anchor"]),
+                "last_reviewed": m_hi.get("last_reviewed", parsed_en[slug]["last_reviewed"]),
+                "body_html": md_to_html(b_hi),
+            }
+
+    detect_cycles(prereq_map)
+    for slug, plist in prereq_map.items():
+        for p in plist:
+            if p in parsed_en:
+                reverse_map.setdefault(p, []).append(slug)
+            else:
+                pending_prereqs.add(p)
+
+    if pending_prereqs:
+        print(f"  [INFO] {len(pending_prereqs)} prerequisite slug(s) pending creation (links auto-wired once built).")
+
+    cards_en, cards_hi = [], []
+
+    for slug in ordered_slugs:
+        if slug not in parsed_en:
+            continue
+        g_en = parsed_en[slug]
+        has_hi = slug in parsed_hi
         hi_target = f"/hi/guides/{slug}/" if has_hi else "/hi/guides/"
+        track_en = g_en["track"]
+        track_hi = TRACKS_HI.get(track_en, track_en)
+        dom_label_en = {"markets": "Markets", "data": "Economy", "concepts": "Concepts"}.get(g_en["domain"], "Guides")
+        dom_label_hi = {"markets": "बाज़ार", "data": "अर्थव्यवस्था", "concepts": "मूल अवधारणा"}.get(g_en["domain"], "मार्गदर्शिका")
+
+        # Prerequisite pills (EN)
+        p_pills_en = [
+            f'<a class="gd-pill" href="/guides/{p}/">{html.escape(parsed_en[p]["title"])}</a>'
+            for p in g_en["prerequisites"] if p in parsed_en
+        ]
+        prereq_html_en = (
+            f'<div class="gd-prereq-box"><div class="gd-prereq-title">Before you read this</div><div class="gd-pill-row">{"".join(p_pills_en)}</div></div>'
+            if p_pills_en else ""
+        )
+        also_html_en = (
+            f'<p class="gd-also-covers"><strong>Also covers:</strong> {html.escape(" · ".join(g_en["also_covers"]))}</p>'
+            if g_en["also_covers"] else ""
+        )
+        rev_pills_en = [
+            f'<a class="gd-pill" href="/guides/{r}/">{html.escape(parsed_en[r]["title"])}</a>'
+            for r in reverse_map.get(slug, []) if r in parsed_en
+        ]
+        leads_html_en = (
+            f'<div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">Where this is used</div><div class="gd-pill-row">{"".join(rev_pills_en)}</div></div>'
+            if rev_pills_en else ""
+        )
 
         rel_items = related_data.get(slug, [])
         study_en_html = ""
@@ -580,180 +715,268 @@ def main():
                 if u:
                     sep = "&" if "?" in u else "?"
                     u_reader = f"{u}{sep}mode=reader"
-                    tr = html.escape(str(it.get("track_label", "Study Note")))
+                    tr = html.escape(str(it.get("track_label", "The Study")))
                     lis.append(f'<li><a href="{html.escape(u_reader)}">{html.escape(it.get("title", "Read Companion Post"))}</a> ({tr})</li>')
             if lis:
-                study_en_html = f'<aside class="practice-bridge"><h3>Go Deeper in The Study</h3><ul>{"".join(lis)}</ul></aside>'
+                study_en_html = f'<aside class="practice-bridge"><h3>Go Deeper Across Fund Your Freedom</h3><ul>{"".join(lis)}</ul></aside>'
 
-        art_en = f"""<article class="article-wrap">
-          <header class="article-head">
-            <span class="blog-kicker">{html.escape(track_en)}</span>
-            <h1>{html.escape(meta_en.get("title", g["title"]))}</h1>
-            <div class="article-meta">
-              <span>Terminal: <a href="{html.escape(meta_en.get("terminal_anchor", "/"))}">{html.escape(meta_en.get("terminal_section", "Live View"))}</a></span>
-              <span>·</span>
-              <span>Reviewed {html.escape(meta_en.get("last_reviewed", "2026-12-09"))}</span>
-            </div>
-          </header>
-          <div class="article-body">
-            {html_body_en}
+        art_en = f"""<article class="duck-prose">
+          <span class="duck-kicker">{html.escape(dom_label_en)} · {html.escape(track_en)}</span>
+          <h1>{html.escape(g_en["title"])}</h1>
+          {also_html_en}
+          <div class="duck-meta">
+            <span>View live: <a href="{html.escape(g_en["terminal_anchor"])}">{html.escape(g_en["terminal_section"])}</a></span>
+            <span>·</span>
+            <span>Reviewed {html.escape(g_en["last_reviewed"])}</span>
           </div>
+          {prereq_html_en}
+          {g_en["body_html"]}
+          {leads_html_en}
           {study_en_html}
         </article>"""
         write_page(f"guides/{slug}/index.html", blog_page_shell(
-            title=f'{meta_en.get("title", g["title"])} | Markets Guides',
-            description=meta_en.get("description", g["brief"]),
-            canonical=meta_en.get("canonical", f"https://markets.fundyourfreedom.in/guides/{slug}/"),
+            title=f'{g_en["title"]} | Guides · Fund Your Freedom',
+            description=g_en["description"],
+            canonical=g_en["canonical"],
             main_html=art_en,
             is_hi=False,
             en_url=f"/guides/{slug}/",
             hi_url=hi_target,
         ))
 
+        search_blob_en = f'{g_en["title"]} {track_en} {" ".join(g_en["also_covers"])}'.lower()
         cards_en.append(
-            f'<div class="gd-hub-card" data-track="{html.escape(track_en)}">'
-            f'<div><span class="gd-badge">{html.escape(track_en)}</span></div>'
-            f'<h3><a href="/guides/{slug}/" style="color:inherit;text-decoration:none">{html.escape(meta_en.get("title", g["title"]))}</a></h3>'
-            f'<p>{html.escape(meta_en.get("description", g["brief"]))}</p>'
+            f'<div class="gd-hub-card" data-domain="{html.escape(g_en["domain"])}" data-level="{html.escape(g_en["level"])}" data-search="{html.escape(search_blob_en)}">'
+            f'<div><span class="gd-badge">{html.escape(dom_label_en)} · {html.escape(track_en)}</span></div>'
+            f'<h3><a href="/guides/{slug}/" style="color:inherit;text-decoration:none">{html.escape(g_en["title"])}</a></h3>'
+            f'<p>{html.escape(g_en["description"])}</p>'
             f'</div>'
         )
 
         if has_hi:
-            meta_hi, body_hi = parse_frontmatter(hi_md_path.read_text(encoding="utf-8"))
-            html_body_hi = md_to_html(body_hi)
-            art_hi = f"""<article class="article-wrap">
-              <header class="article-head">
-                <span class="blog-kicker">{html.escape(track_hi)}</span>
-                <h1>{html.escape(meta_hi.get("title", g["title"]))}</h1>
-                <div class="article-meta">
-                  <span>टर्मिनल: <a href="{html.escape(meta_hi.get("terminal_anchor", "/"))}">{html.escape(meta_hi.get("terminal_section", "टर्मिनल"))}</a></span>
-                  <span>·</span>
-                  <span>समीक्षा {html.escape(meta_hi.get("last_reviewed", "2026-12-09"))}</span>
-                </div>
-              </header>
-              <div class="article-body">
-                {html_body_hi}
+            g_hi = parsed_hi[slug]
+            p_pills_hi = [
+                f'<a class="gd-pill" href="/hi/guides/{p}/">{html.escape(parsed_hi[p]["title"])}</a>'
+                for p in g_hi["prerequisites"] if p in parsed_hi
+            ]
+            prereq_html_hi = (
+                f'<div class="gd-prereq-box"><div class="gd-prereq-title">इसे पढ़ने से पहले</div><div class="gd-pill-row">{"".join(p_pills_hi)}</div></div>'
+                if p_pills_hi else ""
+            )
+            rev_pills_hi = [
+                f'<a class="gd-pill" href="/hi/guides/{r}/">{html.escape(parsed_hi[r]["title"])}</a>'
+                for r in reverse_map.get(slug, []) if r in parsed_hi
+            ]
+            leads_html_hi = (
+                f'<div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row">{"".join(rev_pills_hi)}</div></div>'
+                if rev_pills_hi else ""
+            )
+            rel_hi = related_data.get(f"{slug}:hi", [])
+            study_hi_html = ""
+            if rel_hi:
+                lis_h = [
+                    f'<li><a href="{html.escape(it.get("url", ""))}">{html.escape(it.get("title", ""))}</a></li>'
+                    for it in rel_hi[:5] if it.get("url")
+                ]
+                if lis_h:
+                    study_hi_html = f'<aside class="practice-bridge"><h3>आगे विस्तार से पढ़ें</h3><ul>{"".join(lis_h)}</ul></aside>'
+
+            art_hi = f"""<article class="duck-prose" lang="hi">
+              <span class="duck-kicker">{html.escape(dom_label_hi)} · {html.escape(track_hi)}</span>
+              <h1>{html.escape(g_hi["title"])}</h1>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="{html.escape(g_hi["terminal_anchor"])}">{html.escape(g_hi["terminal_section"])}</a></span>
+                <span>·</span>
+                <span>समीक्षा {html.escape(g_hi["last_reviewed"])}</span>
               </div>
+              {prereq_html_hi}
+              {g_hi["body_html"]}
+              {leads_html_hi}
+              {study_hi_html}
             </article>"""
             write_page(f"hi/guides/{slug}/index.html", blog_page_shell(
-                title=f'{meta_hi.get("title", g["title"])} | बाजार मार्गदर्शिका',
-                description=meta_hi.get("description", g["brief"]),
-                canonical=meta_hi.get("canonical", f"https://markets.fundyourfreedom.in/hi/guides/{slug}/"),
+                title=f'{g_hi["title"]} | मार्गदर्शिकाएँ · फंड योर फ़्रीडम',
+                description=g_hi["description"],
+                canonical=g_hi["canonical"],
                 main_html=art_hi,
                 is_hi=True,
                 en_url=f"/guides/{slug}/",
                 hi_url=f"/hi/guides/{slug}/",
             ))
 
+            search_blob_hi = f'{g_hi["title"]} {g_en["title"]} {track_hi}'.lower()
             cards_hi.append(
-                f'<div class="gd-hub-card" data-track="{html.escape(track_en)}">'
-                f'<div><span class="gd-badge">{html.escape(track_hi)}</span></div>'
-                f'<h3><a href="/hi/guides/{slug}/" style="color:inherit;text-decoration:none">{html.escape(meta_hi.get("title", g["title"]))}</a></h3>'
-                f'<p>{html.escape(meta_hi.get("description", g["brief"]))}</p>'
+                f'<div class="gd-hub-card" data-domain="{html.escape(g_hi["domain"])}" data-level="{html.escape(g_hi["level"])}" data-search="{html.escape(search_blob_hi)}">'
+                f'<div><span class="gd-badge">{html.escape(dom_label_hi)} · {html.escape(track_hi)}</span></div>'
+                f'<h3><a href="/hi/guides/{slug}/" style="color:inherit;text-decoration:none">{html.escape(g_hi["title"])}</a></h3>'
+                f'<p>{html.escape(g_hi["description"])}</p>'
                 f'</div>'
             )
 
-    filter_btns_en = ['<button type="button" class="gd-filter-btn is-active" data-filter="all">All</button>']
-    filter_btns_hi = ['<button type="button" class="gd-filter-btn is-active" data-filter="all">सभी</button>']
-    for tr in tracks_order:
-        filter_btns_en.append(f'<button type="button" class="gd-filter-btn" data-filter="{html.escape(tr)}">{html.escape(tr)}</button>')
-        filter_btns_hi.append(f'<button type="button" class="gd-filter-btn" data-filter="{html.escape(tr)}">{html.escape(TRACKS_HI.get(tr, tr))}</button>')
-
-    filter_script = """<script>
+    hub_filter_js = """<script>
       (function () {
+        var dom = "all", q = "";
         var btns = document.querySelectorAll(".gd-filter-btn");
-        var cards = document.querySelectorAll(".gd-hub-card[data-track]");
+        var cards = document.querySelectorAll(".gd-hub-card[data-domain]");
+        var inp = document.getElementById("gdSearchInput");
+        function apply() {
+          cards.forEach(function (c) {
+            var okDom = (dom === "all" || c.getAttribute("data-domain") === dom);
+            var okQ = (!q || (c.getAttribute("data-search") || "").indexOf(q) !== -1);
+            c.hidden = !(okDom && okQ);
+          });
+        }
         btns.forEach(function (btn) {
           btn.addEventListener("click", function () {
             btns.forEach(function (b) { b.classList.remove("is-active"); });
             btn.classList.add("is-active");
-            var target = btn.getAttribute("data-filter");
-            cards.forEach(function (c) {
-              c.hidden = (target !== "all" && c.getAttribute("data-track") !== target);
-            });
+            dom = btn.getAttribute("data-filter");
+            apply();
           });
         });
+        if (inp) {
+          inp.addEventListener("input", function () { q = (inp.value || "").trim().toLowerCase(); apply(); });
+        }
       })();
     </script>"""
 
     hub_en = f"""<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px">
-      <section class="blog-hero" style="padding-top:12px;padding-bottom:18px">
-        <span class="blog-kicker">Plain-English Market Guides</span>
-        <h1>Markets Knowledge Guides</h1>
-        <p>Clear, non-advisory guides on reading NIFTY 50 returns, volatility, drawdowns, valuation ratios, and market structure alongside the live terminal.</p>
+      <section class="blog-hero" style="padding-top:12px;padding-bottom:14px">
+        <span class="blog-kicker">Plain-English Knowledge Library</span>
+        <h1>Guides: Markets, Economy &amp; Foundations</h1>
+        <p>Clear, non-advisory guides on reading NIFTY 50 behaviour, Indian economic indicators, RBI rates, mutual fund industry data, and the core concepts behind them.</p>
       </section>
-      <div class="gd-filter-bar" role="tablist" aria-label="Filter guides by topic">{"".join(filter_btns_en)}</div>
+      <input id="gdSearchInput" class="gd-search-input" type="search" placeholder="Search guides by topic or concept (e.g. VIX, inflation, free float)..." aria-label="Search guides">
+      <div class="gd-filter-bar" role="tablist" aria-label="Filter guides by category">
+        <button type="button" class="gd-filter-btn is-active" data-filter="all">All ({len(cards_en)})</button>
+        <button type="button" class="gd-filter-btn" data-filter="concepts">Concepts</button>
+        <button type="button" class="gd-filter-btn" data-filter="markets">Markets</button>
+        <button type="button" class="gd-filter-btn" data-filter="data">Economy</button>
+      </div>
       <div class="gd-hub-grid">{"".join(cards_en)}</div>
-      {filter_script}
+      {hub_filter_js}
     </div>"""
-    write_page("guides/index.html", blog_page_shell("Markets Guides | Fund Your Freedom", "Plain-English guides explaining NIFTY 50 returns, volatility, drawdowns, valuation, and market mechanics.", "https://markets.fundyourfreedom.in/guides/", hub_en, False, "/guides/", "/hi/guides/"))
+    write_page("guides/index.html", blog_page_shell("Guides | Markets & Economy · Fund Your Freedom", "Plain-English guides explaining NIFTY 50 behaviour, Indian economic data, mutual fund industry trends, and foundational concepts.", "https://markets.fundyourfreedom.in/guides/", hub_en, False, "/guides/", "/hi/guides/", "guides"))
 
     hub_hi = f"""<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px">
-      <section class="blog-hero" style="padding-top:12px;padding-bottom:18px">
-        <span class="blog-kicker">सरल बाज़ार मार्गदर्शिकाएँ · शुद्ध हिन्दी</span>
-        <h1>बाजार ज्ञान मार्गदर्शिकाएँ</h1>
-        <p>निफ्टी 50 प्रतिफल, अस्थिरता, शिखर से गिरावट, मूल्यांकन और बाज़ार संरचना को सरल भाषा में समझने के लिए स्वतंत्र शैक्षिक मार्गदर्शिकाएँ।</p>
+      <section class="blog-hero" style="padding-top:12px;padding-bottom:14px">
+        <span class="blog-kicker">सरल ज्ञान पुस्तकालय · शुद्ध हिन्दी</span>
+        <h1>मार्गदर्शिकाएँ: बाज़ार, अर्थव्यवस्था और मूल अवधारणाएँ</h1>
+        <p>निफ्टी 50, भारतीय आर्थिक संकेतक, आरबीआई दरें, म्यूचुअल फंड उद्योग के आँकड़े और उनके मूल आधार को सरल हिन्दी में समझने के लिए स्वतंत्र शैक्षिक मार्गदर्शिकाएँ।</p>
       </section>
-      <div class="gd-filter-bar" role="tablist" aria-label="विषय के अनुसार छाँटें">{"".join(filter_btns_hi)}</div>
+      <input id="gdSearchInput" class="gd-search-input" type="search" placeholder="विषय या अवधारणा खोजें..." aria-label="मार्गदर्शिकाएँ खोजें">
+      <div class="gd-filter-bar" role="tablist" aria-label="श्रेणी के अनुसार छाँटें">
+        <button type="button" class="gd-filter-btn is-active" data-filter="all">सभी ({len(cards_hi)})</button>
+        <button type="button" class="gd-filter-btn" data-filter="concepts">मूल अवधारणा</button>
+        <button type="button" class="gd-filter-btn" data-filter="markets">बाज़ार</button>
+        <button type="button" class="gd-filter-btn" data-filter="data">अर्थव्यवस्था</button>
+      </div>
       <div class="gd-hub-grid">{"".join(cards_hi)}</div>
-      {filter_script}
+      {hub_filter_js}
     </div>"""
-    write_page("hi/guides/index.html", blog_page_shell("बाजार ज्ञान मार्गदर्शिकाएँ | फंड योर फ़्रीडम", "निफ्टी 50 आँकड़ों और बाजार कार्यप्रणाली पर सरल हिन्दी मार्गदर्शिकाएँ।", "https://markets.fundyourfreedom.in/hi/guides/", hub_hi, True, "/guides/", "/hi/guides/"))
+    write_page("hi/guides/index.html", blog_page_shell("मार्गदर्शिकाएँ | बाज़ार और अर्थव्यवस्था · फंड योर फ़्रीडम", "बाज़ार, अर्थव्यवस्था और निवेश की मूल अवधारणाओं पर सरल हिन्दी मार्गदर्शिकाएँ।", "https://markets.fundyourfreedom.in/hi/guides/", hub_hi, True, "/guides/", "/hi/guides/", "guides"))
 
-    meth_en = """<article class="article-wrap">
-      <header class="article-head">
-        <span class="blog-kicker">Methodology &amp; Audit Trail</span>
-        <h1>Methodology, Data Sources &amp; Guardrails</h1>
-        <div class="article-meta"><span>Reviewed 2026-12-09</span></div>
-      </header>
-      <div class="article-body">
-        <p>Every figure on <code>markets.fundyourfreedom.in</code> is computed deterministically in Python from daily snapshots and historical archives rather than typed by hand.</p>
-        <hr />
-        <h2>Key Formulas &amp; Windows</h2>
-        <ul>
-          <li><strong>Sigma Normalcy Band:</strong> Compares today's daily percentage return against the 1-year (252-session) sample standard deviation of daily returns.</li>
-          <li><strong>2-Axis Market Temperament:</strong> Pairs 30-session net percentage direction (Rising ≥ +0.5%, Sideways between −0.5% and +0.5%, Falling ≤ −0.5%) with 30-session average intraday range relative to the 252-session average (Calm &lt; 0.75×, Elevated 0.75× to &lt; 1.5×, High ≥ 1.5×).</li>
-          <li><strong>Drawdown &amp; Missing Best Days Archive:</strong> Intra-year drawdowns measure peak-to-trough declines within each calendar year; ATH recovery measures calendar days from prior peak to a new high.</li>
-          <li><strong>Valuation Context (Post-March 2021):</strong> Evaluates P/E, P/B, and Dividend Yield from April 2021 onward to avoid blending standalone and consolidated earnings baselines.</li>
-          <li><strong>Volatility Cone &amp; Risk-Adjusted Ratios:</strong> Realised volatility across 21-, 63-, 126-, and 252-session windows; 1Y/3Y/5Y Sharpe and Sortino computed against an explicit 6.5% annualised risk-free proxy on price-index closes.</li>
-        </ul>
-        <hr />
-        <h2>Non-Advisory Boundary</h2>
-        <p>All tools and guides are strictly educational and descriptive. Nothing on this site is personalised investment, tax, or legal advice, nor a recommendation to buy, sell, or hold any security or scheme.</p>
+    # Economy & Industry Indicators landing pages (EN + HI)
+    econ_en = """<article class="duck-prose">
+      <span class="duck-kicker">India Macro &amp; Mutual Fund Industry</span>
+      <h1>Economy &amp; Industry Indicators</h1>
+      <p><em>Inflation, growth, RBI policy rates, currency, yield curve, and AMFI mutual fund industry flows — presented from official primary sources with plain-English context.</em></p>
+      <div class="econ-grid">
+        <div class="econ-tile"><span class="kicker">Inflation</span><h3>CPI, Core &amp; WPI</h3><p>Monthly retail and wholesale price trends (MoSPI / DPIIT) with 10-year context and 2026 base-year notes.</p><a href="/guides/">Explore guides →</a></div>
+        <div class="econ-tile"><span class="kicker">Growth &amp; Activity</span><h3>GDP, IIP &amp; GST</h3><p>Quarterly GDP/GVA, monthly factory output, and GST collections separated into nominal vs real context.</p><a href="/guides/">Explore guides →</a></div>
+        <div class="econ-tile"><span class="kicker">Rates &amp; Bonds</span><h3>Repo Rate, Liquidity &amp; Yield Curve</h3><p>RBI MPC policy decisions, real repo rate, banking liquidity, and 1Y–10Y G-sec yield curve slope.</p><a href="/guides/">Explore guides →</a></div>
+        <div class="econ-tile"><span class="kicker">Mutual Fund Industry</span><h3>SIP, AUM &amp; Category Flows</h3><p>Monthly AMFI SIP contributions, net category flows, folios, and NSDL/CDSL demat participation.</p><a href="/guides/">Explore guides →</a></div>
+      </div>
+      <hr>
+      <p><strong>Automated feeds in progress:</strong> Live scheduled tiles from MoSPI, RBI, FBIL, and AMFI are being wired into this page alongside the evergreen Economy guides.</p>
+    </article>"""
+    write_page("economy/index.html", blog_page_shell("Economy & Industry Indicators | Fund Your Freedom", "Indian inflation, GDP, RBI rates, currency, and AMFI mutual fund industry indicators with plain-English guides.", "https://markets.fundyourfreedom.in/economy/", econ_en, False, "/economy/", "/hi/economy/", "economy"))
+
+    econ_hi = """<article class="duck-prose" lang="hi">
+      <span class="duck-kicker">भारतीय अर्थव्यवस्था और म्यूचुअल फंड उद्योग</span>
+      <h1>अर्थव्यवस्था और उद्योग संकेतक</h1>
+      <p><em>महँगाई, आर्थिक वृद्धि, आरबीआई नीतिगत दरें, रुपया, प्रतिफल वक्र और AMFI म्यूचुअल फंड उद्योग के आँकड़े — आधिकारिक प्राथमिक स्रोतों और सरल संदर्भ के साथ।</em></p>
+      <div class="econ-grid">
+        <div class="econ-tile"><span class="kicker">महँगाई</span><h3>CPI, कोर और WPI</h3><p>मासिक खुदरा और थोक मूल्य प्रवृत्तियाँ (MoSPI / DPIIT) और आधार वर्ष का संदर्भ।</p><a href="/hi/guides/">मार्गदर्शिकाएँ देखें →</a></div>
+        <div class="econ-tile"><span class="kicker">वृद्धि और गतिविधि</span><h3>GDP, IIP और GST</h3><p>तिमाही GDP/GVA, मासिक औद्योगिक उत्पादन और GST संग्रह का वास्तविक बनाम अंकित संदर्भ।</p><a href="/hi/guides/">मार्गदर्शिकाएँ देखें →</a></div>
+        <div class="econ-tile"><span class="kicker">दरें और बॉन्ड</span><h3>रेपो दर, तरलता और प्रतिफल वक्र</h3><p>आरबीआई नीति निर्णय, वास्तविक रेपो दर और सरकारी बॉन्ड प्रतिफल वक्र।</p><a href="/hi/guides/">मार्गदर्शिकाएँ देखें →</a></div>
+        <div class="econ-tile"><span class="kicker">म्यूचुअल फंड उद्योग</span><h3>SIP, AUM और श्रेणी प्रवाह</h3><p>मासिक AMFI SIP योगदान, श्रेणी-वार प्रवाह, फोलियो और डीमैट सहभागिता।</p><a href="/hi/guides/">मार्गदर्शिकाएँ देखें →</a></div>
       </div>
     </article>"""
-    write_page("methodology/index.html", blog_page_shell("Methodology | Markets Guides", "Data sources, formulas, windows, and non-advisory boundaries for Markets Terminal.", "https://markets.fundyourfreedom.in/methodology/", meth_en, False, "/methodology/", "/hi/methodology/", "methodology"))
+    write_page("hi/economy/index.html", blog_page_shell("अर्थव्यवस्था और उद्योग संकेतक | फंड योर फ़्रीडम", "भारतीय महँगाई, जीडीपी, आरबीआई दरें और म्यूचुअल फंड उद्योग के प्रमुख संकेतक।", "https://markets.fundyourfreedom.in/hi/economy/", econ_hi, True, "/economy/", "/hi/economy/", "economy"))
 
-    meth_hi = """<article class="article-wrap">
-      <header class="article-head">
-        <span class="blog-kicker">कार्यप्रणाली और विवरण</span>
-        <h1>कार्यप्रणाली, आँकड़ा स्रोत और सीमाएँ</h1>
-        <div class="article-meta"><span>समीक्षा 2026-12-09</span></div>
-      </header>
-      <div class="article-body">
-        <p><code>markets.fundyourfreedom.in</code> पर प्रदर्शित प्रत्येक आँकड़ा दैनिक अभिलेखों और ऐतिहासिक आँकड़ों से निश्चित नियमों के अनुसार तैयार किया जाता है।</p>
-        <hr />
-        <h2>प्रमुख माप और अवधियाँ</h2>
-        <ul>
-          <li><strong>सिग्मा नॉर्मलसी बैंड:</strong> आज के दैनिक प्रतिशत बदलाव की तुलना 1-वर्षीय (252 सत्रों के) दैनिक मानक विचलन से करता है।</li>
-          <li><strong>2-अक्षीय बाज़ार स्वभाव:</strong> 30-सत्रीय दिशा को 252-सत्रीय औसत की तुलना में 30-सत्रीय दैनिक विस्तार के साथ जोड़ता है।</li>
-          <li><strong>मूल्यांकन संदर्भ (अप्रैल 2021 के बाद):</strong> पृथक और समेकित आय के अंतर से बचने के लिए अप्रैल 2021 के बाद के आँकड़ों का संदर्भ रखता है।</li>
-        </ul>
-        <hr />
-        <p>यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है; यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</p>
-      </div>
+    # Methodology pages (Duck.ai prose + Economy sources)
+    meth_en = """<article class="duck-prose">
+      <span class="duck-kicker">Methodology &amp; Audit Trail</span>
+      <h1>Methodology, Data Sources &amp; Guardrails</h1>
+      <div class="duck-meta"><span>Reviewed 2026-12-10</span></div>
+      <p>Every figure on <code>markets.fundyourfreedom.in</code> is computed deterministically in Python from official snapshots and historical archives rather than typed by hand.</p>
+      <hr>
+      <h2>Markets Terminal Formulas &amp; Windows</h2>
+      <ul>
+        <li><strong>Sigma Normalcy Band:</strong> Compares today's daily percentage return against the 1-year (252-session) sample standard deviation of daily returns.</li>
+        <li><strong>2-Axis Market Temperament:</strong> Pairs 30-session net percentage direction with 30-session average intraday range relative to the 252-session average.</li>
+        <li><strong>Valuation Context (Post-March 2021):</strong> Evaluates P/E, P/B, and Dividend Yield from April 2021 onward to avoid blending standalone and consolidated earnings baselines.</li>
+      </ul>
+      <hr>
+      <h2>Economy &amp; Industry Data Standards</h2>
+      <ul>
+        <li><strong>Primary Sources First:</strong> Official releases from MoSPI, RBI, Office of the Economic Adviser (DPIIT), Ministry of Finance / PIB, FBIL, AMFI, SEBI, NSDL, and CDSL.</li>
+        <li><strong>2026 Series Resets:</strong> India reset key macro series in 2026 (CPI base 2024; GDP, IIP, and WPI base 2022–23). Historical comparisons note series breaks explicitly.</li>
+        <li><strong>Fail-Soft Policy:</strong> If an upstream release is delayed or unavailable, the site retains the last verified value with its exact date stamp rather than showing partial data.</li>
+      </ul>
+      <hr>
+      <h2>Non-Advisory Boundary</h2>
+      <p>All tools, indicators, and guides are strictly educational and descriptive. Nothing on this site is personalised investment, tax, or legal advice, nor a recommendation to buy, sell, or hold any security or scheme.</p>
     </article>"""
-    write_page("hi/methodology/index.html", blog_page_shell("कार्यप्रणाली | बाजार मार्गदर्शिका", "बाजार टर्मिनल की गणना विधि और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/", "/hi/methodology/", "methodology"))
+    write_page("methodology/index.html", blog_page_shell("Methodology | Markets & Economy · Fund Your Freedom", "Data sources, formulas, 2026 series-break policy, and non-advisory boundaries.", "https://markets.fundyourfreedom.in/methodology/", meth_en, False, "/methodology/", "/hi/methodology/", "methodology"))
 
-    g_items_en, g_items_hi = [], []
+    meth_hi = """<article class="duck-prose" lang="hi">
+      <span class="duck-kicker">कार्यप्रणाली और विवरण</span>
+      <h1>कार्यप्रणाली, आँकड़ा स्रोत और सीमाएँ</h1>
+      <div class="duck-meta"><span>समीक्षा 2026-12-10</span></div>
+      <p><code>markets.fundyourfreedom.in</code> पर प्रदर्शित प्रत्येक आँकड़ा आधिकारिक अभिलेखों और ऐतिहासिक आँकड़ों से निश्चित नियमों के अनुसार तैयार किया जाता है।</p>
+      <hr>
+      <h2>आधिकारिक स्रोत और 2026 आधार-वर्ष बदलाव</h2>
+      <ul>
+        <li><strong>प्राथमिक स्रोत:</strong> MoSPI, RBI, DPIIT, वित्त मंत्रालय / PIB, FBIL, AMFI, SEBI, NSDL और CDSL के आधिकारिक प्रकाशन।</li>
+        <li><strong>2026 श्रृंखला परिवर्तन:</strong> CPI (आधार 2024) तथा GDP, IIP और WPI (आधार 2022–23) के नए आधार वर्षों का स्पष्ट उल्लेख किया जाता है।</li>
+      </ul>
+      <hr>
+      <p>यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है; यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</p>
+    </article>"""
+    write_page("hi/methodology/index.html", blog_page_shell("कार्यप्रणाली | बाज़ार और अर्थव्यवस्था", "बाज़ार और अर्थव्यवस्था टर्मिनल की गणना विधि, स्रोत और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/", "/hi/methodology/", "methodology"))
+
+    # Unified Glossary (EN + HI) + JSON exports
+    g_items_en, g_items_hi, glossary_export = [], [], []
     for anchor, term_en, term_hi, def_en, g_slug in GLOSSARY_TERMS:
-        g_items_en.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_en)}</h3><p>{html.escape(def_en)}</p><a href="/guides/{g_slug}/" class="fyf-cta-link">Related guide →</a></div>')
-        g_items_hi.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_hi)} <span style="font-size:13px;color:var(--fyf-muted);font-weight:500">({html.escape(term_en)})</span></h3><p>{html.escape(def_en)}</p><a href="/hi/guides/{g_slug}/" class="fyf-cta-link">संबंधित मार्गदर्शिका →</a></div>')
+        guide_link_en = f'/guides/{g_slug}/' if g_slug in parsed_en else '/guides/'
+        guide_link_hi = f'/hi/guides/{g_slug}/' if g_slug in parsed_hi else '/hi/guides/'
+        g_items_en.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_en)}</h3><p>{html.escape(def_en)}</p><a href="{guide_link_en}" class="fyf-cta-link">Related guide →</a></div>')
+        g_items_hi.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_hi)} <span style="font-size:13px;color:var(--fyf-muted);font-weight:500">({html.escape(term_en)})</span></h3><p>{html.escape(def_en)}</p><a href="{guide_link_hi}" class="fyf-cta-link">संबंधित मार्गदर्शिका →</a></div>')
+        glossary_export.append({"id": anchor, "term_en": term_en, "term_hi": term_hi, "definition_en": def_en, "guide_slug": g_slug, "url_en": f"https://markets.fundyourfreedom.in/glossary/#{anchor}"})
 
-    write_page("glossary/index.html", blog_page_shell("Glossary | Markets Guides", "Plain definitions of statistical and market terms used across Markets Terminal guides.", "https://markets.fundyourfreedom.in/glossary/", f'<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px"><section class="blog-hero" style="padding-top:12px;padding-bottom:20px"><span class="blog-kicker">{len(GLOSSARY_TERMS)} Terms</span><h1>Markets Glossary</h1><p>Plain definitions of statistical and market terms used across the guides.</p></section><div class="gd-hub-grid">{"".join(g_items_en)}</div></div>', False, "/glossary/", "/hi/glossary/", "glossary"))
-    write_page("hi/glossary/index.html", blog_page_shell("शब्दकोश | बाजार मार्गदर्शिका", "बाजार टर्मिनल मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px"><section class="blog-hero" style="padding-top:12px;padding-bottom:20px"><span class="blog-kicker">{len(GLOSSARY_TERMS)} पद</span><h1>बाजार शब्दकोश</h1><p>मार्गदर्शिकाओं में प्रयुक्त प्रमुख सांख्यिकीय और बाजार पदों के सरल अर्थ।</p></section><div class="gd-hub-grid">{"".join(g_items_hi)}</div></div>', True, "/glossary/", "/hi/glossary/", "glossary"))
+    write_page("glossary/index.html", blog_page_shell("Glossary | Markets & Economy · Fund Your Freedom", "Plain definitions of market, economic, and mutual fund terms used across the guides.", "https://markets.fundyourfreedom.in/glossary/", f'<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px"><section class="blog-hero" style="padding-top:12px;padding-bottom:20px"><span class="blog-kicker">{len(GLOSSARY_TERMS)} Terms</span><h1>Glossary</h1><p>Plain definitions of market, economic, and mutual fund industry terms used across the guides.</p></section><div class="gd-hub-grid">{"".join(g_items_en)}</div></div>', False, "/glossary/", "/hi/glossary/", "glossary"))
+    write_page("hi/glossary/index.html", blog_page_shell("शब्दकोश | बाज़ार और अर्थव्यवस्था", "बाज़ार और अर्थव्यवस्था मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px"><section class="blog-hero" style="padding-top:12px;padding-bottom:20px"><span class="blog-kicker">{len(GLOSSARY_TERMS)} पद</span><h1>शब्दकोश</h1><p>मार्गदर्शिकाओं में प्रयुक्त प्रमुख बाज़ार, आर्थिक और सांख्यिकीय पदों के सरल अर्थ।</p></section><div class="gd-hub-grid">{"".join(g_items_hi)}</div></div>', True, "/glossary/", "/hi/glossary/", "glossary"))
 
-    print(f"Compiled {len(cards_en)} EN guides, {len(cards_hi)} HI guides, clean filterable hubs, methodology, and {len(GLOSSARY_TERMS)} glossary terms.")
+    # Export public/glossary.json and public/guide-graph.json for cross-site syndication
+    (PUBLIC_DIR / "glossary.json").write_text(json.dumps({"count": len(glossary_export), "terms": glossary_export}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    graph_export = {
+        sl: {
+            "title": g["title"],
+            "domain": g["domain"],
+            "track": g["track"],
+            "level": g["level"],
+            "prerequisites": g["prerequisites"],
+            "also_covers": g["also_covers"],
+            "leads_to": reverse_map.get(sl, []),
+            "url_en": f"https://markets.fundyourfreedom.in/guides/{sl}/",
+        }
+        for sl, g in parsed_en.items()
+    }
+    (PUBLIC_DIR / "guide-graph.json").write_text(json.dumps({"count": len(graph_export), "guides": graph_export}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print(f"Compiled {len(cards_en)} EN guides, {len(cards_hi)} HI guides, Economy pages, Methodology, {len(GLOSSARY_TERMS)} glossary terms, and JSON exports.")
 
 
 if __name__ == "__main__":

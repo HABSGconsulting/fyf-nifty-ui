@@ -7,6 +7,10 @@ track: "Volatility & Risk"
 terminal_section: "Volatility and risk"
 terminal_anchor: "/#volRiskSection"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["annualising-returns-and-volatility", "bell-curve-normal-distribution", "options-basics", "risk-volatility-and-loss"]
+also_covers: []
 ---
 
 # Implied vs Realised Volatility: What India VIX Actually Measures

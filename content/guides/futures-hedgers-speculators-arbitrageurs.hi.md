@@ -8,6 +8,10 @@ track: "Volatility & Risk"
 terminal_section: "अस्थिरता और जोखिम"
 terminal_anchor: "/#volRiskSection"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["market-participants", "hedging-basics", "futures-basics", "leverage-and-margin"]
+also_covers: []
 ---
 
 # निवेशक, हेजर, सट्टेबाज़ और आर्बिट्रेजर: फ्यूचर्स नकद बाज़ार के पास क्यों रहते हैं

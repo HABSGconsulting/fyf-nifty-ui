@@ -1,22 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="cream">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Methodology | Markets Guides</title>
-  <meta name="description" content="Data sources, formulas, windows, and non-advisory boundaries for Markets Terminal.">
+  <title>Methodology | Markets &amp; Economy · Fund Your Freedom</title>
+  <meta name="description" content="Data sources, formulas, 2026 series-break policy, and non-advisory boundaries.">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/methodology/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
 </head>
 <body class="fyf-body">
-  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="duck-progress" aria-hidden="true"></div>
   <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
     <div class="fyf-wrap">
       <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
@@ -26,9 +47,9 @@
   <header class="fyf-header">
     <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
       <a class="fyf-brand" href="/guides/">
-        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets Guides logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets &amp; Economy logo" width="42" height="42">
         <span>
-          Markets Guides
+          Markets &amp; Economy
           <span class="fyf-brand-sub">by Fund Your Freedom</span>
         </span>
       </a>
@@ -36,6 +57,7 @@
         <nav aria-label="Main Navigation">
           <ul class="fyf-nav" style="flex-wrap:nowrap">
             <li><a href="/">Terminal</a></li>
+            <li><a href="/economy/">Economy</a></li>
             <li><a href="/guides/">Guides</a></li>
             <li><a href="/methodology/" aria-current="page">Methodology</a></li>
             <li><a href="/glossary/">Glossary</a></li>
@@ -56,27 +78,28 @@
     </div>
   </header>
   <main>
-    <article class="article-wrap">
-      <header class="article-head">
-        <span class="blog-kicker">Methodology &amp; Audit Trail</span>
-        <h1>Methodology, Data Sources &amp; Guardrails</h1>
-        <div class="article-meta"><span>Reviewed 2026-12-09</span></div>
-      </header>
-      <div class="article-body">
-        <p>Every figure on <code>markets.fundyourfreedom.in</code> is computed deterministically in Python from daily snapshots and historical archives rather than typed by hand.</p>
-        <hr />
-        <h2>Key Formulas &amp; Windows</h2>
-        <ul>
-          <li><strong>Sigma Normalcy Band:</strong> Compares today's daily percentage return against the 1-year (252-session) sample standard deviation of daily returns.</li>
-          <li><strong>2-Axis Market Temperament:</strong> Pairs 30-session net percentage direction (Rising ≥ +0.5%, Sideways between −0.5% and +0.5%, Falling ≤ −0.5%) with 30-session average intraday range relative to the 252-session average (Calm &lt; 0.75×, Elevated 0.75× to &lt; 1.5×, High ≥ 1.5×).</li>
-          <li><strong>Drawdown &amp; Missing Best Days Archive:</strong> Intra-year drawdowns measure peak-to-trough declines within each calendar year; ATH recovery measures calendar days from prior peak to a new high.</li>
-          <li><strong>Valuation Context (Post-March 2021):</strong> Evaluates P/E, P/B, and Dividend Yield from April 2021 onward to avoid blending standalone and consolidated earnings baselines.</li>
-          <li><strong>Volatility Cone &amp; Risk-Adjusted Ratios:</strong> Realised volatility across 21-, 63-, 126-, and 252-session windows; 1Y/3Y/5Y Sharpe and Sortino computed against an explicit 6.5% annualised risk-free proxy on price-index closes.</li>
-        </ul>
-        <hr />
-        <h2>Non-Advisory Boundary</h2>
-        <p>All tools and guides are strictly educational and descriptive. Nothing on this site is personalised investment, tax, or legal advice, nor a recommendation to buy, sell, or hold any security or scheme.</p>
-      </div>
+    <article class="duck-prose">
+      <span class="duck-kicker">Methodology &amp; Audit Trail</span>
+      <h1>Methodology, Data Sources &amp; Guardrails</h1>
+      <div class="duck-meta"><span>Reviewed 2026-12-10</span></div>
+      <p>Every figure on <code>markets.fundyourfreedom.in</code> is computed deterministically in Python from official snapshots and historical archives rather than typed by hand.</p>
+      <hr>
+      <h2>Markets Terminal Formulas &amp; Windows</h2>
+      <ul>
+        <li><strong>Sigma Normalcy Band:</strong> Compares today's daily percentage return against the 1-year (252-session) sample standard deviation of daily returns.</li>
+        <li><strong>2-Axis Market Temperament:</strong> Pairs 30-session net percentage direction with 30-session average intraday range relative to the 252-session average.</li>
+        <li><strong>Valuation Context (Post-March 2021):</strong> Evaluates P/E, P/B, and Dividend Yield from April 2021 onward to avoid blending standalone and consolidated earnings baselines.</li>
+      </ul>
+      <hr>
+      <h2>Economy &amp; Industry Data Standards</h2>
+      <ul>
+        <li><strong>Primary Sources First:</strong> Official releases from MoSPI, RBI, Office of the Economic Adviser (DPIIT), Ministry of Finance / PIB, FBIL, AMFI, SEBI, NSDL, and CDSL.</li>
+        <li><strong>2026 Series Resets:</strong> India reset key macro series in 2026 (CPI base 2024; GDP, IIP, and WPI base 2022–23). Historical comparisons note series breaks explicitly.</li>
+        <li><strong>Fail-Soft Policy:</strong> If an upstream release is delayed or unavailable, the site retains the last verified value with its exact date stamp rather than showing partial data.</li>
+      </ul>
+      <hr>
+      <h2>Non-Advisory Boundary</h2>
+      <p>All tools, indicators, and guides are strictly educational and descriptive. Nothing on this site is personalised investment, tax, or legal advice, nor a recommendation to buy, sell, or hold any security or scheme.</p>
     </article>
   </main>
   <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
@@ -100,24 +123,12 @@
       </div>
       <div class="fyf-footer-legal">
         <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
-        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
         <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
         <p>© 2026 Fund Your Freedom. All rights reserved.</p>
       </div>
     </div>
   </footer>
-  <script>
-    (function () {
-      var bar = document.getElementById("blogProgress");
-      if (bar) {
-        window.addEventListener("scroll", function () {
-          var h = document.documentElement;
-          var sc = h.scrollTop || document.body.scrollTop;
-          var tot = (h.scrollHeight || 1) - h.clientHeight;
-          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
-        }, { passive: true });
-      }
-    })();
-  </script>
+  <script src="/assets/duck-editorial.js" defer></script>
 </body>
 </html>

@@ -7,6 +7,10 @@ track: "Charts"
 terminal_section: "Streaks & Dispersion"
 terminal_anchor: "/#streaksGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["probability-plain-words", "fat-tails-and-skew", "samples-windows-overlap"]
+also_covers: []
 ---
 
 # RSI, Tail Days, Streaks and Weekday Claims

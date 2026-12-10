@@ -7,6 +7,10 @@ track: "Foundations"
 terminal_section: "Trailing returns"
 terminal_anchor: "/#returnsGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "core"
+prerequisites: ["percent-percentage-points-basis-points", "simple-vs-compound-interest", "time-value-of-money"]
+also_covers: []
 ---
 
 # How to Read a Return: Absolute, CAGR and XIRR

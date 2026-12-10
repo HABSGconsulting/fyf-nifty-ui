@@ -1,22 +1,43 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="hi" data-theme="cream">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है (भाग 1 / 2) | बाजार मार्गदर्शिका</title>
+  <title>मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है (भाग 1 / 2) | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
   <meta name="description" content="निफ्टी P/E के चार्ट अतीत पर असहमत क्यों हो सकते हैं, 31 मार्च 2021 को NSE ने क्या बदला, और कैसे जाँचें कि चार्ट कब पृथक से समेकित आय पर बदला।">
   <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/nifty-pe-march-2021-shift/">
   <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
   <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/fyf-ui/tokens.css">
   <link rel="stylesheet" href="/fyf-ui/components.css">
   <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
 </head>
 <body class="fyf-body">
-  <div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+  <div class="duck-progress" aria-hidden="true"></div>
   <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
     <div class="fyf-wrap">
       <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
@@ -26,9 +47,9 @@
   <header class="fyf-header">
     <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
       <a class="fyf-brand" href="/hi/guides/">
-        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाजार मार्गदर्शिका logo" width="42" height="42">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
         <span>
-          बाजार मार्गदर्शिका
+          बाज़ार और अर्थव्यवस्था
           <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
         </span>
       </a>
@@ -36,6 +57,7 @@
         <nav aria-label="Main Navigation">
           <ul class="fyf-nav" style="flex-wrap:nowrap">
             <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
             <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
             <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
             <li><a href="/hi/glossary/">शब्दकोश</a></li>
@@ -56,18 +78,16 @@
     </div>
   </header>
   <main>
-    <article class="article-wrap">
-              <header class="article-head">
-                <span class="blog-kicker">मूल्यांकन</span>
-                <h1>मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है (भाग 1 / 2)</h1>
-                <div class="article-meta">
-                  <span>टर्मिनल: <a href="/#valuationPanel">मूल्यांकन संदर्भ</a></span>
-                  <span>·</span>
-                  <span>समीक्षा 2026-12-09</span>
-                </div>
-              </header>
-              <div class="article-body">
-                <p><em>इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि निफ्टी P/E के चार्ट अतीत पर अलग क्यों दिख सकते हैं, मार्च 2021 में क्या बदला, और किसी चार्ट का आधार कैसे जाँचें।</em></p>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">बाज़ार · मूल्यांकन</span>
+              <h1>मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है (भाग 1 / 2)</h1>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/#valuationPanel">मूल्यांकन संदर्भ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-09</span>
+              </div>
+              
+              <p><em>इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि निफ्टी P/E के चार्ट अतीत पर अलग क्यों दिख सकते हैं, मार्च 2021 में क्या बदला, और किसी चार्ट का आधार कैसे जाँचें।</em></p>
 <p>वीर को ऑनलाइन निफ्टी P/E के दो चार्ट मिलते हैं। वे आज के स्तर पर सहमत हैं, पर 2021 से पहले का उनका इतिहास मेल नहीं खाता। मार्च 2021 के अंत में एक चार्ट लगभग 40 और दूसरा लगभग 33 दिखाता है।</p>
 <p>दोनों में से किसी का गलत होना आवश्यक नहीं। संख्या बनाने के ढंग में कुछ बदला था।</p>
 <hr />
@@ -121,7 +141,8 @@
 <li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/bogle-return-decomposition/">बोगल का प्रतिफल विभाजन: आय, लाभांश और गुणांक में बदलाव</a> · <a href="/hi/guides/price-index-vs-tri-dividend-yield/">प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल</a></li>
 <li><strong>शब्दकोश पद:</strong> <a href="/hi/glossary/#pe-ratio">P/E अनुपात</a> · <a href="/hi/glossary/#standalone-consolidated">पृथक बनाम समेकित</a> · <a href="/hi/glossary/#median">मध्यिका</a></li>
 </ul>
-              </div>
+              
+              
             </article>
   </main>
   <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
@@ -145,24 +166,12 @@
       </div>
       <div class="fyf-footer-legal">
         <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
-        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं हैं।</p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
         <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
         <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
       </div>
     </div>
   </footer>
-  <script>
-    (function () {
-      var bar = document.getElementById("blogProgress");
-      if (bar) {
-        window.addEventListener("scroll", function () {
-          var h = document.documentElement;
-          var sc = h.scrollTop || document.body.scrollTop;
-          var tot = (h.scrollHeight || 1) - h.clientHeight;
-          bar.style.width = (tot > 0 ? Math.min(100, Math.max(0, (sc / tot) * 100)) : 0) + "%";
-        }, { passive: true });
-      }
-    })();
-  </script>
+  <script src="/assets/duck-editorial.js" defer></script>
 </body>
 </html>

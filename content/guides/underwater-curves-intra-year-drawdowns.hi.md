@@ -8,6 +8,10 @@ track: "Volatility & Risk"
 terminal_section: "सर्वकालिक उच्च और गिरावट"
 terminal_anchor: "/#drawdownTrackerSection"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["arithmetic-vs-geometric-returns", "risk-volatility-and-loss"]
+also_covers: []
 ---
 
 # शिखर से नीचे के वक्र और वर्ष के भीतर गिरावट: इक्विटी का प्रवेश मूल्य

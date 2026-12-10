@@ -7,6 +7,10 @@ track: "Foundations"
 terminal_section: "Closing level"
 terminal_anchor: "/#hero-quote"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "core"
+prerequisites: ["average-median-mode", "probability-plain-words", "spread-and-standard-deviation", "bell-curve-normal-distribution"]
+also_covers: []
 ---
 
 # Routine Noise vs Real Moves: Reading Daily Standard Deviation

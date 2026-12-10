@@ -8,6 +8,10 @@ track: "Foundations"
 terminal_section: "पिछले प्रतिफल"
 terminal_anchor: "/#returnsGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "core"
+prerequisites: ["percent-percentage-points-basis-points", "simple-vs-compound-interest", "time-value-of-money"]
+also_covers: []
 ---
 
 # प्रतिफल कैसे पढ़ें: पूर्ण प्रतिफल, CAGR और XIRR

@@ -8,6 +8,10 @@ track: "Returns & Compounding"
 terminal_section: "पिछले प्रतिफल"
 terminal_anchor: "/#returnsGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["arithmetic-vs-geometric-returns"]
+also_covers: ["Earnings, EPS and the P/E Ratio"]
 ---
 
 # बोगल का प्रतिफल विभाजन: आय, लाभांश और गुणांक में बदलाव

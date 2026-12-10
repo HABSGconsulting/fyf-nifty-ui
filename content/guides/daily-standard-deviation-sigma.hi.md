@@ -8,6 +8,10 @@ track: "Foundations"
 terminal_section: "बंद स्तर"
 terminal_anchor: "/#hero-quote"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "core"
+prerequisites: ["average-median-mode", "probability-plain-words", "spread-and-standard-deviation", "bell-curve-normal-distribution"]
+also_covers: []
 ---
 
 # सामान्य शोर बनाम वास्तविक चाल: दैनिक मानक विचलन पढ़ना

@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "description": "Single source of truth for clean, accessible Hindi (tatsam/tadbhava/everyday Hindi) vs Urdu/Persian loanwords and stiff academic Sanskrit.",
+  "version": "1.4.0",
+  "description": "Single source of truth for clean, accessible Hindi (tatsam/tadbhava/everyday Hindi) vs Urdu/Persian loanwords and stiff academic Sanskrit, plus contextual word-choice rules and market/finance terminology.",
   "urdu_to_hindi": {
     "साल": "वर्ष",
     "उम्मीद": "आशा",
@@ -90,9 +90,9 @@
     "फ़िक्र": "चिंता",
     "मजबूर": "विवश",
     "लेकिन": "पर / किंतु",
-    "मगर": "परंतु",
+    "मगर": "पर",
     "अगर": "यदि",
-    "बल्कि": "अपितु",
+    "बल्कि": "वरन",
     "हमेशा": "सदा",
     "जल्दी": "शीघ्र / तुरंत",
     "अक्सर": "प्रायः",
@@ -107,7 +107,7 @@
     "आमदनी": "आय",
     "दफ़्तर": "कार्यालय",
     "ग़रीब": "निर्धन",
-    "बिल्कुल": "पूर्णतः",
+    "बिल्कुल": "पूरी तरह",
     "मतलब": "अर्थ (संवाद में: 'कैसे?')",
     "यानी": "अर्थात",
     "ज़रा": "थोड़ा",
@@ -138,7 +138,7 @@
     "बेहतर": "उत्तम",
     "हफ़्ता": "सप्ताह",
     "नतीजा": "परिणाम",
-    "रुझान": "प्रवृत्ति",
+    "रुझान": "झुकाव / दिशा",
     "नज़र": "दृष्टि",
     "बेचैन": "अशांत",
     "इशारा": "संकेत",
@@ -432,7 +432,7 @@
     "तरतीब": "क्रम",
     "बेतरतीब": "अव्यवस्थित",
     "सब्र": "धैर्य",
-    "बेसब्र": "अधीर",
+    "बेसब्र": "बेचैन",
     "मौसम": "ऋतु",
     "लम्हा": "क्षण",
     "सदी": "शताब्दी",
@@ -505,7 +505,7 @@
     "बहरहाल": "फिर भी",
     "ख़ासकर": "विशेषकर",
     "ख़ासतौर": "विशेष रूप से",
-    "अलबत्ता": "परंतु",
+    "अलबत्ता": "पर",
     "हालाँकि": "यद्यपि",
     "चूँकि": "क्योंकि",
     "ज़ोरों": "बल",
@@ -1048,8 +1048,8 @@
     "अनुकूलन": "सुधार",
     "परिप्रेक्ष्य": "दृष्टि",
     "प्रवृत्ति": "आदत / झुकाव",
-    "परंतु": "लेकिन / पर",
-    "अपितु": "बल्कि",
+    "परंतु": "पर / किंतु",
+    "अपितु": "वरन",
     "अधीर": "बेचैन",
     "पूर्णतः": "पूरी तरह"
   },
@@ -2056,6 +2056,348 @@
     "Fat Tails": {
       "hi": "भारी पूँछ (असामान्य बड़े झटके)",
       "note_hi": "सामान्य वक्र के अनुमान से अधिक बार आने वाले बड़े उतार-चढ़ाव।"
+    },
+    "Index Rebalancing": {
+      "hi": "सूचकांक पुनर्संतुलन",
+      "note_hi": "नियमित अंतराल पर सूचकांक की कंपनियों और उनके भार की समीक्षा व बदलाव।"
+    },
+    "Index Weight": {
+      "hi": "सूचकांक भार",
+      "note_hi": "सूचकांक में किसी कंपनी या क्षेत्र का प्रतिशत हिस्सा।"
+    },
+    "Absolute Return": {
+      "hi": "पूर्ण प्रतिफल",
+      "note_hi": "अवधि को समायोजित किए बिना आरंभ से अंत तक का कुल प्रतिशत बदलाव।"
+    },
+    "Daily Range": {
+      "hi": "दिन के भीतर विस्तार",
+      "note_hi": "एक कारोबारी सत्र के उच्चतम और न्यूनतम स्तर का अंतर।"
+    },
+    "Market Temperament": {
+      "hi": "बाज़ार स्वभाव",
+      "note_hi": "30-दिन की दिशा और दैनिक विस्तार को साथ दिखाने वाला 2-अक्षीय दृश्य।"
+    },
+    "Options": {
+      "hi": "ऑप्शन",
+      "note_hi": "ऐसा अनुबंध जो खरीदार को तय मूल्य पर खरीदने या बेचने का अधिकार देता है, बाध्यता नहीं।"
+    },
+    "Implied Volatility": {
+      "hi": "इंप्लाइड वोलैटिलिटी",
+      "note_hi": "वर्तमान ऑप्शन मूल्यों से अनुमानित भविष्य का उतार-चढ़ाव।"
+    },
+    "Realised Volatility": {
+      "hi": "रियलाइज़्ड वोलैटिलिटी",
+      "note_hi": "बीती अवधि में मूल्यों में वास्तव में दर्ज हुआ उतार-चढ़ाव।"
+    },
+    "India VIX": {
+      "hi": "इंडिया VIX",
+      "note_hi": "निफ्टी ऑप्शन मूल्यों से निकला अगले ~30 कैलेंडर दिनों की अपेक्षित अस्थिरता का वार्षिक सूचकांक।"
+    },
+    "Futures": {
+      "hi": "फ्यूचर्स",
+      "note_hi": "भविष्य की तय तिथि पर निश्चित मूल्य पर संपत्ति खरीदने या बेचने का मानक एक्सचेंज अनुबंध।"
+    },
+    "Basis": {
+      "hi": "वायदा-नकद अंतर",
+      "note_hi": "फ्यूचर्स मूल्य और नकद (स्पॉट) बाज़ार स्तर के बीच का अंतर।"
+    },
+    "Margin": {
+      "hi": "मार्जिन",
+      "note_hi": "फ्यूचर्स या ऑप्शंस स्थिति रखने के लिए आवश्यक जमानत राशि।"
+    },
+    "P/E Ratio": {
+      "hi": "P/E अनुपात",
+      "note_hi": "मूल्य-से-आय अनुपात: बाज़ार मूल्य को वार्षिक आय से भाग देने पर प्राप्त गुणांक।"
+    },
+    "P/B Ratio": {
+      "hi": "P/B अनुपात",
+      "note_hi": "मूल्य-से-बही-मूल्य अनुपात: शेयर मूल्य को प्रति शेयर शुद्ध संपत्ति से भाग देने पर प्राप्त अनुपात।"
+    },
+    "Dividend Yield": {
+      "hi": "डिविडेंड यील्ड",
+      "note_hi": "वार्षिक लाभांश को वर्तमान शेयर मूल्य से भाग देने पर मिलने वाला प्रतिशत।"
+    },
+    "Total Return": {
+      "hi": "कुल प्रतिफल",
+      "note_hi": "मूल्य वृद्धि और पुनर्निवेशित लाभांश दोनों को जोड़कर प्राप्त प्रतिफल।"
+    },
+    "Total Return Index (TRI)": {
+      "hi": "टोटल रिटर्न इंडेक्स (TRI)",
+      "note_hi": "ऐसा सूचकांक संस्करण जो घटकों से मिले सभी लाभांश को वापस सूचकांक में जोड़ता है।"
+    },
+    "CPI": {
+      "hi": "उपभोक्ता मूल्य सूचकांक (CPI)",
+      "note_hi": "घरेलू वस्तुओं और सेवाओं की खुदरा महँगाई मापने का राष्ट्रीय सूचकांक।"
+    },
+    "Real Return": {
+      "hi": "वास्तविक प्रतिफल",
+      "note_hi": "महँगाई घटाने के बाद क्रय शक्ति में हुई वास्तविक वृद्धि या कमी।"
+    },
+    "Rolling Returns": {
+      "hi": "रोलिंग रिटर्न",
+      "note_hi": "तय अवधि की हर संभावित क्रमिक खिड़की पर निकाले गए प्रतिफलों का वितरण।"
+    },
+    "SIP": {
+      "hi": "व्यवस्थित निवेश योजना (SIP)",
+      "note_hi": "नियमित अंतराल पर तय राशि निवेश करने की विधि।"
+    },
+    "Volatility Clustering": {
+      "hi": "अस्थिरता का गुच्छा",
+      "note_hi": "बाज़ार का वह देखा गया पैटर्न जहाँ बड़ी चालों के बाद बड़ी चालें और शांत दिनों के बाद शांत दिन आते हैं।"
+    },
+    "Standalone vs Consolidated": {
+      "hi": "पृथक बनाम समेकित",
+      "note_hi": "पृथक में केवल मुख्य कंपनी का लाभ और समेकित में सहायक कंपनियों सहित पूरे समूह का लाभ गिना जाता है।"
+    },
+    "Median": {
+      "hi": "मध्यिका",
+      "note_hi": "क्रम में सजाए गए आँकड़ों के ठीक बीच का मान, जो अपवादों से कम प्रभावित होता है।"
+    },
+    "Quartile": {
+      "hi": "चतुर्थक",
+      "note_hi": "क्रमबद्ध आँकड़ों को चार बराबर भागों में बाँटने वाले मान (25वाँ, 50वाँ और 75वाँ पर्सेंटाइल)।"
+    },
+    "FII / FPI": {
+      "hi": "विदेशी पोर्टफोलियो निवेशक (FII/FPI)",
+      "note_hi": "भारतीय प्रतिभूति बाज़ार में भाग लेने वाले विदेशी संस्थागत/पोर्टफोलियो निवेशक।"
+    },
+    "DII": {
+      "hi": "घरेलू संस्थागत निवेशक (DII)",
+      "note_hi": "भारतीय म्यूचुअल फंड, बीमा कंपनियाँ, बैंक और पेंशन फंड जैसे घरेलू संस्थान।"
+    },
+    "Close-to-Close Step": {
+      "hi": "बंद-से-बंद कदम",
+      "note_hi": "पिछले व्यापारिक दिन के बंद स्तर से अगले व्यापारिक दिन के बंद स्तर तक का बदलाव।"
+    },
+    "Weekend / Holiday Bridge": {
+      "hi": "सप्ताहांत / अवकाश सेतु",
+      "note_hi": "दो लगातार व्यापारिक सत्रों के बीच बाज़ार बंद रहने के कैलेंडर दिन।"
+    },
+    "RSI": {
+      "hi": "रिलेटिव स्ट्रेंथ इंडेक्स (RSI)",
+      "note_hi": "पिछले 14 सत्रों की औसत बढ़त और औसत गिरावट की तुलना करने वाला गति संकेतक।"
+    },
+    "Tail Day": {
+      "hi": "बड़े चाल वाला दिन",
+      "note_hi": "असामान्य रूप से बड़े दैनिक प्रतिशत बदलाव (जैसे ±2% से अधिक) वाला सत्र।"
+    }
+  },
+  "context_choice_rules": {
+    "Return": {
+      "options": [
+        {
+          "hi": "प्रतिफल",
+          "when": "Formal/educational finance contexts, headings, and metrics (e.g., पूर्ण प्रतिफल, वास्तविक प्रतिफल, कुल प्रतिफल)."
+        },
+        {
+          "hi": "रिटर्न",
+          "when": "Established compound terms where readers expect the English loanword (e.g., रोलिंग रिटर्न, टोटल रिटर्न इंडेक्स)."
+        },
+        {
+          "hi": "लाभ / कमाई",
+          "when": "Casual dialogue or family scenes where a character speaks naturally."
+        }
+      ]
+    },
+    "Range": {
+      "options": [
+        {
+          "hi": "विस्तार",
+          "when": "Intraday price span (High minus Low) or physical width of swings (e.g., दिन के भीतर विस्तार, दैनिक विस्तार)."
+        },
+        {
+          "hi": "सीमा / पट्टी",
+          "when": "Bounded statistical or historical bands (e.g., 52-सप्ताह की सीमा, 12–15% पट्टी)."
+        },
+        {
+          "hi": "फैलाव",
+          "when": "Dispersion of outcomes across many windows (e.g., वार्षिक प्रतिफलों का फैलाव)."
+        }
+      ]
+    },
+    "Volatility": {
+      "options": [
+        {
+          "hi": "अस्थिरता",
+          "when": "General prose and conceptual explanations (e.g., अस्थिरता गुच्छों में आती है)."
+        },
+        {
+          "hi": "उतार-चढ़ाव",
+          "when": "Everyday, reader-friendly descriptions of price swings in scenes or summaries."
+        },
+        {
+          "hi": "वोलैटिलिटी",
+          "when": "Paired with technical qualifiers like इंप्लाइड वोलैटिलिटी or रियलाइज़्ड वोलैटिलिटी."
+        }
+      ]
+    },
+    "Session / Trading Day": {
+      "options": [
+        {
+          "hi": "सत्र",
+          "when": "Counting discrete market sessions in formulas or terminal windows (e.g., 30 सत्र, 252 सत्र)."
+        },
+        {
+          "hi": "कारोबारी दिन / व्यापारिक दिन",
+          "when": "Contrasting open market days against calendar days or weekends/holidays."
+        }
+      ]
+    },
+    "Window / Period": {
+      "options": [
+        {
+          "hi": "अवधि",
+          "when": "General holding time or measurement span (e.g., पाँच-वर्षीय अवधि, लंबी अवधि)."
+        },
+        {
+          "hi": "खिड़की",
+          "when": "Visualising a sliding rolling-return slice moving forward month by month."
+        },
+        {
+          "hi": "चरण",
+          "when": "Describing a distinct market era or market episode (e.g., कठिन चरण, शांत चरण)."
+        }
+      ]
+    },
+    "Spread / Gap": {
+      "options": [
+        {
+          "hi": "अंतर",
+          "when": "Numeric difference between two prices or rates (e.g., वायदा-नकद अंतर, खरीद-बिक्री भाव का अंतर)."
+        },
+        {
+          "hi": "फैलाव",
+          "when": "Width between the lowest and highest outcomes in a distribution."
+        }
+      ]
+    },
+    "Drawdown / Dip / Fall": {
+      "options": [
+        {
+          "hi": "शिखर से गिरावट",
+          "when": "Exact peak-to-trough drawdown definition."
+        },
+        {
+          "hi": "गिरावट",
+          "when": "General price decline or intra-year drop in running prose."
+        },
+        {
+          "hi": "फिसलन",
+          "when": "Slow, quiet downward drift over several small sessions."
+        }
+      ]
+    },
+    "Average": {
+      "options": [
+        {
+          "hi": "औसत",
+          "when": "Arithmetic mean (Mean) or moving average (सरल चलता औसत)."
+        },
+        {
+          "hi": "मध्यिका (मीडियन)",
+          "when": "Median — the middle value in a sorted list, preferred when outliers distort the mean."
+        }
+      ]
+    },
+    "Value / Price": {
+      "options": [
+        {
+          "hi": "मूल्य",
+          "when": "General price or market value (e.g., बंद मूल्य, बाज़ार मूल्य, उचित मूल्य)."
+        },
+        {
+          "hi": "भाव",
+          "when": "Conversational trading or share-quote contexts (e.g., गिरते भाव पर खरीदना, बाज़ार भाव)."
+        },
+        {
+          "hi": "क्रय शक्ति",
+          "when": "Real value of money after inflation (what ₹1 lakh can actually buy)."
+        }
+      ]
+    },
+    "Flat / Sideways": {
+      "options": [
+        {
+          "hi": "समतल",
+          "when": "Index closing near zero change or a moving-average line looking nearly horizontal."
+        },
+        {
+          "hi": "स्थिर",
+          "when": "A stock or rate that did not move or stayed unchanged."
+        }
+      ]
+    },
+    "Trend / Direction": {
+      "options": [
+        {
+          "hi": "दिशा",
+          "when": "Net up/down movement over a window (e.g., दिशा बनाम विस्तार)."
+        },
+        {
+          "hi": "झुकाव",
+          "when": "Soft bias or lean over recent sessions (e.g., हालिया 14 दिन ऊपर की ओर झुके रहे)."
+        }
+      ]
+    },
+    "Cost / Expense / Fee": {
+      "options": [
+        {
+          "hi": "लागत",
+          "when": "Economic or structural carrying/opportunity cost (e.g., वहन लागत, अवसर लागत)."
+        },
+        {
+          "hi": "शुल्क",
+          "when": "Explicit brokerage, annual, or transaction fees (e.g., दलाली शुल्क, वार्षिक शुल्क)."
+        },
+        {
+          "hi": "व्यय",
+          "when": "Ongoing fund or household expenditure (e.g., व्यय अनुपात, घरेलू व्यय)."
+        }
+      ]
+    },
+    "Weight": {
+      "options": [
+        {
+          "hi": "भार",
+          "when": "Index constituent or sector weight (e.g., सूचकांक भार, मुक्त-प्रवाह भार, समान-भार)."
+        }
+      ]
+    },
+    "Margin": {
+      "options": [
+        {
+          "hi": "मार्जिन",
+          "when": "Derivatives collateral deposit required for futures/options (keep as loanword)."
+        },
+        {
+          "hi": "अंतर / गुंजाइश (बचत)",
+          "when": "Profit margin or safety buffer — use लाभ का अनुपात or सुरक्षा सीमा instead."
+        }
+      ]
+    },
+    "Signal / Indicator": {
+      "options": [
+        {
+          "hi": "संकेत",
+          "when": "Buy/sell call or warning cue (e.g., खरीदने या बेचने का संकेत नहीं)."
+        },
+        {
+          "hi": "संकेतक",
+          "when": "Technical chart metric like RSI (e.g., चार्ट संकेतक)."
+        }
+      ]
+    },
+    "Sample / Observation": {
+      "options": [
+        {
+          "hi": "नमूना",
+          "when": "Statistical subset of historical data (e.g., नमूने का आकार, छोटा नमूना)."
+        },
+        {
+          "hi": "घटना / प्रकरण",
+          "when": "Individual historical episodes like 2008 or March 2020."
+        }
+      ]
     }
   }
 }

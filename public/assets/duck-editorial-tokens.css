@@ -1,0 +1,86 @@
+/* ==========================================================================
+   duck-editorial-tokens.css
+   Portable design tokens inspired by Duck.ai's clean reading aesthetic.
+   Supports three surfaces out of the box:
+     - Default (Light / Crisp White):  <html data-theme="light">
+     - Warm Cream (Editorial):         <html data-theme="cream">
+     - Dark Mode:                      <html data-theme="dark">
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  /* Surfaces */
+  --de-bg: #ffffff;
+  --de-bg-subtle: #fafafa;
+  --de-bg-code: rgba(0, 0, 0, 0.04);
+
+  /* Text */
+  --de-text-primary: rgba(0, 0, 0, 0.92);
+  --de-text-body: rgba(0, 0, 0, 0.88);
+  --de-text-muted: rgba(0, 0, 0, 0.62);
+  --de-text-strong: rgba(0, 0, 0, 0.96);
+
+  /* Accent & Links */
+  --de-link: #1074cc;
+  --de-link-hover: #045eb2;
+  --de-progress: #1074cc;
+
+  /* Borders & Dividers */
+  --de-border: rgba(0, 0, 0, 0.12);
+  --de-border-strong: rgba(0, 0, 0, 0.82);
+  --de-marker: rgba(0, 0, 0, 0.42);
+
+  /* Typography */
+  --de-font-sans: "Inter", "Noto Sans", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  --de-font-hi: "Noto Sans Devanagari", "Noto Sans", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  --de-font-mono: ui-monospace, Menlo, Monaco, "Cascadia Mono", "Segoe UI Mono",
+    "Roboto Mono", "Source Code Pro", "Courier New", monospace;
+
+  /* Layout & Scale */
+  --de-max-width: 938px;
+  --de-pad-x: 56px;
+  --de-pad-y: 44px;
+  --de-radius: 8px;
+}
+
+/* Optional Warm Cream Editorial Surface (e.g., FYF / long-form reading) */
+[data-theme="cream"] {
+  --de-bg: #faf7f2;
+  --de-bg-subtle: #f3eee5;
+  --de-bg-code: rgba(18, 43, 37, 0.06);
+
+  --de-text-primary: rgba(0, 0, 0, 0.92);
+  --de-text-body: rgba(0, 0, 0, 0.88);
+  --de-text-muted: rgba(0, 0, 0, 0.60);
+  --de-text-strong: rgba(0, 0, 0, 0.96);
+
+  --de-link: #0b4f4a;
+  --de-link-hover: #0f766e;
+  --de-progress: #0f766e;
+
+  --de-border: rgba(0, 0, 0, 0.12);
+  --de-border-strong: rgba(0, 0, 0, 0.84);
+  --de-marker: rgba(0, 0, 0, 0.42);
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+  --de-bg: #161616;
+  --de-bg-subtle: #1f1f1f;
+  --de-bg-code: rgba(255, 255, 255, 0.08);
+
+  --de-text-primary: rgba(255, 255, 255, 0.94);
+  --de-text-body: rgba(255, 255, 255, 0.86);
+  --de-text-muted: rgba(255, 255, 255, 0.60);
+  --de-text-strong: #ffffff;
+
+  --de-link: #75b6eb;
+  --de-link-hover: #a1d0f7;
+  --de-progress: #75b6eb;
+
+  --de-border: rgba(255, 255, 255, 0.14);
+  --de-border-strong: rgba(255, 255, 255, 0.78);
+  --de-marker: rgba(255, 255, 255, 0.44);
+}

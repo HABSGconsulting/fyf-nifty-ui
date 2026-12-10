@@ -8,6 +8,10 @@ track: "Market Structure"
 terminal_section: "सेक्टर पल्स"
 terminal_anchor: "/#sectorPanel"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["what-is-nifty-50"]
+also_covers: []
 ---
 
 # समतल सूचकांक, सक्रिय बाज़ार

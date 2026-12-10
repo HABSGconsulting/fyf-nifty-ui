@@ -7,6 +7,10 @@ track: "Market Structure"
 terminal_section: "Trailing Returns"
 terminal_anchor: "/#returnsGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["how-a-stock-exchange-works", "market-participants", "sip-mechanics"]
+also_covers: []
 ---
 
 # Reading FII, DII and SIP Flows Without Guessing Why

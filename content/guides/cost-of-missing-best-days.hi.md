@@ -8,6 +8,10 @@ track: "Volatility & Risk"
 terminal_section: "सर्वोत्तम दिन छूटने की लागत"
 terminal_anchor: "/#missingBestGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["arithmetic-vs-geometric-returns", "probability-plain-words", "samples-windows-overlap"]
+also_covers: []
 ---
 
 # बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं

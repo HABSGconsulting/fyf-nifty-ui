@@ -8,6 +8,10 @@ track: "Market Structure"
 terminal_section: "पिछले प्रतिफल"
 terminal_anchor: "/#returnsGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["how-a-stock-exchange-works", "market-participants", "sip-mechanics"]
+also_covers: []
 ---
 
 # FII, DII और SIP प्रवाह को कारण का अनुमान लगाए बिना कैसे पढ़ें

@@ -7,6 +7,10 @@ track: "Volatility & Risk"
 terminal_section: "Missing Best Days"
 terminal_anchor: "/#missingBestGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["arithmetic-vs-geometric-returns", "probability-plain-words", "samples-windows-overlap"]
+also_covers: []
 ---
 
 # Why the Best and Worst Market Days Often Cluster Together

@@ -7,6 +7,10 @@ track: "Market Structure"
 terminal_section: "Sector Pulse"
 terminal_anchor: "/#sectorPanel"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["what-is-nifty-50"]
+also_covers: []
 ---
 
 # A Flat Index, an Active Market

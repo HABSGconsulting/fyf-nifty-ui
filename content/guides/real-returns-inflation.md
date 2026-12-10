@@ -7,6 +7,10 @@ track: "Returns & Compounding"
 terminal_section: "Trailing Returns"
 terminal_anchor: "/#returnsGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "core"
+prerequisites: ["percent-percentage-points-basis-points", "time-value-of-money", "what-is-inflation"]
+also_covers: []
 ---
 
 # Real Returns: What Inflation Does to ₹1 Lakh

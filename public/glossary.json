@@ -1,0 +1,445 @@
+{
+  "count": 55,
+  "terms": [
+    {
+      "id": "free-float",
+      "term_en": "Free-Float Market Cap",
+      "term_hi": "मुक्त-प्रवाह बाजार पूंजीकरण",
+      "definition_en": "Total value of a company's shares readily available for public trading, excluding promoter and insider holdings.",
+      "guide_slug": "what-is-nifty-50",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#free-float"
+    },
+    {
+      "id": "index-rebalancing",
+      "term_en": "Index Rebalancing",
+      "term_hi": "सूचकांक पुनर्संतुलन",
+      "definition_en": "Periodic review in which index constituents and weights are updated based on liquidity and free-float criteria.",
+      "guide_slug": "what-is-nifty-50",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#index-rebalancing"
+    },
+    {
+      "id": "index-weight",
+      "term_en": "Index Weight",
+      "term_hi": "सूचकांक भार",
+      "definition_en": "The percentage share a company holds in an index, determining how much its move affects the headline level.",
+      "guide_slug": "flat-index-active-market",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#index-weight"
+    },
+    {
+      "id": "absolute-return",
+      "term_en": "Absolute Return",
+      "term_hi": "पूर्ण प्रतिफल",
+      "definition_en": "Total percentage gain or loss from start to end without adjusting for the time period held.",
+      "guide_slug": "absolute-cagr-xirr",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#absolute-return"
+    },
+    {
+      "id": "cagr",
+      "term_en": "CAGR",
+      "term_hi": "चक्रवृद्धि वार्षिक वृद्धि दर",
+      "definition_en": "Compound Annual Growth Rate: the steady annualised rate that connects a starting lump sum to its ending value.",
+      "guide_slug": "absolute-cagr-xirr",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#cagr"
+    },
+    {
+      "id": "xirr",
+      "term_en": "XIRR",
+      "term_hi": "विस्तारित आंतरिक प्रतिफल दर",
+      "definition_en": "Extended Internal Rate of Return: the annualised return rate accounting for exact dates of multiple cash inflows or outflows.",
+      "guide_slug": "absolute-cagr-xirr",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#xirr"
+    },
+    {
+      "id": "standard-deviation",
+      "term_en": "Standard Deviation",
+      "term_hi": "मानक विचलन",
+      "definition_en": "A measure of how far daily returns typically spread around their average over a chosen window.",
+      "guide_slug": "daily-standard-deviation-sigma",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#standard-deviation"
+    },
+    {
+      "id": "fat-tails",
+      "term_en": "Fat Tails",
+      "term_hi": "भारी पूँछ (असामान्य बड़े झटके)",
+      "definition_en": "The tendency of real financial markets to experience more extreme daily moves than a tidy bell curve predicts.",
+      "guide_slug": "daily-standard-deviation-sigma",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#fat-tails"
+    },
+    {
+      "id": "daily-range",
+      "term_en": "Daily Range",
+      "term_hi": "दिन के भीतर विस्तार",
+      "definition_en": "The gap between a session's intraday high and intraday low.",
+      "guide_slug": "direction-vs-width-market-temperament",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#daily-range"
+    },
+    {
+      "id": "market-temperament",
+      "term_en": "Market Temperament",
+      "term_hi": "बाज़ार स्वभाव",
+      "definition_en": "A 2-axis view combining 30-day direction (Rising, Sideways, Falling) with intraday swing width (Calm, Elevated, High).",
+      "guide_slug": "direction-vs-width-market-temperament",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#market-temperament"
+    },
+    {
+      "id": "options",
+      "term_en": "Options",
+      "term_hi": "ऑप्शन",
+      "definition_en": "Contracts giving the buyer the right, but not the obligation, to buy or sell an underlying asset at a set price.",
+      "guide_slug": "implied-vs-realised-volatility-india-vix",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#options"
+    },
+    {
+      "id": "implied-volatility",
+      "term_en": "Implied Volatility",
+      "term_hi": "इंप्लाइड वोलैटिलिटी",
+      "definition_en": "Expected future price swing implied by current option prices.",
+      "guide_slug": "implied-vs-realised-volatility-india-vix",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#implied-volatility"
+    },
+    {
+      "id": "realised-volatility",
+      "term_en": "Realised Volatility",
+      "term_hi": "रियलाइज़्ड वोलैटिलिटी",
+      "definition_en": "Actual historical price dispersion recorded over a past window.",
+      "guide_slug": "implied-vs-realised-volatility-india-vix",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#realised-volatility"
+    },
+    {
+      "id": "india-vix",
+      "term_en": "India VIX",
+      "term_hi": "इंडिया VIX",
+      "definition_en": "An annualised index derived from NIFTY option prices reflecting expected volatility over the next 30 calendar days.",
+      "guide_slug": "implied-vs-realised-volatility-india-vix",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#india-vix"
+    },
+    {
+      "id": "futures",
+      "term_en": "Futures",
+      "term_hi": "फ्यूचर्स",
+      "definition_en": "Standardised exchange contracts to buy or sell an underlying asset at a predetermined price on a future expiry date.",
+      "guide_slug": "futures-hedgers-speculators-arbitrageurs",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#futures"
+    },
+    {
+      "id": "cost-of-carry",
+      "term_en": "Cost of Carry",
+      "term_hi": "वहन लागत",
+      "definition_en": "The net financing cost of holding an underlying position until futures expiry, adjusted for expected dividends.",
+      "guide_slug": "futures-hedgers-speculators-arbitrageurs",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#cost-of-carry"
+    },
+    {
+      "id": "basis",
+      "term_en": "Basis",
+      "term_hi": "वायदा-नकद अंतर",
+      "definition_en": "The price difference between a futures contract and the underlying cash market level.",
+      "guide_slug": "futures-hedgers-speculators-arbitrageurs",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#basis"
+    },
+    {
+      "id": "arbitrage",
+      "term_en": "Arbitrage",
+      "term_hi": "आर्बिट्रेज",
+      "definition_en": "Simultaneously taking offsetting positions in cash and futures markets to capture pricing gaps.",
+      "guide_slug": "futures-hedgers-speculators-arbitrageurs",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#arbitrage"
+    },
+    {
+      "id": "margin",
+      "term_en": "Margin",
+      "term_hi": "मार्जिन",
+      "definition_en": "Collateral deposit required to hold a derivatives position, with daily mark-to-market cash settlement.",
+      "guide_slug": "futures-hedgers-speculators-arbitrageurs",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#margin"
+    },
+    {
+      "id": "pe-ratio",
+      "term_en": "P/E Ratio",
+      "term_hi": "P/E अनुपात",
+      "definition_en": "Price-to-Earnings ratio: market value divided by trailing or forward earnings.",
+      "guide_slug": "bogle-return-decomposition",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#pe-ratio"
+    },
+    {
+      "id": "pb-ratio",
+      "term_en": "P/B Ratio",
+      "term_hi": "P/B अनुपात",
+      "definition_en": "Price-to-Book ratio: market price divided by net book value per share.",
+      "guide_slug": "pe-denominator-trap",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#pb-ratio"
+    },
+    {
+      "id": "dividend-yield",
+      "term_en": "Dividend Yield",
+      "term_hi": "डिविडेंड यील्ड",
+      "definition_en": "Annual dividend per share divided by current share price.",
+      "guide_slug": "price-index-vs-tri-dividend-yield",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#dividend-yield"
+    },
+    {
+      "id": "total-return",
+      "term_en": "Total Return",
+      "term_hi": "कुल प्रतिफल",
+      "definition_en": "Combined return from both price changes and reinvested dividends.",
+      "guide_slug": "bogle-return-decomposition",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#total-return"
+    },
+    {
+      "id": "tri",
+      "term_en": "Total Return Index (TRI)",
+      "term_hi": "टोटल रिटर्न इंडेक्स (TRI)",
+      "definition_en": "An index variant that assumes all constituent dividends are reinvested back into the index.",
+      "guide_slug": "price-index-vs-tri-dividend-yield",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#tri"
+    },
+    {
+      "id": "compounding",
+      "term_en": "Compounding",
+      "term_hi": "चक्रवृद्धि",
+      "definition_en": "Earning returns on previously earned returns or reinvested dividends over time.",
+      "guide_slug": "price-index-vs-tri-dividend-yield",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#compounding"
+    },
+    {
+      "id": "inflation",
+      "term_en": "Inflation",
+      "term_hi": "महँगाई",
+      "definition_en": "The sustained rise in the general price level of goods and services over time.",
+      "guide_slug": "real-returns-inflation",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#inflation"
+    },
+    {
+      "id": "cpi",
+      "term_en": "CPI",
+      "term_hi": "उपभोक्ता मूल्य सूचकांक (CPI)",
+      "definition_en": "Consumer Price Index: the benchmark measure of retail inflation across a basket of household goods and services.",
+      "guide_slug": "real-returns-inflation",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#cpi"
+    },
+    {
+      "id": "real-return",
+      "term_en": "Real Return",
+      "term_hi": "वास्तविक प्रतिफल",
+      "definition_en": "Investment return adjusted for inflation to reflect true change in purchasing power.",
+      "guide_slug": "real-returns-inflation",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#real-return"
+    },
+    {
+      "id": "rolling-returns",
+      "term_en": "Rolling Returns",
+      "term_hi": "रोलिंग रिटर्न",
+      "definition_en": "Returns calculated across every overlapping window of a fixed length to show start-date sensitivity.",
+      "guide_slug": "rolling-returns-and-sip-xirr",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#rolling-returns"
+    },
+    {
+      "id": "sip",
+      "term_en": "SIP",
+      "term_hi": "व्यवस्थित निवेश योजना (SIP)",
+      "definition_en": "Systematic Investment Plan: investing a fixed amount at regular intervals.",
+      "guide_slug": "rolling-returns-and-sip-xirr",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#sip"
+    },
+    {
+      "id": "drawdown",
+      "term_en": "Drawdown",
+      "term_hi": "शिखर से गिरावट",
+      "definition_en": "Percentage decline from a prior peak to a subsequent trough before a new high is reached.",
+      "guide_slug": "underwater-curves-intra-year-drawdowns",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#drawdown"
+    },
+    {
+      "id": "underwater-curve",
+      "term_en": "Underwater Curve",
+      "term_hi": "शिखर से नीचे का वक्र",
+      "definition_en": "A chart tracking how far below its previous peak an index sits on every trading day.",
+      "guide_slug": "underwater-curves-intra-year-drawdowns",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#underwater-curve"
+    },
+    {
+      "id": "volatility-clustering",
+      "term_en": "Volatility Clustering",
+      "term_hi": "अस्थिरता का गुच्छा",
+      "definition_en": "The observed market pattern where large moves tend to be followed by more large moves, and calm by calm.",
+      "guide_slug": "cost-of-missing-best-days",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#volatility-clustering"
+    },
+    {
+      "id": "standalone-consolidated",
+      "term_en": "Standalone vs Consolidated",
+      "term_hi": "पृथक बनाम समेकित",
+      "definition_en": "Standalone accounts count only the parent company's profits; consolidated accounts include subsidiaries as well.",
+      "guide_slug": "nifty-pe-march-2021-shift",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#standalone-consolidated"
+    },
+    {
+      "id": "median",
+      "term_en": "Median",
+      "term_hi": "मध्यिका",
+      "definition_en": "The middle value in a sorted dataset, less distorted by extreme outliers than a simple average.",
+      "guide_slug": "nifty-pe-march-2021-shift",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#median"
+    },
+    {
+      "id": "quartile",
+      "term_en": "Quartile",
+      "term_hi": "चतुर्थक",
+      "definition_en": "Values dividing a sorted dataset into four equal quarters (25th, 50th, and 75th percentiles).",
+      "guide_slug": "reading-historical-ranges",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#quartile"
+    },
+    {
+      "id": "market-breadth",
+      "term_en": "Market Breadth",
+      "term_hi": "बाजार व्यापकता",
+      "definition_en": "The proportion of constituent stocks advancing versus declining beneath a headline index move.",
+      "guide_slug": "flat-index-active-market",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#market-breadth"
+    },
+    {
+      "id": "fii",
+      "term_en": "FII / FPI",
+      "term_hi": "विदेशी पोर्टफोलियो निवेशक (FII/FPI)",
+      "definition_en": "Foreign Institutional / Portfolio Investors participating in Indian securities markets.",
+      "guide_slug": "reading-fii-dii-sip-flows",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#fii"
+    },
+    {
+      "id": "dii",
+      "term_en": "DII",
+      "term_hi": "घरेलू संस्थागत निवेशक (DII)",
+      "definition_en": "Domestic Institutional Investors such as Indian mutual funds, insurers, banks, and pension funds.",
+      "guide_slug": "reading-fii-dii-sip-flows",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#dii"
+    },
+    {
+      "id": "sample-size",
+      "term_en": "Sample Size",
+      "term_hi": "नमूने का आकार",
+      "definition_en": "The number of independent observations behind a statistic or historical range.",
+      "guide_slug": "budgets-rbi-elections-market-behaviour",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#sample-size"
+    },
+    {
+      "id": "close-to-close",
+      "term_en": "Close-to-Close Step",
+      "term_hi": "बंद-से-बंद कदम",
+      "definition_en": "The change from one trading session's closing level to the next session's closing level.",
+      "guide_slug": "waterfall-calendar-bridges-moving-averages",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#close-to-close"
+    },
+    {
+      "id": "sma",
+      "term_en": "Simple Moving Average (SMA)",
+      "term_hi": "सरल चलता औसत (SMA)",
+      "definition_en": "The arithmetic average of closing levels over a fixed number of recent trading sessions.",
+      "guide_slug": "waterfall-calendar-bridges-moving-averages",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#sma"
+    },
+    {
+      "id": "bridge",
+      "term_en": "Weekend / Holiday Bridge",
+      "term_hi": "सप्ताहांत / अवकाश सेतु",
+      "definition_en": "Calendar non-trading days spanning between two consecutive trading-session bars.",
+      "guide_slug": "waterfall-calendar-bridges-moving-averages",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#bridge"
+    },
+    {
+      "id": "rsi",
+      "term_en": "RSI",
+      "term_hi": "रिलेटिव स्ट्रेंथ इंडेक्स (RSI)",
+      "definition_en": "A momentum oscillator comparing average recent up-session gains against average down-session losses over 14 sessions.",
+      "guide_slug": "rsi-tail-days-streaks-weekdays",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#rsi"
+    },
+    {
+      "id": "tail-day",
+      "term_en": "Tail Day",
+      "term_hi": "बड़े चाल वाला दिन",
+      "definition_en": "A trading session with an unusually large percentage move (such as beyond ±2%).",
+      "guide_slug": "rsi-tail-days-streaks-weekdays",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#tail-day"
+    },
+    {
+      "id": "cpi-inflation",
+      "term_en": "CPI Inflation",
+      "term_hi": "उपभोक्ता मूल्य सूचकांक (CPI)",
+      "definition_en": "Measures retail price changes for a representative Indian household basket; published monthly by MoSPI.",
+      "guide_slug": "cpi-vs-wpi",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#cpi-inflation"
+    },
+    {
+      "id": "wpi-inflation",
+      "term_en": "WPI Inflation",
+      "term_hi": "थोक मूल्य सूचकांक (WPI)",
+      "definition_en": "Tracks wholesale goods prices before retail markups; excludes services.",
+      "guide_slug": "cpi-vs-wpi",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#wpi-inflation"
+    },
+    {
+      "id": "base-effect",
+      "term_en": "Base Effect",
+      "term_hi": "आधार प्रभाव",
+      "definition_en": "When an unusually high or low reading a year ago shifts today's year-on-year growth rate even if current prices barely moved.",
+      "guide_slug": "base-effects",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#base-effect"
+    },
+    {
+      "id": "repo-rate",
+      "term_en": "Repo Rate",
+      "term_hi": "रेपो दर",
+      "definition_en": "The policy interest rate at which the RBI lends short-term funds to banks against government securities.",
+      "guide_slug": "repo-rate-explained",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#repo-rate"
+    },
+    {
+      "id": "real-interest-rate",
+      "term_en": "Real Interest Rate",
+      "term_hi": "वास्तविक ब्याज दर",
+      "definition_en": "Nominal interest rate minus inflation, showing the actual return after accounting for price rise.",
+      "guide_slug": "real-interest-rates",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#real-interest-rate"
+    },
+    {
+      "id": "yield-curve",
+      "term_en": "Yield Curve",
+      "term_hi": "प्रतिफल वक्र (Yield Curve)",
+      "definition_en": "A plot of government bond yields across maturities (1Y, 3Y, 5Y, 10Y) showing how borrowing costs vary with time.",
+      "guide_slug": "yield-curve-explained",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#yield-curve"
+    },
+    {
+      "id": "bond-duration",
+      "term_en": "Duration",
+      "term_hi": "अवधि (Duration)",
+      "definition_en": "Measures how sensitive a bond's price is to a change in interest rates; longer-duration bonds move more.",
+      "guide_slug": "duration-in-plain-words",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#bond-duration"
+    },
+    {
+      "id": "forex-reserves",
+      "term_en": "Forex Reserves",
+      "term_hi": "विदेशी मुद्रा भंडार",
+      "definition_en": "Foreign currency assets, gold, and SDRs held by the RBI to cushion external shocks and currency volatility.",
+      "guide_slug": "forex-reserves-explained",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#forex-reserves"
+    },
+    {
+      "id": "mf-aum",
+      "term_en": "Assets Under Management (AUM)",
+      "term_hi": "प्रबंधनाधीन परिसंपत्ति (AUM)",
+      "definition_en": "Total market value of assets managed by mutual funds; rises from both fresh inflows and market gains.",
+      "guide_slug": "aum-growth-flows-vs-markets",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#mf-aum"
+    },
+    {
+      "id": "folios-vs-investors",
+      "term_en": "Folios vs Unique Investors",
+      "term_hi": "फोलियो बनाम निवेशक",
+      "definition_en": "One person can hold multiple folios across schemes, so folio counts are always higher than unique investors.",
+      "guide_slug": "folios-vs-investors",
+      "url_en": "https://markets.fundyourfreedom.in/glossary/#folios-vs-investors"
+    }
+  ]
+}

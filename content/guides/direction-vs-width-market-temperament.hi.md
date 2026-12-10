@@ -8,6 +8,10 @@ track: "Volatility & Risk"
 terminal_section: "बाज़ार स्वभाव"
 terminal_anchor: "/#regimePanel"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["percent-percentage-points-basis-points", "spread-and-standard-deviation", "risk-volatility-and-loss"]
+also_covers: []
 ---
 
 # दिशा बनाम विस्तार: 'उच्च उतार-चढ़ाव' का अर्थ गिरता बाज़ार क्यों नहीं है

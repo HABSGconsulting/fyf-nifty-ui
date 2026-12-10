@@ -8,6 +8,10 @@ track: "Valuation"
 terminal_section: "मूल्यांकन संदर्भ"
 terminal_anchor: "/#valuationPanel"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["nifty-pe-march-2021-shift"]
+also_covers: ["P/B and Other Valuation Ratios"]
 ---
 
 # हर का जाल: FTSE 100 पिछले P/E के बारे में क्या सिखाता है (भाग 2 / 2)

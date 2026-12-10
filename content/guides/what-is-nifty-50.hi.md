@@ -8,6 +8,10 @@ track: "Foundations"
 terminal_section: "बंद स्तर"
 terminal_anchor: "/#hero-quote"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "core"
+prerequisites: ["how-a-stock-exchange-works"]
+also_covers: ["What a Stock Index Is", "Market Cap and Free-Float Weighting"]
 ---
 
 # निफ्टी 50 वास्तव में क्या है

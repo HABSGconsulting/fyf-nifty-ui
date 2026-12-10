@@ -7,6 +7,10 @@ track: "Volatility & Risk"
 terminal_section: "Volatility and Risk"
 terminal_anchor: "/#volRiskSection"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["market-participants", "hedging-basics", "futures-basics", "leverage-and-margin"]
+also_covers: []
 ---
 
 # Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market

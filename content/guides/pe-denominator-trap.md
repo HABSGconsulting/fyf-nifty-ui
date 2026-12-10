@@ -7,6 +7,10 @@ track: "Valuation"
 terminal_section: "Valuation Context"
 terminal_anchor: "/#valuationPanel"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["nifty-pe-march-2021-shift"]
+also_covers: ["P/B and Other Valuation Ratios"]
 ---
 
 # The Denominator Trap: What the FTSE 100 Teaches About Trailing P/E (Part 2 of 2)

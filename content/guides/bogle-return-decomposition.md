@@ -7,6 +7,10 @@ track: "Returns & Compounding"
 terminal_section: "Trailing returns"
 terminal_anchor: "/#returnsGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["arithmetic-vs-geometric-returns"]
+also_covers: ["Earnings, EPS and the P/E Ratio"]
 ---
 
 # Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts

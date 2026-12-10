@@ -14,6 +14,7 @@ def load_register(register_path=None):
 
 def build_rules(register):
     keep_set = set(register.get("keep_as_is", []))
+    multi_keep = sorted([w for w in keep_set if " " in w], key=len, reverse=True)
     rules = []
     for section in ("urdu_to_hindi", "stiff_academic"):
         mapping = register.get(section, {})
@@ -26,11 +27,11 @@ def build_rules(register):
             if not re.search(r"[\u0900-\u097F]", clean_bad) or clean_bad in keep_set:
                 continue
             rules.append({"term": clean_bad, "suggestion": str(good_word).strip(), "category": section})
-    return rules
+    return rules, multi_keep
 
 def vet_text(text, register=None):
     reg = register if register is not None else load_register()
-    rules = build_rules(reg)
+    rules, multi_keep = build_rules(reg)
     lines = text.splitlines()
     out_lines = []
     in_fm = False
@@ -43,6 +44,9 @@ def vet_text(text, register=None):
             out_lines.append(""); continue
         c = re.sub(r"\(https?://[^)]+\)", "", line)
         c = re.sub(r"\(/[^)]+\)", "", c)
+        # Mask approved multi-word keep_as_is phrases so their component words are not false-flagged
+        for phrase in multi_keep:
+            c = c.replace(phrase, " ")
         out_lines.append(c)
     findings = []
     for line_no, line in enumerate(out_lines, 1):
@@ -67,6 +71,11 @@ def lookup_finance_term(term_en, register=None):
     reg = register if register is not None else load_register()
     terms = reg.get("finance_terms_hi", {})
     return terms.get(term_en) or next((v for k, v in terms.items() if k.lower() == term_en.lower()), None)
+
+def lookup_context_rule(term_en, register=None):
+    reg = register if register is not None else load_register()
+    rules = reg.get("context_choice_rules", {})
+    return rules.get(term_en) or next((v for k, v in rules.items() if k.lower() == term_en.lower()), None)
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Pure Hindi Vetting CLI")

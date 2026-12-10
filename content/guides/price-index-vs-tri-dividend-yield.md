@@ -7,6 +7,10 @@ track: "Returns & Compounding"
 terminal_section: "Trailing returns"
 terminal_anchor: "/#returnsGrid"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "core"
+prerequisites: ["simple-vs-compound-interest", "what-is-nifty-50"]
+also_covers: ["Dividends: Yield, Payout and Ex-Date"]
 ---
 
 # Price Index vs Total Return (TRI) and Dividend Yield Traps

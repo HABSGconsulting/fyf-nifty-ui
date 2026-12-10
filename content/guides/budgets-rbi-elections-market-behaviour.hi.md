@@ -8,6 +8,10 @@ track: "Market Structure"
 terminal_section: "वॉटरफॉल कैलेंडर"
 terminal_anchor: "/#waterfallWrap"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["percentiles-quartiles-ranges", "what-the-rbi-does", "budget-and-fiscal-deficit"]
+also_covers: []
 ---
 
 # बजट, RBI बैठकें और चुनाव: इनके आसपास बाज़ार का व्यवहार कैसा रहा

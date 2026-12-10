@@ -7,6 +7,10 @@ track: "Valuation"
 terminal_section: "Valuation Context"
 terminal_anchor: "/#valuationPanel"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["average-median-mode", "bogle-return-decomposition"]
+also_covers: []
 ---
 
 # The March 2021 Shift: Why Apples-to-Apples NIFTY P/E Starts Here (Part 1 of 2)

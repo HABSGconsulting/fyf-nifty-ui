@@ -7,6 +7,10 @@ track: "Charts"
 terminal_section: "Waterfall Calendar"
 terminal_anchor: "/#waterfallWrap"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["average-median-mode", "reading-charts-axes-scales"]
+also_covers: []
 ---
 
 # How to Read the Waterfall Calendar, Bridges and Moving Averages

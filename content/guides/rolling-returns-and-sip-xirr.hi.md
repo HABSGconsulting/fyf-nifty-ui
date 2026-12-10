@@ -8,6 +8,10 @@ track: "Returns & Compounding"
 terminal_section: "रोलिंग रिटर्न"
 terminal_anchor: "/#rollingSection"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["time-value-of-money", "percentiles-quartiles-ranges", "samples-windows-overlap", "sip-mechanics"]
+also_covers: []
 ---
 
 # रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं

@@ -8,6 +8,10 @@ track: "Charts"
 terminal_section: "वॉटरफॉल कैलेंडर"
 terminal_anchor: "/#waterfallWrap"
 last_reviewed: "2026-12-09"
+domain: "markets"
+level: "applied"
+prerequisites: ["average-median-mode", "reading-charts-axes-scales"]
+also_covers: []
 ---
 
 # वॉटरफॉल कैलेंडर, सेतु (ब्रिज) और चलते औसत कैसे पढ़ें
