@@ -36,6 +36,52 @@ also_covers: ["Point-to-Point Return vs Annualised Return", "SIP Return Calculat
 
 ---
 
+<!-- FYF_KEY_VISUAL_START -->
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="प्रतिफल के सही पैमाने का चयन">
+  <title>प्रतिफल के सही पैमाने का चयन</title>
+  <desc>निवेश अवधि और नकदी प्रवाह के समय के आधार पर सही प्रतिफल पैमाने का चयन।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="absolute-cagr-xirr-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="absolute-cagr-xirr-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="absolute-cagr-xirr-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="absolute-cagr-xirr-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="absolute-cagr-xirr-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="absolute-cagr-xirr-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#absolute-cagr-xirr-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#absolute-cagr-xirr-hi__blurShadow)"/>
+  </g>
+
+  <g id="absolute-cagr-xirr-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">प्रतिफल के सही पैमाने का चयन</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="440" cy="362" r="32" fill="#0F766E"/><text x="440" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="440" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">एकमुश्त प्रवाह (1</text><text x="440" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">वर्ष से कम)</text><text x="440" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">पूर्ण प्रतिफल (Absolute</text><text x="440" y="577" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Return)</text></g><line x1="686" y1="580" x2="714" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="714,580 702,571 702,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="720" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="960" cy="362" r="32" fill="#3730A3"/><text x="960" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="960" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">एकमुश्त प्रवाह (1</text><text x="960" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">वर्ष या अधिक)</text><text x="960" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">CAGR</text></g><line x1="1206" y1="580" x2="1234" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="1234,580 1222,571 1222,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="1240" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1480" cy="362" r="32" fill="#C2410C"/><text x="1480" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1480" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">अनेक नकदी प्रवाह</text><text x="1480" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">(SIP / किस्तें)</text><text x="1480" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">XIRR</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">निवेश अवधि और नकदी प्रवाह के समय के आधार पर सही प्रतिफल पैमाने का चयन।</figcaption>
+</figure>
+<!-- FYF_KEY_VISUAL_END -->
+
 ## एक एकमुश्त राशि
 
 **मीरा के चचेरे भाई ने एक बार ₹1,00,000 लगाए, और वे सात वर्ष में ₹2,00,000 हो गए।** पूर्ण रूप में यह +100% है, पर प्रति वर्ष केवल लगभग **10.4%** है।

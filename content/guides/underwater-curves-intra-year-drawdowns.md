@@ -33,6 +33,53 @@ In 2020, the Nifty 50 price index closed about 14.9% above its level at the end 
 
 ---
 
+<!-- FYF_KEY_VISUAL_START -->
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Underwater Curve: Depth vs Recovery">
+  <title>Underwater Curve: Depth vs Recovery</title>
+  <desc>An underwater curve tracks the drop from previous all-time peaks down to the trough, staying negative until a full recovery to new highs.</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="underwater-curves-intra-year-drawdowns-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="underwater-curves-intra-year-drawdowns-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#0F766E" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#0F766E" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="underwater-curves-intra-year-drawdowns-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="underwater-curves-intra-year-drawdowns-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="underwater-curves-intra-year-drawdowns-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="underwater-curves-intra-year-drawdowns-en__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#underwater-curves-intra-year-drawdowns-en__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#underwater-curves-intra-year-drawdowns-en__blurShadow)"/>
+  </g>
+
+  <g id="underwater-curves-intra-year-drawdowns-en__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">Underwater Curve: Depth vs Recovery</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <line x1="300.0" y1="760.0" x2="1640.0" y2="760.0" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="768.0" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">-12</text><line x1="300.0" y1="642.5" x2="1640.0" y2="642.5" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="650.5" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">19</text><line x1="300.0" y1="525.0" x2="1640.0" y2="525.0" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="533.0" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">50</text><line x1="300.0" y1="407.5" x2="1640.0" y2="407.5" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="415.5" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">81</text><line x1="300.0" y1="290.0" x2="1640.0" y2="290.0" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="298.0" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">112</text><line x1="300.0" y1="760.0" x2="1640.0" y2="760.0" stroke="#1E293B" stroke-width="3"/>
+    <text x="300.0" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">Peak</text><text x="568.0" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">Drop begins</text><text x="836.0" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">Trough</text><text x="1104.0" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">Rebound</text><text x="1372.0" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">Recovery</text><text x="1640.0" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">New high</text>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">An underwater curve tracks the drop from previous all-time peaks down to the trough, staying negative until a full recovery to new highs.</figcaption>
+</figure>
+<!-- FYF_KEY_VISUAL_END -->
+
 ## The Underwater Curve
 
 **An underwater curve shows, for every day, how far the index is below its previous high.** On a day at a new high, the curve sits at zero. When the index falls, the curve drops below zero, and it stays there until a new high is reached.

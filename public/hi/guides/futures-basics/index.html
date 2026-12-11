@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>वायदा अनुबंध (फ्यूचर्स): लॉट, समाप्ति, मार्जिन और मार्क-टू-मार्केट | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="फ्यूचर्स अनुबंध क्या है, लॉट का आकार, समाप्ति तिथि और मार्जिन कैसे काम करते हैं, और मार्क-टू-मार्केट दैनिक लाभ और हानि का नकद निपटान क्यों करता है।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/futures-basics/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/futures-basics/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/futures-basics/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · Derivatives Basics</span>
+              <h1>वायदा अनुबंध (फ्यूचर्स): लॉट, समाप्ति, मार्जिन और मार्क-टू-मार्केट</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> शेयर और सूचकांक फ्यूचर्स की व्याख्या · लॉट आकार, समाप्ति और MTM निपटान · फ्यूचर्स मार्जिन की मूल बातें</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि फ्यूचर्स अनुबंध क्या दर्शाता है, मार्जिन लीवरेज की सुविधा कैसे देता है, और दैनिक मार्क-टू-मार्केट निपटान कैसे कार्य करता है।</em></p>
+<p>सुबह की चाय पर देव अपने फ़ोन की ओर संकेत करता है। "मैंने अगले महीने के निफ्टी फ्यूचर्स खरीदे थे, पर दलाल ने शाम तक खाते से नकद राशि काट ली।" तरुण अपनी चाय से दृष्टि उठाकर देखता है। "यदि अनुबंध अगले महीने समाप्त होना है, तो आज तुम्हारे खाते से नकदी क्यों जा रही है?"</p>
+<p>फ्यूचर्स सौदा भविष्य के लिए एक भाव पर सहमति बनाता है, किंतु शेयर बाज़ार हर दोपहर मूल्य के अंतर का निपटान करता है। इसका कारण समझने के लिए चार सरल अंगों को अलग-अलग समझना होगा।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="दैनिक मार्क-टू-मार्केट चक्र">
+  <title>दैनिक मार्क-टू-मार्केट चक्र</title>
+  <desc>प्रत्येक सत्र के अंत में दैनिक मार्क-टू-मार्केट (MTM) निपटान मूल्य के अंतर को कैसे चुकता करता है।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="futures-basics-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="futures-basics-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="futures-basics-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="futures-basics-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="futures-basics-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="futures-basics-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#futures-basics-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#futures-basics-hi__blurShadow)"/>
+  </g>
+
+  <g id="futures-basics-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">दैनिक मार्क-टू-मार्केट चक्र</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">सौदा प्रवेश</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">खरीदार एक पूरा लॉट</text><text x="375" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">(₹1,00,000 मूल्य)</text><text x="375" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">नियंत्रित करने के लिए</text><text x="375" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">आरंभिक मार्जिन (उदा.</text><text x="375" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">₹20,000) जमा करता है।</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">सत्र की समाप्ति</text><text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">शेयर बाज़ार सभी अनुबंधों</text><text x="765" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">के लिए दिन के आधिकारिक</text><text x="765" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">बंद निपटान मूल्य की गणना</text><text x="765" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">करता है।</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">MTM की गणना</text><text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">दिन का लाभ या हानि = (आज</text><text x="1155" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">का बंद भाव − कल का बंद</text><text x="1155" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">भाव) × लॉट आकार।</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">नकद प्रवाह निपटान</text><text x="1545" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">लाभ मार्जिन खाते में जोड़</text><text x="1545" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">दिया जाता है; हानि अगले</text><text x="1545" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">सत्र के खुलने से पहले</text><text x="1545" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">तुरंत काट ली जाती है।</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">प्रत्येक सत्र के अंत में दैनिक मार्क-टू-मार्केट (MTM) निपटान मूल्य के अंतर को कैसे चुकता करता है।</figcaption>
+</figure>
+<h2>एक निश्चित तिथि वाला वचन</h2>
+<p><strong>फ्यूचर्स अनुबंध भविष्य की एक सहमति वाली तिथि पर, पहले से निश्चित भाव पर किसी अंतर्निहित संपत्ति को खरीदने या बेचने का एक कानूनी समझौता है।</strong> यह अंतर्निहित संपत्ति कोई शेयर सूचकांक, किसी कंपनी का शेयर या कोई कमोडिटी हो सकती है। नकद बाज़ार में सामान्य शेयर खरीदने के विपरीत, सौदा होते ही आपको संपत्ति की वास्तविक सुपुर्दगी शीघ्र नहीं मिलती।</p>
+<p>इसके स्थान पर, आप आज ही खरीद या बिक्री का भाव निश्चित कर लेते हैं। दो बाज़ार प्रतिभागी आमने-सामने होते हैं: खरीदार उस भाव पर भुगतान करने का वचन देता है, जबकि विक्रेता उसी भाव पर सुपुर्दगी देने का वचन देता है। जब अनुबंध अपनी समाप्ति तिथि पर पहुँचता है, तब यह दायित्व पूरा होता है।</p>
+<hr />
+<h2>चार मूलभूत अंग</h2>
+<p><strong>शेयर बाज़ार में चलने वाला प्रत्येक फ्यूचर्स अनुबंध मानक होता है, जो चार स्पष्ट नियमों से बँधा होता है ताकि कोई भी इसमें सरलता से व्यापार कर सके।</strong></p>
+<ul>
+<li><strong>अंतर्निहित संपत्ति:</strong> वह मूल मानक संपत्ति जिसका भाव यह अनुबंध दर्शाता है, जैसे कोई सूचकांक या किसी कंपनी का शेयर।</li>
+<li><strong>लॉट का आकार:</strong> आप केवल एक इकाई नहीं खरीद सकते। बाज़ार एक न्यूनतम निश्चित मात्रा निश्चित करता है, जैसे 50 इकाइयाँ या 500 इकाइयाँ, जिसे लॉट आकार कहा जाता है।</li>
+<li><strong>समाप्ति तिथि:</strong> प्रत्येक अनुबंध की एक निश्चित अवधि होती है। भारत में इक्विटी सूचकांक और शेयर फ्यूचर्स सामान्यतः अनुबंध महीने के एक निश्चित गुरुवार को समाप्त होते हैं।</li>
+<li><strong>अनुबंध का कुल मूल्य:</strong> सौदे का संपूर्ण वित्तीय सीमा, जिसे लॉट आकार को फ्यूचर्स मूल्य से गुणा करके निकाला जाता है।</li>
+</ul>
+<p>यदि किसी शेयर का फ्यूचर्स भाव ₹2,000 है और लॉट का आकार 50 शेयर है, तो अनुबंध का कुल मूल्य ₹1,00,000 होगा (<em>केवल उदाहरण के लिए</em>)। बाज़ार में चल रहा पूरा जोखिम इसी पूरी राशि पर होता है।</p>
+<hr />
+<h2>मार्जिन और लीवरेज</h2>
+<p><strong>अनुबंध में प्रवेश करने के लिए आपको अनुबंध का पूरा मूल्य जमा नहीं करना होता; आप सुरक्षा के रूप में केवल एक राशि जमा करते हैं जिसे मार्जिन कहा जाता है।</strong> शेयर बाज़ार भुगतान में चूक से बचने के लिए यह अग्रिम मार्जिन अनिवार्य करता है। यह सामान्यतः अनुबंध के कुल मूल्य का एक छोटा भाग होता है, जैसे 20%।</p>
+<p>₹1,00,000 के अनुबंध मूल्य पर 20% का आरंभिक मार्जिन ₹20,000 जमा करने की माँग करता है। इससे लीवरेज उत्पन्न होता है। अपने खाते में ₹20,000 रखकर आप ₹1,00,000 मूल्य की संपत्ति को नियंत्रित करते हैं। यदि अंतर्निहित संपत्ति का भाव 2% बदलता है, तो लाभ या हानि की गणना केवल आपके ₹20,000 पर नहीं, वरन पूरे ₹1,00,000 के अनुबंध मूल्य पर की जाती है।</p>
+<hr />
+<h2>व्यवहार में मार्क-टू-मार्केट</h2>
+<p><strong>शेयर बाज़ार प्रत्येक व्यवसायी सत्र के अंत में मार्क-टू-मार्केट (MTM) निपटान के माध्यम से लाभ और हानि की गणना करता है।</strong> लेखा-जोखा चुकता करने के लिए समाप्ति तिथि तक प्रतीक्षा करने के स्थान पर, समाशोधन गृह (क्लियरिंग हाउस) हर शाम आधिकारिक बंद भाव पर प्रत्येक प्रतिभागी के खाते का पुनर्मूल्यांकन करता है।</p>
+<p>यहाँ ₹2,000 पर खरीदे गए 50 इकाइयों के एक अनुबंध वाले निवेशक का दो दिनों का काल्पनिक क्रम दिया गया है (<em>केवल उदाहरण के लिए</em>):</p>
+<div class="gd-table-wrap"><table><thead><tr><th>दिन</th><th>घटना</th><th>बंद भाव</th><th>दिन की चाल</th><th>दैनिक MTM नकद प्रवाह</th><th>मार्जिन शेष</th></tr></thead><tbody><tr><td>आरंभ</td><td>1 लॉट (50 इकाइयाँ) खरीदा</td><td>₹2,000</td><td>—</td><td>₹20,000 जमा किए</td><td>₹20,000</td></tr><tr><td>दिन 1</td><td>बाज़ार चढ़ा</td><td>₹2,040</td><td>+₹40 प्रति इकाई</td><td>+₹2,000 खाते में जुड़े</td><td>₹22,000</td></tr><tr><td>दिन 2</td><td>बाज़ार गिरा</td><td>₹1,980</td><td>−₹60 प्रति इकाई</td><td>−₹3,000 खाते से कटे</td><td>₹19,000</td></tr></tbody></table></div>
+<p>दिन 1 पर बंद भाव ₹2,000 से बढ़कर ₹2,040 हो जाता है। 50 इकाइयों पर ₹40 प्रति इकाई का लाभ होता है, जिससे सीधे खाते में ₹2,000 की राशि जुड़ जाती है। नया मार्जिन शेष ₹22,000 हो जाता है।</p>
+<p>दिन 2 पर अनुबंध ₹1,980 पर बंद होता है। पिछले दिन के बंद भाव की तुलना में भाव ₹60 नीचे आ गया। 50 इकाइयों पर यह ₹3,000 की दैनिक हानि के बराबर है। दलाल मार्जिन शेष से ₹3,000 निकाल लेता है, जिससे शेष ₹19,000 रह जाता है।</p>
+<p>प्रत्येक नए दिन की शुरुआत पिछले दिन के अंतिम निपटान मूल्य से नए सिरे से होती है।</p>
+<hr />
+<h2>फ्यूचर्स आपको किस बात से नहीं बचा सकते</h2>
+<ul>
+<li><strong>दैनिक नकदी का घर्षण:</strong> क्योंकि MTM निपटान हर दिन होता है, इसलिए आपकी स्थिति के विपरीत दिन के भीतर आने वाला एक अस्थायी झटका भी मार्जिन कॉल ला सकता है। इससे आपको अतिरिक्त नकदी डालने या भविष्य के किसी भी सुधार से पहले ही सौदे से बाहर कर दिए जाने के लिए विवश होना पड़ता है।</li>
+<li><strong>बढ़ी हुई हानि:</strong> लीवरेज दोनों दिशाओं में समान रूप से प्रभाव को बड़ा कर देता है। ₹1,00,000 के अनुबंध मूल्य पर 5% की गिरावट ₹5,000 समाप्त कर देती है, जो आपके ₹20,000 के आरंभिक मार्जिन पर सीधे 25% की हानि है।</li>
+<li><strong>समाप्ति के साथ मूल्य का अंतर:</strong> फ्यूचर्स अनुबंध का भाव प्रायः नकद बाज़ार भाव से थोड़ा ऊपर या नीचे रहता है। यह अंतर, जिसे वायदा-नकद अंतर (बेसिस) कहा जाता है, घटता-बढ़ता रहता है और समाप्ति पर शून्य हो जाता है।</li>
+<li><strong>अनुबंध आगे ले जाने (रोलओवर) की लागत:</strong> फ्यूचर्स अनुबंध अनिश्चित काल तक नहीं चलता। समाप्ति के बाद भी स्थिति बनाए रखने के लिए वर्तमान अनुबंध को बंद करके अगले महीने का अनुबंध खोलना पड़ता है, जिससे लेन-देन शुल्क और संभावित मूल्य-अंतर की लागत वहन करनी पड़ती है।</li>
+</ul>
+<hr />
+<h2>चाय की दुकान पर वापसी</h2>
+<p>देव चाय की चुस्की लेता है। "तो मेरा अनुबंध समाप्ति तिथि तक चलता है, पर मेरे लाभ या हानि का निपटान हर दोपहर नकद में हो जाता है।" तरुण सिर हिलाता है। "शेयर बाज़ार यह देखने के लिए अगले महीने तक नहीं रुकेगा कि तुम आज की गिरावट की भरपाई कर सकते हो या नहीं।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>यदि इस फ्यूचर्स स्थिति में आज केवल 3% की गिरावट आती है, तो शाम तक मेरे जमा मार्जिन का कितना भाग समाप्त हो जाएगा?</em></p>
+<p><strong>सीधी बात:</strong> दैनिक मार्क-टू-मार्केट निपटान पूरे शेयर बाज़ार में दोनों पक्षों की सुरक्षा सुनिश्चित करता है, किंतु यह अल्पावधि के मूल्य उतार-चढ़ाव को अनुबंध धारक के लिए तुरंत वाला नकद हानि में बदल देता है।</p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. फ्यूचर्स अनुबंध के लिए दैनिक मार्क-टू-मार्केट (MTM) निपटान के दौरान क्या होता है?</strong></p>
+<ul>
+<li><strong>A.</strong> शेयर बाज़ार किसी भी पैसे को जोड़ने या काटने से पहले अनुबंध की समाप्ति तक प्रतीक्षा करता है।</li>
+<li><strong>B.</strong> दैनिक मूल्य का लाभ या हानि हर शाम नकद रूप में व्यापारी के खाते में जोड़ी या काटी जाती है।</li>
+<li><strong>C.</strong> खरीदार हर दिन विक्रेता को नकद में अनुबंध का पूरा मूल्य चुकाता है।</li>
+<li><strong>D.</strong> यदि बाज़ार गिरता है तो अनुबंध का लॉट आकार अपने आप घट जाता है।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. दैनिक मूल्य का लाभ या हानि हर शाम नकद रूप में व्यापारी के खाते में जोड़ी या काटी जाती है।</strong> — MTM अनुबंध को प्रतिदिन बंद भाव पर पुनर्निर्धारित करता है, जिससे खरीदारों और विक्रेताओं के बीच नकदी का आदान-प्रदान होता रहता है और महीने भर कोई डिफ़ॉल्ट जोखिम इकट्ठा नहीं होता।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. यदि किसी अनुबंध का लॉट आकार 100 शेयर है और वह ₹1,500 पर व्यापार कर रहा है, तो अनुबंध का कुल मूल्य क्या है?</strong></p>
+<ul>
+<li><strong>A.</strong> ₹15,000</li>
+<li><strong>B.</strong> ₹15,00,000</li>
+<li><strong>C.</strong> ₹1,50,000</li>
+<li><strong>D.</strong> ₹150</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. ₹1,50,000</strong> — अनुबंध का मूल्य लॉट आकार को फ्यूचर्स भाव से गुणा करने पर प्राप्त होता है: 100 × ₹1,500 = ₹1,50,000।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. अंतर्निहित सूचकांक में 2% की गिरावट फ्यूचर्स व्यापारी की जमा राशि को 2% से अधिक क्यों कम कर देती है?</strong></p>
+<ul>
+<li><strong>A.</strong> जब भी बाज़ार गिरता है, फ्यूचर्स अनुबंध चक्रवृद्धि अर्थदंड लगाते हैं।</li>
+<li><strong>B.</strong> लीवरेज के कारण: आरंभिक मार्जिन जमा राशि अनुबंध के कुल मूल्य का केवल एक छोटा सा अंश होती है।</li>
+<li><strong>C.</strong> भाव नीचे जाने पर बाज़ार लॉट के आकार को दोगुना कर देता है।</li>
+<li><strong>D.</strong> व्यापार रुक जाने से दलाल वास्तविक सूचकांक मूल्य की गणना नहीं कर पाता।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. लीवरेज के कारण: आरंभिक मार्जिन जमा राशि अनुबंध के कुल मूल्य का केवल एक छोटा सा अंश होती है।</strong> — क्योंकि व्यापारी मार्जिन के रूप में अनुबंध मूल्य का केवल एक छोटा अंश जमा करता है, इसलिए पूरे वित्तीय दायरे पर हुआ प्रतिशत बदलाव जमा पूँजी पर बहुत बड़े प्रतिशत बदलाव में बदल जाता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. यदि MTM घाटे के कारण व्यापारी का मार्जिन शेष शेयर बाज़ार की न्यूनतम आवश्यकता से नीचे गिर जाता है, तो क्या होना आवश्यक है?</strong></p>
+<ul>
+<li><strong>A.</strong> अनुबंध अपने आप अगले वर्ष के लिए आगे बढ़ जाता है।</li>
+<li><strong>B.</strong> विक्रेता को इस अंतर के लिए खरीदार के दलाल को भुगतान करना होगा।</li>
+<li><strong>C.</strong> अनुबंध बिना किसी नकद प्रवाह के एक ऑप्शन में बदल जाता है।</li>
+<li><strong>D.</strong> व्यापारी को अतिरिक्त नकदी जमा करने के लिए मार्जिन कॉल मिलता है या उसकी स्थिति बंद कर दी जाती है।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>D. व्यापारी को अतिरिक्त नकदी जमा करने के लिए मार्जिन कॉल मिलता है या उसकी स्थिति बंद कर दी जाती है।</strong> — जब हानि मार्जिन कुशन को आवश्यक सीमा से नीचे घटा देती है, तो दलाल सौदे को बनाए रखने के लिए शीघ्र धन जमा करने हेतु मार्जिन कॉल जारी करता है।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/futures-hedgers-speculators-arbitrageurs/">Investors, Hedgers, Speculators, and Arbitrageurs: Why Futures Stay Close to Spot</a></li>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#futures-contract">फ्यूचर्स अनुबंध</a> · <a href="/hi/glossary/#lot-size">लॉट का आकार</a> · <a href="/hi/glossary/#expiry-date">समाप्ति तिथि</a> · <a href="/hi/glossary/#mark-to-market">मार्क-टू-मार्केट</a> · <a href="/hi/glossary/#initial-margin">आरंभिक मार्जिन</a> · <a href="/hi/glossary/#leverage">लीवरेज</a></li>
+</ul>
+              <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/futures-hedgers-speculators-arbitrageurs/">निवेशक, हेजर, सट्टेबाज़ और आर्बिट्रेजर: फ्यूचर्स नकद बाज़ार के पास क्यों रहते हैं</a></div></div>
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

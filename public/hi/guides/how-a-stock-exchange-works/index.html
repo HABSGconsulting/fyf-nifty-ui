@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>शेयर बाज़ार कैसे काम करता है: आदेश से लेकर निपटान तक | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="एक सौदा आपके फ़ोन से निकलकर एक्सचेंज की ऑर्डर बुक, क्लियरिंग और नेटिंग से होता हुआ आपके डीमैट खाते में अंतिम निपटान तक कैसे पहुँचता है।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/how-a-stock-exchange-works/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/how-a-stock-exchange-works/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/how-a-stock-exchange-works/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · Market Structure and Valuation</span>
+              <h1>शेयर बाज़ार कैसे काम करता है: आदेश से लेकर निपटान तक</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> ऑर्डर मिलान और क्लियरिंग · भारत में T+1 सौदा निपटान · NSE, BSE और क्लियरिंग निगमों की भूमिका</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस गाइड के अंत तक, आप जान जाएँगे कि जब आप ख़रीदने या बेचने का बटन दबाते हैं तो क्या होता है, दूसरी ओर से शेयर मिलना कौन सुनिश्चित करता है, और एक सौदा ऑर्डर मिलान से डीमैट में शेयर आने तक कैसे आगे बढ़ता है।</em></p>
+<p>कार्यालय में चाय के विश्राम के दौरान, अर्जुन अपना फ़ोन देखता है। "मैंने सुबह 10:15 बजे ख़रीदने का बटन दबाया था, और ऐप ने शीघ्र सौदा पूरा दिखा दिया। तो अब ये शेयर मेरे हो गए, उचित है ना?"</p>
+<p>मीरा चाय की चुस्की लेती है। "मूल्य तो उसी क्षण निश्चित हो गया था। किंतु शेयर अभी तुम्हारे डीमैट खाते में नहीं आए हैं।"</p>
+<p>स्क्रीन पर दिखी पुष्टि एक पूर्ण ख़रीद जैसी लगती है, फिर भी वित्तीय तंत्र के भीतर की यात्रा अभी आरंभ ही हुई होती है।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="भारत में शेयर सौदे का पूरा चक्र">
+  <title>भारत में शेयर सौदे का पूरा चक्र</title>
+  <desc>आदेश देने से लेकर अंतिम स्वामित्व मिलने तक एक शेयर सौदे के चार मुख्य चरण।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="how-a-stock-exchange-works-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="how-a-stock-exchange-works-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="how-a-stock-exchange-works-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="how-a-stock-exchange-works-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="how-a-stock-exchange-works-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="how-a-stock-exchange-works-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#how-a-stock-exchange-works-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#how-a-stock-exchange-works-hi__blurShadow)"/>
+  </g>
+
+  <g id="how-a-stock-exchange-works-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">भारत में शेयर सौदे का पूरा चक्र</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">ऑर्डर मिलान</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">दलाल ख़रीद/बिक्री के</text><text x="375" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">आदेशों को मूल्य-समय</text><text x="375" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">प्राथमिकता के आधार पर</text><text x="375" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">निष्पादित करने के लिए</text><text x="375" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">NSE/BSE मिलान इंजन को</text><text x="375" y="665" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">भेजता है।</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">नोवेशन</text><text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">क्लियरिंग निगम केंद्रीय</text><text x="765" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">प्रतिपक्ष बनकर दोनों</text><text x="765" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">पक्षों के लिए सौदे की</text><text x="765" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">गारंटी लेता है।</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">नेटिंग</text><text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">सभी सदस्यों के ख़रीद और</text><text x="1155" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">बिक्री के दायित्वों का</text><text x="1155" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">समायोजन करके एक शुद्ध नकद</text><text x="1155" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">और शेयर शेष निकाला जाता</text><text x="1155" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">है।</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">T+1 निपटान</text><text x="1545" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">क्लियरिंग बैंकों के</text><text x="1545" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">माध्यम से नकदी का</text><text x="1545" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">हस्तांतरण होता है और NSDL</text><text x="1545" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">या CDSL द्वारा</text><text x="1545" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">इलेक्ट्रॉनिक शेयर आपके</text><text x="1545" y="665" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">डीमैट खाते में जमा कर दि…</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">आदेश देने से लेकर अंतिम स्वामित्व मिलने तक एक शेयर सौदे के चार मुख्य चरण।</figcaption>
+</figure>
+<h2>चरण 1: जब आदेश का मिलान ऑर्डर बुक से होता है</h2>
+<p><strong>शेयर बाज़ार एक इलेक्ट्रॉनिक नीलामी केंद्र है जो ऑर्डर बुक की सहायता से खरीदारों और विक्रेताओं का मिलान करता है।</strong> जब आप अपने ट्रेडिंग ऐप पर ख़रीदने का आदेश देते हैं, तो आपका दलाल उस आदेश को NSE या BSE जैसे एक्सचेंज को भेज देता है।</p>
+<p>एक्सचेंज के इंजन के भीतर, आदेश एक जीवंत कतार में रहते हैं। यह प्रणाली एक निश्चित मूल्य देने को तैयार खरीदारों का मिलान उस मूल्य को स्वीकार करने वाले विक्रेताओं से कराती है। इसमें सबसे पहले सर्वोत्तम मूल्य को, और फिर पहले आने वाले को प्राथमिकता मिलती है (<em>मूल्य-समय प्राथमिकता</em> )।</p>
+<p>जब मिलान हो जाता है, तो सौदा निष्पादित माना जाता है। मूल्य निश्चित हो जाता है, और दोनों पक्ष कानूनी रूप से बँध जाते हैं। किंतु अभी तक न तो धन का लेन-देन हुआ है और न ही शेयरों का। काम पूरा करना केवल सौदे की सहमति भर है।</p>
+<hr />
+<h2>चरण 2: क्लियरिंग निगम की मध्यस्थता</h2>
+<p><strong>यह सुनिश्चित करने के लिए कि कोई भी पक्ष मुकरे नहीं, क्लियरिंग निगम नोवेशन की प्रक्रिया के माध्यम से खरीदार और विक्रेता के बीच आ जाता है।</strong> भारत में, NSE क्लियरिंग या इंडियन क्लियरिंग कॉर्पोरेशन जैसी संस्थाएँ केंद्रीय प्रतिपक्ष के रूप में कार्य करती हैं।</p>
+<p>आदेश का मिलान होते ही, खरीदार और विक्रेता के बीच का सीधा कानूनी संबंध समाप्त हो जाता है:</p>
+<ul>
+<li>क्लियरिंग निगम प्रत्येक विक्रेता के लिए खरीदार बन जाता है।</li>
+<li>क्लियरिंग निगम प्रत्येक खरीदार के लिए विक्रेता बन जाता है।</li>
+</ul>
+<p>यदि मूल विक्रेता अपने शेयर देने में चूक भी कर जाए, तो भी क्लियरिंग निगम नीलामी में शेयर ख़रीदकर खरीदार को आपूर्ति सुनिश्चित करता है। आपको कभी इस बात की चिंता नहीं करनी पड़ती कि दूसरी ओर बैठा कोई अज्ञात व्यक्ति अपनी बात निभाएगा या नहीं।</p>
+<hr />
+<h2>चरण 3: बहुपक्षीय नेटिंग (लेखा-जोखा का समायोजन)</h2>
+<p><strong>क्लियरिंग निगम प्रत्येक सौदे के लिए अलग-अलग शेयरों और नकदी का लेन-देन नहीं करते; वे सबका आपस में समायोजन कर देते हैं।</strong> हज़ारों दलाल पूरे व्यवसायी सत्र के दौरान वही शेयर ख़रीदते और बेचते रहते हैं।</p>
+<p>एक ही सत्र के दौरान एक दलाल के लिए नेटिंग का यह उदाहरण देखें (<em>केवल समझाने के उद्देश्य से</em> ):</p>
+<div class="gd-table-wrap"><table><thead><tr><th>ग्राहक की गतिविधि</th><th>कंपनी X के शेयर</th><th>नकदी का प्रवाह</th></tr></thead><tbody><tr><td>ग्राहक A ₹500 के भाव पर 100 शेयर ख़रीदता है</td><td>+100 शेयर</td><td>−₹50,000</td></tr><tr><td>ग्राहक B ₹500 के भाव पर 40 शेयर बेचता है</td><td>−40 शेयर</td><td>+₹20,000</td></tr><tr><td><strong>दलाल की कुल शुद्ध स्थिति</strong></td><td><strong>+60 शेयर</strong></td><td><strong>−₹30,000</strong></td></tr></tbody></table></div>
+<p>140 अलग-अलग शेयरों और ₹70,000 का बार-बार लेन-देन करने के स्थान पर, क्लियरिंग निगम दलाल से केवल ₹30,000 नकद जमा करने और 60 शेयर प्राप्त करने को कहता है। इससे समग्र तंत्र का जोखिम घटता है और बाज़ार में नकदी की उपलब्धता सुगम बनी रहती है।</p>
+<hr />
+<h2>चरण 4: डीमैट में निपटान</h2>
+<p><strong>निपटान विक्रेता को वास्तविक धन पहुँचाने और खरीदार के डीमैट खाते में इलेक्ट्रॉनिक शेयर जमा करने की प्रक्रिया है।</strong> भारत में, शेयरों के सौदे <strong>T+1 चक्र</strong> पर निपटते हैं, जहाँ T का अर्थ कारोबारी दिन है। सोमवार को निश्चित हुआ सौदा मंगलवार को पूरा होता है।</p>
+<p>दो केंद्रीय डिपॉजिटरी—NSDL और CDSL—भारतीय शेयरों को इलेक्ट्रॉनिक रूप में सुरक्षित रखती हैं, ठीक वैसे ही जैसे बैंक डिजिटल बही-खातों में धन रखते हैं। आपका डिपॉजिटरी प्रतिभागी (आपका दलाल या बैंक) आपकी ओर से खाता रखता है। निपटान के दिन, क्लियरिंग निगम विक्रेता के दलाल को शुद्ध राशि भेजता है और डिपॉजिटरी को खरीदार के डीमैट खाते में इलेक्ट्रॉनिक शेयर जमा करने का निर्देश देता है।</p>
+<hr />
+<h2>यह प्रक्रिया क्या सुनिश्चित नहीं करती</h2>
+<ul>
+<li><strong>काम पूरा करना बनाम निपटान:</strong> आदेश के मिलान से लेन-देन का मूल्य शीघ्र निश्चित हो जाता है, किंतु संपत्ति का कानूनी स्वामित्व अगले कारोबारी दिन डिपॉजिटरी द्वारा निपटान पूरा होने पर ही स्थानांतरित होता है।</li>
+<li><strong>दलाल बनाम एक्सचेंज:</strong> आपका दलाल केवल एक माध्यम और क्लियरिंग सदस्य है; दलाल स्वयं सौदों का मिलान नहीं करता और न ही आंतरिक रूप से मूल्य निश्चित करता है।</li>
+<li><strong>बाज़ार भाव के आदेश में मूल्य का अंतर:</strong> बाज़ार भाव पर आदेश देने से स्क्रीन पर दिखे अंतिम मूल्य की कोई निश्चितता नहीं होती, क्योंकि आदेश का मिलान उस समय इंजन में उपलब्ध प्रस्तावों के आधार पर होता है जब आपका आदेश वहाँ पहुँचता है।</li>
+<li><strong>अवकाश के कारण चक्र में विलंब:</strong> T+1 निपटान चक्र में केवल आधिकारिक क्लियरिंग कारोबारी दिनों की ही गणना होती है, अतः सप्ताहांत और एक्सचेंज अवकाश के दिनों में शेयरों का वास्तविक हस्तांतरण रुक जाता है।</li>
+</ul>
+<hr />
+<h2>चाय की दुकान पर वापसी</h2>
+<p>मीरा कागज़ का कप कूड़ेदान में फेंकती है। "तुम्हारे दलाल ने आज सुबह 10:15 बजे भाव तो निश्चित कर दिया, किंतु क्लियरिंग निगम आज रात सभी हिसाबों का मिलान करेगा, और डिपॉजिटरी कल तुम्हारे डीमैट में शेयर जमा करेगी।"</p>
+<p>अर्जुन पुष्टि वाली स्क्रीन को देखते हुए सिर हिलाता है। "अर्थात काम पूरा करना केवल एक अनुबंध है, और निपटान वास्तविक सुपुर्दगी।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब मैं स्क्रीन पर कोई सौदा निष्पादित देखता हूँ, तो क्या मुझे ज्ञात है कि शेयर की सुपुर्दगी की गारंटी कौन-सी संस्था देती है और कानूनी स्वामित्व वास्तव में कब स्थानांतरित होता है?</em></p>
+<p><strong>सीधी बात:</strong> ऑर्डर मिलान और निपटान की कार्यप्रणाली को समझने से यह तो स्पष्ट हो जाता है कि सौदे सुरक्षित रूप से कैसे पूरे होते हैं, किंतु यह आपको काम पूरा करने और दीर्घकालिक स्वामित्व के बीच बाज़ार मूल्य में आने वाले उतार-चढ़ाव से नहीं बचा सकता।</p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. नोवेशन के दौरान क्लियरिंग निगम की मुख्य भूमिका क्या होती है?</strong></p>
+<ul>
+<li><strong>A.</strong> यह एक्सचेंज पर प्रत्येक शेयर का शुरुआती मूल्य निश्चित करता है</li>
+<li><strong>B.</strong> यह प्रतिपक्ष की चूक के जोखिम को समाप्त करने के लिए हर विक्रेता के लिए खरीदार और हर खरीदार के लिए विक्रेता के रूप में कार्य करता है</li>
+<li><strong>C.</strong> यह आपके कागज़ी शेयर प्रमाणपत्रों को किसी ऑफ़लाइन लॉकर में रखता है</li>
+<li><strong>D.</strong> यह खुदरा निवेशकों को बाज़ार भाव पर आदेश देने के लिए धन उधार देता है</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. यह प्रतिपक्ष की चूक के जोखिम को समाप्त करने के लिए हर विक्रेता के लिए खरीदार और हर खरीदार के लिए विक्रेता के रूप में कार्य करता है</strong> — नोवेशन के माध्यम से, क्लियरिंग निगम दोनों पक्षों के बीच आ जाता है और केंद्रीय प्रतिपक्ष बनकर यह गारंटी देता है कि किसी एक पक्ष के मुकरने पर भी निपटान अवश्य पूरा होगा।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. भारत के T+1 निपटान चक्र के अंतर्गत, सामान्य बुधवार के व्यवसायी सत्र में ख़रीदे गए शेयर डीमैट में कब जमा होते हैं?</strong></p>
+<ul>
+<li><strong>A.</strong> ऑर्डर मिलान के पाँच सेकंड के भीतर शीघ्र</li>
+<li><strong>B.</strong> बाज़ार बंद होने के बाद बुधवार की शाम को</li>
+<li><strong>C.</strong> गुरुवार को, बशर्ते गुरुवार एक सक्रिय निपटान दिन हो</li>
+<li><strong>D.</strong> दो पूर्ण कार्य दिवसों के बाद शुक्रवार दोपहर को</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. गुरुवार को, बशर्ते गुरुवार एक सक्रिय निपटान दिन हो</strong> — T+1 का अर्थ है कि निपटान सौदे के दिन T के एक कारोबारी दिन बाद पूरा होता है। बुधवार को हुआ सौदा गुरुवार को निपटता है, बशर्ते वह कार्य दिवस हो।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. बहुपक्षीय नेटिंग से वित्तीय बाज़ार को क्या लाभ होता है?</strong></p>
+<ul>
+<li><strong>A.</strong> यह कई सारे सौदों को नकदी और शेयरों के एकल शुद्ध हस्तांतरण में समेट देती है, जिससे पूरे तंत्र की देनदारियाँ कम हो जाती हैं</li>
+<li><strong>B.</strong> यह सुनिश्चित करती है कि भारी उतार-चढ़ाव वाले सत्रों में शेयरों के मूल्य कभी न गिरें</li>
+<li><strong>C.</strong> यह इक्विटी शेयरों को स्वतः ही निश्चित-आय वाले ऋणपत्रों में बदल देती है</li>
+<li><strong>D.</strong> यह सभी एक्सचेंजों पर दलालों के सभी ट्रेडिंग शुल्कों को समाप्त कर देती है</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>A. यह कई सारे सौदों को नकदी और शेयरों के एकल शुद्ध हस्तांतरण में समेट देती है, जिससे पूरे तंत्र की देनदारियाँ कम हो जाती हैं</strong> — नेटिंग सभी प्रतिभागियों की कुल ख़रीद और बिक्री का योग करके दलालों को केवल शुद्ध शेष का निपटान करने की सुविधा देती है, जिससे हर सौदे के लिए अलग से नकदी और शेयर नहीं भेजने पड़ते।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. भारत में निवेशकों के शेयरों के स्वामित्व का इलेक्ट्रॉनिक रिकॉर्ड कौन-से संस्थान रखते हैं?</strong></p>
+<ul>
+<li><strong>A.</strong> भारतीय रिज़र्व बैंक और वाणिज्यिक सार्वजनिक बैंक</li>
+<li><strong>B.</strong> वैश्विक कमोडिटी एक्सचेंजों के केंद्रीय मिलान इंजन</li>
+<li><strong>C.</strong> डीमैट खातों के माध्यम से NSDL और CDSL जैसी डिपॉजिटरी</li>
+<li><strong>D.</strong> स्थानीय नगरपालिका कर पंजीकरण कार्यालय</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. डीमैट खातों के माध्यम से NSDL और CDSL जैसी डिपॉजिटरी</strong> — भारत में, डिपॉजिटरी (NSDL और CDSL) डिपॉजिटरी प्रतिभागियों के माध्यम से इलेक्ट्रॉनिक रूप में इक्विटी प्रतिभूतियों की सुरक्षित अभिरक्षा रखती हैं।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/what-is-nifty-50/">What the NIFTY 50 Actually Is</a> · <a href="/hi/guides/reading-fii-dii-sip-flows/">How to Read FII, DII, and SIP Flows Without Guessing the Cause</a></li>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#order-book">ऑर्डर बुक</a> · <a href="/hi/glossary/#novation">नोवेशन</a> · <a href="/hi/glossary/#central-counterparty">केंद्रीय प्रतिपक्ष</a> · <a href="/hi/glossary/#multilateral-netting">बहुपक्षीय नेटिंग</a> · <a href="/hi/glossary/#t-1-settlement">T+1 निपटान</a> · <a href="/hi/glossary/#depository">डिपॉजिटरी</a></li>
+</ul>
+              <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/what-is-nifty-50/">निफ्टी 50 वास्तव में क्या है</a><a class="gd-pill" href="/hi/guides/reading-fii-dii-sip-flows/">FII, DII और SIP प्रवाह को कारण का अनुमान लगाए बिना कैसे पढ़ें</a></div></div>
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

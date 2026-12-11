@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>भारी पूँछ (फ़ैट टेल्स) और झुकाव (स्क्यू): जब सामान्य घंटी-आकार वक्र विफल हो जाता है | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="बाज़ार में अप्रत्याशित बड़े उतार-चढ़ाव किताबी वक्र के अनुमान से कहीं अधिक क्यों आते हैं, और लाभ व हानि का संतुलन दोनों तरफ़ एक समान क्यों नहीं रहता।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/fat-tails-and-skew/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/fat-tails-and-skew/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/fat-tails-and-skew/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · Statistics for Market Data</span>
+              <h1>भारी पूँछ (फ़ैट टेल्स) और झुकाव (स्क्यू): जब सामान्य घंटी-आकार वक्र विफल हो जाता है</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> अत्यधिक उतार-चढ़ाव वाले बाज़ार के दिन (पूँछ का जोखिम) · लाभ और हानि की विषमता · बाज़ारों में सामान्य वितरण (नॉर्मल डिस्ट्रीब्यूशन) क्यों विफल रहता है</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि वित्तीय बाज़ार मानक घंटी-आकार वक्र के नियमों पर क्यों नहीं चलते, भारी पूँछ (फ़ैट टेल्स) और झुकाव (स्क्यू) का वास्तविक अर्थ क्या है, और सममित गणितीय ढाँचों पर निर्भर रहने से वास्तविक जोखिम का आकलन कैसे अधूरा रह जाता है।</em></p>
+<p>सुबह की फ़िल्टर कॉफ़ी पीते हुए, देव ने अपने लैपटॉप की स्क्रीन पर उँगली रखी। उसने मीरा से कहा, "इस जोखिम वाली स्प्रेडशीट के अनुसार, सूचकांक में एक ही दिन में 3% की गिरावट दशक में केवल एक बार होने वाली घटना है। फिर भी हमने पिछले ही महीने ऐसी दो गिरावटें देखीं।" मीरा ने चार्ट की ओर देखा। "क्योंकि तुम्हारी स्प्रेडशीट यह मानकर चल रही है कि बाज़ार के उतार-चढ़ाव भी इंसानों की लंबाई वाले नियम से ही चलते हैं।"</p>
+<p>जब आप वित्तीय बाज़ारों को किताबी औसतों के चश्मे से आँकते हैं, तो बड़ी ऐतिहासिक आपदाएँ सांख्यिकीय रूप से असंभव दिखने लगती हैं। वास्तविकता यह है कि बाज़ार के बड़े झटके सीधे-सादे गणित के अनुमान से कहीं अधिक बार घटते हैं।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Normal Distribution vs Real Market Distribution">
+  <title>Normal Distribution vs Real Market Distribution</title>
+  <desc>सैद्धांतिक घंटी-आकार वक्र और वास्तविक बाज़ार के भारी पूँछ तथा नकारात्मक झुकाव वाले वितरण की तुलना।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fat-tails-and-skew-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fat-tails-and-skew-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#0F766E" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#0F766E" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fat-tails-and-skew-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fat-tails-and-skew-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fat-tails-and-skew-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fat-tails-and-skew-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fat-tails-and-skew-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fat-tails-and-skew-hi__blurShadow)"/>
+  </g>
+
+  <g id="fat-tails-and-skew-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">Normal Distribution vs Real Market Distribution</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <polygon points="376.7,765.3 409.1,762.4 441.5,758.0 473.9,751.5 506.3,742.4 538.7,729.8 571.1,713.2 603.5,691.8 635.9,665.3 668.3,633.6 700.7,597.3 733.1,557.3 765.6,515.3 798.0,473.2 830.4,433.7 862.8,399.4 895.2,372.7 927.6,355.8 960.0,350.0 992.4,355.8 1024.8,372.7 1057.2,399.4 1089.6,433.7 1122.0,473.2 1154.4,515.3 1186.9,557.3 1219.3,597.3 1251.7,633.6 1284.1,665.3 1316.5,691.8 1348.9,713.2 1381.3,729.8 1413.7,742.4 1446.1,751.5 1478.5,758.0 1510.9,762.4 1543.3,765.3 1543.3,770.0 376.7,770.0" fill="#3730A3" fill-opacity="0.10" class="svga-late" style="animation-delay:0.4s;"/>
+    <polygon points="571.1,713.2 592.7,699.5 614.3,683.5 635.9,665.3 657.5,644.7 679.1,622.0 700.7,597.3 722.3,571.0 744.0,543.4 765.6,515.3 787.2,487.1 808.8,459.6 830.4,433.7 852.0,410.1 873.6,389.5 895.2,372.7 916.8,360.2 938.4,352.6 960.0,350.0 981.6,352.6 1003.2,360.2 1024.8,372.7 1046.4,389.5 1068.0,410.1 1089.6,433.7 1111.2,459.6 1132.8,487.1 1154.4,515.3 1176.0,543.4 1197.7,571.0 1219.3,597.3 1240.9,622.0 1262.5,644.7 1284.1,665.3 1305.7,683.5 1327.3,699.5 1348.9,713.2 1348.9,770.0 571.1,770.0" fill="#C2410C" fill-opacity="0.16" class="svga-late" style="animation-delay:0.75s;"/>
+    <polygon points="765.6,515.3 776.4,501.1 787.2,487.1 798.0,473.2 808.8,459.6 819.6,446.4 830.4,433.7 841.2,421.5 852.0,410.1 862.8,399.4 873.6,389.5 884.4,380.6 895.2,372.7 906.0,365.9 916.8,360.2 927.6,355.8 938.4,352.6 949.2,350.6 960.0,350.0 970.8,350.6 981.6,352.6 992.4,355.8 1003.2,360.2 1014.0,365.9 1024.8,372.7 1035.6,380.6 1046.4,389.5 1057.2,399.4 1068.0,410.1 1078.8,421.5 1089.6,433.7 1100.4,446.4 1111.2,459.6 1122.0,473.2 1132.8,487.1 1143.6,501.1 1154.4,515.3 1154.4,770.0 765.6,770.0" fill="#0F766E" fill-opacity="0.24" class="svga-late" style="animation-delay:1.1s;"/>
+    <line x1="960.0" y1="335.0" x2="960.0" y2="770.0" stroke="#64748B" stroke-width="2.5" stroke-dasharray="8 8"/>
+    <text x="960.0" y="318.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="24" font-weight="800" fill="#1E293B">Mean (μ)</text>
+    <polyline points="260.0,769.4 271.7,769.2 283.3,769.0 295.0,768.8 306.7,768.5 318.3,768.2 330.0,767.8 341.7,767.3 353.3,766.8 365.0,766.1 376.7,765.3 388.3,764.4 400.0,763.4 411.7,762.1 423.3,760.7 435.0,759.0 446.7,757.1 458.3,754.9 470.0,752.4 481.7,749.6 493.3,746.4 505.0,742.8 516.7,738.8 528.3,734.3 540.0,729.3 551.7,723.7 563.3,717.6 575.0,710.9 586.7,703.5 598.3,695.5 610.0,686.9 621.7,677.6 633.3,667.6 645.0,656.9 656.7,645.6 668.3,633.6 680.0,621.1 691.7,607.9 703.3,594.3 715.0,580.1 726.7,565.6 738.3,550.7 750.0,535.6 761.7,520.4 773.3,505.1 785.0,489.9 796.7,474.9 808.3,460.2 820.0,445.9 831.7,432.2 843.3,419.2 855.0,407.0 866.7,395.7 878.3,385.5 890.0,376.4 901.7,368.5 913.3,361.9 925.0,356.7 936.7,353.0 948.3,350.8 960.0,350.0 971.7,350.8 983.3,353.0 995.0,356.7 1006.7,361.9 1018.3,368.5 1030.0,376.4 1041.7,385.5 1053.3,395.7 1065.0,407.0 1076.7,419.2 1088.3,432.2 1100.0,445.9 1111.7,460.2 1123.3,474.9 1135.0,489.9 1146.7,505.1 1158.3,520.4 1170.0,535.6 1181.7,550.7 1193.3,565.6 1205.0,580.1 1216.7,594.3 1228.3,607.9 1240.0,621.1 1251.7,633.6 1263.3,645.6 1275.0,656.9 1286.7,667.6 1298.3,677.6 1310.0,686.9 1321.7,695.5 1333.3,703.5 1345.0,710.9 1356.7,717.6 1368.3,723.7 1380.0,729.3 1391.7,734.3 1403.3,738.8 1415.0,742.8 1426.7,746.4 1438.3,749.6 1450.0,752.4 1461.7,754.9 1473.3,757.1 1485.0,759.0 1496.7,760.7 1508.3,762.1 1520.0,763.4 1531.7,764.4 1543.3,765.3 1555.0,766.1 1566.7,766.8 1578.3,767.3 1590.0,767.8 1601.7,768.2 1613.3,768.5 1625.0,768.8 1636.7,769.0 1648.3,769.2 1660.0,769.4" fill="none" stroke="#0F766E" stroke-width="6" stroke-linecap="round" pathLength="1" class="svga-ma" style="animation-duration:2.0s;"/>
+    <line x1="260.0" y1="770.0" x2="1660.0" y2="770.0" stroke="#1E293B" stroke-width="3.5"/>
+    <line x1="376.7" y1="770.0" x2="376.7" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="376.7" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">-3σ</text><line x1="571.1" y1="770.0" x2="571.1" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="571.1" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">-2σ</text><line x1="765.6" y1="770.0" x2="765.6" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="765.6" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">-1σ</text><line x1="960.0" y1="770.0" x2="960.0" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="960.0" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">Mean</text><line x1="1154.4" y1="770.0" x2="1154.4" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="1154.4" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">+1σ</text><line x1="1348.9" y1="770.0" x2="1348.9" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="1348.9" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">+2σ</text><line x1="1543.3" y1="770.0" x2="1543.3" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="1543.3" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">+3σ</text>
+    <g class="svga-late" style="animation-delay:1.4s;">
+      <rect x="330" y="868" width="360" height="62" rx="14" fill="#0F766E" fill-opacity="0.14"/>
+      <text x="510" y="908" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="800" fill="#0F766E">±1σ · 68.3%</text>
+      <rect x="780" y="868" width="360" height="62" rx="14" fill="#C2410C" fill-opacity="0.14"/>
+      <text x="960" y="908" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="800" fill="#C2410C">±2σ · 95.4%</text>
+      <rect x="1230" y="868" width="360" height="62" rx="14" fill="#3730A3" fill-opacity="0.12"/>
+      <text x="1410" y="908" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="800" fill="#3730A3">±3σ · 99.7%</text>
+    </g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">सैद्धांतिक घंटी-आकार वक्र और वास्तविक बाज़ार के भारी पूँछ तथा नकारात्मक झुकाव वाले वितरण की तुलना।</figcaption>
+</figure>
+<h2>घंटी-आकार वक्र की व्यवस्थित संसार</h2>
+<p><strong>एक सामान्य घंटी-आकार वक्र (बेल कर्व) यह मानकर चलता है कि अधिकांश परिणाम औसत के आसपास जमा होते हैं, जबकि अत्यधिक असाधारण परिणामों की संभावना शून्य के पास पहुँच जाती है।</strong> सांख्यिकी में इस संतुलित आकार को सामान्य वितरण (नॉर्मल डिस्ट्रीब्यूशन) कहा जाता है। यदि आप दस हज़ार वयस्कों की लंबाई नापें, तो लगभग हर व्यक्ति बीच के औसत के निकट मिलेगा। आपको कभी ऐसा कोई व्यक्ति नहीं मिलेगा जो औसत से तीन गुना लंबा हो या दस गुना छोटा हो। इस वक्र के दोनों किनारे (पूँछ) पतले होते हुए लुप्त हो जाते हैं।</p>
+<p>उस किताबी संसार में, जोखिम को मानक विचलन (जिसे प्रायः σ लिखा जाता है) से सरलता से मापा जाता है। लगभग 68% परिणाम औसत से एक मानक विचलन के भीतर आते हैं, लगभग 95% दो मानक विचलन के भीतर, और 99.7% तीन मानक विचलन के भीतर आते हैं। इस शुद्ध किताबी नियम के अनुसार, तीन मानक विचलन से परे की घटना लगभग न के बराबर होनी चाहिए: अर्थात प्रत्येक 1,000 अवलोकनों में केवल 3 बार (<em>केवल उदाहरण हेतु</em>)।</p>
+<hr />
+<h2>भारी पूँछ: अप्रत्याशित घटनाएँ कोई चमत्कार नहीं हैं</h2>
+<p><strong>भारी पूँछ (फ़ैट टेल्स) का अर्थ है कि वास्तविक जीवन के बड़े झटके घंटी-आकार वक्र की सीमा से कहीं अधिक बार घटित होते हैं।</strong> इंसानों की लंबाई रातोंरात दोगुनी नहीं हो सकती, किंतु जब सामूहिक घबराहट या अत्यधिक उत्साह फैलता है, तो संपत्तियों के भाव अचानक ढह सकते हैं या उछल सकते हैं। बाज़ार के प्रतिभागी एक-दूसरे के व्यवहार को देखकर निर्णय लेते हैं, जिससे बिकवाली की एक ऐसी शृंखला बनती है जहाँ मार्जिन कॉल आते ही अतिरिक्त बिकवाली का दबाव बन जाता है।</p>
+<p>इस परस्पर प्रभाव के कारण, वास्तविक बाज़ार के प्रतिफलों का फैलाव दोनों किनारों पर पतला नहीं पड़ता। इसके बजाय, उसके किनारे मोटे या "भारी" बने रहते हैं। जिसे सामान्य वितरण सौ वर्ष में एक बार होने वाला अपवाद बताता है, वह वास्तविक बाज़ार में एक ही दशक के भीतर कई बार घट सकता है। ऐसे पतले किनारों वाले मॉडल पर निर्भर रहना वैसा ही है जैसे गाड़ी में केवल साधारण खरोंच से बचाने वाला सुरक्षा कुशन (एयरबैग) लगाकर चलना।</p>
+<hr />
+<h2>झुकाव (स्क्यू): भय और लालच की विषमता</h2>
+<p><strong>झुकाव (स्क्यू) यह दर्शाता है कि प्रतिफलों का फैलाव दोनों ओर बराबर बँटा है या किसी एक दिशा में अधिक झुका हुआ है।</strong> एक आदर्श घंटी-आकार वक्र में झुकाव शून्य होता है: वहाँ अप्रत्याशित बढ़त और अचानक गिरावट की संभावना तथा तीव्रता पूरी तरह समान होती है। वित्तीय बाज़ार कभी भी इतनी सटीकता और संतुलन से काम नहीं करते।</p>
+<p>अधिकांश शेयर सूचकांकों में नकारात्मक झुकाव देखने को मिलता है: महीनों की परिश्रम से धीरे-धीरे बना चक्रवृद्धि लाभ अचानक एक तीव्र झटके में बह जाता है। व्यापारी बाज़ार की इस विषमता को एक सरल कहावत से समझाते हैं: <em>बाज़ार सीढ़ियों से ऊपर चढ़ता है, किंतु नीचे लिफ़्ट से उतरता है।</em> नकारात्मक झुकाव का अर्थ है कि बायीं पूँछ (गंभीर हानि) दायीं पूँछ (आकस्मिक लाभ) की तुलना में अधिक लंबी या भारी होती है।</p>
+<hr />
+<h2>घंटी-आकार वक्र बनाम वास्तविकता: एक तुलनात्मक उदाहरण</h2>
+<p>*<em>दैनिक मानक विचलन 1.0% मानते हुए 1,000 व्यवसायी सत्रों का एक काल्पनिक उदाहरण यहाँ दिया गया है (</em>केवल उदाहरण हेतु<em>)।</em>*</p>
+<div class="gd-table-wrap"><table><thead><tr><th>अवलोकन का सीमा</th><th>किताबी घंटी-आकार वक्र</th><th>भारी पूँछ वाली बाज़ार वास्तविकता</th></tr></thead><tbody><tr><td>±1% (1σ) के भीतर दैनिक बदलाव</td><td>लगभग 683 दिन</td><td>लगभग 750 दिन (केंद्र में अधिक जमाव)</td></tr><tr><td>±2% (2σ) से परे दैनिक बदलाव</td><td>लगभग 46 दिन</td><td>लगभग 60 दिन</td></tr><tr><td>±3% (3σ) से परे दैनिक बदलाव</td><td>ठीक 3 दिन (0.3%)</td><td>लगभग 20 दिन (भारी पूँछ)</td></tr><tr><td>बड़े बदलावों का स्वरूप</td><td>पूरी तरह सममित (लाभ = हानि)</td><td>एकतरफ़ा झुकाव (बड़ी गिरावटें उछाल से अधिक)</td></tr></tbody></table></div>
+<p>एक मानक सामान्य वक्र में, 99.7% दिन ±3% की सीमा के भीतर रहते हैं, जिससे बाहर केवल 3 दिन बचते हैं (1,000 × 0.003 = 3)। किंतु वास्तविक बाज़ारों में, 1,000 कारोबारी दिनों के दौरान उस बाहरी हिस्से में सरलता से 15 से 25 सत्र देखने को मिल सकते हैं। इससे भी गंभीर बात यह है कि ये असाधारण सत्र पूरे वर्ष में अलग-अलग बिखरने के बजाय उथल-पुथल वाले कुछ ही सप्ताहों में एक साथ गुच्छों के रूप में सामने आते हैं।</p>
+<hr />
+<h2>भारी पूँछ (फ़ैट टेल्स) क्या अनुमान नहीं लगा सकते</h2>
+<ul>
+<li><strong>असामान्य झटकों को केवल संयोग मान लेना।</strong> बाज़ार के प्रतिफलों को सामान्य वक्र के अनुसार देखना बड़ी गिरावटों को एक ढाँचागत जोखिम मानने के बजाय केवल दुर्भाग्य मान लेने की भूल कराता है।</li>
+<li><strong>अस्थिरता को ही संपूर्ण जोखिम समझ लेना।</strong> मानक विचलन का एक अकेला आँकड़ा केवल औसत विस्तार बताता है, किंतु यह छिपा लेता है कि जोखिम कभी-कभार आने वाली भारी गिरावट से उपजा है या रोज़ की छोटे उतार-चढ़ाव से।</li>
+<li><strong>सुधार में दोनों तरफ़ का गणित समान मान बैठना।</strong> 50% की गिरावट के बाद मूलधन पर लौटने के लिए 100% की बढ़त की आवश्यकता होती है। नकारात्मक झुकाव के कारण प्रतिशत में भारी हानि होती है, जिससे बायीं पूँछ के झटके से उबरना गणितीय रूप से कहीं अधिक कठिन हो जाता है।</li>
+<li><strong>अल्पकालिक नमूनों पर अत्यधिक भरोसा करना।</strong> यदि आप दो वर्ष के शांत बाज़ार के आँकड़े जाँचेंगे, तो वक्र के किनारे पतले और सीधे दिखेंगे, जिससे वह गहरा जोखिम छिप जाएगा जो केवल नकदी सूखने पर ही सामने आता है।</li>
+</ul>
+<hr />
+<h2>वापस कैफ़े में</h2>
+<p>देव ने अपनी स्प्रेडशीट के नोट्स में सुधार किया। "इसका अर्थ यह हुआ कि यदि मैं घंटी-आकार वक्र मानकर चलता हूँ, तो मैं सीधे तौर पर ऐसा निवेश संग्रह बना रहा हूँ जो बाज़ार के सबसे विनाशकारी दिनों की अनदेखी करता है।"</p>
+<p>मीरा ने सिर हिलाया। "सटीक बात। कारखाने में बनने वाले पेंचों को नापने के लिए घंटी-आकार वक्र बहुत उपयोगी है। किंतु बाज़ार में, ये असामान्य झटके ही पूरी कहानी निश्चित करते हैं।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>किसी जोखिम मॉडल का मूल्यांकन करते समय, क्या वह भारी गिरावटों को असंभव संयोग मानता है, या भारी पूँछ (फ़ैट टेल्स) की वास्तविक सच्चाई को स्वीकार करता है?</em></p>
+<p><strong>सीधी बात:</strong> भारी पूँछ और झुकाव यह भली-भाँति समझाते हैं कि वित्तीय बाज़ार में बड़े झटके किताबी सूत्रों की तुलना में अधिक बार और अधिक तीव्रता से क्यों आते हैं, फिर भी ये कभी यह निश्चित नहीं बता सकते कि अगला बड़ा झटका कब आएगा या वह कितनी गहरी चोट देगा।</p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. एक मानक घंटी-आकार वक्र शेयर बाज़ार के वास्तविक जोखिम को उचित ढंग से मापने में क्यों विफल रहता है?</strong></p>
+<ul>
+<li><strong>A.</strong> क्योंकि शेयर बाज़ार लंबी अवधि में केवल सकारात्मक प्रतिफल ही देता है</li>
+<li><strong>B.</strong> क्योंकि भाव में अत्यधिक बड़े झटके सामान्य वक्र के अनुमान से कहीं अधिक बार आते हैं</li>
+<li><strong>C.</strong> क्योंकि शेयर बाज़ार प्रतिदिन अपने मानक विचलन को जानबूझकर बदलता रहता है</li>
+<li><strong>D.</strong> क्योंकि घंटी-आकार वक्र केवल रसायन विज्ञान जैसे भौतिक विज्ञानों पर ही लागू हो सकता है</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. क्योंकि भाव में अत्यधिक बड़े झटके सामान्य वक्र के अनुमान से कहीं अधिक बार आते हैं</strong> — वित्तीय बाज़ारों में 'भारी पूँछ' (फ़ैट टेल्स) पाई जाती है, जिसका अर्थ है कि अत्यधिक उतार-चढ़ाव वाले दिन (बड़ी गिरावट और अचानक उछाल) मानक सामान्य वितरण के पतले किनारों की तुलना में बहुत अधिक बार आते हैं।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. शेयर बाज़ार के प्रतिफल में नकारात्मक झुकाव (स्क्यू) सामान्यतः क्या दर्शाता है?</strong></p>
+<ul>
+<li><strong>A.</strong> लाभ और हानि की संभावना तथा उनका आकार पूरी तरह बराबर है</li>
+<li><strong>B.</strong> बाज़ार में बार-बार बड़े उछाल आते हैं और गिरावट बहुत नगण्य होती है</li>
+<li><strong>C.</strong> बाज़ार धीरे-धीरे ऊपर चढ़ता है किंतु कभी-कभार अचानक बहुत तीव्र गिरावट का शिकार होता है</li>
+<li><strong>D.</strong> मापी गई पूरी अवधि के दौरान सभी प्रतिफल पूरी तरह नकारात्मक रहे हैं</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. बाज़ार धीरे-धीरे ऊपर चढ़ता है किंतु कभी-कभार अचानक बहुत तीव्र गिरावट का शिकार होता है</strong> — नकारात्मक झुकाव उस विषमता को दर्शाता है जहाँ महीनों की क्रमिक और धीमी बढ़त के बीच में अचानक बड़ी और तेज़ गिरावटें आ जाती हैं (सीढ़ियों से चढ़ना बनाम लिफ़्ट से उतरना)।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. एक सैद्धांतिक सामान्य वितरण में, दैनिक परिणामों का कितना प्रतिशत औसत के ±3 मानक विचलन के भीतर आता है?</strong></p>
+<ul>
+<li><strong>A.</strong> लगभग 68.0%</li>
+<li><strong>B.</strong> लगभग 95.0%</li>
+<li><strong>C.</strong> लगभग 99.7%</li>
+<li><strong>D.</strong> ठीक 50.0%</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. लगभग 99.7%</strong> — किताबी सामान्य वितरण में, लगभग 68% परिणाम 1σ के भीतर, 95% परिणाम 2σ के भीतर, और 99.7% परिणाम 3σ के भीतर आते हैं, जिससे बाहरी छोर पर केवल 0.3% संभावना बचती है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. यदि कोई जोखिम मॉडल दो वर्ष के शांत बाज़ार के आधार पर सामान्य वितरण मानकर चलता है, तो उसकी सबसे बड़ी कमी क्या होगी?</strong></p>
+<ul>
+<li><strong>A.</strong> यह शांत सत्रों के दौरान रोज़ की अस्थिरता को बढ़ा-चढ़ाकर आँकेगा</li>
+<li><strong>B.</strong> परिस्थितियाँ बदलते ही यह बाज़ार के गंभीर झटकों की संभावना और प्रभाव को बहुत कम आँकेगा</li>
+<li><strong>C.</strong> यह निवेशकों को चक्रवृद्धि लाभ का लाभ उठाने से रोक देगा</li>
+<li><strong>D.</strong> यह प्रतिफलों के गणितीय औसत को अनिवार्य रूप से नकारात्मक बना देगा</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. परिस्थितियाँ बदलते ही यह बाज़ार के गंभीर झटकों की संभावना और प्रभाव को बहुत कम आँकेगा</strong> — शांत अवधि के छोटे नमूनों में अस्थिरता बहुत कम दिखती है, जिससे भारी पूँछ का वह गंभीर जोखिम छिप जाता है जो केवल संकट या तरलता सूखने पर ही प्रकट होता है।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/rsi-tail-days-streaks-weekdays/">RSI, Tail Days, Streaks, and Weekday Claims</a></li>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#bell-curve">घंटी-आकार वक्र (बेल कर्व)</a> · <a href="/hi/glossary/#normal-distribution">सामान्य वितरण (नॉर्मल डिस्ट्रीब्यूशन)</a> · <a href="/hi/glossary/#fat-tails">भारी पूँछ (फ़ैट टेल्स)</a> · <a href="/hi/glossary/#skewness">झुकाव (स्क्यूनेस)</a> · <a href="/hi/glossary/#tail-risk">पूँछ का जोखिम (टेल रिस्क)</a> · <a href="/hi/glossary/#standard-deviation">मानक विचलन (सिग्मा)</a></li>
+</ul>
+              <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/rsi-tail-days-streaks-weekdays/">RSI, बड़े चाल वाले दिन, लगातार सत्र और वार-आधारित दावे</a></div></div>
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

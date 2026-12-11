@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index Numbers and Base Years: What Changed When India Reset Its Data in 2026 | Guides · Fund Your Freedom</title>
+  <meta name="description" content="How CPI, WPI and IIP are built, what a base year does, why new series change weights, and how to read old and new data together.">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/index-numbers-and-base-years/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets &amp; Economy logo" width="42" height="42">
+        <span>
+          Markets &amp; Economy
+          <span class="fyf-brand-sub">by Fund Your Freedom</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/economy/">Economy</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/index-numbers-and-base-years/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/index-numbers-and-base-years/" lang="hi" aria-current="false">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose">
+          <span class="duck-kicker">Economy · Reading Economic Data</span>
+          <h1>Index Numbers and Base Years: What Changed When India Reset Its Data in 2026</h1>
+          <p class="gd-also-covers"><strong>Also covers:</strong> India 2026 CPI &amp; GDP Base Reset · How Economic Indices Are Weighted · Handling Series Breaks in History</p>
+          <div class="duck-meta">
+            <span>View live: <a href="/economy/">Inflation, Growth</a></span>
+            <span>·</span>
+            <span>Reviewed 2026-12-10</span>
+          </div>
+          
+          <p><em>By the end of this guide, you will know what an economic base year does, why statistical agencies update their index baskets, and how to read old and new series side by side without being fooled.</em></p>
+<p>Over evening chai, Meera looks up from her laptop screen. "A headline says inflation dropped after the official base year was updated."</p>
+<p>Varun pauses with his cup. "Did everyday groceries actually get cheaper, or did someone just change the measuring tape?"</p>
+<p>Changing the base year updates the items in the basket and their relative weights. It alters the number on the scoreboard, even when prices on shop shelves do not budge.</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Old vs New Weighting Impact">
+  <title>Old vs New Weighting Impact</title>
+  <desc>How shifting weights change the overall index without any price change (illustrative)</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="index-numbers-and-base-years-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="index-numbers-and-base-years-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="index-numbers-and-base-years-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="index-numbers-and-base-years-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="index-numbers-and-base-years-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="index-numbers-and-base-years-en__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#index-numbers-and-base-years-en__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#index-numbers-and-base-years-en__blurShadow)"/>
+  </g>
+
+  <g id="index-numbers-and-base-years-en__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Old vs New Weighting Impact</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">115</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Old Basket Index</text></g><g><rect x="1160" y="374" width="220" height="416" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="354" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">114</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">New Basket Index</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How shifting weights change the overall index without any price change (illustrative)</figcaption>
+</figure>
+<h2>The Measuring Tape: Base Year = 100</h2>
+<p><strong>An economic index is a scaled scoreboard that sets a chosen reference year to 100.</strong> When government statisticians track consumer prices (CPI), wholesale prices (WPI), or factory production (IIP), tracking millions of separate price tags and factory units is impossible. An index boils them down into a single trackable number.</p>
+<p>Setting the base year to 100 establishes the benchmark. If the index later reads 120, it means the overall basket has risen 20% in price since that reference year. The number 120 is not a rupee price you pay at the counter; it is a relative scale.</p>
+<p>Different indices measure different parts of the economy:</p>
+<ul>
+<li><strong>Consumer Price Index (CPI):</strong> Measures the prices paid by households for retail goods and services.</li>
+<li><strong>Wholesale Price Index (WPI):</strong> Tracks bulk transactions at the producer and wholesale level, omitting retail services.</li>
+<li><strong>Index of Industrial Production (IIP):</strong> Measures physical factory and utility output rather than prices.</li>
+</ul>
+<hr />
+<h2>Shifting the Shopping Basket</h2>
+<p><strong>Over a decade, how households spend money changes completely, rendering old weights outdated.</strong> Decades ago, households spent a much larger share of their monthly budget on basic staple grains and kerosene, and almost nothing on mobile broadband, streaming subscriptions, or smartphones.</p>
+<p>If an index keeps an old base year for too long, it tracks an obsolete way of living. When statistical agencies reset the base year, they conduct nationwide household surveys to find out what people actually buy today. Items people no longer use drop out or lose weight. Modern expenses take on higher weights.</p>
+<p>Consider an invented basket of two items (<em>illustration only</em>):</p>
+<div class="gd-table-wrap"><table><thead><tr><th>Item</th><th>Price Change Index</th><th>Old Weight</th><th>New Weight</th></tr></thead><tbody><tr><td>Staple Food</td><td>120</td><td>50%</td><td>40%</td></tr><tr><td>Connectivity &amp; Services</td><td>110</td><td>50%</td><td>60%</td></tr></tbody></table></div>
+<p>Using the old weights, the combined index reading is (120 × 0.50) + (110 × 0.50) = 115.</p>
+<p>Using the updated weights, the combined index reading is (120 × 0.40) + (110 × 0.60) = 114.</p>
+<p>Nothing on store shelves changed between those two calculations. The prices were identical. Yet the overall index reading shifted from 115 to 114 simply because modern households allocate more of their monthly spend to services that rose more slowly.</p>
+<hr />
+<h2>Series Breaks and Splicing</h2>
+<p><strong>When a base year updates, the old series and the new series cannot be pasted together without an adjustment.</strong> A new series creates what statisticians call a structural series break.</p>
+<p>Suppose an old index stood at 200 at the moment of the transition, while the new index starts fresh at 100. If you plot them directly on the same chart, the reading appears to collapse by half overnight. To compare past levels fairly, analysts multiply the old numbers by a splicing factor or recalculate past growth rates on a unified basis.</p>
+<p><em>For the curious: growth rates measured across the boundary of two different base years can vary depending on whether you link forward from the old series or backcast the new series using historical price observations.</em></p>
+<hr />
+<h2>Where Base Year Resets Mislead</h2>
+<ul>
+<li><strong>Growth rate distortions.</strong> Splicing past index levels using a fixed linking factor does not automatically preserve historical annual growth rates across individual sub-sectors.</li>
+<li><strong>The frozen snapshot.</strong> A new base year captures household spending accurately on the day the survey closes, but consumption habits continue drifting while the series remains fixed for the next decade.</li>
+<li><strong>National average vs your wallet.</strong> Official index weights represent an aggregate national average across rural and urban households; your personal monthly spending basket will always differ from the official formula.</li>
+</ul>
+<hr />
+<h2>Back to the Chai Break</h2>
+<p>Varun sets down his chai. "So when the base year reset lowered the headline reading, the prices in the market didn't drop."</p>
+<p>Meera nods. "The index just gave less weight to fast-rising staples and more weight to modern items. The reality didn't shift; the measuring tape did."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When an official economic indicator shows a sudden shift after a methodology update, did economic reality change or did the yardstick just get recalibrated?</em></p>
+<p><strong>Honest reflection:</strong> While a base year reset improves how accurately economic data reflects modern spending patterns, it cannot alter the past prices you paid or predict how future spending shifts will reshape inflation.</p>
+<p><strong>See it on the terminal:</strong> <a href="/economy/">Inflation, Growth</a></p>
+<hr />
+<h2>Check Yourself</h2>
+<p><strong>1. Why do statistical authorities periodically update the base year of an economic index?</strong></p>
+<ul>
+<li><strong>A.</strong> To reset market prices back to zero.</li>
+<li><strong>B.</strong> To ensure the index basket reflects what households and industries currently buy and produce.</li>
+<li><strong>C.</strong> To artificially suppress reported inflation permanently.</li>
+<li><strong>D.</strong> To eliminate the need for future price surveys.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. To ensure the index basket reflects what households and industries currently buy and produce.</strong> — Consumption habits evolve over time. Updating the base year ensures that the index reflects current household spending and modern industry output rather than outdated habits.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. If an old index at 200 is replaced by a new series starting at 100, what happens if an analyst pastes them together without splicing?</strong></p>
+<ul>
+<li><strong>A.</strong> The chart will show an artificial 50% drop caused purely by the change in base scale.</li>
+<li><strong>B.</strong> The historical inflation rate doubles automatically.</li>
+<li><strong>C.</strong> The new index will immediately stop tracking price changes.</li>
+<li><strong>D.</strong> The historical prices become invalid for statistical agencies.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>A. The chart will show an artificial 50% drop caused purely by the change in base scale.</strong> — Because the new index resets its baseline scale to 100, unadjusted comparisons create a false step change on the chart.</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how market and economic data work and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#base-year">Base Year</a> · <a href="/glossary/#consumer-price-index">Consumer Price Index (CPI)</a> · <a href="/glossary/#index-number">Index Number</a> · <a href="/glossary/#weighting">Weighting</a> · <a href="/glossary/#index-splicing">Index Splicing</a></li>
+</ul>
+          
+          
+        </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 Fund Your Freedom. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

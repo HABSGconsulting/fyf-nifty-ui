@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Read a Data Tile: Latest, Trend and Percentile | Guides · Fund Your Freedom</title>
+  <meta name="description" content="What the value, change, percentile rank and interpretation line on an economic dashboard card tell you, and what none of them can predict alone.">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/how-to-read-a-data-tile/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets &amp; Economy logo" width="42" height="42">
+        <span>
+          Markets &amp; Economy
+          <span class="fyf-brand-sub">by Fund Your Freedom</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/economy/">Economy</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/how-to-read-a-data-tile/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/how-to-read-a-data-tile/" lang="hi" aria-current="false">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose">
+          <span class="duck-kicker">Economy · Reading Economic Data</span>
+          <h1>How to Read a Data Tile: Latest, Trend and Percentile</h1>
+          <p class="gd-also-covers"><strong>Also covers:</strong> Latest Value, Trend &amp; Percentile · Reading Economic Dashboard Cards · Indicator Context vs Signal</p>
+          <div class="duck-meta">
+            <span>View live: <a href="/economy/">All tiles</a></span>
+            <span>·</span>
+            <span>Reviewed 2026-12-10</span>
+          </div>
+          
+          <p><em>By the end of this guide, you will know how to unpack the four parts of a data tile—the latest reading, the short-term change, the historical percentile, and the summary note—without confusing past context with future certainty.</em></p>
+<p>Dev glances at the dashboard tile on his screen. "Headline inflation is at 5.2%, down 0.4% from last month, sitting at the 60th percentile," he says. Meera leans in. "Does that mean prices are cooling down, or are we just comparing a hot month to an even hotter year?"</p>
+<p>A single data card packs four different clues into three inches of screen space. Reading them together takes knowing what each layer measures—and where its boundary lies.</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="The Anatomy of a Data Tile">
+  <title>The Anatomy of a Data Tile</title>
+  <desc>How the four components of a standard data tile layer context on top of a single raw number.</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="how-to-read-a-data-tile-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="how-to-read-a-data-tile-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="how-to-read-a-data-tile-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="how-to-read-a-data-tile-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="how-to-read-a-data-tile-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="how-to-read-a-data-tile-en__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#how-to-read-a-data-tile-en__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#how-to-read-a-data-tile-en__blurShadow)"/>
+  </g>
+
+  <g id="how-to-read-a-data-tile-en__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">The Anatomy of a Data Tile</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Latest Value</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">The snapshot: Where the</text><text x="375" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">metric stood at the end</text><text x="375" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">of the last recorded</text><text x="375" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">period.</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Delta &amp; Arrow</text><text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">The trend: The change and</text><text x="765" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">momentum compared to the</text><text x="765" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">immediately preceding</text><text x="765" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">release.</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Percentile Rank</text><text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">The benchmark: How high</text><text x="1155" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">or low this level sits</text><text x="1155" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">relative to historical</text><text x="1155" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">history.</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Summary Tag</text><text x="1545" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">The regime: Plain-English</text><text x="1545" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">synthesis of whether the</text><text x="1545" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">condition is elevated,</text><text x="1545" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">neutral, or subdued.</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How the four components of a standard data tile layer context on top of a single raw number.</figcaption>
+</figure>
+<h2>The Latest Value: The Snapshot</h2>
+<p><strong>The headline number on a data tile tells you where an indicator sits at a single recorded point in time.</strong> Whether it is an inflation print, a manufacturing activity gauge, or a credit growth figure, the primary number is simply a thermometer reading (<em>illustration only</em>). It answers what happened in the most recently published period, nothing more.</p>
+<p>Because economic statistics take time to collect and verify, this snapshot is always backward-looking. When a card displays retail inflation of 5.2%, it does not describe what you are paying at the grocery counter this morning. It records what prices did over a completed collection month that has already passed.</p>
+<hr />
+<h2>Trend and Delta: Direction and Pace</h2>
+<p><strong>The small secondary number with an arrow shows the difference between the latest print and the previous period.</strong> A reading of 5.2% marked with "−0.4%" indicates the metric was 5.6% in the prior release (5.2 − 5.6 = −0.4). This delta provides momentum: is the measure picking up speed, slowing down, or flattening out?</p>
+<div class="gd-table-wrap"><table><thead><tr><th>Tile Element</th><th>Example Reading</th><th>What It Answers</th></tr></thead><tbody><tr><td>Latest value</td><td>5.2%</td><td>Where the number sits today</td></tr><tr><td>Delta (change)</td><td>−0.4%</td><td>Which direction it moved recently</td></tr><tr><td>Percentile rank</td><td>60th percentile</td><td>How common this level is historically</td></tr><tr><td>Summary tag</td><td>Neutral / Moderate</td><td>What regime the number reflects</td></tr></tbody></table></div>
+<p>A downward delta tells you the rate slowed down, not that prices fell. If an index rises at 5.6% and then rises at 5.2%, prices are still climbing, just at a slightly softer pace.</p>
+<hr />
+<h2>The Percentile Rank: Historical Scale</h2>
+<p><strong>A percentile rank places the latest number on a scale from 0 to 100 relative to its own past history.</strong> If an indicator sits at the 60th percentile over a five-year lookback window, it means roughly 60% of all recorded readings in that period were lower than or equal to 5.2%, while about 40% were higher.</p>
+<p>Without a percentile, raw figures mislead. A reading of 16 in a volatility gauge sounds low until you know whether its typical range is 10 to 30. A reading of 7% in credit growth sounds high until you discover the multi-year median sits at 11%. The percentile strips away arbitrary units and reveals whether today's print is routine or unusual.</p>
+<p><em>For the curious: percentile ranks depend entirely on the lookback window. A reading can sit at the 80th percentile of a calm three-year stretch, yet rank at the 45th percentile across a turbulent fifteen-year cycle.</em></p>
+<hr />
+<h2>The Summary Line: Plain-English Context</h2>
+<p><strong>The brief line at the foot of a card translates the combination of level and percentile into a plain-language regime label.</strong> Rather than leaving you to decode three raw metrics, the summary line flags whether conditions are tight, accommodative, elevated, or subdued.</p>
+<p>This note is an interpretive aid, not a forecasting formula. It synthesises the current state to save you mental arithmetic, helping you see at a glance whether the indicator sits in an extreme zone or near its historical middle.</p>
+<hr />
+<h2>What a Data Tile Cannot Tell You</h2>
+<ul>
+<li><strong>Lags masquerading as present reality.</strong> Economic data arrives on a delay of weeks or months, meaning a tile reflects conditions that were already developing well before the data was published.</li>
+<li><strong>Lookback window distortion.</strong> A 90th-percentile reading calculated over an unusually depressed three-year period will look historically extreme even if it represents an ordinary level across a full economic cycle.</li>
+<li><strong>Conflating deceleration with decline.</strong> A negative change on a growth or inflation tile shows a smaller upward step, not a reversal into contraction or falling price levels.</li>
+<li><strong>Isolated readings.</strong> One tile shows a single organ of the economy; looking at interest rates or money supply without checking credit demand creates an incomplete narrative.</li>
+</ul>
+<hr />
+<h2>Back to the Screen</h2>
+<p>Meera taps the 60th-percentile marker on Dev's screen. "So 5.2% is slightly above the five-year middle, and the minus 0.4% just means prices rose slower than last month, not that goods got cheaper." Dev nods. "The card tells us where the car is, not where the road turns next."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When I look at this data tile, am I reading where an indicator was last month, or assuming it tells me what happens next?</em></p>
+<p><strong>Honest reflection:</strong> A data tile gives you clean historical coordinates—level, direction, and relative standing—but it cannot predict turning points, policy shifts, or unexpected supply shocks.</p>
+<p><strong>See it on the terminal:</strong> <a href="/economy/">All tiles</a></p>
+<hr />
+<h2>Check Yourself</h2>
+<p><strong>1. If a data card shows retail inflation at 5.5% with a delta of −0.3%, what does the negative delta indicate?</strong></p>
+<ul>
+<li><strong>A.</strong> Everyday consumer prices dropped outright across the economy during the month.</li>
+<li><strong>B.</strong> Prices continued rising, but at a slightly slower annual rate than the previous month.</li>
+<li><strong>C.</strong> The historical percentile rank of inflation dropped by exactly three percentage points.</li>
+<li><strong>D.</strong> The collection agency revised past records downward by 0.3% due to sampling errors.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. Prices continued rising, but at a slightly slower annual rate than the previous month.</strong> — A negative change on a positive inflation rate means prices are still rising, but the pace of growth slowed down compared to the prior period.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. What does an 80th-percentile rank on a five-year lookback window mean for an economic metric?</strong></p>
+<ul>
+<li><strong>A.</strong> The indicator is projected to rise by another 20% over the coming five years.</li>
+<li><strong>B.</strong> Eighty percent of all months in that five-year history showed lower or equal values.</li>
+<li><strong>C.</strong> The current reading is 80% higher than the lowest value ever recorded.</li>
+<li><strong>D.</strong> The metric is currently outperforming 80% of all other sectors in the country.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. Eighty percent of all months in that five-year history showed lower or equal values.</strong> — The 80th percentile indicates that 80% of the historical observations within that specific lookback period fell at or below the current reading.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. Why can the same raw number produce two completely different percentile ranks on two different platforms?</strong></p>
+<ul>
+<li><strong>A.</strong> One platform may be using a different lookback duration or historical comparison window.</li>
+<li><strong>B.</strong> Percentiles automatically multiply by current prevailing benchmark interest rates.</li>
+<li><strong>C.</strong> Financial regulations require public agencies to subtract trading fees from percentiles.</li>
+<li><strong>D.</strong> Different platforms are legally forced to use opposing definitions of mathematical medians.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>A. One platform may be using a different lookback duration or historical comparison window.</strong> — Percentile ranking depends entirely on the sample chosen; measuring against a calm three-year stretch will look very different from measuring against a ten-year cycle.</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how market and economic data work and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#percentile-rank">Percentile Rank</a> · <a href="/glossary/#lookback-window">Lookback Window</a> · <a href="/glossary/#delta">Delta</a> · <a href="/glossary/#economic-indicator">Economic Indicator</a> · <a href="/glossary/#regime-label">Regime Label</a></li>
+</ul>
+          
+          
+        </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 Fund Your Freedom. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

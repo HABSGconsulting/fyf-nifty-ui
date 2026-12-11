@@ -87,7 +87,7 @@
             <span>·</span>
             <span>Reviewed 2026-12-09</span>
           </div>
-          
+          <div class="gd-prereq-box"><div class="gd-prereq-title">Before you read this</div><div class="gd-pill-row"><a class="gd-pill" href="/guides/annualising-returns-and-volatility/">Annualising: Turning Days and Months into Yearly Numbers</a><a class="gd-pill" href="/guides/bell-curve-normal-distribution/">The Bell Curve (Normal Distribution): Why It Matters for Market Data</a><a class="gd-pill" href="/guides/options-basics/">Options Basics: Calls, Puts, Premium and Strike</a><a class="gd-pill" href="/guides/risk-volatility-and-loss/">Risk, Volatility and Loss Are Different Things</a></div></div>
           <p><em>By the end of this guide, you will know what India VIX is pricing, how to turn it into plain numbers, and how it differs from the volatility that actually happens.</em></p>
 <p>At dinner, Kabir's father looks up from the news. "VIX is up, fear is back." Kabir glances at his phone. India VIX shows 16 (<em>illustrative number</em>). "Is that high?" he asks. "And what is it measuring?"</p>
 <hr />
@@ -95,6 +95,52 @@
 <p><strong>India VIX is the price the options market charges for protection against big moves in the Nifty over roughly the next month.</strong> It is quoted as a yearly percentage. It does not predict where the market is going. It prices how bumpy the options market expects the ride to be.</p>
 <p>An <a href="/glossary/#options">option</a> gives the buyer the right, not the obligation, to buy or sell at a set price if they choose. Think of it as insurance. When the road looks riskier, insurers charge a higher premium. When the road looks calmer, the premium falls. VIX is the premium, and <a href="/glossary/#implied-volatility">implied volatility</a> is the expected bumpiness hidden inside it.</p>
 <hr />
+<p>&lt;!-- FYF_KEY_VISUAL_START --&gt;</p>
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Implied vs Realised Volatility">
+  <title>Implied vs Realised Volatility</title>
+  <desc>How forward-looking implied volatility (VIX) contrasts with backward-looking realised volatility.</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="implied-vs-realised-volatility-india-vix-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="implied-vs-realised-volatility-india-vix-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="implied-vs-realised-volatility-india-vix-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="implied-vs-realised-volatility-india-vix-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="implied-vs-realised-volatility-india-vix-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="implied-vs-realised-volatility-india-vix-en__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#implied-vs-realised-volatility-india-vix-en__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#implied-vs-realised-volatility-india-vix-en__blurShadow)"/>
+  </g>
+
+  <g id="implied-vs-realised-volatility-india-vix-en__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">Implied vs Realised Volatility</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How forward-looking implied volatility (VIX) contrasts with backward-looking realised volatility.</figcaption>
+</figure>
+<p>&lt;!-- FYF_KEY_VISUAL_END --&gt;</p>
 <h2>Turning VIX Into Plain Numbers</h2>
 <p><strong>Two rules of thumb make VIX readable.</strong> VIX is a yearly figure, so divide it down:</p>
 <ul>

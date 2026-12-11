@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bond Prices and Yields: Why They Move in Opposite Directions | Guides · Fund Your Freedom</title>
+  <meta name="description" content="Why an existing bond loses value when new bonds pay more, how mark-to-market repricing works, and how to read the bond seesaw.">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/bond-prices-and-yields/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets &amp; Economy logo" width="42" height="42">
+        <span>
+          Markets &amp; Economy
+          <span class="fyf-brand-sub">by Fund Your Freedom</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/economy/">Economy</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/bond-prices-and-yields/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/bond-prices-and-yields/" lang="hi" aria-current="false">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose">
+          <span class="duck-kicker">Economy · Interest Rates and Bonds</span>
+          <h1>Bond Prices and Yields: Why They Move in Opposite Directions</h1>
+          <p class="gd-also-covers"><strong>Also covers:</strong> Inverse Relationship of Bond Price &amp; Yield · Interest Rate Sensitivity of Bonds · Mark-to-Market Bond Moves</p>
+          <div class="duck-meta">
+            <span>View live: <a href="/economy/">Rates, Yield curve</a></span>
+            <span>·</span>
+            <span>Reviewed 2026-12-11</span>
+          </div>
+          
+          <p><em>By the end of this guide, you will understand why bond prices fall when interest rates rise, how duration amplifies the move, and what published bond yields actually measure.</em></p>
+<p>Vikram looks up from his tablet over morning tea. "Interest rates went up across the country, but my bond fund value dropped. Shouldn't higher rates mean higher returns?"</p>
+<p>Priya sets down her cup. "If newly issued bonds pay more, why would anyone buy your older one at full price?"</p>
+<p>When freshly minted paper offers better interest, yesterday's paper must drop in price so its effective yield catches up with the market.</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Bond Price Response to Shifting Market Yields">
+  <title>Bond Price Response to Shifting Market Yields</title>
+  <desc>How a fixed ₹8 annual coupon reprices across different market yield environments (illustration only).</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="bond-prices-and-yields-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="bond-prices-and-yields-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bond-prices-and-yields-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bond-prices-and-yields-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="bond-prices-and-yields-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="bond-prices-and-yields-en__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#bond-prices-and-yields-en__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#bond-prices-and-yields-en__blurShadow)"/>
+  </g>
+
+  <g id="bond-prices-and-yields-en__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Bond Price Response to Shifting Market Yields</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">160</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Rates fall to 5%</text></g><g><rect x="861" y="528" width="198" height="262" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="508" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">100</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Original issue at 8%</text></g><g><rect x="1274" y="580" width="198" height="210" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="560" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">80</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Rates rise to 10%</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How a fixed ₹8 annual coupon reprices across different market yield environments (illustration only).</figcaption>
+</figure>
+<h2>The Secondhand Shop for Loans</h2>
+<p><strong>A bond is simply a tradable loan that pays a fixed cash rupee amount every year until maturity.</strong> That fixed rupee payment is the coupon. When a government or company borrows ₹100 with an 8% coupon, it promises to pay exactly ₹8 each year, plus the ₹100 face value when the loan ends.</p>
+<p>Now imagine market interest rates climb. New borrowers must offer 10% to attract money. Anyone with ₹100 in hand can buy a brand new bond and collect ₹10 every year.</p>
+<p>Suppose you hold the older bond paying ₹8 and want to sell it today. No buyer will give you ₹100 for an ₹8 payout when fresh ₹10 payouts cost ₹100. To sell your bond, you must discount its price until your ₹8 payment gives the buyer the same 10% return.</p>
+<hr />
+<h2>The Seesaw Arithmetic</h2>
+<p><strong>Bond price and bond yield sit on opposite ends of a playground seesaw: as one pushes up, the other tilts down.</strong> The coupon paid by the issuer never changes; only the price you pay on the secondary market changes.</p>
+<p>Consider an ongoing bond paying an annual coupon of ₹8 (<em>illustration only</em>):</p>
+<div class="gd-table-wrap"><table><thead><tr><th>Market Rate Environment</th><th>Annual Cash Payout</th><th>Market Price of Bond</th><th>Effective Yield to Buyer</th></tr></thead><tbody><tr><td>Rates fall to 5%</td><td>₹8</td><td>₹160</td><td>5.0%</td></tr><tr><td>Original rate at 8%</td><td>₹8</td><td>₹100</td><td>8.0%</td></tr><tr><td>Rates rise to 10%</td><td>₹8</td><td>₹80</td><td>10.0%</td></tr></tbody></table></div>
+<p>If market rates surge to 10%, a buyer demands a 10% return on their money. To turn an ₹8 fixed coupon into a 10% return, the price of that bond must fall to ₹80 (since 8 ÷ 0.10 = 80). Conversely, if market rates collapse to 5%, your ₹8 coupon becomes unusually valuable. Buyers will bid the price up to ₹160 (since 8 ÷ 0.05 = 160).</p>
+<p><em>For the curious: this simplified arithmetic applies directly to perpetual bonds. For fixed-maturity bonds, the formula accounts for the return of the ₹100 principal at the end, pulling the price gradually back toward ₹100 as maturity approaches.</em></p>
+<hr />
+<h2>Why Maturity Multiplies the Swing</h2>
+<p><strong>The longer a bond has left until maturity, the more sensitive its price is to a change in interest rates.</strong> If a bond matures in one month, receiving an inferior coupon for just thirty days barely matters. The buyer gets their ₹100 back almost immediately, so the price drops only fractionally.</p>
+<p>If the bond matures in ten years, the buyer is stuck with an inferior coupon for a decade. The cumulative cash shortfall is huge, so the price must drop sharply to compensate.</p>
+<p>This sensitivity is measured as duration. A bond portfolio with a duration of seven years drops roughly 7% in value if market yields rise by 1 percentage point (<em>illustration only</em>).</p>
+<hr />
+<h2>How the Number Is Made</h2>
+<p><strong>India's benchmark sovereign yields are calculated daily from secondary market trading on the RBI-managed NDS-OM platform.</strong> The Clearing Corporation of India (CCIL) records executed trades, and Financial Benchmarks India Pvt Ltd (FBIL) publishes reference yields and daily valuation matrices after market close.</p>
+<p>These published yields are market-clearing rates, not administrative decrees. Unlike bank deposits, benchmark bond yields update continuously throughout every trading session. Benchmark figures reflect actual secondary trades without retrospective revisions, while illiquid bonds rely on matrix spreads assessed against sovereign curves.</p>
+<hr />
+<h2>What the Bond Seesaw Cannot Tell You</h2>
+<ul>
+<li><strong>Paper loss versus default.</strong> A falling bond price does not mean the issuer stopped paying. If you hold a government bond until maturity, you still receive every promised coupon and the original principal.</li>
+<li><strong>Yield to maturity is not a locked return.</strong> A published yield assumes every future coupon is reinvested at that exact same interest rate, which rarely occurs in practice.</li>
+<li><strong>Credit spreads can swamp rate cuts.</strong> A corporate bond price can tumble even when national interest rates fall if the market suspects the borrowing company may fail to repay.</li>
+<li><strong>Short-term noise vs long-term reinvestment.</strong> While rising rates cause immediate capital losses on existing bonds, they allow future coupons and new savings to be invested at higher rates.</li>
+</ul>
+<hr />
+<h2>Back to Morning Tea</h2>
+<p>Priya empties her cup. "Your bond fund didn't lose cash. It holds older paper that had to be marked down so its yield matches today's new rates."</p>
+<p>Vikram nods. "So higher rates hurt what I already own today, but pay more on the money I invest tomorrow."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When yields change on the screen, am I holding this paper to maturity or selling it into the market today?</em></p>
+<p><strong>Honest reflection:</strong> While the bond seesaw explains daily fluctuations in debt portfolio values, it cannot predict which way the central bank will move policy rates next or tell you when yields have reached their cycle peak.</p>
+<p><strong>See it on the terminal:</strong> <a href="/economy/">Rates, Yield curve</a></p>
+<hr />
+<h2>Check Yourself</h2>
+<p><strong>1. Why does an existing government bond paying a 7% coupon fall in price when newly issued bonds offer 8%?</strong></p>
+<ul>
+<li><strong>A.</strong> The government reduces the coupon payment on the older bond.</li>
+<li><strong>B.</strong> Buyers will only purchase the older bond at a discount that lifts its effective return to 8%.</li>
+<li><strong>C.</strong> Higher market interest rates automatically cancel the bond principal.</li>
+<li><strong>D.</strong> Trading in older bonds is suspended by the exchange.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. Buyers will only purchase the older bond at a discount that lifts its effective return to 8%.</strong> — The annual coupon payment is legally fixed. To match the higher return available on new bonds, the older bond's market price must fall until its fixed payment equals an 8% yield to the new buyer.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. If market interest rates rise by 1 percentage point across all maturities, which bond will experience the largest percentage decline in market price?</strong></p>
+<ul>
+<li><strong>A.</strong> A 10-year fixed-coupon government bond.</li>
+<li><strong>B.</strong> A 91-day treasury bill.</li>
+<li><strong>C.</strong> A 1-year government bond.</li>
+<li><strong>D.</strong> A 2-year public sector corporate bond.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>A. A 10-year fixed-coupon government bond.</strong> — Longer-maturity bonds have higher duration. Because their fixed coupons are locked in for a much longer horizon, their market prices must drop far more to align with new market yields.</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how market and economic data work and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#bond-yield">Bond Yield</a> · <a href="/glossary/#coupon-rate">Coupon Rate</a> · <a href="/glossary/#face-value">Face Value</a> · <a href="/glossary/#mark-to-market">Mark-to-Market</a> · <a href="/glossary/#duration">Duration</a> · <a href="/glossary/#yield-to-maturity">Yield to Maturity</a></li>
+</ul>
+          
+          
+        </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 Fund Your Freedom. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

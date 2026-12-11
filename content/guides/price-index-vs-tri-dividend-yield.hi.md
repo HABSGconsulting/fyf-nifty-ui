@@ -32,6 +32,54 @@ also_covers: ["Dividends: Yield, Payout and Ex-Date"]
 
 ---
 
+<!-- FYF_KEY_VISUAL_START -->
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="10 वर्षों में ₹10,000: प्राइस इंडेक्स बनाम TRI">
+  <title>10 वर्षों में ₹10,000: प्राइस इंडेक्स बनाम TRI</title>
+  <desc>₹10,000 से शुरू करके 10 वर्षों में लाभांश के पुनर्निवेश से बढ़ता अंतर (उदाहरणात्मक आँकड़े)।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="price-index-vs-tri-dividend-yield-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="price-index-vs-tri-dividend-yield-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="price-index-vs-tri-dividend-yield-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="price-index-vs-tri-dividend-yield-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="price-index-vs-tri-dividend-yield-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="price-index-vs-tri-dividend-yield-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#price-index-vs-tri-dividend-yield-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#price-index-vs-tri-dividend-yield-hi__blurShadow)"/>
+  </g>
+
+  <g id="price-index-vs-tri-dividend-yield-hi__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">10 वर्षों में ₹10,000: प्राइस इंडेक्स बनाम TRI</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="424" width="198" height="366" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="404" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">25900</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">केवल प्राइस इंडेक्स</text></g><g><rect x="861" y="390" width="198" height="400" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="370" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">28300</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">लाभांश नकद रखा</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">29700</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">TRI (पुनर्निवेशित)</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">₹10,000 से शुरू करके 10 वर्षों में लाभांश के पुनर्निवेश से बढ़ता अंतर (उदाहरणात्मक आँकड़े)।</figcaption>
+</figure>
+<!-- FYF_KEY_VISUAL_END -->
+
 ## मूल्य सूचकांक नीचे क्यों झुकता है
 
 **जब कोई कंपनी लाभांश देती है, तो एक्स-डिविडेंड दिनांक पर उसका शेयर मूल्य लगभग उतनी ही राशि नीचे खुलता है।** मान लीजिए ₹100 का शेयर ₹5 लाभांश देता है। एक्स-डेट पर वह लगभग ₹95 के पास खुलता है (अन्य बातें समान रहने पर)। मूल्य सूचकांक इस ₹5 की गिरावट को ऐसे दर्ज करता है जैसे मूल्य लुप्त हो गया। TRI उस ₹5 को प्राप्त मानता है, इसलिए हर बार लाभांश मिलने पर दोनों चार्ट थोड़े-थोड़े अलग होते जाते हैं।

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>पैसे का समय मूल्य: वर्तमान और भविष्य का मूल्य | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="आज का ₹1 और भविष्य का ₹1 अलग क्यों होते हैं, चक्रवृद्धि और बट्टाकरण (डिस्काउंटिंग) का गणित, और वर्तमान मूल्य कैसे CAGR, XIRR व वास्तविक प्रतिफल का आधार बनता है।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/time-value-of-money/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/time-value-of-money/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/time-value-of-money/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · Numbers and the Maths of Money</span>
+              <h1>पैसे का समय मूल्य: वर्तमान और भविष्य का मूल्य</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> वर्तमान मूल्य बनाम भविष्य का मूल्य · भविष्य के नकदी प्रवाह का बट्टाकरण · आज का ₹1 कल के ₹1 से उत्तम क्यों है</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि आज के ₹1 और बाद के ₹1 में क्या अंतर है, चक्रवृद्धि और बट्टाकरण कैसे वर्तमान व भविष्य के मूल्य को जोड़ते हैं, और यह विचार CAGR, XIRR तथा वास्तविक प्रतिफल जैसे पैमानों का आधार कैसे बनता है।</em></p>
+<p>रविवार की चाय पर, मीरा अपने भाई अर्जुन के सामने एक विकल्प रखती है: ₹10,000 आज ले लो या ₹10,000 अगले वर्ष।</p>
+<p>अर्जुन हँसते हुए कहता है, "अवश्य ही आज दे दो।"</p>
+<p>मीरा पूछती है, "क्यों? यह तो वही ₹10,000 का नोट है।"</p>
+<p>आज मिले एक रुपये का मूल्य एक वर्ष बाद मिलने वाले उसी रुपये के बराबर नहीं होता। समय बीतने के साथ पैसे की क्षमता बदल जाती है, भले ही नोट पर लिखी संख्या जस की तस रहे।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="पैसे के समय मूल्य की कार्यप्रणाली">
+  <title>पैसे के समय मूल्य की कार्यप्रणाली</title>
+  <desc>चक्रवृद्धि कैसे वर्तमान मूल्य को भविष्य के मूल्य में आगे बढ़ाती है, जबकि बट्टाकरण भविष्य के नकदी प्रवाह को खींचकर आज के मूल्य पर ले आता है।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="time-value-of-money-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="time-value-of-money-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="time-value-of-money-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="time-value-of-money-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="time-value-of-money-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="time-value-of-money-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#time-value-of-money-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#time-value-of-money-hi__blurShadow)"/>
+  </g>
+
+  <g id="time-value-of-money-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">पैसे के समय मूल्य की कार्यप्रणाली</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">वर्तमान मूल्य (PV)</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">आज उपलब्ध धन (उदा.</text><text x="375" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">₹1,00,000)</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">चक्रवृद्धि (आगे की</text><text x="765" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">ओर)</text><text x="765" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">भविष्य का मूल्य जानने के</text><text x="765" y="577" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">लिए समय के साथ PV को (1 +</text><text x="765" y="611" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">r)^n से गुणा करता है</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">भविष्य का मूल्य</text><text x="1155" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">(FV)</text><text x="1155" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">भविष्य में कुल प्राप्त</text><text x="1155" y="577" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">राशि (उदा. 10% की दर पर 2</text><text x="1155" y="611" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">वर्ष बाद ₹1,21,000)</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">बट्टाकरण (पीछे की</text><text x="1545" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">ओर)</text><text x="1545" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">आज का समतुल्य मूल्य</text><text x="1545" y="577" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">निकालने के लिए FV को (1 +</text><text x="1545" y="611" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">r)^n से भाग देता है</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">चक्रवृद्धि कैसे वर्तमान मूल्य को भविष्य के मूल्य में आगे बढ़ाती है, जबकि बट्टाकरण भविष्य के नकदी प्रवाह को खींचकर आज के मूल्य पर ले आता है।</figcaption>
+</figure>
+<h2>तीन कारण क्यों आज का ₹1 कल के ₹1 से उत्तम है</h2>
+<p><strong>आज हाथ में रखा एक रुपया भविष्य के उसी रुपये से तीन सरल कारणों से अधिक मूल्यवान है।</strong></p>
+<p>पहला, आज उपलब्ध धन शीघ्र निवेश प्रतिफल कमा सकता है—यहाँ तक कि ₹10,000 को किसी साधारण बचत माध्यम में रखने पर भी शाम तक ब्याज मिलना आरंभ हो जाता है। दूसरा, महँगाई समय के साथ उस रुपये की क्रय शक्ति को घटा देती है। किराने का जो सामान आज ₹1,000 में आता है, कुछ वर्षों बाद उसी के लिए अनिवार्य रूप से अधिक नोट देने पड़ेंगे। तीसरा, भविष्य में मिलने वाले नकद के साथ अनिश्चितता जुड़ी होती है—सदा यह आशंका बनी रहती है कि मिलने वाला भुगतान विलंब से आए या पूरी तरह ही न मिले।</p>
+<p>ये तीनों प्रभाव मिलकर <strong>पैसे का समय मूल्य</strong> निश्चित करते हैं। धन शीघ्र प्राप्त होने से आप उसे पहले काम पर लगा सकते हैं और यह आपको घटती क्रय शक्ति से भी बचाता है।</p>
+<hr />
+<h2>चक्रवृद्धि: धन को आगे बढ़ाना</h2>
+<p><strong>भविष्य का मूल्य यह मापता है कि आज का धन एक निश्चित प्रतिफल दर अर्जित करने के बाद समय के साथ कितना बढ़ जाता है।</strong></p>
+<p>मान लीजिए आप किसी खाते में ₹1,00,000 जमा करते हैं जहाँ प्रति वर्ष 10% का लाभ मिलता है (<em>केवल उदाहरण के लिए</em>)। एक वर्ष बाद, यह बढ़कर ₹1,10,000 हो जाता है। दूसरे वर्ष में, आपको केवल अपनी आरंभिक पूँजी पर ही 10% नहीं मिलता; वरन उस पूरे ₹1,10,000 पर 10% मिलता है, जिससे ₹11,000 और जुड़कर राशि ₹1,21,000 हो जाती है।</p>
+<p>चक्रवृद्धि आपके आरंभिक मूलधन को प्रत्येक वर्ष वृद्धि गुणक से गुणा करती जाती है। क्योंकि आप पिछले प्रतिफल पर भी नया प्रतिफल कमाते हैं, इसलिए राशि जितने अधिक समय तक टिकी रहेगी, उतनी ही गति से बढ़ेगी, जिससे छोटे वार्षिक लाभ भी लंबी अवधि में बड़ी पूँजी बन जाते हैं।</p>
+<p><em>जिज्ञासु पाठकों के लिए: भविष्य का मूल्य = वर्तमान मूल्य × (1 + r)^n। यहाँ, ₹1,00,000 × (1.10)^2 = ₹1,21,000।</em></p>
+<hr />
+<h2>बट्टाकरण (डिस्काउंटिंग): भविष्य के धन को आज में खींचना</h2>
+<p><strong>बट्टाकरण वास्तव में चक्रवृद्धि की उल्टी प्रक्रिया है: यह भविष्य के नकदी प्रवाह को घटाकर उसका आज का वास्तविक मूल्य दर्शाती है।</strong></p>
+<p>यदि कोई आपसे आज से दो वर्ष बाद ₹1,21,000 देने का वचन देता है, और आपकी अपेक्षित प्रतिफल दर 10% प्रति वर्ष है, तो उस भविष्य के वचन का आज क्या मूल्य है? यह जानने के लिए, आप भविष्य के भुगतान को चक्रवृद्धि गुणक से विभाजित करते हैं।</p>
+<p>₹1,21,000 को (1.10)^2 से भाग देने पर ठीक ₹1,00,000 प्राप्त होता है। इसलिए दो वर्ष बाद मिलने वाले ₹1,21,000 का 10% बट्टा दर पर <strong>वर्तमान मूल्य</strong> आज ₹1,00,000 है। यदि कोई व्यक्ति दो वर्ष तक ₹1,21,000 की प्रतीक्षा करने के बदले आपको शीघ्र ₹95,000 देने की पेशकश करे, तो बट्टाकरण बताता है कि उस बट्टा दर पर भविष्य का ₹1,21,000 गणितीय रूप से अधिक बड़ा विकल्प है।</p>
+<div class="gd-table-wrap"><table><thead><tr><th>चरण (<em>केवल उदाहरण के लिए</em>)</th><th>गणना</th><th>राशि</th></tr></thead><tbody><tr><td>वर्तमान मूल्य (आज)</td><td>आरंभिक शेष</td><td>₹1,00,000</td></tr><tr><td>वर्ष 1 (10% चक्रवृद्धि पर)</td><td>₹1,00,000 × 1.10</td><td>₹1,10,000</td></tr><tr><td>वर्ष 2 (10% चक्रवृद्धि पर)</td><td>₹1,10,000 × 1.10</td><td><strong>₹1,21,000</strong></td></tr><tr><td>आज के लिए बट्टाकृत मूल्य</td><td>₹1,21,000 ÷ (1.10)^2</td><td><strong>₹1,00,000</strong></td></tr></tbody></table></div>
+<hr />
+<h2>यह प्रक्रिया CAGR, XIRR और वास्तविक प्रतिफल को कैसे संचालित करती है</h2>
+<p><strong>प्रतिफल का प्रत्येक प्रमुख पैमाना बाज़ार में बिताए गए समय के आधार पर नकदी प्रवाह के समायोजन पर ही निर्मित है।</strong></p>
+<p>चक्रवृद्धि वार्षिक वृद्धि दर (CAGR) कई वर्षों के बिंदु-से-बिंदु लाभ को एक वार्षिक दर में बदल देती है। विस्तारित आंतरिक प्रतिफल दर (XIRR) कई बार आने और जाने वाले नकदी प्रवाह पर बट्टाकरण लागू करती है, जिसमें प्रत्येक भुगतान को उसकी सटीक तिथि के अनुसार भार दिया जाता है—जो मासिक SIP के उचित मूल्यांकन के लिए अत्यंत आवश्यक है।</p>
+<p>वास्तविक प्रतिफल पैसे के समय मूल्य के इस विचार को एक कदम और आगे ले जाता है, जहाँ साधारण वृद्धि में से मुद्रास्फीति का प्रभाव घटाया जाता है। ये सभी साधन एक ही मूल समस्या को सुलझाते हैं: समय के अलग-अलग बिंदुओं पर मिलने वाले धन की निष्पक्ष और समान आधार पर तुलना करना।</p>
+<hr />
+<h2>पैसे के समय मूल्य की गणनाएँ कहाँ भ्रमित करती हैं</h2>
+<ul>
+<li><strong>एकसमान स्थिर दर मान लेना।</strong> वास्तविक जीवन में ब्याज दरें, बाज़ार का प्रतिफल और महँगाई स्थिर रहने के बजाय समय के साथ निरंतर बदलते रहते हैं।</li>
+<li><strong>करों और शुल्कों की अनदेखी करना।</strong> निवेश की लागत, फंड का व्यय अनुपात और कर उस शुद्ध प्रतिफल को कम कर देते हैं जिसकी समय के साथ चक्रवृद्धि होती है।</li>
+<li><strong>नकदी प्रवाह के समय को पूरी तरह निश्चित समझना।</strong> बट्टाकरण के सूत्र मान लेते हैं कि निर्धारित भुगतान ठीक समय पर मिल जाएगा, किंतु वास्तविक जीवन में भुगतानों में विलंब हो सकता है या चूक भी हो सकती है।</li>
+<li><strong>साधारण वृद्धि को क्रय शक्ति समझ बैठना।</strong> भविष्य के मूल्य का आँकड़ा कुल रुपयों में बड़ा दिख सकता है, किंतु यदि महँगाई आपकी वृद्धि दर से अधिक तीव्र गति से बढ़ गई, तो उसकी वास्तविक क्रय शक्ति घट जाएगी।</li>
+</ul>
+<hr />
+<h2>चाय की मेज़ पर वापसी</h2>
+<p>मीरा अर्जुन को चाय का कप पकड़ाती है। "तो यदि मैं तुम्हें ₹10,000 आज दूँ या अगले वर्ष, तो यहाँ वास्तविक प्रश्न क्या है?"</p>
+<p>अर्जुन मुस्कुराता है। "वास्तविक प्रश्न यह है: मैं अगले 12 महीनों में उस ₹10,000 पर कितना प्रतिफल कमा सकता हूँ, और यदि मैंने प्रतीक्षा की, तो महँगाई मेरी क्रय शक्ति को कितना कम कर देगी?"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>आज के पैसे की तुलना भविष्य के पैसे से करते समय मैं किस प्रतिफल दर या महँगाई दर का अनुमान लगा रहा हूँ?</em></p>
+<p><strong>सीधी बात:</strong> पैसे के समय मूल्य को समझने से यह स्पष्ट हो जाता है कि धन की राशि जितना ही उसका समय भी महत्वपूर्ण है, यद्यपि यह भविष्य की मुद्रास्फीति या बाज़ार की ब्याज दरों का पूरी तरह सटीक पूर्वानुमान नहीं लगा सकता।</p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. आज मिले ₹10,000 को तीन वर्ष बाद मिलने वाले ₹10,000 की तुलना में सामान्यतः प्राथमिकता क्यों दी जाती है?</strong></p>
+<ul>
+<li><strong>A.</strong> आज के पैसे को प्रतिफल कमाने के लिए निवेश किया जा सकता है और यह उन 3 वर्षों में महँगाई की मार से बचता है।</li>
+<li><strong>B.</strong> दो वर्ष बाद करेंसी नोट कानूनी रूप से अमान्य हो जाते हैं।</li>
+<li><strong>C.</strong> भविष्य के रुपये कानूनन अपना आधा अंकित मूल्य अपने आप खो देते हैं।</li>
+<li><strong>D.</strong> निष्क्रिय पड़े रहने पर महँगाई नकद की क्रय शक्ति बढ़ा देती है।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>A. आज के पैसे को प्रतिफल कमाने के लिए निवेश किया जा सकता है और यह उन 3 वर्षों में महँगाई की मार से बचता है।</strong> — आज के पैसे का एक समय मूल्य होता है: यह शीघ्र प्रतिफल कमा सकता है, और यह समय के साथ क्रय शक्ति घटाने वाले मुद्रास्फीति के जोखिम से बचाता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. वित्तीय गणित में बट्टाकरण (डिस्काउंटिंग) क्या है?</strong></p>
+<ul>
+<li><strong>A.</strong> किसी निवेश शेष में प्रचार आधारित कैशबैक जोड़ना।</li>
+<li><strong>B.</strong> भविष्य के नकदी प्रवाह को वृद्धि गुणक से विभाजित करके उसका वर्तमान मूल्य निकालना।</li>
+<li><strong>C.</strong> त्योहारी बिक्री के दौरान खुदरा छूट घटाना।</li>
+<li><strong>D.</strong> भविष्य के करों का अनुमान लगाने के लिए वर्तमान धन को ऐतिहासिक प्रतिफल से गुणा करना।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. भविष्य के नकदी प्रवाह को वृद्धि गुणक से विभाजित करके उसका वर्तमान मूल्य निकालना।</strong> — बट्टाकरण चक्रवृद्धि की विपरीत प्रक्रिया है, जिसमें भविष्य की नकद राशि को (1 + r)^n से विभाजित करके आज उसका वर्तमान मूल्य निकाला जाता है।</p>
+<p>&lt;/details&gt;</p>
+<p>*<em>3. यदि ₹1,00,000 वार्षिक चक्रवृद्धि के साथ 10% प्रति वर्ष बढ़ता है (</em>केवल उदाहरण के लिए<em>), तो 2 वर्ष बाद इसका भविष्य का मूल्य क्या होगा?</em>*</p>
+<ul>
+<li><strong>A.</strong> ₹1,10,000</li>
+<li><strong>B.</strong> ₹1,20,000</li>
+<li><strong>C.</strong> ₹1,21,000</li>
+<li><strong>D.</strong> ₹1,33,100</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. ₹1,21,000</strong> — वर्ष 1 में ₹1,00,000 बढ़कर ₹1,10,000 हो जाता है। वर्ष 2 में ₹1,10,000 पर 10% (+₹11,000) लाभ मिलता है, जिससे कुल ₹1,21,000 बनता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. कौन सा प्रतिफल पैमाना अलग-अलग तिथियों पर होने वाले अनियमित नकदी प्रवाह का मूल्यांकन करने के लिए बट्टाकरण का उपयोग करता है?</strong></p>
+<ul>
+<li><strong>A.</strong> साधारण ब्याज दर</li>
+<li><strong>B.</strong> डिविडेंड यील्ड</li>
+<li><strong>C.</strong> ट्रेलिंग मूल्य प्रतिफल</li>
+<li><strong>D.</strong> विस्तारित आंतरिक प्रतिफल दर (XIRR)</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>D. विस्तारित आंतरिक प्रतिफल दर (XIRR)</strong> — XIRR उस एकल बट्टा दर की गणना करता है जो अनियमित तिथियों पर सभी नकदी प्रवाहों के वर्तमान मूल्य को शून्य के बराबर ला देती है।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/absolute-cagr-xirr/">How to Read a Return: Absolute, CAGR, and XIRR</a> · <a href="/hi/guides/real-returns-inflation/">Real Returns: What Inflation Does to ₹1 Lakh</a> · <a href="/hi/guides/rolling-returns-and-sip-xirr/">Why Rolling Returns and SIP XIRR Give a Fuller Picture</a></li>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#time-value-of-money">पैसे का समय मूल्य</a> · <a href="/hi/glossary/#present-value">वर्तमान मूल्य</a> · <a href="/hi/glossary/#future-value">भविष्य का मूल्य</a> · <a href="/hi/glossary/#compounding">चक्रवृद्धि</a> · <a href="/hi/glossary/#discounting">बट्टाकरण</a> · <a href="/hi/glossary/#cagr">चक्रवृद्धि वार्षिक वृद्धि दर (CAGR)</a></li>
+</ul>
+              <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/absolute-cagr-xirr/">प्रतिफल कैसे पढ़ें: पूर्ण प्रतिफल, CAGR और XIRR</a><a class="gd-pill" href="/hi/guides/real-returns-inflation/">वास्तविक प्रतिफल: महँगाई ₹1 लाख के साथ क्या करती है</a><a class="gd-pill" href="/hi/guides/rolling-returns-and-sip-xirr/">रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं</a></div></div>
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

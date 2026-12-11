@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>घंटीनुमा वक्र (सामान्य वितरण): बाज़ार के आँकड़ों के लिए यह क्यों महत्वपूर्ण है | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="घंटीनुमा वक्र क्या दर्शाता है, 68-95-99.7 का नियम कैसे काम करता है, विश्लेषक आँकड़ों के संक्षेप के लिए इसका उपयोग क्यों करते हैं, और बाज़ार के उतार-चढ़ाव इस स्वरूप को कहाँ तोड़ते हैं।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/bell-curve-normal-distribution/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/bell-curve-normal-distribution/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/bell-curve-normal-distribution/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · Statistics for Market Data</span>
+              <h1>घंटीनुमा वक्र (सामान्य वितरण): बाज़ार के आँकड़ों के लिए यह क्यों महत्वपूर्ण है</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> 68-95-99.7 अनुभवजन्य नियम · वित्त में सामान्य वितरण · मानक विचलन की पट्टियाँ</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि सामान्य वितरण क्या बताता है, 68-95-99.7 का नियम कैसे कार्य करता है, और वास्तविक बाज़ार प्रतिफल किताबी वक्रों से अलग क्यों भटक जाते हैं।</em></p>
+<p>देव अपनी बहन मीरा के साथ प्रवेश परीक्षा की अंकतालिका देख रहा है। "लगभग सभी के अंक 45 से 55 के बीच आए हैं, और 75 से ऊपर तो संभवतः ही कोई पहुँचा हो," वह कहता है। "यह पूरी तरह एक संतुलित पहाड़ी जैसा दिखता है।" मीरा पूछती है, "क्या बाज़ार के आँकड़े भी इसी तरह की व्यवस्थित घंटी के आकार का पालन करते हैं?"</p>
+<p>देव ठिठक जाता है। वित्तीय मॉडल प्रायः यह मान लेते हैं कि बाज़ार के उतार-चढ़ाव केंद्र के आसपास ही सिमटे रहते हैं, किंतु वास्तविक संसार में बाज़ार के झटके इस वक्र के अनुमान की तुलना में कहीं अधिक बार आते हैं।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="68-95-99.7 अनुभवजन्य नियम">
+  <title>68-95-99.7 अनुभवजन्य नियम</title>
+  <desc>मानक विचलन पट्टियों के आर-पार 68-95-99.7 अनुभवजन्य नियम को दर्शाता मानक सामान्य वितरण।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="bell-curve-normal-distribution-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="bell-curve-normal-distribution-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#0F766E" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#0F766E" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bell-curve-normal-distribution-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bell-curve-normal-distribution-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="bell-curve-normal-distribution-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="bell-curve-normal-distribution-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#bell-curve-normal-distribution-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#bell-curve-normal-distribution-hi__blurShadow)"/>
+  </g>
+
+  <g id="bell-curve-normal-distribution-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">68-95-99.7 अनुभवजन्य नियम</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <polygon points="376.7,765.3 409.1,762.4 441.5,758.0 473.9,751.5 506.3,742.4 538.7,729.8 571.1,713.2 603.5,691.8 635.9,665.3 668.3,633.6 700.7,597.3 733.1,557.3 765.6,515.3 798.0,473.2 830.4,433.7 862.8,399.4 895.2,372.7 927.6,355.8 960.0,350.0 992.4,355.8 1024.8,372.7 1057.2,399.4 1089.6,433.7 1122.0,473.2 1154.4,515.3 1186.9,557.3 1219.3,597.3 1251.7,633.6 1284.1,665.3 1316.5,691.8 1348.9,713.2 1381.3,729.8 1413.7,742.4 1446.1,751.5 1478.5,758.0 1510.9,762.4 1543.3,765.3 1543.3,770.0 376.7,770.0" fill="#3730A3" fill-opacity="0.10" class="svga-late" style="animation-delay:0.4s;"/>
+    <polygon points="571.1,713.2 592.7,699.5 614.3,683.5 635.9,665.3 657.5,644.7 679.1,622.0 700.7,597.3 722.3,571.0 744.0,543.4 765.6,515.3 787.2,487.1 808.8,459.6 830.4,433.7 852.0,410.1 873.6,389.5 895.2,372.7 916.8,360.2 938.4,352.6 960.0,350.0 981.6,352.6 1003.2,360.2 1024.8,372.7 1046.4,389.5 1068.0,410.1 1089.6,433.7 1111.2,459.6 1132.8,487.1 1154.4,515.3 1176.0,543.4 1197.7,571.0 1219.3,597.3 1240.9,622.0 1262.5,644.7 1284.1,665.3 1305.7,683.5 1327.3,699.5 1348.9,713.2 1348.9,770.0 571.1,770.0" fill="#C2410C" fill-opacity="0.16" class="svga-late" style="animation-delay:0.75s;"/>
+    <polygon points="765.6,515.3 776.4,501.1 787.2,487.1 798.0,473.2 808.8,459.6 819.6,446.4 830.4,433.7 841.2,421.5 852.0,410.1 862.8,399.4 873.6,389.5 884.4,380.6 895.2,372.7 906.0,365.9 916.8,360.2 927.6,355.8 938.4,352.6 949.2,350.6 960.0,350.0 970.8,350.6 981.6,352.6 992.4,355.8 1003.2,360.2 1014.0,365.9 1024.8,372.7 1035.6,380.6 1046.4,389.5 1057.2,399.4 1068.0,410.1 1078.8,421.5 1089.6,433.7 1100.4,446.4 1111.2,459.6 1122.0,473.2 1132.8,487.1 1143.6,501.1 1154.4,515.3 1154.4,770.0 765.6,770.0" fill="#0F766E" fill-opacity="0.24" class="svga-late" style="animation-delay:1.1s;"/>
+    <line x1="960.0" y1="335.0" x2="960.0" y2="770.0" stroke="#64748B" stroke-width="2.5" stroke-dasharray="8 8"/>
+    <text x="960.0" y="318.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="24" font-weight="800" fill="#1E293B">Mean (μ)</text>
+    <polyline points="260.0,769.4 271.7,769.2 283.3,769.0 295.0,768.8 306.7,768.5 318.3,768.2 330.0,767.8 341.7,767.3 353.3,766.8 365.0,766.1 376.7,765.3 388.3,764.4 400.0,763.4 411.7,762.1 423.3,760.7 435.0,759.0 446.7,757.1 458.3,754.9 470.0,752.4 481.7,749.6 493.3,746.4 505.0,742.8 516.7,738.8 528.3,734.3 540.0,729.3 551.7,723.7 563.3,717.6 575.0,710.9 586.7,703.5 598.3,695.5 610.0,686.9 621.7,677.6 633.3,667.6 645.0,656.9 656.7,645.6 668.3,633.6 680.0,621.1 691.7,607.9 703.3,594.3 715.0,580.1 726.7,565.6 738.3,550.7 750.0,535.6 761.7,520.4 773.3,505.1 785.0,489.9 796.7,474.9 808.3,460.2 820.0,445.9 831.7,432.2 843.3,419.2 855.0,407.0 866.7,395.7 878.3,385.5 890.0,376.4 901.7,368.5 913.3,361.9 925.0,356.7 936.7,353.0 948.3,350.8 960.0,350.0 971.7,350.8 983.3,353.0 995.0,356.7 1006.7,361.9 1018.3,368.5 1030.0,376.4 1041.7,385.5 1053.3,395.7 1065.0,407.0 1076.7,419.2 1088.3,432.2 1100.0,445.9 1111.7,460.2 1123.3,474.9 1135.0,489.9 1146.7,505.1 1158.3,520.4 1170.0,535.6 1181.7,550.7 1193.3,565.6 1205.0,580.1 1216.7,594.3 1228.3,607.9 1240.0,621.1 1251.7,633.6 1263.3,645.6 1275.0,656.9 1286.7,667.6 1298.3,677.6 1310.0,686.9 1321.7,695.5 1333.3,703.5 1345.0,710.9 1356.7,717.6 1368.3,723.7 1380.0,729.3 1391.7,734.3 1403.3,738.8 1415.0,742.8 1426.7,746.4 1438.3,749.6 1450.0,752.4 1461.7,754.9 1473.3,757.1 1485.0,759.0 1496.7,760.7 1508.3,762.1 1520.0,763.4 1531.7,764.4 1543.3,765.3 1555.0,766.1 1566.7,766.8 1578.3,767.3 1590.0,767.8 1601.7,768.2 1613.3,768.5 1625.0,768.8 1636.7,769.0 1648.3,769.2 1660.0,769.4" fill="none" stroke="#0F766E" stroke-width="6" stroke-linecap="round" pathLength="1" class="svga-ma" style="animation-duration:2.0s;"/>
+    <line x1="260.0" y1="770.0" x2="1660.0" y2="770.0" stroke="#1E293B" stroke-width="3.5"/>
+    <line x1="376.7" y1="770.0" x2="376.7" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="376.7" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">-3σ</text><line x1="571.1" y1="770.0" x2="571.1" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="571.1" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">-2σ</text><line x1="765.6" y1="770.0" x2="765.6" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="765.6" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">-1σ</text><line x1="960.0" y1="770.0" x2="960.0" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="960.0" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">Mean</text><line x1="1154.4" y1="770.0" x2="1154.4" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="1154.4" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">+1σ</text><line x1="1348.9" y1="770.0" x2="1348.9" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="1348.9" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">+2σ</text><line x1="1543.3" y1="770.0" x2="1543.3" y2="784.0" stroke="#64748B" stroke-width="2.5"/><text x="1543.3" y="818.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="700" fill="#1E293B">+3σ</text>
+    <g class="svga-late" style="animation-delay:1.4s;">
+      <rect x="330" y="868" width="360" height="62" rx="14" fill="#0F766E" fill-opacity="0.14"/>
+      <text x="510" y="908" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="800" fill="#0F766E">±1σ · 68.3%</text>
+      <rect x="780" y="868" width="360" height="62" rx="14" fill="#C2410C" fill-opacity="0.14"/>
+      <text x="960" y="908" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="800" fill="#C2410C">±2σ · 95.4%</text>
+      <rect x="1230" y="868" width="360" height="62" rx="14" fill="#3730A3" fill-opacity="0.12"/>
+      <text x="1410" y="908" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="800" fill="#3730A3">±3σ · 99.7%</text>
+    </g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">मानक विचलन पट्टियों के आर-पार 68-95-99.7 अनुभवजन्य नियम को दर्शाता मानक सामान्य वितरण।</figcaption>
+</figure>
+<h2>एक समान पहाड़ी</h2>
+<p><strong>सामान्य वितरण घंटी के आकार का एक ऐसा संतुलित वक्र है जहाँ अधिकांश मान बीच में एकत्र होते हैं और चरम मान दोनों ओर समान रूप से घटते जाते हैं।</strong> केंद्र का सबसे ऊँचा बिंदु औसत (माध्य) को दर्शाता है। क्योंकि यह आकार पूरी तरह संतुलित होता है, इसलिए मध्यिका और बहुलक भी ठीक इसी मध्य बिंदु पर स्थित होते हैं।</p>
+<p>इस पहाड़ी की चौड़ाई मानक विचलन पर निर्भर करती है, जो यह मापता है कि व्यक्तिगत आँकड़े केंद्र से कितनी दूर फैले हुए हैं। एक सँकरी घंटी का अर्थ है कि अवलोकन औसत के निकट सघन रूप से जुड़े हैं। एक चौड़ी घंटी का अर्थ है कि परिणाम पूरे विस्तार में दूर-दूर तक बिखरे हुए हैं।</p>
+<hr />
+<h2>68-95-99.7 का मापदंड</h2>
+<p><strong>प्रत्येक सामान्य वितरण तीन निश्चित मानकों का पालन करता है जिन्हें अनुभवजन्य नियम कहा जाता है।</strong> चाहे आप परीक्षा के अंकों को मापें या कारखाने के पुर्जों को, मानक विचलन केंद्र के चारों ओर पूर्वानुमेय सीमाएँ निश्चित करता है:</p>
+<ul>
+<li><strong>लगभग 68% परिणाम</strong> औसत से 1 मानक विचलन के भीतर आते हैं।</li>
+<li><strong>लगभग 95% परिणाम</strong> औसत से 2 मानक विचलन के भीतर आते हैं।</li>
+<li><strong>लगभग 99.7% परिणाम</strong> औसत से 3 मानक विचलन के भीतर आते हैं।</li>
+</ul>
+<p>मान लीजिए कि किसी दैनिक बाज़ार चाल का कल्पित औसत 0.0% है और उसका मानक विचलन 1.0% है (<em>केवल उदाहरण के लिए</em>)। एक किताबी वक्र के अनुसार, लगभग 68% दैनिक सत्र −1.0% और +1.0% के बीच रहेंगे। लगभग 95% सत्र −2.0% और +2.0% के बीच रहेंगे। ±3.0% से परे का दैनिक उतार-चढ़ाव (−3.0% से नीचे या +3.0% से ऊपर) प्रति 1,000 सत्रों में से केवल 3 सत्रों में ही होना चाहिए।</p>
+<div class="gd-table-wrap"><table><thead><tr><th>पट्टी</th><th>गणना</th><th>विस्तार (<em>केवल उदाहरण के लिए</em>)</th><th>अपेक्षित भाग</th><th>अपेक्षित बाहरी मान</th></tr></thead><tbody><tr><td>1 मानक विचलन</td><td>0.0% ± 1.0%</td><td>−1.0% से +1.0%</td><td>लगभग 68%</td><td>100 सत्रों में 32</td></tr><tr><td>2 मानक विचलन</td><td>0.0% ± 2.0%</td><td>−2.0% to +2.0%</td><td>लगभग 95%</td><td>100 सत्रों में 5</td></tr><tr><td>3 मानक विचलन</td><td>0.0% ± 3.0%</td><td>−3.0% to +3.0%</td><td>लगभग 99.7%</td><td>1,000 सत्रों में 3</td></tr></tbody></table></div>
+<p><em>जिज्ञासु पाठकों के लिए: क्योंकि यह वक्र कभी शून्य को नहीं छूता, इसलिए चरम मान सैद्धांतिक रूप से संभव हैं, किंतु 3 मानक विचलन से आगे बढ़ने पर संभावना अत्यंत तीव्रता से घट जाती है।</em></p>
+<hr />
+<h2>औसत मिलकर वक्र क्यों बनाते हैं</h2>
+<p><strong>जब आप कई स्वतंत्र, यादृच्छिक प्रभावों को एक साथ जोड़ते हैं या उनका औसत निकालते हैं, तो उनका संयुक्त स्वरूप स्वाभाविक रूप से एक घंटीनुमा वक्र में ढलने लगता है।</strong> यदि किसी नगर में ऊँचाइयों या सिक्का उछालने के परिणामों को मापा जाए, तो सैकड़ों छोटे-छोटे स्वतंत्र कारक प्रत्येक परिणाम को ऊपर या नीचे धकेलते हैं। क्योंकि विरोधी प्रभाव अधिकांश समय एक-दूसरे को निष्प्रभावी कर देते हैं, इसलिए मध्यम परिणाम सामान्य हो जाते हैं जबकि अत्यधिक चरम परिणाम विरले रह जाते हैं।</p>
+<p>यह गणितीय गुण सांख्यिकी में घंटीनुमा वक्र को एक सुगम साधन बना देता है। यह शोधकर्ताओं को केवल दो सरल संख्याओं की सहायता से यादृच्छिक अवलोकनों के विशाल ढेर को संक्षेप में प्रस्तुत करने की अनुमति देता है: औसत और मानक विचलन। बाज़ार के उपकरण इसका उपयोग त्वरित अस्थिरता पट्टियाँ और जोखिम सारांश बनाने के लिए करते हैं।</p>
+<hr />
+<h2>जहाँ बाज़ार के आँकड़े वक्र की सीमा तोड़ देते हैं</h2>
+<ul>
+<li><strong>भारी पूँछ (असामान्य बड़े झटके)।</strong> वास्तविक बाज़ार प्रतिफल किताबी वक्र के अनुमान की तुलना में कहीं अधिक बार अत्यधिक उछाल और भारी गिरावट उत्पन्न करते हैं। एक सच्चे सामान्य वितरण के अंतर्गत, 5 मानक विचलन की चाल हज़ारों वर्षों में एक बार होनी चाहिए, फिर भी शेयर बाज़ार ऐसे झटकों का सामना कहीं अधिक बार करते हैं।</li>
+<li><strong>असममिति।</strong> सैद्धांतिक वक्र दोनों ओर पूरी तरह एक जैसा दर्पण-प्रतिबिंब होता है, किंतु निवेशकों का मनोविज्ञान ऐसा नहीं होता। बाज़ार में गिरावट प्रायः उछाल की तुलना में अधिक तीव्र और तेज़ होती है, जिसके कारण नकारात्मक प्रतिफल बाईं ओर दाईं ओर के लाभ की तुलना में अधिक दूर तक फैल जाते हैं।</li>
+<li><strong>अस्थिरता का गुच्छा।</strong> घंटीनुमा वक्र यह मानकर चलता है कि प्रत्येक दिन एक ही पात्र से निकाला गया पूरी तरह स्वतंत्र परिणाम है। वास्तव में, शांत दिन शांत अवधियों में एक साथ आते हैं, और उग्र उतार-चढ़ाव घबराहट के समय गुच्छों में प्रकट होते हैं।</li>
+<li><strong>सटीकता का झूठा अहसास।</strong> जोखिम के जो पैमाने प्रतिफल को सामान्य रूप से वितरित मान लेते हैं, वे भारी गिरावट की संभावना को बहुत कम आंक सकते हैं, क्योंकि वे गंभीर मंदी को गणितीय रूप से लगभग असंभव मान लेते हैं।</li>
+</ul>
+<hr />
+<h2>अंकतालिका पर वापसी</h2>
+<p>देव अपनी पुस्तिका पर तीन पट्टियाँ खींचता है। "तो परीक्षा के अंक 68% और 95% के क्षेत्रों में व्यवस्थित रूप से बैठते हैं," मीरा कहती है। देव सिर हिलाता है। "हाँ, किंतु व्यवसायी मंच पर, अप्रत्याशित चरम दिन वक्र के वादे की तुलना में कहीं अधिक बार सामने आते हैं।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब कोई मॉडल मानक विचलन पर निर्भर होता है, तो क्या वह यह मानकर चल रहा है कि बाज़ार के वास्तविक झटके एक व्यवस्थित घंटीनुमा वक्र का पालन करेंगे?</em></p>
+<p><strong>सीधी बात:</strong> घंटीनुमा वक्र यादृच्छिक उतार-चढ़ाव के लिए एक व्यवस्थित मानक प्रदान करता है, किंतु यह कभी नहीं बता सकता कि वास्तविक संसार की घबराहट कब इसकी व्यवस्थित सांख्यिकीय सीमाओं को तोड़कर बाहर निकल जाएगी।</p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. एक सैद्धांतिक सामान्य वितरण के अंतर्गत, कितने प्रतिशत अवलोकन औसत से दो मानक विचलन के भीतर आते हैं?</strong></p>
+<ul>
+<li><strong>A.</strong> लगभग 50%</li>
+<li><strong>B.</strong> लगभग 68%</li>
+<li><strong>C.</strong> लगभग 95%</li>
+<li><strong>D.</strong> लगभग 99.7%</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. लगभग 95%</strong> — अनुभवजन्य नियम बताता है कि लगभग 68% आँकड़े 1 मानक विचलन के भीतर, 95% आँकड़े 2 मानक विचलन के भीतर, और 99.7% आँकड़े 3 मानक विचलन के भीतर आते हैं।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. सामान्य वितरण को सममित क्यों माना जाता है?</strong></p>
+<ul>
+<li><strong>A.</strong> बाएँ और दाएँ दोनों आधे भाग केंद्र के औसत के चारों ओर पूरी तरह समान दर्पण प्रतिबिंब होते हैं</li>
+<li><strong>B.</strong> यह सुनिश्चित करता है कि शेयरों के भाव पूरी तरह समान रुपये की राशि से चढ़ते और गिरते हैं</li>
+<li><strong>C.</strong> आँकड़ों के संग्रह में सभी अवलोकनों के घटित होने की संभावना पूरी तरह समान होती है</li>
+<li><strong>D.</strong> मानक विचलन सदैव औसत मान के बराबर होता है</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>A. बाएँ और दाएँ दोनों आधे भाग केंद्र के औसत के चारों ओर पूरी तरह समान दर्पण प्रतिबिंब होते हैं</strong> — सामान्य वितरण अपने मध्य बिंदु के चारों ओर संतुलित होता है: माध्य, मध्यिका और बहुलक एक ही स्थान पर होते हैं, और संभावना दोनों दिशाओं में एक समान रूप से घटती है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. वास्तविक वित्तीय बाज़ार प्रतिफलों के संदर्भ में 'भारी पूँछ' (फैट टेल्स) का क्या अर्थ है?</strong></p>
+<ul>
+<li><strong>A.</strong> बाज़ार की बड़ी चालें और मंदी सामान्य वक्र के अनुमान की तुलना में कहीं अधिक बार घटित होती हैं</li>
+<li><strong>B.</strong> अधिकांश दैनिक व्यवसायी सत्रों में हानि की तुलना में अधिक लाभ देखने को मिलता है</li>
+<li><strong>C.</strong> कंपनियाँ अपने पृथक लाभ की तुलना में अधिक समेकित लाभ दर्ज करती हैं</li>
+<li><strong>D.</strong> दैनिक बाज़ार का औसत प्रतिफल सदैव शून्य से पर्याप्त ऊपर बना रहता है</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>A. बाज़ार की बड़ी चालें और मंदी सामान्य वक्र के अनुमान की तुलना में कहीं अधिक बार घटित होती हैं</strong> — वास्तविक बाज़ारों में, वितरण के छोरों (पूँछ) पर स्थित असामान्य चरम घटनाएँ एक मानक सामान्य वक्र के अनुमान की तुलना में बहुत अधिक बार घटित होती हैं।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. यदि दैनिक प्रतिफल का औसत 0.0% और मानक विचलन 1.0% है, तो किताबी सामान्य वक्र के अंतर्गत ±3.0% से परे की चाल क्या दर्शाती है?</strong></p>
+<ul>
+<li><strong>A.</strong> एक सामान्य चाल जिसके हर तीन में से लगभग एक दिन घटित होने की अपेक्षा होती है</li>
+<li><strong>B.</strong> एक नियमित घटना जो प्रत्येक 100 सत्रों में लगभग 32 बार होनी चाहिए</li>
+<li><strong>C.</strong> एक परिणाम जो प्रत्येक 100 सत्रों में लगभग 5 बार घटित होता है</li>
+<li><strong>D.</strong> एक दुर्लभ चरम मान जिसके प्रति 1,000 सत्रों में केवल लगभग 3 सत्रों में होने की अपेक्षा होती है</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>D. एक दुर्लभ चरम मान जिसके प्रति 1,000 सत्रों में केवल लगभग 3 सत्रों में होने की अपेक्षा होती है</strong> — क्योंकि लगभग 99.7% परिणाम 3 मानक विचलन (−3.0% और +3.0% के बीच) के दायरे में आते हैं, इसलिए केवल 0.3% परिणाम—अर्थात 1,000 में से लगभग 3 सत्र—ही उस पट्टी से बाहर जाते हैं।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/daily-standard-deviation-sigma/">Routine Noise vs Real Moves: Reading Daily Standard Deviation</a> · <a href="/hi/guides/implied-vs-realised-volatility-india-vix/">Implied vs Realised Volatility: What India VIX Actually Measures</a></li>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#normal-distribution">सामान्य वितरण</a> · <a href="/hi/glossary/#standard-deviation">मानक विचलन</a> · <a href="/hi/glossary/#empirical-rule">अनुभवजन्य नियम</a> · <a href="/hi/glossary/#mean">माध्य (औसत)</a> · <a href="/hi/glossary/#fat-tails">भारी पूँछ (असामान्य बड़े झटके)</a> · <a href="/hi/glossary/#skewness">विषमता (असममिति)</a></li>
+</ul>
+              <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/daily-standard-deviation-sigma/">सामान्य शोर बनाम वास्तविक चाल: दैनिक मानक विचलन पढ़ना</a><a class="gd-pill" href="/hi/guides/implied-vs-realised-volatility-india-vix/">इंप्लाइड बनाम रियलाइज़्ड वोलैटिलिटी: इंडिया VIX वास्तव में क्या मापता है</a></div></div>
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

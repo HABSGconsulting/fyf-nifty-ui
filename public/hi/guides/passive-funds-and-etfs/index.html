@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>पैसिव फंड और ईटीएफ: सूचकांक का अनुकरण | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="इंडेक्स फंड और ईटीएफ किसी मानक सूचकांक का अनुकरण कैसे करते हैं, उनके व्यापार और संरचना में क्या अंतर है, और ट्रैकिंग एरर प्रतिकृति की गुणवत्ता के बारे में क्या बताता है।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/passive-funds-and-etfs/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/passive-funds-and-etfs/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/passive-funds-and-etfs/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · Mutual Fund Basics</span>
+              <h1>पैसिव फंड और ईटीएफ: सूचकांक का अनुकरण</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> भारत में इंडेक्स फंड बनाम ईटीएफ · ट्रैकिंग एरर और ट्रैकिंग डिफरेंस · कम लागत वाला पैसिव निवेश</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि इंडेक्स फंड और ईटीएफ बाज़ार का अनुकरण कैसे करते हैं, उनके दैनिक संचालन में क्या भिन्नता है, और ट्रैकिंग एरर क्यों महत्त्वपूर्ण है।</em></p>
+<p>देव अपनी स्क्रीन पर दो उत्पादों को देखता है। वह प्रिया से कहता है, "दोनों एक ही पचास शेयरों वाले सूचकांक का अनुसरण करते हैं, फिर भी एक दिन भर बदलते मूल्यों के साथ शेयर की तरह बिकता है, जबकि दूसरे का मूल्य केवल बाज़ार बंद होने पर एक बार निश्चित होता है।" प्रिया प्रतिफल वाले स्तंभ की जाँच करती है। "और किसी ने भी स्वयं सूचकांक के बराबर का सटीक प्रतिफल नहीं दिया।"</p>
+<p>यदि दोनों उत्पाद पूरी तरह से एक ही मानक का अनुकरण करते हैं, तो उनकी कार्यप्रणाली में अंतर क्यों है, और कोई भी इसका पूरी तरह सटीक अनुकरण क्यों नहीं कर पाता?</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="इंडेक्स फंड बनाम ईटीएफ तुलना">
+  <title>इंडेक्स फंड बनाम ईटीएफ तुलना</title>
+  <desc>इंडेक्स फंड और ईटीएफ के बीच संरचनात्मक कार्यप्रणाली की तुलना।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="passive-funds-and-etfs-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="passive-funds-and-etfs-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="passive-funds-and-etfs-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="passive-funds-and-etfs-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="passive-funds-and-etfs-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="passive-funds-and-etfs-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#passive-funds-and-etfs-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#passive-funds-and-etfs-hi__blurShadow)"/>
+  </g>
+
+  <g id="passive-funds-and-etfs-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">इंडेक्स फंड बनाम ईटीएफ तुलना</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">व्यापार तंत्र: फंड हाउस से दिन के अंत में एक</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">खाते की आवश्यकता: सामान्य म्यूचुअल फंड फोलिय</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">अदृश्य घर्षण: नकद बफर का खिंचाव और मानक निका</text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">व्यवस्थित निवेश योजना (SIP): रुपये पर आधारित</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">व्यापार तंत्र: बाज़ार मूल्य पर दिन के भीतर ए</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">खाते की आवश्यकता: डीमैट और ट्रेडिंग खाता आवश</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">अदृश्य घर्षण: खरीद-बिक्री भाव का अंतर और दला</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">व्यवस्थित निवेश योजना (SIP): पूर्ण इकाइयों म</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">इंडेक्स फंड और ईटीएफ के बीच संरचनात्मक कार्यप्रणाली की तुलना।</figcaption>
+</figure>
+<h2>टोकरी की प्रतिकृति बनाना</h2>
+<p><strong>पैसिव निवेश बाज़ार से अधिक चतुर बनने का प्रयास नहीं करता; यह उसी टोकरी को खरीदता है जो बाज़ार को परिभाषित करती है।</strong> एक सक्रिय प्रबंधक आगे बढ़ने वाली कंपनियों को चुनता है और पिछड़ने वाली कंपनियों को हटा देता है। एक पैसिव फंड केवल एक सूचकांक के घटकों को उनके सटीक अनुपात में रखता है। यदि किसी कंपनी का सूचकांक में 8% भार है, तो फंड अपनी संपत्ति का 8% भाग उस कंपनी में आवंटित करता है।</p>
+<p>क्योंकि आय का अनुमान लगाने या अलग-अलग जीतने वाली कंपनियों को चुनने के लिए किसी शोध दल को भुगतान नहीं किया जाता, इसलिए पैसिव माध्यम सक्रिय फंडों की तुलना में पर्याप्त कम प्रबंधन शुल्क लेते हैं। इसका उद्देश्य कभी भी सूचकांक से आगे निकलना नहीं होता। सफलता का अर्थ है सूचकांक से यथासंभव निकटता और कम लागत में मेल खाना।</p>
+<hr />
+<h2>दो माध्यम, एक गंतव्य</h2>
+<p><strong>इंडेक्स फंड और एक्सचेंज-ट्रेडेड फंड (ईटीएफ) भीतर से समान नियमों का पालन करते हैं, किंतु वे निवेशकों से अलग-अलग द्वारों से मिलते हैं।</strong> इंडेक्स फंड एक साधारण म्यूचुअल फंड है। आप कारोबारी दिन के अंत में घोषित एकल शुद्ध संपत्ति मूल्य (एनएवी) पर सीधे फंड हाउस से इकाइयाँ खरीदते हैं। सामान्य इंडेक्स फंड की इकाइयाँ रखने के लिए आपको डीमैट खाते की आवश्यकता नहीं होती है।</p>
+<p>एक ईटीएफ बाज़ार के समय में शेयर बाज़ार पर किसी व्यक्तिगत शेयर की तरह ही व्यापार करता है। आप वास्तविक समय के बाज़ार मूल्यों पर एक दलाल के माध्यम से ईटीएफ इकाइयाँ खरीदते और बेचते हैं, जिसके लिए डीमैट और ट्रेडिंग खाते की आवश्यकता होती है।</p>
+<div class="gd-table-wrap"><table><thead><tr><th>विशेषता</th><th>इंडेक्स फंड</th><th>एक्सचेंज-ट्रेडेड फंड (ईटीएफ)</th></tr></thead><tbody><tr><td>कहाँ से खरीदा जाता है</td><td>फंड हाउस या म्यूचुअल फंड मंच</td><td>दलाल के माध्यम से शेयर बाज़ार</td></tr><tr><td>आवश्यक खाता</td><td>सामान्य म्यूचुअल फंड खाता</td><td>डीमैट और ट्रेडिंग खाता</td></tr><tr><td>मूल्य निर्धारण</td><td>बाज़ार बंद होने पर निर्धारित एकल एनएवी</td><td>दिन भर वास्तविक समय का मूल्य</td></tr><tr><td>काम पूरा करने की लागत</td><td>केवल व्यय अनुपात</td><td>व्यय अनुपात + दलाली शुल्क + खरीद-बिक्री भाव का अंतर</td></tr><tr><td>न्यूनतम खरीद</td><td>रुपयों की राशि (उदा. ₹500)</td><td>प्रचलित बाज़ार भाव पर पूर्ण इकाइयाँ</td></tr></tbody></table></div>
+<p><em>जिज्ञासु पाठकों के लिए: ईटीएफ अधिकृत प्रतिभागियों नामक बाज़ार निर्माताओं पर निर्भर करते हैं, जो व्यापारिक मूल्य को वास्तविक पोर्टफोलियो मूल्य के अनुरूप रखने के लिए सीधे फंड हाउस के साथ बड़ी इकाइयों का निर्माण और वापसी करते हैं।</em></p>
+<hr />
+<h2>ट्रैकिंग डिफरेंस बनाम ट्रैकिंग एरर</h2>
+<p><strong>एक पैसिव फंड अपने अंतर्निहित सूचकांक का सटीक प्रतिफल कभी नहीं देता।</strong> दो अलग-अलग माप इस अंतर को मापते हैं:</p>
+<ul>
+<li><strong>ट्रैकिंग डिफरेंस।</strong> किसी चुनी गई अवधि में फंड के प्रतिफल और मानक के प्रतिफल के बीच का सीधा बिंदु-दर-बिंदु अंतर। यदि कोई सूचकांक किसी सांकेतिक वर्ष में 12.0% बढ़ता है और कोई फंड 11.6% प्रतिफल देता है, तो ट्रैकिंग डिफरेंस −0.4 प्रतिशत अंक है।</li>
+<li><strong>ट्रैकिंग एरर।</strong> दैनिक प्रतिफल अंतरों के मानक विचलन के रूप में मापा गया, दिन-प्रतिदिन के उस अंतर का भटकाव। कोई फंड वर्ष के अंत में बहुत कम ट्रैकिंग डिफरेंस दिखा सकता है, जबकि अलग-अलग दिनों में सूचकांक के आसपास अत्यधिक उतार-चढ़ाव दिखा सकता है, जिससे उच्च ट्रैकिंग एरर उत्पन्न होता है।</li>
+</ul>
+<p>तीन संरचनात्मक कारण इन अंतरालों को जन्म देते हैं। पहला, फंड हाउस द्वारा दैनिक रूप से काटा जाने वाला कुल व्यय अनुपात एक निरंतर खिंचाव पैदा करता है। दूसरा, निवेशकों की अचानक निकासी को संभालने के लिए फंडों को नकद का एक छोटा सुरक्षा घेरा रखना पड़ता है, जिससे बाज़ार के उछाल के समय एक छोटा अंश बिना निवेश के रह जाता है। तीसरा, जब अंतर्निहित सूचकांक पुनर्संतुलित होता है, तो घटक शेयरों को खरीदने और बेचने में अपरिहार्य लेन-देन लागत और मूल्य घर्षण होता है।</p>
+<hr />
+<h2>जहाँ दर्पण में छवि बदल जाती है</h2>
+<ul>
+<li><strong>शून्य ट्रैकिंग एरर असंभव है।</strong> न्यूनतम वार्षिक प्रबंधन शुल्क काटने पर भी यह निश्चित हो जाता है कि एक पैसिव फंड समय के साथ अपने मूल सूचकांक से कम प्रतिफल देगा।</li>
+<li><strong>ईटीएफ का स्क्रीन मूल्य एनएवी से अलग हो सकता है।</strong> कम व्यापार वाले ईटीएफ में, बाज़ार पर वास्तविक समय का खरीद-बिक्री भाव अंतर्निहित शेयरों के वास्तविक मूल्य से ऊपर या नीचे हो सकता है, जिससे अप्रत्याशित प्रवेश या निकास लागत उत्पन्न हो सकती है।</li>
+<li><strong>कम लागत का अर्थ कम अस्थिरता नहीं है।</strong> एक कम लागत वाला पैसिव माध्यम केवल प्रबंधक के जोखिम को दूर करता है; यह बिना किसी सुरक्षा कवच के व्यापक शेयर बाज़ार की प्रत्येक गिरावट और उछाल को पूरी तरह झेलता है।</li>
+</ul>
+<hr />
+<h2>स्क्रीन की ओर वापसी</h2>
+<p>देव अपनी स्क्रीन की ओर फिर से देखता है। "तो इंडेक्स फंड मुझे बिना डीमैट खाते के दिन के अंत का सरल एनएवी देता है, जबकि ईटीएफ मुझे सत्र के दौरान खरीदने की सुविधा देता है पर दलाली और फैलाव की लागत जोड़ता है।" प्रिया सिर हिलाती है। "और कोई भी मानक के पूरी तरह बराबर नहीं होगा, क्योंकि शुल्क, नकद बफर और घर्षण सदा अपनी छोटी सी छाप छोड़ जाते हैं।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>पैसिव माध्यम चुनते समय, क्या वास्तविक खिंचाव घोषित व्यय अनुपात से आ रहा है या ट्रैकिंग डिफरेंस और व्यापारिक फैलाव के अदृश्य घर्षण से?</em></p>
+<p><strong>सीधी बात:</strong> पैसिव फंड व्यापक बाज़ार का सस्ते और पारदर्शी ढंग से अनुकरण करते हैं, किंतु वे आपकी पूँजी को प्रणालीगत मंदी के सामने पूरी तरह खुला छोड़ देते हैं और फंड चलाने की लागत के कारण मानक से लगातार थोड़ा पीछे रहते हैं।</p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. ट्रैकिंग डिफरेंस और ट्रैकिंग एरर के बीच प्राथमिक अंतर क्या है?</strong></p>
+<ul>
+<li><strong>A.</strong> ट्रैकिंग डिफरेंस एक अवधि में शुद्ध प्रतिफल के अंतर को मापता है, जबकि ट्रैकिंग एरर दैनिक प्रतिफल अंतरों की अस्थिरता को मापता है।</li>
+<li><strong>B.</strong> ट्रैकिंग डिफरेंस केवल ईटीएफ पर लागू होता है, जबकि ट्रैकिंग एरर केवल इंडेक्स म्यूचुअल फंड पर लागू होता है।</li>
+<li><strong>C.</strong> ट्रैकिंग डिफरेंस में प्रबंधन शुल्क शामिल होता है, जबकि ट्रैकिंग एरर फंड के सभी खर्चों की पूरी तरह उपेक्षा करता है।</li>
+<li><strong>D.</strong> ट्रैकिंग डिफरेंस भविष्य के लाभ का अनुमान लगाता है, जबकि ट्रैकिंग एरर अतीत के प्रबंधक कौशल को दर्शाता है।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>A. ट्रैकिंग डिफरेंस एक अवधि में शुद्ध प्रतिफल के अंतर को मापता है, जबकि ट्रैकिंग एरर दैनिक प्रतिफल अंतरों की अस्थिरता को मापता है।</strong> — ट्रैकिंग डिफरेंस एक विशिष्ट अवधि में कुल शुद्ध प्रतिफल का अंतर है, जबकि ट्रैकिंग एरर उस विचलन की दिन-प्रतिदिन की अस्थिरता या मानक विचलन को मापता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. कई वर्षों की अवधि में एक पैसिव फंड स्वाभाविक रूप से अपने मानक सूचकांक से कम प्रतिफल क्यों देता है?</strong></p>
+<ul>
+<li><strong>A.</strong> फंड हाउसों के लिए अपनी आधी संपत्ति सरकारी ऋण प्रतिभूतियों में रखना कानूनी रूप से अनिवार्य है।</li>
+<li><strong>B.</strong> अपरिहार्य प्रबंधन शुल्क, नकद खिंचाव और व्यापारिक घर्षण मूल सूचकांक की तुलना में निरंतर घटाव पैदा करते हैं।</li>
+<li><strong>C.</strong> पैसिव फंड प्रबंधक मानक की अस्थिरता से बचने के लिए जानबूझकर शेयर पहले ही बेच देते हैं।</li>
+<li><strong>D.</strong> इंडेक्स प्रदाता सीधे फंड एनएवी पर वार्षिक बौद्धिक संपदा अर्थदंड लगाते हैं।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. अपरिहार्य प्रबंधन शुल्क, नकद खिंचाव और व्यापारिक घर्षण मूल सूचकांक की तुलना में निरंतर घटाव पैदा करते हैं।</strong> — एक सकल मानक सूचकांक में शून्य लागत, शून्य नकद खिंचाव और शून्य घर्षण होता है। एक वास्तविक फंड चालू व्यय वहन करता है, निकासियों के लिए थोड़ा नकद बफर रखता है, और पुनर्संतुलन के समय व्यापारिक लागत चुकाता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. एक्सचेंज-ट्रेडेड फंड (ईटीएफ) की इकाइयाँ खरीदने के लिए निवेशक के पास अनिवार्य रूप से क्या व्यवस्था होनी चाहिए?</strong></p>
+<ul>
+<li><strong>A.</strong> एक्सचेंज काउंटर पर जमा किया गया एक भौतिक आवेदन।</li>
+<li><strong>B.</strong> एक पंजीकृत स्टॉकब्रोकर के पास डीमैट और ट्रेडिंग खाता।</li>
+<li><strong>C.</strong> बाज़ार नियामकों के साथ एक विशेष संस्थागत पंजीकरण।</li>
+<li><strong>D.</strong> केवल एक्सचेंज डेरिवेटिव्स के लिए समर्पित एक अलग बैंकिंग अधिदेश।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. एक पंजीकृत स्टॉकब्रोकर के पास डीमैट और ट्रेडिंग खाता।</strong> — क्योंकि ईटीएफ बाज़ार के समय में शेयर बाज़ार पर व्यापार करते हैं, इसलिए इकाइयों को खरीदने या बेचने के लिए निवेशकों के पास एक सक्रिय डीमैट और ट्रेडिंग खाता होना चाहिए।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. एक निवेशक स्क्रीन पर किसी ईटीएफ का भाव उसके वास्तविक समय के एनएवी से अधिक देखता है। यह अंतर क्या दर्शाता है?</strong></p>
+<ul>
+<li><strong>A.</strong> अगली व्यावसायिक सुबह के लिए निर्धारित एक लाभांश वितरण।</li>
+<li><strong>B.</strong> एक्सचेंज पर आपूर्ति और माँग के असंतुलन तथा खरीद-बिक्री भाव के अंतर से उत्पन्न एक ट्रेडिंग प्रीमियम।</li>
+<li><strong>C.</strong> फंड हाउस के वार्षिक व्यय अनुपात में एक स्वतः कमी।</li>
+<li><strong>D.</strong> अंतर्निहित सूचकांक घटकों पर लगाया गया एक नियामक दंड।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. एक्सचेंज पर आपूर्ति और माँग के असंतुलन तथा खरीद-बिक्री भाव के अंतर से उत्पन्न एक ट्रेडिंग प्रीमियम।</strong> — जब कोई ईटीएफ अपने अंतर्निहित शुद्ध संपत्ति मूल्य से भिन्न मूल्य पर व्यापार करता है, तो वह एक्सचेंज की तरलता और खरीद-बिक्री घर्षण द्वारा संचालित प्रीमियम या छूट पर व्यापार कर रहा होता है।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#index-fund">इंडेक्स फंड</a> · <a href="/hi/glossary/#exchange-traded-fund">एक्सचेंज-ट्रेडेड फंड</a> · <a href="/hi/glossary/#net-asset-value">शुद्ध संपत्ति मूल्य (एनएवी)</a> · <a href="/hi/glossary/#tracking-error">ट्रैकिंग एरर</a> · <a href="/hi/glossary/#tracking-difference">ट्रैकिंग डिफरेंस</a> · <a href="/hi/glossary/#expense-ratio">व्यय अनुपात</a></li>
+</ul>
+              
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

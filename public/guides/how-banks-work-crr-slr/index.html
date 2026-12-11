@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Banks Work: Deposits, Loans, CRR and SLR | Guides · Fund Your Freedom</title>
+  <meta name="description" content="How banks turn deposits into loans, why reserve requirements like CRR and SLR exist, and how liquidity keeps the banking system moving.">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/how-banks-work-crr-slr/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets &amp; Economy logo" width="42" height="42">
+        <span>
+          Markets &amp; Economy
+          <span class="fyf-brand-sub">by Fund Your Freedom</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/economy/">Economy</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/how-banks-work-crr-slr/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/how-banks-work-crr-slr/" lang="hi" aria-current="false">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose">
+          <span class="duck-kicker">Concepts · Banking, Rates and Bonds</span>
+          <h1>How Banks Work: Deposits, Loans, CRR and SLR</h1>
+          <p class="gd-also-covers"><strong>Also covers:</strong> Cash Reserve Ratio (CRR) · Statutory Liquidity Ratio (SLR) · Bank Deposits, Credit and Liquidity</p>
+          <div class="duck-meta">
+            <span>View live: <a href="/guides/">Guides Hub</a></span>
+            <span>·</span>
+            <span>Reviewed 2026-12-10</span>
+          </div>
+          
+          <p><em>By the end of this guide, you will know how commercial banks turn deposits into loans, why reserve buffers like CRR and SLR exist, and how liquidity keeps the entire system standing.</em></p>
+<p>At an office tea stall, Dev finishes transferring ₹50,000 to his savings account. "It feels good knowing that money sits safely in the vault," he says. His colleague Meera laughs. "Dev, that cash was probably lent out to a homebuyer before your screen refreshed."</p>
+<p>If the bank lends out the money you just deposited, how can it promise you instant access to your balance whenever you swipe your card?</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Where ₹100 of Bank Deposits Actually Goes">
+  <title>Where ₹100 of Bank Deposits Actually Goes</title>
+  <desc>How a ₹100 deposit splits into central bank reserves, liquid government bonds, and commercial credit.</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="how-banks-work-crr-slr-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="how-banks-work-crr-slr-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="how-banks-work-crr-slr-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="how-banks-work-crr-slr-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="how-banks-work-crr-slr-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="how-banks-work-crr-slr-en__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#how-banks-work-crr-slr-en__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#how-banks-work-crr-slr-en__blurShadow)"/>
+  </g>
+
+  <g id="how-banks-work-crr-slr-en__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">Where ₹100 of Bank Deposits Actually Goes</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Customer Deposit</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">₹100 arrives into the</text><text x="375" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">bank as a demand or time</text><text x="375" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">liability.</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">CRR Allocation</text><text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">₹4 (4%) is locked in pure</text><text x="765" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">cash at the central bank</text><text x="765" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">earning zero interest.</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">SLR Allocation</text><text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">₹18 (18%) is invested in</text><text x="1155" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">secure sovereign bonds</text><text x="1155" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">that yield interest.</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Lendable Pool</text><text x="1545" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">₹78 (78%) is deployed</text><text x="1545" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">into consumer loans,</text><text x="1545" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">mortgages, and commercial</text><text x="1545" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">credit.</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How a ₹100 deposit splits into central bank reserves, liquid government bonds, and commercial credit.</figcaption>
+</figure>
+<h2>Not a Safe-Deposit Locker</h2>
+<p><strong>A bank is not a warehouse where your specific rupee notes sit in an iron drawer; it is a financial intermediary that borrows short and lends long.</strong> When you deposit money into a savings or current account, you are effectively lending that money to the bank. The bank owes you that money on demand, which makes your deposit a liability on the bank's books.</p>
+<p>The bank earns its living by deploying those deposits into productive assets: home loans, business working capital, auto loans, and government securities. Because borrowers pay a higher interest rate on loans than the bank pays to depositors, the bank earns a spread. But this structure creates a timing puzzle. Depositors can ask for their cash back at any second, while borrowers might take ten, fifteen, or twenty years to repay their loans. This timing difference is known as an asset-liability mismatch.</p>
+<hr />
+<h2>The Dual Brakes: CRR and SLR</h2>
+<p><strong>To ensure a bank never lends out every rupee it takes in, the central bank mandates two mandatory liquidity cushions.</strong> Without rules, an aggressive bank might lend out 100% of customer deposits to maximise interest income, leaving nothing behind if ten people visit an ATM at the same time. The two tools used to enforce discipline are the Cash Reserve Ratio (CRR) and the Statutory Liquidity Ratio (SLR).</p>
+<ul>
+<li><strong>Cash Reserve Ratio (CRR):</strong> This is the fraction of total customer deposits that the bank must hold in pure cash with the central bank. It cannot be lent out to corporate borrowers, it cannot be invested in stocks, and the central bank generally pays zero interest on it. It exists purely as a hard reserve.</li>
+<li><strong>Statutory Liquidity Ratio (SLR):</strong> This is the fraction of deposits that the bank must invest in approved, ultra-safe, liquid domestic assets—predominantly central and state government bonds. Unlike CRR, the bank earns interest on these bonds, but the money is still locked away from private lending.</li>
+</ul>
+<p>Together, these two ratios ensure that a guaranteed slice of all banking money remains parked in immediate cash or liquid sovereign paper at all times.</p>
+<hr />
+<h2>A Worked Example on ₹100</h2>
+<p>*<em>Here is how ₹100 in fresh deposits splits across the banking engine (</em>illustration only<em>).</em>*</p>
+<p>Suppose the central bank sets the Cash Reserve Ratio at 4% and the Statutory Liquidity Ratio at 18%.</p>
+<div class="gd-table-wrap"><table><thead><tr><th>Deposit Step</th><th>Amount</th><th>Where It Goes</th><th>Purpose</th></tr></thead><tbody><tr><td>Total Customer Deposit</td><td>₹100</td><td>Bank balance sheet</td><td>Bank's liability to you</td></tr><tr><td>Cash Reserve Ratio (4%)</td><td>₹4</td><td>Central bank cash vault</td><td>Untouchable safety buffer</td></tr><tr><td>Statutory Liquidity Ratio (18%)</td><td>₹18</td><td>Central and state government bonds</td><td>Safe, liquid reserve assets</td></tr><tr><td>Combined Reserves</td><td>₹22</td><td>Total mandatory liquidity</td><td>System defence against runs</td></tr><tr><td>Lendable Balance</td><td>₹78</td><td>Mortgages, business loans, retail credit</td><td>Bank's primary earning assets</td></tr></tbody></table></div>
+<p>From that single ₹100 deposit, the bank can lend out exactly ₹78. The remaining ₹22 sits in cash and government debt. If one depositor comes back tomorrow wanting their ₹10 back, the bank does not have to recall someone's twenty-year housing loan; it pays out from its daily liquid pool.</p>
+<p><em>For the curious: the deposit base used for these calculations is known as Net Demand and Time Liabilities (NDTL), which covers both instant-access demand deposits and fixed-term deposits.</em></p>
+<hr />
+<h2>What Reserve Rules Cannot Prevent</h2>
+<ul>
+<li><strong>Solvency versus liquidity.</strong> A bank can have valuable long-term assets that exceed all its liabilities, making it completely solvent on paper. Yet if too many depositors demand immediate cash on the same afternoon and the bank runs out of liquid reserves before it can sell those assets, it faces a liquidity crisis.</li>
+<li><strong>The fixed multiplier assumption.</strong> Textbooks often claim that reserves mechanically multiply money through a rigid formula. In reality, modern commercial banks create credit based on creditworthy borrower demand and capital adequacy requirements, not merely by multiplying excess reserve cash.</li>
+<li><strong>Zero risk in SLR.</strong> While government bonds in the SLR bucket have virtually zero credit default risk, their market prices rise and fall as prevailing interest rates change. Holding long-duration bonds still exposes a bank to bond price fluctuations.</li>
+</ul>
+<hr />
+<h2>Back to the Branch</h2>
+<p>Meera taps the tea cup. "So when you put ₹50,000 in, a slice stays in cash at the central bank, another slice buys government bonds, and the rest goes out as loans."</p>
+<p>Dev nods slowly. "So my balance is safe not because the cash is locked in a box, but because thousands of depositors rarely ask for it all at once."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When assessing a banking system, is the danger that borrowers cannot repay over years, or that depositors want their cash within minutes?</em></p>
+<p><strong>Honest reflection:</strong> CRR and SLR provide vital everyday liquidity buffers, but no reserve ratio can protect a bank if depositors lose confidence entirely and demand all their money at once.</p>
+<hr />
+<h2>Check Yourself</h2>
+<p><strong>1. Why does a commercial bank experience an asset-liability mismatch in its normal course of business?</strong></p>
+<ul>
+<li><strong>A.</strong> Because it borrows short term from depositors who can withdraw anytime, but lends long term to borrowers.</li>
+<li><strong>B.</strong> Because its total liabilities are always required by law to exceed its total assets.</li>
+<li><strong>C.</strong> Because customer deposits earn significantly higher interest rates than corporate loans.</li>
+<li><strong>D.</strong> Because commercial banks are prohibited from investing in government bonds.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>A. Because it borrows short term from depositors who can withdraw anytime, but lends long term to borrowers.</strong> — Banks experience an asset-liability mismatch because customer deposits can be withdrawn on demand or over short windows, while loans given out to businesses and homebuyers take years to be repaid.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. What is the primary operational difference between the Cash Reserve Ratio (CRR) and the Statutory Liquidity Ratio (SLR)?</strong></p>
+<ul>
+<li><strong>A.</strong> CRR funds are held in private company shares, while SLR funds are stored in gold.</li>
+<li><strong>B.</strong> CRR is held as unremunerated cash with the central bank, while SLR is held in liquid assets like government bonds.</li>
+<li><strong>C.</strong> CRR applies only to fixed deposits, whereas SLR applies exclusively to current accounts.</li>
+<li><strong>D.</strong> CRR is voluntary for private banks, whereas SLR is mandatory only for state-owned banks.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. CRR is held as unremunerated cash with the central bank, while SLR is held in liquid assets like government bonds.</strong> — CRR requires holding pure cash balances with the central bank earning zero interest, whereas SLR requires investing in eligible liquid securities like central and state government bonds that earn interest.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. Under illustrative regulatory requirements of 4% CRR and 18% SLR, how much of a fresh ₹100 deposit can a bank legally lend out to borrowers?</strong></p>
+<ul>
+<li><strong>A.</strong> ₹100</li>
+<li><strong>B.</strong> ₹96</li>
+<li><strong>C.</strong> ₹78</li>
+<li><strong>D.</strong> ₹22</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>C. ₹78</strong> — Mandatory reserves total ₹22 (₹4 CRR + ₹18 SLR), leaving ₹78 out of the ₹100 deposit available for the bank to lend out as credit.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. How does a liquidity crisis differ from an insolvency crisis at a commercial bank?</strong></p>
+<ul>
+<li><strong>A.</strong> An insolvent bank has excess cash, while an illiquid bank has no long-term assets.</li>
+<li><strong>B.</strong> A bank can be solvent if its assets exceed its debts, but still fail if it cannot generate immediate cash to meet customer withdrawals.</li>
+<li><strong>C.</strong> Insolvency only impacts government accounts, while liquidity only impacts retail ATMs.</li>
+<li><strong>D.</strong> There is no difference; both terms mean a bank's total loan losses have wiped out its equity.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. A bank can be solvent if its assets exceed its debts, but still fail if it cannot generate immediate cash to meet customer withdrawals.</strong> — A bank is solvent when the total value of its assets exceeds its total liabilities. However, if those assets are locked up in long-term loans and cannot be quickly converted into cash when depositors rush to withdraw, it faces an immediate liquidity crisis.</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how market and economic data work and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#cash-reserve-ratio">Cash Reserve Ratio (CRR)</a> · <a href="/glossary/#statutory-liquidity-ratio">Statutory Liquidity Ratio (SLR)</a> · <a href="/glossary/#asset-liability-mismatch">Asset-Liability Mismatch</a> · <a href="/glossary/#net-demand-and-time-liabilities">Net Demand and Time Liabilities (NDTL)</a> · <a href="/glossary/#liquidity-vs-solvency">Liquidity vs Solvency</a></li>
+</ul>
+          
+          
+        </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 Fund Your Freedom. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

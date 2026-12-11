@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ऋणपत्र की मूलभूत बातें: अंकित मूल्य, कूपन, परिपक्वता और यील्ड | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="प्रत्येक ऋणपत्र (बॉन्ड) से जुड़े चार मूलभूत आँकड़े, बाज़ार भाव किस प्रकार यील्ड को बदलते हैं, और कूपन दर तथा वास्तविक प्रतिफल एक समान क्यों नहीं होते।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/bond-basics/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/bond-basics/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/bond-basics/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · Banking, Rates and Bonds</span>
+              <h1>ऋणपत्र की मूलभूत बातें: अंकित मूल्य, कूपन, परिपक्वता और यील्ड</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> अंकित मूल्य, कूपन और परिपक्वता · परिपक्वता तक प्रतिफल (YTM) की मूलभूत समझ · निश्चित आय वाले ऋणपत्र कैसे काम करते हैं</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस मार्गदर्शिका के अंत तक, आप हर बॉन्ड पर दर्ज चार मुख्य आँकड़ों को समझ जाएँगे, यह जान लेंगे कि बाज़ार भाव यील्ड को उल्टी दिशा में कैसे ले जाते हैं, और कूपन दर ही आपका अंतिम प्रतिफल क्यों नहीं होती।</em></p>
+<p>रविवार की चाय पीते हुए प्रिया अपने फोन पर बॉन्ड का एक मंच देख रही है। "इस कंपनी के ऋणपत्र को देखो," उसने अपने भाई वरुण से कहा। "इस पर 8% कूपन है, किंतु स्क्रीन पर यील्ड 7.4% दिखाई दे रही है।" वरुण ने स्क्रीन पर झांकते हुए पूछा, "यदि कंपनी 8% दे रही है, तो तुम्हारा प्रतिफल भी 8% ही होना चाहिए न?"</p>
+<p>बॉन्ड के प्रमाणपत्र पर छपा प्रतिशत केवल गणित का एक भाग होता है। जब ऋणपत्र खरीदारों और विक्रेताओं के बीच खरीदे-बेचे जाते हैं, तो बाज़ार भाव बदल जाते हैं, जबकि अनुबंध के अंतर्गत निश्चित नकदी का भुगतान पूरी तरह स्थिर रहता है।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="बॉन्ड मूल्य बनाम यील्ड का संबंध">
+  <title>बॉन्ड मूल्य बनाम यील्ड का संबंध</title>
+  <desc>बॉन्ड के बाज़ार मूल्य में बदलाव किस प्रकार निश्चित कूपन के सापेक्ष वर्तमान यील्ड को बदल देता है।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="bond-basics-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="bond-basics-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bond-basics-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bond-basics-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="bond-basics-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="bond-basics-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#bond-basics-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#bond-basics-hi__blurShadow)"/>
+  </g>
+
+  <g id="bond-basics-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">बॉन्ड मूल्य बनाम यील्ड का संबंध</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">बॉन्ड के बाज़ार मूल्य में बदलाव किस प्रकार निश्चित कूपन के सापेक्ष वर्तमान यील्ड को बदल देता है।</figcaption>
+</figure>
+<h2>अनुबंध के तीन निश्चित वचन</h2>
+<p><strong>ऋणपत्र एक ऐसा ऋण है जहाँ आप ऋणदाता होते हैं, और यह तीन निश्चित शर्तों से संचालित होता है जो जारी होने के बाद कभी नहीं बदलतीं।</strong> जब कोई संस्था जनता से धन उधार लेती है—चाहे वह सरकार हो या कोई निजी कंपनी—वह स्पष्ट विवरण के साथ एक ऋण-स्वीकृति पत्र लिखती है:</p>
+<ul>
+<li><strong>अंकित मूल्य (पार वैल्यू):</strong> प्रति इकाई उधार ली गई औपचारिक राशि, सामान्यतः ₹1,000 या ₹100 (<em>केवल उदाहरण के लिए</em>)। यह वह आधार है जिस पर ब्याज की गणना होती है, और यही वह मूलधन है जो ऋण समाप्त होने पर लौटाया जाता है।</li>
+<li><strong>कूपन दर:</strong> बॉन्ड पर अंकित वार्षिक ब्याज दर। ₹1,000 के अंकित मूल्य वाले बॉन्ड पर 7% कूपन का अर्थ है कि जारीकर्ता प्रत्येक वर्ष ठीक ₹70 का भुगतान करेगा, जो प्रायः छमाही या वार्षिक किस्तों में बँटा होता है।</li>
+<li><strong>परिपक्वता तिथि:</strong> वह निश्चित तिथि जब उधारकर्ता को मूल अंकित मूल्य वापस लौटाकर ऋण समाप्त करना अनिवार्य होता है।</li>
+</ul>
+<p>ये तीन आँकड़े अनुबंध पर आधारित हैं। यदि आपके पास ₹1,000 अंकित मूल्य और 7% कूपन वाला 10-वर्षीय बॉन्ड है, तो जारीकर्ता पर हर एक वर्ष ₹70 देने की देनदारी है, और दसवें वर्ष आपका ₹1,000 का मूलधन वापस मिलेगा। अर्थव्यवस्था में बदलाव आने मात्र से उधारकर्ता इन शर्तों को बदल नहीं सकता।</p>
+<hr />
+<h2>चौथा आँकड़ा: बाज़ार मूल्य</h2>
+<p><strong>जारी होने के बाद बॉन्ड किसी तिजोरी में बंद नहीं पड़ा रहता; यह बाज़ार में खरीदा-बेचा जाता है जहाँ इसका भाव प्रतिदिन बदलता है।</strong> यद्यपि जारीकर्ता का वचन ₹1,000 के अंकित मूल्य पर ₹70 प्रति वर्ष देने का ही रहता है, किंतु किसी अन्य निवेशक से उस अनुबंध को खरीदने के लिए आपको ठीक ₹1,000 ही चुकाने पड़ें, यह अनिवार्य नहीं है।</p>
+<p>समग्र अर्थव्यवस्था में ब्याज दरों के आधार पर, कोई ऋणपत्र इन तीन में से किसी एक स्थिति में बिकता है:</p>
+<ul>
+<li><strong>समान मूल्य पर (पार पर):</strong> बाज़ार मूल्य अंकित मूल्य के बराबर होता है (₹1,000)।</li>
+<li><strong>प्रीमियम पर:</strong> बाज़ार मूल्य अंकित मूल्य से ऊपर होता है (उदाहरण के लिए, ₹1,050)।</li>
+<li><strong>छूट पर (डिस्काउंट पर):</strong> बाज़ार मूल्य अंकित मूल्य से नीचे होता है (उदाहरण के लिए, ₹950)।</li>
+</ul>
+<p>कोई व्यक्ति ऐसे बॉन्ड के लिए ₹1,050 क्यों देगा जो परिपक्वता पर केवल ₹1,000 ही लौटाएगा? ऐसा इसलिए है क्योंकि यदि बाज़ार में आने वाले नए बॉन्ड केवल 5% दे रहे हैं, तो 7% देने वाला पुराना बॉन्ड अत्यंत आकर्षक प्रतीत होता है। खरीदार उस उच्च नकदी प्रवाह को पाने के लिए आपस में होड़ करते हैं, जिससे उसका बाज़ार भाव तब तक ऊपर चढ़ता है जब तक कि उसका अतिरिक्त लाभ संतुलित न हो जाए।</p>
+<hr />
+<h2>यील्ड: वह प्रतिफल जो आपको वास्तव में मिलता है</h2>
+<p><strong>यील्ड आपके द्वारा चुकाए गए वास्तविक मूल्य के अनुपात में मिलने वाले नकदी प्रवाह को मापती है।</strong> क्योंकि आप अंकित मूल्य से अधिक या कम मूल्य चुका सकते हैं, इसलिए आपका प्रतिफल तत्काल कूपन दर से अलग हो जाता है।</p>
+<p>इसे देखने का सबसे सरल दृष्टिकोण <strong>वर्तमान यील्ड (करंट यील्ड)</strong> है, जो केवल वर्तमान खरीद मूल्य के संदर्भ में वार्षिक नकदी प्रवाह का आकलन करती है:</p>
+<p>$$\text{वर्तमान यील्ड} = \frac{\text{वार्षिक कूपन भुगतान}}{\text{बाज़ार मूल्य}}$$</p>
+<p>₹1,000 अंकित मूल्य और 8% कूपन (₹80 वार्षिक भुगतान) वाले बॉन्ड का उदाहरण देखें:</p>
+<div class="gd-table-wrap"><table><thead><tr><th>खरीद भाव</th><th>वार्षिक कूपन</th><th>वर्तमान यील्ड</th></tr></thead><tbody><tr><td>₹800 (छूट पर)</td><td>₹80</td><td>10.0%</td></tr><tr><td>₹1,000 (पार पर)</td><td>₹80</td><td>8.0%</td></tr><tr><td>₹1,050 (प्रीमियम पर)</td><td>₹80</td><td>लगभग 7.62%</td></tr></tbody></table></div>
+<p>जब मूल्य बढ़ता है, तो यील्ड घटती है। जब मूल्य घटता है, तो यील्ड बढ़ती है। यह उतार-चढ़ाव निश्चित आय वाले निवेशों का आधारभूत नियम है।</p>
+<p><em>जिज्ञासु पाठकों के लिए:</em> वर्तमान यील्ड उस पूँजीगत लाभ या हानि को छोड़ देती है जो बॉन्ड के पार मूल्य पर परिपक्व होने पर होती है। इसका अधिक व्यापक पैमाना <strong>परिपक्वता तक प्रतिफल (YTM)</strong> है, जो शेष सभी कूपन भुगतानों के साथ-साथ अंत में मिलने वाले ₹1,000 के अंकित मूल्य को भी जोड़ता है, यह मानते हुए कि आप बॉन्ड को उसके अंतिम दिन तक अपने पास रखते हैं।</p>
+<hr />
+<h2>जहाँ ये चार आँकड़े भ्रम में डालते हैं</h2>
+<ul>
+<li><strong>कूपन यील्ड नहीं होता।</strong> 8% कूपन का प्रचार केवल यह बताता है कि प्रमाणपत्र अपने अंकित मूल्य पर क्या देता है, न कि वह प्रतिफल जो द्वितीयक बाज़ार में ₹1,050 चुकाने के बाद आपकी जेब में आएगा।</li>
+<li><strong>परिपक्वता तक प्रतिफल (YTM) में पूर्ण पुनर्निवेश मान लिया जाता है।</strong> YTM की गणना में गणितीय रूप से यह माना जाता है कि बीच में मिलने वाला प्रत्येक कूपन भुगतान परिपक्वता तक उसी समान YTM दर पर पुनर्निवेशित किया जाता है। यदि इस बीच ब्याज दरें गिर जाती हैं, तो कूपन के पुनर्निवेश से मिलने वाला आपका वास्तविक प्रतिफल कम रहेगा।</li>
+<li><strong>अंकित मूल्य बाज़ार मूल्य नहीं होता।</strong> अपने विवरण पत्र पर ₹1,000 का अंकित मूल्य देखने का अर्थ यह नहीं है कि आप कल ही इसे ₹1,000 नकद में बदल सकते हैं। यदि आपके खरीदने के बाद बाज़ार में प्रचलित ब्याज दरें बढ़ गई हैं, तो आपके बॉन्ड का वर्तमान विक्रय मूल्य छूट पर आ जाएगा।</li>
+<li><strong>क्रेडिट जोखिम वादों को बदल देता है।</strong> ऊँची यील्ड प्रायः ऐसे उधारकर्ता को दर्शाती है जिस पर बाज़ार को कम विश्वास होता है। यदि जारीकर्ता चूक (डिफ़ॉल्ट) कर देता है, तो निश्चित समय पर मिलने वाले कूपन और मूलधन की वापसी रुक जाएगी।</li>
+</ul>
+<hr />
+<h2>चाय की मेज़ पर वापसी</h2>
+<p>प्रिया ने ऐप के विवरण पर उँगली रखी। "यह बॉन्ड ₹1,040 पर बिक रहा है, जो इसके ₹1,000 के अंकित मूल्य से अधिक है। क्योंकि खरीदार प्रीमियम चुका रहे हैं, इसलिए 8% का कूपन घटकर 7.4% की यील्ड में बदल जाता है।"</p>
+<p>वरुण ने सहमति में सिर हिलाया। "अर्थात कूपन वह है जो जारीकर्ता ने आरंभ में देने का वचन दिया था, किंतु यील्ड वह है जो आज के भाव पर गणित हमें निकाल कर देता है।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>किसी ऋणपत्र को देखते समय, क्या मैं कागज़ पर छपी ब्याज दर का उल्लेख कर रहा हूँ या उस यील्ड का जो मेरे द्वारा चुकाए जा रहे भाव से निश्चित होती है?</em></p>
+<p><strong>सीधी बात:</strong> यद्यपि ये चार आँकड़े एक ऋण अनुबंध और उसके वर्तमान बाज़ार भाव की कार्यप्रणाली को भली-भांति समझाते हैं, किंतु वे इस बात की गारंटी नहीं दे सकते कि जारीकर्ता कभी चूक नहीं करेगा, न ही वे यह अनुमान लगा सकते हैं कि व्यापक ब्याज दरें आगे किस दिशा में बढ़ेंगी।</p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. यदि आप ₹1,000 अंकित मूल्य और 8% कूपन वाला बॉन्ड ₹1,050 के प्रीमियम भाव पर खरीदते हैं, तो आपकी वर्तमान यील्ड पर क्या प्रभाव पड़ेगा?</strong></p>
+<ul>
+<li><strong>A.</strong> यह ठीक 8.0% पर बनी रहेगी।</li>
+<li><strong>B.</strong> यह 8.0% से नीचे गिर जाएगी।</li>
+<li><strong>C.</strong> यह 8.0% से ऊपर बढ़ जाएगी।</li>
+<li><strong>D.</strong> यह दोगुनी होकर 16.0% हो जाएगी।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. यह 8.0% से नीचे गिर जाएगी।</strong> — क्योंकि आप वही ₹80 का वार्षिक कूपन पाने के लिए ₹1,050 चुका रहे हैं, इसलिए निवेश की गई पूँजी पर आपका प्रतिफल ₹80 ÷ ₹1,050 होगा, जो लगभग 7.62% बैठता है और 8% कूपन दर से कम है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. सामान्य निश्चित दर वाले बॉन्ड पर इनमें से कौन-सा आँकड़ा बाज़ार में व्यापार आरंभ होने के बाद प्रतिदिन बदलता है?</strong></p>
+<ul>
+<li><strong>A.</strong> अंकित मूल्य</li>
+<li><strong>B.</strong> कूपन दर</li>
+<li><strong>C.</strong> बाज़ार मूल्य</li>
+<li><strong>D.</strong> परिपक्वता तिथि</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. बाज़ार मूल्य</strong> — अंकित मूल्य, कूपन दर और परिपक्वता तिथि कानूनी अनुबंध की निश्चित शर्तें हैं। बाज़ार मूल्य ब्याज दरों के बदलाव तथा माँग और आपूर्ति के आधार पर लगातार घटता-बढ़ता रहता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. जब अर्थव्यवस्था में प्रचलित ब्याज दरें बढ़ती हैं, तो सामान्यतः बॉन्ड का मूल्य क्यों गिरता है?</strong></p>
+<ul>
+<li><strong>A.</strong> जारीकर्ता कानूनी रूप से वर्तमान बॉन्ड पर कूपन भुगतान कम कर देता है।</li>
+<li><strong>B.</strong> बॉन्ड की परिपक्वता तिथि अपने आप आगे बढ़ा दी जाती है।</li>
+<li><strong>C.</strong> कम कूपन देने वाले पुराने बॉन्ड नए जारी होने वाले बॉन्ड की तुलना में कम आकर्षक हो जाते हैं।</li>
+<li><strong>D.</strong> एक्सचेंज द्वारा अंकित मूल्य को सदा के लिए घटा दिया जाता है।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. कम कूपन देने वाले पुराने बॉन्ड नए जारी होने वाले बॉन्ड की तुलना में कम आकर्षक हो जाते हैं।</strong> — जब नए बॉन्ड उच्च कूपन की पेशकश करते हैं, तो पुराने कम ब्याज वाले बॉन्ड को द्वितीयक बाज़ार में सस्ता होना पड़ता है ताकि उनकी प्रभावी यील्ड बाज़ार की नई दरों के बराबर आ सके।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. परिपक्वता तक प्रतिफल (YTM) में ऐसा कौन-सा मुख्य घटक शामिल होता है जिसे वर्तमान यील्ड अनदेखा कर देती है?</strong></p>
+<ul>
+<li><strong>A.</strong> वार्षिक कूपन भुगतान।</li>
+<li><strong>B.</strong> वर्तमान बाज़ार खरीद मूल्य।</li>
+<li><strong>C.</strong> खरीद मूल्य और परिपक्वता पर वापस मिलने वाले अंकित मूल्य के बीच का अंतर।</li>
+<li><strong>D.</strong> व्यक्तिगत बॉन्डधारक की कर दर।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. खरीद मूल्य और परिपक्वता पर वापस मिलने वाले अंकित मूल्य के बीच का अंतर।</strong> — वर्तमान यील्ड केवल बाज़ार मूल्य से विभाजित वार्षिक कूपन को देखती है। YTM भविष्य के सभी कूपन प्रवाहों और परिपक्वता पर पार मूल्य पर मिलने वाले अंतिम पूँजीगत लाभ या हानि दोनों का लेखा-जोखा रखता है।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#face-value">अंकित मूल्य</a> · <a href="/hi/glossary/#coupon-rate">कूपन दर</a> · <a href="/hi/glossary/#maturity-date">परिपक्वता तिथि</a> · <a href="/hi/glossary/#current-yield">वर्तमान यील्ड</a> · <a href="/hi/glossary/#yield-to-maturity">परिपक्वता तक प्रतिफल (YTM)</a> · <a href="/hi/glossary/#bond-premium">बॉन्ड प्रीमियम</a></li>
+</ul>
+              
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

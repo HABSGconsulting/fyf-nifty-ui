@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Read GDP: Real vs Nominal, GVA and Growth Rates | Guides · Fund Your Freedom</title>
+  <meta name="description" content="What GDP measures, how real growth strips out price rises from nominal growth, how GVA maps supply, and how to read quarterly economic releases.">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/reading-gdp-growth/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets &amp; Economy logo" width="42" height="42">
+        <span>
+          Markets &amp; Economy
+          <span class="fyf-brand-sub">by Fund Your Freedom</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/economy/">Economy</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/reading-gdp-growth/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/reading-gdp-growth/" lang="hi" aria-current="false">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose">
+          <span class="duck-kicker">Economy · Growth and Activity</span>
+          <h1>How to Read GDP: Real vs Nominal, GVA and Growth Rates</h1>
+          <p class="gd-also-covers"><strong>Also covers:</strong> Real GDP vs Nominal GDP · Gross Value Added (GVA) Explained · Quarterly vs Annual GDP Prints</p>
+          <div class="duck-meta">
+            <span>View live: <a href="/economy/">Growth</a></span>
+            <span>·</span>
+            <span>Reviewed 2026-12-11</span>
+          </div>
+          
+          <p><em>By the end of this guide, you will know what Gross Domestic Product counts, why real growth differs from nominal growth, how GVA connects to production, and how to read quarterly GDP headlines.</em></p>
+<p>Dev points at a headline over evening tea: "Economy expands 10% this year!" Meera glances at the article. "Check the small print. That is nominal growth. The real number is 6%." Dev pauses with his glass halfway up. "Did we produce 10% more goods, or did the price tags just go up?"</p>
+<p>A single headline growth percentage can describe two completely different realities: more actual output, or just higher prices on the same output.</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="From Production to Real GDP">
+  <title>From Production to Real GDP</title>
+  <desc>How output flows from sector production through net taxes into real economic output.</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="reading-gdp-growth-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="reading-gdp-growth-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="reading-gdp-growth-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="reading-gdp-growth-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="reading-gdp-growth-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="reading-gdp-growth-en__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#reading-gdp-growth-en__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#reading-gdp-growth-en__blurShadow)"/>
+  </g>
+
+  <g id="reading-gdp-growth-en__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">From Production to Real GDP</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Sector Output</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">Farms, factories, and</text><text x="375" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">services generate gross</text><text x="375" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">value added (GVA) by</text><text x="375" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">subtracting input costs</text><text x="375" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">from sales.</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Net Product Taxes</text><text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">Add indirect taxes</text><text x="765" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">collected on goods and</text><text x="765" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">services, then subtract</text><text x="765" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">government subsidies paid</text><text x="765" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">out.</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Nominal GDP</text><text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">The resulting figure is</text><text x="1155" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">total national</text><text x="1155" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">expenditure measured at</text><text x="1155" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">today&#x27;s current prices.</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Real GDP</text><text x="1545" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">Strip out price inflation</text><text x="1545" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">using the GDP deflator to</text><text x="1545" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">isolate true volume</text><text x="1545" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">growth at constant base</text><text x="1545" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">prices.</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How output flows from sector production through net taxes into real economic output.</figcaption>
+</figure>
+<h2>Counting the National Basket</h2>
+<p><strong>Gross Domestic Product (GDP) is the total monetary value of all finished goods and services produced inside a country's borders during a specific period.</strong> It measures economic size from the expenditure side: what households consume, what businesses invest, what the government spends, plus exports minus imports.</p>
+<p>Only finished goods count. If a tyre manufacturer sells rubber to a carmaker, counting both the tyre sale and the complete car would double-count the rubber. GDP counts the car when it is sold to the end user.</p>
+<hr />
+<h2>Real vs Nominal: Stripping Out Price Rises</h2>
+<p><strong>Nominal GDP values output at today's current market prices, while real GDP measures output at constant base-year prices to isolate volume.</strong> If an economy produces 100 shirts at ₹500 each, its GDP is ₹50,000 (<em>illustration only</em>). If next year it produces the same 100 shirts but inflation lifts the price to ₹550, nominal GDP rises to ₹55,000—a 10% gain. Yet nobody has an extra shirt.</p>
+<p>Real GDP fixes the price at the base-year level of ₹500. Under real GDP, output is still ₹50,000, showing 0% volume growth. The gap between nominal and real growth is the GDP deflator, which reflects economy-wide inflation.</p>
+<div class="gd-table-wrap"><table><thead><tr><th>Measure</th><th>Year 1 Output &amp; Prices</th><th>Year 2 Output &amp; Prices</th><th>Stated Growth</th></tr></thead><tbody><tr><td>Nominal GDP</td><td>100 shirts × ₹500 = ₹50,000</td><td>100 shirts × ₹550 = ₹55,000</td><td>+10%</td></tr><tr><td>Real GDP</td><td>100 shirts × ₹500 = ₹50,000</td><td>100 shirts × ₹500 = ₹50,000</td><td>0%</td></tr></tbody></table></div>
+<p>When you see a standard economic growth headline in business reporting, it almost always refers to real GDP growth year-on-year.</p>
+<hr />
+<h2>GVA: Viewing the Economy From Supply</h2>
+<p><strong>Gross Value Added (GVA) measures the value created by individual sectors—agriculture, industry, and services—before indirect taxes and subsidies are applied.</strong> If GDP asks who bought the final goods, GVA asks who produced them. Every sector's value added is simply its total output minus the intermediate inputs it consumed.</p>
+<p>The arithmetic links them directly:</p>
+<p><strong>GDP = GVA + Taxes on Products − Subsidies on Products</strong></p>
+<p>Net indirect taxes (taxes minus subsidies) form the bridge between production and expenditure. If the government sharply cuts subsidies or collects higher indirect taxes in a quarter, GDP growth can look stronger than GVA growth even if factory and farm production remained unchanged. Looking at both numbers prevents tax distortions from skewing your view of actual activity.</p>
+<hr />
+<h2>How the Number Is Made</h2>
+<p><strong>In India, the National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation (MoSPI) publishes national accounts.</strong> Official GDP figures are released quarterly, roughly two months after the quarter ends.</p>
+<p>Initial quarterly releases rely on high-frequency indicators, formal-sector corporate filings, and tax collections. Because comprehensive data arrives slowly—especially from the unorganised informal economy—releases undergo multiple scheduled revisions. A print moves through advance estimates, provisional estimates, and first, second, and third revised estimates across several years before settling into final historical records.</p>
+<hr />
+<h2>Reading Quarterly vs Annual Prints</h2>
+<p><strong>Most Indian quarterly releases compare a quarter to the same three months of the previous year (YoY), avoiding misleading seasonal swings.</strong> India's economic activity surges during festive and harvest quarters and softens during monsoon months. Comparing sequential quarters directly (quarter-on-quarter) can mistake routine seasonal rhythms for sudden booms or slumps.</p>
+<hr />
+<h2>What GDP Headlines Leave Out</h2>
+<ul>
+<li><strong>Informal sector blind spots.</strong> Early estimates rely heavily on formal, organised corporate benchmarks. When policy or credit shifts affect formal and informal firms differently, initial estimates may not capture the informal economy accurately.</li>
+<li><strong>The base effect.</strong> A high growth rate after an economic shutdown or weak prior year does not signify an unprecedented boom; it reflects a depressed starting denominator.</li>
+<li><strong>Inequality and distribution.</strong> GDP measures aggregate production volume across the nation, not how gains are divided among households. Average national expansion can occur alongside stagnant median wages.</li>
+<li><strong>Well-being and externalities.</strong> GDP counts cleanup costs after disasters and medical spending as positive additions to output, while ignoring natural resource depletion and unpaid household labour.</li>
+</ul>
+<hr />
+<h2>Back to the Tea Stall</h2>
+<p>Dev looks back at his phone. "So if prices jumped 4% and nominal GDP grew 10%, the real volume expansion is roughly 6%." Meera nods. "Exactly. The 10% shows the rupee turnover, but the 6% shows the extra goods actually produced."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When a headline announces economic growth, is it reporting real output expansion or nominal price increases?</em></p>
+<p><strong>Honest reflection:</strong> GDP figures measure aggregate market transactions, but they cannot tell you how broadly that wealth is distributed or whether living standards improved for ordinary households.</p>
+<p><strong>See it on the terminal:</strong> <a href="/economy/">Growth</a></p>
+<hr />
+<h2>Check Yourself</h2>
+<p><strong>1. If an economy produces the exact same quantity of goods and services this year as last year, but overall prices rise 8%, what happens to GDP?</strong></p>
+<ul>
+<li><strong>A.</strong> Nominal GDP grows 8%, while real GDP growth is 0%.</li>
+<li><strong>B.</strong> Both real and nominal GDP grow by 8%.</li>
+<li><strong>C.</strong> Real GDP grows 8%, while nominal GDP growth is 0%.</li>
+<li><strong>D.</strong> Both real and nominal GDP remain completely unchanged.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>A. Nominal GDP grows 8%, while real GDP growth is 0%.</strong> — Nominal GDP tracks output valued at current market prices, so higher prices lift it by 8%. Real GDP fixes prices at a constant base level to measure volume, so its growth is 0%.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. What component bridges Gross Value Added (GVA) to Gross Domestic Product (GDP)?</strong></p>
+<ul>
+<li><strong>A.</strong> Corporate dividend distribution taxes and retained earnings.</li>
+<li><strong>B.</strong> Net taxes on products (taxes minus subsidies).</li>
+<li><strong>C.</strong> Depreciation of physical capital assets.</li>
+<li><strong>D.</strong> Foreign currency exchange reserves.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. Net taxes on products (taxes minus subsidies).</strong> — GDP equals GVA plus taxes on products minus subsidies on products. Net product taxes represent the exact accounting bridge between the two measures.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. Why do Indian quarterly GDP reports focus on year-on-year (YoY) comparisons rather than quarter-on-quarter (QoQ)?</strong></p>
+<ul>
+<li><strong>A.</strong> Year-on-year comparisons eliminate all revisions by statistical agencies.</li>
+<li><strong>B.</strong> Quarter-on-quarter comparisons are prohibited under international accounting rules.</li>
+<li><strong>C.</strong> Year-on-year comparisons avoid mistaking normal seasonal patterns like monsoons or festive quarters for cyclical shifts.</li>
+<li><strong>D.</strong> Quarter-on-quarter data cannot be adjusted for price inflation.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>C. Year-on-year comparisons avoid mistaking normal seasonal patterns like monsoons or festive quarters for cyclical shifts.</strong> — Economic activity in India features strong seasonal rhythms across agricultural and festive cycles. Comparing the same calendar quarter across years neutralises regular seasonal swings.</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how market and economic data work and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#gross-domestic-product">Gross Domestic Product (GDP)</a> · <a href="/glossary/#nominal-gdp">Nominal GDP</a> · <a href="/glossary/#real-gdp">Real GDP</a> · <a href="/glossary/#gross-value-added">Gross Value Added (GVA)</a> · <a href="/glossary/#gdp-deflator">GDP Deflator</a> · <a href="/glossary/#base-effect">Base Effect</a></li>
+</ul>
+          
+          
+        </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 Fund Your Freedom. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

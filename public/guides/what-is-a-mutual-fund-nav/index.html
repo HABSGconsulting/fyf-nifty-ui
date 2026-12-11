@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What a Mutual Fund Is: Units, NAV and the Structure | Guides · Fund Your Freedom</title>
+  <meta name="description" content="How a mutual fund pools money, divides ownership into units, calculates Net Asset Value, and separates custody from management.">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/what-is-a-mutual-fund-nav/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets &amp; Economy logo" width="42" height="42">
+        <span>
+          Markets &amp; Economy
+          <span class="fyf-brand-sub">by Fund Your Freedom</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/economy/">Economy</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/what-is-a-mutual-fund-nav/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/what-is-a-mutual-fund-nav/" lang="hi" aria-current="false">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose">
+          <span class="duck-kicker">Concepts · Mutual Fund Basics</span>
+          <h1>What a Mutual Fund Is: Units, NAV and the Structure</h1>
+          <p class="gd-also-covers"><strong>Also covers:</strong> Net Asset Value (NAV) Explained · Mutual Fund Units &amp; AUM · AMC, Trustee and Custodian Structure</p>
+          <div class="duck-meta">
+            <span>View live: <a href="/guides/">Guides Hub</a></span>
+            <span>·</span>
+            <span>Reviewed 2026-12-10</span>
+          </div>
+          
+          <p><em>By the end of this guide, you will know how a mutual fund pools capital into units, how NAV is calculated, and how the trust structure protects your ownership.</em></p>
+<p>Over morning tea, Tushar looks at an account statement. "This mutual fund has an NAV of ₹20, while another fund is at ₹200," he says. "The ₹20 fund is much cheaper, so it must have more room to grow." Ritu pauses with her cup. "A fund is not a company stock, Tushar. ₹20 just tells you what a single slice is worth today, not whether it is a bargain."</p>
+<p>A mutual fund does not trade like a discounted commodity. Treating its price per unit like a company share price confuses a fund's accounting slice with its underlying value.</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="The Lifecycle of Mutual Fund Capital">
+  <title>The Lifecycle of Mutual Fund Capital</title>
+  <desc>How investor capital moves through the mutual fund trust structure to generate units and NAV.</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="what-is-a-mutual-fund-nav-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="what-is-a-mutual-fund-nav-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="what-is-a-mutual-fund-nav-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="what-is-a-mutual-fund-nav-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="what-is-a-mutual-fund-nav-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="what-is-a-mutual-fund-nav-en__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#what-is-a-mutual-fund-nav-en__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#what-is-a-mutual-fund-nav-en__blurShadow)"/>
+  </g>
+
+  <g id="what-is-a-mutual-fund-nav-en__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">The Lifecycle of Mutual Fund Capital</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Pooling</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">Investors pool money into</text><text x="375" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">a common trust scheme,</text><text x="375" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">receiving units</text><text x="375" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">proportionate to their</text><text x="375" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">capital.</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Independent</text><text x="765" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Custody</text><text x="765" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Securities are held by an</text><text x="765" y="577" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">independent custodian,</text><text x="765" y="611" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">while the AMC manages</text><text x="765" y="645" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">investment choices.</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Portfolio</text><text x="1155" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Valuation</text><text x="1155" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">At market close, total</text><text x="1155" y="573" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">assets are valued and</text><text x="1155" y="603" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">operational liabilities</text><text x="1155" y="633" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">are deducted to find net</text><text x="1155" y="663" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">assets.</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">NAV Striking</text><text x="1545" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Net assets are divided by</text><text x="1545" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">total units outstanding</text><text x="1545" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">to establish the day&#x27;s</text><text x="1545" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">official per-unit price.</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How investor capital moves through the mutual fund trust structure to generate units and NAV.</figcaption>
+</figure>
+<h2>Pooling Capital and Issuing Units</h2>
+<p><strong>A mutual fund is an investment trust that collects money from thousands of individuals to purchase a shared basket of securities.</strong> When you invest ₹10,000, you are not buying a separate miniature basket of shares or bonds. Instead, your money joins a single, massive pool called Assets Under Management (AUM).</p>
+<p>To track who owns what, the fund divides this collective pool into identical portions called <strong>units</strong>. Every unit holds an equal claim on every asset and cash balance inside the scheme. If you own 500 units out of a fund that has issued 5,000 units in total, your ownership stake is exactly one-tenth of the entire collective basket (<em>illustration only</em>).</p>
+<hr />
+<h2>How Net Asset Value (NAV) Is Calculated</h2>
+<p><strong>Net Asset Value is the exact market value of one unit after settling all operational dues and management fees.</strong> Unlike stocks that fluctuate minute by minute on an exchange, an open-ended mutual fund calculates one single NAV at the end of every business day after markets close.</p>
+<p>The accounting arithmetic follows three steps (<em>illustration only</em>):</p>
+<div class="gd-table-wrap"><table><thead><tr><th>Item</th><th>Value in Pool</th></tr></thead><tbody><tr><td>Total market value of portfolio assets</td><td>₹1,05,000</td></tr><tr><td>Liabilities, audit fees, and operational expenses</td><td>₹5,000</td></tr><tr><td>Net Assets of the Fund</td><td><strong>₹1,00,000</strong></td></tr><tr><td>Total units issued to investors</td><td>5,000 units</td></tr><tr><td><strong>Net Asset Value per unit (₹1,00,000 ÷ 5,000)</strong></td><td><strong>₹20</strong></td></tr></tbody></table></div>
+<p>If you invest ₹10,000 on this day, the fund divides your capital by the ₹20 NAV to allot you 500 units. If the value of the portfolio shares rises to ₹1,20,000 tomorrow while liabilities remain steady, the NAV expands, lifting the market value of your 500 units without you needing to do anything.</p>
+<p><em>For the curious: NAV does not rise because more buyers show up to purchase fund units. New purchases simply add fresh cash and create new units at the existing NAV, keeping per-unit value unchanged.</em></p>
+<hr />
+<h2>The Three-Tier Trust Structure</h2>
+<p><strong>Mutual funds in India are built as trusts to ensure that the people managing your money never physically hold your money.</strong> This ring-fences your wealth through a legal division of responsibilities:</p>
+<ul>
+<li><strong>The Sponsor and Board of Trustees.</strong> The sponsor creates the trust. The trustees hold fiduciary duty; their sole legal job is to ensure the scheme operates strictly in the unitholders' best interest.</li>
+<li><strong>The Asset Management Company (AMC).</strong> This is the operational firm hired by the trustees. Portfolio managers and analysts work here to make day-to-day buy and sell decisions.</li>
+<li><strong>The Custodian.</strong> An independent entity registered with the market regulator that physically or electronically holds all securities and cash. The AMC tells the custodian what to buy or sell, but the AMC cannot reach into the vault and withdraw your assets.</li>
+</ul>
+<hr />
+<h2>Where NAV and Fund Mechanics Mislead</h2>
+<ul>
+<li><strong>NAV is not a valuation metric.</strong> A fund with an NAV of ₹10 is not cheaper than a fund with an NAV of ₹100. If both funds hold identical portfolios that gain 10%, a ₹10,000 investment in either fund earns exactly ₹1,000 in gain.</li>
+<li><strong>AUM does not dictate manager skill.</strong> A fund managing ₹50,000 crore has gathered immense investor trust, but larger size can make buying and selling small-company shares without moving market prices harder.</li>
+<li><strong>NAV fluctuates from market value, not supply and demand for fund units.</strong> If 100,000 people invest in a mutual fund on the same afternoon, the NAV does not increase by a single paisa. The fund simply issues proportionate new units against the fresh cash deposited.</li>
+<li><strong>Daily NAV masks the path taken between closes.</strong> Because NAV is declared once a day, it tells you where the fund's holdings closed. It tells you nothing about the sharp swings that occurred during morning trading.</li>
+</ul>
+<hr />
+<h2>Back to the Chai Break</h2>
+<p>Tushar sets down his ledger. "So if I invest ₹10,000, getting 500 units at ₹20 delivers the exact same growth as getting 50 units at ₹200, assuming both portfolios perform identically." Ritu smiles. "Exactly. You are buying a fraction of the portfolio, not a bargain sticker."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When I look at a fund's NAV, am I evaluating the portfolio's underlying asset growth, or am I mistaking the unit slice size for investment value?</em></p>
+<p><strong>Honest reflection:</strong> A mutual fund NAV simply measures the per-unit accounting worth of a shared portfolio at the close of a day, not how quickly that portfolio can grow tomorrow.</p>
+<hr />
+<h2>Check Yourself</h2>
+<p><strong>1. If Fund A has an NAV of ₹15 and Fund B has an NAV of ₹150, which statement is mathematically correct?</strong></p>
+<ul>
+<li><strong>A.</strong> Fund A is cheaper and has higher upside potential than Fund B.</li>
+<li><strong>B.</strong> A ₹30,000 investment in both funds will grow by identical rupee amounts if their portfolios gain 8%.</li>
+<li><strong>C.</strong> Fund B is overvalued and carries higher downside risk.</li>
+<li><strong>D.</strong> Fund A will allot fewer units than Fund B for the same investment amount.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. A ₹30,000 investment in both funds will grow by identical rupee amounts if their portfolios gain 8%.</strong> — NAV is simply the per-unit accounting slice. A ₹30,000 investment in an 8% growing portfolio yields ₹2,400 in profit regardless of whether it is held as 2,000 units at ₹15 or 200 units at ₹150.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. What happens to a mutual fund's NAV when a massive wave of new investors deposits ₹500 crore into the scheme?</strong></p>
+<ul>
+<li><strong>A.</strong> The NAV rises sharply due to heightened buyer demand.</li>
+<li><strong>B.</strong> The NAV drops because the fund must dilute existing owners.</li>
+<li><strong>C.</strong> The NAV remains unchanged because new units are issued in exact proportion to the incoming cash.</li>
+<li><strong>D.</strong> The NAV is frozen until the market opens on the next business day.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>C. The NAV remains unchanged because new units are issued in exact proportion to the incoming cash.</strong> — Open-ended funds create fresh units at the current NAV in return for cash. Because both assets and unit counts rise proportionally, the per-unit value is completely unaffected by investor inflows.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. Why does a mutual fund use an independent custodian separate from the Asset Management Company (AMC)?</strong></p>
+<ul>
+<li><strong>A.</strong> To ensure investment research is done by an external agency.</li>
+<li><strong>B.</strong> To guarantee a minimum fixed rate of return to unitholders.</li>
+<li><strong>C.</strong> To safeguard investor assets so the managers making decisions cannot directly withdraw securities or cash.</li>
+<li><strong>D.</strong> To set the daily closing prices for stocks on the stock exchange.</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>C. To safeguard investor assets so the managers making decisions cannot directly withdraw securities or cash.</strong> — The custodian holds the physical or electronic securities independently. This ring-fences investor capital so an AMC's executives cannot misappropriate portfolio funds.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. A fund holds assets worth ₹2,10,000 and has liabilities of ₹10,000. If there are 10,000 units outstanding, what is the NAV?</strong></p>
+<ul>
+<li><strong>A.</strong> ₹21</li>
+<li><strong>B.</strong> ₹20</li>
+<li><strong>C.</strong> ₹22</li>
+<li><strong>D.</strong> ₹19</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. ₹20</strong> — Net Assets = Assets (₹2,10,000) − Liabilities (₹10,000) = ₹2,00,000. Dividing by 10,000 units yields an NAV of ₹20 per unit.</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how market and economic data work and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#net-asset-value">Net Asset Value (NAV)</a> · <a href="/glossary/#assets-under-management">Assets Under Management (AUM)</a> · <a href="/glossary/#asset-management-company">Asset Management Company (AMC)</a> · <a href="/glossary/#trustee">Trustee</a> · <a href="/glossary/#custodian">Custodian</a> · <a href="/glossary/#mutual-fund-unit">Mutual Fund Unit</a></li>
+</ul>
+          
+          
+        </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 Fund Your Freedom. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

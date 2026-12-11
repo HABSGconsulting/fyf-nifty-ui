@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>जारी होने के बाद आँकड़े क्यों बदलते हैं: अनंतिम, अग्रिम और संशोधित | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="अग्रिम अनुमान से लेकर अंतिम आँकड़े तक किसी आर्थिक संख्या की पूरी यात्रा, और शुरुआती सुर्खियों को केवल एक कच्चा प्रारूप क्यों मानना चाहिए।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/data-revisions/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/data-revisions/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/data-revisions/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">अर्थव्यवस्था · Reading Economic Data</span>
+              <h1>जारी होने के बाद आँकड़े क्यों बदलते हैं: अनंतिम, अग्रिम और संशोधित</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> अग्रिम, अनंतिम और अंतिम अनुमान · जीडीपी और व्यापक आर्थिक आँकड़े बाद में क्यों बदलते हैं · पहला प्रकाशन बनाम संशोधित आँकड़े</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/economy/">वृद्धि, जीएसटी, एम्फी आँकड़े</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस पाठ के अंत तक, आप किसी आर्थिक आँकड़े की पूरी विकास-यात्रा, आधिकारिक संख्याओं में संशोधन के कारण, और शुरुआती सुर्खियों को अंतिम सत्य के बजाय केवल प्रारंभिक अनुमान के रूप में देखना समझ जाएँगे।</em></p>
+<p>सुबह की चाय पर, सिद्धार्थ अपने फोन को देखकर माथे पर बल डालता है। "सुर्खी कहती है कि तिमाही उत्पादन 7.2% की दर से बढ़ा, किंतु पिछले वर्ष की यह रिपोर्ट अब उसी तिमाही को 6.4% दिखा रही है।" तन्वी चाय की चुस्की लेती है। "क्या किसी ने लेखा-जोखा में भूल की, या उन्होंने चुपचाप पिछला इतिहास ही बदल दिया?"</p>
+<p>दोनों में से कुछ भी नहीं हुआ। संस्था ने कोई भूल नहीं की थी—उसने केवल एक शुरुआती झलक को पूरे अभिलेखों के साथ अद्यतन किया था।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Life Cycle of an Economic Number">
+  <title>Life Cycle of an Economic Number</title>
+  <desc>प्रारंभिक अनुमान से लेकर अंतिम ऐतिहासिक अभिलेख तक किसी आधिकारिक आर्थिक आँकड़े की जीवन-यात्रा।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="data-revisions-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="data-revisions-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="data-revisions-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="data-revisions-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="data-revisions-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="data-revisions-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#data-revisions-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#data-revisions-hi__blurShadow)"/>
+  </g>
+
+  <g id="data-revisions-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">Life Cycle of an Economic Number</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="440" cy="362" r="32" fill="#0F766E"/><text x="440" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="440" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">1</text><text x="440" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Early snapshot using</text><text x="440" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">partial surveys and</text><text x="440" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">historical trends</text></g><line x1="686" y1="580" x2="714" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="714,580 702,571 702,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="720" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="960" cy="362" r="32" fill="#3730A3"/><text x="960" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="960" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">2</text><text x="960" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Direct corporate and tax</text><text x="960" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">filings replace early</text><text x="960" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">assumptions</text></g><line x1="1206" y1="580" x2="1234" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="1234,580 1222,571 1222,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="1240" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1480" cy="362" r="32" fill="#C2410C"/><text x="1480" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1480" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">3</text><text x="1480" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Comprehensive audited</text><text x="1480" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">reports and census data</text><text x="1480" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">lock the record</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">प्रारंभिक अनुमान से लेकर अंतिम ऐतिहासिक अभिलेख तक किसी आधिकारिक आर्थिक आँकड़े की जीवन-यात्रा।</figcaption>
+</figure>
+<h2>गति बनाम सटीकता का द्वंद्व</h2>
+<p><strong>प्रत्येक सांख्यिकी संस्था के सामने एक अपरिहार्य दुविधा होती है: अधूरे आँकड़ों के साथ शीघ्रता से प्रकाशन करें, या पूर्ण अभिलेखों के लिए महीनों प्रतीक्षा करें जबकि नीति-निर्माता बिना किसी दिशा के निर्णय लेने को विवश हों।</strong></p>
+<p>बाज़ार, केंद्रीय बैंक और व्यापार यह जानने के लिए दो वर्ष प्रतीक्षा नहीं कर सकते कि आज कारखानों की गतिविधि बढ़ रही है या घट रही है। उन्हें निर्णय लेने में सहायता करने के लिए, सांख्यिकी संस्थाएँ अंतिम तिथि तक प्राप्त रिपोर्टों के अंश के आधार पर प्रारंभिक अनुमान प्रकाशित करती हैं।</p>
+<p>वह पहला प्रकाशन एक सूचित कच्चा प्रारूप होता है। जैसे-जैसे अधिक कारखाने अपने विवरण प्रस्तुत करते हैं, कर प्राप्तियाँ आती हैं, और नमूना सर्वेक्षणों का स्थान अंकेक्षित (ऑडिटेड) वित्तीय पत्रक ले लेते हैं, प्रारंभिक अनुमान की पुनः गणना की जाती है। संशोधन किसी भूल की क्षमा-याचना नहीं है; यह अनुपलब्ध जानकारी का नियत समय पर आगमन है।</p>
+<hr />
+<h2>किसी आँकड़े के तीन चरण</h2>
+<p><strong>कोई आधिकारिक समष्टि आर्थिक आँकड़ा अंतिम रूप से दर्ज होने से पहले तीन स्वाभाविक जीवन चरणों से होकर गुज़रता है।</strong></p>
+<ul>
+<li><strong>अग्रिम अथवा त्वरित अनुमान (एडवांस एस्टीमेट)।</strong> किसी अवधि के समाप्त होने से कुछ सप्ताह पहले या शीघ्र बाद जारी किया जाता है। यह बड़े अंतरालों को भरने के लिए मुख्य रूप से शुरुआती संकेतकों, ऐतिहासिक प्रवृत्तियों और बाह्यवेषण (एक्स्ट्रापोलेशन) पर निर्भर करता है।</li>
+<li><strong>अनंतिम अथवा प्रथम संशोधित अनुमान (प्रोविज़नल एस्टीमेट)।</strong> कुछ महीनों बाद प्रकाशित होता है। प्राथमिक सर्वेक्षण आँकड़ों और प्रशासनिक कर विवरणी का एक बड़ा भाग प्राप्त हो जाता है, जिससे शुरुआती मान्यताओं का स्थान प्रत्यक्ष मापे गए लेन-देन ले लेते हैं।</li>
+<li><strong>अंतिम अथवा मानक अनुमान (फाइनल एस्टीमेट)।</strong> एक से तीन वर्ष बाद प्रकाशित होता है। वार्षिक अंकेक्षित व्यावसायिक रिपोर्ट, राज्य सरकारों के वित्तीय लेखे और अद्यतन जनगणना मानकों को सम्मिलित किया जाता है, जिससे स्थायी ऐतिहासिक अभिलेख तैयार होता है।</li>
+</ul>
+<div class="gd-table-wrap"><table><thead><tr><th>चरण</th><th>समय</th><th>जानकारी का स्रोत</th><th>प्राथमिक उद्देश्य</th></tr></thead><tbody><tr><td>अग्रिम</td><td>कुछ सप्ताह</td><td>शुरुआती संकेतक और प्रवृत्तियाँ</td><td>त्वरित निर्णय प्रक्रिया</td></tr><tr><td>अनंतिम</td><td>कुछ महीने</td><td>प्रत्यक्ष विवरणी और सर्वेक्षण परिणाम</td><td>संचालन की निगरानी</td></tr><tr><td>अंतिम</td><td>1–3 वर्ष</td><td>अंकेक्षित लेखे और पूर्ण जनगणना</td><td>प्रामाणिक ऐतिहासिक अभिलेख</td></tr></tbody></table></div>
+<p><em>ऊपर दिए गए सभी चरण और समय-सीमाएँ मानक सांख्यिकीय प्रथाओं को समझाने के लिए हैं।</em></p>
+<hr />
+<h2>अंतर कैसे उत्पन्न होता है: एक व्यावहारिक उदाहरण</h2>
+<p>*<em>प्रारंभिक आँकड़े इसलिए बदलते हैं क्योंकि देर से आने वाली जानकारी सदा पहले आई जानकारी जैसी नहीं होती (</em>केवल उदाहरण के लिए<em>)।</em>*</p>
+<p>कल्पना कीजिए कि कोई संस्था 250 विनिर्माण केंद्रों के औद्योगिक उत्पादन पर दृष्टि रख रही है। अनंतिम प्रकाशन की अंतिम तिथि तक, केवल 200 केंद्रों ने अपनी रिपोर्ट प्रस्तुत की है, जो ₹500 करोड़ का कुल उत्पादन दर्शाती है। समय पर प्रकाशन करने के लिए, संस्था पिछले ढर्रे के आधार पर अनुमान लगाती है कि शेष 50 केंद्रों ने ₹125 करोड़ का उत्पादन किया होगा, और ₹625 करोड़ का अनंतिम कुल योग घोषित कर देती है।</p>
+<p>तीन महीने बाद, वे 50 शेष रिपोर्टें प्राप्त होती हैं। उन विशिष्ट कारखानों को बिजली संकट का सामना करना पड़ा था और उन्होंने ₹125 करोड़ के स्थान पर केवल ₹85 करोड़ का उत्पादन किया था। सभी 250 केंद्रों का वास्तविक उत्पादन ₹585 करोड़ था।</p>
+<ul>
+<li>अनंतिम उत्पादन: ₹625 करोड़</li>
+<li>वास्तविक दर्ज उत्पादन: ₹585 करोड़</li>
+<li>कुल संशोधन: ₹625 करोड़ − ₹585 करोड़ = ₹40 करोड़ कम</li>
+</ul>
+<p>₹40 करोड़ का यह संशोधन किसी धोखाधड़ी या गणितीय भूल के कारण नहीं हुआ। यह इसलिए हुआ क्योंकि देर से रिपोर्ट भेजने वाले कारखानों की परिस्थितियाँ शीघ्र रिपोर्ट भेजने वालों से भिन्न थीं।</p>
+<hr />
+<h2>विकास दर में दोहरा संशोधन क्यों होता है</h2>
+<p><strong>विकास दर आज के आँकड़े की तुलना पिछले वर्ष के आँकड़े से करती है, जिसका अर्थ है कि किसी भी अवधि में संशोधन होने से सूचित प्रतिशत बदल जाएगा।</strong></p>
+<p>वृद्धि की गणना इस प्रकार की जाती है: (वर्तमान स्तर ÷ पिछला आधार स्तर − 1) × 100। यदि संस्था नए विवरणों के कारण पिछले आधार स्तर को घटाकर संशोधित करती है, तो आज की परिकलित विकास दर स्वतः बढ़ जाती है—भले ही वर्तमान उत्पादन संख्या में एक रुपये का भी परिवर्तन न हुआ हो।</p>
+<p>मान लीजिए कि पिछले वर्ष के उत्पादन को 100 इकाइयों से घटाकर 96 इकाइयाँ संशोधित किया जाता है, जबकि वर्तमान उत्पादन 108 इकाइयों पर ही रहता है (<em>केवल उदाहरण के लिए</em>)। पुराने आधार 100 के अनुसार, वृद्धि 8.0% प्रतीत होती थी। संशोधित आधार 96 के अनुसार, वृद्धि की पुनः गणना 12.5% हो जाती है।</p>
+<p><em>जिज्ञासु पाठकों के लिए: आधार अवधि में होने वाले संशोधन प्रायः यह स्पष्ट करते हैं कि वर्तमान आर्थिक गतिविधि में कोई बदलाव न दिखने पर भी विकास दर की सुर्खी अचानक क्यों उछल जाती है।</em></p>
+<hr />
+<h2>शुरुआती आँकड़े कहाँ भटकाते हैं</h2>
+<ul>
+<li><strong>दिशात्मक पूर्वाग्रह (डायरेक्शनल बायस)।</strong> अर्थव्यवस्था के मोड़ पर—जैसे अचानक मंदी या तीव्र सुधार—प्रारंभिक मॉडल प्रायः यह मान लेते हैं कि पुरानी गति जारी रहेगी। इसका अर्थ है कि मंदी के समय अग्रिम अनुमानों को प्रायः घटाया जाता है और उछाल के समय बढ़ाया जाता है।</li>
+<li><strong>सुर्खियों का स्थायी भ्रम।</strong> समाचार माध्यमों की पट्टियाँ बड़ी उत्तेजना के साथ त्वरित संख्या का प्रसारण करती हैं, किंतु अठारह महीने बाद प्रकाशित होने वाला शांत संशोधन कभी मुख्य पृष्ठ पर स्थान नहीं पाता।</li>
+<li><strong>झूठी सटीकता।</strong> 6.3% के अग्रिम अनुमान को 6.1% से पूरी तरह भिन्न मानना एक ऐसी सटीकता की कल्पना करना है जो प्रारंभिक नमूना सर्वेक्षण गणितीय रूप से कभी नहीं दे सकते।</li>
+</ul>
+<hr />
+<h2>चाय की मेज़ पर वापसी</h2>
+<p>तन्वी अपने टैबलेट पर बनी तालिका की ओर संकेत करती है। "तो वह 7.2% वाली सुर्खी केवल आंशिक सर्वेक्षणों पर आधारित एक कच्चा प्रारूप थी। जब अंकेक्षित लेखे आए, तब 6.4% वास्तविक आँकड़ा बना।"</p>
+<p>सिद्धार्थ अपना प्याला नीचे रखता है। "आगे से जब भी मैं कोई त्वरित आर्थिक आँकड़ा देखूँगा, तो उसे ऋतु की चेतावनी की तरह लूँगा—पत्थर पर लिखी लकीर की तरह नहीं।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब कोई आर्थिक सुर्खी सामने आती है, तो क्या यह संख्या एक अग्रिम अनुमान है, या अंतिम आँकड़े आ चुके हैं?</em></p>
+<p><strong>सीधी बात:</strong> यद्यपि संशोधन किसी प्रारंभिक झलक से पूर्ण ऐतिहासिक अभिलेख तक की स्वाभाविक प्रगति को दर्शाते हैं, वे यह भविष्यवाणी नहीं कर सकते कि अगला प्रारंभिक अनुमान ऊपर संशोधित होगा या नीचे, अथवा उस अंतिम चित्र को स्थिर होने में कितना समय लगेगा।</p>
+<p><strong>टर्मिनल पर देखें:</strong> <a href="/economy/">वृद्धि, जीएसटी, एम्फी आँकड़े</a></p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. सांख्यिकी संस्थाएँ अग्रिम अनुमान क्यों प्रकाशित करती हैं, जबकि वे जानती हैं कि ये संख्याएँ बाद में बदल जाएँगी?</strong></p>
+<ul>
+<li><strong>A.</strong> क्योंकि कानूनन अग्रिम अनुमानों का अंतिम आँकड़ों के समान होना अनिवार्य है</li>
+<li><strong>B.</strong> ताकि नीति-निर्माताओं और बाज़ारों को समय पर संकेत मिल सकें, न कि उन्हें पूर्ण अभिलेखों के लिए महीनों प्रतीक्षा करनी पड़े</li>
+<li><strong>C.</strong> क्योंकि नमूना सर्वेक्षण सदा पूर्ण जनगणना आँकड़ों से अधिक सटीक होते हैं</li>
+<li><strong>D.</strong> यह परखने के लिए कि वास्तविक आँकड़े निश्चित करने से पहले वित्तीय बाज़ार कैसी प्रतिक्रिया देते हैं</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. ताकि नीति-निर्माताओं और बाज़ारों को समय पर संकेत मिल सकें, न कि उन्हें पूर्ण अभिलेखों के लिए महीनों प्रतीक्षा करनी पड़े</strong> — संस्थाओं को गति और पूर्णता के बीच संतुलन साधना पड़ता है। अग्रिम अनुमान समय पर दिशा प्रदान करते हैं, जबकि पूर्ण अंकेक्षित अभिलेखों की प्रतीक्षा करने में महीनों या वर्षों का समय लग सकता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. यदि वर्तमान उत्पादन अपरिवर्तित रहता है किंतु पिछली आधार अवधि को घटाकर संशोधित किया जाता है, तो परिकलित विकास दर पर क्या प्रभाव पड़ेगा?</strong></p>
+<ul>
+<li><strong>A.</strong> परिकलित विकास दर पूरी तरह वैसी ही रहेगी</li>
+<li><strong>B.</strong> परिकलित विकास दर गिरकर शून्य हो जाएगी</li>
+<li><strong>C.</strong> परिकलित विकास दर बढ़ जाएगी</li>
+<li><strong>D.</strong> परिकलित विकास दर की गणना करना असंभव हो जाएगा</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. परिकलित विकास दर बढ़ जाएगी</strong> — विकास दर वर्तमान उत्पादन की तुलना आधार अवधि से करती है। समान वर्तमान स्तर को एक छोटी आधार संख्या से विभाजित करने पर उच्च प्रतिशत वृद्धि दर प्राप्त होती है।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#advance-estimate">अग्रिम अनुमान (एडवांस एस्टीमेट)</a> · <a href="/hi/glossary/#provisional-estimate">अनंतिम अनुमान (प्रोविज़नल एस्टीमेट)</a> · <a href="/hi/glossary/#data-revision">आँकड़ों का संशोधन (डेटा रिवीज़न)</a> · <a href="/hi/glossary/#base-effect">आधार प्रभाव (बेस इफेक्ट)</a> · <a href="/hi/glossary/#statistical-discrepancy">सांख्यिकीय विसंगति (स्टैटिस्टिकल डिस्क्रिपेंसी)</a></li>
+</ul>
+              
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

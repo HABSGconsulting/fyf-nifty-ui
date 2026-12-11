@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>नमूने, अवधियाँ और ओवरलैप: कितना इतिहास पर्याप्त है? | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="आरंभ और अंत की तिथियाँ निष्कर्षों को कैसे झुका देती हैं, रोलिंग अवधियों में साझा इतिहास कैसे जुड़ता है, और बाज़ार के आँकड़े आपको कितने पूरी तरह स्वतंत्र नमूने देते हैं।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/samples-windows-overlap/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/samples-windows-overlap/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/samples-windows-overlap/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · Statistics for Market Data</span>
+              <h1>नमूने, अवधियाँ और ओवरलैप: कितना इतिहास पर्याप्त है?</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> नमूने का आकार और आरंभ-तिथि पूर्वाग्रह · ओवरलैप होती डेटा अवधियाँ · बाज़ार का कितना इतिहास पर्याप्त है</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस गाइड के अंत तक, आप समझ जाएँगे कि आरंभ तिथियाँ बाज़ार के अध्ययनों को क्यों झुका देती हैं, रोलिंग अवधियाँ बड़े नमूने का भ्रम कैसे पैदा करती हैं, और पूरी तरह स्वतंत्र अवधियों की गणना कैसे की जाती है।</em></p>
+<p>सुबह की चाय पर, देवांश अपना लैपटॉप मीरा की ओर घुमाता है। "इस पुराने आँकड़ों की जाँच को देखो। मैंने 121 पाँच-वर्षीय रोलिंग परीक्षण किए, और प्रत्येक लाभ पर समाप्त हुआ। यह 121 स्वतंत्र परीक्षण हैं।"</p>
+<p>मीरा तिथि वाले स्तंभ को ध्यान से देखती है। "तुम्हारा डेटा 15 वर्षों का है। 15 वर्षों में 121 स्वतंत्र पाँच-वर्षीय यात्राएँ कैसे समा सकती हैं?"</p>
+<p>एक स्प्रेडशीट केवल एक सूत्र से 121 पंक्तियाँ बना सकती है, किंतु अंकगणित नया इतिहास नहीं रच सकता। रोलिंग अवधियाँ उन्हीं घटनाओं को दर्जनों बार दोहराती हैं।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="दिखने वाले नमूने बनाम स्वतंत्र इतिहास (15-वर्षीय डेटा)">
+  <title>दिखने वाले नमूने बनाम स्वतंत्र इतिहास (15-वर्षीय डेटा)</title>
+  <desc>15 वर्षों के दौरान ओवरलैपिंग रोलिंग अवधियों से दिखने वाली नमूनों की संख्या बनाम पूरी तरह स्वतंत्र बाज़ार अवधियाँ।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="samples-windows-overlap-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="samples-windows-overlap-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="samples-windows-overlap-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="samples-windows-overlap-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="samples-windows-overlap-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="samples-windows-overlap-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#samples-windows-overlap-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#samples-windows-overlap-hi__blurShadow)"/>
+  </g>
+
+  <g id="samples-windows-overlap-hi__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">दिखने वाले नमूने बनाम स्वतंत्र इतिहास (15-वर्षीय डेटा)</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">121</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">ओवरलैपिंग 5-वर्षीय अवधियाँ (मासिक)</text></g><g><rect x="1160" y="762" width="220" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">3</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">गैर-ओवरलैपिंग 5-वर्षीय खंड</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">15 वर्षों के दौरान ओवरलैपिंग रोलिंग अवधियों से दिखने वाली नमूनों की संख्या बनाम पूरी तरह स्वतंत्र बाज़ार अवधियाँ।</figcaption>
+</figure>
+<h2>बड़ी संख्याओं का भ्रम</h2>
+<p><strong>रोलिंग अवधियों की बड़ी संख्या होना बाज़ार इतिहास का बड़ा नमूना होने जैसा नहीं है।</strong> सामान्य सांख्यिकी में, सिक्के के 120 उछाल 120 स्वतंत्र जानकारियाँ देते हैं। प्रत्येक उछाल को अपने पिछले उछाल के बारे में कुछ भी पता नहीं होता। किंतु वित्तीय रोलिंग अवधियाँ स्वतंत्र सिक्का उछाल की भाँति कार्य नहीं करतीं।</p>
+<p>मान लीजिए आप मासिक बाज़ार मूल्यों का 15 वर्षों का इतिहास लेते हैं (<em>केवल उदाहरण के लिए</em>)। 15 वर्षों में 180 कैलेंडर महीने होते हैं। यदि आप पाँच वर्ष की निवेश अवधि (60 महीने) को ट्रैक करते हैं, तो आपकी पहली खिड़की महीने 1 से महीने 60 तक चलती है। आपकी दूसरी खिड़की केवल एक महीना आगे खिसकती है, जो महीने 2 से महीने 61 तक चलती है।</p>
+<p>आप उस 60 महीने के ढाँचे को तब तक आगे खिसका सकते हैं जब तक कि महीना 121 से महीना 180 न आ जाए। इससे ठीक 121 रोलिंग अवधियाँ बनती हैं:</p>
+<p>180 − 60 + 1 = 121</p>
+<p>एक जाँच रिपोर्ट गर्व से N = 121 घोषित करेगी। यह बहुत बड़ा डेटा दिखता है। वास्तव में, यह उसी 15-वर्षीय समष्टि आर्थिक कहानी के 121 दृश्य मात्र हैं।</p>
+<hr />
+<h2>ओवरलैप का जाल: 59 महीनों की साझेदारी</h2>
+<p><strong>लगातार चलने वाली रोलिंग अवधियाँ अपने मूल डेटा का लगभग पूरा भाग साझा करती हैं।</strong> खिड़की 1 और खिड़की 2 दोनों में महीने 2 से 60 तक का डेटा शामिल है। 60 महीनों में से 59 महीने पूरी तरह एक समान हैं।</p>
+<p>इसका अर्थ है कि 59 ÷ 60, अर्थात खिड़की 2 का लगभग 98.3% डेटा, खिड़की 1 की हूबहू प्रतिलिपि है। यदि महीने 30 में बाज़ार में भारी गिरावट या बड़ा आर्थिक उछाल आता है, तो वह अकेली घटना केवल एक बार नहीं दिखती। वह लगातार 60 रोलिंग अवधियों के भीतर दिखाई देती है।</p>
+<div class="gd-table-wrap"><table><thead><tr><th>विशेषता</th><th>पूरी तरह स्वतंत्र नमूने</th><th>रोलिंग अवधियाँ (मासिक बदलाव)</th></tr></thead><tbody><tr><td>5-वर्षीय अवधियों के 15 वर्ष</td><td>3 अवधियाँ (वर्ष 1–5, 6–10, 11–15)</td><td>121 ओवरलैप होती खिड़कियाँ</td></tr><tr><td>साथ वाले परीक्षणों के बीच साझा डेटा</td><td>0%</td><td>लगभग 98.3% (60 में से 59 महीने)</td></tr><tr><td>केवल एक संकट का प्रभाव</td><td>1 नमूने पर प्रभाव डालता है</td><td>60 अवधियों में गूँजता है</td></tr><tr><td>सांख्यिकीय स्वतंत्रता</td><td>उच्च</td><td>पड़ोसियों के बीच शून्य</td></tr></tbody></table></div>
+<p>जब कोई रणनीति 121 रोलिंग अवधियों में सफल होती है, तो इसका अर्थ यह नहीं कि आप बाज़ार के 121 भिन्न काल से सुरक्षित निकले हैं। आप केवल एक 15-वर्षीय काल से गुज़रे हैं जिसे 121 टुकड़ों में काटा गया था।</p>
+<hr />
+<h2>पूरी तरह स्वतंत्र खंडों की गिनती</h2>
+<p><strong>अपने वास्तविक नमूने का आकार जानने के लिए, अपने कुल कैलेंडर इतिहास को अपनी खिड़की की लंबाई से विभाजित करें।</strong> यदि आपके पास 15 वर्षों के आँकड़े हैं और आप 5-वर्षीय परिणामों का मूल्यांकन करते हैं, तो आपके पास बिना ओवरलैप वाले ठीक 3 खंड हैं: 15 ÷ 5 = 3।</p>
+<p>तीन एक अत्यंत छोटा नमूना है। किसी भी वैज्ञानिक क्षेत्र में, तीन घटनाओं का नमूना केवल एक अनंतिम परिकल्पना बनाने के लिए भी बस पर्याप्त होता है, किसी निश्चित निष्कर्ष की घोषणा तो दूर की बात है। यदि आप बाज़ार के 30 वर्षों के इतिहास में 10-वर्षीय निवेश अवधि का परीक्षण करते हैं, तो आपके पास सैकड़ों परीक्षण नहीं हैं; आपके पास केवल 30 ÷ 10 = 3 स्वतंत्र दशक हैं।</p>
+<p>रोलिंग अवधियाँ फिर भी उपयोगी हैं क्योंकि वे पथ-निर्भरता दिखाती हैं: वे दर्शाती हैं कि कोई परिणाम इस बात पर कितना निर्भर करता है कि आपने ठीक किस महीने में प्रवेश किया था। किंतु वे एक ही समयरेखा के भीतर निरंतरता को दर्शाती हैं, कई भिन्न समयरेखाओं में सांख्यिकीय दोहराव को नहीं।</p>
+<hr />
+<h2>आरंभ-तिथि और अंत-तिथि का पूर्वाग्रह</h2>
+<p><strong>बिंदु-से-बिंदु की तुलना अपनी दो सीमा-तिथियों के स्वभाव की बंधक होती है।</strong> यदि कोई विश्लेषक बाज़ार के किसी बड़े घबराहट वाले निचले स्तर से शुरुआत करके और आर्थिक विस्तार के चरम शिखर पर समाप्त करते हुए 10-वर्षीय इक्विटी प्रतिफल मापता है, तो वार्षिक प्रतिफल असाधारण दिखाई देगा।</p>
+<p>आरंभ तिथि को केवल चार महीने पीछे पिछले शिखर पर खिसका दें, और परिकलित प्रतिफल कई प्रतिशत अंक गिर सकता है। यही आरंभ-तिथि पूर्वाग्रह है। जब भी कोई एक सुंदर तालिका प्रस्तुत करके दिखाए कि किसी संपत्ति ने पाँच या दस वर्षों में एक विशिष्ट प्रतिफल दिया, तो पूछें कि यदि आप आरंभ तिथि को छह महीने आगे या पीछे खिसका दें तो क्या होगा। यदि निष्कर्ष में भारी बदलाव आता है, तो वह परिणाम कैलेंडर का एक संयोग था, संपत्ति का कोई स्थायी गुण नहीं।</p>
+<hr />
+<h2>नमूने का आकार क्या ठीक नहीं कर सकता</h2>
+<ul>
+<li><strong>झूठी सांख्यिकीय सार्थकता।</strong> 500 ओवरलैपिंग अवधियाँ बनाने से 500 स्वतंत्र परीक्षणों जैसा सांख्यिकीय भरोसा नहीं मिलता; इसमें मानक त्रुटियों को बहुत कम करके आँका जाता है।</li>
+<li><strong>काल की अनदेखी।</strong> यदि 20 वर्षों का नमूना पूरी तरह से घटती ब्याज दरों के वैश्विक माहौल में था, तो उसके भीतर की सभी 180 रोलिंग पाँच-वर्षीय अवधियाँ उस अकेले संरचनात्मक सहारे को साझा करती हैं।</li>
+<li><strong>अंतिम बिंदु का प्रभाव।</strong> अंतिम महीने में अचानक 20% की बाज़ार गिरावट हर उस रोलिंग खिड़की को नीचे खींच देगी जो संयोग से उसी महीने समाप्त होती है।</li>
+<li><strong>जीवित रहने वालों का पूर्वाग्रह।</strong> आज की सफल कंपनियों पर परीक्षण करने से वे व्यवसाय छूट जाते हैं जो उन्हीं अवधियों के दौरान असफल होकर समाप्त हो गए।</li>
+</ul>
+<hr />
+<h2>देवांश की स्प्रेडशीट पर वापसी</h2>
+<p>देवांश अपनी स्प्रेडशीट के सूत्रों पर क्लिक करता है। "खिड़की 1 खिड़की 2 के साथ 59 महीने साझा करती है। यदि महीने 24 में भारी बढ़त आई, तो उसने दोनों पंक्तियों को ऊपर उठा दिया।"</p>
+<p>मीरा सिर हिलाती है। "उसने लगातार 60 पंक्तियों को उठाया। तुम्हारे पास 121 प्रमाण नहीं हैं। तुम्हारे पास तीन पाँच-वर्षीय खंड हैं जिन्हें 121 अलग वस्त्र पहना दिए गए हैं।"</p>
+<p>देवांश परीक्षण वाला टैब बंद कर देता है। "तो 121 रोलिंग चरण मेरे प्रवेश के समय की जाँच करते हैं, किंतु रणनीति की वास्तविक जाँच केवल कई दशक ही कर सकते हैं।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब कोई चार्ट सैकड़ों रोलिंग अवधियों का दावा करता है, तो डेटा ने वास्तव में कितनी पूरी तरह अलग, बिना ओवरलैप वाली अवधियों को देखा है?</em></p>
+<p><strong>सीधी बात:</strong> रोलिंग अवधियाँ यह उजागर करती हैं कि आपके परिणाम आपके प्रवेश के महीने के भाग्य पर कितने निर्भर हैं, किंतु वे बाज़ार का नया इतिहास नहीं बना सकतीं और न ही एक 15-वर्षीय आर्थिक चक्र को दर्जनों स्वतंत्र परीक्षणों में बदल सकती हैं।</p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. 121 रोलिंग पाँच-वर्षीय अवधियों वाला 15-वर्ष का डेटा 121 स्वतंत्र सांख्यिकीय परीक्षण प्रदान करने में असमर्थ क्यों रहता है?</strong></p>
+<ul>
+<li><strong>A.</strong> क्योंकि शेयर बाज़ार यादृच्छिक सौदों के क्रम पर कार्य करते हैं।</li>
+<li><strong>B.</strong> क्योंकि लगातार चलने वाली मासिक अवधियाँ 60 में से 59 महीनों का एक समान बाज़ार इतिहास साझा करती हैं।</li>
+<li><strong>C.</strong> क्योंकि रोलिंग रिटर्न में लाभांश पुनर्निवेश को शामिल नहीं किया जा सकता।</li>
+<li><strong>D.</strong> क्योंकि इक्विटी सूचकांक के लिए गणना पूरी करने हेतु पाँच वर्ष बहुत छोटा समय है।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. क्योंकि लगातार चलने वाली मासिक अवधियाँ 60 में से 59 महीनों का एक समान बाज़ार इतिहास साझा करती हैं।</strong> — लगातार चलने वाली मासिक 5-वर्षीय अवधियाँ 60 में से 59 महीने (अपने डेटा का लगभग 98.3%) साझा करती हैं। कोई एक घटना नया प्रमाण बनने के बजाय दर्जनों अवधियों में गूँजती रहती है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. बाज़ार के 30 वर्षों के इतिहास में पूरी तरह से बिना ओवरलैप वाली 10-वर्षीय कितनी अवधियाँ होती हैं?</strong></p>
+<ul>
+<li><strong>A.</strong> 241 अवधियाँ</li>
+<li><strong>B.</strong> 30 अवधियाँ</li>
+<li><strong>C.</strong> 3 अवधियाँ</li>
+<li><strong>D.</strong> 10 अवधियाँ</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. 3 अवधियाँ</strong> — कुल कैलेंडर इतिहास को अवधि की लंबाई से विभाजित करने पर (30 ÷ 10 = 3) ठीक 3 पूरी तरह से स्वतंत्र, बिना ओवरलैप वाली अवधियाँ प्राप्त होती हैं।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. ऐतिहासिक प्रदर्शन अध्ययनों में आरंभ-तिथि पूर्वाग्रह क्या है?</strong></p>
+<ul>
+<li><strong>A.</strong> वह विकृति जो तब उत्पन्न होती है जब कोई विश्लेषण किसी असामान्य चरम शिखर या निचले स्तर से आरंभ होकर परिणामों को भारी रूप से झुका देता है।</li>
+<li><strong>B.</strong> पुराने आँकड़ों की जाँच को सदा जनवरी के पहले कारोबारी दिन से ही आरंभ करने की अनिवार्यता।</li>
+<li><strong>C.</strong> पृथक और समेकित सूचकांक लेखांकन को मिलाने की गणितीय भूल।</li>
+<li><strong>D.</strong> म्यूचुअल फंड प्रबंधकों द्वारा केवल उछाल के बाज़ार में नई योजनाएँ आरंभ करने की प्रवृत्ति।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>A. वह विकृति जो तब उत्पन्न होती है जब कोई विश्लेषण किसी असामान्य चरम शिखर या निचले स्तर से आरंभ होकर परिणामों को भारी रूप से झुका देता है।</strong> — आरंभ-तिथि पूर्वाग्रह तब होता है जब कोई विशिष्ट प्रारंभिक बिंदु (जैसे बाज़ार की घबराहट का निचला स्तर या सट्टेबाज़ी का शिखर) दीर्घकालिक प्रतिफल के आँकड़ों को मनमाने ढंग से बढ़ा या घटा देता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. यदि रोलिंग अवधियाँ स्वतंत्र नमूने प्रदान नहीं करती हैं, तो उनके अध्ययन का मुख्य लाभ क्या है?</strong></p>
+<ul>
+<li><strong>A.</strong> वे गणितीय रूप से सुनिश्चित करती हैं कि भविष्य के प्रतिफल ऐतिहासिक मध्यिका से मेल खाएंगे।</li>
+<li><strong>B.</strong> वे तीन वर्ष से अधिक के व्यवसायी डेटा को एकत्र करने की आवश्यकता समाप्त कर देती हैं।</li>
+<li><strong>C.</strong> वे पथ-निर्भरता को उजागर करती हैं और दर्शाती हैं कि परिणामों का फैलाव प्रवेश के समय पर कितना निर्भर करता है।</li>
+<li><strong>D.</strong> वे इक्विटी मूल्य सूचकांकों को स्वचालित रूप से मुद्रास्फीति-समायोजित कुल प्रतिफल में बदल देती हैं।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. वे पथ-निर्भरता को उजागर करती हैं और दर्शाती हैं कि परिणामों का फैलाव प्रवेश के समय पर कितना निर्भर करता है।</strong> — रोलिंग अवधियाँ सर्वोत्तम, मध्यिका और सबसे खराब ऐतिहासिक आरंभ तिथियों के बीच का फैलाव दिखाकर आरंभ-तिथि संवेदनशीलता और पथ-निर्भरता को प्रदर्शित करती हैं।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/rolling-returns-and-sip-xirr/">Why Rolling Returns and SIP XIRR Give a Fuller Picture</a> · <a href="/hi/guides/cost-of-missing-best-days/">Why the Market's Best and Worst Days Often Cluster Together</a> · <a href="/hi/guides/reading-historical-ranges/">How to Read Historical Ranges Without Turning Them Into Forecasts</a> · <a href="/hi/guides/rsi-tail-days-streaks-weekdays/">RSI, Tail Days, Streaks, and Weekday Claims</a></li>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#rolling-returns">रोलिंग रिटर्न</a> · <a href="/hi/glossary/#sample-size">नमूने का आकार</a> · <a href="/hi/glossary/#start-date-bias">आरंभ-तिथि पूर्वाग्रह</a> · <a href="/hi/glossary/#path-dependency">पथ-निर्भरता</a> · <a href="/hi/glossary/#degrees-of-freedom">स्वतंत्रता की कोटि</a></li>
+</ul>
+              <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/rolling-returns-and-sip-xirr/">रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं</a><a class="gd-pill" href="/hi/guides/cost-of-missing-best-days/">बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं</a><a class="gd-pill" href="/hi/guides/reading-historical-ranges/">ऐतिहासिक सीमाएँ को भविष्यवाणी बनाए बिना कैसे पढ़ें</a><a class="gd-pill" href="/hi/guides/rsi-tail-days-streaks-weekdays/">RSI, बड़े चाल वाले दिन, लगातार सत्र और वार-आधारित दावे</a></div></div>
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

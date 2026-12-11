@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>प्रतिशत, प्रतिशत अंक और बेसिस पॉइंट्स | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="8% से 6% की गिरावट 2 प्रतिशत अंक, 25% की कमी और 200 बेसिस पॉइंट्स कैसे है, और इन्हें अलग रखकर आप अपनी गणनाओं को कैसे सुरक्षित रख सकते हैं।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/percent-percentage-points-basis-points/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/percent-percentage-points-basis-points/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/percent-percentage-points-basis-points/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · Numbers and the Maths of Money</span>
+              <h1>प्रतिशत, प्रतिशत अंक और बेसिस पॉइंट्स</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> बेसिस पॉइंट्स (Bps) की समझ (100 bps = 1%) · तुलनात्मक बनाम पूर्ण प्रतिशत बदलाव · बेसिस पॉइंट्स में ब्याज दर कटौती</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-10</span>
+              </div>
+              
+              <p><em>इस पाठ के अंत तक, आप प्रतिशत बदलाव और प्रतिशत अंक के बदलाव के बीच का महत्वपूर्ण अंतर, बेसिस पॉइंट्स क्या मापते हैं, और इन्हें आपस में मिलाने से वित्तीय गणनाएँ कैसे बिगड़ती हैं, यह भली-भाँति समझ जाएँगे।</em></p>
+<p>रविवार की सुबह, मीरा अपनी कॉफ़ी की चुस्की लेते हुए व्यापारिक समाचार-पत्र की ओर संकेत करती है। "ऋण ब्याज दर का यह शीर्षक देखो," वह कहती है। "ब्याज दरें 8% से घटकर 6% हो गईं, और संवाददाता इसे 2% की गिरावट बता रहा है।" उसके भाई देव ने लैपटॉप पर लिखना रोक दिया। "रुको। यदि ₹1 लाख पर तुम्हारा ब्याज पहले ₹8,000 था और अब ₹6,000 है, तो तुम्हारे ब्याज का भार वास्तव में एक-चौथाई घटा है, न कि केवल 2%।"</p>
+<p>दोनों संख्याएँ एक ही घटना को दर्शाती हैं, फिर भी एक 2% कहती है और दूसरी 25%। इन दोनों को आपस में मिला देने से ऋण, कर और निवेश संग्रह के प्रतिफल में छोटी सी दरों का बदलाव बहुत बड़ी भूल में बदल जाता है।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="8% से 6% के बदलाव को व्यक्त करने की तुलना">
+  <title>8% से 6% के बदलाव को व्यक्त करने की तुलना</title>
+  <desc>8% से 6% की गिरावट को व्यक्त करने के तीन तरीके: इकाइयाँ और उनके अर्थ कैसे भिन्न हैं।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="percent-percentage-points-basis-points-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="percent-percentage-points-basis-points-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="percent-percentage-points-basis-points-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="percent-percentage-points-basis-points-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="percent-percentage-points-basis-points-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="percent-percentage-points-basis-points-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#percent-percentage-points-basis-points-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#percent-percentage-points-basis-points-hi__blurShadow)"/>
+  </g>
+
+  <g id="percent-percentage-points-basis-points-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">8% से 6% के बदलाव को व्यक्त करने की तुलना</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">प्रतिशत अंक (pp): 2 pp</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">तुलनात्मक प्रतिशत (%): −25%</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">बेसिस पॉइंट्स (bps): 200 bps</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">प्रतिशत अंक (pp): सीधी अंकगणितीय घटौती (8 − </text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">तुलनात्मक प्रतिशत (%): आनुपातिक गिरावट ((8 −</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">बेसिस पॉइंट्स (bps): वित्तीय रूप से स्पष्ट इ</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">8% से 6% की गिरावट को व्यक्त करने के तीन तरीके: इकाइयाँ और उनके अर्थ कैसे भिन्न हैं।</figcaption>
+</figure>
+<h2>पूर्ण अंतर बनाम तुलनात्मक बदलाव</h2>
+<p><strong>जब कोई संख्या जो पहले से ही प्रतिशत में हो और उसमें बदलाव आए, तो एक साथ दो पूरी तरह से अलग माप सामने आते हैं।</strong> एक माप दोनों संख्याओं के बीच का सीधा अंकगणितीय अंतर होता है। दूसरा माप उस आधार की तुलना में हुआ संकुचन या फैलाव होता है जहाँ से आपने शुरुआत की थी।</p>
+<p>8% से 6% के बदलाव को देखें (<em>केवल उदाहरण के लिए</em>):</p>
+<ul>
+<li><strong>प्रतिशत अंक (pp):</strong> 8 − 6 = 2 प्रतिशत अंक। यह पुरानी दर और नई दर के बीच का सीधा अंकगणितीय अंतर है।</li>
+<li><strong>प्रतिशत बदलाव (%):</strong> (8 − 6) ÷ 8 = 2 ÷ 8 = 0.25, अर्थात 25% की तुलनात्मक गिरावट। यह मापता है कि प्रारंभिक आधार के अनुपात में दर कितनी घटी है।</li>
+</ul>
+<p>इस बदलाव को "2% की गिरावट" कहना तकनीकी रूप से अनुचित है। 8% की ब्याज दर पर वास्तविक 2% की कटौती केवल 0.16 प्रतिशत अंक घटाएगी (8 × 0.02 = 0.16), जिससे दर घटकर 7.84% होगी, न कि 6.00%।</p>
+<hr />
+<h2>रुपयों की वास्तविक स्थिति</h2>
+<p><strong>वास्तविक रुपयों से गणना की जाँच करने पर यह अंतर शीघ्र स्पष्ट हो जाता है।</strong> मान लीजिए आपने साधारण वार्षिक ब्याज पर ₹1,00,000 का ऋण लिया है (<em>केवल उदाहरण के लिए</em>)।</p>
+<div class="gd-table-wrap"><table><thead><tr><th>चरण</th><th>दर</th><th>देय वार्षिक ब्याज</th><th>गणना</th></tr></thead><tbody><tr><td>प्रारंभिक स्थिति</td><td>8%</td><td>₹8,000</td><td>₹1,00,000 × 0.08</td></tr><tr><td>वास्तविक 2% कटौती</td><td>7.84%</td><td>₹7,840</td><td>₹8,000 − (₹8,000 × 0.02)</td></tr><tr><td>2 प्रतिशत अंक की कटौती</td><td>6.00%</td><td>₹6,000</td><td>₹1,00,000 × 0.06</td></tr></tbody></table></div>
+<p>दूसरी और तीसरी पंक्ति के अंतर पर ध्यान दें। 2% की कटौती से आपको वार्षिक ब्याज में ₹160 की बचत होती है। 2 प्रतिशत अंक की कटौती से आपको वार्षिक ब्याज में ₹2,000 की बचत होती है। ₹160 और ₹2,000 के बीच का अंतर बारह गुना से भी अधिक है। जब कोई "प्रतिशत अंक" के स्थान पर केवल "%" का प्रयोग करता है, तो वह बदलाव के वास्तविक प्रभाव को बहुत कम करके आँकता है।</p>
+<hr />
+<h2>बेसिस पॉइंट का प्रवेश</h2>
+<p><strong>वित्तीय बाज़ारों ने इस भ्रम को पूरी तरह समाप्त करने के लिए बेसिस पॉइंट्स की रचना की।</strong> क्योंकि बातचीत में "शून्य दशमलव दो पाँच प्रतिशत" कहना उलझन पैदा कर सकता है, इसलिए व्यापारी और केंद्रीय बैंक 1 प्रतिशत अंक को 100 बराबर भागों में बाँटते हैं जिन्हें <strong>बेसिस पॉइंट्स</strong> कहा जाता है, इसे संक्षेप में <strong>bps</strong> लिखते हैं और "बिप्स" बोलते हैं।</p>
+<ul>
+<li><strong>100 bps = 1.00 प्रतिशत अंक = 1%</strong></li>
+<li><strong>50 bps = 0.50 प्रतिशत अंक = 0.5%</strong></li>
+<li><strong>25 bps = 0.25 प्रतिशत अंक = 0.25%</strong></li>
+<li><strong>1 bp = 0.01 प्रतिशत अंक = 0.01%</strong></li>
+</ul>
+<p>देव और मीरा के ऋण पर वापस लौटें: 2 प्रतिशत अंक की गिरावट ठीक 200 बेसिस पॉइंट्स के बराबर होती है। जब किसी नीतिगत घोषणा में कहा जाता है कि मानक उधार दर में "25 बेसिस पॉइंट्स" की कटौती की गई है, तो आप शीघ्र समझ जाते हैं कि 6.50% की दर अब 6.25% हो गई है (6.50 − 0.25 = 6.25)। इसमें इस बात का कोई संशय नहीं रहता कि कटौती तुलनात्मक थी या पूर्ण अंकगणितीय।</p>
+<hr />
+<h2>बढ़ोतरी की दिशा: आधार की विषमता</h2>
+<p><strong>प्रतिशत में आधार की विषमता की समस्या भी होती है, जबकि प्रतिशत अंक और बेसिस पॉइंट्स दोनों दिशाओं में एक समान रहते हैं।</strong> यदि ब्याज दर 5% से बढ़कर 6% हो जाती है, तो यह 1 प्रतिशत अंक (या 100 bps) बढ़ती है। तुलनात्मक रूप में, यह 20% की छलांग है ((6 − 5) ÷ 5 = 1 ÷ 5 = 0.20)।</p>
+<p>यदि यह बाद में 6% से वापस 5% पर आ जाती है, तो यह उसी 1 प्रतिशत अंक (100 bps) से गिरती है। किंतु तुलनात्मक प्रतिशत के संदर्भ में, यह केवल 16.67% घटी ((6 − 5) ÷ 6 = 1 ÷ 6 = 0.1667)। बेसिस पॉइंट्स दिशा पर ध्यान दिए बिना प्रत्येक कदम को पूरी निष्पक्षता से मापते हैं, क्योंकि उनका आधार कभी नहीं बदलता।</p>
+<hr />
+<h2>जहाँ यह समझ धोखा दे सकती है</h2>
+<ul>
+<li><strong>व्यय अनुपात और शुल्क का भार:</strong> निवेश शुल्क का 0.5% से बढ़कर 1.0% होना "आधा प्रतिशत अधिक" कहने पर साधारण लग सकता है, किंतु वास्तव में शुल्क 100% बढ़ गया है (शुल्क का दोगुना होना) और 50 बेसिस पॉइंट्स बढ़ चुका है।</li>
+<li><strong>कर की दरों में समायोजन:</strong> यदि लाभांश वितरण कर 10% से बढ़कर 12% हो जाता है, तो यह 2 प्रतिशत अंक की वृद्धि है, किंतु उस भुगतान पर आपके कर का भार 20% बढ़ चुका है।</li>
+<li><strong>छोटे आधार तुलनात्मक बदलाव को बहुत बड़ा दिखाते हैं:</strong> 0.10% से 0.20% का बदलाव केवल 10 बेसिस पॉइंट्स है, फिर भी यह 100% की वृद्धि दर्शाता है। यदि पूर्ण संदर्भ के बिना केवल तुलनात्मक प्रतिशत बताया जाए तो यह समाचारों में अनावश्यक घबराहट पैदा कर सकता है।</li>
+<li><strong>बोलचाल का संक्षिप्त रूप:</strong> लोग प्रायः बातचीत में "अंक" शब्द छोड़ देते हैं और कहते हैं कि "दरें 1% बढ़ गईं", जबकि उनका आशय दर का 7% से 8% होना होता है। इससे सटीक गणना करने वालों में भ्रम पैदा होता है।</li>
+</ul>
+<hr />
+<h2>बालकनी की बातचीत पर वापसी</h2>
+<p>देव ने कलम से मेज पर हल्की थाप दी। "तो जब समाचार-पत्र 2% कहता है, तो उसका वास्तविक अर्थ 200 बेसिस पॉइंट्स या 2 प्रतिशत अंक होता है।" मीरा अपने ऋण विवरण को देखते हुए मुस्कुराई। "और इसे केवल 2% कहने से मेरे ब्याज बिल में मिली 25% की राहत बहुत छोटी सी लगने लगी थी।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब कोई ब्याज दर या शुल्क में प्रतिशत बदलाव का उल्लेख करता है, तो क्या वह दोनों संख्याओं के बीच का अंकगणितीय अंतर बता रहा है, या प्रारंभिक आधार से हुआ तुलनात्मक बदलाव?</em></p>
+<p><strong>सीधी बात:</strong> प्रतिशत अंक और बेसिस पॉइंट्स के बीच अंकगणितीय अंतर की समझ पिछले बयानों और बिलों को स्पष्ट कर देती है, किंतु यह इस बात का पूर्वानुमान नहीं लगा सकती कि भविष्य में दरें या व्यय किस दिशा में बदलेंगे।</p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. यदि किसी निवेश संग्रह का वार्षिक शुल्क 1.0% से बढ़कर 1.5% हो जाता है, तो कौन सा कथन उचित है?</strong></p>
+<ul>
+<li><strong>A.</strong> शुल्क में 0.5% और 5 बेसिस पॉइंट्स की वृद्धि हुई।</li>
+<li><strong>B.</strong> शुल्क में 0.5 प्रतिशत अंक और 50 बेसिस पॉइंट्स की वृद्धि हुई।</li>
+<li><strong>C.</strong> शुल्क में 50 प्रतिशत अंक और 0.5% की वृद्धि हुई।</li>
+<li><strong>D.</strong> शुल्क में 5 बेसिस पॉइंट्स और 50% की वृद्धि हुई।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. शुल्क में 0.5 प्रतिशत अंक और 50 बेसिस पॉइंट्स की वृद्धि हुई।</strong> — सीधा अंकगणितीय अंतर 1.5 − 1.0 = 0.5 प्रतिशत अंक है, जो कि 50 बेसिस पॉइंट्स (0.5 × 100) के बराबर है। तुलनात्मक वृद्धि (1.5 − 1.0) ÷ 1.0 = 50% है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. एक केंद्रीय बैंक अपनी मानक नीतिगत दर 6.50% से 50 बेसिस पॉइंट्स घटाता है। नई नीतिगत दर क्या है?</strong></p>
+<ul>
+<li><strong>A.</strong> 6.45%</li>
+<li><strong>B.</strong> 3.25%</li>
+<li><strong>C.</strong> 6.00%</li>
+<li><strong>D.</strong> 5.50%</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. 6.00%</strong> — क्योंकि 100 बेसिस पॉइंट्स 1 प्रतिशत अंक के बराबर होते हैं, इसलिए 50 बेसिस पॉइंट्स 0.50 प्रतिशत अंक के बराबर हैं। 6.50% में से 0.50 घटाने पर 6.00% प्राप्त होता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. वित्तीय विशेषज्ञ ब्याज दरों के बदलाव को केवल प्रतिशत के बजाय बेसिस पॉइंट्स में क्यों व्यक्त करते हैं?</strong></p>
+<ul>
+<li><strong>A.</strong> बेसिस पॉइंट्स वार्षिक अवधि में चक्रवृद्धि प्रतिफल की गणना स्वतः कर देते हैं।</li>
+<li><strong>B.</strong> कंपनी लेखा नियमों के अंतर्गत बेसिस पॉइंट्स का उपयोग कानूनी रूप से अनिवार्य है।</li>
+<li><strong>C.</strong> बेसिस पॉइंट्स पूर्ण अंक बदलाव और तुलनात्मक प्रतिशत बदलाव के बीच के संशय को समाप्त करते हैं।</li>
+<li><strong>D.</strong> बेसिस पॉइंट्स मुद्रास्फीति के बदलावों को स्वतः समायोजित कर लेते हैं।</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>C. बेसिस पॉइंट्स पूर्ण अंक बदलाव और तुलनात्मक प्रतिशत बदलाव के बीच के संशय को समाप्त करते हैं।</strong> — '1% बदलाव' कहने का अर्थ वर्तमान दर को 0.01 से गुणा करना भी हो सकता है या 1.00 प्रतिशत अंक जोड़ना भी। बेसिस पॉइंट्स इस संशय को पूरी तरह समाप्त कर देते हैं।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. यदि कर की दर 20% से बढ़कर 25% हो जाती है, तो प्रतिशत अंक का बदलाव और तुलनात्मक प्रतिशत बदलाव क्या हैं?</strong></p>
+<ul>
+<li><strong>A.</strong> 5 प्रतिशत अंक और 25% की वृद्धि</li>
+<li><strong>B.</strong> 5% की वृद्धि और 20 प्रतिशत अंक</li>
+<li><strong>C.</strong> 25 प्रतिशत अंक और 5% की वृद्धि</li>
+<li><strong>D.</strong> 500 बेसिस पॉइंट्स और 20% की वृद्धि</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>A. 5 प्रतिशत अंक और 25% की वृद्धि</strong> — सीधा अंकगणितीय अंतर 25 − 20 = 5 प्रतिशत अंक (500 bps) है। तुलनात्मक वृद्धि (25 − 20) ÷ 20 = 5 ÷ 20 = 25% है।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/absolute-cagr-xirr/">How to Read a Return: Absolute, CAGR, and XIRR</a> · <a href="/hi/guides/direction-vs-width-market-temperament/">Direction vs Width: Why 'Elevated Swings' Doesn't Mean a Falling Market</a> · <a href="/hi/guides/real-returns-inflation/">Real Returns: What Inflation Does to ₹1 Lakh</a></li>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#percentage-point">प्रतिशत अंक</a> · <a href="/hi/glossary/#basis-point">बेसिस पॉइंट</a> · <a href="/hi/glossary/#relative-change">तुलनात्मक बदलाव</a> · <a href="/hi/glossary/#absolute-change">पूर्ण बदलाव</a> · <a href="/hi/glossary/#base-asymmetry">आधार की विषमता</a></li>
+</ul>
+              <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/absolute-cagr-xirr/">प्रतिफल कैसे पढ़ें: पूर्ण प्रतिफल, CAGR और XIRR</a><a class="gd-pill" href="/hi/guides/direction-vs-width-market-temperament/">दिशा बनाम विस्तार: &#x27;उच्च उतार-चढ़ाव&#x27; का अर्थ गिरता बाज़ार क्यों नहीं है</a><a class="gd-pill" href="/hi/guides/real-returns-inflation/">वास्तविक प्रतिफल: महँगाई ₹1 लाख के साथ क्या करती है</a></div></div>
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

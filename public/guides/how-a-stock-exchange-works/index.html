@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How a Stock Exchange Works: From Order to Settlement | Guides · Fund Your Freedom</title>
+  <meta name="description" content="How a trade travels from your phone to an exchange order book, through clearing and netting, to final settlement in your demat account.">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/how-a-stock-exchange-works/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets &amp; Economy logo" width="42" height="42">
+        <span>
+          Markets &amp; Economy
+          <span class="fyf-brand-sub">by Fund Your Freedom</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/economy/">Economy</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/how-a-stock-exchange-works/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/how-a-stock-exchange-works/" lang="hi" aria-current="false">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose">
+          <span class="duck-kicker">Concepts · Market Structure and Valuation</span>
+          <h1>How a Stock Exchange Works: From Order to Settlement</h1>
+          <p class="gd-also-covers"><strong>Also covers:</strong> Order Matching &amp; Clearing · T+1 Trade Settlement in India · Role of NSE, BSE and Clearing Corporations</p>
+          <div class="duck-meta">
+            <span>View live: <a href="/guides/">Guides Hub</a></span>
+            <span>·</span>
+            <span>Reviewed 2026-12-10</span>
+          </div>
+          
+          <p><em>By the end of this guide, you will know what happens when you press buy or sell, who ensures the other side delivers, and how a trade moves from order match to settled shares.</em></p>
+<p>At an office chai break, Arjun checks his phone. "I tapped buy at 10:15 AM, and my app said executed instantly. So the shares are mine now, right?"</p>
+<p>Meera takes a sip. "The price was locked instantly. But the shares aren't in your demat account yet."</p>
+<p>A screen confirmation feels like a completed purchase, yet the journey across the financial plumbing has barely begun.</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Lifecycle of a Stock Trade in India">
+  <title>Lifecycle of a Stock Trade in India</title>
+  <desc>The four main stages a stock trade moves through from submission to final ownership.</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="how-a-stock-exchange-works-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="how-a-stock-exchange-works-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="how-a-stock-exchange-works-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="how-a-stock-exchange-works-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="how-a-stock-exchange-works-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="how-a-stock-exchange-works-en__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#how-a-stock-exchange-works-en__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#how-a-stock-exchange-works-en__blurShadow)"/>
+  </g>
+
+  <g id="how-a-stock-exchange-works-en__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">Lifecycle of a Stock Trade in India</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Order Matching</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">Broker routes buy/sell</text><text x="375" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">orders to NSE/BSE</text><text x="375" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">matching engine to</text><text x="375" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">execute on price-time</text><text x="375" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">priority.</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Novation</text><text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">Clearing corporation</text><text x="765" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">steps in as central</text><text x="765" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">counterparty,</text><text x="765" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">guaranteeing the trade</text><text x="765" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">for both sides.</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Netting</text><text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">All buy and sell</text><text x="1155" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">obligations across</text><text x="1155" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">members are netted down</text><text x="1155" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">to a single cash and</text><text x="1155" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">share balance.</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">T+1 Settlement</text><text x="1545" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">Cash transfers through</text><text x="1545" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">clearing banks and</text><text x="1545" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">electronic shares credit</text><text x="1545" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">to your demat via NSDL or</text><text x="1545" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">CDSL.</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">The four main stages a stock trade moves through from submission to final ownership.</figcaption>
+</figure>
+<h2>Step 1: The Order Meets the Book</h2>
+<p><strong>A stock exchange is an electronic auction that matches buyers and sellers using an order book.</strong> When you tap buy on your trading app, your broker forwards your order to an exchange like the NSE or BSE.</p>
+<p>Inside the exchange engine, orders sit in a live queue. The engine pairs buyers willing to pay a certain price with sellers willing to accept it, prioritising the best price first, and then whoever arrived earlier (<em>price-time priority</em>).</p>
+<p>When a match happens, the trade is executed. The price is fixed, and both parties are legally committed. But no money or shares have changed hands yet. Execution is simply the agreement.</p>
+<hr />
+<h2>Step 2: The Clearing Corporation Steps In</h2>
+<p><strong>To ensure nobody defaults, a clearing corporation steps between the buyer and the seller through a process called novation.</strong> In India, entities such as NSE Clearing or Indian Clearing Corporation act as the central counterparty.</p>
+<p>Once an order matches, the direct legal link between buyer and seller vanishes:</p>
+<ul>
+<li>The clearing corporation becomes the buyer to every seller.</li>
+<li>The clearing corporation becomes the seller to every buyer.</li>
+</ul>
+<p>Even if the original seller fails to deliver their shares, the clearing corporation guarantees delivery to the buyer by buying them in an auction. You never have to worry about whether a stranger on the other end honours their word.</p>
+<hr />
+<h2>Step 3: Multilateral Netting</h2>
+<p><strong>Clearing corporations do not transfer shares and cash for every single trade one by one; they net them out.</strong> Thousands of brokers buy and sell the same shares throughout the trading session.</p>
+<p>Consider an illustrative example of netting for a single broker during one session (<em>illustration only</em>):</p>
+<div class="gd-table-wrap"><table><thead><tr><th>Client Activity</th><th>Shares of Company X</th><th>Cash Flow</th></tr></thead><tbody><tr><td>Client A buys 100 shares at ₹500</td><td>+100 shares</td><td>−₹50,000</td></tr><tr><td>Client B sells 40 shares at ₹500</td><td>−40 shares</td><td>+₹20,000</td></tr><tr><td><strong>Net Broker Position</strong></td><td><strong>+60 shares</strong></td><td><strong>−₹30,000</strong></td></tr></tbody></table></div>
+<p>Instead of shifting 140 separate shares and ₹70,000 back and forth, the clearing corporation only requires the broker to deliver ₹30,000 in cash and receive 60 shares. This shrinks systemic risk and frees up market liquidity.</p>
+<hr />
+<h2>Step 4: Settlement in Demat</h2>
+<p><strong>Settlement is the actual handover of money to the seller and electronic shares to the buyer's demat account.</strong> In India, equity trades settle on a <strong>T+1 cycle</strong>, where T is the trading day. A trade agreed on Monday completes on Tuesday.</p>
+<p>Two central depositories—NSDL and CDSL—hold Indian shares in electronic form, much like banks hold money in digital ledgers. Your depository participant (your broker or bank) holds an account on your behalf. On settlement day, the clearing corporation moves the net funds to the seller's broker and instructs the depository to credit the electronic shares into the buyer's demat account.</p>
+<hr />
+<h2>What the Process Does Not Guarantee</h2>
+<ul>
+<li><strong>Execution vs Settlement.</strong> An order match locks the transaction price immediately, but legal ownership of the asset transfers only when the depository finalises settlement on the next business day.</li>
+<li><strong>Brokers vs Exchanges.</strong> Your broker is merely an access gateway and clearing member; the broker does not match trades or create prices internally.</li>
+<li><strong>Market Order Slips.</strong> Placing a market order does not guarantee the last seen screen price, because the order book fills against whatever orders exist when your request hits the matching engine.</li>
+<li><strong>Holidays Delay the Cycle.</strong> The T+1 settlement clock counts only official clearing business days, so weekend days and exchange holidays pause the physical transfer of shares.</li>
+</ul>
+<hr />
+<h2>Back to the Chai Stall</h2>
+<p>Meera tosses her paper cup into the bin. "Your broker locked the price today at 10:15 AM, but the clearing corporation nets everything tonight, and the depository credits your demat tomorrow."</p>
+<p>Arjun nods, looking at his confirmation screen. "So execution is the contract, and settlement is the delivery."</p>
+<hr />
+<h2>One Question to Keep</h2>
+<p><em>When I see a trade executed on screen, do I know which entity guarantees delivery and when legal ownership actually transfers?</em></p>
+<p><strong>Honest reflection:</strong> Knowing the mechanics of order matching and settlement explains how trades clear safely, but it cannot protect you from market price moves between execution and long-term ownership.</p>
+<hr />
+<h2>Check Yourself</h2>
+<p><strong>1. What is the primary role of a clearing corporation during novation?</strong></p>
+<ul>
+<li><strong>A.</strong> It sets the opening price of every stock on the exchange</li>
+<li><strong>B.</strong> It acts as buyer to every seller and seller to every buyer to remove counterparty default risk</li>
+<li><strong>C.</strong> It holds your physical share certificates in an offline locker</li>
+<li><strong>D.</strong> It lends money to retail investors to place market orders</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>B. It acts as buyer to every seller and seller to every buyer to remove counterparty default risk</strong> — Through novation, the clearing corporation interposes itself between the parties, becoming the central counterparty to guarantee that settlement occurs even if one side defaults.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. Under India's T+1 settlement cycle, when do shares bought on a regular Wednesday trading session settle into demat?</strong></p>
+<ul>
+<li><strong>A.</strong> Instantly within five seconds of order matching</li>
+<li><strong>B.</strong> On Wednesday evening after the market closes</li>
+<li><strong>C.</strong> On Thursday, assuming Thursday is an active settlement day</li>
+<li><strong>D.</strong> On Friday afternoon after two full working days</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>C. On Thursday, assuming Thursday is an active settlement day</strong> — T+1 means settlement completes one clearing business day after the trade date T. A trade executed on Wednesday settles on Thursday if it is a working settlement day.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>3. How does multilateral netting benefit the financial market?</strong></p>
+<ul>
+<li><strong>A.</strong> It consolidates numerous offsetting trades into single net transfers of cash and shares, reducing systemic obligations</li>
+<li><strong>B.</strong> It ensures that share prices never decline during high-volatility sessions</li>
+<li><strong>C.</strong> It converts equity shares into fixed-income bonds automatically</li>
+<li><strong>D.</strong> It eliminates all broker trading commissions across exchanges</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>A. It consolidates numerous offsetting trades into single net transfers of cash and shares, reducing systemic obligations</strong> — Netting sums up total buys and sells across participants, allowing brokers to settle only net balances rather than moving cash and stock separately for every single transaction.</p>
+<p>&lt;/details&gt;</p>
+<p><strong>4. Which institutions maintain the electronic records of investor share ownership in India?</strong></p>
+<ul>
+<li><strong>A.</strong> The Reserve Bank of India and commercial public banks</li>
+<li><strong>B.</strong> The central matching engines of global commodity exchanges</li>
+<li><strong>C.</strong> Depositories such as NSDL and CDSL via demat accounts</li>
+<li><strong>D.</strong> Local municipal tax registries</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
+<p><strong>C. Depositories such as NSDL and CDSL via demat accounts</strong> — In India, depositories (NSDL and CDSL) hold dematerialised equity securities in electronic custody through depository participants.</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>This guide is for general educational purposes only. It explains how market and economic data work and does not constitute personalised financial, investment, or tax advice.</em></p>
+<h3>Continue Exploring</h3>
+<ul>
+<li><strong>Related Guides:</strong> <a href="/guides/what-is-nifty-50/">What the NIFTY 50 Actually Is</a> · <a href="/guides/reading-fii-dii-sip-flows/">How to Read FII, DII, and SIP Flows Without Guessing the Cause</a></li>
+<li><strong>Glossary Terms:</strong> <a href="/glossary/#order-book">Order Book</a> · <a href="/glossary/#novation">Novation</a> · <a href="/glossary/#central-counterparty">Central Counterparty</a> · <a href="/glossary/#multilateral-netting">Multilateral Netting</a> · <a href="/glossary/#t-1-settlement">T+1 Settlement</a> · <a href="/glossary/#depository">Depository</a></li>
+</ul>
+          <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">Where this is used</div><div class="gd-pill-row"><a class="gd-pill" href="/guides/what-is-nifty-50/">What the NIFTY 50 Actually Is</a><a class="gd-pill" href="/guides/reading-fii-dii-sip-flows/">Reading FII, DII and SIP Flows Without Guessing Why</a></div></div>
+          
+        </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.</p>
+        <p>Investor grievances: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 Fund Your Freedom. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>श्रेणी प्रवाह को समझना: सकल, शुद्ध और प्रत्येक श्रेणी का वास्तविक अर्थ | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="म्यूचुअल फंड में श्रेणीवार प्रवाह कैसे दर्ज होता है, सकल बिक्री शुद्ध प्रवाह से कैसे भिन्न है, प्रत्येक संपत्ति वर्ग में क्या शामिल है, और यह प्रवाह बाज़ार की दिशा क्यों नहीं दर्शाता।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/reading-category-flows/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/reading-category-flows/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/reading-category-flows/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">अर्थव्यवस्था · Mutual Fund Industry Data</span>
+              <h1>श्रेणी प्रवाह को समझना: सकल, शुद्ध और प्रत्येक श्रेणी का वास्तविक अर्थ</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> सकल बिक्री, वापसी और शुद्ध प्रवाह · इक्विटी, ऋण, हाइब्रिड और पैसिव प्रवाह · श्रेणी प्रवाह बाज़ार का संकेत क्यों नहीं हैं</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/economy/">श्रेणी प्रवाह</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-11</span>
+              </div>
+              
+              <p><em>इस पाठ के अंत तक, आप सकल बिक्री और शुद्ध प्रवाह के बीच का अंतर जान जाएँगे, चार मुख्य म्यूचुअल फंड श्रेणियों के स्वभाव को समझ सकेंगे, और यह जान पाएँगे कि मासिक प्रवाह के समाचार कोई व्यापारिक संकेत नहीं होते।</em></p>
+<p>दिव्या ने जलपान गृह की मेज़ पर अपना फोन आगे बढ़ाया। "यह शीर्षक देखो—निवेशकों ने पिछले महीने म्यूचुअल फंड में ₹80,000 करोड़ झोंक दिए।" मीरा ने नीचे दी गई तालिका को ध्यान से देखा। "यह तो सकल बिक्री है। वास्तविक शुद्ध वृद्धि तो कठिनता से ₹25,000 करोड़ रही।"</p>
+<p>सकल बिक्री का एक बड़ा शीर्षक प्रायः उतनी ही बड़ी धन वापसी को छिपा देता है। आने वाले धन और बाहर जाने वाले धन को अलग किए बिना, ऐसे समाचार केवल आधी बात बताते हैं।</p>
+<hr />
+<figure class="fyf-key-visual" style="margin:1.5rem 0;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="सकल प्रवाह से शुद्ध श्रेणी प्रवाह तक">
+  <title>सकल प्रवाह से शुद्ध श्रेणी प्रवाह तक</title>
+  <desc>सकल बिक्री और वापसी मिलकर किस प्रकार शुद्ध श्रेणी प्रवाह तय करते हैं।</desc>
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="reading-category-flows-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="reading-category-flows-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="reading-category-flows-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="reading-category-flows-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="reading-category-flows-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="reading-category-flows-hi__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#reading-category-flows-hi__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#reading-category-flows-hi__blurShadow)"/>
+  </g>
+
+  <g id="reading-category-flows-hi__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">सकल प्रवाह से शुद्ध श्रेणी प्रवाह तक</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="440" cy="362" r="32" fill="#0F766E"/><text x="440" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="440" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">1</text><text x="440" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">SIP, एकमुश्त निवेश और</text><text x="440" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">स्थानांतरण के माध्यम से</text><text x="440" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">श्रेणी में आने वाला कुल</text><text x="440" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">नया धन।</text></g><line x1="686" y1="580" x2="714" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="714,580 702,571 702,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="720" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="960" cy="362" r="32" fill="#3730A3"/><text x="960" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="960" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">2</text><text x="960" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">यूनिटों की बिक्री या</text><text x="960" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">अन्यत्र स्थानांतरण के</text><text x="960" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">माध्यम से बाहर निकाला गया</text><text x="960" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">कुल धन।</text></g><line x1="1206" y1="580" x2="1234" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="1234,580 1222,571 1222,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="1240" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1480" cy="362" r="32" fill="#C2410C"/><text x="1480" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1480" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">3</text><text x="1480" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">बची हुई वास्तविक नकदी:</text><text x="1480" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">धनात्मक मान श्रेणी के</text><text x="1480" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">विस्तार को और ऋणात्मक मान</text><text x="1480" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">संकुचन को दर्शाता है।</text></g>
+  </g>
+</svg>
+  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">सकल बिक्री और वापसी मिलकर किस प्रकार शुद्ध श्रेणी प्रवाह तय करते हैं।</figcaption>
+</figure>
+<h2>सकल बिक्री, वापसी और शुद्ध प्रवाह</h2>
+<p><strong>किसी फंड श्रेणी में हर रुपये की हलचल दो विपरीत दिशाओं में बँटती है: आने वाला धन और बाहर जाने वाला धन।</strong> सकल बिक्री उस पूरे नए धन को दर्शाती है जो महीने के दौरान निवेश किया गया, जिसमें नई व्यवस्थित निवेश योजना (SIP), एकमुश्त ख़रीद और अन्य योजनाओं से किया गया स्थानांतरण शामिल है। वापसी उन सभी यूनिटों को दर्शाती है जिन्हें निवेशकों ने भुनाकर बाहर निकाल लिया या दूसरे स्थान पर स्थानांतरित कर दिया।</p>
+<p><strong>शुद्ध प्रवाह = सकल बिक्री − वापसी।</strong></p>
+<p>पूरी फंड श्रेणी के एक सामान्य महीने का यह उदाहरण देखें (<em>केवल समझाने के उद्देश्य से</em>):</p>
+<div class="gd-table-wrap"><table><thead><tr><th>प्रवाह का घटक</th><th>राशि</th><th>इसका अर्थ</th></tr></thead><tbody><tr><td>सकल बिक्री</td><td>₹80,000 करोड़</td><td>योजनाओं में आने वाला कुल नया धन</td></tr><tr><td>वापसी</td><td>₹55,000 करोड़</td><td>यूनिट धारकों द्वारा निकाला गया कुल धन</td></tr><tr><td>शुद्ध प्रवाह</td><td><strong>₹25,000 करोड़</strong></td><td>श्रेणी में वास्तव में बचा हुआ नया धन</td></tr></tbody></table></div>
+<p>यदि कोई शीर्षक कहता है कि "फंडों में ₹80,000 करोड़ का भारी निवेश हुआ," तो वह केवल सकल लेन-देन को बताता है। किंतु उसी अवधि में ₹55,000 करोड़ बाहर भी निकल गए। तंत्र में वास्तव में जुड़ने वाली राशि ₹25,000 करोड़ ही थी। जब वापसी सकल बिक्री से अधिक हो जाती है, तो शुद्ध प्रवाह ऋणात्मक हो जाता है, जिसका अर्थ है कि भले ही सकल ख़रीद बड़ी दिख रही थी, यूनिट के आधार पर श्रेणी का आकार घट गया।</p>
+<hr />
+<h2>चार प्रमुख श्रेणियाँ</h2>
+<p><strong>उद्योग म्यूचुअल फंड के प्रवाह को चार अलग-अलग श्रेणियों में बाँटता है, जिनमें से प्रत्येक तरलता और जोखिम की भिन्न आवश्यकताओं को पूरा करती है।</strong></p>
+<ul>
+<li><strong>इक्विटी योजनाएँ।</strong> इनमें फ्लेक्सी-कैप, लार्ज-कैप, मिड-कैप और क्षेत्रीय फंड शामिल हैं। इनमें आने वाला प्रवाह प्रायः अधिक टिकाऊ होता है क्योंकि खुदरा निवेशक प्रायः नियमित मासिक प्रतिबद्धताओं के माध्यम से जुड़ते हैं।</li>
+<li><strong>ऋण योजनाएँ।</strong> इनमें ओवरनाइट, लिक्विड, मुद्रा बाज़ार और लंबी अवधि के बॉन्ड फंड शामिल हैं। ऋण योजनाओं के प्रवाह में कंपनियों के ख़ज़ाने और वित्तीय संस्थानों द्वारा कार्यशील पूँजी लगाने का बड़ा भाग होता है। क्योंकि व्यापारिक संस्थान कर चक्रों के बीच धन जमा करते हैं और तिमाही समाप्ति से पहले निकाल लेते हैं, इसलिए ऋण प्रवाह कुछ ही सप्ताहों में भारी वृद्धि से भारी निकासी की ओर झूलता रहता है।</li>
+<li><strong>हाइब्रिड योजनाएँ।</strong> इनमें डाइनैमिक एसेट एलोकेशन, बैलेंस्ड एडवांटेज और मल्टी-एसेट फंड शामिल होते हैं। जब निवेशक स्वतः पुनर्संतुलन के साथ इक्विटी में अंश चाहते हैं, तब इन योजनाओं में प्रवाह बढ़ता है।</li>
+<li><strong>पैसिव योजनाएँ।</strong> यह श्रेणी इंडेक्स फंड और एक्सचेंज-ट्रेडेड फंड (ETF) से जुड़ी है। इसमें घरेलू सूचकांक ट्रैकर और सेवानिवृत्ति संस्थानों से आने वाला संस्थागत निवेश दोनों शामिल होते हैं।</li>
+</ul>
+<hr />
+<h2>यह आँकड़ा कैसे तैयार होता है</h2>
+<p><strong>श्रेणी प्रवाह के आँकड़े एसोसिएशन ऑफ म्यूचुअल फंड्स इन इंडिया (AMFI) द्वारा मासिक आधार पर संकलित और जारी किए जाते हैं।</strong> प्रत्येक पंजीकृत संपत्ति प्रबंधन कंपनी (AMC) माह के अंत में सेबी द्वारा निश्चित श्रेणियों के आधार पर अपने मासिक आवेदन और वापसी के आँकड़े प्रस्तुत करती है।</p>
+<p>AMFI सामान्यतः अगले महीने के पहले दस दिनों के भीतर पूरे उद्योग के कुल आँकड़े जारी करता है। क्योंकि ये संख्याएँ सीधे एजेंसियों में दर्ज वास्तविक नकद लेन-देन से आती हैं, इसलिए ये केवल अनुमान नहीं वरन अंतिम परिचालन आँकड़े होते हैं। फिर भी, नियामक नियमों में बदलाव होने पर AMFI कभी-कभी पुराने वर्गीकरण में संशोधन भी करता है।</p>
+<hr />
+<h2>अतीत का दर्पण, भविष्य की दिशा नहीं</h2>
+<p><strong>श्रेणी प्रवाह केवल उन निर्णयों को दिखाता है जो निवेशक पहले ही ले चुके हैं, न कि यह कि आगे भाव किस ओर जाएँगे।</strong> बाज़ार से जुड़े लोग प्रायः यह भूल करते हैं कि इक्विटी योजनाओं में भारी मासिक प्रवाह को उछाल का संकेत मान लेते हैं, या ऋण योजनाओं से धन निकासी को तरलता के संकट की चेतावनी समझ लेते हैं।</p>
+<p>वास्तव में, खुदरा प्रवाह प्रायः बाज़ार चक्र के पीछे चलता है: लोग सबसे अधिक पूँजी तब लगाते हैं जब कोई श्रेणी पहले ही लंबी बढ़त देख चुकी हो। स्मॉल-कैप या थीम आधारित इक्विटी फंड में रिकॉर्ड शुद्ध प्रवाह केवल पिछले प्रतिफल के प्रति लोगों के चरम उत्साह को दर्शाता है, भविष्य के लाभ का कोई निश्चित अनुमान नहीं।</p>
+<hr />
+<h2>जहाँ प्रवाह के आँकड़े भ्रमित करते हैं</h2>
+<ul>
+<li><strong>सकल लेन-देन बनाम वास्तविक शुद्ध वृद्धि।</strong> कोई फंड हाउस भारी सकल बिक्री दिखा सकता है, किंतु यदि साथ ही पुराने ग्राहक तीव्रता से बाहर निकल रहे हों, तो शुद्ध संपत्ति जस की तस बनी रह सकती है।</li>
+<li><strong>तिमाही समाप्ति पर संस्थागत उतार-चढ़ाव।</strong> हर मार्च, जून, सितंबर और दिसंबर में अग्रिम कर भुगतान के कारण लिक्विड और ऋण फंडों से लाखों करोड़ रुपये बाहर निकल जाते हैं, जो कुछ ही दिनों बाद लौट आते हैं। इन संस्थागत गतिविधियों को बाज़ार की दीर्घकालिक धारणा मान लेना नकदी के सामान्य समय-चक्र को गलत समझना है।</li>
+<li><strong>संपत्ति मूल्यों में बदलाव बनाम नकद प्रवाह।</strong> उद्योग की कुल प्रबंधनाधीन संपत्ति (AUM) केवल शेयर मूल्य बढ़ने से भी उछल सकती है, भले ही शुद्ध मासिक नकद प्रवाह ऋणात्मक रहा हो। प्रवाह केवल आए और गए नकद को मापता है, जबकि AUM में नकद के साथ बाज़ार मूल्य में हुई वृद्धि भी शामिल होती है।</li>
+<li><strong>पैसिव फंडों को एक ही तराजू में तौलना।</strong> पैसिव श्रेणी के आँकड़ों में खुदरा इंडेक्स फंड खरीदार और बड़े सेवानिवृत्ति संस्थानों का धन एक साथ मिला होता है, जिससे यह स्पष्ट नहीं हो पाता कि क्या आम निवेशक वास्तव में ख़रीद रहे हैं।</li>
+</ul>
+<hr />
+<h2>कार्यालय की मेज़ पर वापसी</h2>
+<p>मीरा ने स्क्रीन पर धन वापसी वाले स्तंभ की ओर संकेत किया। "अर्थात जब लोग ₹80,000 करोड़ की ख़रीद पढ़ते हैं, तो वे यह भूल जाते हैं कि ₹55,000 करोड़ बाहर भी निकल गए।" दिव्या ने सहमति जताई। "और शुद्ध प्रवाह केवल यह बताता है कि दरवाज़ा बंद होने के बाद क्या बचा—यह नहीं कि बाज़ार कल क्या करेगा।"</p>
+<hr />
+<h2>याद रखने योग्य एक प्रश्न</h2>
+<p><em>जब कोई समाचार रिकॉर्ड फंड प्रवाह का दावा करता है, तो क्या मैं सकल बिक्री देख रहा हूँ, वास्तविक शुद्ध वृद्धि, या केवल तिमाही समाप्ति का संस्थागत नकद प्रबंधन?</em></p>
+<p><strong>सीधी बात:</strong> मासिक श्रेणी प्रवाह यह तो भली-भाँति दर्ज करता है कि निवेशकों ने पिछले महीने अपना धन कहाँ लगाया और अतीत की सामूहिक भावना क्या थी, किंतु यह कभी नहीं बता सकता कि वे निर्णय उचित थे या आगे कीमतें कहाँ जाएँगी।</p>
+<p><strong>टर्मिनल पर देखें:</strong> <a href="/economy/">श्रेणी प्रवाह</a></p>
+<hr />
+<h2>अपनी समझ परखें</h2>
+<p><strong>1. यदि किसी इक्विटी म्यूचुअल फंड श्रेणी में एक महीने में ₹10,000 करोड़ की सकल बिक्री और ₹12,000 करोड़ की वापसी दर्ज होती है, तो शुद्ध प्रवाह क्या होगा?</strong></p>
+<ul>
+<li><strong>A.</strong> ₹2,000 करोड़ का धनात्मक प्रवाह</li>
+<li><strong>B.</strong> ₹2,000 करोड़ की शुद्ध निकासी</li>
+<li><strong>C.</strong> ₹0 का तटस्थ शुद्ध प्रवाह</li>
+<li><strong>D.</strong> ₹22,000 करोड़ का कुल लेन-देन</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. ₹2,000 करोड़ की शुद्ध निकासी</strong> — शुद्ध प्रवाह सकल बिक्री में से वापसी घटाने पर प्राप्त होता है। यहाँ ₹10,000 करोड़ − ₹12,000 करोड़ = −₹2,000 करोड़, जो शुद्ध निकासी को दर्शाता है।</p>
+<p>&lt;/details&gt;</p>
+<p><strong>2. तिमाही के अंत में ऋण फंड श्रेणियों से प्रायः भारी शुद्ध निकासी क्यों देखने को मिलती है?</strong></p>
+<ul>
+<li><strong>A.</strong> खुदरा निवेशक हर तीन महीने में सुनियोजित रूप से बॉन्ड बेचते हैं</li>
+<li><strong>B.</strong> कंपनियाँ अग्रिम कर और कार्यशील देनदारियों के भुगतान हेतु नकदी निकालती हैं</li>
+<li><strong>C.</strong> फंड हाउस ऋण योजनाओं में धन वापसी पर रोक लगा देते हैं</li>
+<li><strong>D.</strong> तिमाही अंत से पूर्व म्यूचुअल फंडों के लिए बॉन्ड बेचना कानूनी रूप से अनिवार्य है</li>
+</ul>
+<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
+<p><strong>B. कंपनियाँ अग्रिम कर और कार्यशील देनदारियों के भुगतान हेतु नकदी निकालती हैं</strong> — ऋण फंडों का प्रवाह संस्थागत ख़ज़ानों द्वारा अधिक संचालित होता है, जो वैधानिक अग्रिम कर और कार्यशील पूँजी की आवश्यकताओं को पूरा करने के लिए तिमाही अंत में नियमित रूप से नकदी निकालते हैं।</p>
+<p>&lt;/details&gt;</p>
+<hr />
+<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
+<h3>आगे पढ़ें</h3>
+<ul>
+<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#gross-sales">सकल बिक्री</a> · <a href="/hi/glossary/#redemptions">वापसी</a> · <a href="/hi/glossary/#net-flow">शुद्ध प्रवाह</a> · <a href="/hi/glossary/#assets-under-management">प्रबंधनाधीन संपत्ति</a> · <a href="/hi/glossary/#liquid-fund">लिक्विड फंड</a> · <a href="/hi/glossary/#amfi">AMFI</a></li>
+</ul>
+              
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>
