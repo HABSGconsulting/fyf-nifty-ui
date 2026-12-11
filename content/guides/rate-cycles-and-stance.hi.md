@@ -2,72 +2,14 @@
 title: "ब्याज दर चक्र और नीतिगत रुख: वृद्धि, कटौती, ठहराव और 'तटस्थ' का वास्तविक अर्थ"
 slug: "rate-cycles-and-stance"
 description: "केंद्रीय बैंक के ब्याज दर निर्णय को कैसे समझें, तटस्थ या उदार जैसे नीतिगत रुख की शब्दावली का अर्थ और बिना अनुमान लगाए मतदान विभाजन की व्याख्या कैसे करें।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/rate-cycles-and-stance/"
 lang: "hi"
-domain: "data"
-track: "Interest Rates and Bonds"
-level: "applied"
-prerequisites: []
-also_covers: ["मौद्रिक नीति समिति (MPC) का तटस्थ, उदार और तरलता वापसी रुख", "ब्याज दर वृद्धि और कटौती के चक्र", "MPC मतदान विभाजन को समझना"]
-terminal_section: "दरें और तरलता"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # ब्याज दर चक्र और नीतिगत रुख: वृद्धि, कटौती, ठहराव और 'तटस्थ' का वास्तविक अर्थ
 
-*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि केंद्रीय बैंक के ब्याज दर निर्णय को कैसे पढ़ा जाए, नीतिगत रुख के शब्दों को कैसे समझा जाए और बिना भविष्यवाणियों के समिति के मतदान का विश्लेषण कैसे किया जाए।*
-
 सुबह की चाय पर, विक्रम अपने फोन पर एक सूचना देखता है: "केंद्रीय बैंक ने रेपो दर को स्थिर रखा; नीतिगत रुख तटस्थ बना हुआ है।" वह प्रिया की ओर मुड़ता है। "तो यदि दरें नहीं बदलीं, तो आज वास्तव में कुछ भी नया नहीं हुआ, ठीक है ना?" प्रिया सिर हिलाती है। "मतदान के विभाजन और नीतिगत रुख के शब्दों को देखो। घोषित दर तो पूरे समाचार का केवल एक-तिहाई भाग भर है।"
 
 ब्याज दरों में ठहराव का अर्थ सदा पूर्ण विराम नहीं होता। केवल अंतिम प्रतिशत आँकड़े को देखने से यह छूट जाता है कि नीति कक्ष का झुकाव किस दिशा में हो रहा है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="केंद्रीय बैंक निर्णय की संरचना">
-  <title>केंद्रीय बैंक निर्णय की संरचना</title>
-  <desc>मौद्रिक नीति समिति (MPC) के दर निर्णय के तीन घटक और उनमें से प्रत्येक का संकेत।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="rate-cycles-and-stance-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="rate-cycles-and-stance-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="rate-cycles-and-stance-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="rate-cycles-and-stance-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="rate-cycles-and-stance-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="rate-cycles-and-stance-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#rate-cycles-and-stance-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#rate-cycles-and-stance-hi__blurShadow)"/>
-  </g>
-
-  <g id="rate-cycles-and-stance-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">केंद्रीय बैंक निर्णय की संरचना</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">मौद्रिक नीति समिति (MPC) के दर निर्णय के तीन घटक और उनमें से प्रत्येक का संकेत।</figcaption>
-</figure>
 
 ## प्रत्येक निर्णय के तीन मुख्य भाग
 
@@ -112,78 +54,55 @@ last_reviewed: "2026-12-11"
 
 जब बाहरी सदस्य दर कटौती के पक्ष में मत देना आरंभ करते हैं जबकि आंतरिक सदस्य ठहराव के पक्ष में रहते हैं, तो यह वृद्धि की चिंताओं और महँगाई की सतर्कता के बीच आंतरिक चर्चा को दर्शाता है। मुख्य दर 6.50% (*केवल उदाहरण के लिए*) पर अपरिवर्तित रह सकती है, किंतु 6–0 से 4–2 का बदलाव यह दिखाता है कि आंतरिक प्रतिरोध अब कम हो रहा है।
 
----
-
-## जहाँ नीतिगत रुख को पढ़ने में चूक हो सकती है
-
 - **तटस्थ रुख कटौती का कोई पक्का वचन नहीं है।** "तटस्थ" का अर्थ केवल दोनों दिशाओं का खुलापन है; यदि महँगाई अनपेक्षित रूप से बढ़ती है तो यह दर वृद्धि का विकल्प भी खुला रखता है।
 - **असहमति भविष्य के बदलाव की पूर्ण गारंटी नहीं देती।** कोई अल्पसंख्यक सदस्य लगातार कई बैठकों में असहमति का मत दे सकता है, बिना इसके कि बहुमत कभी उनके साथ जुड़े।
 - **बाहरी अप्रत्याशित झटके घोषित रुख को निष्प्रभावी कर सकते हैं।** मुद्रा में अचानक तीव्र उतार-चढ़ाव, भू-राजनीतिक घटना या कच्चे माल की कीमतों में भारी उछाल आपातकालीन नीतिगत बदलाव के लिए विवश कर सकता है, भले ही पिछला रुख कुछ भी रहा हो।
 - **ऋण दरें पूरी तरह एक समान गति से नहीं बदलतीं।** वाणिज्यिक बैंक अपनी सावधि जमाओं और खुदरा ऋणों को अपनी गति से समायोजित करते हैं, जो केवल रेपो दरों से नहीं वरन बैंकिंग प्रणाली की तरलता और ऋण की माँग से भी प्रभावित होते हैं।
 
----
-
-## चाय के विश्राम पर वापसी
-
 प्रिया ने विक्रम को सूचना पर मतों का विवरण दिखाया। "चार सदस्यों ने ठहराव के पक्ष में मत दिया, किंतु दो सदस्यों ने 25 आधार अंकों की कटौती के पक्ष में मत दिया।" विक्रम ने सहमति में सिर हिलाया। "तो दरें स्थिर रहीं, किंतु समिति बदलाव पर सक्रिय रूप से विचार कर रही है।" प्रिया मुस्कुराई। "पूरी तरह ठीक। मुख्य शीर्षक केवल यह बताता है कि गाड़ी कहाँ खड़ी है; रुख और मतदान यह बताते हैं कि पहियों का रुख किस ओर मुड़ा है।"
 
----
+जब केंद्रीय बैंक दरों को स्थिर रखता है, तो मतदान विभाजन यह समझने के लिए क्या संकेत देता है कि यह ठहराव कब तक बना रहेगा?
 
-## याद रखने योग्य एक प्रश्न
+नीतिगत रुख और मतदान विभाजन यह विवरण देते हैं कि हालिया आँकड़ों के आधार पर समिति ने आज क्या विचार-विमर्श किया, किंतु वे भविष्य के महँगाई आँकड़ों की भविष्यवाणी नहीं कर सकते और न ही यह सुनिश्चित कर सकते हैं कि समिति अगली बार किस दिशा में मत देगी।
 
-*जब केंद्रीय बैंक दरों को स्थिर रखता है, तो मतदान विभाजन यह समझने के लिए क्या संकेत देता है कि यह ठहराव कब तक बना रहेगा?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** नीतिगत रुख और मतदान विभाजन यह विवरण देते हैं कि हालिया आँकड़ों के आधार पर समिति ने आज क्या विचार-विमर्श किया, किंतु वे भविष्य के महँगाई आँकड़ों की भविष्यवाणी नहीं कर सकते और न ही यह सुनिश्चित कर सकते हैं कि समिति अगली बार किस दिशा में मत देगी।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">केंद्रीय बैंक निर्णय की संरचना</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [दरें और तरलता](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. केंद्रीय बैंक द्वारा अपने रुख को 'उदार रुख की वापसी' से 'तटस्थ' में बदलना मुख्य रूप से क्या दर्शाता है?**
-
-- **A.** गृह ऋण के लिए तत्काल और स्वतः 50 आधार अंकों की दर कटौती।
-- **B.** आने वाले आँकड़ों के आधार पर दरों को किसी भी दिशा में ले जाने का औपचारिक खुलापन।
-- **C.** एक अनिवार्य वचन कि अगली बैठक में ब्याज दरों में अवश्य कटौती की जाएगी।
-- **D.** बैंक की सावधि जमा ब्याज दरों में तत्काल वृद्धि।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. आने वाले आँकड़ों के आधार पर दरों को किसी भी दिशा में ले जाने का औपचारिक खुलापन।** — 'तटस्थ' रुख दोनों दिशाओं के लचीलेपन को दर्शाता है, जिससे कड़ा रुख अपनाने का पूर्व-निर्धारित झुकाव समाप्त हो जाता है ताकि आर्थिक परिस्थितियों के अनुसार समिति दर बढ़ा सके, घटा सके या स्थिर रख सके।
-
-</details>
-
-**2. RBI मौद्रिक नीति समिति के प्रस्ताव में 3–3 की बराबरी होने पर निर्णय कैसे लिया जाता है?**
-
-- **A.** निर्णय को अगली निर्धारित द्विमासिक बैठक तक के लिए टाल दिया जाता है।
-- **B.** सरकार द्वारा नियुक्त वरिष्ठतम बाहरी अर्थशास्त्री निर्णायक मत देता है।
-- **C.** भारतीय रिज़र्व बैंक के गवर्नर अपने दूसरे, निर्णायक मत (कास्टिंग वोट) का प्रयोग करते हैं।
-- **D.** दर स्वतः बिना किसी बदलाव के पिछली तिमाही की दर पर बनी रहती है।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. भारतीय रिज़र्व बैंक के गवर्नर अपने दूसरे, निर्णायक मत (कास्टिंग वोट) का प्रयोग करते हैं।** — RBI अधिनियम के ढाँचे के अंतर्गत, छह MPC सदस्यों में से प्रत्येक के पास एक मत होता है, और मत बराबर होने की स्थिति में, गवर्नर के पास दूसरा निर्णायक मत होता है।
-
-</details>
-
-**3. रेपो दर अपरिवर्तित रहने पर भी एक निवेशक को असहमति वाले मतों पर ध्यान क्यों देना चाहिए?**
-
-- **A.** क्योंकि असहमति वाले मत वाणिज्यिक बैंकों को अपनी ऋण दरों को शीघ्र बदलने के लिए बाध्य करते हैं।
-- **B.** क्योंकि असहमति उभरती हुई चर्चा का संकेत देती है और दिखाती है कि आम सहमति कितनी कमजोर या दृढ़ है।
-- **C.** क्योंकि किसी भी असहमत सदस्य का विकल्प अगली बैठक में स्वतः नियम बन जाता है।
-- **D.** क्योंकि वैधानिक दिशानिर्देशों के अंतर्गत सर्वसम्मत मत कानूनी रूप से अमान्य होते हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. क्योंकि असहमति उभरती हुई चर्चा का संकेत देती है और दिखाती है कि आम सहमति कितनी कमजोर या दृढ़ है।** — असहमति वाले मत दर्शाते हैं कि समिति के सभी सदस्य विकास और महँगाई के संतुलन को एक ही दृष्टि से नहीं देख रहे हैं, जिससे अपरिवर्तित दर के पीछे की आंतरिक चर्चा स्पष्ट होती है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [रेपो दर](/hi/glossary/#repo-rate) · [मौद्रिक नीति समिति (MPC)](/hi/glossary/#monetary-policy-committee) · [नीतिगत रुख](/hi/glossary/#policy-stance) · [आधार अंक (बेसिस पॉइंट्स)](/hi/glossary/#basis-points) · [उदार रुख (अकोमोडेटिव स्टांस)](/hi/glossary/#accommodative-stance) · [तटस्थ रुख (न्यूट्रल स्टांस)](/hi/glossary/#neutral-stance)
+*मौद्रिक नीति समिति (MPC) के दर निर्णय के तीन घटक और उनमें से प्रत्येक का संकेत।*

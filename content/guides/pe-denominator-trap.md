@@ -136,7 +136,6 @@ Ira nods. "The headline told us the ratio rose. It didn't say which side of the 
 
 *When a ratio changes, which part moved, and what do the other measures say?*
 
-
 **See it on the terminal:** [Valuation Context](/#valuationPanel)
 ---
 

@@ -2,74 +2,16 @@
 title: "साथ चलने वाली दो रेखाएँ: सहसंबंध कभी कारण नहीं होता"
 slug: "correlation-is-not-cause"
 description: "ब्याज दर, पूँजी प्रवाह या रुपये का एक साथ चलना यह क्यों सिद्ध नहीं करता कि एक दूसरे को चला रहा है, और कैसे तीसरा कारक भ्रम रचता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/correlation-is-not-cause/"
 lang: "hi"
-domain: "data"
-track: "Reading Economic Data"
-level: "foundation"
-prerequisites: []
-also_covers: ["चार्ट में बनावटी सहसंबंध", "साथ चलना बनाम कारण-कार्य संबंध", "दो रेखाओं वाले वृहद-आर्थिक चार्ट को पढ़ना"]
-terminal_section: "प्रवाह, रुपया, दरें"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # साथ चलने वाली दो रेखाएँ: सहसंबंध कभी कारण नहीं होता
-
-*इस पाठ के अंत तक, आप समझ जाएँगे कि दो आर्थिक रेखाओं का साथ चलना उनके कारण-कार्य संबंध को सिद्ध नहीं करता, और छिपे हुए कारक किस प्रकार दृष्टि को भ्रमित करते हैं।*
 
 कार्यालय की रसोई में, तरुण मीरा को अपनी टैबलेट पर एक चार्ट दिखाता है। "इसे देखो," वह कहता है। "जब भी विदेशी संस्थागत निवेश बढ़ता है, हमारा शेयर सूचकांक उछल पड़ता है। विदेशी खरीदारी ही इस उछाल को चला रही है।"
 
 मीरा अपनी चाय की चुस्की रोकती है। "या फिर कंपनियों की सशक्त लाभ-वृद्धि विदेशी खरीदारी और बाज़ार के उछाल दोनों का साझा कारण है?"
 
 कदम से कदम मिलाकर चलती दो रेखाएँ सुनने में बहुत स्वाभाविक कहानी बनाती हैं। पर वित्तीय बाज़ारों और व्यापक अर्थव्यवस्था में, समानांतर रेखाएँ संभवतः ही कभी यह सिद्ध करती हैं कि एक चर दूसरे को खींच रहा है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="साथ चलना बनाम वास्तविक कारण">
-  <title>साथ चलना बनाम वास्तविक कारण</title>
-  <desc>दो रेखाएँ साथ क्यों चलती हैं: कारण, उल्टे प्रभाव, तीसरे कारक या मात्र संयोग की पड़ताल।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="correlation-is-not-cause-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="correlation-is-not-cause-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="correlation-is-not-cause-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="correlation-is-not-cause-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="correlation-is-not-cause-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="correlation-is-not-cause-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#correlation-is-not-cause-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#correlation-is-not-cause-hi__blurShadow)"/>
-  </g>
-
-  <g id="correlation-is-not-cause-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">साथ चलना बनाम वास्तविक कारण</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">दो रेखाएँ साथ क्यों चलती हैं: कारण, उल्टे प्रभाव, तीसरे कारक या मात्र संयोग की पड़ताल।</figcaption>
-</figure>
 
 ## समानांतर रेखाओं का सम्मोहन
 
@@ -106,18 +48,10 @@ last_reviewed: "2026-12-11"
 
 *जिज्ञासु पाठकों के लिए: सहसंबंध गुणांक −1.0 (पूरी तरह विपरीत दिशा) से +1.0 (पूरी तरह समान दिशा) के बीच होता है। +0.8 का मान दृढ़ समकालिकता दिखाता है, किंतु कारण का प्रमाण रत्ती भर भी नहीं देता।*
 
----
-
-## जहाँ दो रेखाएँ भटकाती हैं
-
 - **छिपा हुआ तीसरा कारक।** साथ चलने वाली दो रेखाएँ प्रायः किसी व्यापक पृष्ठभूमि—जैसे केंद्रीय बैंक की नीति या वैश्विक तरलता—से संचालित होती हैं, जो चित्र में दिखाई ही नहीं देती।
 - **उल्टा कारण-कार्य संबंध।** जहाँ वास्तविक संबंध होता भी है, वहाँ तीर प्रायः उल्टी दिशा में संकेत करता है। बढ़ते हुए शेयर मूल्य प्रायः विदेशी पूँजी को आकर्षित करते हैं, न कि आती हुई पूँजी मूल्यों में वृद्धि लाती है।
 - **दोहरे अक्ष का भटकाव।** एक लंबवत अक्ष को खींचकर और दूसरे को दबाकर, चार्ट बनाने वाले पूरी तरह असंबद्ध दो रुझानों को स्क्रीन पर एक जैसा दिखा सकते हैं।
 - **समय के साथ बनावटी रुझान।** बढ़ते अर्थतंत्र में स्वाभाविक रूप से समय के साथ बढ़ने वाले किन्हीं भी दो पैमानों—जैसे मोबाइल डेटा का उपयोग और कुल म्यूचुअल फंड फोलियो—में बिना किसी कारण-कार्य संबंध के भी उच्च सांख्यिकीय सहसंबंध दिखेगा।
-
----
-
-## चाय के विराम पर वापसी
 
 मीरा तरुण के टैबलेट पर बनी तालिका की ओर पुनः संकेत करती है। "विदेशी खरीदारी 40% बढ़ी, पर उसी समय घरेलू खरीदारी 60% बढ़ी और कंपनियों की आय में 12% की वृद्धि हुई।"
 
@@ -125,50 +59,48 @@ last_reviewed: "2026-12-11"
 
 "पूरी तरह यही बात है," मीरा कहती है। "दो रेखाएँ साथ चलना दिखाती हैं, यह नहीं कि स्टेयरिंग किसके हाथ में है।"
 
----
+जब दो आर्थिक रेखाएँ साथ चलती हैं, तो वह कौन-सा तीसरा कारक हो सकता है जो दोनों को चला रहा है?
 
-## याद रखने योग्य एक प्रश्न
+एक सशक्त सांख्यिकीय सहसंबंध केवल यह बताता है कि बीते आँकड़ों में दो रेखाएँ किस प्रकार एक-दूसरे के संग चलीं, पर यह न तो यह सिद्ध कर सकता है कि एक ने दूसरे को जन्म दिया, और न ही यह कि कल भी यह संबंध बना रहेगा।
 
-*जब दो आर्थिक रेखाएँ साथ चलती हैं, तो वह कौन-सा तीसरा कारक हो सकता है जो दोनों को चला रहा है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** एक सशक्त सांख्यिकीय सहसंबंध केवल यह बताता है कि बीते आँकड़ों में दो रेखाएँ किस प्रकार एक-दूसरे के संग चलीं, पर यह न तो यह सिद्ध कर सकता है कि एक ने दूसरे को जन्म दिया, और न ही यह कि कल भी यह संबंध बना रहेगा।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">साथ चलना बनाम वास्तविक कारण</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [प्रवाह, रुपया, दरें](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. दो वित्तीय पैमानों के बीच उच्च सांख्यिकीय सहसंबंध यह सिद्ध करने में क्यों असमर्थ रहता है कि एक दूसरे का कारण है?**
-
-- **A.** वित्तीय सहसंबंध की गणना संख्याओं द्वारा नहीं की जा सकती
-- **B.** कोई अनदेखा तीसरा चर या मात्र संयोग भी असंबद्ध रेखाओं को साथ चला सकता है
-- **C.** सहसंबंध केवल नकारात्मक परिवर्तनों पर लागू होता है
-- **D.** नियामक अर्थशास्त्र में कारण सिद्ध करने पर रोक लगाते हैं
-
-<details><summary>उत्तर देखें</summary>
-
-**B. कोई अनदेखा तीसरा चर या मात्र संयोग भी असंबद्ध रेखाओं को साथ चला सकता है** — सहसंबंध ऐतिहासिक आँकड़ों में साथ चलने के झुकाव को मापता है। यह यह नहीं पहचान सकता कि क्या छूटे हुए किसी तीसरे कारक ने दोनों चालों को जन्म दिया, या यह समानांतर झुकाव मात्र एक संयोग था।
-
-</details>
-
-**2. वृहद-आर्थिक चार्ट पढ़ते समय 'उलझाने वाला चर' (कंफाउंडिंग वेरिएबल) क्या होता है?**
-
-- **A.** सॉफ्टवेयर द्वारा की गई गणना की कोई त्रुटि
-- **B.** एक अनदेखा कारक जो मापे जा रहे दोनों चरों को एक ही समय प्रभावित करता है
-- **C.** लघुगणकीय चार्ट पर अक्ष का नाम
-- **D.** केंद्रीय बैंक द्वारा निर्धारित की गई नकारात्मक ब्याज दर
-
-<details><summary>उत्तर देखें</summary>
-
-**B. एक अनदेखा कारक जो मापे जा रहे दोनों चरों को एक ही समय प्रभावित करता है** — उलझाने वाला चर एक बाहरी, अचित्रित कारक होता है (जैसे व्यापक आर्थिक वृद्धि या कच्चे तेल के भाव) जो तुलना की जा रही दोनों रेखाओं को एक साथ प्रभावित करता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [सहसंबंध](/hi/glossary/#correlation) · [कारण-कार्य संबंध](/hi/glossary/#causation) · [उलझाने वाला चर](/hi/glossary/#confounding-variable) · [बनावटी सहसंबंध](/hi/glossary/#spurious-correlation) · [दोहरे अक्ष वाला चार्ट](/hi/glossary/#dual-axis-chart)
+*दो रेखाएँ साथ क्यों चलती हैं: कारण, उल्टे प्रभाव, तीसरे कारक या मात्र संयोग की पड़ताल।*

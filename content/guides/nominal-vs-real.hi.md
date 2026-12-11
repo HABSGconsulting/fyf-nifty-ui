@@ -2,73 +2,14 @@
 title: "सांकेतिक बनाम वास्तविक: आँकड़ों से महँगाई का प्रभाव हटाना"
 slug: "nominal-vs-real"
 description: "सकल घरेलू उत्पाद (GDP), ब्याज दरों और संपत्ति वृद्धि के उदाहरणों से समझें कि मूल्यों को समायोजित किए बिना अलग-अलग वर्षों के रुपयों की तुलना क्यों भ्रामक होती है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/nominal-vs-real/"
 lang: "hi"
-domain: "data"
-track: "Reading Economic Data"
-level: "foundation"
-prerequisites: []
-also_covers: ["स्थिर मूल्य बनाम वर्तमान मूल्य", "महँगाई-समायोजित GDP और दरें", "रुपये के आँकड़ों से महँगाई घटाना"]
-terminal_section: "वृद्धि, दरें और संपत्ति"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-10"
 ---
 
 # सांकेतिक बनाम वास्तविक: आँकड़ों से महँगाई का प्रभाव हटाना
 
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि महँगाई को हटाए बिना अलग-अलग वर्षों के रुपयों के आँकड़े क्यों भ्रमित करते हैं, और सांकेतिक आँकड़ों को वास्तविक क्रय शक्ति में कैसे बदला जाता है।*
-
 देव ने चाय की चुस्की लेते हुए अपनी स्क्रीन की ओर संकेत किया। "यह शीर्षक देखो: उद्योग की कुल परिसंपत्तियाँ ₹50 लाख करोड़ के पार पहुँच गईं, दस वर्षों में पाँच गुना वृद्धि!" (*केवल उदाहरण के लिए*)। मीरा ने चाय का घूँट भरा और पूछा, "इसमें से वास्तविक वृद्धि कितनी है, और केवल महँगाई का प्रभाव कितना?"
 
 रुपये का एक नोट मुद्रा की इकाइयों को गिनता है, यह नहीं कि उससे क्या खरीदा जा सकता है। जब कीमतें बढ़ती हैं, तो प्रत्येक वित्तीय पड़ाव अपने आप बड़ा दिखने लगता है—भले ही वास्तविक उत्पादन या मात्रा में रत्ती भर भी वृद्धि न हुई हो।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="तीन स्थितियों में सांकेतिक बनाम वास्तविक">
-  <title>तीन स्थितियों में सांकेतिक बनाम वास्तविक</title>
-  <desc>तीन सामान्य वित्तीय पैमानों पर सांकेतिक मुख्य आँकड़े बनाम उनके वास्तविक महँगाई-समायोजित मूल्य।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="nominal-vs-real-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="nominal-vs-real-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="nominal-vs-real-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="nominal-vs-real-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="nominal-vs-real-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="nominal-vs-real-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#nominal-vs-real-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#nominal-vs-real-hi__blurShadow)"/>
-  </g>
-
-  <g id="nominal-vs-real-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">तीन स्थितियों में सांकेतिक बनाम वास्तविक</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="748" width="198" height="42" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="728" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">10</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">GDP वृद्धि</text></g><g><rect x="861" y="761" width="198" height="29" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="741" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">7</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">जमा प्रतिफल</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">100</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10-वर्षीय AUM वृद्धि</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">तीन सामान्य वित्तीय पैमानों पर सांकेतिक मुख्य आँकड़े बनाम उनके वास्तविक महँगाई-समायोजित मूल्य।</figcaption>
-</figure>
 
 ## वर्तमान मूल्य बनाम स्थिर मूल्य
 
@@ -105,67 +46,58 @@ last_reviewed: "2026-12-10"
 
 इस समायोजन के बिना, लंबी अवधि की तुलनाएँ केवल मुद्रा के फैलाव को वास्तविक आर्थिक प्रगति समझ बैठती हैं।
 
----
-
-## रुपये के आँकड़ों की तुलना कब भ्रमित करती है
-
 - **आधार वर्ष पूरी कहानी बदल देता है।** वास्तविक आँकड़े इस बात पर निर्भर करते हैं कि अर्थशास्त्री कौन सा आधार वर्ष चुनते हैं। जब कोई अर्थव्यवस्था अपना आधार वर्ष बदलती है, तो पिछली वास्तविक वृद्धि दरें बदल सकती हैं क्योंकि पुरानी वस्तुओं का भार अब लागू नहीं होता।
 - **एक ही डिफ्लेटर हर जेब के अनुकूल नहीं होता।** व्यापक GDP डिफ्लेटर पूँजीगत वस्तुओं, निर्यात और सरकारी व्यय की कीमतों को दर्शाता है। उपभोक्ता महँगाई सूचकांक घरेलू वस्तुओं की टोकरी पर दृष्टि रखते हैं। आपकी व्यक्तिगत महँगाई दर—जो घर के किराए, स्वास्थ्य सेवाओं और शिक्षा से निश्चित होती है—इससे काफी भिन्न हो सकती है।
 - **कर प्रणाली महँगाई को पूरी तरह अनदेखा करती है।** भारत में कर सांकेतिक ब्याज और सांकेतिक पूँजीगत लाभ पर लगता है, वास्तविक लाभ पर नहीं। यदि आप 7.0% सांकेतिक ब्याज कमाते हैं और उस पूरे लाभ पर कर चुकाते हैं, तो सामान्य महँगाई में भी आपका कर-पश्चात वास्तविक प्रतिफल नकारात्मक हो सकता है।
 - **चक्रवृद्धि इस दृष्टि-भ्रम को और बढ़ा देती है।** दस या बीस वर्षों में, चक्रवृद्धि महँगाई पुराने रुपये के आँकड़ों को बहुत छोटा और वर्तमान आँकड़ों को बहुत विशाल दिखाती है, भले ही जीवन स्तर में बहुत कम बदलाव आया हो।
 
----
-
-## चाय की चर्चा पर वापसी
-
 मीरा ने देव की स्क्रीन पर दिख रहे शीर्षक की ओर देखा। "तो जब कोई उद्योग अपनी संपत्तियों के कई गुना बढ़ने का दावा करता है, तो आधी कहानी सिर्फ रुपये की क्रय शक्ति घटने की होती है।"
 
 देव ने अपनी चाय समाप्त करते हुए सहमति में सिर हिलाया। "स्कोरबोर्ड केवल रुपये गिनता है, किंतु आर्थिक स्वतंत्रता इस बात से मापी जाती है कि उन रुपयों से वास्तव में क्या खरीदा जा सकता है।"
 
----
+जब कोई शीर्षक रुपये के नए कीर्तिमान का उत्सव मनाता है, तो उसमें से कितनी वृद्धि वास्तविक मात्रा की है और कितनी केवल बढ़े हुए भावों की?
 
-## याद रखने योग्य एक प्रश्न
+सांकेतिक आँकड़ों को वास्तविक मूल्यों में बदलने से यह स्पष्ट हो जाता है कि वास्तविक क्रय शक्ति बढ़ी या नहीं, किंतु यह भविष्य की महँगाई का अनुमान नहीं लगा सकता, करों के प्रभाव को समाप्त नहीं कर सकता, और न ही यह सुनिश्चित कर सकता है कि भविष्य के वास्तविक प्रतिफल सदा सकारात्मक ही रहेंगे।
 
-*जब कोई शीर्षक रुपये के नए कीर्तिमान का उत्सव मनाता है, तो उसमें से कितनी वृद्धि वास्तविक मात्रा की है और कितनी केवल बढ़े हुए भावों की?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** सांकेतिक आँकड़ों को वास्तविक मूल्यों में बदलने से यह स्पष्ट हो जाता है कि वास्तविक क्रय शक्ति बढ़ी या नहीं, किंतु यह भविष्य की महँगाई का अनुमान नहीं लगा सकता, करों के प्रभाव को समाप्त नहीं कर सकता, और न ही यह सुनिश्चित कर सकता है कि भविष्य के वास्तविक प्रतिफल सदा सकारात्मक ही रहेंगे।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">तीन स्थितियों में सांकेतिक बनाम वास्तविक</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="748" width="198" height="42" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="728" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">10</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">GDP वृद्धि</text></g><g><rect x="861" y="761" width="198" height="29" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="741" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">7</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">जमा प्रतिफल</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">100</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10-वर्षीय AUM वृद्धि</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [वृद्धि, दरें और संपत्ति](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. यदि कोई अर्थव्यवस्था 12% सांकेतिक GDP वृद्धि दर्ज करती है जबकि व्यापक महँगाई 7% है, तो उसके वास्तविक उत्पादन में लगभग कितनी वृद्धि हुई?**
-
-- **A.** इसमें लगभग 19% की वृद्धि हुई।
-- **B.** इसमें लगभग 5% की वृद्धि हुई।
-- **C.** इसमें लगभग 5% की गिरावट आई।
-- **D.** यह 0% पर स्थिर रहा।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. इसमें लगभग 5% की वृद्धि हुई।** — वास्तविक वृद्धि लगभग सांकेतिक वृद्धि में से महँगाई घटाने के बराबर होती है (12% − 7% ≈ 5%)। शेष 7 अंक केवल बढ़ी हुई कीमतों के कारण थे, वास्तविक उत्पादन बढ़ने के कारण नहीं।
-
-</details>
-
-**2. जब महँगाई 7% हो, तो 6% सांकेतिक ब्याज देने वाली सावधि जमा (FD) नकारात्मक वास्तविक प्रतिफल क्यों देती है?**
-
-- **A.** बैंक खाते में ब्याज की पूरी राशि जमा करने में विफल रहता है।
-- **B.** कर अपने आप मूलधन को 1% कम कर देता है।
-- **C.** कीमतें उस गति से अधिक उछाल से बढ़ती हैं जितनी गति से ब्याज रुपये जोड़ता है, इसलिए क्रय शक्ति घट जाती है।
-- **D.** सांकेतिक दरों को कभी भी वास्तविक दरों में नहीं बदला जा सकता।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. कीमतें उस गति से अधिक उछाल से बढ़ती हैं जितनी गति से ब्याज रुपये जोड़ता है, इसलिए क्रय शक्ति घट जाती है।** — 6% सांकेतिक प्रतिफल और 7% महँगाई पर, वास्तविक प्रतिफल लगभग −1% (6% − 7%) होता है। यद्यपि रुपये के रूप में शेष राशि बढ़ती है, किंतु प्रत्येक रुपये से शुरुआत की तुलना में कम वस्तुएँ खरीदी जा सकती हैं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [सांकेतिक मूल्य](/hi/glossary/#nominal-value) · [वास्तविक मूल्य](/hi/glossary/#real-value) · [महँगाई / मुद्रास्फीति](/hi/glossary/#inflation) · [GDP डिफ्लेटर](/hi/glossary/#gdp-deflator) · [स्थिर मूल्य](/hi/glossary/#constant-prices) · [क्रय शक्ति](/hi/glossary/#purchasing-power)
+*तीन सामान्य वित्तीय पैमानों पर सांकेतिक मुख्य आँकड़े बनाम उनके वास्तविक महँगाई-समायोजित मूल्य।*

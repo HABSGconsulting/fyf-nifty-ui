@@ -2,73 +2,14 @@
 title: "AMFI की मासिक रिपोर्ट कैसे पढ़ें"
 slug: "how-to-read-amfi-monthly-release"
 description: "AMFI के मासिक आँकड़ों की तालिकाओं को समझना, सकल बनाम शुद्ध प्रवाह को डिकोड करना, SIP के झुकाव देखना और कच्चे आँकड़ों को ट्रैकिंग टाइल्स से जोड़ना।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/how-to-read-amfi-monthly-release/"
 lang: "hi"
-domain: "data"
-track: "Calendar, Sources and Reading Reports"
-level: "applied"
-prerequisites: []
-also_covers: ["AMFI मासिक उद्योग सारांश तालिकाएँ", "श्रेणीवार शुद्ध प्रवाह और SIP आँकड़े समझना", "AMFI की PDF तालिकाओं को डैशबोर्ड टाइल्स से जोड़ना"]
-terminal_section: "संग्रह, SIP और AUM"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # AMFI की मासिक रिपोर्ट कैसे पढ़ें
 
-*इस गाइड के अंत तक, आप AMFI के मासिक विवरण को पढ़ना, सामान्य परिवारों की लंबी अवधि की बचत को कंपनियों की अस्थायी नकदी से अलग करना और मुख्य शीर्षकों में छिपी बातों को पहचानना सीख जाएँगे।*
-
 देव सुबह की चाय के साथ अपने फोन पर दृष्टि डालता है। "पिछले महीने उद्योग में आने वाला धन एक नए शिखर पर पहुँच गया," वह कहता है। उसकी सहयोगी मीरा अपनी स्क्रीन उसकी ओर घुमाती है। "क्या इसका अर्थ यह है कि परिवारों ने शेयर खरीदे हैं, या फिर कंपनियों ने सप्ताहांत के लिए अपनी तिजोरी की नकदी यहाँ रखी है?"
 
 समाचार का एक अकेला शीर्षक प्रायः परिवारों की लंबी अवधि की बचत और कंपनियों के अल्पकालिक रोकड़ संतुलन को एक साथ मिला देता है। मासिक रिपोर्ट इन दोनों को अलग करती है, किंतु तभी जब आप पहले पन्ने से आगे बढ़कर पढ़ना जानते हों।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="सकल आवक बनाम निकासी बनाम शुद्ध आवक">
-  <title>सकल आवक बनाम निकासी बनाम शुद्ध आवक</title>
-  <desc>सकल प्राप्तियों की तुलना निकासी से करने पर स्पष्ट होता है कि बिक्री के मुख्य शीर्षक वास्तविक शुद्ध परिसंपत्ति वृद्धि को बढ़ा-चढ़ाकर क्यों दिखाते हैं (केवल उदाहरणार्थ)।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="how-to-read-amfi-monthly-release-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="how-to-read-amfi-monthly-release-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="how-to-read-amfi-monthly-release-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="how-to-read-amfi-monthly-release-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="how-to-read-amfi-monthly-release-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="how-to-read-amfi-monthly-release-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#how-to-read-amfi-monthly-release-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#how-to-read-amfi-monthly-release-hi__blurShadow)"/>
-  </g>
-
-  <g id="how-to-read-amfi-monthly-release-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">सकल आवक बनाम निकासी बनाम शुद्ध आवक</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">60</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Metric A</text></g><g><rect x="1160" y="510" width="220" height="280" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="490" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.15s;">40</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Metric B</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">सकल प्राप्तियों की तुलना निकासी से करने पर स्पष्ट होता है कि बिक्री के मुख्य शीर्षक वास्तविक शुद्ध परिसंपत्ति वृद्धि को बढ़ा-चढ़ाकर क्यों दिखाते हैं (केवल उदाहरणार्थ)।</figcaption>
-</figure>
 
 ## यह आँकड़ा कैसे तैयार होता है
 
@@ -112,65 +53,56 @@ last_reviewed: "2026-12-11"
 
 *जिज्ञासु पाठकों के लिए:* फोलियो की संख्या पंजीकृत खातों को गिनती है, अलग-अलग व्यक्तियों को नहीं। एक ही निवेशक के पास विभिन्न फंडों में तीन SIP फोलियो हो सकते हैं, जिसका अर्थ है कि तीन फोलियो बढ़ने का यह अर्थ कतई नहीं है कि बाज़ार में तीन नए परिवार जुड़े हैं।
 
----
-
-## AMFI की रिपोर्ट आपको क्या नहीं बता सकती
-
 - **AUM की वृद्धि बाज़ार के उतार-चढ़ाव और नई बचत को मिला देती है।** प्रबंधनाधीन परिसंपत्तियाँ (AUM) केवल इसलिए भी बढ़ सकती हैं क्योंकि अंतर्निहित शेयरों के भाव बढ़ गए, भले ही उस महीने ग्राहकों ने शुद्ध रूप से धन निकाला हो।
 - **कैलेंडर तिमाही का भटकाव।** संस्थागत कोषागारों द्वारा तिमाही के अंत में तुलन-पत्र (बैलेंस शीट) के प्रबंधन के कारण ऋण फंडों के आँकड़ों में भारी उतार-चढ़ाव आता है, जिसका खुदरा निवेशकों के झुकाव से कोई संबंध नहीं होता।
 - **फोलियो की संख्या एक ही निवेशक को कई बार गिनती है।** चार अलग-अलग योजनाओं में निवेश रखने वाला एक व्यक्ति रिपोर्ट में चार अलग फोलियो के रूप में दर्ज होता है, जिसका अर्थ है कि फोलियो वृद्धि नए निवेशकों की वास्तविक संख्या को बढ़ा-चढ़ाकर दिखाती है।
 - **सकल SIP आँकड़े रुकावटों को छिपाते हैं।** मुख्य SIP योगदान का आँकड़ा केवल सकल आवक को दर्शाता है, जिसमें बंद किए गए निर्देश या शीघ्र निकाली गई राशियाँ छिपी रह जाती हैं।
 
----
-
-## वापस कार्यपटल पर
-
 मीरा अपने लैपटॉप पर श्रेणीवार तालिका खोलती है। "ऋण फंडों को देखो: तिमाही समाप्त होने के बाद ₹60,000 करोड़ वापस आ गए। इक्विटी की शुद्ध आवक ₹12,000 करोड़ थी।" देव सहमति में सिर हिलाता है। "तो 'सर्वकालिक उच्च स्तर' का यह समाचार वास्तव में कंपनियों के कोषागार की अल्पकालिक नकदी की वापसी थी।"
 
----
+जब कोई शीर्षक म्यूचुअल फंड के किसी रिकॉर्ड आँकड़े को दर्शाता है, तो क्या वह सकल आवक है, खुदरा निवेशकों का शुद्ध प्रवाह है, या फिर कंपनियों की अस्थायी नकदी?
 
-## याद रखने योग्य एक प्रश्न
+AMFI की मासिक रिपोर्ट विभिन्न फंड श्रेणियों में उद्योग के पिछले लेन-देन को दर्ज करती है, किंतु यह भविष्य में बाज़ार की दिशा या किसी निवेश की निरंतर उपयुक्तता का संकेत नहीं दे सकती।
 
-*जब कोई शीर्षक म्यूचुअल फंड के किसी रिकॉर्ड आँकड़े को दर्शाता है, तो क्या वह सकल आवक है, खुदरा निवेशकों का शुद्ध प्रवाह है, या फिर कंपनियों की अस्थायी नकदी?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** AMFI की मासिक रिपोर्ट विभिन्न फंड श्रेणियों में उद्योग के पिछले लेन-देन को दर्ज करती है, किंतु यह भविष्य में बाज़ार की दिशा या किसी निवेश की निरंतर उपयुक्तता का संकेत नहीं दे सकती।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">सकल आवक बनाम निकासी बनाम शुद्ध आवक</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">60</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Metric A</text></g><g><rect x="1160" y="510" width="220" height="280" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="490" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.15s;">40</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Metric B</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [संग्रह, SIP और AUM](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. किसी परिसंपत्ति वर्ग का AUM उस महीने में भी क्यों बढ़ सकता है जब शुद्ध प्रवाह नकारात्मक रहा हो?**
-
-- **A.** AMFI स्वतः ही विनियामक सुरक्षा सीमा जोड़कर आँकड़े बढ़ा देता है।
-- **B.** निवेश संग्रह में उपस्थित पुरानी संपत्तियों का बाज़ार मूल्य उस गति से बढ़ा जो निकाली गई राशि से अधिक थी।
-- **C.** फंड घरानों के लिए अप्राप्त वचनों को मासिक AUM में जोड़ना अनिवार्य होता है।
-- **D.** नकारात्मक शुद्ध प्रवाह केवल कंपनियों के खातों को मापता है, खुदरा फोलियो को नहीं।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. निवेश संग्रह में उपस्थित पुरानी संपत्तियों का बाज़ार मूल्य उस गति से बढ़ा जो निकाली गई राशि से अधिक थी।** — AUM कुल संपत्तियों के वर्तमान बाज़ार मूल्य को दर्शाता है। यदि अंतर्निहित प्रतिभूतियों के भाव पर्याप्त बढ़ जाते हैं, तो वह मूल्यवृद्धि ग्राहकों द्वारा की गई शुद्ध निकासी की भरपाई सरलता से कर देती है।
-
-</details>
-
-**2. तिमाही के अंत के आस-पास AMFI के लिक्विड फंड आँकड़ों में महीने-दर-महीने भारी उतार-चढ़ाव का मुख्य कारण क्या है?**
-
-- **A.** खुदरा निवेशक त्योहारों की छूट का लाभ लेने के लिए इक्विटी SIP में धन लगा रहे होते हैं।
-- **B.** नए कर नियम जो म्यूचुअल फंडों को कमजोर योजनाओं को बंद करने पर बाध्य करते हैं।
-- **C.** कंपनियों के कोषागार अग्रिम कर भुगतान के लिए नकदी निकालते हैं और बाद में उसे पुनः जमा करते हैं।
-- **D.** विदेशी पोर्टफोलियो निवेशक विदेशी मुद्राओं को रुपये के ऋण में परिवर्तित करते हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. कंपनियों के कोषागार अग्रिम कर भुगतान के लिए नकदी निकालते हैं और बाद में उसे पुनः जमा करते हैं।** — संस्थागत कोषागार वैधानिक देनदारियों, जैसे कि त्रैमासिक अग्रिम कर, को पूरा करने के लिए लिक्विड योजनाओं से भारी राशि निकालते हैं और भुगतान पूर्ण होने के बाद नकदी पुनः जमा कर देते हैं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [सकल आवक (ग्रॉस इनफ्लो)](/hi/glossary/#gross-inflows) · [शुद्ध आवक (नेट इनफ्लो)](/hi/glossary/#net-inflow) · [प्रबंधनाधीन परिसंपत्तियाँ (AUM)](/hi/glossary/#assets-under-management) · [फोलियो](/hi/glossary/#folio) · [लिक्विड फंड](/hi/glossary/#liquid-fund) · [व्यवस्थित निवेश योजना (SIP)](/hi/glossary/#systematic-investment-plan)
+*सकल प्राप्तियों की तुलना निकासी से करने पर स्पष्ट होता है कि बिक्री के मुख्य शीर्षक वास्तविक शुद्ध परिसंपत्ति वृद्धि को बढ़ा-चढ़ाकर क्यों दिखाते हैं (केवल उदाहरणार्थ)।*

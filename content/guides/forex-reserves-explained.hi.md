@@ -2,73 +2,14 @@
 title: "विदेशी मुद्रा भंडार: यह वास्तव में किस काम आता है"
 slug: "forex-reserves-explained"
 description: "विदेशी मुद्रा भंडार में क्या रखा जाता है, केंद्रीय बैंक के सक्रिय सौदों के बिना भी इसके कुल आँकड़े क्यों बदल जाते हैं, और आयात सुरक्षा अवधि बाहरी वित्तीय सुदृढ़ता को कैसे मापती है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/forex-reserves-explained/"
 lang: "hi"
-domain: "data"
-track: "Rupee and External Sector"
-level: "applied"
-prerequisites: []
-also_covers: ["आरबीआई का विदेशी मुद्रा भंडार", "महीनों में आयात सुरक्षा अवधि", "मुद्रा भंडार में मूल्यांकन परिवर्तन"]
-terminal_section: "मुद्रा एवं विदेशी विनिमय"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # विदेशी मुद्रा भंडार: यह वास्तव में किस काम आता है
 
-*इस मार्गदर्शिका को पूरा पढ़कर आप समझ जाएँगे कि विदेशी मुद्रा भंडार में क्या शामिल होता है, केंद्रीय बैंक द्वारा एक भी डॉलर खरीदे या बेचे बिना यह आँकड़ा क्यों बदल सकता है, और आयात सुरक्षा अवधि क्या दर्शाती है।*
-
 कार्यालय की चाय की मेज़ पर देव अपने फोन की स्क्रीन दिखाते हुए कहता है, "इस सप्ताह मुद्रा भंडार 3 अरब डॉलर बढ़ गया है, निश्चित रूप से केंद्रीय बैंक ने रुपये को संभालने के लिए भारी खरीदारी की होगी।" मीरा चाय की चुस्की लेते हुए पूछती है, "या फिर तिजोरी को हाथ लगाए बिना केवल यूरो और सोने के भाव चढ़ गए?"
 
 मुद्रा भंडार में वृद्धि को देखकर प्रायः ऐसा लगता है कि बाज़ार में बहुत बड़ा हस्तक्षेप हुआ है। जबकि अधिकांशतः यह केवल बहीखाते का अंकगणित होता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="साप्ताहिक विदेशी मुद्रा भंडार में बदलाव के मुख्य कारक">
-  <title>साप्ताहिक विदेशी मुद्रा भंडार में बदलाव के मुख्य कारक</title>
-  <desc>विदेशी मुद्रा भंडार के आँकड़ों में बदलाव के कारण: केंद्रीय बैंक के सौदे बनाम बहीखाते का पुनर्मूल्यांकन।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="forex-reserves-explained-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="forex-reserves-explained-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="forex-reserves-explained-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="forex-reserves-explained-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="forex-reserves-explained-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="forex-reserves-explained-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#forex-reserves-explained-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#forex-reserves-explained-hi__blurShadow)"/>
-  </g>
-
-  <g id="forex-reserves-explained-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">साप्ताहिक विदेशी मुद्रा भंडार में बदलाव के मुख्य कारक</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">50</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">केंद्रीय बैंक का हस्तक्षेप</text></g><g><rect x="861" y="496" width="198" height="294" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="476" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">35</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">मुद्रा मूल्यांकन में परिवर्तन</text></g><g><rect x="1274" y="664" width="198" height="126" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="644" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">15</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">सोने के भाव में उतार-चढ़ाव</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">विदेशी मुद्रा भंडार के आँकड़ों में बदलाव के कारण: केंद्रीय बैंक के सौदे बनाम बहीखाते का पुनर्मूल्यांकन।</figcaption>
-</figure>
 
 ## राष्ट्रीय तिजोरी के भीतर
 
@@ -115,65 +56,56 @@ $$\text{आयात सुरक्षा अवधि (महीनों म�
 
 **भारतीय रिज़र्व बैंक अपने 'साप्ताहिक सांख्यिकीय पूरक' में हर सप्ताह आधिकारिक भंडार के आँकड़े जारी करता है।** यह जानकारी पिछले शुक्रवार की स्थिति दर्शाती है, जिसे एक सप्ताह के अंतराल के बाद शुक्रवार शाम को सार्वजनिक किया जाता है। विदेशी अभिरक्षक संस्थानों से अंतिम विवरण आने पर इनमें नियमित संशोधन भी होते हैं। वार्षिक वित्तीय विवरणों में वास्तविक मुद्रा खरीद और मूल्यांकन परिवर्तनों का पूरा लेखा-जोखा अलग से दिया जाता है।
 
----
-
-## कुल विदेशी मुद्रा भंडार का आँकड़ा क्या प्रकट नहीं कर सकता
-
 - **बाज़ार हस्तक्षेप बनाम मूल्यांकन:** कुल आँकड़े में उछाल यह सिद्ध नहीं करता कि केंद्रीय बैंक ने मुद्रा को संभालने के लिए डॉलर खरीदे, और न ही गिरावट यह दर्शाती है कि उसने विनिमय दर बचाने के लिए डॉलर बेचे।
 - **सकल बनाम शुद्ध भंडार:** मुख्य आँकड़ा केवल सकल संपत्तियों को दिखाता है; इसमें वायदा बाज़ार की देनदारियाँ शामिल नहीं होतीं, जहाँ केंद्रीय बैंक ने भविष्य में विदेशी मुद्रा देने का वचन दिया हो।
 - **अवसर लागत:** कम प्रतिफल वाले विदेशी सॉवरेन बिलों में रखी पूँजी से साधारण आय होती है, जबकि उस नकदी प्रवाह को संतुलित करने के लिए जारी बॉन्डों पर केंद्रीय बैंक को घरेलू ब्याज़ चुकाना पड़ता है।
 - **आयात सुरक्षा के हर (डिनॉमिनेटर) में बदलाव:** घरेलू आर्थिक सुस्ती के कारण आयात घटने से भी आयात सुरक्षा अवधि लंबी दिखने लगती है, जो बिना किसी वास्तविक मजबूती के केवल कागज़ी सुधार होता है।
 
----
-
-## वापस चाय की मेज़ पर
-
 "तो वह तीन अरब डॉलर की बढ़त," देव समझ जाता है, "केवल डॉलर के मुकाबले अन्य मुद्राओं के दृढ़ होने से भी हो सकती है?" मीरा सहमति जताती है। "पहले यह देखना चाहिए कि क्या केंद्रीय बैंक ने सच में सौदे किए या केवल मुद्रा विनिमय दर के गणित ने यह आँकड़ा बढ़ा दिया।"
 
----
+जब विदेशी मुद्रा भंडार घटे या बढ़े, तो क्या केंद्रीय बैंक ने वास्तव में बाज़ार में हस्तक्षेप किया था, या केवल विनिमय दरों और सोने के भावों ने बहीखाता बदल दिया?
 
-## याद रखने योग्य एक प्रश्न
+विदेशी मुद्रा भंडार के आँकड़े वर्तमान बाज़ार दरों पर बाहरी नकदी सुरक्षा के आकार को दर्शाते हैं, किंतु वे भविष्य में मुद्रा की दिशा निश्चित नहीं कर सकते और न ही स्थायी व्यापारिक प्रतिस्पर्धा का विकल्प बन सकते हैं।
 
-*जब विदेशी मुद्रा भंडार घटे या बढ़े, तो क्या केंद्रीय बैंक ने वास्तव में बाज़ार में हस्तक्षेप किया था, या केवल विनिमय दरों और सोने के भावों ने बहीखाता बदल दिया?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** विदेशी मुद्रा भंडार के आँकड़े वर्तमान बाज़ार दरों पर बाहरी नकदी सुरक्षा के आकार को दर्शाते हैं, किंतु वे भविष्य में मुद्रा की दिशा निश्चित नहीं कर सकते और न ही स्थायी व्यापारिक प्रतिस्पर्धा का विकल्प बन सकते हैं।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">साप्ताहिक विदेशी मुद्रा भंडार में बदलाव के मुख्य कारक</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">50</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">केंद्रीय बैंक का हस्तक्षेप</text></g><g><rect x="861" y="496" width="198" height="294" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="476" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">35</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">मुद्रा मूल्यांकन में परिवर्तन</text></g><g><rect x="1274" y="664" width="198" height="126" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="644" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">15</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">सोने के भाव में उतार-चढ़ाव</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [मुद्रा एवं विदेशी विनिमय](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. केंद्रीय बैंक द्वारा बाज़ार से कोई खरीद किए बिना भी अमेरिकी डॉलर में दर्ज विदेशी मुद्रा भंडार क्यों बढ़ सकता है?**
-
-- **A.** यूरो या सोने जैसी अन्य-डॉलर संपत्तियों का मूल्य अमेरिकी डॉलर की तुलना में बढ़ गया
-- **B.** वाणिज्यिक बैंकों ने अपनी अतिरिक्त रुपये की राशि सीधे तिजोरी में जमा करा दी
-- **C.** बीते सप्ताह के दौरान घरेलू निर्यात कर के संग्रह में वृद्धि हुई
-- **D.** देश का मुख्य शेयर बाज़ार सूचकांक अपने सर्वकालिक उच्च स्तर पर पहुँच गया
-
-<details><summary>उत्तर देखें</summary>
-
-**A. यूरो या सोने जैसी अन्य-डॉलर संपत्तियों का मूल्य अमेरिकी डॉलर की तुलना में बढ़ गया** — क्योंकि मुद्रा भंडार का आँकड़ा अमेरिकी डॉलर में दर्शाया जाता है, इसलिए अन्य-डॉलर मुद्राओं या सोने के भाव में होने वाली मूल्यवृद्धि पुनर्मूल्यांकन के माध्यम से डॉलर के कुल मूल्य को स्वतः बढ़ा देती है।
-
-</details>
-
-**2. 12 महीने की आयात सुरक्षा अवधि क्या दर्शाती है?**
-
-- **A.** केंद्रीय बैंक केवल अगले बारह दिनों तक ही मुद्रा हस्तक्षेप कर सकता है
-- **B.** वर्तमान भंडार बिना किसी नई निर्यात आय के भी देश के औसत आयात का बारह महीनों तक भुगतान कर सकता है
-- **C.** समस्त विदेशी संप्रभु ऋण का बारह महीनों के भीतर पूर्ण भुगतान अनिवार्य है
-- **D.** अगले पूरे वर्ष के लिए आयात शुल्क की दरें पूरी तरह स्थिर कर दी गई हैं
-
-<details><summary>उत्तर देखें</summary>
-
-**B. वर्तमान भंडार बिना किसी नई निर्यात आय के भी देश के औसत आयात का बारह महीनों तक भुगतान कर सकता है** — आयात सुरक्षा अवधि कुल भंडार को औसत मासिक आयात से विभाजित करके यह आँकती है कि बाहरी आय पूरी तरह रुक जाने पर भी यह आरक्षित निधि कितने महीनों तक अनिवार्य खरीद जारी रख सकती है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [विदेशी मुद्रा भंडार](/hi/glossary/#forex-reserves) · [विदेशी मुद्रा परिसंपत्तियाँ](/hi/glossary/#foreign-currency-assets) · [आयात सुरक्षा अवधि](/hi/glossary/#import-cover) · [मूल्यांकन प्रभाव](/hi/glossary/#valuation-effect) · [विशेष आहरण अधिकार](/hi/glossary/#special-drawing-rights)
+*विदेशी मुद्रा भंडार के आँकड़ों में बदलाव के कारण: केंद्रीय बैंक के सौदे बनाम बहीखाते का पुनर्मूल्यांकन।*

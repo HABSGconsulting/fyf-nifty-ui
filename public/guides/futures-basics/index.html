@@ -79,11 +79,11 @@
   </header>
   <main>
     <article class="duck-prose">
-          <span class="duck-kicker">Concepts · Derivatives Basics</span>
+          <span class="duck-kicker">Economy · Foundations</span>
           <h1>Futures Contracts: Lot, Expiry, Margin and Mark-to-Market</h1>
-          <p class="gd-also-covers"><strong>Also covers:</strong> Stock &amp; Index Futures Explained · Lot Size, Expiry and MTM Settlement · Futures Margin Basics</p>
+          
           <div class="duck-meta">
-            <span>View live: <a href="/guides/">Guides Hub</a></span>
+            <span>View live: <a href="/">Live View</a></span>
             <span>·</span>
             <span>Reviewed 2026-12-10</span>
           </div>
@@ -91,50 +91,6 @@
           <p><em>By the end of this guide, you will know what a futures contract represents, how margins enable leverage, and how daily mark-to-market settlement works.</em></p>
 <p>Over morning chai, Dev points to his phone. "I bought Nifty futures for next month, but my broker deducted cash by evening." Tarun looks up from his tea. "If the contract expires next month, why is cash leaving your account today?"</p>
 <p>A futures deal agrees on a price for tomorrow, but exchanges settle the difference every single afternoon. Understanding why requires unbundling four simple parts.</p>
-<hr />
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="The Daily Mark-to-Market Cycle">
-  <title>The Daily Mark-to-Market Cycle</title>
-  <desc>How daily mark-to-market (MTM) settlement clears price differences at the close of every session.</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="futures-basics-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="futures-basics-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="futures-basics-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="futures-basics-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="futures-basics-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="futures-basics-en__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#futures-basics-en__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#futures-basics-en__blurShadow)"/>
-  </g>
-
-  <g id="futures-basics-en__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">The Daily Mark-to-Market Cycle</text>
-    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Position Entry</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Buyer deposits initial</text><text x="375" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">margin (e.g., ₹20,000) to</text><text x="375" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">control one full lot</text><text x="375" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">(₹1,00,000 value).</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Session Close</text><text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Exchange calculates the</text><text x="765" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">day&#x27;s official closing</text><text x="765" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">settlement price across</text><text x="765" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">all contracts.</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">MTM Calculation</text><text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Day&#x27;s gain or loss =</text><text x="1155" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">(Today&#x27;s close −</text><text x="1155" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Yesterday&#x27;s close) × Lot</text><text x="1155" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">size.</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Cash Flow</text><text x="1545" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Settlement</text><text x="1545" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">Profits are credited to</text><text x="1545" y="573" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">the margin account;</text><text x="1545" y="603" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">losses are debited</text><text x="1545" y="633" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">immediately before the</text><text x="1545" y="663" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">next open.</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How daily mark-to-market (MTM) settlement clears price differences at the close of every session.</figcaption>
-</figure>
 <h2>A Promise with a Fixed Date</h2>
 <p><strong>A futures contract is a legally binding agreement to buy or sell an underlying asset at a pre-set price on an agreed future date.</strong> The underlying asset can be a stock index, a specific equity share, or a commodity. Unlike buying regular shares in the cash market, you do not take immediate delivery of the asset when the trade happens.</p>
 <p>Instead, you lock in a purchase or sale price today. Two market participants take opposite sides: the buyer commits to pay that price, while the seller commits to deliver at that price. When the contract reaches its expiry date, the obligation completes.</p>
@@ -160,70 +116,18 @@
 <p>On Day 1, the closing price rises from ₹2,000 to ₹2,040. The gain is ₹40 per unit across 50 units, yielding a credit of ₹2,000 directly into the trading account. The new margin balance becomes ₹22,000.</p>
 <p>On Day 2, the contract closes at ₹1,980. The price moved down by ₹60 compared to the previous day's close. Across 50 units, that equals an MTM debit of ₹3,000. The broker withdraws ₹3,000 from the margin balance, leaving ₹19,000.</p>
 <p>Every day starts fresh from yesterday's closing settlement price.</p>
-<hr />
-<h2>What Futures Cannot Protect You From</h2>
 <ul>
 <li><strong>Daily cash friction.</strong> Because MTM settles every day, a temporary intraday swing against your position can trigger a margin call, forcing a choice between adding more cash or having the position closed out before any future recovery.</li>
 <li><strong>Magnified losses.</strong> Leverage amplifies both sides equally. A 5% drop on a ₹1,00,000 contract value wipes out ₹5,000, which is a 25% loss on an initial margin of ₹20,000.</li>
 <li><strong>Price gaps across expiries.</strong> The price of a futures contract often trades slightly higher or lower than the spot price. This difference, called basis, fluctuates and narrows to zero at expiry.</li>
 <li><strong>Expiry rollover costs.</strong> A futures contract does not run forever. Holding exposure past expiry requires closing the current contract and opening the next month's contract, incurring transaction costs and potential price differences.</li>
 </ul>
-<hr />
-<h2>Back to the Chai Stall</h2>
 <p>Dev sips his tea. "So my contract runs until expiry, but my profit or loss is settled in cash every afternoon." Tarun nods. "The exchange won't wait until next month to see if you can pay for today's drop."</p>
-<hr />
-<h2>One Question to Keep</h2>
-<p><em>If this futures position drops by just 3% today, how much of my deposited margin gets wiped out by evening?</em></p>
-<p><strong>Honest reflection:</strong> Daily mark-to-market settlement guarantees counterparty safety across the entire exchange, but it transforms short-term price volatility into immediate cash losses for the contract holder.</p>
-<hr />
-<h2>Check Yourself</h2>
-<p><strong>1. What happens during daily mark-to-market (MTM) settlement for a futures contract?</strong></p>
-<ul>
-<li><strong>A.</strong> The exchange waits until contract expiry before crediting or debiting any money.</li>
-<li><strong>B.</strong> Daily price gains or losses are added to or deducted from the trader's account in cash each evening.</li>
-<li><strong>C.</strong> The buyer pays the full contract value in cash to the seller every day.</li>
-<li><strong>D.</strong> The lot size of the contract shrinks automatically if the market falls.</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
-<p><strong>B. Daily price gains or losses are added to or deducted from the trader's account in cash each evening.</strong> — MTM resets the contract daily to the closing price, transferring cash between buyers and sellers so counterparty risk does not build up over the month.</p>
-<p>&lt;/details&gt;</p>
-<p><strong>2. If a contract has a lot size of 100 shares and trades at ₹1,500, what is the total contract value?</strong></p>
-<ul>
-<li><strong>A.</strong> ₹15,000</li>
-<li><strong>B.</strong> ₹15,00,000</li>
-<li><strong>C.</strong> ₹1,50,000</li>
-<li><strong>D.</strong> ₹150</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
-<p><strong>C. ₹1,50,000</strong> — Contract value equals lot size multiplied by the futures price: 100 × ₹1,500 = ₹1,50,000.</p>
-<p>&lt;/details&gt;</p>
-<p><strong>3. Why does a 2% drop in the underlying index reduce a futures trader's deposit by more than 2%?</strong></p>
-<ul>
-<li><strong>A.</strong> Futures contracts charge a compound fine whenever market prices decline.</li>
-<li><strong>B.</strong> Because of leverage: the initial margin deposit is only a small fraction of the total contract value.</li>
-<li><strong>C.</strong> The exchange doubles the lot size whenever prices move downward.</li>
-<li><strong>D.</strong> Trading halts prevent the broker from calculating the actual index price.</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
-<p><strong>B. Because of leverage: the initial margin deposit is only a small fraction of the total contract value.</strong> — Because the trader only posts a fraction of the contract value as margin, a percentage move on the entire exposure translates into a much larger percentage move on the deposited capital.</p>
-<p>&lt;/details&gt;</p>
-<p><strong>4. What must happen if a trader's margin balance falls below the exchange's minimum maintenance requirement due to MTM losses?</strong></p>
-<ul>
-<li><strong>A.</strong> The contract automatically rolls over to the following year.</li>
-<li><strong>B.</strong> The seller must reimburse the buyer's broker for the difference.</li>
-<li><strong>C.</strong> The contract converts into an option without any cash flow.</li>
-<li><strong>D.</strong> The trader receives a margin call to deposit additional cash or faces position liquidation.</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
-<p><strong>D. The trader receives a margin call to deposit additional cash or faces position liquidation.</strong> — When losses deplete the margin cushion below required thresholds, the broker issues a margin call requiring immediate funds to maintain the position.</p>
-<p>&lt;/details&gt;</p>
-<hr />
-<p><em>This guide is for general educational purposes only. It explains how market and economic data work and does not constitute personalised financial, investment, or tax advice.</em></p>
-<h3>Continue Exploring</h3>
-<ul>
-<li><strong>Related Guides:</strong> <a href="/guides/futures-hedgers-speculators-arbitrageurs/">Investors, Hedgers, Speculators, and Arbitrageurs: Why Futures Stay Close to Spot</a></li>
-<li><strong>Glossary Terms:</strong> <a href="/glossary/#futures-contract">Futures Contract</a> · <a href="/glossary/#lot-size">Lot Size</a> · <a href="/glossary/#expiry-date">Expiry Date</a> · <a href="/glossary/#mark-to-market">Mark-to-Market</a> · <a href="/glossary/#initial-margin">Initial Margin</a> · <a href="/glossary/#leverage">Leverage</a></li>
-</ul>
+<p>If this futures position drops by just 3% today, how much of my deposited margin gets wiped out by evening?</p>
+<p>Daily mark-to-market settlement guarantees counterparty safety across the entire exchange, but it transforms short-term price volatility into immediate cash losses for the contract holder.</p>
+<p>&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;"&gt; &lt;style&gt;&lt;![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]&gt;&lt;/style&gt; &lt;defs&gt; &lt;radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse"&gt; &lt;stop offset="0" stop-color="#FAF6EE"/&gt; &lt;stop offset="0.55" stop-color="#F4EDE1"/&gt; &lt;stop offset="1" stop-color="#EAE0CE"/&gt; &lt;/radialGradient&gt; &lt;radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)"&gt; &lt;stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/&gt; &lt;stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/&gt; &lt;stop offset="1" stop-color="#000000" stop-opacity="0"/&gt; &lt;/radialGradient&gt; &lt;radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)"&gt; &lt;stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/&gt; &lt;stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/&gt; &lt;/radialGradient&gt; &lt;filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%"&gt; &lt;feGaussianBlur stdDeviation="12"/&gt; &lt;/filter&gt; &lt;filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%"&gt; &lt;feGaussianBlur stdDeviation="26"/&gt; &lt;/filter&gt; &lt;/defs&gt; &lt;g id="fyf_visual__ambientGroup" class="svga-amb"&gt; &lt;rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/&gt; &lt;ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/&gt; &lt;/g&gt;</p>
+<p>&lt;g id="fyf_visual__panel" class="svga-rise"&gt; &lt;rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/&gt; &lt;text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B"&gt;The Daily Mark-to-Market Cycle&lt;/text&gt; &lt;text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"&gt;&lt;/text&gt; &lt;g class="svga-btn" style="animation-delay:0.40s;"&gt;&lt;rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/&gt;&lt;circle cx="375" cy="362" r="32" fill="#0F766E"/&gt;&lt;text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF"&gt;1&lt;/text&gt;&lt;text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B"&gt;Position Entry&lt;/text&gt;&lt;text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;Buyer deposits initial&lt;/text&gt;&lt;text x="375" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;margin (e.g., ₹20,000) to&lt;/text&gt;&lt;text x="375" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;control one full lot&lt;/text&gt;&lt;text x="375" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;(₹1,00,000 value).&lt;/text&gt;&lt;/g&gt;&lt;line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/&gt;&lt;polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/&gt;&lt;g class="svga-btn" style="animation-delay:0.75s;"&gt;&lt;rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/&gt;&lt;circle cx="765" cy="362" r="32" fill="#3730A3"/&gt;&lt;text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF"&gt;2&lt;/text&gt;&lt;text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B"&gt;Session Close&lt;/text&gt;&lt;text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;Exchange calculates the&lt;/text&gt;&lt;text x="765" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;day&amp;#x27;s official closing&lt;/text&gt;&lt;text x="765" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;settlement price across&lt;/text&gt;&lt;text x="765" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;all contracts.&lt;/text&gt;&lt;/g&gt;&lt;line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/&gt;&lt;polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/&gt;&lt;g class="svga-btn" style="animation-delay:1.10s;"&gt;&lt;rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/&gt;&lt;circle cx="1155" cy="362" r="32" fill="#C2410C"/&gt;&lt;text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF"&gt;3&lt;/text&gt;&lt;text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B"&gt;MTM Calculation&lt;/text&gt;&lt;text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;Day&amp;#x27;s gain or loss =&lt;/text&gt;&lt;text x="1155" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;(Today&amp;#x27;s close −&lt;/text&gt;&lt;text x="1155" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;Yesterday&amp;#x27;s close) × Lot&lt;/text&gt;&lt;text x="1155" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;size.&lt;/text&gt;&lt;/g&gt;&lt;line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/&gt;&lt;polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/&gt;&lt;g class="svga-btn" style="animation-delay:1.45s;"&gt;&lt;rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/&gt;&lt;circle cx="1545" cy="362" r="32" fill="#DC2626"/&gt;&lt;text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF"&gt;4&lt;/text&gt;&lt;text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B"&gt;Cash Flow&lt;/text&gt;&lt;text x="1545" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B"&gt;Settlement&lt;/text&gt;&lt;text x="1545" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B"&gt;Profits are credited to&lt;/text&gt;&lt;text x="1545" y="573" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B"&gt;the margin account;&lt;/text&gt;&lt;text x="1545" y="603" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B"&gt;losses are debited&lt;/text&gt;&lt;text x="1545" y="633" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B"&gt;immediately before the&lt;/text&gt;&lt;text x="1545" y="663" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B"&gt;next open.&lt;/text&gt;&lt;/g&gt; &lt;/g&gt; &lt;/svg&gt;</p>
+<p><em>How daily mark-to-market (MTM) settlement clears price differences at the close of every session.</em></p>
           <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">Where this is used</div><div class="gd-pill-row"><a class="gd-pill" href="/guides/futures-hedgers-speculators-arbitrageurs/">Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market</a></div></div>
           
         </article>

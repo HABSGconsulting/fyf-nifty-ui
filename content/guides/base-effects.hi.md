@@ -2,73 +2,14 @@
 title: "आधार प्रभाव: पिछला वर्ष आज की मुख्य सुर्खी को कैसे बदल देता है"
 slug: "base-effects"
 description: "एक वर्ष पहले का असामान्य रूप से ऊँचा या नीचा महीना आज की मुख्य वृद्धि दर को कैसे बदल देता है, भले ही वर्तमान अवधि में कुछ भी न बदला हो।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/base-effects/"
 lang: "hi"
-domain: "data"
-track: "Reading Economic Data"
-level: "foundation"
-prerequisites: []
-also_covers: ["उच्च आधार बनाम निम्न आधार प्रभाव", "पिछला वर्ष वार्षिक वृद्धि को क्यों विकृत करता है", "सांख्यिकीय आधार विकृति"]
-terminal_section: "मुद्रास्फीति, विकास"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-10"
 ---
 
 # आधार प्रभाव: पिछला वर्ष आज की मुख्य सुर्खी को कैसे बदल देता है
 
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि अतीत के अप्रत्याशित झटके आज के वृद्धि आँकड़ों को कैसे विकृत करते हैं, और वास्तविक आर्थिक गति तथा सांख्यिकीय आधार प्रभाव के बीच अंतर कैसे किया जाए।*
-
 रविवार की सुबह, विक्रम अपने टैबलेट से पढ़कर सुनाता है: "इस महीने कारों की बिक्री 50% उछल गई! अर्थव्यवस्था में भारी तेजी है।" प्रिया अपने चाय के प्याले से दृष्टि उठाकर पूछती है: "क्या पिछले वर्ष ठीक इसी महीने कारखाने बंद नहीं थे?"
 
 प्रतिशत परिवर्तन दो बिंदुओं के बीच की दूरी को मापता है। जब आरंभिक बिंदु ही असामान्य हो, तो प्रतिशत एक भ्रामक कहानी प्रस्तुत करता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="The Base Effect Illusion">
-  <title>The Base Effect Illusion</title>
-  <desc>मासिक उत्पादन की ठीक वही 100 इकाइयाँ पिछले वर्ष के आधार के अनुसार कैसे पूरी तरह से विपरीत सुर्खियाँ पैदा करती हैं।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="base-effects-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="base-effects-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="base-effects-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="base-effects-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="base-effects-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="base-effects-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#base-effects-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#base-effects-hi__blurShadow)"/>
-  </g>
-
-  <g id="base-effects-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">The Base Effect Illusion</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">100</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Year 1 (Normal)</text></g><g><rect x="861" y="580" width="198" height="210" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="560" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">50</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Year 2 (Disrupted)</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">100</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Year 3 (Recovery)</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">मासिक उत्पादन की ठीक वही 100 इकाइयाँ पिछले वर्ष के आधार के अनुसार कैसे पूरी तरह से विपरीत सुर्खियाँ पैदा करती हैं।</figcaption>
-</figure>
 
 ## हर (Denominator) निश्चित करता है पूरी कहानी
 
@@ -117,78 +58,56 @@ last_reviewed: "2026-12-10"
 - **पूर्ण मात्रा की जाँच करें।** क्या देश ने कुल किलोवाट-घंटे में अधिक बिजली बनाई, या प्रतिशत इसलिए बदल गया क्योंकि पिछले वर्ष तीन सप्ताह बाढ़ थी?
 - **माह-दर-माह (MoM) आँकड़े पढ़ें।** यदि उत्पादन पिछले महीने से 1% बढ़ा है, तो इंजन लगातार आगे बढ़ रहा है, भले ही पिछले वर्ष के पुराने उछाल के कारण वार्षिक सुर्खी नकारात्मक दिख रही हो।
 
----
-
-## जहाँ आधार प्रभाव भ्रमित करता है
-
 - **आधार प्रभाव को वास्तविक मोड़ समझ लेना।** मुख्य मुद्रास्फीति में भारी गिरावट प्रायः बारह महीने पहले सब्जियों के भाव में आए तेज उछाल के गणना से बाहर निकल जाने के कारण होती है, न कि आज मूल्य दबाव के घटने से।
 - **यह मान लेना कि ऊँचे प्रतिशत का अर्थ उच्च क्षमता है।** लगभग शून्य उत्पादन वाले लॉकडाउन महीने के बाद 40% की वृद्धि भी किसी व्यवसाय को तीन वर्ष पहले के स्तर से काफी नीचे रख सकती है।
 - **मौसमी आधारों और आकस्मिक झटकों में अंतर न कर पाना।** मौसमी समायोजन त्योहारों के समय को संतुलित कर लेते हैं, किंतु किसी एक महीने में कर नियमों में बदलाव या हड़ताल ऐसे सांख्यिकीय उतार-चढ़ाव लाते हैं जो ठीक बारह महीनों तक प्रभाव दिखाते हैं।
 - **चक्रवृद्धि विकृतियों की अनदेखी करना।** जब भारी संकुचन वाले वर्ष के बाद एक उच्च-आधार वाली उछाल आती है, तो दो वर्ष की वार्षिक दर किसी भी एकल वर्ष की सुर्खी की तुलना में कहीं अधिक सच्ची चित्र प्रस्तुत करती है।
 
----
-
-## बालकनी से अवलोकन
-
 प्रिया विक्रम को उत्पादन का इतिहास दिखाती है। "पिछले वर्ष पुर्जों की कमी के दौरान उन्होंने 20,000 कारें बनाई थीं। इस वर्ष उन्होंने 30,000 बनाईं। यह कागज़ पर 50% का उछाल है, किंतु दो वर्ष पहले वे 32,000 बना रहे थे।" विक्रम टैबलेट नीचे रख देता है। "तो आज का 50% उछाल वास्तव में केवल पिछले वर्ष के गड्ढे की भरपाई है।"
 
----
+जब कोई सुर्खी किसी नाटकीय प्रतिशत उछाल या गिरावट की सूचना देती है, तो बारह महीने पहले हर (denominator) के साथ क्या हुआ था?
 
-## याद रखने योग्य एक प्रश्न
+वर्ष-दर-वर्ष प्रतिशत कैलेंडर के दो निश्चित बिंदुओं के बीच की दूरी बताते हैं, किंतु वे किसी अर्थव्यवस्था के अंतर्निहित स्वास्थ्य को तब तक प्रकट नहीं कर सकते जब तक आप यह न जान लें कि आरंभिक बिंदु सामान्य था, दबा हुआ था या कृत्रिम रूप से ऊँचा था।
 
-*जब कोई सुर्खी किसी नाटकीय प्रतिशत उछाल या गिरावट की सूचना देती है, तो बारह महीने पहले हर (denominator) के साथ क्या हुआ था?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** वर्ष-दर-वर्ष प्रतिशत कैलेंडर के दो निश्चित बिंदुओं के बीच की दूरी बताते हैं, किंतु वे किसी अर्थव्यवस्था के अंतर्निहित स्वास्थ्य को तब तक प्रकट नहीं कर सकते जब तक आप यह न जान लें कि आरंभिक बिंदु सामान्य था, दबा हुआ था या कृत्रिम रूप से ऊँचा था।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">The Base Effect Illusion</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">100</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Year 1 (Normal)</text></g><g><rect x="861" y="580" width="198" height="210" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="560" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">50</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Year 2 (Disrupted)</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">100</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Year 3 (Recovery)</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [मुद्रास्फीति, विकास](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. एक कारखाना वर्ष 1 में 80 इकाइयाँ, वर्ष 2 में बाढ़ के कारण 40 इकाइयाँ और वर्ष 3 में 80 इकाइयाँ बनाता है। वर्ष 3 की मुख्य वर्ष-दर-वर्ष वृद्धि दर क्या है?**
-
-- **A.** 0%
-- **B.** 50%
-- **C.** 100%
-- **D.** 200%
-
-<details><summary>उत्तर देखें</summary>
-
-**C. 100%** — वर्ष 3 का उत्पादन वर्ष 2 के 40 इकाइयों के उत्पादन की तुलना में 80 इकाइयाँ है। यह परिवर्तन (80 − 40) ÷ 40 = 40 ÷ 40 = +100% है।
-
-</details>
-
-**2. स्थानीय बाज़ारों में माह-दर-माह कीमतें स्थिर रहने पर भी मुख्य मुद्रास्फीति अचानक क्यों घट जाती है?**
-
-- **A.** सरकारी सांख्यिकी कार्यालय हर महीने वस्तुओं के भारांक बदल देते हैं।
-- **B.** ठीक बारह महीने पहले आया अत्यधिक मूल्य उछाल वार्षिक तुलना से बाहर निकल गया।
-- **C.** खुदरा दुकानें कानूनी रूप से पूरे देश में एक साथ कीमतें घटा देती हैं।
-- **D.** ब्याज दरों में वृद्धि शीघ्र वर्तमान मूल्य स्तरों को समाप्त कर देती है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. ठीक बारह महीने पहले आया अत्यधिक मूल्य उछाल वार्षिक तुलना से बाहर निकल गया।** — जब 12 महीने पहले का एक तीव्र मूल्य उछाल 12 महीने की तुलनात्मक गणना से बाहर हो जाता है, तो वर्ष-दर-वर्ष प्रतिशत दर तेजी से गिर जाती है, भले ही आज का मूल्य स्तर अपरिवर्तित रहे।
-
-</details>
-
-**3. यह जाँचने के लिए कौन सा माप सबसे उपयोगी है कि किसी आर्थिक संकेतक में आधार विकृति के बजाय वास्तविक वर्तमान गति है?**
-
-- **A.** केवल पाँच वर्ष के संचयी प्रतिशत लाभ को देखना।
-- **B.** पूर्ण भौतिक मात्रा के साथ पिछले महीने (MoM) के आँकड़ों की तुलना करना।
-- **C.** मुख्य वार्षिक दर को दो से गुणा करना।
-- **D.** इकाई मात्रा को समायोजित किए बिना केवल सांकेतिक रुपये के मूल्य पर निर्भर रहना।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. पूर्ण भौतिक मात्रा के साथ पिछले महीने (MoM) के आँकड़ों की तुलना करना।** — माह-दर-माह (MoM) के आँकड़े और भौतिक मात्रा की संख्या यह दिखाती है कि निकट समय में वास्तव में क्या हुआ, जिससे 12 महीने पहले घटी घटनाओं का प्रभाव अलग हो जाता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [आधार प्रभाव](/hi/glossary/#base-effect) · [वर्ष-दर-वर्ष (YoY)](/hi/glossary/#year-on-year) · [माह-दर-माह (MoM)](/hi/glossary/#month-on-month) · [सांकेतिक वृद्धि](/hi/glossary/#nominal-growth) · [मौसमी समायोजन](/hi/glossary/#seasonal-adjustment)
+*मासिक उत्पादन की ठीक वही 100 इकाइयाँ पिछले वर्ष के आधार के अनुसार कैसे पूरी तरह से विपरीत सुर्खियाँ पैदा करती हैं।*

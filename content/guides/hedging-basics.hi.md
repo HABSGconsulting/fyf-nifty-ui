@@ -2,72 +2,14 @@
 title: "हेजिंग: निवेश संग्रह का सुरक्षा कवच"
 slug: "hedging-basics"
 description: "किसी निवेश को हेज करने का क्या अर्थ है, विपरीत सौदे किस प्रकार एक लागत चुकाकर गिरावट के प्रभाव को घटाते हैं, और हेजिंग सट्टेबाजी से कैसे भिन्न है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/hedging-basics/"
 lang: "hi"
-domain: "concepts"
-track: "Market Structure and Valuation"
-level: "foundation"
-prerequisites: []
-also_covers: ["पोर्टफोलियो में गिरावट से बचाव", "बाज़ार के जोखिम को संतुलित करना", "हेजिंग बनाम सट्टेबाजी"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # हेजिंग: निवेश संग्रह का सुरक्षा कवच
 
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि हेजिंग क्या है, विपरीत स्थितियाँ बाज़ार के झटकों को कैसे संभालती हैं, और पोर्टफोलियो बीमा की सदा एक कीमत क्यों चुकानी पड़ती है।*
-
 रविवार की एक सुबह, देव अपनी बहन मीरा को वर्षा से जुड़ा समाचार देखते हुए पाता है। देव कहता है, "यदि इस सप्ताह वर्षा हुई, तो हमारी छत पर होने वाला खान-पान का काम निरस्त हो जाएगा।" मीरा मुस्कुराती है और एक रसीद दिखाती है। "मैंने कल ही भीतर शामियाना लगाने की व्यवस्था कर दी है। इसमें ₹5,000 की लागत आई, पर यदि आंधी-तूफान आया भी, तो हमारा काम बचा रहेगा।"
 
 देव पूछता है, "तो तुमने यह कामना करते हुए धन व्यय कर दिया कि इसकी आवश्यकता ही न पड़े?" वित्तीय जगत में प्रत्येक हेज इसी गणित पर कार्य करता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="हेजिंग बनाम असुरक्षित स्थिति">
-  <title>हेजिंग बनाम असुरक्षित स्थिति</title>
-  <desc>बाज़ार की भिन्न परिस्थितियों में हेज किस प्रकार निवेश परिणामों को आकार देता है।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="hedging-basics-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="hedging-basics-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="hedging-basics-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="hedging-basics-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="hedging-basics-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="hedging-basics-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#hedging-basics-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#hedging-basics-hi__blurShadow)"/>
-  </g>
-
-  <g id="hedging-basics-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">हेजिंग बनाम असुरक्षित स्थिति</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">गंभीर बाज़ार गिरावट (−10%): −₹10,000 की हानि</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">समतल बाज़ार (0%): ₹0 परिवर्तन</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मजबूत बाज़ार तेज़ी (+10%): +₹10,000 का लाभ</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">गंभीर बाज़ार गिरावट (−10%): −₹2,000 की सीमित</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">समतल बाज़ार (0%): −₹2,000 लागत का बोझ</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मजबूत बाज़ार तेज़ी (+10%): +₹8,000 का सीमित </text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">बाज़ार की भिन्न परिस्थितियों में हेज किस प्रकार निवेश परिणामों को आकार देता है।</figcaption>
-</figure>
 
 ## दैनिक जीवन में जोखिम को संतुलित करना
 
@@ -112,92 +54,57 @@ last_reviewed: "2026-12-10"
 
 यदि आप हर महीने गिरावट से बचने के लिए पोर्टफोलियो का लगातार बीमा कराते रहेंगे, तो इन सुरक्षा अनुबंधों की संचित लागत धीरे-धीरे आपकी चक्रवृद्धि वृद्धि को खा जाएगी। कई वर्षों की अवधि में, लगातार पूर्ण सुरक्षा की लागत कई बार बाज़ार की कभी-कभार होने वाली सामान्य गिरावट को चुपचाप सहन कर लेने से भी अधिक बैठती है।
 
----
-
-## हेजिंग क्या नहीं कर सकती
-
 - **लागत का बोझ।** शांत वर्षों में लगातार बीमा खरीदते रहने से नकदी व्यर्थ बहती है। यदि बाज़ार शांत रहता है या धीरे-धीरे ऊपर चढ़ता है, तो सुरक्षा अनुबंध हर महीने बिना किसी मूल्य के समाप्त हो जाते हैं।
 - **आधार का बेमेल होना (बेसिस मिसमैच)।** हेज ठीक उसी जोखिम के अनुरूप होना चाहिए जो आपके पास है। यदि आप मझोली सॉफ्टवेयर कंपनियों के समूह की रक्षा के लिए एक व्यापक राष्ट्रीय सूचकांक अनुबंध खरीदते हैं, तो यह व्यवस्था विफल हो सकती है यदि सॉफ्टवेयर क्षेत्र गिर जाए और व्यापक बाज़ार दृढ़ता से टिका रहे।
 - **अति-हेजिंग (ओवर-हेजिंग)।** अपनी वास्तविक संपत्ति से कहीं बड़ा विपरीत सौदा लेना पूरे समीकरण को उलट देता है। जो कार्य बीमा के रूप में आरंभ हुआ था, वह शांत रूप से विपरीत दिशा का खुला सट्टा बन जाता है।
 - **झूठा आश्वासन।** कोई भी हेज परिचालन जोखिम, सामने वाले पक्ष की चूक (काउंटरपार्टी विफलता), या नकदी की अत्यधिक कमी को समाप्त नहीं कर सकता जहाँ बाज़ार ठहर जाते हैं और सौदे पूरे नहीं हो पाते।
 
----
-
-## बालकनी की बातचीत पर वापसी
-
 चाय समाप्त करते हुए देव सहमति में सिर हिलाता है। "तो तुम्हारा वह ₹5,000 का शामियाना वर्षा पर लगाया गया कोई दांव नहीं है। यह तो केवल इस बात का मूल्य है कि चाहे धूप खिले या वर्षा हो, हमारा व्यापार सुरक्षित रहे।"
 
 मीरा अपना प्याला मेज पर रखती है। "बिल्कुल। यदि खिली हुई धूप भी निकली रही, तो भी मैं पाँच हज़ार रुपये की यह लागत प्रसन्नतापूर्वक स्वीकार करूँगी।"
 
----
+क्या मैं यह विपरीत सौदा अपनी पहले से उपस्थित संपत्ति की रक्षा के लिए ले रहा हूँ, या बाज़ार की दिशा पर कोई नया दांव लगा रहा हूँ?
 
-## याद रखने योग्य एक प्रश्न
+हेजिंग आपके वर्तमान पोर्टफोलियो को किसी भीषण गिरावट से बचाती है, किंतु यह सुरक्षा कभी निःशुल्क नहीं होती क्योंकि यह एक अनिश्चित जोखिम को एक निश्चित, ज्ञात लागत में बदल देती है।
 
-*क्या मैं यह विपरीत सौदा अपनी पहले से उपस्थित संपत्ति की रक्षा के लिए ले रहा हूँ, या बाज़ार की दिशा पर कोई नया दांव लगा रहा हूँ?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** हेजिंग आपके वर्तमान पोर्टफोलियो को किसी भीषण गिरावट से बचाती है, किंतु यह सुरक्षा कभी निःशुल्क नहीं होती क्योंकि यह एक अनिश्चित जोखिम को एक निश्चित, ज्ञात लागत में बदल देती है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">हेजिंग बनाम असुरक्षित स्थिति</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">गंभीर बाज़ार गिरावट (−10%): −₹10,000 की हानि</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">समतल बाज़ार (0%): ₹0 परिवर्तन</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मजबूत बाज़ार तेज़ी (+10%): +₹10,000 का लाभ</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">गंभीर बाज़ार गिरावट (−10%): −₹2,000 की सीमित</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">समतल बाज़ार (0%): −₹2,000 लागत का बोझ</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मजबूत बाज़ार तेज़ी (+10%): +₹8,000 का सीमित </text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. किसी हेज और सट्टेबाजी के सौदे में क्या अंतर है?**
-
-- **A.** हेज दस वर्षों में अधिक औसत वार्षिक प्रतिफल की गारंटी देता है।
-- **B.** हेज एक विपरीत स्थिति है जो पहले से उपस्थित जोखिम को घटाने के लिए बनाई जाती है, जबकि सट्टेबाजी संभावित लाभ के लिए नया जोखिम उठाती है।
-- **C.** हेजिंग केवल संस्थागत फंड प्रबंधक ही सरकारी ऋणपत्रों के माध्यम से कर सकते हैं।
-- **D.** हेज पूरी तरह निःशुल्क होता है और इसमें कोई वहन लागत या प्रदर्शन में रुकावट नहीं आती।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. हेज एक विपरीत स्थिति है जो पहले से उपस्थित जोखिम को घटाने के लिए बनाई जाती है, जबकि सट्टेबाजी संभावित लाभ के लिए नया जोखिम उठाती है।** — हेजिंग का अस्तित्व पहले से उपस्थित किसी संपत्ति के जोखिम को संतुलित करने के लिए होता है। सट्टेबाजी बिना किसी अंतर्निहित संपत्ति की रक्षा के केवल लाभ हेतु जोखिम मोल लेती है।
-
-</details>
-
-**2. एक निवेशक के पास ₹1,00,000 का पोर्टफोलियो है और वह हेज पर ₹2,000 व्यय करता है। बाज़ार 10% बढ़ता है, और हेज ₹0 के भुगतान पर समाप्त होता है। अंतिम शुद्ध मूल्य क्या होगा?**
-
-- **A.** ₹1,10,000
-- **B.** ₹1,00,000
-- **C.** ₹1,08,000
-- **D.** ₹98,000
-
-<details><summary>उत्तर देखें</summary>
-
-**C. ₹1,08,000** — पोर्टफोलियो ₹10,000 बढ़कर ₹1,10,000 हो जाता है। इसमें से ₹2,000 की हेज लागत घटाने पर ₹1,08,000 बचते हैं।
-
-</details>
-
-**3. शांत बाज़ार के कई वर्षों के दौरान पोर्टफोलियो को लगातार 100% हेज रखना प्रायः उल्टा क्यों पड़ जाता है?**
-
-- **A.** शेयर बाज़ार छह महीने से अधिक समय तक खुली रहने वाली हेज स्थितियों को स्वतः निरस्त कर देते हैं।
-- **B.** बीमा की निरंतर लागत समय के साथ पोर्टफोलियो की चक्रवृद्धि वृद्धि दर को धीमा कर देती है।
-- **C.** हेज केवल तभी भुगतान करते हैं जब कंपनियाँ विशेष नकद लाभांश घोषित करती हैं।
-- **D.** एक हेज कानूनी रूप से निवेशक को वर्ष के अंत में अपने अंतर्निहित शेयर बेचने के लिए विवश करता है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. बीमा की निरंतर लागत समय के साथ पोर्टफोलियो की चक्रवृद्धि वृद्धि दर को धीमा कर देती है।** — प्रत्येक बीमा अनुबंध की एक लागत होती है। यदि बाज़ार में कोई बड़ी गिरावट नहीं आती, तो यह निरंतर लागत लंबी अवधि के लाभ को धीरे-धीरे कम करती रहती है।
-
-</details>
-
-**4. पोर्टफोलियो हेजिंग में 'बेसिस मिसमैच' (आधार का बेमेल होना) क्या है?**
-
-- **A.** जब हेज के लिए चुना गया साधन उस विशिष्ट संपत्ति से अलग व्यवहार करता है जिसकी रक्षा की जा रही है।
-- **B.** जब कोई निवेशक अपने कर निर्धारण सॉफ्टवेयर में किसी लेन-देन को दर्ज करना भूल जाता है।
-- **C.** जब दलाल विनियामक सीमा से अधिक दलाली शुल्क लेता है।
-- **D.** जब नकद लाभांश रुपये के बजाय विदेशी मुद्रा में दिया जाता है।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. जब हेज के लिए चुना गया साधन उस विशिष्ट संपत्ति से अलग व्यवहार करता है जिसकी रक्षा की जा रही है।** — बेसिस जोखिम या बेमेल स्थिति तब उत्पन्न होती है जब हेज का प्रदर्शन उस विशिष्ट संपत्ति के अनुरूप नहीं चलता जिसकी आप रक्षा करने का प्रयास कर रहे हैं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **संबंधित मार्गदर्शिकाएँ:** [Investors, Hedgers, Speculators, and Arbitrageurs: Why Futures Stay Close to Spot](/hi/guides/futures-hedgers-speculators-arbitrageurs/)
-- **शब्दावली:** [हेजिंग](/hi/glossary/#hedging) · [सट्टेबाजी](/hi/glossary/#speculation) · [गिरावट से सुरक्षा](/hi/glossary/#downside-protection) · [बीमा प्रीमियम](/hi/glossary/#insurance-premium) · [आधार जोखिम (बेसिस रिस्क)](/hi/glossary/#basis-risk) · [काउंटरपार्टी जोखिम](/hi/glossary/#counterparty-risk)
+*बाज़ार की भिन्न परिस्थितियों में हेज किस प्रकार निवेश परिणामों को आकार देता है।*

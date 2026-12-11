@@ -143,7 +143,6 @@ Her father pauses. "So what is it safe from?" Anaya smiles. "From the rupee amou
 
 **Honest reflection:** A real return describes what happened over a specific period, using past inflation. It cannot tell you what inflation or growth will be in the future, and it says nothing about which investments will do better.
 
-
 **See it on the terminal:** [Trailing Returns](/#returnsGrid)
 ---
 

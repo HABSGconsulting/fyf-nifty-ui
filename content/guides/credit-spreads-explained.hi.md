@@ -2,73 +2,14 @@
 title: "क्रेडिट स्प्रेड: कंपनियों के बॉन्ड जोखिम के बदले कैसे प्रतिफल देते हैं"
 slug: "credit-spreads-explained"
 description: "कंपनियों का बॉन्ड सरकारी बॉन्ड से अधिक प्रतिफल क्यों देता है, क्रेडिट स्प्रेड क्या मापता है, और स्प्रेड का चौड़ा होना बाज़ार के तनाव के बारे में क्या बताता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/credit-spreads-explained/"
 lang: "hi"
-domain: "data"
-track: "Interest Rates and Bonds"
-level: "applied"
-prerequisites: []
-also_covers: ["AAA बनाम AA कॉर्पोरेट बॉन्ड स्प्रेड", "सरकारी प्रतिभूतियों (G-Sec) पर क्रेडिट जोखिम प्रीमियम", "स्प्रेड का चौड़ा होना बनाम सिमटना"]
-terminal_section: "यील्ड कर्व"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # क्रेडिट स्प्रेड: कंपनियों के बॉन्ड जोखिम के बदले कैसे प्रतिफल देते हैं
 
-*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि कंपनियों के बॉन्ड सरकारी ऋण की तुलना में अधिक प्रतिफल क्यों देते हैं, क्रेडिट स्प्रेड की गणना बेसिस पॉइंट में कैसे की जाती है, और स्प्रेड का बढ़ना या घटना बाज़ार के तनाव के बारे में क्या संकेत देता है।*
-
 सुबह की चाय के साथ, तरन अपने फोन पर एक बॉन्ड विवरणिका दिखाते हुए कहता है, "एक सुदृढ़ कंपनी का 10-वर्षीय कॉर्पोरेट बॉन्ड 8.5% दे रहा है, जबकि 10-वर्षीय सरकारी बॉन्ड केवल 7.0% दे रहा है।" मीरा अपना कप नीचे रखते हुए पूछती है, "यदि दोनों को शीर्ष रेटिंग मिली हुई है, तो वह कंपनी अतिरिक्त 1.5% क्यों दे रही है?"
 
 कोई भी निजी कंपनी उतनी सस्ती दर पर ऋण नहीं ले सकती जितनी सस्ती दर पर अपनी मुद्रा छापने वाली सरकार ले सकती है। यह अतिरिक्त अंतर कोई उपहार नहीं है—यह कॉर्पोरेट अनिश्चितता का मूल्य है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Yield Components by Credit Quality">
-  <title>Yield Components by Credit Quality</title>
-  <desc>क्रेडिट स्प्रेड साख की श्रेणी के आधार पर संप्रभु आधार रेखा के ऊपर जुड़ते हैं (*केवल उदाहरण के लिए*)।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="credit-spreads-explained-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="credit-spreads-explained-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="credit-spreads-explained-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="credit-spreads-explained-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="credit-spreads-explained-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="credit-spreads-explained-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#credit-spreads-explained-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#credit-spreads-explained-hi__blurShadow)"/>
-  </g>
-
-  <g id="credit-spreads-explained-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Yield Components by Credit Quality</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="474" width="198" height="316" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="454" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">7</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10-Year G-Sec</text></g><g><rect x="861" y="407" width="198" height="383" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="387" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">8.5</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10-Year AAA Corporate</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">9.3</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10-Year AA Corporate</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">क्रेडिट स्प्रेड साख की श्रेणी के आधार पर संप्रभु आधार रेखा के ऊपर जुड़ते हैं (*केवल उदाहरण के लिए*)।</figcaption>
-</figure>
 
 ## सरकारी मानक
 
@@ -125,64 +66,55 @@ FBIL प्रत्येक कारोबारी दिन बाज़ा
 
 चूंकि कई कॉर्पोरेट बॉन्ड का हर दिन व्यापार नहीं होता है, इसलिए प्रकाशित स्प्रेड वास्तविक व्यापार वाले प्रतिफल और मैट्रिक्स मूल्य निर्धारण मॉडल दोनों के सम्मिश्रण को दर्शाते हैं। हर शाम एक बार प्रकाशित होने के बाद, दैनिक मानक वक्र अंतिम होते हैं और पिछली तिथियों के लिए इनमें संशोधन संभवतः ही कभी किया जाता है।
 
----
-
-## क्रेडिट स्प्रेड क्या नहीं बता सकता
-
 - **क्रेडिट जोखिम ही एकमात्र कारण नहीं है।** एक कॉर्पोरेट स्प्रेड चूक (डिफ़ॉल्ट) के जोखिम, कर संबंधी अंतर और तरलता जोखिम को एक ही संख्या में समेट देता है। चौड़ा स्प्रेड प्रायः आसन्न चूक के बजाय तरलता की कमी को दर्शाता है।
 - **प्रतिफल घटने पर भी स्प्रेड चौड़ा हो सकता है।** यदि ब्याज दर में कटौती के चक्र के दौरान संप्रभु प्रतिफल 7.00% से गिरकर 5.50% हो जाता है, किंतु कॉर्पोरेट बॉन्ड का प्रतिफल केवल 7.20% तक ही गिरता है, तो कॉर्पोरेट का पूर्ण प्रतिफल घटा, किंतु स्प्रेड 150 bps से बढ़कर 170 bps हो गया।
 - **रेटिंग एजेंसियाँ बाज़ार से पीछे चलती हैं।** बाज़ार के प्रतिभागियों द्वारा किसी बॉन्ड की भारी बिकवाली कर देने और आधिकारिक रूप से रेटिंग घटने से काफी पहले ही उसका स्प्रेड चौड़ा हो जाने के बाद भी, रेटिंग एजेंसी का मूल्यांकन कई बार अपरिवर्तित बना रहता है।
 
----
-
-## चाय के विराम पर वापसी
-
 मीरा विवरणिका को फिर से हाथ में लेती है। "तो वह अतिरिक्त 1.5% वास्तव में 150 बेसिस पॉइंट है। यह निवेशक को व्यावसायिक जोखिम उठाने और सरकारी बॉन्ड की तुलना में बेचने में होने वाली कठिनाई का मुआवजा देता है।" तरन सिर हिलाता है। "और यदि यह अंतर अगले महीने 200 बेसिस पॉइंट पर पहुँच जाए, तो इसका अर्थ है कि बाज़ार कठिन समय की तैयारी कर रहा है।"
 
----
+जब कोई बॉन्ड संप्रभु वक्र से अधिक प्रतिफल देता है, तो उस अतिरिक्त प्रतिफल का कितना अंश चूक के जोखिम का है और कितना अंश तरलता की कमी का?
 
-## याद रखने योग्य एक प्रश्न
+क्रेडिट स्प्रेड यह दर्शाता है कि आज के दिन निवेशक व्यावसायिक जोखिम के लिए कितने अतिरिक्त मुआवजे की माँग कर रहे हैं, किंतु जब स्थितियाँ विकट हो जाती हैं तो वे अचानक होने वाली चूक को रोक नहीं सकते और न ही नकदी की उपलब्धता सुनिश्चित कर सकते हैं।
 
-*जब कोई बॉन्ड संप्रभु वक्र से अधिक प्रतिफल देता है, तो उस अतिरिक्त प्रतिफल का कितना अंश चूक के जोखिम का है और कितना अंश तरलता की कमी का?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** क्रेडिट स्प्रेड यह दर्शाता है कि आज के दिन निवेशक व्यावसायिक जोखिम के लिए कितने अतिरिक्त मुआवजे की माँग कर रहे हैं, किंतु जब स्थितियाँ विकट हो जाती हैं तो वे अचानक होने वाली चूक को रोक नहीं सकते और न ही नकदी की उपलब्धता सुनिश्चित कर सकते हैं।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Yield Components by Credit Quality</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="474" width="198" height="316" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="454" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">7</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10-Year G-Sec</text></g><g><rect x="861" y="407" width="198" height="383" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="387" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">8.5</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10-Year AAA Corporate</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">9.3</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10-Year AA Corporate</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [यील्ड कर्व](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. यदि 5-वर्षीय G-Sec का प्रतिफल 7.10% है और 5-वर्षीय कॉर्पोरेट बॉन्ड का प्रतिफल 8.60% है, तो क्रेडिट स्प्रेड कितना होगा?**
-
-- **A.** 150 बेसिस पॉइंट
-- **B.** 15 बेसिस पॉइंट
-- **C.** 860 बेसिस पॉइंट
-- **D.** 710 बेसिस पॉइंट
-
-<details><summary>उत्तर देखें</summary>
-
-**A. 150 बेसिस पॉइंट** — 8.60% − 7.10% = 1.50 प्रतिशत अंक। चूंकि 1 प्रतिशत अंक 100 बेसिस पॉइंट के बराबर होता है, इसलिए 1.50 प्रतिशत अंक 150 बेसिस पॉइंट के बराबर होगा।
-
-</details>
-
-**2. पूरे बाज़ार में कॉर्पोरेट बॉन्ड के क्रेडिट स्प्रेड के चौड़ा होने का मुख्य कारण क्या होता है?**
-
-- **A.** अचानक आया आर्थिक उछाल जहाँ कंपनियों का लाभ सर्वकालिक उच्च स्तर पर पहुँच जाता है
-- **B.** बढ़ती आर्थिक अनिश्चितता और नकदी की कमी, जिससे निवेशक चूक (डिफ़ॉल्ट) को लेकर अधिक सतर्क हो जाते हैं
-- **C.** सभी निजी ऋणों के पुनर्भुगतान की गारंटी देने का सरकारी निर्णय
-- **D.** कॉर्पोरेट बॉन्ड के दैनिक व्यापार की संख्या में भारी वृद्धि
-
-<details><summary>उत्तर देखें</summary>
-
-**B. बढ़ती आर्थिक अनिश्चितता और नकदी की कमी, जिससे निवेशक चूक (डिफ़ॉल्ट) को लेकर अधिक सतर्क हो जाते हैं** — जब निवेशक चूक बढ़ने की आशंका देखते हैं या बाज़ार में नकदी की तंगी का सामना करते हैं, तो वे संप्रभु ऋण की तुलना में बड़े जोखिम प्रीमियम की माँग करते हैं, जिससे स्प्रेड चौड़ा हो जाता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [क्रेडिट स्प्रेड](/hi/glossary/#credit-spread) · [बेसिस पॉइंट](/hi/glossary/#basis-point) · [सरकारी प्रतिभूति (G-Sec)](/hi/glossary/#government-security) · [क्रेडिट रेटिंग](/hi/glossary/#credit-rating) · [तरलता जोखिम](/hi/glossary/#liquidity-risk) · [मानक प्रतिफल](/hi/glossary/#benchmark-yield)
+*क्रेडिट स्प्रेड साख की श्रेणी के आधार पर संप्रभु आधार रेखा के ऊपर जुड़ते हैं (*केवल उदाहरण के लिए*)।*

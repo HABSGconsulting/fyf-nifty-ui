@@ -2,72 +2,14 @@
 title: "सरकारी प्रतिभूतियाँ और ट्रेजरी बिल"
 slug: "g-secs-and-t-bills"
 description: "सरकार कैसे ऋण लेती है, ट्रेजरी बिल दीर्घावधि जी-सेक से कैसे अलग हैं, और सरकारी प्रतिफल सभी ऋण लागतों के लिए मानक क्यों बनते हैं।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/g-secs-and-t-bills/"
 lang: "hi"
-domain: "concepts"
-track: "Banking, Rates and Bonds"
-level: "foundation"
-prerequisites: []
-also_covers: ["सरकारी प्रतिभूतियाँ (जी-सेक)", "91-दिवसीय से 364-दिवसीय ट्रेजरी बिल", "संप्रभु मानक दरें"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # सरकारी प्रतिभूतियाँ और ट्रेजरी बिल
 
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि सरकारें कैसे ऋण लेती हैं, टी-बिल और जी-सेक कैसे काम करते हैं, और संप्रभु प्रतिफल हर स्थान की ब्याज दरों को कैसे निश्चित करते हैं।*
-
 बालकनी में, विक्रम ने मीरा को व्यापार समाचार का एक शीर्षक दिखाया: "आरबीआई ने नए संप्रभु ऋण की नीलामी की।" विक्रम ने स्क्रीन पर उँगली रखी। "जब सरकार कर वसूलती ही है, तो उसे ऋण लेने की क्या आवश्यकता पड़ती है?" मीरा कुछ पल रुकीं। "और इन ऋण प्रतिफलों में बदलाव आते ही बैंक जमा की दरें शीघ्र क्यों बदल जाती हैं?"
 
 कोई भी सरकार महँगाई को अनियंत्रित किए बिना असीमित मुद्रा नहीं छाप सकती, इसलिए वह अपनी बजट कमी को पाटने के लिए जनता से ऋण लेती है। यही संप्रभु ऋण अर्थव्यवस्था के हर अन्य व्यक्ति और संस्थान के लिए धन का आधार मूल्य निश्चित करता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="ट्रेजरी बिल बनाम दीर्घावधि जी-सेक">
-  <title>ट्रेजरी बिल बनाम दीर्घावधि जी-सेक</title>
-  <desc>अल्पकालिक ट्रेजरी बिल और दीर्घावधि जी-सेक सरकार की ऋण आवश्यकताओं को कैसे विभाजित करते हैं।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="g-secs-and-t-bills-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="g-secs-and-t-bills-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="g-secs-and-t-bills-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="g-secs-and-t-bills-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="g-secs-and-t-bills-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="g-secs-and-t-bills-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#g-secs-and-t-bills-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#g-secs-and-t-bills-hi__blurShadow)"/>
-  </g>
-
-  <g id="g-secs-and-t-bills-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">ट्रेजरी बिल बनाम दीर्घावधि जी-सेक</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">ट्रेजरी बिल (टी-बिल)</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">दीर्घावधि जी-सेक</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">{&#x27;परिपक्वता&#x27;: &#x27;364 दिन तक&#x27;, &#x27;नकदी प्रवाह संर</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">{&#x27;परिपक्वता&#x27;: &#x27;2 से 40 वर्ष&#x27;, &#x27;नकदी प्रवाह स</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">अल्पकालिक ट्रेजरी बिल और दीर्घावधि जी-सेक सरकार की ऋण आवश्यकताओं को कैसे विभाजित करते हैं।</figcaption>
-</figure>
 
 ## सरकार कैसे ऋण लेती है
 
@@ -110,88 +52,54 @@ last_reviewed: "2026-12-10"
 
 इसके विपरीत, यदि बाज़ार दरें गिरती हैं, तो पुराने, अधिक कूपन देने वाले बांडों का मूल्य बढ़ जाता है। दीर्घावधि जी-सेक को परिपक्वता तक अपने पास रखने पर आपका मूलधन और कूपन सुरक्षित रहते हैं, किंतु परिपक्वता से पहले बेचने पर आपको बाज़ार भाव के उतार-चढ़ाव का सामना करना पड़ता है।
 
----
-
-## संप्रभु सुरक्षा किन जोखिमों से बचाव नहीं करती
-
 - **ब्याज दर का उतार-चढ़ाव।** संप्रभु साख का समर्थन ऋण चूक के भय को समाप्त कर देता है, किंतु जब पूरी अर्थव्यवस्था में ब्याज दरें चढ़ती हैं, तो यह 10-वर्षीय या 30-वर्षीय बांड के द्वितीयक बाज़ार मूल्य को भारी गिरावट से नहीं बचा सकता।
 - **महँगाई से क्रय शक्ति का क्षरण।** 7% का निश्चित कूपन भरोसेमंद नकदी प्रवाह देता है, किंतु यदि एक दशक के दौरान उपभोक्ता वस्तुएँ अनुमान से अधिक तेज़ गति से महँगी होती हैं, तो उन भुगतानों की वास्तविक क्रय शक्ति लगातार घटती जाती है।
 - **नकदी उपलब्धता में अंतर।** स्थिति ही में नीलाम हुआ 10-वर्षीय मानक बांड हर कारोबारी दिन सक्रियता से खरीदा-बेचा जाता है, किंतु पुराने सरकारी बांडों में प्रायः खरीद-बिक्री भाव का अंतर बढ़ जाता है, जिससे खुदरा निवेशकों के लिए शीघ्र बाहर निकलना अधिक लागत भरा हो जाता है।
 
----
-
-## बालकनी की चर्चा पर वापसी
-
 मीरा ने अपनी चाय समाप्त की और स्क्रीन की ओर संकेत किया। "तो जब कर संग्रह बजट से कम रह जाता है, तब सरकार जी-सेक और टी-बिल के सहारे ऋण लेती है।" विक्रम ने सहमति में सिर हिलाया। "और क्योंकि ऋणदाता सरकारी ऋण की तुलना में अतिरिक्त प्रतिफल माँगते हैं, इसलिए उन सरकारी नीलामियों से ही निश्चित होता है कि मेरे आवास ऋण की न्यूनतम ब्याज दर क्या होगी।"
 
----
+जब आप सुनते हैं कि सरकारी बांड प्रतिफल में बदलाव आया है, तो उसका प्रभाव आपकी सावधि जमा और ऋण की किस्तों पर किस प्रकार पड़ेगा?
 
-## याद रखने योग्य एक प्रश्न
+संप्रभु ऋण का प्रतिफल पूरी वित्तीय प्रणाली में ऋण लेने की आधार लागत निश्चित करता है, किंतु संप्रभु साख का भरोसा बाज़ार में व्यापार होने वाले बांडों को ब्याज दर के उतार-चढ़ाव या महँगाई के क्षरण से सुरक्षित नहीं रख सकता।
 
-*जब आप सुनते हैं कि सरकारी बांड प्रतिफल में बदलाव आया है, तो उसका प्रभाव आपकी सावधि जमा और ऋण की किस्तों पर किस प्रकार पड़ेगा?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** संप्रभु ऋण का प्रतिफल पूरी वित्तीय प्रणाली में ऋण लेने की आधार लागत निश्चित करता है, किंतु संप्रभु साख का भरोसा बाज़ार में व्यापार होने वाले बांडों को ब्याज दर के उतार-चढ़ाव या महँगाई के क्षरण से सुरक्षित नहीं रख सकता।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">ट्रेजरी बिल बनाम दीर्घावधि जी-सेक</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">ट्रेजरी बिल (टी-बिल)</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">दीर्घावधि जी-सेक</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">{&#x27;परिपक्वता&#x27;: &#x27;364 दिन तक&#x27;, &#x27;नकदी प्रवाह संर</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">{&#x27;परिपक्वता&#x27;: &#x27;2 से 40 वर्ष&#x27;, &#x27;नकदी प्रवाह स</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. ट्रेजरी बिल (टी-बिल) अपनी पूरी अवधि के दौरान कोई नियमित ब्याज कूपन क्यों नहीं देते?**
-
-- **A.** वे अंकित मूल्य से छूट पर जारी किए जाते हैं और परिपक्वता पर पूरे अंकित मूल्य पर वापस लिए जाते हैं।
-- **B.** केंद्रीय बैंक हर महीने सारा संचित ब्याज सीधे बैंक बचत खातों में जमा कर देता है।
-- **C.** टी-बिल केवल उन विदेशी संस्थानों के लिए बने हैं जो रुपये में कूपन स्वीकार नहीं करते।
-- **D.** सरकार ब्याज देने के बदले टी-बिल शेष राशि को कंपनी शेयरों में बदल देती है।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. वे अंकित मूल्य से छूट पर जारी किए जाते हैं और परिपक्वता पर पूरे अंकित मूल्य पर वापस लिए जाते हैं।** — टी-बिल शून्य-कूपन साधन हैं। निवेशक इन्हें अंकित मूल्य से कम भाव (छूट) पर खरीदता है और परिपक्वता पर पूरा अंकित मूल्य प्राप्त करता है, जिससे दोनों मूल्यों का अंतर ही उसका प्रतिफल बन जाता है।
-
-</details>
-
-**2. यदि 10-वर्षीय जी-सेक 7% प्रतिफल पर व्यापार कर रहा है, तो समान अवधि वाला कॉर्पोरेट बांड 8.5% पर क्यों व्यापार करेगा?**
-
-- **A.** कॉर्पोरेट बांडों के लिए केंद्रीय बैंक की नीतिगत रेपो दर से दोगुना प्रतिफल देना कानूनी रूप से अनिवार्य है।
-- **B.** निजी कंपनियाँ कम कर चुकाती हैं, इसलिए उनके बांड का सकल प्रतिफल अधिक निश्चित होना चाहिए।
-- **C.** ऋणदाता चूक की अनिश्चितता सहने के लिए संप्रभु आधार दर के ऊपर अतिरिक्त क्रेडिट स्प्रेड माँगते हैं।
-- **D.** जी-सेक के कूपन प्रतिदिन जमा होते हैं, जबकि कॉर्पोरेट बांड के कूपन प्रति दशक में एक बार मिलते हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. ऋणदाता चूक की अनिश्चितता सहने के लिए संप्रभु आधार दर के ऊपर अतिरिक्त क्रेडिट स्प्रेड माँगते हैं।** — क्योंकि घरेलू बाज़ार में संप्रभु की साख सबसे ऊँची होती है, इसलिए निजी उधारकर्ताओं को साख जोखिम की भरपाई के लिए निवेशकों को अतिरिक्त प्रीमियम—क्रेडिट स्प्रेड—देना पड़ता है।
-
-</details>
-
-**3. यदि नए जारी होने वाले बांड अधिक प्रतिफल देने लगें, तो वर्तमान 10-वर्षीय जी-सेक के बाज़ार मूल्य पर क्या प्रभाव पड़ता है?**
-
-- **A.** वर्तमान बांड का मूल्य अपने आप फिर से अपने मूल अंकित मूल्य के बराबर हो जाता है।
-- **B.** वर्तमान बांड का बाज़ार मूल्य तब तक गिरता है जब तक उसका प्रभावी प्रतिफल वर्तमान बाज़ार स्तर के बराबर न हो जाए।
-- **C.** सरकार पुराने बांड वापस ले लेती है और उसके बदले नकद बोनस देती है।
-- **D.** वर्तमान बांड का बाज़ार मूल्य बढ़ जाता है क्योंकि पुराना ऋण नए ऋण से अधिक दुर्लभ होता है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. वर्तमान बांड का बाज़ार मूल्य तब तक गिरता है जब तक उसका प्रभावी प्रतिफल वर्तमान बाज़ार स्तर के बराबर न हो जाए।** — बांड के मूल्य और बाज़ार प्रतिफल विपरीत दिशाओं में चलते हैं। जब प्रचलित दरें चढ़ती हैं, तो पुराने कम कूपन वाले बांड कम आकर्षक हो जाते हैं, जिससे उनका बाज़ार मूल्य नीचे गिर जाता है।
-
-</details>
-
-**4. संप्रभु समर्थन के बाद भी बाज़ार में खरीदे-बेचे जाने वाले 20-वर्षीय जी-सेक के निवेशक को कौन-सा जोखिम प्रभावित करता है?**
-
-- **A.** वाणिज्यिक बैंकों के दिवालिया होने से संप्रभु ऋण की चूक।
-- **B.** सहमति के बिना म्यूचुअल फंड के शेयर यूनिटों में सीधा रूपांतरण।
-- **C.** बदलती ब्याज दरों के कारण द्वितीयक बाज़ार मूल्य में उतार-चढ़ाव।
-- **D.** मानक क्लीयरिंग कॉरपोरेशन नियमों के अंतर्गत मूलधन का पूरी तरह निरस्त होना।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. बदलती ब्याज दरों के कारण द्वितीयक बाज़ार मूल्य में उतार-चढ़ाव।** — यद्यपि संप्रभु समर्थन घरेलू स्तर पर चूक के जोखिम को समाप्त कर देता है, किंतु जब व्यापक आर्थिक ब्याज दरों में उतार-चढ़ाव आता है, तो यह द्वितीयक बाज़ार में बांड के मूल्यों को डोलने से नहीं रोक सकता।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [सरकारी प्रतिभूति (जी-सेक)](/hi/glossary/#government-security) · [ट्रेजरी बिल (टी-बिल)](/hi/glossary/#treasury-bill) · [संप्रभु प्रतिफल](/hi/glossary/#sovereign-yield) · [कूपन दर](/hi/glossary/#coupon-rate) · [क्रेडिट स्प्रेड](/hi/glossary/#credit-spread) · [अंकित मूल्य](/hi/glossary/#face-value)
+*अल्पकालिक ट्रेजरी बिल और दीर्घावधि जी-सेक सरकार की ऋण आवश्यकताओं को कैसे विभाजित करते हैं।*

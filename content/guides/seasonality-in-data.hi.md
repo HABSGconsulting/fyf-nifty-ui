@@ -2,73 +2,14 @@
 title: "मौसमी उतार-चढ़ाव: कुछ महीने सदा दृढ़ या कमजोर क्यों दिखते हैं"
 slug: "seasonality-in-data"
 description: "त्योहार, फसल चक्र और वित्तीय वर्ष का अंत कैसे आर्थिक आँकड़ों में आवर्ती उतार-चढ़ाव लाते हैं, और कैलेंडर के इस स्वाभाविक प्रवाह को स्थायी दिशा समझने की भूल से कैसे बचें।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/seasonality-in-data/"
 lang: "hi"
-domain: "data"
-track: "Reading Economic Data"
-level: "foundation"
-prerequisites: []
-also_covers: ["त्योहार और मानसून के मौसमी प्रभाव", "वित्तीय वर्ष के अंत में आने वाले उछाल", "समान महीनों की आपस में तुलना"]
-terminal_section: "जीएसटी, आईआईपी, खाद्य मूल्य"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # मौसमी उतार-चढ़ाव: कुछ महीने सदा दृढ़ या कमजोर क्यों दिखते हैं
 
-*इस गाइड के अंत तक, आप समझ जाएँगे कि आर्थिक आँकड़ों में कुछ महीनों के दौरान बनावटी उछाल या गिरावट क्यों दिखती है, और वास्तविक अंतर्निहित दिशा को पहचानने के लिए अवधियों की उचित तुलना कैसे की जाए।*
-
 देव अपनी चाय रखकर टैबलेट की ओर संकेत करता है। "नवंबर में गाड़ियों की बिक्री 18% गिर गई। क्या अर्थव्यवस्था किसी बड़ी रुकावट की चपेट में आ गई है?" मीरा स्क्रीन पर दृष्टि डालती है। "या फिर सबने अपनी गाड़ियाँ अक्टूबर में दिवाली के दौरान ही खरीद ली थीं?"
 
 महीने-दर-महीने का समाचार अचानक भारी गिरावट या उछाल जैसा लग सकता है, जबकि वास्तव में यह वही कैलेंडर का क्रम है जो हर वर्ष दोहराया जाता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Sequential Drop vs Like-for-Like Growth">
-  <title>Sequential Drop vs Like-for-Like Growth</title>
-  <desc>क्रमिक तुलना सामान्य मौसमी उतार-चढ़ाव को दिखाती है, जबकि वर्ष-दर-वर्ष तुलना वास्तविक रुझान की वृद्धि को स्पष्ट करती है (केवल समझाने के लिए)।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="seasonality-in-data-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="seasonality-in-data-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="seasonality-in-data-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="seasonality-in-data-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="seasonality-in-data-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="seasonality-in-data-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#seasonality-in-data-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#seasonality-in-data-hi__blurShadow)"/>
-  </g>
-
-  <g id="seasonality-in-data-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Sequential Drop vs Like-for-Like Growth</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="540" y="762" width="220" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">-21.4</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">MoM Move (Oct to Nov)</text></g><g><rect x="1160" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">10</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">YoY Move (Nov over Nov)</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">क्रमिक तुलना सामान्य मौसमी उतार-चढ़ाव को दिखाती है, जबकि वर्ष-दर-वर्ष तुलना वास्तविक रुझान की वृद्धि को स्पष्ट करती है (केवल समझाने के लिए)।</figcaption>
-</figure>
 
 ## कैलेंडर का स्वाभाविक प्रवाह
 
@@ -110,78 +51,56 @@ last_reviewed: "2026-12-11"
 
 जब मौसमी रूप से समायोजित संख्या बढ़ती है, तो इसका अर्थ है कि गतिविधि कैलेंडर के सामान्य प्रवाह से अधिक तीव्र गति से बढ़ी है। यदि यह गिरती है, तो इसका अर्थ है कि गतिविधि सामान्य त्योहारी या फसल वाले महीने के मानक से कमजोर थी। फिर भी, क्योंकि भारत में अधिकांश सार्वजनिक आँकड़े बिना किसी मौसमी समायोजन के प्रस्तुत किए जाते हैं, इसलिए चालू महीने की तुलना पिछले वर्ष के उसी महीने से करना ही आपका सबसे विश्वसनीय दैनिक कवच है।
 
----
-
-## मौसमी प्रभाव कहाँ भटकाता है
-
 - **बदलते त्योहारों की तिथियाँ।** चंद्र पंचांग पर आधारित त्योहार हर वर्ष ठीक एक ही तिथि पर नहीं आते। यदि दिवाली एक वर्ष अक्टूबर के अंत में और अगले वर्ष नवंबर के मध्य में पड़ती है, तो वर्ष-दर-वर्ष तुलना भी प्रभावित हो जाती है क्योंकि त्योहारी खरीदारी अलग-अलग महीनों में दर्ज होती है।
 - **कार्य दिवसों की असमान संख्या।** फरवरी में केवल 28 दिन होते हैं, जबकि मार्च में 31 दिन। कैलेंडर दिवसों के अतिरिक्त, सार्वजनिक अवकाश और सप्ताहांत भी हर वर्ष बदलते हैं। पाँच रविवार वाले महीने में चार रविवार वाले महीने की तुलना में कारखानों के चलने के दिन कम होते हैं, जिससे माँग में कमी न होने पर भी उत्पादन के आँकड़े गिर जाते हैं।
 - **कठिन मौसमी व्यवधान।** अत्यधिक सूखा महीना या असमय की प्रचंड गर्मी मौसमी मंदी का आभास करा सकती है या उसे बढ़ा सकती है, जिससे ऋतु के प्रभाव और वास्तविक आर्थिक सुस्ती के बीच अंतर करना कठिन हो जाता है।
 - **आधार प्रभाव का दृष्टिभ्रम।** यदि बारह महीने पहले का आधारभूत महीना किसी असाधारण संकट से प्रभावित था, तो चालू महीना अत्यधिक वर्ष-दर-वर्ष वृद्धि दिखा सकता है केवल इसलिए क्योंकि शुरुआती स्तर कृत्रिम रूप से बहुत नीचे था।
 
----
-
-## चाय की मेज पर वापसी
-
 देव अपनी स्क्रीन पर दोबारा उँगली चलाता है और बारह महीने पहले की बिक्री तालिका खोलता है। "पिछले वर्ष नवंबर में 80,000 इकाइयाँ बिकी थीं। इस नवंबर में 88,000 इकाइयाँ हैं।" मीरा चाय की घूँट भरती है। "अर्थात बिक्री में वास्तव में 10% की वृद्धि हुई है—बस अक्टूबर का महीना बहुत तेज़ गति वाला था।"
 
----
+क्या मैं इस संख्या की तुलना किसी त्योहारी उछाल से कर रहा हूँ, या एक वर्ष पहले के ठीक उसी कैलेंडर ऋतु से?
 
-## याद रखने योग्य एक प्रश्न
+वर्ष-दर-वर्ष की तुलना कैलेंडर के पूर्वानुमेय उतार-चढ़ाव को तो दूर कर देती है, किंतु यह नहीं बता सकती कि अचानक आया बदलाव केवल क्षणिक ऋतु के कारण है या उपभोक्ता की वास्तविक माँग में कोई परिवर्तन हुआ है।
 
-*क्या मैं इस संख्या की तुलना किसी त्योहारी उछाल से कर रहा हूँ, या एक वर्ष पहले के ठीक उसी कैलेंडर ऋतु से?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** वर्ष-दर-वर्ष की तुलना कैलेंडर के पूर्वानुमेय उतार-चढ़ाव को तो दूर कर देती है, किंतु यह नहीं बता सकती कि अचानक आया बदलाव केवल क्षणिक ऋतु के कारण है या उपभोक्ता की वास्तविक माँग में कोई परिवर्तन हुआ है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Sequential Drop vs Like-for-Like Growth</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="540" y="762" width="220" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">-21.4</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">MoM Move (Oct to Nov)</text></g><g><rect x="1160" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">10</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">YoY Move (Nov over Nov)</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [जीएसटी, आईआईपी, खाद्य मूल्य](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. नवंबर में गाड़ियों की बिक्री की तुलना सीधे अक्टूबर से करना प्रायः भ्रामक क्यों होता है?**
-
-- **A.** क्योंकि प्रत्येक वर्ष नवंबर में अक्टूबर की तुलना में बैंकों की सप्ताहांत की छुट्टियाँ अधिक होती हैं
-- **B.** क्योंकि अक्टूबर में त्योहारी खरीदारी एक कृत्रिम मौसमी उछाल लाती है जो नवंबर में स्वाभाविक रूप से ठंडी पड़ जाती है
-- **C.** क्योंकि कार निर्माता प्रत्येक तिमाही में अपनी रिपोर्टिंग मुद्रा बदल देते हैं
-- **D.** क्योंकि वाहन पंजीकरण कार्यालय पूरे नवंबर महीने में पूरी तरह बंद रहते हैं
-
-<details><summary>उत्तर देखें</summary>
-
-**B. क्योंकि अक्टूबर में त्योहारी खरीदारी एक कृत्रिम मौसमी उछाल लाती है जो नवंबर में स्वाभाविक रूप से ठंडी पड़ जाती है** — दशहरा और दिवाली जैसे त्योहार प्रायः अक्टूबर में वाहनों की खरीद को बहुत बढ़ा देते हैं, जिससे त्योहार के बाद वाले नवंबर से सीधे महीने-दर-महीने की तुलना भ्रामक हो जाती है।
-
-</details>
-
-**2. कौन सी तुलना विधि पाठक को वार्षिक मौसमी उतार-चढ़ाव के भ्रम से सबसे उत्तम बचाती है?**
-
-- **A.** चालू महीने की तुलना पिछले तीन महीनों के औसत से करना
-- **B.** चालू सप्ताह की तुलना पिछले सप्ताह से करना
-- **C.** चालू महीने की तुलना पिछले वर्ष के उसी महीने से करना (वर्ष-दर-वर्ष)
-- **D.** चालू महीने की तुलना उस श्रृंखला के अब तक के सबसे उच्चतम स्तर से करना
-
-<details><summary>उत्तर देखें</summary>
-
-**C. चालू महीने की तुलना पिछले वर्ष के उसी महीने से करना (वर्ष-दर-वर्ष)** — एक ही कैलेंडर माह की वर्ष-दर-वर्ष तुलना समान परिस्थितियों का मिलान करती है, जिससे पूर्वानुमेय ऋतु, छुट्टियों और वित्तीय समय-सीमाओं का प्रभाव संतुलित हो जाता है।
-
-</details>
-
-**3. भारत में मार्च महीने में सरकारी व्यय और कॉर्पोरेट बिलिंग के आँकड़ों में क्या बदलाव आता है?**
-
-- **A.** इनमें सामान्यतः बड़ा उछाल आता है क्योंकि विभाग और कंपनियाँ वित्तीय वर्ष समाप्त होने से पहले लक्ष्यों को पूरा करने में जुट जाते हैं
-- **B.** ये वार्षिक निचले स्तर पर आ जाते हैं क्योंकि कॉर्पोरेट कार्यालय वित्तीय ऑडिट के लिए बंद हो जाते हैं
-- **C.** वैधानिक नियमों के कारण ये ठीक जनवरी और फरवरी के औसत के बराबर रहते हैं
-- **D.** इनमें भारी गिरावट आती है क्योंकि अंतिम कैलेंडर तिमाही में आयकर दर्ज नहीं किया जा सकता
-
-<details><summary>उत्तर देखें</summary>
-
-**A. इनमें सामान्यतः बड़ा उछाल आता है क्योंकि विभाग और कंपनियाँ वित्तीय वर्ष समाप्त होने से पहले लक्ष्यों को पूरा करने में जुट जाते हैं** — मार्च भारतीय वित्तीय वर्ष का अंतिम महीना होता है, जिसके कारण अव्ययित बजट और कॉर्पोरेट बिलिंग 31 मार्च से पहले बहुत बड़े पैमाने पर दर्ज होते हैं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [मौसमी प्रभाव](/hi/glossary/#seasonality) · [वर्ष-दर-वर्ष (YoY)](/hi/glossary/#year-on-year) · [महीने-दर-महीने (MoM)](/hi/glossary/#month-on-month) · [आधार प्रभाव](/hi/glossary/#base-effect) · [मौसमी समायोजन](/hi/glossary/#seasonal-adjustment)
+*क्रमिक तुलना सामान्य मौसमी उतार-चढ़ाव को दिखाती है, जबकि वर्ष-दर-वर्ष तुलना वास्तविक रुझान की वृद्धि को स्पष्ट करती है (केवल समझाने के लिए)।*

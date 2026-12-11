@@ -2,75 +2,16 @@
 title: "ऋणपत्र मूल्य और प्रतिफल: ये विपरीत दिशाओं में क्यों चलते हैं"
 slug: "bond-prices-and-yields"
 description: "जब नए ऋणपत्र अधिक ब्याज देते हैं तो पुराने ऋणपत्र का मूल्य क्यों घटता है, मार्क-टू-मार्केट पुनर्मूल्यांकन कैसे काम करता है, और ऋणपत्र के शी-सॉ (उतार-चढ़ाव) को कैसे समझें।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/bond-prices-and-yields/"
 lang: "hi"
-domain: "data"
-track: "Interest Rates and Bonds"
-level: "applied"
-prerequisites: []
-also_covers: ["ऋणपत्र मूल्य और प्रतिफल का विपरीत संबंध", "ऋणपत्रों की ब्याज दर संवेदनशीलता", "मार्क-टू-मार्केट ऋणपत्र उतार-चढ़ाव"]
-terminal_section: "दरें, प्रतिफल वक्र"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # ऋणपत्र मूल्य और प्रतिफल: ये विपरीत दिशाओं में क्यों चलते हैं
-
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि ब्याज दरें बढ़ने पर ऋणपत्रों के मूल्य क्यों गिरते हैं, अवधि (ड्यूरेशन) इस बदलाव को कैसे बढ़ाती है, और प्रकाशित ऋणपत्र प्रतिफल वास्तव में क्या मापते हैं।*
 
 सुबह की चाय पर विक्रम ने अपने टैबलेट से नज़रें उठाईं। "पूरे देश में ब्याज दरें बढ़ गईं, किंतु मेरी ऋणपत्र निधि (बॉन्ड फंड) का मूल्य घट गया। क्या उच्च दरों का अर्थ अधिक प्रतिफल नहीं होना चाहिए?"
 
 प्रिया ने अपना प्याला नीचे रखा। "यदि नए जारी ऋणपत्र अधिक ब्याज दे रहे हैं, तो कोई आपके पुराने ऋणपत्र को पूरे मूल्य पर क्यों लेगा?"
 
 जब नए जारी प्रपत्र उत्तम ब्याज का प्रस्ताव देते हैं, तो पुराने प्रपत्र का मूल्य अवश्य गिरना चाहिए ताकि उसका प्रभावी प्रतिफल बाज़ार के बराबर आ सके।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="बाज़ार प्रतिफल बदलाव पर ऋणपत्र मूल्य की प्रतिक्रिया">
-  <title>बाज़ार प्रतिफल बदलाव पर ऋणपत्र मूल्य की प्रतिक्रिया</title>
-  <desc>अलग-अलग बाज़ार प्रतिफल परिवेश में ₹8 का निश्चित वार्षिक कूपन कैसे पुनर्मूल्यांकित होता है (केवल उदाहरण के लिए)।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="bond-prices-and-yields-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="bond-prices-and-yields-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="bond-prices-and-yields-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="bond-prices-and-yields-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="bond-prices-and-yields-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="bond-prices-and-yields-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#bond-prices-and-yields-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#bond-prices-and-yields-hi__blurShadow)"/>
-  </g>
-
-  <g id="bond-prices-and-yields-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">बाज़ार प्रतिफल बदलाव पर ऋणपत्र मूल्य की प्रतिक्रिया</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">160</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">दरें गिरकर 5% हुईं</text></g><g><rect x="861" y="528" width="198" height="262" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="508" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">100</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">मूल निर्गम 8% पर</text></g><g><rect x="1274" y="580" width="198" height="210" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="560" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">80</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">दरें बढ़कर 10% हुईं</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">अलग-अलग बाज़ार प्रतिफल परिवेश में ₹8 का निश्चित वार्षिक कूपन कैसे पुनर्मूल्यांकित होता है (केवल उदाहरण के लिए)।</figcaption>
-</figure>
 
 ## ऋणों की द्वितीयक बाज़ार दुकान
 
@@ -116,67 +57,58 @@ last_reviewed: "2026-12-11"
 
 ये प्रकाशित प्रतिफल बाज़ार संतुलन दरें हैं, कोई प्रशासनिक आदेश नहीं। बैंक जमा के विपरीत, मानक ऋणपत्र प्रतिफल प्रत्येक व्यावसायिक सत्र में निरंतर अद्यतन होते रहते हैं। मानक आँकड़े बिना किसी पूर्वव्यापी संशोधन के वास्तविक द्वितीयक व्यापारों को दर्शाते हैं, जबकि कम नकदी वाले ऋणपत्र सॉवरेन कर्व्स के सापेक्ष आकलित मैट्रिक्स अंतर पर निर्भर करते हैं।
 
----
-
-## ऋणपत्र का यह संतुलन ढाँचा क्या नहीं बता सकता
-
 - **काग़ज़ी हानि बनाम ऋण चूक।** गिरते ऋणपत्र मूल्य का अर्थ यह नहीं है कि जारीकर्ता ने भुगतान बंद कर दिया है। यदि आप परिपक्वता तक सरकारी ऋणपत्र अपने पास रखते हैं, तब भी आपको प्रत्येक वचनबद्ध कूपन और मूल राशि पूरी मिलती है।
 - **परिपक्वता तक प्रतिफल (YTM) कोई निश्चित लॉक-इन लाभ नहीं है।** प्रकाशित प्रतिफल यह मानकर चलता है कि भविष्य के प्रत्येक कूपन को उसी समान ब्याज दर पर फिर से निवेश किया जाएगा, जो व्यवहार में कभी-कभार ही होता है।
 - **क्रेडिट स्प्रेड दरों में कटौती के प्रभाव को समाप्त कर सकता है।** देश में ब्याज दरें गिरने पर भी किसी कॉर्पोरेट ऋणपत्र का मूल्य लुढ़क सकता है यदि बाज़ार को यह आशंका हो कि उधार लेने वाली कंपनी पुनर्भुगतान में चूक कर सकती है।
 - **अल्पकालिक हलचल बनाम दीर्घकालिक पुनर्निवेश।** यद्यपि बढ़ती दरें वर्तमान ऋणपत्रों पर शीघ्र पूँजीगत हानि पहुँचाती हैं, किंतु वे भविष्य के कूपनों और नई बचत को उच्च दरों पर निवेश करने का अवसर भी देती हैं।
 
----
-
-## सुबह की चाय पर वापसी
-
 प्रिया ने अपना प्याला खाली किया। "आपके बॉन्ड फंड का नकद नहीं डूबा है। इसके पास पुराने प्रपत्र हैं जिनका मूल्य घटाना पड़ा ताकि उनका प्रतिफल आज की नई दरों के समान हो सके।"
 
 विक्रम ने सहमति में सिर हिलाया। "अर्थात बढ़ी हुई दरें उस पूँजी को चोट पहुँचाती हैं जो आज मेरे पास पहले से है, किंतु उस धन पर अधिक कमाई देती हैं जिसे मैं कल निवेश करूँगा।"
 
----
+जब स्क्रीन पर प्रतिफल बदलता है, तो क्या मैं इस प्रपत्र को परिपक्वता तक रख रहा हूँ या इसे आज बाज़ार में बेच रहा हूँ?
 
-## याद रखने योग्य एक प्रश्न
+यद्यपि ऋणपत्र का यह संतुलन ढाँचा ऋण निवेश संग्रह के दैनिक उतार-चढ़ाव को स्पष्ट करता है, किंतु यह अनुमान नहीं लगा सकता कि केंद्रीय बैंक अपनी नीतिगत दरों को आगे किस दिशा में ले जाएगा या प्रतिफल अपने चक्र के उच्चतम स्तर पर कब पहुँचेगा।
 
-*जब स्क्रीन पर प्रतिफल बदलता है, तो क्या मैं इस प्रपत्र को परिपक्वता तक रख रहा हूँ या इसे आज बाज़ार में बेच रहा हूँ?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** यद्यपि ऋणपत्र का यह संतुलन ढाँचा ऋण निवेश संग्रह के दैनिक उतार-चढ़ाव को स्पष्ट करता है, किंतु यह अनुमान नहीं लगा सकता कि केंद्रीय बैंक अपनी नीतिगत दरों को आगे किस दिशा में ले जाएगा या प्रतिफल अपने चक्र के उच्चतम स्तर पर कब पहुँचेगा।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">बाज़ार प्रतिफल बदलाव पर ऋणपत्र मूल्य की प्रतिक्रिया</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">160</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">दरें गिरकर 5% हुईं</text></g><g><rect x="861" y="528" width="198" height="262" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="508" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">100</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">मूल निर्गम 8% पर</text></g><g><rect x="1274" y="580" width="198" height="210" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="560" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">80</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">दरें बढ़कर 10% हुईं</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [दरें, प्रतिफल वक्र](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. जब नए जारी ऋणपत्र 8% की पेशकश करते हैं, तो 7% कूपन देने वाले वर्तमान सरकारी ऋणपत्र का मूल्य क्यों गिर जाता है?**
-
-- **A.** सरकार पुराने ऋणपत्र पर कूपन भुगतान घटा देती है।
-- **B.** खरीदार पुराने ऋणपत्र को केवल उसी छूट पर स्वीकार करेंगे जो उसके प्रभावी प्रतिफल को बढ़ाकर 8% कर दे।
-- **C.** उच्च बाज़ार ब्याज दरें ऋणपत्र के मूलधन को स्वतः समाप्त कर देती हैं।
-- **D.** एक्सचेंज द्वारा पुराने ऋणपत्रों का व्यापार रोक दिया जाता है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. खरीदार पुराने ऋणपत्र को केवल उसी छूट पर स्वीकार करेंगे जो उसके प्रभावी प्रतिफल को बढ़ाकर 8% कर दे।** — वार्षिक कूपन भुगतान कानूनी रूप से निश्चित होता है। नए ऋणपत्रों पर उपलब्ध उच्च प्रतिफल की बराबरी करने के लिए, पुराने ऋणपत्र का बाज़ार मूल्य तब तक अवश्य गिरना चाहिए जब तक कि उसका निश्चित भुगतान नए खरीदार के लिए 8% प्रतिफल के बराबर न हो जाए।
-
-</details>
-
-**2. यदि सभी परिपक्वताओं में बाज़ार ब्याज दरें 1 प्रतिशत अंक बढ़ जाती हैं, तो किस ऋणपत्र के बाज़ार मूल्य में सबसे अधिक प्रतिशत गिरावट आएगी?**
-
-- **A.** 10-वर्षीय निश्चित-कूपन सरकारी ऋणपत्र।
-- **B.** 91-दिवसीय ट्रेजरी बिल।
-- **C.** 1-वर्षीय सरकारी ऋणपत्र।
-- **D.** 2-वर्षीय सार्वजनिक क्षेत्र का कॉर्पोरेट ऋणपत्र।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. 10-वर्षीय निश्चित-कूपन सरकारी ऋणपत्र।** — लंबी परिपक्वता वाले ऋणपत्रों की अवधि (ड्यूरेशन) अधिक होती है। क्योंकि उनके निश्चित कूपन बहुत लंबी समय-सीमा के लिए बंधे होते हैं, इसलिए नए बाज़ार प्रतिफल के अनुरूप होने के लिए उनके बाज़ार मूल्यों में कहीं अधिक गिरावट आनी चाहिए।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [ऋणपत्र प्रतिफल (बॉन्ड यील्ड)](/hi/glossary/#bond-yield) · [कूपन दर](/hi/glossary/#coupon-rate) · [अंकित मूल्य](/hi/glossary/#face-value) · [मार्क-टू-मार्केट](/hi/glossary/#mark-to-market) · [ड्यूरेशन (अवधि)](/hi/glossary/#duration) · [परिपक्वता तक प्रतिफल (YTM)](/hi/glossary/#yield-to-maturity)
+*अलग-अलग बाज़ार प्रतिफल परिवेश में ₹8 का निश्चित वार्षिक कूपन कैसे पुनर्मूल्यांकित होता है (केवल उदाहरण के लिए)।*

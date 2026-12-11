@@ -2,73 +2,14 @@
 title: "वास्तविक ब्याज दरें: महँगाई के बाद बची दरें"
 slug: "real-interest-rates"
 description: "रेपो दर की महँगाई से तुलना कैसे होती है, धनात्मक या ऋणात्मक चिह्न आपकी क्रय शक्ति को कैसे बदल देता है, और ऊँची अंकित दरें भी आपको कैसे पीछे छोड़ सकती हैं।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/real-interest-rates/"
 lang: "hi"
-domain: "data"
-track: "Interest Rates and Bonds"
-level: "applied"
-prerequisites: []
-also_covers: ["रेपो दर घटाव उपभोक्ता मूल्य सूचकांक (CPI) महँगाई", "धनात्मक बनाम ऋणात्मक वास्तविक दरें", "सावधि जमा पर वास्तविक प्रतिफल"]
-terminal_section: "दरें (व्युत्पन्न शीर्षक)"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # वास्तविक ब्याज दरें: महँगाई के बाद बची दरें
 
-*इस मार्गदर्शिका के अंत तक, आप किसी भी मुख्य ब्याज दर से महँगाई का प्रभाव हटाना सीख जाएँगे, यह समझ पाएँगे कि बचतकर्ताओं और ऋण लेने वालों के लिए वास्तविक दर का चिह्न क्यों मायने रखता है, और कैसे एक ऊँची दर भी क्रय शक्ति के रूप में आपकी संपत्ति को घटा सकती है।*
-
 शाम की चाय पर, मीरा अपने भाई देव से कहती है, "सावधि जमा की दरें 7.5% हैं, इसलिए अब धन अच्छी तरह बढ़ रहा है।" देव अपने प्याले पर रुकता है। "केवल तब, जब उसी समय रसोई का खर्च 7.0% की दर से न बढ़ रहा हो।"
 
 कागज़ पर ऊँची ब्याज दर मन को शांति देती है। किंतु यदि वस्तु और सेवाओं के मूल्य भी उसी दर से बढ़ जाएँ, तो आपके अतिरिक्त रुपये कोई अतिरिक्त सामान नहीं ख़रीद पाते।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="अंकित बनाम महँगाई: वास्तविक दर की पहचान">
-  <title>अंकित बनाम महँगाई: वास्तविक दर की पहचान</title>
-  <desc>तीन परिदृश्यों में महँगाई की तुलना में अंकित ब्याज दर, जो दर्शाती है कि अंकित प्रतिफल ऊँचा होने पर भी शुद्ध वास्तविक दर कैसे ऋणात्मक हो सकती है।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="real-interest-rates-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="real-interest-rates-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="real-interest-rates-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="real-interest-rates-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="real-interest-rates-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="real-interest-rates-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#real-interest-rates-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#real-interest-rates-hi__blurShadow)"/>
-  </g>
-
-  <g id="real-interest-rates-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">अंकित बनाम महँगाई: वास्तविक दर की पहचान</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">8</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">व्यवस्था A (ऊँची दर, ऊँची महँगाई)</text></g><g><rect x="861" y="528" width="198" height="262" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="508" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">5</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">व्यवस्था B (मध्यम दर, कम महँगाई)</text></g><g><rect x="1274" y="449" width="198" height="341" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="429" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">6.5</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">व्यवस्था C (तटस्थ)</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">तीन परिदृश्यों में महँगाई की तुलना में अंकित ब्याज दर, जो दर्शाती है कि अंकित प्रतिफल ऊँचा होने पर भी शुद्ध वास्तविक दर कैसे ऋणात्मक हो सकती है।</figcaption>
-</figure>
 
 ## अंकित संख्या और वास्तविक सुरक्षा के बीच का अंतर
 
@@ -126,67 +67,58 @@ last_reviewed: "2026-12-11"
 
 यह जाने बिना कि मूल्य 4%, 6% या 8% बढ़े हैं, 7.50% की अंकित दर का कोई वास्तविक अर्थ नहीं है।
 
----
-
-## वास्तविक दरें कहाँ भटकाती हैं
-
 - **बीती बनाम भावी महँगाई।** आज की दर में से पिछले महीने की बीती हुई महँगाई घटाने पर पीछे देखने वाली वास्तविक दर मिलती है। आपका वास्तविक प्रतिफल उस महँगाई पर निर्भर करता है जो आपकी निवेश अवधि के दौरान होती है, जिसे पहले से कोई नहीं जानता।
 - **कर सबसे पहले अंकित लाभ को काटता है।** कर विभाग केवल वास्तविक लाभ पर नहीं, वरन पूरे अंकित ब्याज भुगतान पर आयकर लगाता है। यदि आप 7.00% ब्याज कमाते हैं और 30.00% के कर स्लैब में आते हैं, तो आपके पास 4.90% बचता है। 5.00% महँगाई के साथ, कर-पूर्व +2.00% दिखने वाली दर कर के बाद −0.10% की ऋणात्मक दर बन जाती है।
 - **थोक और खुदरा का अंतर।** वास्तविक दर इस बात पर अलग दिखती है कि आप थोक मूल्य सूचकांक (WPI) घटा रहे हैं या उपभोक्ता मूल्य सूचकांक (CPI)। व्यापारिक प्रतिष्ठान उत्पादन लागत की चिंता करते हैं, जबकि परिवार रसोई के खर्च की।
 - **व्यक्तिगत महँगाई का अंतर।** मुख्य CPI एक औसत राष्ट्रीय उपभोग के सामान को दर्शाता है। यदि आपके व्यक्तिगत खर्च विद्यालय शुल्क, किराए और स्वास्थ्य सेवा की ओर अधिक झुके हैं, तो आपकी व्यक्तिगत महँगाई दर अधिक हो सकती है, जिससे राष्ट्रीय स्तर पर धनात्मक दिखने वाली दर आपके लिए ऋणात्मक बन सकती है।
 
----
-
-## चाय के विराम पर वापसी
-
 देव अपना प्याला नीचे रखता है। "जब मूल्य 9.0% बढ़ रहे हों तो 8.0% का प्रतिफल आपको उस स्थिति से अधिक निर्धन बनाता है जब मूल्य 2.0% बढ़ रहे हों और प्रतिफल 5.0% हो।"
 
 मीरा अपनी जमा पर्ची देखते हुए सहमति में सिर हिलाती है। "बैंक केवल अंकित दर लिखता है। महँगाई निश्चित करती है कि उसका मूल्य क्या है।"
 
----
+जब आप कोई ब्याज दर देखते हैं, तो क्या मूल्य उस संख्या से अधिक उछाल से बढ़ रहे हैं या धीमी गति से?
 
-## याद रखने योग्य एक प्रश्न
+यद्यपि वास्तविक ब्याज दरें यह दर्शाती हैं कि ऐतिहासिक रूप से क्रय शक्ति में क्या बदलाव आया, वे भविष्य की महँगाई का अनुमान नहीं लगा सकतीं और न ही यह सुनिश्चित कर सकती हैं कि आधिकारिक सूचकांक आपके व्यक्तिगत खर्चों से मेल खाता हो।
 
-*जब आप कोई ब्याज दर देखते हैं, तो क्या मूल्य उस संख्या से अधिक उछाल से बढ़ रहे हैं या धीमी गति से?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** यद्यपि वास्तविक ब्याज दरें यह दर्शाती हैं कि ऐतिहासिक रूप से क्रय शक्ति में क्या बदलाव आया, वे भविष्य की महँगाई का अनुमान नहीं लगा सकतीं और न ही यह सुनिश्चित कर सकती हैं कि आधिकारिक सूचकांक आपके व्यक्तिगत खर्चों से मेल खाता हो।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">अंकित बनाम महँगाई: वास्तविक दर की पहचान</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">8</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">व्यवस्था A (ऊँची दर, ऊँची महँगाई)</text></g><g><rect x="861" y="528" width="198" height="262" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="508" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">5</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">व्यवस्था B (मध्यम दर, कम महँगाई)</text></g><g><rect x="1274" y="449" width="198" height="341" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="429" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">6.5</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">व्यवस्था C (तटस्थ)</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [दरें (व्युत्पन्न शीर्षक)](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. यदि कोई बैंक सावधि जमा 7.0% अंकित ब्याज देता है जबकि उपभोक्ता महँगाई 5.0% है, तो कर से पहले प्रतिफल की अनुमानित वास्तविक दर क्या है?**
-
-- **A.** +2.0 प्रतिशत अंक
-- **B.** +12.0 प्रतिशत अंक
-- **C.** −2.0 प्रतिशत अंक
-- **D.** +0.71 प्रतिशत अंक
-
-<details><summary>उत्तर देखें</summary>
-
-**A. +2.0 प्रतिशत अंक** — अंकित आय में से महँगाई घटाने पर अनुमानित वास्तविक दर मिलती है: 7.0% − 5.0% = +2.0 प्रतिशत अंक।
-
-</details>
-
-**2. 8.0% रेपो दर वाली अर्थव्यवस्था ऋण लेने वालों के लिए 5.0% रेपो दर वाली अर्थव्यवस्था की तुलना में अधिक सुलभ क्यों लग सकती है?**
-
-- **A.** क्योंकि केंद्रीय बैंक केवल कागज़ पर दरें निश्चित करते हैं और उन्हें लागू नहीं करते
-- **B.** क्योंकि यदि महँगाई 9.0% है, तो वास्तविक ऋण लागत ऋणात्मक (−1.0%) है, जिससे वास्तविक अर्थों में ऋण सस्ता हो जाता है
-- **C.** क्योंकि वाणिज्यिक बैंक ऋण दरें निश्चित करते समय रेपो दर के बदलावों पर ध्यान नहीं देते
-- **D.** क्योंकि महँगाई पर ध्यान दिए बिना, ऊँची संख्या सदा ऋण की सरल उपलब्धता दर्शाती है
-
-<details><summary>उत्तर देखें</summary>
-
-**B. क्योंकि यदि महँगाई 9.0% है, तो वास्तविक ऋण लागत ऋणात्मक (−1.0%) है, जिससे वास्तविक अर्थों में ऋण सस्ता हो जाता है** — जब महँगाई अंकित ब्याज दर से अधिक हो जाती है, तो वास्तविक दर ऋणात्मक हो जाती है। ऋण लेने वाले अपने ऋण को ऐसे धन से चुकाते हैं जिसकी क्रय शक्ति लिए गए अंकित ब्याज की तुलना में अधिक घट चुकी होती है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [वास्तविक ब्याज दर](/hi/glossary/#real-interest-rate) · [अंकित ब्याज दर](/hi/glossary/#nominal-interest-rate) · [रेपो दर](/hi/glossary/#repo-rate) · [उपभोक्ता मूल्य सूचकांक](/hi/glossary/#consumer-price-index) · [फिशर समीकरण](/hi/glossary/#fisher-equation) · [क्रय शक्ति](/hi/glossary/#purchasing-power)
+*तीन परिदृश्यों में महँगाई की तुलना में अंकित ब्याज दर, जो दर्शाती है कि अंकित प्रतिफल ऊँचा होने पर भी शुद्ध वास्तविक दर कैसे ऋणात्मक हो सकती है।*

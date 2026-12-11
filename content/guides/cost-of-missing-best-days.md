@@ -134,7 +134,6 @@ Kavya shows Imran the March 2020 table. "The worst day and the best days were th
 
 *If the best and worst days can arrive together, how would anyone sort them in advance?*
 
-
 **See it on the terminal:** [Missing Best Days](/#missingBestGrid)
 ---
 

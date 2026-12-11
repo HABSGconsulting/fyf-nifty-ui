@@ -2,71 +2,14 @@
 title: "आरबीआई की मौद्रिक नीति वक्तव्य को कैसे समझें"
 slug: "how-to-read-rbi-policy-statement"
 description: "मौद्रिक नीति समिति के प्रस्ताव को समझना सीखें: रेपो दर और नीतिगत रुख से लेकर मत विभाजन और विकास-महँगाई के अनुमानों तक।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/how-to-read-rbi-policy-statement/"
 lang: "hi"
-domain: "data"
-track: "Calendar, Sources and Reading Reports"
-level: "applied"
-prerequisites: []
-also_covers: ["एमपीसी प्रस्ताव और गवर्नर का वक्तव्य", "आरबीआई के महँगाई और जीडीपी अनुमान", "द्विमासिक नीति के प्रमुख पहलू"]
-terminal_section: "पुस्तकालय, ब्याज दरें"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # आरबीआई की मौद्रिक नीति वक्तव्य को कैसे समझें
 
-*इस मार्गदर्शिका के अंत तक, आप चार स्पष्ट चरणों में आरबीआई की मौद्रिक नीति घोषणा को विश्लेषित करना, नीतिगत रुख और मत विभाजन के वास्तविक संकेत समझना, तथा शोर से मूल जानकारी को अलग करना सीख जाएँगे।*
-
 सुबह चाय के समय देव अपने फोन की स्क्रीन दिखाते हुए कहता है, "समाचार में कह रहे हैं कि आरबीआई ने दरों को जस का तस रखा है, फिर भी बॉन्ड यील्ड उछल गई और गृह ऋण लेने वाले दुविधा में हैं।" उसकी सहयोगी मीरा सोच में पड़ जाती है, "यदि दर बदली ही नहीं, तो फिर बाज़ार की धारणा में यह हलचल क्यों हुई?"
 
 मुख्य नीतिगत दर का निर्णय केवल ऊपरी समाचार है। वास्तविक संकेत मत विभाजन के अंतर, आधिकारिक रुख और संशोधित त्रैमासिक अनुमानों में छिपे होते हैं।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="आरबीआई नीति वक्तव्य की संरचना">
-  <title>आरबीआई नीति वक्तव्य की संरचना</title>
-  <desc>आरबीआई की प्रत्येक नीतिगत घोषणा में विश्लेषित किए जाने वाले चार क्रमिक स्तर।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="how-to-read-rbi-policy-statement-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="how-to-read-rbi-policy-statement-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="how-to-read-rbi-policy-statement-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="how-to-read-rbi-policy-statement-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="how-to-read-rbi-policy-statement-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="how-to-read-rbi-policy-statement-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#how-to-read-rbi-policy-statement-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#how-to-read-rbi-policy-statement-hi__blurShadow)"/>
-  </g>
-
-  <g id="how-to-read-rbi-policy-statement-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">आरबीआई नीति वक्तव्य की संरचना</text>
-    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">मुख्य रेपो दर</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">नीतिगत रुख</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">मत विभाजन</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">त्रैमासिक</text><text x="1545" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">पूर्वानुमान</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">आरबीआई की प्रत्येक नीतिगत घोषणा में विश्लेषित किए जाने वाले चार क्रमिक स्तर।</figcaption>
-</figure>
 
 ## चार-स्तरीय संरचना
 
@@ -115,78 +58,54 @@ last_reviewed: "2026-12-11"
 
 *जिज्ञासु पाठकों के लिए: यदि वे दो असहमत सदस्य सामान्य 25 आधार अंकों की कटौती कराने में सफल रहते, तो रेपो दर 6.50% से घटकर 6.25% हो जाती (6.50 − 0.25 = 6.25%)।*
 
----
-
-## नीतिगत वक्तव्य से क्या पता नहीं चल सकता
-
 - **गवर्नर के भाषण को ही कानूनी प्रस्ताव मान लेना।** गवर्नर का वक्तव्य बाज़ार को संदर्भ और विकास संबंधी घोषणाओं की जानकारी देता है, किंतु वैधानिक रूप से बाध्यकारी निर्णय एमपीसी का औपचारिक प्रस्ताव ही होता है।
 - **समय-सीमा की उपेक्षा करना।** उपभोक्ता मूल्य सूचकांक महँगाई के लिए आरबीआई का लक्ष्य 4.0% है, जिसमें ±2 प्रतिशत अंक (2.0% से 6.0%) का सहनशीलता सीमा होती है। ये अनुमान 3 से 4 तिमाहियों आगे के होते हैं क्योंकि मौद्रिक नीति का प्रभाव बैंकिंग प्रणाली तक पहुँचने में कई तिमाहियों का समय लगता है।
 - **नकदी प्रबंधन के कदमों को ब्याज दर नीति समझ लेना।** आरबीआई प्रायः एमपीसी के रेपो निर्णय से अलग, खुले बाज़ार के संचालन (OMO) या विदेशी मुद्रा सौदों के माध्यम से बैंकिंग प्रणाली की तरलता का प्रबंधन करता है।
 - **यह मान लेना कि गृह ऋण की दरें शीघ्र बदल जाएँगी।** बाह्य मानक से जुड़े ऋण (EBLR) रेपो दर बदलते ही संशोधित हो जाते हैं, किंतु निधियों की सीमांत लागत (MCLR) पर आधारित पुराने ऋण विशिष्ट वार्षिक या बहु-मासिक तिथियों पर ही बदलते हैं।
 
----
-
-## कार्यालय के अवकाश पर वापसी
-
 मीरा चाय समाप्त करके अपनी डायरी पर इन चारों स्तरों को लिखती है। "तो जब दर को स्थिर रखा गया था, तब वास्तव में दो सदस्यों ने कटौती के पक्ष में मत दिया था और महँगाई के अनुमान को घटाया गया था।" देव सिर हिलाते हुए कहता है, "मुख्य दर समतल थी, पर समिति का झुकाव पहले ही बदलने लगा था।"
 
----
+नवीनतम मौद्रिक नीति का सार पढ़ते समय, क्या आपने मत विभाजन और नीतिगत रुख की जाँच की, या केवल मुख्य दर देखकर रह गए?
 
-## याद रखने योग्य एक प्रश्न
+मौद्रिक नीति का वक्तव्य केंद्रीय बैंक की वर्तमान दिशा और आंतरिक सहमति को दर्शाता है, किंतु यह भविष्य के निर्णयों का पक्का आश्वासन नहीं दे सकता और न ही बाज़ार को अप्रत्याशित वैश्विक आर्थिक झटकों से बचा सकता है।
 
-*नवीनतम मौद्रिक नीति का सार पढ़ते समय, क्या आपने मत विभाजन और नीतिगत रुख की जाँच की, या केवल मुख्य दर देखकर रह गए?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** मौद्रिक नीति का वक्तव्य केंद्रीय बैंक की वर्तमान दिशा और आंतरिक सहमति को दर्शाता है, किंतु यह भविष्य के निर्णयों का पक्का आश्वासन नहीं दे सकता और न ही बाज़ार को अप्रत्याशित वैश्विक आर्थिक झटकों से बचा सकता है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">आरबीआई नीति वक्तव्य की संरचना</text>
+    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">मुख्य रेपो दर</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">नीतिगत रुख</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">मत विभाजन</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">त्रैमासिक</text><text x="1545" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">पूर्वानुमान</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [पुस्तकालय, ब्याज दरें](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. आरबीआई की नीतिगत घोषणा का कौन-सा भाग ब्याज दरों पर कानूनी रूप से बाध्यकारी निर्णय होता है?**
-
-- **A.** गवर्नर का प्रारंभिक टेलीविज़न प्रेस संबोधन
-- **B.** मौद्रिक नीति समिति (एमपीसी) का औपचारिक प्रस्ताव
-- **C.** बैठक के दो सप्ताह बाद जारी होने वाला कार्यवृत्त (मिनट्स)
-- **D.** वित्तीय स्थिरता रिपोर्ट
-
-<details><summary>उत्तर देखें</summary>
-
-**B. मौद्रिक नीति समिति (एमपीसी) का औपचारिक प्रस्ताव** — एमपीसी का प्रस्ताव ही वह कानूनी निर्णय है जिस पर समिति के सदस्य सहमति जताते हैं और मतदान करते हैं; गवर्नर का भाषण केवल सहायक संदर्भ प्रदान करता है।
-
-</details>
-
-**2. रेपो दर में कोई बदलाव न होने पर भी बाज़ार विश्लेषक 6-सदस्यीय एमपीसी के मत विभाजन का अध्ययन क्यों करते हैं?**
-
-- **A.** बँटा हुआ मत आंतरिक मतभेदों को दर्शाता है और प्रायः भविष्य के नीतिगत बदलावों का पूर्वाभास देता है
-- **B.** बँटा हुआ मत गवर्नर के निर्णय को स्वतः निरस्त कर देता है
-- **C.** वाणिज्यिक बैंकों के लिए केवल सर्वसम्मत निर्णयों का पालन करना अनिवार्य होता है
-- **D.** बाहरी सदस्य केवल राष्ट्रीय आपातकाल के समय ही मत देते हैं
-
-<details><summary>उत्तर देखें</summary>
-
-**A. बँटा हुआ मत आंतरिक मतभेदों को दर्शाता है और प्रायः भविष्य के नीतिगत बदलावों का पूर्वाभास देता है** — मतगणना में असहमति या बदलाव (जैसे 6–0 से घटकर 4–2 होना) दृष्टिकोण में उभरते अंतर को प्रकट करते हैं, जो प्रायः भविष्य के नीतिगत मोड़ों का संकेत देते हैं।
-
-</details>
-
-**3. भारतीय रिज़र्व बैंक एमपीसी बैठक का विस्तृत विवरण और सदस्यों के व्यक्तिगत वक्तव्य कब प्रकाशित करता है?**
-
-- **A.** दर की घोषणा के साथ उसी समय
-- **B.** एमपीसी बैठक के प्रस्ताव के ठीक 14 दिन बाद
-- **C.** वित्तीय वर्ष के अंत में
-- **D.** केवल तब जब ब्याज दरों में वृद्धि की जाती है
-
-<details><summary>उत्तर देखें</summary>
-
-**B. एमपीसी बैठक के प्रस्ताव के ठीक 14 दिन बाद** — वैधानिक नियमों के अनुसार, प्रत्येक सदस्य के व्यक्तिगत वक्तव्य सहित विस्तृत विवरण बैठक के 14वें दिन प्रकाशित किया जाता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [रेपो दर](/hi/glossary/#repo-rate) · [मौद्रिक नीति समिति](/hi/glossary/#monetary-policy-committee) · [नीतिगत रुख](/hi/glossary/#policy-stance) · [उपभोक्ता मूल्य सूचकांक (CPI) महँगाई](/hi/glossary/#cpi-inflation) · [चलनिधि समायोजन सुविधा](/hi/glossary/#liquidity-adjustment-facility) · [नीतिगत प्रभाव संचरण तंत्र](/hi/glossary/#transmission-mechanism)
+*आरबीआई की प्रत्येक नीतिगत घोषणा में विश्लेषित किए जाने वाले चार क्रमिक स्तर।*

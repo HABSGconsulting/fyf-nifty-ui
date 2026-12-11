@@ -2,72 +2,14 @@
 title: "मुद्रा बाज़ार के साधन: ट्रेजरी बिल, सीपी, सीडी और रेपो"
 slug: "money-market-instruments"
 description: "जानें कैसे सरकार, बैंक और कंपनियाँ ट्रेजरी बिल, कमर्शियल पेपर, सर्टिफिकेट ऑफ डिपॉजिट और रेपो के माध्यम से दिनों और महीनों के लिए उधार लेते हैं।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/money-market-instruments/"
 lang: "hi"
-domain: "concepts"
-track: "Banking, Rates and Bonds"
-level: "foundation"
-prerequisites: []
-also_covers: ["कमर्शियल पेपर (CP) और सर्टिफिकेट ऑफ डिपॉजिट (CD)", "ट्राई-पार्टी रेपो (TREPS)", "अल्पावधि ऋण साधन"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # मुद्रा बाज़ार के साधन: ट्रेजरी बिल, सीपी, सीडी और रेपो
 
-*इस मार्गदर्शिका के अंत तक, आप मुद्रा बाज़ार के चार प्रमुख साधनों, उनके माध्यम से उधार लेने वालों और अल्पावधि नकदी के संस्थागत प्रवाह को समझ जाएँगे।*
-
 वित्तीय क्षेत्र की एक चाय की दुकान पर, मीरा अपनी कंपनी के रातों-रात वाले शेष धन की जाँच कर रही है। उसका साथी देव कहता है, "जिस कंपनी के पास करोड़ों रुपये अतिरिक्त हों, वह तो उसे तीन दिन के लिए बैंक बचत खाते में ही छोड़ देती होगी।" मीरा सिर हिलाती है। "कोई भी कोषाध्यक्ष ऐसा नहीं करता। थोक बाज़ार का धन हर एक रात अपनी कमाई करता है।"
 
 बड़ी संस्थाएँ प्रतिदिन करोड़ों रुपये के अधिशेष या कमी का प्रबंधन करती हैं। धन को निष्क्रिय छोड़ने पर हानि होती है, जबकि लंबी अवधि के ऋणपत्रों में नकदी फँसाने से तरलता का भारी संकट खड़ा हो सकता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="मुद्रा बाज़ार के साधनों की तुलना">
-  <title>मुद्रा बाज़ार के साधनों की तुलना</title>
-  <desc>जारीकर्ता के साख प्रकार, सुरक्षा समर्थन और सामान्य समय-सीमा के आधार पर भारत के चार प्रमुख मुद्रा बाज़ार साधनों की तुलना।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="money-market-instruments-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="money-market-instruments-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="money-market-instruments-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="money-market-instruments-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="money-market-instruments-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="money-market-instruments-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#money-market-instruments-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#money-market-instruments-hi__blurShadow)"/>
-  </g>
-
-  <g id="money-market-instruments-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">मुद्रा बाज़ार के साधनों की तुलना</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">ट्रेजरी बिल</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">TREPS / रेपो</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सर्टिफिकेट ऑफ डिपॉजिट</text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कमर्शियल पेपर</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">केंद्र सरकार</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">बाज़ार प्रतिभागी</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">वाणिज्यिक बैंक</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कंपनियाँ / एनबीएफसी</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">जारीकर्ता के साख प्रकार, सुरक्षा समर्थन और सामान्य समय-सीमा के आधार पर भारत के चार प्रमुख मुद्रा बाज़ार साधनों की तुलना।</figcaption>
-</figure>
 
 ## दिनों और सप्ताहों में काम करने वाला धन
 
@@ -110,76 +52,55 @@ last_reviewed: "2026-12-10"
 
 भारत में, ट्राई-पार्टी रेपो (TREPS) एक समाशोधन मंच पर इसे सुगम बनाता है, जहाँ एक मध्यवर्ती संस्था तीसरे पक्ष के रूप में कार्य करती है। TREPS म्यूचुअल फंडों और कंपनियों के कोष विभागों को अरबों रुपये रातों-रात सुरक्षित रूप से लगाने की सुविधा देता है, जिससे केंद्रीय समाशोधन के माध्यम से चूक का जोखिम लगभग शून्य बना रहता है।
 
----
-
-## मुद्रा बाज़ार क्या हल नहीं करता
-
 - **असुरक्षित पत्रों में साख जोखिम।** कमर्शियल पेपर एक असुरक्षित वचन-पत्र है। उच्च साख वाली कंपनियाँ भी अचानक तरलता संकट का सामना कर सकती हैं, जिसका अर्थ है कि कमर्शियल पेपर पर मिलने वाला अधिक प्रतिफल वास्तविक ऋण जोखिम को दर्शाता है।
 - **अंकित मूल्य बनाम बाज़ार मूल्य।** मुद्रा बाज़ार के साधनों का द्वितीयक बाज़ारों में प्रतिदिन लेन-देन होता है। यदि बाज़ार में प्रतिफल तेजी से बढ़ता है, तो वर्तमान 90-दिवसीय या 180-दिवसीय पत्रों के मूल्य थोड़े गिर जाते हैं, जिससे अल्पकालिक मूल्यांकन उतार-चढ़ाव आ सकता है।
 - **साधारण सावधि जमा नहीं।** सर्टिफिकेट ऑफ डिपॉजिट थोक और व्यापार-योग्य साधन हैं जो संस्थाओं को बड़े आकार में जारी किए जाते हैं, न कि मानक खुदरा बैंक जमाओं की तरह जिन पर वैधानिक सीमा तक जमा बीमा मिलता है।
 - **अवधि बेमेल का भ्रम।** कई वर्षों की भौतिक फैक्ट्रियों को खड़ा करने के लिए अल्पकालिक 30-दिवसीय कमर्शियल पेपर को बार-बार आगे बढ़ाना तरलता का संकट पैदा करता है, विशेष रूप से तब जब बाज़ार की स्थितियाँ प्रतिकूल हों और ऋणदाता परिपक्व हो रहे पत्रों का नवीनीकरण करने से मना कर दें।
 
----
-
-## चाय की दुकान पर वापसी
-
 मीरा अपनी लैपटॉप स्क्रीन की ओर संकेत करती है। "हमारा खाली पड़ा अधिशेष कल केंद्र सरकार के बॉन्ड समर्थित एक रात के रेपो में चला गया था, और आज सुबह ब्याज सहित हमारे चालू खाते में वापस आ गया।" देव हँसता है। "तो इसका अर्थ है कि ₹10 करोड़ आठ घंटे के लिए भी निष्क्रिय नहीं बैठते।" "आठ घंटे के लिए भी नहीं," मीरा ने उत्तर दिया।
 
----
+जब कोई अल्पकालिक फंड थोड़ा अधिक प्रतिफल देता है, तो क्या वह संप्रभु सरकार, बैंक या किसी असुरक्षित कंपनी को ऋण दे रहा है?
 
-## याद रखने योग्य एक प्रश्न
+यद्यपि मुद्रा बाज़ार के साधन तरलता प्रदान करने और अल्प अवधि में मूलधन की रक्षा करने में उत्कृष्ट हैं, वे कई वर्षों की महँगाई के विरुद्ध क्रय शक्ति की रक्षा नहीं कर सकते और न ही असुरक्षित ऋण पर उधारकर्ता के साख जोखिम को समाप्त कर सकते हैं।
 
-*जब कोई अल्पकालिक फंड थोड़ा अधिक प्रतिफल देता है, तो क्या वह संप्रभु सरकार, बैंक या किसी असुरक्षित कंपनी को ऋण दे रहा है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** यद्यपि मुद्रा बाज़ार के साधन तरलता प्रदान करने और अल्प अवधि में मूलधन की रक्षा करने में उत्कृष्ट हैं, वे कई वर्षों की महँगाई के विरुद्ध क्रय शक्ति की रक्षा नहीं कर सकते और न ही असुरक्षित ऋण पर उधारकर्ता के साख जोखिम को समाप्त कर सकते हैं।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">मुद्रा बाज़ार के साधनों की तुलना</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">ट्रेजरी बिल</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">TREPS / रेपो</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सर्टिफिकेट ऑफ डिपॉजिट</text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कमर्शियल पेपर</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">केंद्र सरकार</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">बाज़ार प्रतिभागी</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">वाणिज्यिक बैंक</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कंपनियाँ / एनबीएफसी</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. मुद्रा बाज़ार का कौन सा साधन किसी कंपनी द्वारा जारी किया गया असुरक्षित वचन-पत्र है?**
-
-- **A.** ट्रेजरी बिल (T-Bill)
-- **B.** कमर्शियल पेपर (CP)
-- **C.** सर्टिफिकेट ऑफ डिपॉजिट (CD)
-- **D.** ट्राई-पार्टी रेपो (TREPS)
-
-<details><summary>उत्तर देखें</summary>
-
-**B. कमर्शियल पेपर (CP)** — कमर्शियल पेपर कंपनियों द्वारा कार्यशील पूँजी की तुरंत वाली आवश्यकताओं को पूरा करने के लिए जारी किया जाने वाला एक असुरक्षित, अल्पकालिक ऋण साधन है।
-
-</details>
-
-**2. निवेशक शून्य-कूपन ट्रेजरी बिल पर प्रतिफल कैसे कमाता है?**
-
-- **A.** मासिक नकद लाभांश प्राप्त करके
-- **B.** अंकित मूल्य से बट्टे पर खरीदकर और परिपक्वता पर पूर्ण मूल्य भुनाकर
-- **C.** मूलधन को उपभोक्ता मूल्य सूचकांक के अनुसार समायोजित करके
-- **D.** छह-माही निश्चित कूपन प्राप्त करके
-
-<details><summary>उत्तर देखें</summary>
-
-**B. अंकित मूल्य से बट्टे पर खरीदकर और परिपक्वता पर पूर्ण मूल्य भुनाकर** — ट्रेजरी बिल अलग से कोई नियमित ब्याज नहीं देते; वे अंकित मूल्य पर छूट (बट्टे) के साथ बेचे जाते हैं और परिपक्वता पर पूरे अंकित मूल्य पर भुनाए जाते हैं।
-
-</details>
-
-**3. मानक रेपो सौदे में नकद ऋणदाता को चूक से क्या सुरक्षित रखता है?**
-
-- **A.** बंधक के रूप में रखी गई सरकारी प्रतिभूतियाँ
-- **B.** खुदरा जमा बीमा गारंटी
-- **C.** एस्क्रो खाते में रखे गए कंपनी के शेयर
-- **D.** बैंक से प्राप्त बिना शर्त साख पत्र
-
-<details><summary>उत्तर देखें</summary>
-
-**A. बंधक के रूप में रखी गई सरकारी प्रतिभूतियाँ** — रेपो या TREPS समझौते में उधारकर्ता ऋण के बदले अनुमोदित सरकारी प्रतिभूतियों को गिरवी रखता है, जो ऋण न चुकाने की स्थिति में ऋणदाता की रक्षा करती हैं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [ट्रेजरी बिल](/hi/glossary/#treasury-bills) · [कमर्शियल पेपर](/hi/glossary/#commercial-paper) · [सर्टिफिकेट ऑफ डिपॉजिट](/hi/glossary/#certificate-of-deposit) · [रेपो](/hi/glossary/#repo) · [TREPS](/hi/glossary/#treps) · [तरलता](/hi/glossary/#liquidity)
+*जारीकर्ता के साख प्रकार, सुरक्षा समर्थन और सामान्य समय-सीमा के आधार पर भारत के चार प्रमुख मुद्रा बाज़ार साधनों की तुलना।*

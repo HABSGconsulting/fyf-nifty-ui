@@ -2,72 +2,14 @@
 title: "संदर्भ में उद्योग का आकार: जीडीपी के सापेक्ष म्यूचुअल फंड एयूएम"
 slug: "mf-aum-to-gdp"
 description: "म्यूचुअल फंड संपत्तियों की तुलना सकल घरेलू उत्पाद से करने पर उद्योग के पैमाने का उचित संदर्भ कैसे मिलता है, यह अनुपात कैसे बनता है, और कहाँ भ्रम पैदा करता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/mf-aum-to-gdp/"
 lang: "hi"
-domain: "data"
-track: "Mutual Fund Industry Data"
-level: "applied"
-prerequisites: []
-also_covers: ["भारत में म्यूचुअल फंड की पहुँच", "जीडीपी के प्रतिशत के रूप में उद्योग एयूएम", "घरेलू बचतों का वित्तीयकरण"]
-terminal_section: "एसआईपी और एयूएम वृद्धि"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # संदर्भ में उद्योग का आकार: जीडीपी के सापेक्ष म्यूचुअल फंड एयूएम
 
-*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि म्यूचुअल फंड संपत्तियों की तुलना पूरी अर्थव्यवस्था के आकार से कैसे की जाती है, यह अनुपात कैसे तैयार होता है, और यह पारिवारिक संपत्ति के बारे में क्या नहीं बता सकता।*
-
 कार्यालय की कैंटीन में दोपहर की चाय पर, देव अपने टैबलेट पर एक मुख्य समाचार की ओर संकेत करता है: "म्यूचुअल फंड संपत्तियों ने एक और नया कीर्तिमान पार किया।" उसकी साथी प्रिया चाय की चुस्की लेती है। "रुपयों में एक बड़ा आँकड़ा प्रभावशाली लगता है, किंतु वास्तविक अर्थव्यवस्था की तुलना में यह कितना बड़ा है?"
 
 रुपयों का एक अलग-थलग आँकड़ा तब तक बहुत विशाल लगता है जब तक कि आप उसकी तुलना देश की आय उत्पन्न करने वाले मुख्य तंत्र से न करें।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="एयूएम-से-जीडीपी अनुपात की संरचना">
-  <title>एयूएम-से-जीडीपी अनुपात की संरचना</title>
-  <desc>जीडीपी के सापेक्ष म्यूचुअल फंड एयूएम अनुपात के दोनों पक्षों की तुलना।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="mf-aum-to-gdp-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="mf-aum-to-gdp-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="mf-aum-to-gdp-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="mf-aum-to-gdp-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="mf-aum-to-gdp-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="mf-aum-to-gdp-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#mf-aum-to-gdp-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#mf-aum-to-gdp-hi__blurShadow)"/>
-  </g>
-
-  <g id="mf-aum-to-gdp-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">एयूएम-से-जीडीपी अनुपात की संरचना</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">जीडीपी के सापेक्ष म्यूचुअल फंड एयूएम अनुपात के दोनों पक्षों की तुलना।</figcaption>
-</figure>
 
 ## एक 'स्टॉक' की तुलना एक 'फ्लो' से करना
 
@@ -109,78 +51,55 @@ last_reviewed: "2026-12-11"
 
 क्योंकि हर (जीडीपी) को कई वर्षों के चक्र में संशोधित किया जाता है जबकि अंश (एयूएम) मासिक रूप से रिपोर्ट किया जाता है, इसलिए प्रकाशित अनुपातों में हालिया अवधि के लिए प्रायः अनुमानित या अनंतिम वार्षिक जीडीपी आँकड़ों का उपयोग किया जाता है।
 
----
-
-## यह अनुपात क्या छोड़ देता है
-
 - **एयूएम में बाज़ार की मूल्यवृद्धि शामिल होती है।** जब इक्विटी या ऋणपत्र बाज़ार उछाल से बढ़ते हैं, तो कुल एयूएम बढ़ जाता है, भले ही आम नागरिकों ने एक भी नया रुपया जमा न किया हो। बढ़ता हुआ अनुपात नए बचतकर्ताओं की भागीदारी के बजाय संपत्ति के मूल्यों में वृद्धि को दर्शा सकता है।
 - **कंपनियों और ट्रेजरी के शेष घरेलू बचत की वास्तविक गहराई को धुंधला कर देते हैं।** म्यूचुअल फंड संपत्तियों का एक बड़ा अंश, विशेष रूप से ओवरनाइट, लिक्विड और अल्ट्रा-शॉर्ट डेट योजनाओं में, कंपनियों की ट्रेजरी, बैंकों और संस्थागत नकदी विभागों का होता है। मुख्य समाचारों में दिखने वाले प्रतिशत का अर्थ यह नहीं है कि आम परिवारों के पास राष्ट्रीय आय का उतना अंश है।
 - **यह बचतों के अन्य विशाल माध्यमों की अनदेखी करता है।** घरेलू संपत्ति के लिए म्यूचुअल फंड केवल एक जरिया हैं। भारत में, बैंक सावधि जमा (FD), भविष्य निधि (PF), जीवन बीमा संचय, लघु बचत योजनाएं, अचल संपत्ति (रियल एस्टेट) और भौतिक सोना घरेलू बचतों के गहरे स्रोत हैं। एक सीमित म्यूचुअल फंड अनुपात का यह अर्थ कदापि नहीं है कि परिवार बचत नहीं कर रहे हैं।
 - **सांकेतिक बनाम वास्तविक का भ्रम।** इस तुलना में सदा सांकेतिक एयूएम को सांकेतिक जीडीपी के साथ ही जोड़ना चाहिए, कभी भी वास्तविक (मुद्रास्फीति-समायोजित) जीडीपी के साथ नहीं। क्योंकि एयूएम का मूल्यांकन आज के बाज़ार भाव के रुपयों में होता है, इसलिए वास्तविक जीडीपी का उपयोग करने से गणितीय विसंगति पैदा हो जाएगी।
 
----
-
-## कैंटीन में वापसी
-
 प्रिया मेज पर रखे गणना के उदाहरण को देखती है। "तो यदि ₹250 लाख करोड़ की जीडीपी के मुकाबले एयूएम ₹50 लाख करोड़ है, तो अनुपात 20% है, किंतु उस बढ़त का एक अंश नई बचत के बजाय शेयरों के भाव बढ़ना भी हो सकता है।" देव सहमति में सिर हिलाता है। "और इसका एक बड़ा अंश कंपनियों की ट्रेजरी द्वारा थोड़े समय के लिए रखी गई नकदी का है। यह अनुपात आकार का संदर्भ तो देता है, किंतु यह एक आम परिवार के वित्तीय हालात को पूरी तरह नहीं दर्शाता।"
 
----
+जब उद्योग के किसी नए कीर्तिमान की घोषणा होती है, तो क्या वह मुख्य समाचार बाज़ार के उछाल, संस्थागत ट्रेजरी की नकदी या आम परिवारों की वास्तविक बढ़ती भागीदारी से प्रेरित है?
 
-## याद रखने योग्य एक प्रश्न
+यद्यपि सकल घरेलू उत्पाद के सापेक्ष म्यूचुअल फंड संपत्तियों का अनुपात संस्थागत वित्तीय गहराई का एक उपयोगी विहंगम दृश्य प्रस्तुत करता है, किंतु यह यह उजागर नहीं कर सकता कि उन संपत्तियों का स्वामी कौन है, वे शहरों में कितनी समान रूप से वितरित हैं, या परिवारों ने बैंक जमा और भौतिक बचतों में कितना धन रखा है।
 
-*जब उद्योग के किसी नए कीर्तिमान की घोषणा होती है, तो क्या वह मुख्य समाचार बाज़ार के उछाल, संस्थागत ट्रेजरी की नकदी या आम परिवारों की वास्तविक बढ़ती भागीदारी से प्रेरित है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** यद्यपि सकल घरेलू उत्पाद के सापेक्ष म्यूचुअल फंड संपत्तियों का अनुपात संस्थागत वित्तीय गहराई का एक उपयोगी विहंगम दृश्य प्रस्तुत करता है, किंतु यह यह उजागर नहीं कर सकता कि उन संपत्तियों का स्वामी कौन है, वे शहरों में कितनी समान रूप से वितरित हैं, या परिवारों ने बैंक जमा और भौतिक बचतों में कितना धन रखा है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">एयूएम-से-जीडीपी अनुपात की संरचना</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [एसआईपी और एयूएम वृद्धि](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. वार्षिक जीडीपी से म्यूचुअल फंड एयूएम की तुलना तकनीकी रूप से 'स्टॉक' की तुलना 'प्रवाह' से करना क्यों कहलाती है?**
-
-- **A.** एयूएम विदेशी मुद्रा में मापा जाता है जबकि जीडीपी केवल स्थानीय रुपयों में मापा जाता है।
-- **B.** एयूएम किसी एक निश्चित तिथि पर संचित संपत्ति का शेष है, जबकि जीडीपी पूरे एक वर्ष में उत्पन्न आर्थिक उत्पादन को मापता है।
-- **C.** जीडीपी की गणना प्रत्येक कारोबारी दिन की जाती है, जबकि एयूएम की गणना दशक में केवल एक बार की जाती है।
-- **D.** एयूएम भौतिक वस्तुओं को ट्रैक करता है, जबकि जीडीपी केवल वित्तीय लेन-देन को ट्रैक करता है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. एयूएम किसी एक निश्चित तिथि पर संचित संपत्ति का शेष है, जबकि जीडीपी पूरे एक वर्ष में उत्पन्न आर्थिक उत्पादन को मापता है।** — एयूएम समय के एक विशिष्ट बिंदु पर संचित संपत्तियों के विवरण (एक स्टॉक) को दर्शाता है, जबकि जीडीपी 12 महीने की अवधि में उत्पादित सभी वस्तुओं और सेवाओं के मूल्य (एक प्रवाह) को मापता है।
-
-</details>
-
-**2. निम्नलिखित में से किस कारण से म्यूचुअल फंड उद्योग में बिना किसी नए खुदरा निवेशक के आए भी एयूएम-से-जीडीपी अनुपात बढ़ सकता है?**
-
-- **A.** अंतर्निहित शेयर और ऋणपत्र मूल्यों में तीव्र उछाल जो वर्तमान परिसंपत्ति मूल्यों को बढ़ा दे।
-- **B.** म्यूचुअल फंड के व्यय अनुपात में अचानक अनिवार्य कटौती।
-- **C.** ग्रामीण क्षेत्रों में बैंक जमा खातों की कुल संख्या में वृद्धि।
-- **D.** ऐतिहासिक मुद्रास्फीति के आँकड़ों में नीचे की ओर संशोधन।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. अंतर्निहित शेयर और ऋणपत्र मूल्यों में तीव्र उछाल जो वर्तमान परिसंपत्ति मूल्यों को बढ़ा दे।** — क्योंकि एयूएम का मूल्यांकन बाज़ार भाव के आधार पर होता है, इसलिए परिसंपत्ति मूल्यों में व्यापक वृद्धि वर्तमान पोर्टफोलियो के रुपये मूल्य को बढ़ा देती है, भले ही कोई नया धन निवेश न किया गया हो।
-
-</details>
-
-**3. भारत में इस अनुपात के अंश और हर के लिए प्राथमिक आधारभूत डेटा कौन सी आधिकारिक संस्थाएँ प्रकाशित करती हैं?**
-
-- **A.** आरबीआई मासिक एयूएम प्रकाशित करता है, जबकि इरडा वार्षिक जीडीपी आँकड़े प्रकाशित करता है।
-- **B.** एम्फी सेबी के दिशानिर्देशों के अंतर्गत म्यूचुअल फंड एयूएम संकलित करता है, जबकि सांख्यिकी मंत्रालय (MoSPI) सांकेतिक जीडीपी संकलित करता है।
-- **C.** एनएसडीएल म्यूचुअल फंड एयूएम प्रकाशित करता है, जबकि वित्त मंत्रालय त्रैमासिक जीडीपी की गणना करता है।
-- **D.** शेयर बाज़ार प्रतिदिन एयूएम और सांकेतिक जीडीपी दोनों की गणना करते हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. एम्फी सेबी के दिशानिर्देशों के अंतर्गत म्यूचुअल फंड एयूएम संकलित करता है, जबकि सांख्यिकी मंत्रालय (MoSPI) सांकेतिक जीडीपी संकलित करता है।** — एसोसिएशन ऑफ म्यूचुअल फंड्स इन इंडिया (AMFI) फंड हाउसों से मासिक एयूएम संकलित करता है, जबकि सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) के अंतर्गत राष्ट्रीय सांख्यिकी कार्यालय भारत की जीडीपी की गणना करता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [प्रबंधनाधीन परिसंपत्तियाँ (AUM)](/hi/glossary/#assets-under-management) · [सकल घरेलू उत्पाद (GDP)](/hi/glossary/#gross-domestic-product) · [वित्तीयकरण](/hi/glossary/#financialisation) · [बाज़ार पहुँच](/hi/glossary/#market-penetration) · [सांकेतिक जीडीपी](/hi/glossary/#nominal-gdp) · [स्टॉक बनाम प्रवाह (फ्लो)](/hi/glossary/#stock-vs-flow)
+*जीडीपी के सापेक्ष म्यूचुअल फंड एयूएम अनुपात के दोनों पक्षों की तुलना।*

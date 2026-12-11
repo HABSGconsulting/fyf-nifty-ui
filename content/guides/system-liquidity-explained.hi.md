@@ -2,74 +2,16 @@
 title: "व्यवस्थागत तरलता: आधिक्य और कमी क्यों महत्वपूर्ण हैं"
 slug: "system-liquidity-explained"
 description: "बैंकिंग व्यवस्था में नकद शेष अल्पकालिक उधार लागत को कैसे बदलता है, और नीतिगत दर अपरिवर्तित रहने पर भी तरलता की स्थिति दरों को क्यों हिला सकती है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/system-liquidity-explained/"
 lang: "hi"
-domain: "data"
-track: "Interest Rates and Bonds"
-level: "applied"
-prerequisites: []
-also_covers: ["बैंकिंग व्यवस्था का आधिक्य बनाम कमी", "एलएएफ (LAF) और कॉल मनी दर", "अल्पकालिक प्रतिफल पर तरलता का प्रभाव"]
-terminal_section: "दरें और तरलता"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # व्यवस्थागत तरलता: आधिक्य और कमी क्यों महत्वपूर्ण हैं
-
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि बैंकिंग व्यवस्था की तरलता क्या मापती है, आधिक्य और कमी किस प्रकार रातभर की ब्याज दरों को बदलते हैं, और प्रमुख रेपो दर जितना ही नकद शेष क्यों मायने रखता है।*
 
 वरुण व्यापार डेस्क के मॉनिटर की ओर संकेत करता है। "आरबीआई ने रेपो दर 6.50% पर अपरिवर्तित रखी है, इसलिए अल्पकालिक उधारी लागत में कोई हलचल नहीं होनी चाहिए।"
 
 मीरा रातभर के मुद्रा बाज़ार की दरों को खोलती है। "आज की भारित कॉल दर देखिए। यह वैसे भी 0.50 प्रतिशत अंक उछल गई है।"
 
 नीतिगत दर केंद्रीय बैंक का लक्ष्य निर्धारित करती है, किंतु बैंक आरक्षितियों में बहने वाली नकदी ही यह निश्चित करती है कि दैनिक उधारी वास्तव में किस स्तर पर संपन्न होती है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="व्यवस्थागत तरलता की स्थितियाँ और बाज़ार दर की गतिशीलता">
-  <title>व्यवस्थागत तरलता की स्थितियाँ और बाज़ार दर की गतिशीलता</title>
-  <desc>बैंकिंग व्यवस्था की तरलता स्थितियाँ किस प्रकार केंद्रीय बैंक के परिचालन गलियारे में रातभर की अंतर-बैंक कॉल दर को तय करती हैं।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="system-liquidity-explained-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="system-liquidity-explained-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="system-liquidity-explained-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="system-liquidity-explained-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="system-liquidity-explained-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="system-liquidity-explained-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#system-liquidity-explained-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#system-liquidity-explained-hi__blurShadow)"/>
-  </g>
-
-  <g id="system-liquidity-explained-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">व्यवस्थागत तरलता की स्थितियाँ और बाज़ार दर की गतिशीलता</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कमी</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">संतुलित</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">आधिक्य</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">[&#x27;नकदी की कमी, बैंकों के पास आरक्षिति लक्ष्य</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">[&#x27;आपूर्ति आरक्षिति रखरखाव की आवश्यकताओं से म</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">[&#x27;केंद्रीय बैंक के पास अतिरिक्त नकदी जमा&#x27;, &#x27;</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">बैंकिंग व्यवस्था की तरलता स्थितियाँ किस प्रकार केंद्रीय बैंक के परिचालन गलियारे में रातभर की अंतर-बैंक कॉल दर को तय करती हैं।</figcaption>
-</figure>
 
 ## बैंकिंग व्यवस्था की नकदी टंकी
 
@@ -115,17 +57,9 @@ last_reviewed: "2026-12-11"
 
 जब व्यवस्थागत तरलता ₹1,00,000 करोड़ के सांकेतिक आधिक्य तक बढ़ जाती है, तो बैंक अल्पकालिक ऋण प्रतिभूतियों के लिए उत्सुकता से बोली लगाते हैं, जिससे मुद्रा बाज़ार का प्रतिफल नीचे आ जाता है। केंद्रीय बैंक के तरलता कदम—जिसमें खुले बाज़ार में ऋणपत्रों की खरीद, परिवर्तनीय दर रेपो परिचालन, और विदेशी मुद्रा अदला-बदली शामिल हैं—मौद्रिक नीति के वास्तविक समय के संचरण तंत्र के रूप में कार्य करते हैं।
 
----
-
-## व्यवस्थागत तरलता आपको क्या नहीं बता सकती
-
 - **बैंकों में असमान वितरण।** व्यवस्था में कुल आधिक्य का अर्थ यह नहीं है कि प्रत्येक ऋणदाता के पास प्रचुर नकदी है; बड़े सार्वजनिक क्षेत्र के बैंक अतिरिक्त तरलता रोककर रख सकते हैं, जबकि छोटे क्षेत्रीय या निजी ऋणदाताओं को स्थानीय कमी का सामना करना पड़ सकता है और वे उच्च उधारी दरें चुकाते हैं।
 - **अस्थायी मौसमी उतार-चढ़ाव।** मध्य-मार्च, मध्य-जून, मध्य-सितंबर और मध्य-दिसंबर में अग्रिम कर का बहिर्वाह बैंक आरक्षितियों से नकदी निकाल लेता है, जिससे अस्थायी कमी उत्पन्न होती है जो सरकारी विभागों द्वारा खर्च करने पर पुनः सामान्य हो जाती है।
 - **खुदरा ऋणों से भिन्नता।** प्रचुर तरलता थोक अंतर-बैंक दरों को शीघ्र कम कर देती है, किंतु खुदरा आवास ऋण और वाहन ऋण जमा लागत संरचनाओं और खुदरा ऋण मांग के आधार पर बहुत धीमी गति से बदलते हैं।
-
----
-
-## चाय के विराम पर वापसी
 
 मीरा तरलता बहीखाते की ओर संकेत करती है। "त्रैमासिक अग्रिम कर भुगतानों ने सरकार के खाते में धन भेज दिया, जिससे बैंकिंग व्यवस्था में भारी कमी आ गई।"
 
@@ -133,50 +67,48 @@ last_reviewed: "2026-12-11"
 
 मीरा मुस्कुराती है, "रेपो दर केंद्रीय बैंक का मानचित्र है, किंतु तरलता सड़क की स्थिति निश्चित करती है।"
 
----
+क्या बैंकिंग व्यवस्था इस समय शुद्ध आधिक्य में है या कमी में, और रातभर की कॉल दर रेपो दर की तुलना में कहाँ व्यापार कर रही है?
 
-## याद रखने योग्य एक प्रश्न
+व्यवस्थागत तरलता यह स्पष्ट करती है कि अल्पकालिक उधारी लागत केंद्रीय बैंक के परिचालन दायरे के भीतर क्यों बदलती है, किंतु यह नहीं बता सकती कि दीर्घकालिक ऋणपत्रों का प्रतिफल या खुदरा ऋण दरें आगे किस दिशा में जाएँगी।
 
-*क्या बैंकिंग व्यवस्था इस समय शुद्ध आधिक्य में है या कमी में, और रातभर की कॉल दर रेपो दर की तुलना में कहाँ व्यापार कर रही है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** व्यवस्थागत तरलता यह स्पष्ट करती है कि अल्पकालिक उधारी लागत केंद्रीय बैंक के परिचालन दायरे के भीतर क्यों बदलती है, किंतु यह नहीं बता सकती कि दीर्घकालिक ऋणपत्रों का प्रतिफल या खुदरा ऋण दरें आगे किस दिशा में जाएँगी।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">व्यवस्थागत तरलता की स्थितियाँ और बाज़ार दर की गतिशीलता</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कमी</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">संतुलित</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">आधिक्य</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">[&#x27;नकदी की कमी, बैंकों के पास आरक्षिति लक्ष्य</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">[&#x27;आपूर्ति आरक्षिति रखरखाव की आवश्यकताओं से म</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">[&#x27;केंद्रीय बैंक के पास अतिरिक्त नकदी जमा&#x27;, &#x27;</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [दरें और तरलता](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. जब बैंकिंग व्यवस्था में पर्याप्त तरलता आधिक्य होता है, तो भारित औसत कॉल मनी दर पर क्या प्रभाव पड़ता है?**
-
-- **A.** यह सीमांत स्थायी सुविधा (MSF) की ऊपरी सीमा की ओर बढ़ जाती है।
-- **B.** यह स्थायी जमा सुविधा (SDF) की निचली सीमा की ओर नीचे खिसक जाती है।
-- **C.** यह स्वतः ही भारतीय रिज़र्व बैंक को रेपो दर बढ़ाने के लिए बाध्य करती है।
-- **D.** यह पूरी तरह से रुक जाती है और सभी अंतर-बैंक व्यापार बंद हो जाते हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. यह स्थायी जमा सुविधा (SDF) की निचली सीमा की ओर नीचे खिसक जाती है।** — जब बैंकों के पास अतिरिक्त नकद शेष होता है, तो वे धनराशि लगाने के लिए प्रतिस्पर्धा करते हैं, जिससे रातभर की अंतर-बैंक दरें परिचालन गलियारे की निचली सीमा की ओर नरम हो जाती हैं।
-
-</details>
-
-**2. निम्नलिखित में से कौन-सी घटना आमतौर पर वाणिज्यिक बैंकिंग व्यवस्था से नकदी बाहर निकालती है और उसे कमी की ओर धकेलती है?**
-
-- **A.** कंपनियों द्वारा त्रैमासिक अग्रिम कर का भुगतान जो सरकारी खातों में जाता है।
-- **B.** केंद्रीय बैंक द्वारा विदेशी मुद्रा खरीदना और रुपये जारी करना।
-- **C.** केंद्र सरकार द्वारा अपने राजकोषीय खाते से मूलभूत ढाँचे के व्यय में उछाल लाना।
-- **D.** जमाकर्ताओं द्वारा भौतिक नकदी से सावधि जमा खातों में धनराशि स्थानांतरित करना।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. कंपनियों द्वारा त्रैमासिक अग्रिम कर का भुगतान जो सरकारी खातों में जाता है।** — अग्रिम कर भुगतान तरलता को वाणिज्यिक बैंक शेष से निकालकर भारतीय रिज़र्व बैंक में केंद्र सरकार के खाते में स्थानांतरित कर देता है, जिससे बैंकिंग व्यवस्था से आरक्षितियाँ अस्थायी रूप से बाहर निकल जाती हैं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [व्यवस्थागत तरलता](/hi/glossary/#system-liquidity) · [रेपो दर](/hi/glossary/#repo-rate) · [तरलता समायोजन सुविधा (LAF)](/hi/glossary/#liquidity-adjustment-facility) · [कॉल मनी बाज़ार](/hi/glossary/#call-money-market) · [स्थायी जमा सुविधा (SDF)](/hi/glossary/#standing-deposit-facility) · [सीमांत स्थायी सुविधा (MSF)](/hi/glossary/#marginal-standing-facility)
+*बैंकिंग व्यवस्था की तरलता स्थितियाँ किस प्रकार केंद्रीय बैंक के परिचालन गलियारे में रातभर की अंतर-बैंक कॉल दर को तय करती हैं।*

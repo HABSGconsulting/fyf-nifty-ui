@@ -2,73 +2,14 @@
 title: "जीएसटी संग्रह: मुख्य आँकड़ों में वास्तव में क्या शामिल होता है"
 slug: "gst-collections-explained"
 description: "मासिक जीएसटी संग्रह के मुख्य आँकड़ों को कैसे समझें, सकल और शुद्ध राजस्व के बीच क्या अंतर है, और कर संग्रह में वृद्धि आर्थिक वृद्धि के समान क्यों नहीं है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/gst-collections-explained/"
 lang: "hi"
-domain: "data"
-track: "Growth and Activity"
-level: "applied"
-prerequisites: []
-also_covers: ["सकल बनाम शुद्ध जीएसटी संग्रह", "जीएसटी वापसी (रिफंड) और औपचारिकीकरण", "आर्थिक गतिविधियों के संकेतक के रूप में मासिक कर राजस्व"]
-terminal_section: "वृद्धि और विकास"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # जीएसटी संग्रह: मुख्य आँकड़ों में वास्तव में क्या शामिल होता है
 
-*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि मासिक जीएसटी के प्रमुख आँकड़े वास्तव में क्या मापते हैं, वापसी (रिफंड) कुल आँकड़ों को कैसे बदलती है, और बढ़ते संग्रह का अर्थ सदा यह क्यों नहीं होता कि उपभोक्ता माँग में भारी उछाल आया है।*
-
 वरुण कैफे काउंटर पर अपने फोन की स्क्रीन से सिर उठाकर कहता है, "पिछले महीने जीएसटी संग्रह ₹1.80 लाख करोड़ तक पहुँच गया—हर स्थान खर्च में भारी उछाल दिख रहा है।" मीरा अपने बिल की जाँच रोकते हुए कहती है, "या फिर सरकार ने कम नकदी लौटाई है और बिना बिल वाले पुराने सौदों को पकड़कर बहीखाते में दर्ज किया है।"
 
 एक अकेला कर संग्रह का आँकड़ा खुदरा माँग, महँगाई, कठोर कर-निरीक्षण और वापसी में हुई देरी को एक साथ समेट लेता है। इसे केवल उपभोक्ताओं की बढ़ती क्रय शक्ति मान लेना उस पूरी प्रक्रिया को अनदेखा कर देता है जिससे यह आँकड़ा तैयार होता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="सकल बनाम शुद्ध मासिक जीएसटी आवक">
-  <title>सकल बनाम शुद्ध मासिक जीएसटी आवक</title>
-  <desc>सकल संग्रह में वह वापसी (रिफंड) भी शामिल होती है जिसे लौटाया जाना है; मुख्य आँकड़े की वृद्धि वास्तविक माँग और प्रशासनिक या मूल्य कारकों दोनों को दर्शाती है।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="gst-collections-explained-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="gst-collections-explained-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="gst-collections-explained-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="gst-collections-explained-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="gst-collections-explained-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="gst-collections-explained-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#gst-collections-explained-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#gst-collections-explained-hi__blurShadow)"/>
-  </g>
-
-  <g id="gst-collections-explained-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">सकल बनाम शुद्ध मासिक जीएसटी आवक</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">180</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">सकल मुख्य प्राप्तियाँ</text></g><g><rect x="861" y="744" width="198" height="46" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="724" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">20</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">संसाधित वापसी (रिफंड)</text></g><g><rect x="1274" y="417" width="198" height="373" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="397" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">160</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शुद्ध बची आय</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">सकल संग्रह में वह वापसी (रिफंड) भी शामिल होती है जिसे लौटाया जाना है; मुख्य आँकड़े की वृद्धि वास्तविक माँग और प्रशासनिक या मूल्य कारकों दोनों को दर्शाती है।</figcaption>
-</figure>
 
 ## सकल संग्रह बनाम राजकोष में बचा वास्तविक धन
 
@@ -105,65 +46,56 @@ last_reviewed: "2026-12-11"
 
 क्योंकि कंपनियाँ महीने के अंतिम दिनों तक कर विवरणी दाखिल करती हैं, इसलिए पहले दिन का आँकड़ा एक प्रारंभिक गणना होती है जो अंतिम दिन की मध्यरात्रि तक जमा हुए भुगतानों को जोड़ती है। विस्तृत समाधान और वापसी घटाकर शुद्ध प्राप्तियों के आँकड़े बाद में मासिक आर्थिक समीक्षाओं में प्रकाशित किए जाते हैं, जहाँ लेखापरीक्षा और देर से हुए समायोजन प्रायः तुलनात्मक आधार को संशोधित कर देते हैं।
 
----
-
-## मुख्य आँकड़े आपको क्या नहीं बता सकते
-
 - **महँगाई को वास्तविक वृद्धि मान लेना:** क्योंकि जीएसटी मूल्य पर आधारित प्रतिशत कर है, इसलिए वस्तुओं के बढ़ते मूल्य कर संग्रह को बढ़ा देते हैं, भले ही बेची गई वस्तुओं की कुल संख्या घट गई हो।
 - **कर अनुपालन के सुधारों को अनदेखा करना:** ई-वे बिल और डिजिटल मिलान उन आपूर्ति शृंखलाओं को पकड़ते हैं जहाँ पहले कर नहीं दिया जा रहा था। इससे कर का आधार तो बढ़ता है, किंतु प्रशासनिक कुशलता को अचानक आई आर्थिक संपन्नता मान लेना उपभोक्ता की वास्तविक स्थिति को गलत ढंग से पेश करता है।
 - **कर दाखिल करने के मौसमी बदलावों को भूल जाना:** वित्त वर्ष के अंत में बहीखाते के संतुलन के कारण मार्च की गतिविधियों से अप्रैल में भारी संग्रह होता है, जबकि अक्टूबर और नवंबर के बीच त्योहारों के समय में बदलाव से विभिन्न तिमाहियों के कर संग्रह में अंतर आ जाता है।
 - **सकल और शुद्ध राजस्व को एक समझ लेना:** केवल मुख्य सकल आँकड़े पर ध्यान देने से यह छिप जाता है कि क्या कर वापसी के लंबित मामलों के कारण कुल आँकड़ा अस्थायी रूप से बढ़ा हुआ दिख रहा है।
 
----
-
-## कैफे की चर्चा पर वापसी
-
 मीरा काउंटर पर रखी भुगतान पर्ची की ओर संकेत करती है। "यदि कीमतें 6% बढ़ती हैं और डिजिटल चालान पुराने अनौपचारिक विक्रेताओं को कर के दायरे में ले आता है, तो किसी के भी अतिरिक्त चाय पिए बिना कर कार्यालय अधिक कर एकत्र कर लेता है।" वरुण सिर हिलाते हुए अपना फोन जेब में रख लेता है। "तो रिकॉर्ड संग्रह यह दर्शाता है कि कर की सीमा कठोर हुई है, न कि यह कि लोगों की जेब में अधिक धन आ गया है।"
 
----
+जब मासिक कर संग्रह में उछाल आता है, तो क्या नागरिकों ने वास्तव में अधिक भौतिक वस्तुएँ खरीदी हैं, या फिर महँगाई, कठोर जाँच और कर वापसी में देरी ने इस आँकड़े को बड़ा कर दिया है?
 
-## याद रखने योग्य एक प्रश्न
+यद्यपि मासिक जीएसटी आँकड़े यह दिखाते हैं कि सरकार के डिजिटल तंत्र से कितना अप्रत्यक्ष कर आया, वे यह नहीं बताते कि परिवारों की बचत दर कैसी है, अनौपचारिक क्षेत्र किस दबाव में है, या क्या उसी अवधि में आम लोगों की क्रय शक्ति वास्तव में बढ़ी है।
 
-*जब मासिक कर संग्रह में उछाल आता है, तो क्या नागरिकों ने वास्तव में अधिक भौतिक वस्तुएँ खरीदी हैं, या फिर महँगाई, कठोर जाँच और कर वापसी में देरी ने इस आँकड़े को बड़ा कर दिया है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** यद्यपि मासिक जीएसटी आँकड़े यह दिखाते हैं कि सरकार के डिजिटल तंत्र से कितना अप्रत्यक्ष कर आया, वे यह नहीं बताते कि परिवारों की बचत दर कैसी है, अनौपचारिक क्षेत्र किस दबाव में है, या क्या उसी अवधि में आम लोगों की क्रय शक्ति वास्तव में बढ़ी है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">सकल बनाम शुद्ध मासिक जीएसटी आवक</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">180</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">सकल मुख्य प्राप्तियाँ</text></g><g><rect x="861" y="744" width="198" height="46" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="724" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">20</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">संसाधित वापसी (रिफंड)</text></g><g><rect x="1274" y="417" width="198" height="373" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="397" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">160</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शुद्ध बची आय</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [वृद्धि और विकास](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. भौतिक खुदरा वस्तुओं की बिक्री में वृद्धि के बिना भी सकल जीएसटी संग्रह क्यों बढ़ सकता है?**
-
-- **A.** खुदरा मूल्यों में महँगाई और उत्तम कर अनुपालन के कारण समान मात्रा की बिक्री पर भी कर की राशि बढ़ जाती है।
-- **B.** भारतीय रिज़र्व बैंक सीधे राजकोष खाते में अतिरिक्त कर राजस्व जमा कर देता है।
-- **C.** वाणिज्यिक बैंक अभिलेखों से इनपुट टैक्स क्रेडिट की वापसी को दो बार घटाया जाता है।
-- **D.** निर्यात सौदों को सदा के लिए सीमा शुल्क बंदरगाह के दस्तावेज़ों से छूट दे दी जाती है।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. खुदरा मूल्यों में महँगाई और उत्तम कर अनुपालन के कारण समान मात्रा की बिक्री पर भी कर की राशि बढ़ जाती है।** — क्योंकि जीएसटी लेन-देन के मूल्य के प्रतिशत के रूप में लिया जाता है, इसलिए महँगाई और कर चोरी रोकने की डिजिटल जाँच बिक्री की मात्रा स्थिर रहने या घटने पर भी कर संग्रह को बढ़ा देती है।
-
-</details>
-
-**2. सकल और शुद्ध जीएसटी संग्रह के बीच मुख्य व्यावहारिक अंतर क्या है?**
-
-- **A.** सकल संग्रह केवल कारखानों से निकलने वाले माल को मापता है, जबकि शुद्ध संग्रह में सेवा व्यापार शामिल होता है।
-- **B.** शुद्ध संग्रह में सकल कुल राशि में से निर्यातकों और उल्टे शुल्क वाले व्यवसायों को लौटाई गई कर वापसी को घटा दिया जाता है।
-- **C.** सकल संग्रह केवल राज्य सरकारों पर लागू होता है, जबकि शुद्ध संग्रह केवल केंद्र सरकार का होता है।
-- **D.** शुद्ध संग्रह में प्रत्यक्ष कंपनी आयकर और व्यक्तिगत अग्रिम कर भुगतान शामिल होते हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. शुद्ध संग्रह में सकल कुल राशि में से निर्यातकों और उल्टे शुल्क वाले व्यवसायों को लौटाई गई कर वापसी को घटा दिया जाता है।** — सकल संग्रह इनपुट टैक्स क्रेडिट और निर्यात वापसी का भुगतान करने से पहले की पूरी कर प्राप्ति को गिनता है। शुद्ध संग्रह वह वास्तविक राजस्व है जो इन वापसियों को चुकाने के बाद सरकार के पास बचता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [सकल जीएसटी](/hi/glossary/#gross-gst) · [शुद्ध जीएसटी](/hi/glossary/#net-gst) · [इनपुट टैक्स क्रेडिट](/hi/glossary/#input-tax-credit) · [मूल्यानुसार कर](/hi/glossary/#ad-valorem-tax) · [औपचारिकीकरण](/hi/glossary/#formalisation) · [उल्टा शुल्क ढाँचा](/hi/glossary/#inverted-duty-structure)
+*सकल संग्रह में वह वापसी (रिफंड) भी शामिल होती है जिसे लौटाया जाना है; मुख्य आँकड़े की वृद्धि वास्तविक माँग और प्रशासनिक या मूल्य कारकों दोनों को दर्शाती है।*

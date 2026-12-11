@@ -79,63 +79,17 @@
   </header>
   <main>
     <article class="duck-prose" lang="hi">
-              <span class="duck-kicker">मूल अवधारणा · Statistics for Market Data</span>
+              <span class="duck-kicker">अर्थव्यवस्था · आधारभूत बातें</span>
               <h1>चार्ट पढ़ना: अक्ष, पैमाने और समय की खिड़कियाँ</h1>
-              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> रेखीय बनाम लघुगणकीय चार्ट पैमाना · कटे हुए Y-अक्ष वाले भ्रामक चार्ट · चार्ट की समय-खिड़कियों का चयन</p>
+              
               <div class="duck-meta">
-                <span>लाइव देखें: <a href="/guides/">मार्गदर्शिकाएँ</a></span>
+                <span>लाइव देखें: <a href="/">टर्मिनल</a></span>
                 <span>·</span>
                 <span>समीक्षा 2026-12-10</span>
               </div>
               
-              <p><em>इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि लंबवत पैमाने के चयन और आरंभ तिथियों से चार्ट की दृश्य कहानी कैसे बदल जाती है, और ढलान पर विश्वास करने से पहले अक्षों की जाँच कैसे की जाती है।</em></p>
-<p>दिव्या अपने सहकर्मी विक्रम को वित्तीय समाचार का एक ग्राफ़िक दिखाने के लिए अपना फ़ोन घुमाती है। "इस भारी गिरावट को देखो," वह कहती है। "ऐसा लगता है जैसे सब कुछ बिखर गया हो।" विक्रम लंबवत अक्ष को ध्यान से देखता है। "रुको। यह अक्ष 98 से आरंभ होकर 100 पर समाप्त हो रहा है।"</p>
+              <p>दिव्या अपने सहकर्मी विक्रम को वित्तीय समाचार का एक ग्राफ़िक दिखाने के लिए अपना फ़ोन घुमाती है। "इस भारी गिरावट को देखो," वह कहती है। "ऐसा लगता है जैसे सब कुछ बिखर गया हो।" विक्रम लंबवत अक्ष को ध्यान से देखता है। "रुको। यह अक्ष 98 से आरंभ होकर 100 पर समाप्त हो रहा है।"</p>
 <p>यदि अक्ष नीचे का आधार काट दे, तो एक साधारण सा उतार-चढ़ाव भी विनाशकारी गिरावट जैसा रूप ले सकता है। रेखा के ढलान को देखकर विचलित होने से पहले, आपको उसके ढाँचे को पढ़ना होगा।</p>
-<hr />
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="चार्ट का ढाँचा: पैमाने और अक्षों के समझौते">
-  <title>चार्ट का ढाँचा: पैमाने और अक्षों के समझौते</title>
-  <desc>चार्ट निर्माण के सामान्य विकल्पों, वे क्या उजागर करते हैं और वे किस प्रकार भ्रमित कर सकते हैं, की तुलना।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="reading-charts-axes-scales-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="reading-charts-axes-scales-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="reading-charts-axes-scales-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="reading-charts-axes-scales-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="reading-charts-axes-scales-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="reading-charts-axes-scales-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#reading-charts-axes-scales-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#reading-charts-axes-scales-hi__blurShadow)"/>
-  </g>
-
-  <g id="reading-charts-axes-scales-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">चार्ट का ढाँचा: पैमाने और अक्षों के समझौते</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कटा हुआ Y-अक्ष (शून्य-रहित निचला स्तर): एक स</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">रेखीय लंबवत पैमाना: रुपये या अंकों की शुद्ध </text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">लघुगणकीय लंबवत पैमाना: दशकों के दौरान समान प</text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सुविधानुसार चुनी गई समय-खिड़की: किसी विशेष च</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कटा हुआ Y-अक्ष (शून्य-रहित निचला स्तर): सामा</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">रेखीय लंबवत पैमाना: स्थिर चक्रवृद्धि वृद्धि </text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">लघुगणकीय लंबवत पैमाना: गहरी गिरावट के दौरान </text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सुविधानुसार चुनी गई समय-खिड़की: झूठा रुझान ग</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">चार्ट निर्माण के सामान्य विकल्पों, वे क्या उजागर करते हैं और वे किस प्रकार भ्रमित कर सकते हैं, की तुलना।</figcaption>
-</figure>
 <h2>शून्य आधार-रेखा और कटे हुए अक्ष</h2>
 <p><strong>एक कटा हुआ लंबवत अक्ष छोटी-मोटी हलचलों को भी विशाल पर्वतों और गहरी खाइयों में बदल देता है।</strong> जब कोई बार चार्ट या रेखा चित्र शून्य से आरंभ होने के बजाय आधार-रेखा को काट देता है, तो प्रतिशत में होने वाले छोटे परिवर्तन भी बहुत बड़े दिखाई देने लगते हैं (<em>केवल उदाहरण के लिए</em>)।</p>
 <p>कल्पना कीजिए कि कोई सूचकांक 100 से घटकर 98 पर आ जाता है। 0 से 100 तक चलने वाले पूरे पैमाने पर, यह रेखा चौखट की ऊँचाई के मात्र 2% हिस्से में ही झुकती है—जो कि एक बहुत साधारण सी हलचल है। अब इस लंबवत अक्ष को काटकर केवल 97 से 100 के बीच सीमित कर दीजिए। वही दो अंकों की गिरावट अचानक पूरे दृश्य चार्ट क्षेत्र के दो-तिहाई हिस्से को घेर लेती है। अंतर्निहित बदलाव में कोई अंतर नहीं आया है; चार्ट बनाने वाले ने केवल दृश्य को इतना बड़ा (ज़ूम) कर दिया है कि सामान्य हलचल भी कोई गंभीर संकट लगने लगे।</p>
@@ -157,70 +111,18 @@
 <p><strong>चार्ट कहाँ से आरंभ होता है और कहाँ समाप्त होता है, यह प्रायः रेखा की तुलना में मन की धारणा को अधिक प्रभावित करता है।</strong> आरंभ तिथि को अपनी सुविधा अनुसार चुनकर—जिसे प्रायः अंतिम बिंदु पूर्वाग्रह कहा जाता है—प्रस्तुतकर्ता एक ही संपत्ति को विजय या विफलता के रूप में दिखा सकता है।</p>
 <p>मान लीजिए कि किसी निवेश में भारी मंदी आती है, और वह छह महीनों में ₹100 से गिरकर ₹60 पर आ जाता है, और फिर अगले दो वर्षों में धीरे-धीरे सुधरकर ₹90 पर पहुँच जाता है। यदि कोई चार्ट अपनी आरंभ तिथि ₹100 के शिखर पर रखता है, तो देखने वाले को वह संपत्ति 10% की हानि में दिखती है (100 से 90)। यदि प्रस्तुतकर्ता इस खिड़की को केवल छह महीने आगे बढ़ाकर ₹60 के निचले स्तर से आरंभ करता है, तो वही चार्ट 50% का उत्कृष्ट लाभ दिखाता है (60 से 90)।</p>
 <p>दोनों चार्ट वास्तविक ऐतिहासिक लेन-देन दिखाते हैं। कोई भी चार्ट झूठा नहीं है। फिर भी, दोनों अवधियाँ पूरी तरह विपरीत परिणाम प्रस्तुत करती हैं क्योंकि एक चार्ट शिखर से बँधा है और दूसरा निचले स्तर से।</p>
-<hr />
-<h2>केवल दृश्य आकार से क्या पता नहीं चल सकता</h2>
 <ul>
 <li><strong>दृश्य ढलान का अर्थ प्रतिशत का उतार-चढ़ाव नहीं है।</strong> एक चौड़ा और छोटा आकार बड़े मूल्य-परिवर्तनों को भी धीमा दिखाता है, जबकि एक ऊँचा और संकरा आकार शांत उतार-चढ़ाव को भी अत्यधिक अशांत कर देने वाला बना देता है।</li>
 <li><strong>रेखा चार्ट के लिए शून्य आधार-रेखा कोई सार्वभौमिक नियम नहीं है।</strong> ऋणपत्रों (बॉन्ड) के प्रतिफल या मुद्रा दरों पर शून्य की सीमा थोपने से बड़े व्यापक-आर्थिक बदलाव छिप जाते हैं; मूल बात यह है कि यह देखना न भूलें कि शून्य शामिल है या नहीं।</li>
 <li><strong>गिरावट के समय लॉग पैमाना रुपयों के वास्तविक हानि को छिपा देता है।</strong> यद्यपि लॉग पैमाना दीर्घकालिक विकास दरों को स्पष्ट करता है, पर 50% की गिरावट दिखने में एक जैसी ही लगती है, चाहे आपने ₹5,000 गँवाए हों या ₹50 लाख।</li>
 <li><strong>पहले से निश्चित दिनांक फ़िल्टर पूरी यात्रा को छिपा देते हैं।</strong> "1 वर्ष" या "इस वर्ष अब तक" जैसे पूर्व-निर्धारित विकल्प मनमानी समय-सीमाएँ चुनते हैं, जिससे चौखट के ठीक बाहर छूटे बड़े शिखर या गर्त छिप सकते हैं।</li>
 </ul>
-<hr />
-<h2>पुनः स्क्रीन की ओर</h2>
 <p>दिव्या अपनी स्क्रीन के लंबवत किनारे पर लिखे अंकों को देखती है। "अर्थात 100 से 98 की गिरावट ने स्क्रीन का दो-तिहाई भाग केवल इसलिए घेर लिया क्योंकि रूपरेखा बनाने वाले ने निचला स्तर 97 निश्चित किया था।" विक्रम सहमति में सिर हिलाता है। "चौखट बदलो, और घबराहट अपने आप बदल जाती है।"</p>
-<hr />
-<h2>याद रखने योग्य एक प्रश्न</h2>
-<p><em>रेखा के ढलान को देखकर किसी निष्कर्ष पर पहुँचने से पहले, अक्ष कहाँ से आरंभ होते हैं और पैमाने के अंक वास्तव में क्या माप रहे हैं?</em></p>
-<p><strong>सीधी बात:</strong> क्योंकि किसी चार्ट का दृश्य ढलान केवल अक्ष की सीमाओं, चौड़ाई-ऊँचाई के अनुपात और पैमाने के प्रकार का परिणाम होता है, इसलिए आँकड़ों को उचित ढंग से समझने के लिए रेखा के भावनात्मक प्रभाव पर भरोसा करने के बजाय पैमानों पर लिखे अंकों को पढ़ना आवश्यक है।</p>
-<hr />
-<h2>अपनी समझ परखें</h2>
-<p><strong>1. रेखीय पैमाने के चार्ट पर 10% की वार्षिक चक्रवृद्धि वृद्धि ऊपर की ओर मुड़ती हुई हॉकी स्टिक जैसी क्यों दिखाई देती है?</strong></p>
-<ul>
-<li><strong>A.</strong> क्योंकि चक्रवृद्धि ब्याज दर वास्तव में हर वर्ष चुपके से बढ़ रही होती है।</li>
-<li><strong>B.</strong> क्योंकि चार्ट के शीर्ष पर रुपये की समान वृद्धि नीचे की तुलना में अधिक स्थान घेरती है।</li>
-<li><strong>C.</strong> क्योंकि हर वर्ष का 10% लाभ पिछले वर्ष की तुलना में अधिक रुपये जोड़ता है, और रेखीय पैमाना रुपये की वृद्धि को समान दूरी में दिखाता है।</li>
-<li><strong>D.</strong> क्योंकि चार्ट बनाने वाले ने आरंभिक तिथि पर भूलवश कटे हुए लंबवत अक्ष का प्रयोग कर दिया था।</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
-<p><strong>C. क्योंकि हर वर्ष का 10% लाभ पिछले वर्ष की तुलना में अधिक रुपये जोड़ता है, और रेखीय पैमाना रुपये की वृद्धि को समान दूरी में दिखाता है।</strong> — रेखीय पैमाने पर, प्रत्येक रुपये की वृद्धि समान लंबवत दूरी घेरती है। ₹100 पर 10% का लाभ ₹10 जोड़ता है, किंतु ₹1,000 पर 10% का लाभ ₹100 जोड़ता है, जिसके लिए दस गुना अधिक लंबवत ऊँचाई की आवश्यकता होती है, जिससे एक वक्र बन जाता है।</p>
-<p>&lt;/details&gt;</p>
-<p><strong>2. क्या होता है जब ₹100 से ₹98 पर आने वाली किसी संपत्ति के चार्ट में लंबवत अक्ष की सीमा ₹97 से ₹100 के बीच निश्चित कर दी जाती है?</strong></p>
-<ul>
-<li><strong>A.</strong> वास्तविक 2% की गिरावट चार्ट की कुल लंबवत ऊँचाई के दो-तिहाई (लगभग 67%) हिस्से को दृश्य रूप से घेर लेती है।</li>
-<li><strong>B.</strong> संपत्ति की वास्तविक प्रतिशत हानि गणितीय रूप से 2% से बढ़कर 67% हो जाती है।</li>
-<li><strong>C.</strong> चार्ट स्वचालित रूप से आँकड़ों को एक लघुगणकीय चक्रवृद्धि वक्र में बदल देता है।</li>
-<li><strong>D.</strong> रेखा पूरी तरह से एक समतल तार में बदल जाती है क्योंकि पैमाना बहुत संकरा है।</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
-<p><strong>A. वास्तविक 2% की गिरावट चार्ट की कुल लंबवत ऊँचाई के दो-तिहाई (लगभग 67%) हिस्से को दृश्य रूप से घेर लेती है।</strong> — संपत्ति को 100 पर केवल 2 रुपये की हानि हुई (2% की गिरावट)। किंतु, क्योंकि लंबवत चौखट केवल 3 रुपये (97 से 100) की है, इसलिए 2 रुपये की हानि 3 में से 2 दृश्य इकाइयों (चार्ट की ऊँचाई का लगभग 67%) को घेर लेती है।</p>
-<p>&lt;/details&gt;</p>
-<p><strong>3. निवेश के प्रदर्शन को पढ़ते समय लघुगणकीय (लॉग) लंबवत पैमाना सबसे अधिक उपयोगी कब होता है?</strong></p>
-<ul>
-<li><strong>A.</strong> जब दिन के भीतर मुद्रा में होने वाले उन छोटे बदलावों का मूल्यांकन करना हो जो रुपये के एक अंश के भीतर रहते हैं।</li>
-<li><strong>B.</strong> जब कई वर्षों या दशकों की चक्रवृद्धि की तुलना करनी हो, जहाँ रुपये के अंकों से अधिक प्रतिशत वृद्धि का महत्व होता है।</li>
-<li><strong>C.</strong> जब आप यह सुनिश्चित करना चाहते हैं कि लंबवत अक्ष अनिवार्य रूप से शून्य से ही आरंभ हो।</li>
-<li><strong>D.</strong> जब एक ही अक्ष पर दो अलग-अलग मुद्राओं में मापी गई संपत्तियों की तुलना की जा रही हो।</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
-<p><strong>B. जब कई वर्षों या दशकों की चक्रवृद्धि की तुलना करनी हो, जहाँ रुपये के अंकों से अधिक प्रतिशत वृद्धि का महत्व होता है।</strong> — एक लघुगणकीय पैमाना समान प्रतिशत लाभ को समान दृश्य ऊँचाई प्रदान करता है। इससे तीस वर्ष पहले के 100% लाभ की तुलना आज के 100% लाभ से बिना रुपये के स्तर से प्रभावित हुए निष्पक्ष रूप से की जा सकती है।</p>
-<p>&lt;/details&gt;</p>
-<p><strong>4. समय-सीमा का चयन (आरंभ और अंत तिथियों को चुनना) किसी संपत्ति के रिकॉर्ड को किस प्रकार विकृत कर सकता है?</strong></p>
-<ul>
-<li><strong>A.</strong> यह शेयर बाज़ार द्वारा दर्ज किए गए मूल दैनिक बंद मूल्यों को बदल देता है।</li>
-<li><strong>B.</strong> यह सॉफ़्टवेयर को सकारात्मक प्रतिफल को स्वचालित रूप से नकारात्मक प्रतिफल में बदलने के लिए विवश करता है।</li>
-<li><strong>C.</strong> बाज़ार की गहरी मंदी के ठीक बाद से आरंभ करने पर एक साधारण दीर्घकालिक सुधार भी विशाल तेजी के बाज़ार जैसा दिखाई दे सकता है।</li>
-<li><strong>D.</strong> यह सूचकांक के घटकों के मुक्त-प्रवाह बाज़ार पूँजीकरण भार को बदल देता है।</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;उत्तर देखें&lt;/summary&gt;</p>
-<p><strong>C. बाज़ार की गहरी मंदी के ठीक बाद से आरंभ करने पर एक साधारण दीर्घकालिक सुधार भी विशाल तेजी के बाज़ार जैसा दिखाई दे सकता है।</strong> — आरंभ तिथि को पिछले शिखर के बजाय मंदी के निचले स्तर पर ले जाने से, चार्ट अत्यधिक घटे हुए बिंदु से लाभ को मापता है, जिससे असाधारण प्रदर्शन का भ्रामक प्रभाव उत्पन्न होता है।</p>
-<p>&lt;/details&gt;</p>
-<hr />
-<p><em>यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</em></p>
-<h3>आगे पढ़ें</h3>
-<ul>
-<li><strong>संबंधित मार्गदर्शिकाएँ:</strong> <a href="/hi/guides/waterfall-calendar-bridges-moving-averages/">How to Read Waterfall Calendars, Bridges, and Moving Averages</a></li>
-<li><strong>शब्दावली:</strong> <a href="/hi/glossary/#linear-scale">रेखीय पैमाना (लीनियर स्केल)</a> · <a href="/hi/glossary/#logarithmic-scale">लघुगणकीय पैमाना (लॉग स्केल)</a> · <a href="/hi/glossary/#truncated-axis">कटा हुआ अक्ष (ट्रंकेटेड एक्सिस)</a> · <a href="/hi/glossary/#endpoint-bias">अंतिम बिंदु पूर्वाग्रह (एंडपॉइंट बायस)</a> · <a href="/hi/glossary/#aspect-ratio">आकार अनुपात (आस्पेक्ट रेशियो)</a></li>
-</ul>
+<p>रेखा के ढलान को देखकर किसी निष्कर्ष पर पहुँचने से पहले, अक्ष कहाँ से आरंभ होते हैं और पैमाने के अंक वास्तव में क्या माप रहे हैं?</p>
+<p>क्योंकि किसी चार्ट का दृश्य ढलान केवल अक्ष की सीमाओं, चौड़ाई-ऊँचाई के अनुपात और पैमाने के प्रकार का परिणाम होता है, इसलिए आँकड़ों को उचित ढंग से समझने के लिए रेखा के भावनात्मक प्रभाव पर भरोसा करने के बजाय पैमानों पर लिखे अंकों को पढ़ना आवश्यक है।</p>
+<p>&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;"&gt; &lt;style&gt;&lt;![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]&gt;&lt;/style&gt; &lt;defs&gt; &lt;radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse"&gt; &lt;stop offset="0" stop-color="#FAF6EE"/&gt; &lt;stop offset="0.55" stop-color="#F4EDE1"/&gt; &lt;stop offset="1" stop-color="#EAE0CE"/&gt; &lt;/radialGradient&gt; &lt;radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)"&gt; &lt;stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/&gt; &lt;stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/&gt; &lt;stop offset="1" stop-color="#000000" stop-opacity="0"/&gt; &lt;/radialGradient&gt; &lt;radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)"&gt; &lt;stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/&gt; &lt;stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/&gt; &lt;/radialGradient&gt; &lt;filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%"&gt; &lt;feGaussianBlur stdDeviation="12"/&gt; &lt;/filter&gt; &lt;filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%"&gt; &lt;feGaussianBlur stdDeviation="26"/&gt; &lt;/filter&gt; &lt;/defs&gt; &lt;g id="fyf_visual__ambientGroup" class="svga-amb"&gt; &lt;rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/&gt; &lt;ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/&gt; &lt;/g&gt;</p>
+<p>&lt;g id="fyf_visual__panel" class="svga-rise"&gt; &lt;rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/&gt; &lt;text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B"&gt;चार्ट का ढाँचा: पैमाने और अक्षों के समझौते&lt;/text&gt; &lt;text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"&gt;&lt;/text&gt; &lt;g class="svga-btn" style="animation-delay:0.45s;"&gt;&lt;rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/&gt;&lt;rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/&gt;&lt;text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"&gt;&lt;/text&gt;&lt;circle cx="258" cy="432" r="7" fill="#0F766E"/&gt;&lt;text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B"&gt;कटा हुआ Y-अक्ष (शून्य-रहित निचला स्तर): एक स&lt;/text&gt;&lt;circle cx="258" cy="518" r="7" fill="#0F766E"/&gt;&lt;text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B"&gt;रेखीय लंबवत पैमाना: रुपये या अंकों की शुद्ध &lt;/text&gt;&lt;circle cx="258" cy="604" r="7" fill="#0F766E"/&gt;&lt;text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B"&gt;लघुगणकीय लंबवत पैमाना: दशकों के दौरान समान प&lt;/text&gt;&lt;circle cx="258" cy="690" r="7" fill="#0F766E"/&gt;&lt;text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B"&gt;सुविधानुसार चुनी गई समय-खिड़की: किसी विशेष च&lt;/text&gt;&lt;/g&gt; &lt;g class="svga-btn" style="animation-delay:0.80s;"&gt;&lt;rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/&gt;&lt;rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/&gt;&lt;text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"&gt;&lt;/text&gt;&lt;circle cx="1048" cy="432" r="7" fill="#C2410C"/&gt;&lt;text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B"&gt;कटा हुआ Y-अक्ष (शून्य-रहित निचला स्तर): सामा&lt;/text&gt;&lt;circle cx="1048" cy="518" r="7" fill="#C2410C"/&gt;&lt;text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B"&gt;रेखीय लंबवत पैमाना: स्थिर चक्रवृद्धि वृद्धि &lt;/text&gt;&lt;circle cx="1048" cy="604" r="7" fill="#C2410C"/&gt;&lt;text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B"&gt;लघुगणकीय लंबवत पैमाना: गहरी गिरावट के दौरान &lt;/text&gt;&lt;circle cx="1048" cy="690" r="7" fill="#C2410C"/&gt;&lt;text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B"&gt;सुविधानुसार चुनी गई समय-खिड़की: झूठा रुझान ग&lt;/text&gt;&lt;/g&gt; &lt;/g&gt; &lt;/svg&gt;</p>
+<p><em>चार्ट निर्माण के सामान्य विकल्पों, वे क्या उजागर करते हैं और वे किस प्रकार भ्रमित कर सकते हैं, की तुलना।</em></p>
               <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/waterfall-calendar-bridges-moving-averages/">वॉटरफॉल कैलेंडर, सेतु (ब्रिज) और चलते औसत कैसे पढ़ें</a></div></div>
               
             </article>

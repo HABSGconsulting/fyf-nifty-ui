@@ -2,72 +2,14 @@
 title: "बाज़ार में कौन है: खुदरा, संस्थागत, विदेशी (FPI) और घरेलू (DII) निवेशक"
 slug: "market-participants"
 description: "भारतीय शेयर बाज़ारों में कौन व्यापार करता है, पूँजी, नियमों और समय-सीमा में खुदरा, FPI और DII कैसे भिन्न हैं, और उनका व्यापार विनिमय आँकड़ों में कैसे दिखता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/market-participants/"
 lang: "hi"
-domain: "concepts"
-track: "Market Structure and Valuation"
-level: "foundation"
-prerequisites: []
-also_covers: ["FPI, DII और खुदरा निवेशक", "संस्थागत बनाम व्यक्तिगत पूँजी प्रवाह", "भारतीय बाज़ारों में कौन व्यापार करता है"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # बाज़ार में कौन है: खुदरा, संस्थागत, विदेशी (FPI) और घरेलू (DII) निवेशक
 
-*इस पाठ के अंत तक, आप भारतीय बाज़ारों में लेन-देन करने वाले मुख्य समूहों, उनके कारणों और बिना किसी भ्रम के उनके आँकड़ों को पढ़ने का तरीका समझ जाएँगे।*
-
 दोपहर की चाय पर तरुण ने अपना फोन देखा। "विदेशी निवेशकों ने आज ₹2,000 करोड़ के शेयर बेच दिए," उसने कहा। "अब बाज़ार नीचे गिरेगा।" उसकी बहन मीरा ने चाय की चुस्की ली। "यदि उन्होंने ₹2,000 करोड़ का माल बेचा, तो उनसे ₹2,000 करोड़ का माल खरीदा किसने?"
 
 दर्ज हुए हर सौदे में एक खरीदार और एक विक्रेता होता है। किसी एक समूह की बिकवाली का समाचार केवल यह बताता है कि किसने लेन-देन किया, यह नहीं कि उन्होंने ऐसा क्यों किया या दूसरी ओर कौन खड़ा था।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="बाज़ार के प्रतिभागियों की तुलना">
-  <title>बाज़ार के प्रतिभागियों की तुलना</title>
-  <desc>पूँजी के स्रोत, निवेश की सामान्य अवधि और संचालन संबंधी नियमों के आधार पर बाज़ार के प्राथमिक प्रतिभागियों की तुलना।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="market-participants-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="market-participants-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="market-participants-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="market-participants-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="market-participants-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="market-participants-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#market-participants-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#market-participants-hi__blurShadow)"/>
-  </g>
-
-  <g id="market-participants-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">बाज़ार के प्रतिभागियों की तुलना</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">खुदरा: व्यक्तिगत पारिवारिक बचत</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">DII (म्यूचुअल फंड, बीमा कंपनियाँ): घरेलू बचत</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">FPI (वैश्विक फंड): विदेशी निधियाँ, पेंशन और </text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">स्वामित्व व HFT: दलाली कंपनियों की अपनी पूँज</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">खुदरा: काफी भिन्न (दिन के भीतर से कई वर्षों </text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">DII (म्यूचुअल फंड, बीमा कंपनियाँ): कई वर्षों</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">FPI (वैश्विक फंड): मध्यम से लंबी अवधि</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">स्वामित्व व HFT: दिन के भीतर से अति-अल्पकालि</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">पूँजी के स्रोत, निवेश की सामान्य अवधि और संचालन संबंधी नियमों के आधार पर बाज़ार के प्राथमिक प्रतिभागियों की तुलना।</figcaption>
-</figure>
 
 ## चार मुख्य समूह
 
@@ -110,77 +52,55 @@ last_reviewed: "2026-12-10"
 
 **शेयर हवा में नहीं बेचे जा सकते; हर बिक्री आदेश के सामने उतना ही खरीद आदेश होना आवश्यक है।** जब FPI ₹2,000 करोड़ की शुद्ध बिक्री दर्ज करते हैं, तो घरेलू बाज़ार के अन्य प्रतिभागियों—जैसे DII, खुदरा व्यापारियों और स्वामित्व ट्रेडिंग डेस्क—ने मिलकर ठीक ₹2,000 करोड़ की शुद्ध खरीद दर्ज की होती है। इस प्रकार बाज़ार में लेन-देन पूरा हुआ।
 
----
-
-## दैनिक भागीदार आँकड़े कहाँ भटकाते हैं
-
 - **शुद्ध प्रवाह अकेले बाज़ार की दिशा निश्चित नहीं करते।** कोई समूह उस दिन भी शुद्ध ₹2,000 करोड़ बेच सकता है जिस दिन सूचकांक ऊपर बंद हुआ हो, क्योंकि उत्साही घरेलू खरीदारों ने अपने सौदे पूरे करने के लिए ऊँचे भाव पर बोलियाँ लगाई होंगी।
 - **कोई भी समूह एक अकेला मस्तिष्क नहीं है।** जब आँकड़ा कहता है कि "FPI ने शुद्ध ₹1,000 करोड़ खरीदे," तो कुछ विदेशी फंड आक्रामक खरीदार थे जबकि अन्य भारी बिकवाली कर रहे थे। सैकड़ों स्वतंत्र वैश्विक संस्थाओं को एक ही नाम में समेट देने से उनके आपसी मतभेद छिप जाते हैं।
 - **डेरिवेटिव्स नकद बाज़ार के सौदों की भरपाई कर सकते हैं।** एक संस्था जो नकद बाज़ार में ₹500 करोड़ बेचती है, वह उसी समय डेरिवेटिव्स बाज़ार में सूचकांक फ्यूचर्स खरीद सकती है। केवल नकद शेयरों को देखने से उनकी पूरी वित्तीय स्थिति का पता नहीं चलता।
 - **DII की खरीद प्रायः खुदरा निवेशकों का ही पैसा होता है।** जब घरेलू म्यूचुअल फंड लगातार खरीदारी करते हैं, तो वह पूँजी अधिकतर लाखों परिवारों की नियमित निवेश योजनाओं से आती है। इसे केवल "संस्थागत सहारा" कहना उन आम घरेलू बचतकर्ताओं को अनदेखा कर देता है जो वास्तव में यह धन लगा रहे हैं।
 
----
-
-## चाय की दुकान पर वापसी
-
 तरुण ने मेज की ओर देखा। "अर्थात जब FPI ने ₹10,000 करोड़ बेचे, तो उसी दिन उन्होंने ₹8,000 करोड़ खरीदे भी थे।" मीरा ने सिर हिलाया। "और शेष ₹2,000 करोड़ DII और खुदरा निवेशकों ने ले लिए। यह केवल सौदों का निपटान है, बाज़ार छोड़कर भागना नहीं।"
 
----
+जब कोई समाचार किसी संस्था के शुद्ध प्रवाह पर ध्यान दिलाए, तो उसके पीछे कुल सकल व्यापार कितना था और दूसरी ओर कौन था?
 
-## याद रखने योग्य एक प्रश्न
+प्रतिभागियों के पूँजी प्रवाह के आँकड़े यह बताते हैं कि बीते सत्र में किसने लेन-देन निपटाया, किंतु वे यह कभी नहीं बता सकते कि कोई प्रतिभागी कल क्या करेगा।
 
-*जब कोई समाचार किसी संस्था के शुद्ध प्रवाह पर ध्यान दिलाए, तो उसके पीछे कुल सकल व्यापार कितना था और दूसरी ओर कौन था?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** प्रतिभागियों के पूँजी प्रवाह के आँकड़े यह बताते हैं कि बीते सत्र में किसने लेन-देन निपटाया, किंतु वे यह कभी नहीं बता सकते कि कोई प्रतिभागी कल क्या करेगा।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">बाज़ार के प्रतिभागियों की तुलना</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">खुदरा: व्यक्तिगत पारिवारिक बचत</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">DII (म्यूचुअल फंड, बीमा कंपनियाँ): घरेलू बचत</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">FPI (वैश्विक फंड): विदेशी निधियाँ, पेंशन और </text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">स्वामित्व व HFT: दलाली कंपनियों की अपनी पूँज</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">खुदरा: काफी भिन्न (दिन के भीतर से कई वर्षों </text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">DII (म्यूचुअल फंड, बीमा कंपनियाँ): कई वर्षों</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">FPI (वैश्विक फंड): मध्यम से लंबी अवधि</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">स्वामित्व व HFT: दिन के भीतर से अति-अल्पकालि</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. यदि समाचार में कहा जाए कि किसी दिन विदेशी पोर्टफोलियो निवेशकों (FPI) ने −₹1,500 करोड़ का शुद्ध प्रवाह दर्ज किया, तो इसका क्या अर्थ है?**
-
-- **A.** FPI ने केवल बेचने के आदेश दिए और पूरे सत्र में कोई शेयर नहीं खरीदा।
-- **B.** FPI द्वारा बेचे गए शेयरों का कुल मूल्य उनके द्वारा खरीदे गए शेयरों से ₹1,500 करोड़ अधिक था।
-- **C.** उस विशेष व्यापारिक सत्र में मुख्य बाज़ार सूचकांक का गिरना अनिवार्य था।
-- **D.** उस दिन घरेलू संस्थागत निवेशकों को ₹1,500 करोड़ की पूँजी की हानि हुई।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. FPI द्वारा बेचे गए शेयरों का कुल मूल्य उनके द्वारा खरीदे गए शेयरों से ₹1,500 करोड़ अधिक था।** — शुद्ध प्रवाह की गणना कुल खरीद में से कुल बिक्री घटाकर की जाती है। ऋणात्मक शुद्ध संख्या का अर्थ है कि कुल बिक्री कुल खरीद से उस राशि जितनी अधिक थी; इसका यह अर्थ कभी नहीं होता कि कोई खरीद हुई ही नहीं।
-
-</details>
-
-**2. इक्विटी म्यूचुअल फंड जैसा कोई घरेलू संस्थागत निवेशक (DII) बाज़ार का मूल्यांकन ऊँचा दिखने पर भी शेयर खरीदना क्यों जारी रख सकता है?**
-
-- **A.** फंड प्रबंधकों पर शेयर के मूल्यांकन देखने पर कानूनी रोक होती है।
-- **B.** बाज़ार विनियामकों द्वारा DII को हानि से बचने का पूर्ण आश्वासन दिया जाता है।
-- **C.** विनियामक नियमों के कारण इक्विटी फंडों के लिए अपनी संपत्ति का एक बड़ा न्यूनतम प्रतिशत शेयरों में बनाए रखना अनिवार्य होता है।
-- **D.** विदेशी संस्थाएँ घरेलू म्यूचुअल फंडों को निर्देश देती हैं कि कौन से सौदे करने हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. विनियामक नियमों के कारण इक्विटी फंडों के लिए अपनी संपत्ति का एक बड़ा न्यूनतम प्रतिशत शेयरों में बनाए रखना अनिवार्य होता है।** — संस्थागत फंड प्रबंधक कड़े नियमों के अंतर्गत कार्य करते हैं। कई इक्विटी म्यूचुअल फंडों के लिए विनियामक या योजना संबंधी यह नियम होता है कि नई मासिक बचत आने पर उन्हें अपने पोर्टफोलियो का अधिकांश भाग शेयरों में ही निवेशित रखना होता है।
-
-</details>
-
-**3. शेयर बाज़ार में जब किसी एक समूह के प्रतिभागी नकद बाज़ार में मिलकर ₹3,000 करोड़ की शुद्ध बिक्री दर्ज करते हैं, तो क्या होता है?**
-
-- **A.** बाज़ार का केंद्रीय तंत्र उन न बिके ₹3,000 करोड़ के शेयरों को सीधे खरीद लेता है।
-- **B.** बाज़ार के शेष प्रतिभागियों ने मिलकर शुद्ध ₹3,000 करोड़ के शेयर खरीदे होते हैं।
-- **C.** पूरे बाज़ार का पूँजीकरण उसी समय ₹3,000 करोड़ कम हो जाता है।
-- **D.** केंद्रीय बैंक उन अतिरिक्त शेयरों को अपने विदेशी मुद्रा भंडार में समाहित कर लेता है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. बाज़ार के शेष प्रतिभागियों ने मिलकर शुद्ध ₹3,000 करोड़ के शेयर खरीदे होते हैं।** — शेयर बाज़ार में प्रत्येक सौदा दो पक्षों के बीच होता है। यदि एक वर्ग शुद्ध ₹3,000 करोड़ बेचता है, तो अन्य प्रतिभागियों—जैसे खुदरा निवेशकों, अन्य संस्थाओं या स्वामित्व वाली ट्रेडिंग फर्मों—ने उतनी ही शुद्ध राशि की खरीदारी की होती है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **संबंधित मार्गदर्शिकाएँ:** [Investors, Hedgers, Speculators, and Arbitrageurs: Why Futures Stay Close to Spot](/hi/guides/futures-hedgers-speculators-arbitrageurs/) · [How to Read FII, DII, and SIP Flows Without Guessing the Cause](/hi/guides/reading-fii-dii-sip-flows/)
-- **शब्दावली:** [Retail Investor](/hi/glossary/#retail-investor) · [Foreign Portfolio Investor (FPI)](/hi/glossary/#foreign-portfolio-investor) · [Domestic Institutional Investor (DII)](/hi/glossary/#domestic-institutional-investor) · [Gross Flow](/hi/glossary/#gross-flow) · [Net Flow](/hi/glossary/#net-flow) · [Mandate](/hi/glossary/#mandate)
+*पूँजी के स्रोत, निवेश की सामान्य अवधि और संचालन संबंधी नियमों के आधार पर बाज़ार के प्राथमिक प्रतिभागियों की तुलना।*

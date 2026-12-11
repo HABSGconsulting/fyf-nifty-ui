@@ -140,7 +140,6 @@ Veer checks the notes. One chart shows the old readings as originally published.
 
 *Which P/E chart do you rely on most, and do you know which earnings basis it uses before and after March 2021?*
 
-
 **See it on the terminal:** [Valuation Context](/#valuationPanel)
 ---
 

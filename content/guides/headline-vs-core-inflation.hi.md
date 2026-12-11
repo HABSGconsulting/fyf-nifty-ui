@@ -2,72 +2,14 @@
 title: "हेडलाइन बनाम कोर: खाद्य और ईंधन को अलग करने पर क्या होता है"
 slug: "headline-vs-core-inflation"
 description: "समझें कि अर्थशास्त्री कोर मुद्रास्फीति जानने के लिए CPI से खाद्य और ईंधन को क्यों हटाते हैं, इसकी गणना कैसे होती है, और क्यों घरेलू बजट पर अब भी हेडलाइन का ही राज चलता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/headline-vs-core-inflation/"
 lang: "hi"
-domain: "data"
-track: "Inflation"
-level: "applied"
-prerequisites: []
-also_covers: ["खाद्य और ईंधन को छोड़कर मुद्रास्फीति", "चिपचिपी सेवा मुद्रास्फीति", "परिवार हेडलाइन CPI को क्यों अनुभव करते हैं"]
-terminal_section: "मुद्रास्फीति"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # हेडलाइन बनाम कोर: खाद्य और ईंधन को अलग करने पर क्या होता है
 
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि विश्लेषक अत्यधिक उतार-चढ़ाव वाली वस्तुओं को हटाकर कोर मुद्रास्फीति की गणना क्यों करते हैं, यह हेडलाइन CPI से कैसे भिन्न है, और आपकी जेब दोनों को कैसे अनुभव करती है।*
-
 करण गर्म फ़िल्टर चाय की चुस्कियों के बीच सुबह का समाचार-पत्र देख रहा है। "मुख्य समाचार कह रहा है कि खुदरा मुद्रास्फीति घटकर 4.2% पर आ गई है," वह कहता है। उसकी माँ सब्जी का थैला धम्म से नीचे रखती हैं। "यह बात उस विक्रेता को बताओ जिसने आज मुझसे टमाटर के ₹80 लिए हैं। किसकी महँगाई कम हुई है?"
 
 जब परिवारों को मूल्यों में भारी उछाल दिखता है और अर्थशास्त्री कहते हैं कि महँगाई धीमी पड़ रही है, तो कोई भी असत्य नहीं बोल रहा होता। वे केवल एक ही मूल्य-टोकरी को दो अलग-अलग दृष्टियों से देख रहे होते हैं।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="हेडलाइन बनाम कोर मुद्रास्फीति एक नज़र में">
-  <title>हेडलाइन बनाम कोर मुद्रास्फीति एक नज़र में</title>
-  <desc>घटकों, अस्थिरता और उपयोगिता के आधार पर हेडलाइन बनाम कोर मुद्रास्फीति की तुलना।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="headline-vs-core-inflation-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="headline-vs-core-inflation-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="headline-vs-core-inflation-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="headline-vs-core-inflation-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="headline-vs-core-inflation-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="headline-vs-core-inflation-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#headline-vs-core-inflation-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#headline-vs-core-inflation-hi__blurShadow)"/>
-  </g>
-
-  <g id="headline-vs-core-inflation-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">हेडलाइन बनाम कोर मुद्रास्फीति एक नज़र में</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B">समझें कि क्या गिना जाता है और कौन किस माप पर निर्भर करता है</text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सम्मिलित घटक: पूरी टोकरी (खाद्य, ईंधन, निर्म</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">अस्थिरता: उच्च; मौसम और कच्चे तेल की आपूर्ति</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य पाठक: परिवार, वेतनभोगी, बजट का ध्यान र</text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डेटा का स्रोत: आधिकारिक सांख्यिकी संस्थाओं (</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सम्मिलित घटक: अस्थिर वस्तुओं को बाहर रखता है</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">अस्थिरता: निम्न; धीमे और चिपचिपे मूल्य परिवर</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य पाठक: केंद्रीय बैंक, व्यापक आर्थिक विश</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डेटा का स्रोत: हेडलाइन सूचकांक से विशिष्ट सम</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">घटकों, अस्थिरता और उपयोगिता के आधार पर हेडलाइन बनाम कोर मुद्रास्फीति की तुलना।</figcaption>
-</figure>
 
 ## हेडलाइन की टोकरी के भीतर क्या है
 
@@ -112,35 +54,55 @@ last_reviewed: "2026-12-11"
 
 MoSPI हेडलाइन अखिल भारतीय CPI बनाने के लिए सैकड़ों ग्रामीण और शहरी बाज़ारों से प्राथमिक मूल्य डेटा एकत्र करता है। यद्यपि MoSPI विस्तृत उप-सूचकांक जारी करता है, किंतु वह कोई एकमात्र वैधानिक कोर मुद्रास्फीति संख्या तय नहीं करता। इसके स्थान पर, भारतीय रिज़र्व बैंक (RBI), वित्तीय संस्थान और शोध विश्लेषक कुल हेडलाइन सूचकांक में से भारित खाद्य और ईंधन घटकों को घटाकर स्वयं कोर मुद्रास्फीति निकालते हैं। जब MoSPI अगले महीने अनंतिम हेडलाइन डेटा को संशोधित करता है, तो निकाली गई कोर संख्याएँ भी उसी अनुसार बदल दी जाती हैं।
 
----
-
-## कोर मुद्रास्फीति क्या नहीं बता सकती
-
 - **कोर संख्या परिवारों के वास्तविक निर्वाह को नहीं दर्शाती।** खाद्य और ईंधन को हटाने का अर्थ है एक सामान्य भारतीय परिवार के मासिक बजट का लगभग आधा भाग हटा देना, जिससे कोर तात्कालिक पारिवारिक कठिनाई का सही संकेतक नहीं रह जाता।
 - **अस्थायी खाद्य उछाल स्थायी रूप ले सकता है।** यदि खाद्य पदार्थ कई महीनों तक महँगे रहें, तो श्रमिक अधिक वेतन माँगते हैं और भोजनालय अपने मेनू के दाम बढ़ा देते हैं, जिससे खाद्य की अस्थिर महँगाई व्यापक कोर मुद्रास्फीति में फैल जाती है।
 - **ईंधन परोक्ष रूप से हर चीज़ को प्रभावित करता है।** भले ही ईंधन को सूचकांक से बाहर कर दिया जाए, किंतु डीज़ल के बढ़ते मूल्य समय के साथ वस्त्रों, निर्मित वस्तुओं और औषधियों के ढुलाई भाड़े को बढ़ा देते हैं।
 - **इसकी कई परिभाषाएँ हैं।** कुछ गणनाएँ केवल खाद्य और ईंधन को हटाती हैं, जबकि अन्य परिवहन ईंधन या स्वर्ण को भी बाहर रखती हैं, जिससे एक ही मासिक डेटा से कोर के भिन्न-भिन्न आँकड़े सामने आते हैं।
 
----
-
-## सब्जी मंडी की ओर वापसी
-
 करण मुस्कराता है और अपनी माँ को उप-सूचकांकों का विवरण दिखाता है। "आप पूर्णतः सही कह रही हैं। कपड़े और बर्तनों जैसी कोर वस्तुओं के भाव बिल्कुल नहीं बढ़े, इसीलिए अर्थशास्त्रियों ने इसे शांत कहा। किंतु भोजन महँगा हुआ है, और हम भोजन खाते हैं, आँकड़े नहीं।" उसकी माँ सिर हिलाती हैं। "अगली बार, मुझे पहले किराने वाली पंक्ति पढ़कर सुनाना।"
 
----
+जब मुद्रास्फीति के आँकड़े गिरते हैं, तो क्या दैनिक जीवन सचमुच सस्ता हुआ है, या विश्लेषकों ने केवल वही वस्तुएँ हटा दी हैं जो मैंने आज सुबह खरीदी थीं?
 
-## याद रखने योग्य एक प्रश्न
+कोर मुद्रास्फीति मौद्रिक नीति के निर्णयों के लिए व्यापक मूल्यों की आंतरिक गति को दर्शाती है, किंतु यह आपका किराना बिल नहीं भर सकती और न ही आपके मासिक बजट को खाद्य पदार्थों के झटकों से बचा सकती है।
 
-*जब मुद्रास्फीति के आँकड़े गिरते हैं, तो क्या दैनिक जीवन सचमुच सस्ता हुआ है, या विश्लेषकों ने केवल वही वस्तुएँ हटा दी हैं जो मैंने आज सुबह खरीदी थीं?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** कोर मुद्रास्फीति मौद्रिक नीति के निर्णयों के लिए व्यापक मूल्यों की आंतरिक गति को दर्शाती है, किंतु यह आपका किराना बिल नहीं भर सकती और न ही आपके मासिक बजट को खाद्य पदार्थों के झटकों से बचा सकती है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">हेडलाइन बनाम कोर मुद्रास्फीति एक नज़र में</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B">समझें कि क्या गिना जाता है और कौन किस माप पर निर्भर करता है</text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सम्मिलित घटक: पूरी टोकरी (खाद्य, ईंधन, निर्म</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">अस्थिरता: उच्च; मौसम और कच्चे तेल की आपूर्ति</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य पाठक: परिवार, वेतनभोगी, बजट का ध्यान र</text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डेटा का स्रोत: आधिकारिक सांख्यिकी संस्थाओं (</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सम्मिलित घटक: अस्थिर वस्तुओं को बाहर रखता है</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">अस्थिरता: निम्न; धीमे और चिपचिपे मूल्य परिवर</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य पाठक: केंद्रीय बैंक, व्यापक आर्थिक विश</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डेटा का स्रोत: हेडलाइन सूचकांक से विशिष्ट सम</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [मुद्रास्फीति](/economy/)
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [हेडलाइन मुद्रास्फीति](/hi/glossary/#headline-inflation) · [कोर मुद्रास्फीति](/hi/glossary/#core-inflation) · [उपभोक्ता मूल्य सूचकांक (CPI)](/hi/glossary/#consumer-price-index) · [आधार प्रभाव](/hi/glossary/#base-effect) · [चिपचिपे मूल्य](/hi/glossary/#sticky-prices)
+*घटकों, अस्थिरता और उपयोगिता के आधार पर हेडलाइन बनाम कोर मुद्रास्फीति की तुलना।*

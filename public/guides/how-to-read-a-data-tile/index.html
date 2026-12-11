@@ -79,11 +79,11 @@
   </header>
   <main>
     <article class="duck-prose">
-          <span class="duck-kicker">Economy · Reading Economic Data</span>
+          <span class="duck-kicker">Economy · Foundations</span>
           <h1>How to Read a Data Tile: Latest, Trend and Percentile</h1>
-          <p class="gd-also-covers"><strong>Also covers:</strong> Latest Value, Trend &amp; Percentile · Reading Economic Dashboard Cards · Indicator Context vs Signal</p>
+          
           <div class="duck-meta">
-            <span>View live: <a href="/economy/">All tiles</a></span>
+            <span>View live: <a href="/">Live View</a></span>
             <span>·</span>
             <span>Reviewed 2026-12-10</span>
           </div>
@@ -91,50 +91,6 @@
           <p><em>By the end of this guide, you will know how to unpack the four parts of a data tile—the latest reading, the short-term change, the historical percentile, and the summary note—without confusing past context with future certainty.</em></p>
 <p>Dev glances at the dashboard tile on his screen. "Headline inflation is at 5.2%, down 0.4% from last month, sitting at the 60th percentile," he says. Meera leans in. "Does that mean prices are cooling down, or are we just comparing a hot month to an even hotter year?"</p>
 <p>A single data card packs four different clues into three inches of screen space. Reading them together takes knowing what each layer measures—and where its boundary lies.</p>
-<hr />
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="The Anatomy of a Data Tile">
-  <title>The Anatomy of a Data Tile</title>
-  <desc>How the four components of a standard data tile layer context on top of a single raw number.</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="how-to-read-a-data-tile-en__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="how-to-read-a-data-tile-en__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="how-to-read-a-data-tile-en__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="how-to-read-a-data-tile-en__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="how-to-read-a-data-tile-en__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="how-to-read-a-data-tile-en__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#how-to-read-a-data-tile-en__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#how-to-read-a-data-tile-en__blurShadow)"/>
-  </g>
-
-  <g id="how-to-read-a-data-tile-en__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">The Anatomy of a Data Tile</text>
-    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Latest Value</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">The snapshot: Where the</text><text x="375" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">metric stood at the end</text><text x="375" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">of the last recorded</text><text x="375" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">period.</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Delta &amp; Arrow</text><text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">The trend: The change and</text><text x="765" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">momentum compared to the</text><text x="765" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">immediately preceding</text><text x="765" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">release.</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Percentile Rank</text><text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">The benchmark: How high</text><text x="1155" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">or low this level sits</text><text x="1155" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">relative to historical</text><text x="1155" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">history.</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Summary Tag</text><text x="1545" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">The regime: Plain-English</text><text x="1545" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">synthesis of whether the</text><text x="1545" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">condition is elevated,</text><text x="1545" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">neutral, or subdued.</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How the four components of a standard data tile layer context on top of a single raw number.</figcaption>
-</figure>
 <h2>The Latest Value: The Snapshot</h2>
 <p><strong>The headline number on a data tile tells you where an indicator sits at a single recorded point in time.</strong> Whether it is an inflation print, a manufacturing activity gauge, or a credit growth figure, the primary number is simply a thermometer reading (<em>illustration only</em>). It answers what happened in the most recently published period, nothing more.</p>
 <p>Because economic statistics take time to collect and verify, this snapshot is always backward-looking. When a card displays retail inflation of 5.2%, it does not describe what you are paying at the grocery counter this morning. It records what prices did over a completed collection month that has already passed.</p>
@@ -152,60 +108,18 @@
 <h2>The Summary Line: Plain-English Context</h2>
 <p><strong>The brief line at the foot of a card translates the combination of level and percentile into a plain-language regime label.</strong> Rather than leaving you to decode three raw metrics, the summary line flags whether conditions are tight, accommodative, elevated, or subdued.</p>
 <p>This note is an interpretive aid, not a forecasting formula. It synthesises the current state to save you mental arithmetic, helping you see at a glance whether the indicator sits in an extreme zone or near its historical middle.</p>
-<hr />
-<h2>What a Data Tile Cannot Tell You</h2>
 <ul>
 <li><strong>Lags masquerading as present reality.</strong> Economic data arrives on a delay of weeks or months, meaning a tile reflects conditions that were already developing well before the data was published.</li>
 <li><strong>Lookback window distortion.</strong> A 90th-percentile reading calculated over an unusually depressed three-year period will look historically extreme even if it represents an ordinary level across a full economic cycle.</li>
 <li><strong>Conflating deceleration with decline.</strong> A negative change on a growth or inflation tile shows a smaller upward step, not a reversal into contraction or falling price levels.</li>
 <li><strong>Isolated readings.</strong> One tile shows a single organ of the economy; looking at interest rates or money supply without checking credit demand creates an incomplete narrative.</li>
 </ul>
-<hr />
-<h2>Back to the Screen</h2>
 <p>Meera taps the 60th-percentile marker on Dev's screen. "So 5.2% is slightly above the five-year middle, and the minus 0.4% just means prices rose slower than last month, not that goods got cheaper." Dev nods. "The card tells us where the car is, not where the road turns next."</p>
-<hr />
-<h2>One Question to Keep</h2>
-<p><em>When I look at this data tile, am I reading where an indicator was last month, or assuming it tells me what happens next?</em></p>
-<p><strong>Honest reflection:</strong> A data tile gives you clean historical coordinates—level, direction, and relative standing—but it cannot predict turning points, policy shifts, or unexpected supply shocks.</p>
-<p><strong>See it on the terminal:</strong> <a href="/economy/">All tiles</a></p>
-<hr />
-<h2>Check Yourself</h2>
-<p><strong>1. If a data card shows retail inflation at 5.5% with a delta of −0.3%, what does the negative delta indicate?</strong></p>
-<ul>
-<li><strong>A.</strong> Everyday consumer prices dropped outright across the economy during the month.</li>
-<li><strong>B.</strong> Prices continued rising, but at a slightly slower annual rate than the previous month.</li>
-<li><strong>C.</strong> The historical percentile rank of inflation dropped by exactly three percentage points.</li>
-<li><strong>D.</strong> The collection agency revised past records downward by 0.3% due to sampling errors.</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
-<p><strong>B. Prices continued rising, but at a slightly slower annual rate than the previous month.</strong> — A negative change on a positive inflation rate means prices are still rising, but the pace of growth slowed down compared to the prior period.</p>
-<p>&lt;/details&gt;</p>
-<p><strong>2. What does an 80th-percentile rank on a five-year lookback window mean for an economic metric?</strong></p>
-<ul>
-<li><strong>A.</strong> The indicator is projected to rise by another 20% over the coming five years.</li>
-<li><strong>B.</strong> Eighty percent of all months in that five-year history showed lower or equal values.</li>
-<li><strong>C.</strong> The current reading is 80% higher than the lowest value ever recorded.</li>
-<li><strong>D.</strong> The metric is currently outperforming 80% of all other sectors in the country.</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
-<p><strong>B. Eighty percent of all months in that five-year history showed lower or equal values.</strong> — The 80th percentile indicates that 80% of the historical observations within that specific lookback period fell at or below the current reading.</p>
-<p>&lt;/details&gt;</p>
-<p><strong>3. Why can the same raw number produce two completely different percentile ranks on two different platforms?</strong></p>
-<ul>
-<li><strong>A.</strong> One platform may be using a different lookback duration or historical comparison window.</li>
-<li><strong>B.</strong> Percentiles automatically multiply by current prevailing benchmark interest rates.</li>
-<li><strong>C.</strong> Financial regulations require public agencies to subtract trading fees from percentiles.</li>
-<li><strong>D.</strong> Different platforms are legally forced to use opposing definitions of mathematical medians.</li>
-</ul>
-<p>&lt;details&gt;&lt;summary&gt;Show answer&lt;/summary&gt;</p>
-<p><strong>A. One platform may be using a different lookback duration or historical comparison window.</strong> — Percentile ranking depends entirely on the sample chosen; measuring against a calm three-year stretch will look very different from measuring against a ten-year cycle.</p>
-<p>&lt;/details&gt;</p>
-<hr />
-<p><em>This guide is for general educational purposes only. It explains how market and economic data work and does not constitute personalised financial, investment, or tax advice.</em></p>
-<h3>Continue Exploring</h3>
-<ul>
-<li><strong>Glossary Terms:</strong> <a href="/glossary/#percentile-rank">Percentile Rank</a> · <a href="/glossary/#lookback-window">Lookback Window</a> · <a href="/glossary/#delta">Delta</a> · <a href="/glossary/#economic-indicator">Economic Indicator</a> · <a href="/glossary/#regime-label">Regime Label</a></li>
-</ul>
+<p>When I look at this data tile, am I reading where an indicator was last month, or assuming it tells me what happens next?</p>
+<p>A data tile gives you clean historical coordinates—level, direction, and relative standing—but it cannot predict turning points, policy shifts, or unexpected supply shocks.</p>
+<p>&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;"&gt; &lt;style&gt;&lt;![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]&gt;&lt;/style&gt; &lt;defs&gt; &lt;radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse"&gt; &lt;stop offset="0" stop-color="#FAF6EE"/&gt; &lt;stop offset="0.55" stop-color="#F4EDE1"/&gt; &lt;stop offset="1" stop-color="#EAE0CE"/&gt; &lt;/radialGradient&gt; &lt;radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)"&gt; &lt;stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/&gt; &lt;stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/&gt; &lt;stop offset="1" stop-color="#000000" stop-opacity="0"/&gt; &lt;/radialGradient&gt; &lt;radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)"&gt; &lt;stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/&gt; &lt;stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/&gt; &lt;/radialGradient&gt; &lt;filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%"&gt; &lt;feGaussianBlur stdDeviation="12"/&gt; &lt;/filter&gt; &lt;filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%"&gt; &lt;feGaussianBlur stdDeviation="26"/&gt; &lt;/filter&gt; &lt;/defs&gt; &lt;g id="fyf_visual__ambientGroup" class="svga-amb"&gt; &lt;rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/&gt; &lt;ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/&gt; &lt;/g&gt;</p>
+<p>&lt;g id="fyf_visual__panel" class="svga-rise"&gt; &lt;rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/&gt; &lt;text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B"&gt;The Anatomy of a Data Tile&lt;/text&gt; &lt;text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"&gt;&lt;/text&gt; &lt;g class="svga-btn" style="animation-delay:0.40s;"&gt;&lt;rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/&gt;&lt;circle cx="375" cy="362" r="32" fill="#0F766E"/&gt;&lt;text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF"&gt;1&lt;/text&gt;&lt;text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B"&gt;Latest Value&lt;/text&gt;&lt;text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;The snapshot: Where the&lt;/text&gt;&lt;text x="375" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;metric stood at the end&lt;/text&gt;&lt;text x="375" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;of the last recorded&lt;/text&gt;&lt;text x="375" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;period.&lt;/text&gt;&lt;/g&gt;&lt;line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/&gt;&lt;polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/&gt;&lt;g class="svga-btn" style="animation-delay:0.75s;"&gt;&lt;rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/&gt;&lt;circle cx="765" cy="362" r="32" fill="#3730A3"/&gt;&lt;text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF"&gt;2&lt;/text&gt;&lt;text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B"&gt;Delta &amp;amp; Arrow&lt;/text&gt;&lt;text x="765" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;The trend: The change and&lt;/text&gt;&lt;text x="765" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;momentum compared to the&lt;/text&gt;&lt;text x="765" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;immediately preceding&lt;/text&gt;&lt;text x="765" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;release.&lt;/text&gt;&lt;/g&gt;&lt;line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/&gt;&lt;polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/&gt;&lt;g class="svga-btn" style="animation-delay:1.10s;"&gt;&lt;rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/&gt;&lt;circle cx="1155" cy="362" r="32" fill="#C2410C"/&gt;&lt;text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF"&gt;3&lt;/text&gt;&lt;text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B"&gt;Percentile Rank&lt;/text&gt;&lt;text x="1155" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;The benchmark: How high&lt;/text&gt;&lt;text x="1155" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;or low this level sits&lt;/text&gt;&lt;text x="1155" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;relative to historical&lt;/text&gt;&lt;text x="1155" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;history.&lt;/text&gt;&lt;/g&gt;&lt;line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/&gt;&lt;polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/&gt;&lt;g class="svga-btn" style="animation-delay:1.45s;"&gt;&lt;rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/&gt;&lt;circle cx="1545" cy="362" r="32" fill="#DC2626"/&gt;&lt;text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF"&gt;4&lt;/text&gt;&lt;text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B"&gt;Summary Tag&lt;/text&gt;&lt;text x="1545" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;The regime: Plain-English&lt;/text&gt;&lt;text x="1545" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;synthesis of whether the&lt;/text&gt;&lt;text x="1545" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;condition is elevated,&lt;/text&gt;&lt;text x="1545" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B"&gt;neutral, or subdued.&lt;/text&gt;&lt;/g&gt; &lt;/g&gt; &lt;/svg&gt;</p>
+<p><em>How the four components of a standard data tile layer context on top of a single raw number.</em></p>
           
           
         </article>

@@ -2,72 +2,14 @@
 title: "जोखिम, अस्थिरता और स्थायी हानि अलग-अलग बातें हैं"
 slug: "risk-volatility-and-loss"
 description: "बाज़ार का उतार-चढ़ाव, पूँजी की स्थायी हानि और जीवन के लक्ष्य से चूक जाना तीन पूरी तरह अलग बातें हैं, और इन्हें एक जैसा समझना निवेशकों को भ्रमित करता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/risk-volatility-and-loss/"
 lang: "hi"
-domain: "concepts"
-track: "Market Structure and Valuation"
-level: "foundation"
-prerequisites: []
-also_covers: ["अस्थिरता बनाम पूँजी की स्थायी हानि", "लक्ष्य से चूकने का जोखिम", "भाव का हर उतार-चढ़ाव जोखिम नहीं होता"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # जोखिम, अस्थिरता और स्थायी हानि अलग-अलग बातें हैं
 
-*इस गाइड को पूरा पढ़ने के बाद, आप जान जाएँगे कि बाज़ार का रोज़ की उतार-चढ़ाव स्थायी हानि और लक्ष्य से चूकने के जोखिम से किस तरह भिन्न है, और इन्हें आपस में मिलाने से व्यर्थ का भय क्यों पैदा होता है।*
-
 रविवार की सुबह बालकनी में चाय पीते हुए देव अपनी स्क्रीन की ओर संकेत करता है। "इस महीने बाज़ार 8% गिरा है, इसलिए मेरा इक्विटी फंड बहुत अधिक जोखिम भरा हो गया है," उसने कहा। उसकी बहन मीरा चाय की चुस्की लेते हुए पूछती है, "क्या फंड ने वह धन सदा के लिए खो दिया, या केवल भाव ऊपर-नीचे हो रहा है?"
 
 दैनिक समाचार हर बाज़ार गिरावट को केवल विपत्ति की तरह प्रस्तुत करते हैं। किंतु स्क्रीन पर बदलता भाव, पूँजी की स्थायी हानि और लक्ष्य तक न पहुँच पाना तीन पूरी तरह भिन्न चुनौतियाँ हैं।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="अस्थिरता, स्थायी हानि और लक्ष्य से चूकने के जोखिम की तुलना">
-  <title>अस्थिरता, स्थायी हानि और लक्ष्य से चूकने के जोखिम की तुलना</title>
-  <desc>अस्थिरता, स्थायी हानि और लक्ष्य से चूकने का जोखिम अपने उद्भव, दृश्यता और परिणाम में कैसे भिन्न हैं।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="risk-volatility-and-loss-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="risk-volatility-and-loss-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="risk-volatility-and-loss-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="risk-volatility-and-loss-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="risk-volatility-and-loss-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="risk-volatility-and-loss-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#risk-volatility-and-loss-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#risk-volatility-and-loss-hi__blurShadow)"/>
-  </g>
-
-  <g id="risk-volatility-and-loss-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">अस्थिरता, स्थायी हानि और लक्ष्य से चूकने के जोखिम की तुलना</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">दृश्यता: उच्च: दैनिक स्क्रीन और विवरणों पर स</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य कारण: बाज़ार की धारणा और नकदी उपलब्धता</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">क्या यह सुधर सकता है?: हाँ: जब समय के साथ अं</text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सर्वोत्तम सुरक्षा: पर्याप्त समय सीमा और भावन</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">दृश्यता: मध्यम: बिकवाली करने या कंपनी के डूब</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य कारण: व्यवसाय का नष्ट होना या निचले स्</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">क्या यह सुधर सकता है?: नहीं: पूँजी या क्रय श</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सर्वोत्तम सुरक्षा: व्यापक विविधीकरण और मूल व</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">अस्थिरता, स्थायी हानि और लक्ष्य से चूकने का जोखिम अपने उद्भव, दृश्यता और परिणाम में कैसे भिन्न हैं।</figcaption>
-</figure>
 
 ## अस्थिरता केवल एक ऊबड़-खाबड़ राह है
 
@@ -103,90 +45,55 @@ last_reviewed: "2026-12-10"
 
 जोखिम पूरी तरह आपकी निवेश अवधि पर निर्भर करता है। जिस धन की आवश्यकता आपको कल सुबह है, उसके लिए बाज़ार का 10% गिरना एक विनाशकारी जोखिम है क्योंकि आप सुधार की प्रतीक्षा नहीं कर सकते। जिस धन की आवश्यकता बीस वर्षों बाद है, उसके लिए रोज़ की अस्थिरता लंबी अवधि की चक्रवृद्धि का एक सामान्य शुल्क मात्र है, जबकि वास्तविक संकट ऐसी संपत्ति चुनना है जिसका प्रतिफल महँगाई को पीछे न छोड़ पाए।
 
----
-
-## उतार-चढ़ाव को जोखिम मानने की भूल कहाँ भटकाती है
-
 - **शून्य अस्थिरता का अर्थ शून्य जोखिम नहीं होता।** जिस संपत्ति का मूल्य पूरी तरह सपाट रेखा पर चलता है, जैसे दराज़ में रखे बैंक नोट, उसमें दशकों में क्रय शक्ति नष्ट होने का 100% जोखिम बना रहता है।
 - **अवधि समाप्त होने पर अस्थिरता स्थायी हानि में बदल जाती है।** यदि आपको आपातकालीन चिकित्सा व्यय के लिए बाज़ार के निचले स्तर पर संपत्ति बेचने के लिए विवश होना पड़े, तो जो अस्थायी उतार-चढ़ाव था, वह एक स्थायी हानि बन जाता है।
 - **अत्यधिक अस्थिरता दुर्बल व्यवसायों को छिपा सकती है।** कोई निवेशक किसी सट्टेबाज़ी वाले शेयर में लगातार 70% की गिरावट को "सामान्य बाज़ार का उतार-चढ़ाव" कहकर टाल सकता है, और यह देखने से चूक सकता है कि कंपनी का व्यावसायिक ढाँचा सदा के लिए टूट चुका है।
 - **जोखिम को किसी एक सांख्यिकीय आँकड़े में नहीं बाँधा जा सकता।** मानक विचलन जैसा सूत्र केवल ऐतिहासिक भाव फैलाव को मापता है। वह कॉर्पोरेट धोखाधड़ी, नियामक प्रतिबंधों या आपकी व्यक्तिगत नकदी की आपातकालीन आवश्यकताओं को नहीं माप सकता।
 
----
-
-## वापस बालकनी की चाय पर
-
 देव अपनी चाय समाप्त करता है और पुनः अपने निवेश संग्रह को देखता है। "तो इस महीने की 8% की गिरावट केवल राह का एक झटका भर है," उसने कहा। मीरा सहमति में सिर हिलाती है। "जब तक कि तुम आज ही सब बेचकर इसे स्थायी हानि न बना लो, या तुम्हें शुक्रवार को घर का किराया देने के लिए उस धन की शीघ्र आवश्यकता न हो।"
 
----
+जब किसी संपत्ति का भाव गिरता है, तो क्या मैं केवल एक अस्थायी बाज़ार उतार-चढ़ाव देख रहा हूँ, पूँजी की स्थायी हानि देख रहा हूँ, या अपने किसी वित्तीय लक्ष्य के लिए संकट देख रहा हूँ?
 
-## याद रखने योग्य एक प्रश्न
+यद्यपि अस्थिरता और स्थायी हानि के अंतर को समझ लेने से गिरावट का मानसिक कष्ट समाप्त नहीं हो जाता, किंतु यह वह तार्किक समझ अवश्य देता है जो बाज़ार के अस्थायी शोर को एक स्थायी वित्तीय घाव बनने से रोक सके।
 
-*जब किसी संपत्ति का भाव गिरता है, तो क्या मैं केवल एक अस्थायी बाज़ार उतार-चढ़ाव देख रहा हूँ, पूँजी की स्थायी हानि देख रहा हूँ, या अपने किसी वित्तीय लक्ष्य के लिए संकट देख रहा हूँ?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** यद्यपि अस्थिरता और स्थायी हानि के अंतर को समझ लेने से गिरावट का मानसिक कष्ट समाप्त नहीं हो जाता, किंतु यह वह तार्किक समझ अवश्य देता है जो बाज़ार के अस्थायी शोर को एक स्थायी वित्तीय घाव बनने से रोक सके।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">अस्थिरता, स्थायी हानि और लक्ष्य से चूकने के जोखिम की तुलना</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">दृश्यता: उच्च: दैनिक स्क्रीन और विवरणों पर स</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य कारण: बाज़ार की धारणा और नकदी उपलब्धता</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">क्या यह सुधर सकता है?: हाँ: जब समय के साथ अं</text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सर्वोत्तम सुरक्षा: पर्याप्त समय सीमा और भावन</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">दृश्यता: मध्यम: बिकवाली करने या कंपनी के डूब</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य कारण: व्यवसाय का नष्ट होना या निचले स्</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">क्या यह सुधर सकता है?: नहीं: पूँजी या क्रय श</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सर्वोत्तम सुरक्षा: व्यापक विविधीकरण और मूल व</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. निम्नलिखित में से कौन-सी घटना केवल सामान्य अस्थिरता न होकर पूँजी की स्थायी हानि को दर्शाती है?**
-
-- **A.** भू-राजनीतिक संकट के दौरान दो सप्ताह में किसी व्यापक बाज़ार सूचकांक का 12% गिर जाना।
-- **B.** किसी निवेशक का 20% की गिरावट के बाद घबरा जाना और सबसे निचले स्तर पर अपनी सारी हिस्सेदारी बेचकर नकद कर लेना।
-- **C.** एक विविधीकृत इक्विटी फंड का जनवरी में 5% बढ़ना और फरवरी में 4% गिरना।
-- **D.** ब्याज दर की अपेक्षाओं में बदलाव के कारण किसी सरकारी ऋणपत्र के भाव का ऊपर-नीचे होना।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. किसी निवेशक का 20% की गिरावट के बाद घबरा जाना और सबसे निचले स्तर पर अपनी सारी हिस्सेदारी बेचकर नकद कर लेना।** — अस्थिरता बाज़ार भाव का सामान्य उतार-चढ़ाव है। बाज़ार के निचले स्तर पर घबराकर नकदी में बाहर निकलना उस गिरावट को पक्का कर देता है और काग़ज़ी उतार-चढ़ाव को एक अपरिवर्तनीय, स्थायी हानि में बदल देता है।
-
-</details>
-
-**2. 20 वर्ष बाद के लक्ष्य के लिए रखे गए धन को शून्य-अस्थिरता वाली नकद तिजोरी में रखना जोखिम भरा क्यों माना जाता है?**
-
-- **A.** क्योंकि बैंक लॉकर में प्रतिदिन भारी लेन-देन शुल्क लगता है।
-- **B.** क्योंकि नकद नोटों का अंकित मूल्य प्रत्येक सप्ताह उछाल से ऊपर-नीचे होता है।
-- **C.** क्योंकि लगातार बढ़ती महँगाई चुपचाप उसकी क्रय शक्ति को नष्ट कर देती है, जिससे लक्ष्य से चूकने का जोखिम पैदा होता है।
-- **D.** क्योंकि शेयर बाज़ार बिना उपयोग वाले करेंसी नोटों को अपने आप बाहर कर देता है।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. क्योंकि लगातार बढ़ती महँगाई चुपचाप उसकी क्रय शक्ति को नष्ट कर देती है, जिससे लक्ष्य से चूकने का जोखिम पैदा होता है।** — अंकित रुपयों के संदर्भ में नकद की भाव अस्थिरता लगभग शून्य होती है, किंतु लंबी अवधि में लक्ष्य से चूकने का जोखिम बहुत अधिक होता है क्योंकि महँगाई लगातार प्रत्येक रुपये की क्रय शक्ति को कम करती रहती है।
-
-</details>
-
-**3. भाव की अस्थिरता किसी निवेशक के लिए वास्तविक संकट कब बन जाती है?**
-
-- **A.** जब निवेशक के पास उस पूँजी के लिए बीस वर्ष की धारण अवधि हो।
-- **B.** जब निवेशक को किसी तत्काल व्यय के लिए कुछ ही दिनों के भीतर पूरी पूँजी निकालने की आवश्यकता हो।
-- **C.** जब व्यापक शेयर बाज़ार में प्रतिदिन 0.5% का सामान्य उतार-चढ़ाव होता हो।
-- **D.** जब कोई सूचकांक वर्ष में दो बार अपनी घटक कंपनियों का पुनर्संतुलन करता हो।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. जब निवेशक को किसी तत्काल व्यय के लिए कुछ ही दिनों के भीतर पूरी पूँजी निकालने की आवश्यकता हो।** — यदि किसी निवेशक को शीघ्र नकदी की आवश्यकता होती है, तो उसके पास अस्थायी मंदी से उबरने की समय सीमा नहीं होती, जिससे उसे गिरावट के दौरान अपनी संपत्तियाँ बेचकर स्थायी हानि उठानी पड़ती है।
-
-</details>
-
-**4. मानक विचलन किसी संपत्ति की किस विशेषता को दर्शाता है?**
-
-- **A.** यह सुनिश्चित करता है कि कोई संपत्ति पाँच वर्षों में निश्चित कितने प्रतिशत का लाभ देगी।
-- **B.** यह मापता है कि क्या कंपनी आने वाली तिमाही में दिवालिया हो जाएगी।
-- **C.** यह किसी औसत के आसपास भाव के ऐतिहासिक फैलाव और झूलों के विस्तार को मापता है।
-- **D.** यह किसी शेयर को रखने वाले शेयरधारकों की उचित संख्या की गणना करता है।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. यह किसी औसत के आसपास भाव के ऐतिहासिक फैलाव और झूलों के विस्तार को मापता है।** — मानक विचलन प्रतिफलों के अपने औसत से ऐतिहासिक बिखराव या उतार-चढ़ाव को मापता है। यह अस्थिरता को दर्शाता है, कंपनी की मूलभूत वित्तीय स्थिरता या दीर्घकालिक सुरक्षा को नहीं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **संबंधित मार्गदर्शिकाएँ:** [Direction vs Width: Why 'Elevated Swings' Doesn't Mean a Falling Market](/hi/guides/direction-vs-width-market-temperament/) · [Implied vs Realised Volatility: What India VIX Actually Measures](/hi/guides/implied-vs-realised-volatility-india-vix/) · [Underwater Curves and Intra-Year Drawdowns: The Admission Price of Equity](/hi/guides/underwater-curves-intra-year-drawdowns/)
-- **शब्दावली:** [अस्थिरता](/hi/glossary/#volatility) · [पूँजी की स्थायी हानि](/hi/glossary/#permanent-capital-loss) · [लक्ष्य से चूकने का जोखिम](/hi/glossary/#goal-shortfall-risk) · [क्रय शक्ति](/hi/glossary/#purchasing-power) · [शिखर से गिरावट](/hi/glossary/#drawdown) · [मानक विचलन](/hi/glossary/#standard-deviation)
+*अस्थिरता, स्थायी हानि और लक्ष्य से चूकने का जोखिम अपने उद्भव, दृश्यता और परिणाम में कैसे भिन्न हैं।*

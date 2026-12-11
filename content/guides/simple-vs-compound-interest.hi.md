@@ -2,73 +2,14 @@
 title: "साधारण बनाम चक्रवृद्धि ब्याज"
 slug: "simple-vs-compound-interest"
 description: "ब्याज पर मिलने वाला ब्याज लंबी अवधि को कैसे नया आकार देता है, चक्रवृद्धि बढ़त सीधी रेखा से कैसे अलग होती है, और यह कैसे पहचानें कि आपके धन पर कौन सा गणित काम कर रहा है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/simple-vs-compound-interest/"
 lang: "hi"
-domain: "concepts"
-track: "Numbers and the Maths of Money"
-level: "foundation"
-prerequisites: []
-also_covers: ["चक्रवृद्धि की शक्ति", "ब्याज पर ब्याज", "सावधि जमा बनाम चक्रवृद्धि वृद्धि"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # साधारण बनाम चक्रवृद्धि ब्याज
 
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि समय के साथ साधारण और चक्रवृद्धि ब्याज के रास्ते कैसे अलग होते हैं, गणना की आवृत्ति इस अंतर को कैसे गति देती है, और ब्याज द्वारा स्वयं ब्याज अर्जित करना कैसे धीरे-धीरे खाते की राशि को पूरी तरह बदल देता है।*
-
 रविवार की शाम चाय की चुस्कियों के बीच, देव अपनी बहन मीरा को 10 वर्ष की सावधि जमा का एक प्रस्ताव दिखाता है, जिसमें 8% वार्षिक ब्याज मिल रहा है (*केवल उदाहरण के लिए*)। "8% पर 10 वर्ष का अर्थ है मुझे कुल 80% प्रतिफल मिलेगा," देव ने कहा। मीरा ने विवरण-पुस्तिका की ओर देखा। "केवल तब, यदि तुम प्रत्येक वर्ष मिलने वाला ब्याज निकाल लो। यदि तुम इसे जमा रहने दो, तो शेष राशि दोगुने से भी अधिक हो जाएगी।"
 
 दोनों एक समान 8% की वार्षिक दर को देख रहे हैं। फिर भी एक गणना ₹1 लाख पर ₹80,000 का ब्याज देती है, जबकि दूसरी गणना ₹1.15 लाख से अधिक लाभांश दर्शाती है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Simple vs Compound Growth on ₹1 Lakh (8%)">
-  <title>Simple vs Compound Growth on ₹1 Lakh (8%)</title>
-  <desc>10, 20 और 30 वर्षों में 8% वार्षिक साधारण बनाम चक्रवृद्धि ब्याज पर निवेश किए गए ₹1 लाख की तुलना (केवल उदाहरणार्थ)।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="simple-vs-compound-interest-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="simple-vs-compound-interest-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="simple-vs-compound-interest-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="simple-vs-compound-interest-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="simple-vs-compound-interest-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="simple-vs-compound-interest-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#simple-vs-compound-interest-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#simple-vs-compound-interest-hi__blurShadow)"/>
-  </g>
-
-  <g id="simple-vs-compound-interest-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Simple vs Compound Growth on ₹1 Lakh (8%)</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="568" width="198" height="222" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="548" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">180000</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10 Years</text></g><g><rect x="861" y="469" width="198" height="321" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="449" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">260000</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">20 Years</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">340000</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">30 Years</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">10, 20 और 30 वर्षों में 8% वार्षिक साधारण बनाम चक्रवृद्धि ब्याज पर निवेश किए गए ₹1 लाख की तुलना (केवल उदाहरणार्थ)।</figcaption>
-</figure>
 
 ## साधारण ब्याज का तंत्र
 
@@ -112,77 +53,56 @@ last_reviewed: "2026-12-10"
 
 *जिज्ञासु पाठकों के लिए: साधारण ब्याज का सूत्र रैखिक है: मूलधन × (1 + दर × समय)। चक्रवृद्धि का सूत्र घातीय है: मूलधन × (1 + दर)^समय। समय बढ़ने पर एक सीधी रेखा कभी भी घातीय गति की बराबरी नहीं कर सकती।*
 
----
-
-## जहाँ यह सोच काम नहीं करती
-
 - **निकाली गई कमाई वक्र की गति रोक देती है।** यदि आप किसी निवेश से मासिक या वार्षिक लाभांश निकाल कर खर्च करने का विकल्प चुनते हैं, तो आपका धन वापस साधारण ब्याज के नियमों पर काम करने लगता है।
 - **चक्रवृद्धि की आवृत्ति समय-अवधि से कम महत्वपूर्ण है।** यद्यपि त्रैमासिक या दैनिक चक्रवृद्धि वार्षिक चक्रवृद्धि की तुलना में थोड़ा अधिक प्रभावी प्रतिफल देती है, फिर भी ब्याज मासिक जमा हो रहा है या त्रैमासिक, इससे कहीं अधिक प्रभाव इस बात का पड़ता है कि धन कितने समय तक निवेशित रहा।
 - **महँगाई उल्टी दिशा में चक्रवृद्धि गति से बढ़ती है।** जिस प्रकार आपकी संपत्तियों पर चक्रवृद्धि ब्याज बढ़ता है, उसी प्रकार दैनिक जीवन की कीमतें आपकी क्रय शक्ति के विरुद्ध चक्रवृद्धि गति से घटती हैं, जिससे पिछली कीमतों के गुणक के रूप में जीवन-यापन की लागत बढ़ती जाती है।
 - **कर इस तंत्र की गति को धीमा करते हैं।** यदि किसी निवेश पर आपको प्रत्येक वर्ष अर्जित ब्याज पर कर चुकाना पड़ता है, तो वह कर भुगतान अगले वर्ष चक्रवृद्धि के लिए उपलब्ध पूँजी को कम कर देता है।
 
----
-
-## वापस बालकनी पर
-
 देव मीरा के टैबलेट पर दिख रहे आँकड़ों को ध्यान से देखता है। "तो 8% पूरी बात नहीं थी। वास्तविक प्रश्न यह था कि वह ₹8,000 खाते में ही रहता है या मेरी जेब में आता है।" मीरा मुस्कुराई। "सटीक। यदि तुम इसे खर्च करते हो, तो तुम्हारा धन सीधी रेखा में चलता है; यदि तुम इसका पुनर्निवेश करते हो, तो तुम्हारा धन ऊपर चढ़ते वक्र का रूप ले लेता है।"
 
----
+किसी ब्याज दर का मूल्यांकन करते समय, क्या पिछली कमाई बाहर निकाली जा रही है या पुनः अर्जित करने के लिए भीतर ही छोड़ी जा रही है?
 
-## याद रखने योग्य एक प्रश्न
+चक्रवृद्धि लंबी अवधि में भारी गणितीय अंतर उत्पन्न करती है, किंतु इसके लिए धैर्य और बिना रुकावट निरंतर पुनर्निवेश की आवश्यकता होती है, जिसे दैनिक जीवन के प्रलोभन प्रायः भंग कर देते हैं।
 
-*किसी ब्याज दर का मूल्यांकन करते समय, क्या पिछली कमाई बाहर निकाली जा रही है या पुनः अर्जित करने के लिए भीतर ही छोड़ी जा रही है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** चक्रवृद्धि लंबी अवधि में भारी गणितीय अंतर उत्पन्न करती है, किंतु इसके लिए धैर्य और बिना रुकावट निरंतर पुनर्निवेश की आवश्यकता होती है, जिसे दैनिक जीवन के प्रलोभन प्रायः भंग कर देते हैं।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Simple vs Compound Growth on ₹1 Lakh (8%)</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="568" width="198" height="222" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="548" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">180000</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">10 Years</text></g><g><rect x="861" y="469" width="198" height="321" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="449" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">260000</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">20 Years</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">340000</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">30 Years</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. साधारण ब्याज और चक्रवृद्धि ब्याज के बीच मुख्य परिचालन अंतर क्या है?**
-
-- **A.** साधारण ब्याज चक्रवृद्धि ब्याज की तुलना में सरकार द्वारा निर्धारित उच्च कूपन दर का उपयोग करता है।
-- **B.** साधारण ब्याज केवल आरंभिक मूलधन पर कमाई की गणना करता है, जबकि चक्रवृद्धि ब्याज पिछली संचित ब्याज राशि पर भी कमाई की गणना करता है।
-- **C.** चक्रवृद्धि ब्याज यह सुनिश्चित करता है कि संपत्ति में पूँजीगत गिरावट का कोई जोखिम न रहे।
-- **D.** साधारण ब्याज केवल बैंक जमा पर लागू होता है, जबकि चक्रवृद्धि ब्याज केवल सूचीबद्ध शेयरों पर लागू होता है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. साधारण ब्याज केवल आरंभिक मूलधन पर कमाई की गणना करता है, जबकि चक्रवृद्धि ब्याज पिछली संचित ब्याज राशि पर भी कमाई की गणना करता है।** — साधारण ब्याज केवल जमा किए गए आरंभिक मूलधन पर भुगतान करता है, जबकि चक्रवृद्धि ब्याज पिछले ब्याज को मूलधन में जोड़ देता है जिससे ब्याज पर भी ब्याज मिलता है।
-
-</details>
-
-**2. पहले दो से तीन वर्षों के दौरान साधारण और चक्रवृद्धि ब्याज की राशियाँ लगभग एक समान क्यों दिखाई देती हैं?**
-
-- **A.** चक्रवृद्धि ब्याज केवल पाँच वर्ष की न्यूनतम अनिवार्य लॉक-इन अवधि के बाद ही प्रभावी होता है।
-- **B.** आरंभिक वर्षों में संचित ब्याज का आधार मूलधन की तुलना में बहुत छोटा होता है, इसलिए ब्याज पर मिलने वाला ब्याज नगण्य होता है।
-- **C.** केंद्रीय बैंक साधारण ब्याज प्रतिफल से मेल खाने के लिए आरंभिक वर्षों में चक्रवृद्धि प्रतिफल को सीमित कर देते हैं।
-- **D.** कर आरंभिक चक्रवृद्धि लाभ को स्वतः घटाकर साधारण ब्याज के स्तर पर ला देते हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. आरंभिक वर्षों में संचित ब्याज का आधार मूलधन की तुलना में बहुत छोटा होता है, इसलिए ब्याज पर मिलने वाला ब्याज नगण्य होता है।** — आरंभिक अवधि में, पिछला ब्याज कम होता है, इसलिए उस पर बनने वाला अतिरिक्त ब्याज साधारण रहता है। जैसे-जैसे संचित ब्याज बढ़ता जाता है, घातीय अंतर दिखने लगता है।
-
-</details>
-
-**3. यदि कोई निवेशक खर्च करने के लिए किसी फंड से नियमित मासिक लाभांश या ब्याज निकासी का विकल्प चुनता है, तो चक्रवृद्धि पर क्या प्रभाव पड़ता है?**
-
-- **A.** चक्रवृद्धि की गति बढ़ जाती है क्योंकि निवेशक को नकदी अधिक शीघ्रता से प्राप्त होती है।
-- **B.** निवेश पृष्ठभूमि में उसी समान कुल वृद्धि दर पर चक्रवृद्धि जारी रखता है।
-- **C.** चक्रवृद्धि का वक्र टूट जाता है क्योंकि कमाई को आगे प्रतिफल कमाने के लिए पुनर्निवेशित करने के बजाय निकाल लिया जाता है।
-- **D.** संपत्ति भविष्य के महँगाई के दबाव से पूरी तरह सुरक्षित हो जाती है।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. चक्रवृद्धि का वक्र टूट जाता है क्योंकि कमाई को आगे प्रतिफल कमाने के लिए पुनर्निवेशित करने के बजाय निकाल लिया जाता है।** — चक्रवृद्धि के लिए पिछली कमाई को निवेशित रखना आवश्यक है। भुगतान निकाल लेने से यह प्रणाली पुनः साधारण भुगतान मॉडल में बदल जाती है, जिससे वक्र को ऊँचाई नहीं मिल पाती।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **संबंधित मार्गदर्शिकाएँ:** [How to Read a Return: Absolute, CAGR, and XIRR](/hi/guides/absolute-cagr-xirr/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/hi/guides/price-index-vs-tri-dividend-yield/)
-- **शब्दावली:** [Simple Interest](/hi/glossary/#simple-interest) · [Compound Interest](/hi/glossary/#compound-interest) · [Principal](/hi/glossary/#principal) · [Reinvestment Risk](/hi/glossary/#reinvestment-risk) · [Compounding Frequency](/hi/glossary/#compounding-frequency)
+*10, 20 और 30 वर्षों में 8% वार्षिक साधारण बनाम चक्रवृद्धि ब्याज पर निवेश किए गए ₹1 लाख की तुलना (केवल उदाहरणार्थ)।*

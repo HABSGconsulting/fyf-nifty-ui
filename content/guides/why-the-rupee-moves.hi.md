@@ -2,73 +2,14 @@
 title: "रुपया क्यों घटता-बढ़ता है: डॉलर की माँग, कच्चा तेल, विदेशी पूँजी और RBI"
 slug: "why-the-rupee-moves"
 description: "जानिए डॉलर की माँग, कच्चे तेल के बिल, विदेशी पूँजी के प्रवाह और RBI के हस्तक्षेप से USD/INR विनिमय दर कैसे निश्चित होती है, और स्थिर रहने का अर्थ सदा बंधा होना क्यों नहीं है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/why-the-rupee-moves/"
 lang: "hi"
-domain: "data"
-track: "Rupee and External Sector"
-level: "applied"
-prerequisites: []
-also_covers: ["USD/INR विनिमय दर के संचालक कारक", "विदेशी मुद्रा भंडार में RBI का हस्तक्षेप", "पूँजी प्रवाह और रुपये का उतार-चढ़ाव"]
-terminal_section: "विदेशी मुद्रा विनिमय"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # रुपया क्यों घटता-बढ़ता है: डॉलर की माँग, कच्चा तेल, विदेशी पूँजी और RBI
 
-*इस गाइड के अंत तक आप USD/INR विनिमय दर को चलाने वाली चार मुख्य शक्तियों, मुद्रा के अवमूल्यन की गणना और यह जान पाएँगे कि स्थिर रुपये का अर्थ स्थायी दर क्यों नहीं होता।*
-
 प्रिया विदेश यात्रा के विमान टिकट का भाव देखकर सहम जाती है। "रुपया प्रति डॉलर 80 से गिरकर 84 पर आ गया (*केवल उदाहरण के लिए*)। क्या इसका अर्थ यह है कि हमारी पूरी अर्थव्यवस्था रातों-रात 5% दुर्बल हो गई?" विक्रम चाय की चुस्की लेते हुए रुकता है। "या इसका अर्थ केवल यह है कि आज किसी को बहुत सारे डॉलर की आवश्यकता थी?"
 
 समाचारों में दिखने वाली विनिमय दर देश के पूरे आर्थिक सामर्थ्य का अकेला अंक लगती है, किंतु वास्तव में यह एक मुद्रा के बदले दूसरी मुद्रा का साधारण भाव भर है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="USD/INR बाज़ार संचालक एवं दिशात्मक दबाव">
-  <title>USD/INR बाज़ार संचालक एवं दिशात्मक दबाव</title>
-  <desc>अल्पकालिक USD/INR चाल के मुख्य संचालक और मुद्रा के दबाव पर उनका दिशात्मक प्रभाव।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="why-the-rupee-moves-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="why-the-rupee-moves-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="why-the-rupee-moves-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="why-the-rupee-moves-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="why-the-rupee-moves-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="why-the-rupee-moves-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#why-the-rupee-moves-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#why-the-rupee-moves-hi__blurShadow)"/>
-  </g>
-
-  <g id="why-the-rupee-moves-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">USD/INR बाज़ार संचालक एवं दिशात्मक दबाव</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="421" y="370" width="148" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="495" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">85</text><text x="495" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">कच्चे तेल के बढ़ते आयात बिल</text></g><g><rect x="731" y="716" width="148" height="74" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="805" y="696" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">15</text><text x="805" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">विदेशी पोर्टफोलियो पूँजी का निरंतर आगमन</text></g><g><rect x="1041" y="395" width="148" height="395" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1115" y="375" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">80</text><text x="1115" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">सुरक्षा की तलाश में डॉलर की ओर वैश्विक झुकाव</text></g><g><rect x="1351" y="692" width="148" height="98" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.60s;"/><text x="1425" y="672" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.85s;">20</text><text x="1425" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">RBI द्वारा विदेशी मुद्रा भंडार से डॉलर की बिक्री</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">अल्पकालिक USD/INR चाल के मुख्य संचालक और मुद्रा के दबाव पर उनका दिशात्मक प्रभाव।</figcaption>
-</figure>
 
 ## रुपये का मूल्य, डॉलर की माँग
 
@@ -116,67 +57,58 @@ last_reviewed: "2026-12-11"
 
 यह मानक कोई अनुमान या सर्वेक्षण नहीं है। यह अधिकृत बैंकों द्वारा इलेक्ट्रॉनिक मंचों पर एक निश्चित समय-खिड़की के दौरान किए गए वास्तविक विदेशी मुद्रा सौदों से निकाला जाता है। इस गणना में असामान्य रूप से बहुत ऊँचे या बहुत नीचे सौदों को छाँट दिया जाता है और व्यापार की मात्रा के आधार पर भार निश्चित किया जाता है, ताकि कोई अकेला मनमाना सौदा पूरे भाव को न बिगाड़ सके।
 
----
-
-## सामने दिखने वाली दर के पीछे क्या छिपा है
-
 - **दुर्बल रुपया सदा बुरा नहीं होता।** यद्यपि आयातकों और विदेश जाने वाले यात्रियों का खर्च बढ़ जाता है, किंतु घरेलू निर्यातकों और विदेश से घर पैसे भेजने वाले परिवारों को प्रत्येक डॉलर पर अधिक रुपये मिलते हैं।
 - **डॉलर की दृढ़ता बनाम रुपये की कमज़ोरी।** कभी-कभी रुपया डॉलर के सामने केवल इसलिए गिरता है क्योंकि अमेरिकी डॉलर विश्व की सभी मुद्राओं के मुकाबले मज़बूत हो रहा होता है, भले ही उसी समय रुपया यूरो या येन के सामने मज़बूत हुआ हो।
 - **दैनिक शांति के पीछे गहराता दबाव छिप सकता है।** जब अस्थिरता को दबाने के लिए विदेशी मुद्रा भंडार का उपयोग किया जाता है, तो स्क्रीन पर दिखने वाली शांति को देखकर लोग यह भूल सकते हैं कि बाहर का व्यापारिक असंतुलन भीतर-भीतर बढ़ रहा है।
 - **केवल दो देशों की विनिमय दर व्यापारिक क्षमता की पूरी चित्र नहीं देती।** केवल USD/INR को देखने से यह छूट जाता है कि भारत के अन्य व्यापारिक साझेदारों की मुद्राएँ किस दिशा में जा रही हैं। अर्थशास्त्री व्यापक संतुलन समझने के लिए व्यापार-भारित प्रभावी विनिमय दर पर दृष्टि रखते हैं।
 
----
-
-## यात्रा की योजना पर पुनर्विचार
-
 विक्रम प्यालों में चाय फिर से भरता है। "तो 84 के भाव पर हमारी यात्रा में 5% अधिक रुपये लगेंगे, किंतु इसका यह अर्थ नहीं कि पास की फ़ैक्ट्री बंद हो गई। यह केवल तेल के दाम बढ़ने या विदेशी निवेशकों के एक सप्ताह के लिए पूँजी निकालने का परिणाम हो सकता है।"
 
 प्रिया गणक (कैलकुलेटर) को देखती है। "आँकड़ा बड़ा होने का अर्थ मुद्रा का सस्ता होना है, देश का बिखर जाना नहीं।"
 
----
+जब USD/INR की चाल बदलती है, तो क्या यह बदलाव भारत की अपनी आंतरिक आर्थिक स्थिति के कारण आया, या डॉलर ही विश्व की सभी बड़ी मुद्राओं के सामने चढ़ गया था?
 
-## याद रखने योग्य एक प्रश्न
+विनिमय दर दो अर्थव्यवस्थाओं के बीच व्यापार का निपटारा करने वाली एक खुली नीलामी है, किंतु यह न तो अंतरराष्ट्रीय जिंसों की चाल पहले से बता सकती है और न ही केंद्रीय बैंक का भंडार मूलभूत व्यापारिक वास्तविकताओं को सदा के लिए दबा सकता है।
 
-*जब USD/INR की चाल बदलती है, तो क्या यह बदलाव भारत की अपनी आंतरिक आर्थिक स्थिति के कारण आया, या डॉलर ही विश्व की सभी बड़ी मुद्राओं के सामने चढ़ गया था?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** विनिमय दर दो अर्थव्यवस्थाओं के बीच व्यापार का निपटारा करने वाली एक खुली नीलामी है, किंतु यह न तो अंतरराष्ट्रीय जिंसों की चाल पहले से बता सकती है और न ही केंद्रीय बैंक का भंडार मूलभूत व्यापारिक वास्तविकताओं को सदा के लिए दबा सकता है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">USD/INR बाज़ार संचालक एवं दिशात्मक दबाव</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="421" y="370" width="148" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="495" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">85</text><text x="495" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">कच्चे तेल के बढ़ते आयात बिल</text></g><g><rect x="731" y="716" width="148" height="74" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="805" y="696" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">15</text><text x="805" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">विदेशी पोर्टफोलियो पूँजी का निरंतर आगमन</text></g><g><rect x="1041" y="395" width="148" height="395" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1115" y="375" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">80</text><text x="1115" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">सुरक्षा की तलाश में डॉलर की ओर वैश्विक झुकाव</text></g><g><rect x="1351" y="692" width="148" height="98" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.60s;"/><text x="1425" y="672" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.85s;">20</text><text x="1425" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">RBI द्वारा विदेशी मुद्रा भंडार से डॉलर की बिक्री</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [विदेशी मुद्रा विनिमय](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. यदि USD/INR का भाव 80.00 से बढ़कर 84.00 हो जाता है, तो रुपये के साथ क्या हुआ?**
-
-- **A.** रुपये का मूल्य 5% बढ़ गया क्योंकि संख्यात्मक भाव बढ़ गया है
-- **B.** रुपये का 5% मूल्यह्रास हुआ क्योंकि अब प्रत्येक डॉलर खरीदने के लिए अधिक रुपये देने पड़ते हैं
-- **C.** घरेलू स्तर पर रुपये की क्रय शक्ति अपने-आप दोगुनी हो गई
-- **D.** वास्तविक रूप में विनिमय दर में कोई बदलाव नहीं हुआ
-
-<details><summary>उत्तर देखें</summary>
-
-**B. रुपये का 5% मूल्यह्रास हुआ क्योंकि अब प्रत्येक डॉलर खरीदने के लिए अधिक रुपये देने पड़ते हैं** — जब विनिमय दर प्रति डॉलर ₹80 से बढ़कर ₹84 हो जाती है, तो रुपये का 5% मूल्यह्रास होता है [(84 − 80) ÷ 80 = 5%], जिसका अर्थ है कि एक अमेरिकी डॉलर खरीदने के लिए अब अधिक घरेलू मुद्रा चुकानी होगी।
-
-</details>
-
-**2. प्रबंधित लचीली प्रणाली के अंतर्गत विदेशी मुद्रा बाज़ार में भारतीय रिज़र्व बैंक की प्राथमिक भूमिका क्या है?**
-
-- **A.** USD/INR के लिए एक स्थायी, कानूनी रूप से निश्चित दर निर्धारित करना
-- **B.** वाणिज्यिक बैंकों द्वारा विदेशी मुद्रा खरीदने पर पूरी रोक लगाना
-- **C.** किसी निश्चित दर को बाँधने के स्थान पर अत्यधिक उतार-चढ़ाव को रोकने के लिए विदेशी मुद्रा भंडार से हस्तक्षेप करना
-- **D.** यह गारंटी देना कि आयात की कीमतें कभी नहीं बदलेंगी
-
-<details><summary>उत्तर देखें</summary>
-
-**C. किसी निश्चित दर को बाँधने के स्थान पर अत्यधिक उतार-चढ़ाव को रोकने के लिए विदेशी मुद्रा भंडार से हस्तक्षेप करना** — भारत एक प्रबंधित लचीली प्रणाली का पालन करता है जहाँ केंद्रीय बैंक किसी निश्चित स्तर को थोपने के बजाय अनियंत्रित उछाल-गिरावट को थामने और आवश्यकतानुसार भंडार बनाने या उपयोग करने के लिए बाज़ार में उतरता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [मूल्यह्रास (Depreciation)](/hi/glossary/#depreciation) · [मूल्यवृद्धि (Appreciation)](/hi/glossary/#appreciation) · [विदेशी मुद्रा भंडार (Forex Reserves)](/hi/glossary/#foreign-exchange-reserves) · [प्रबंधित लचीली प्रणाली (Managed Float)](/hi/glossary/#managed-float) · [अंतर-बैंक बाज़ार (Interbank Market)](/hi/glossary/#interbank-market) · [व्यापार संतुलन (Trade Balance)](/hi/glossary/#trade-balance)
+*अल्पकालिक USD/INR चाल के मुख्य संचालक और मुद्रा के दबाव पर उनका दिशात्मक प्रभाव।*

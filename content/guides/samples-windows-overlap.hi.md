@@ -2,75 +2,16 @@
 title: "नमूने, अवधियाँ और ओवरलैप: कितना इतिहास पर्याप्त है?"
 slug: "samples-windows-overlap"
 description: "आरंभ और अंत की तिथियाँ निष्कर्षों को कैसे झुका देती हैं, रोलिंग अवधियों में साझा इतिहास कैसे जुड़ता है, और बाज़ार के आँकड़े आपको कितने पूरी तरह स्वतंत्र नमूने देते हैं।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/samples-windows-overlap/"
 lang: "hi"
-domain: "concepts"
-track: "Statistics for Market Data"
-level: "foundation"
-prerequisites: []
-also_covers: ["नमूने का आकार और आरंभ-तिथि पूर्वाग्रह", "ओवरलैप होती डेटा अवधियाँ", "बाज़ार का कितना इतिहास पर्याप्त है"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # नमूने, अवधियाँ और ओवरलैप: कितना इतिहास पर्याप्त है?
-
-*इस गाइड के अंत तक, आप समझ जाएँगे कि आरंभ तिथियाँ बाज़ार के अध्ययनों को क्यों झुका देती हैं, रोलिंग अवधियाँ बड़े नमूने का भ्रम कैसे पैदा करती हैं, और पूरी तरह स्वतंत्र अवधियों की गणना कैसे की जाती है।*
 
 सुबह की चाय पर, देवांश अपना लैपटॉप मीरा की ओर घुमाता है। "इस पुराने आँकड़ों की जाँच को देखो। मैंने 121 पाँच-वर्षीय रोलिंग परीक्षण किए, और प्रत्येक लाभ पर समाप्त हुआ। यह 121 स्वतंत्र परीक्षण हैं।"
 
 मीरा तिथि वाले स्तंभ को ध्यान से देखती है। "तुम्हारा डेटा 15 वर्षों का है। 15 वर्षों में 121 स्वतंत्र पाँच-वर्षीय यात्राएँ कैसे समा सकती हैं?"
 
 एक स्प्रेडशीट केवल एक सूत्र से 121 पंक्तियाँ बना सकती है, किंतु अंकगणित नया इतिहास नहीं रच सकता। रोलिंग अवधियाँ उन्हीं घटनाओं को दर्जनों बार दोहराती हैं।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="दिखने वाले नमूने बनाम स्वतंत्र इतिहास (15-वर्षीय डेटा)">
-  <title>दिखने वाले नमूने बनाम स्वतंत्र इतिहास (15-वर्षीय डेटा)</title>
-  <desc>15 वर्षों के दौरान ओवरलैपिंग रोलिंग अवधियों से दिखने वाली नमूनों की संख्या बनाम पूरी तरह स्वतंत्र बाज़ार अवधियाँ।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="samples-windows-overlap-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="samples-windows-overlap-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="samples-windows-overlap-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="samples-windows-overlap-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="samples-windows-overlap-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="samples-windows-overlap-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#samples-windows-overlap-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#samples-windows-overlap-hi__blurShadow)"/>
-  </g>
-
-  <g id="samples-windows-overlap-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">दिखने वाले नमूने बनाम स्वतंत्र इतिहास (15-वर्षीय डेटा)</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">121</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">ओवरलैपिंग 5-वर्षीय अवधियाँ (मासिक)</text></g><g><rect x="1160" y="762" width="220" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">3</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">गैर-ओवरलैपिंग 5-वर्षीय खंड</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">15 वर्षों के दौरान ओवरलैपिंग रोलिंग अवधियों से दिखने वाली नमूनों की संख्या बनाम पूरी तरह स्वतंत्र बाज़ार अवधियाँ।</figcaption>
-</figure>
 
 ## बड़ी संख्याओं का भ्रम
 
@@ -119,18 +60,10 @@ last_reviewed: "2026-12-10"
 
 आरंभ तिथि को केवल चार महीने पीछे पिछले शिखर पर खिसका दें, और परिकलित प्रतिफल कई प्रतिशत अंक गिर सकता है। यही आरंभ-तिथि पूर्वाग्रह है। जब भी कोई एक सुंदर तालिका प्रस्तुत करके दिखाए कि किसी संपत्ति ने पाँच या दस वर्षों में एक विशिष्ट प्रतिफल दिया, तो पूछें कि यदि आप आरंभ तिथि को छह महीने आगे या पीछे खिसका दें तो क्या होगा। यदि निष्कर्ष में भारी बदलाव आता है, तो वह परिणाम कैलेंडर का एक संयोग था, संपत्ति का कोई स्थायी गुण नहीं।
 
----
-
-## नमूने का आकार क्या ठीक नहीं कर सकता
-
 - **झूठी सांख्यिकीय सार्थकता।** 500 ओवरलैपिंग अवधियाँ बनाने से 500 स्वतंत्र परीक्षणों जैसा सांख्यिकीय भरोसा नहीं मिलता; इसमें मानक त्रुटियों को बहुत कम करके आँका जाता है।
 - **काल की अनदेखी।** यदि 20 वर्षों का नमूना पूरी तरह से घटती ब्याज दरों के वैश्विक माहौल में था, तो उसके भीतर की सभी 180 रोलिंग पाँच-वर्षीय अवधियाँ उस अकेले संरचनात्मक सहारे को साझा करती हैं।
 - **अंतिम बिंदु का प्रभाव।** अंतिम महीने में अचानक 20% की बाज़ार गिरावट हर उस रोलिंग खिड़की को नीचे खींच देगी जो संयोग से उसी महीने समाप्त होती है।
 - **जीवित रहने वालों का पूर्वाग्रह।** आज की सफल कंपनियों पर परीक्षण करने से वे व्यवसाय छूट जाते हैं जो उन्हीं अवधियों के दौरान असफल होकर समाप्त हो गए।
-
----
-
-## देवांश की स्प्रेडशीट पर वापसी
 
 देवांश अपनी स्प्रेडशीट के सूत्रों पर क्लिक करता है। "खिड़की 1 खिड़की 2 के साथ 59 महीने साझा करती है। यदि महीने 24 में भारी बढ़त आई, तो उसने दोनों पंक्तियों को ऊपर उठा दिया।"
 
@@ -138,75 +71,49 @@ last_reviewed: "2026-12-10"
 
 देवांश परीक्षण वाला टैब बंद कर देता है। "तो 121 रोलिंग चरण मेरे प्रवेश के समय की जाँच करते हैं, किंतु रणनीति की वास्तविक जाँच केवल कई दशक ही कर सकते हैं।"
 
----
+जब कोई चार्ट सैकड़ों रोलिंग अवधियों का दावा करता है, तो डेटा ने वास्तव में कितनी पूरी तरह अलग, बिना ओवरलैप वाली अवधियों को देखा है?
 
-## याद रखने योग्य एक प्रश्न
+रोलिंग अवधियाँ यह उजागर करती हैं कि आपके परिणाम आपके प्रवेश के महीने के भाग्य पर कितने निर्भर हैं, किंतु वे बाज़ार का नया इतिहास नहीं बना सकतीं और न ही एक 15-वर्षीय आर्थिक चक्र को दर्जनों स्वतंत्र परीक्षणों में बदल सकती हैं।
 
-*जब कोई चार्ट सैकड़ों रोलिंग अवधियों का दावा करता है, तो डेटा ने वास्तव में कितनी पूरी तरह अलग, बिना ओवरलैप वाली अवधियों को देखा है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** रोलिंग अवधियाँ यह उजागर करती हैं कि आपके परिणाम आपके प्रवेश के महीने के भाग्य पर कितने निर्भर हैं, किंतु वे बाज़ार का नया इतिहास नहीं बना सकतीं और न ही एक 15-वर्षीय आर्थिक चक्र को दर्जनों स्वतंत्र परीक्षणों में बदल सकती हैं।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">दिखने वाले नमूने बनाम स्वतंत्र इतिहास (15-वर्षीय डेटा)</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">121</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">ओवरलैपिंग 5-वर्षीय अवधियाँ (मासिक)</text></g><g><rect x="1160" y="762" width="220" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">3</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">गैर-ओवरलैपिंग 5-वर्षीय खंड</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. 121 रोलिंग पाँच-वर्षीय अवधियों वाला 15-वर्ष का डेटा 121 स्वतंत्र सांख्यिकीय परीक्षण प्रदान करने में असमर्थ क्यों रहता है?**
-
-- **A.** क्योंकि शेयर बाज़ार यादृच्छिक सौदों के क्रम पर कार्य करते हैं।
-- **B.** क्योंकि लगातार चलने वाली मासिक अवधियाँ 60 में से 59 महीनों का एक समान बाज़ार इतिहास साझा करती हैं।
-- **C.** क्योंकि रोलिंग रिटर्न में लाभांश पुनर्निवेश को शामिल नहीं किया जा सकता।
-- **D.** क्योंकि इक्विटी सूचकांक के लिए गणना पूरी करने हेतु पाँच वर्ष बहुत छोटा समय है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. क्योंकि लगातार चलने वाली मासिक अवधियाँ 60 में से 59 महीनों का एक समान बाज़ार इतिहास साझा करती हैं।** — लगातार चलने वाली मासिक 5-वर्षीय अवधियाँ 60 में से 59 महीने (अपने डेटा का लगभग 98.3%) साझा करती हैं। कोई एक घटना नया प्रमाण बनने के बजाय दर्जनों अवधियों में गूँजती रहती है।
-
-</details>
-
-**2. बाज़ार के 30 वर्षों के इतिहास में पूरी तरह से बिना ओवरलैप वाली 10-वर्षीय कितनी अवधियाँ होती हैं?**
-
-- **A.** 241 अवधियाँ
-- **B.** 30 अवधियाँ
-- **C.** 3 अवधियाँ
-- **D.** 10 अवधियाँ
-
-<details><summary>उत्तर देखें</summary>
-
-**C. 3 अवधियाँ** — कुल कैलेंडर इतिहास को अवधि की लंबाई से विभाजित करने पर (30 ÷ 10 = 3) ठीक 3 पूरी तरह से स्वतंत्र, बिना ओवरलैप वाली अवधियाँ प्राप्त होती हैं।
-
-</details>
-
-**3. ऐतिहासिक प्रदर्शन अध्ययनों में आरंभ-तिथि पूर्वाग्रह क्या है?**
-
-- **A.** वह विकृति जो तब उत्पन्न होती है जब कोई विश्लेषण किसी असामान्य चरम शिखर या निचले स्तर से आरंभ होकर परिणामों को भारी रूप से झुका देता है।
-- **B.** पुराने आँकड़ों की जाँच को सदा जनवरी के पहले कारोबारी दिन से ही आरंभ करने की अनिवार्यता।
-- **C.** पृथक और समेकित सूचकांक लेखांकन को मिलाने की गणितीय भूल।
-- **D.** म्यूचुअल फंड प्रबंधकों द्वारा केवल उछाल के बाज़ार में नई योजनाएँ आरंभ करने की प्रवृत्ति।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. वह विकृति जो तब उत्पन्न होती है जब कोई विश्लेषण किसी असामान्य चरम शिखर या निचले स्तर से आरंभ होकर परिणामों को भारी रूप से झुका देता है।** — आरंभ-तिथि पूर्वाग्रह तब होता है जब कोई विशिष्ट प्रारंभिक बिंदु (जैसे बाज़ार की घबराहट का निचला स्तर या सट्टेबाज़ी का शिखर) दीर्घकालिक प्रतिफल के आँकड़ों को मनमाने ढंग से बढ़ा या घटा देता है।
-
-</details>
-
-**4. यदि रोलिंग अवधियाँ स्वतंत्र नमूने प्रदान नहीं करती हैं, तो उनके अध्ययन का मुख्य लाभ क्या है?**
-
-- **A.** वे गणितीय रूप से सुनिश्चित करती हैं कि भविष्य के प्रतिफल ऐतिहासिक मध्यिका से मेल खाएंगे।
-- **B.** वे तीन वर्ष से अधिक के व्यवसायी डेटा को एकत्र करने की आवश्यकता समाप्त कर देती हैं।
-- **C.** वे पथ-निर्भरता को उजागर करती हैं और दर्शाती हैं कि परिणामों का फैलाव प्रवेश के समय पर कितना निर्भर करता है।
-- **D.** वे इक्विटी मूल्य सूचकांकों को स्वचालित रूप से मुद्रास्फीति-समायोजित कुल प्रतिफल में बदल देती हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. वे पथ-निर्भरता को उजागर करती हैं और दर्शाती हैं कि परिणामों का फैलाव प्रवेश के समय पर कितना निर्भर करता है।** — रोलिंग अवधियाँ सर्वोत्तम, मध्यिका और सबसे खराब ऐतिहासिक आरंभ तिथियों के बीच का फैलाव दिखाकर आरंभ-तिथि संवेदनशीलता और पथ-निर्भरता को प्रदर्शित करती हैं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **संबंधित मार्गदर्शिकाएँ:** [Why Rolling Returns and SIP XIRR Give a Fuller Picture](/hi/guides/rolling-returns-and-sip-xirr/) · [Why the Market's Best and Worst Days Often Cluster Together](/hi/guides/cost-of-missing-best-days/) · [How to Read Historical Ranges Without Turning Them Into Forecasts](/hi/guides/reading-historical-ranges/) · [RSI, Tail Days, Streaks, and Weekday Claims](/hi/guides/rsi-tail-days-streaks-weekdays/)
-- **शब्दावली:** [रोलिंग रिटर्न](/hi/glossary/#rolling-returns) · [नमूने का आकार](/hi/glossary/#sample-size) · [आरंभ-तिथि पूर्वाग्रह](/hi/glossary/#start-date-bias) · [पथ-निर्भरता](/hi/glossary/#path-dependency) · [स्वतंत्रता की कोटि](/hi/glossary/#degrees-of-freedom)
+*15 वर्षों के दौरान ओवरलैपिंग रोलिंग अवधियों से दिखने वाली नमूनों की संख्या बनाम पूरी तरह स्वतंत्र बाज़ार अवधियाँ।*

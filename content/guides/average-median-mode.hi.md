@@ -2,75 +2,16 @@
 title: "औसत, मध्यिका और बहुलक: आपके ‘सामान्य’ का वास्तविक अर्थ क्या है?"
 slug: "average-median-mode"
 description: "किसी सामान्य मान को दर्शाने के तीन तरीके, कैसे अत्यधिक बड़े आँकड़े अंकगणितीय औसत को खींच लेते हैं, और कब मध्यिका अधिक वास्तविक स्थिति प्रस्तुत करती है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/average-median-mode/"
 lang: "hi"
-domain: "concepts"
-track: "Numbers and the Maths of Money"
-level: "foundation"
-prerequisites: []
-also_covers: ["वित्त में औसत बनाम मध्यिका", "औसत कब भ्रमित करते हैं", "असंतुलित आँकड़ों में सामान्य मान"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # औसत, मध्यिका और बहुलक: आपके ‘सामान्य’ का वास्तविक अर्थ क्या है?
-
-*इस मार्गदर्शिका के अंत तक, आप औसत (मीन), मध्यिका (मीडियन) और बहुलक (मोड) के बीच का अंतर समझ जाएँगे, यह जान पाएँगे कि क्यों अत्यधिक बड़े आँकड़े दैनिक औसतों को विकृत कर देते हैं, और किस सारांश आँकड़े पर भरोसा करना चाहिए।*
 
 अपार्टमेंट सोसायटी की बैठक में, देव एक सूचना पढ़कर सुनाता है: "हमारे ब्लॉक के निवासियों की औसत मासिक आय ₹1,20,000 है।" प्रिया आश्चर्य से कमरे में चारों ओर देखती है। "यहाँ लगभग हर व्यक्ति कनिष्ठ शिक्षक या बैंक लिपिक है जो लगभग ₹40,000 कमाता है। ₹1,20,000 कौन कमा रहा है?"
 
 देव सबसे ऊपरी तल के पेंटहाउस की ओर संकेत करता है। "वे उद्योगपति जिन्होंने पिछले वर्ष तीन फ्लैट जोड़कर खरीदे थे।"
 
 एक अकेला असाधारण आँकड़ा सामान्य औसत को आकाश की ओर खींच सकता है। जब ऐसा होता है, तो वह मुख्य आँकड़ा कमरे में उपस्थित लगभग किसी भी व्यक्ति का प्रतिनिधित्व नहीं करता।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="विषम आय आँकड़ों में औसत बनाम मध्यिका (₹)">
-  <title>विषम आय आँकड़ों में औसत बनाम मध्यिका (₹)</title>
-  <desc>कैसे एक अकेला बड़ा असाधारण आँकड़ा अंकगणितीय औसत को मध्यिका और बहुलक से बहुत ऊपर खींच लेता है।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="average-median-mode-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="average-median-mode-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="average-median-mode-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="average-median-mode-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="average-median-mode-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="average-median-mode-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#average-median-mode-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#average-median-mode-hi__blurShadow)"/>
-  </g>
-
-  <g id="average-median-mode-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">विषम आय आँकड़ों में औसत बनाम मध्यिका (₹)</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="650" width="198" height="140" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="630" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">40000</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">बहुलक (सर्वाधिक आवृत्ति)</text></g><g><rect x="861" y="650" width="198" height="140" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="630" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">40000</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">मध्यिका (मध्य मान)</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">120000</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">औसत (अंकगणितीय औसत)</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">कैसे एक अकेला बड़ा असाधारण आँकड़ा अंकगणितीय औसत को मध्यिका और बहुलक से बहुत ऊपर खींच लेता है।</figcaption>
-</figure>
 
 ## तीन अलग-अलग दर्पण
 
@@ -122,17 +63,9 @@ last_reviewed: "2026-12-10"
 
 किंतु यदि आप यह जानना चाहते हैं कि एक प्रतिनिधि निवासी वास्तव में क्या अनुभव करता है, तो मध्यिका अपरिहार्य है। इसे इस बात से कोई अंतर नहीं पड़ता कि निवासी 5 ₹4,40,000 कमाता है या ₹44,00,000—मध्यिका दोनों ही स्थितियों में ₹40,000 ही रहती है।
 
----
-
-## जहाँ औसत भ्रमित करते हैं
-
 - **विषम वित्तीय अनुपात।** सूचकांक मूल्यांकन पर दृष्टि रखते समय, घाटे में चल रही या अत्यधिक मूल्यवान कुछ कंपनियाँ अंकगणितीय औसत P/E को विकृत कर सकती हैं। एक मध्यिका P/E इन छिटपुट विकृतियों से रक्षा करती है।
 - **द्वि-बहुलक विभाजन।** यदि आधी कक्षा 20% अंक लाती है और दूसरी आधी 90% अंक लाती है, तो औसत अंक 55% होगा। फिर भी किसी भी छात्र ने वास्तव में 55% के निकट अंक प्राप्त नहीं किए। औसत एक ऐसा मध्य स्तर गढ़ देता है जहाँ कोई नहीं रहता।
 - **फैलाव के संदर्भ का अभाव।** ₹50,000 की मध्यिका उन पाँच लोगों को दर्शा सकती है जो ठीक ₹50,000 कमाते हैं, या उन लोगों को जो ₹10,000, ₹20,000, ₹50,000, ₹90,000, और ₹5,00,000 कमाते हैं। एक अकेला सारांश आँकड़ा कभी भी नीचे उपस्थित फैलाव के विस्तार को उजागर नहीं करता।
-
----
-
-## सोसायटी की बैठक पर वापसी
 
 देव सोसायटी के सूचना पट्ट पर लिखे मुख्य शीर्षक को काट देता है और उसके स्थान पर दो पंक्तियाँ लिखता है।
 
@@ -140,75 +73,49 @@ last_reviewed: "2026-12-10"
 
 प्रिया सिर हिलाती है। "अब सभी दोनों सच्चाइयों को देख सकते हैं: भवन की कुल संपत्ति, और पाँच में से चार परिवारों का वास्तविक जीवन।"
 
----
+जब कोई व्यक्ति किसी औसत का उल्लेख करता है, तो क्या कुछ असाधारण बड़े आँकड़ों ने उस संख्या का निर्माण किया है, और इसके स्थान पर मध्यिका क्या दर्शाती है?
 
-## याद रखने योग्य एक प्रश्न
+यद्यपि सारांश आँकड़े अलग-अलग जीवन या बाज़ार के आँकड़ों को सुविधापूर्वक एक संख्या में समेट देते हैं जो गुरुत्वाकर्षण के केंद्र को दर्शाती है, किंतु वे यह नहीं बता सकते कि उस समूह के भीतर कोई व्यक्ति वास्तव में उस औसत से मेल खाता भी है या नहीं।
 
-*जब कोई व्यक्ति किसी औसत का उल्लेख करता है, तो क्या कुछ असाधारण बड़े आँकड़ों ने उस संख्या का निर्माण किया है, और इसके स्थान पर मध्यिका क्या दर्शाती है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** यद्यपि सारांश आँकड़े अलग-अलग जीवन या बाज़ार के आँकड़ों को सुविधापूर्वक एक संख्या में समेट देते हैं जो गुरुत्वाकर्षण के केंद्र को दर्शाती है, किंतु वे यह नहीं बता सकते कि उस समूह के भीतर कोई व्यक्ति वास्तव में उस औसत से मेल खाता भी है या नहीं।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">विषम आय आँकड़ों में औसत बनाम मध्यिका (₹)</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="650" width="198" height="140" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="630" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">40000</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">बहुलक (सर्वाधिक आवृत्ति)</text></g><g><rect x="861" y="650" width="198" height="140" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="630" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">40000</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">मध्यिका (मध्य मान)</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">120000</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">औसत (अंकगणितीय औसत)</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. पाँच सहकर्मी अपने वार्षिक बोनस की जानकारी देते हैं: ₹10,000, ₹15,000, ₹20,000, ₹25,000, और ₹2,30,000। मध्यिका बोनस क्या है?**
-
-- **A.** ₹20,000
-- **B.** ₹60,000
-- **C.** ₹15,000
-- **D.** ₹2,30,000
-
-<details><summary>उत्तर देखें</summary>
-
-**A. ₹20,000** — मध्यिका ज्ञात करने के लिए, संख्याओं को क्रम में व्यवस्थित करें: ₹10,000, ₹15,000, ₹20,000, ₹25,000, ₹2,30,000। बीच का (तीसरा) मान ₹20,000 है। औसत ₹60,000 है, जिसे ₹2,30,000 के अकेले असाधारण आँकड़े ने ऊपर खींच लिया है।
-
-</details>
-
-**2. पारिवारिक संपत्ति या संपत्ति के मूल्यों का परीक्षण करते समय औसत की तुलना में मध्यिका को प्रायः प्राथमिकता क्यों दी जाती है?**
-
-- **A.** मध्यिका सदैव औसत से अधिक होती है।
-- **B.** मध्यिका के लिए आँकड़ों को क्रमबद्ध करने की आवश्यकता नहीं होती।
-- **C.** शीर्ष पर बैठे कुछ अत्यधिक धनी लोगों के आँकड़ों से मध्यिका प्रभावित नहीं होती।
-- **D.** मध्यिका संयुक्त रूप से सभी संपत्तियों के कुल योग को दर्शाती है।
-
-<details><summary>उत्तर देखें</summary>
-
-**C. शीर्ष पर बैठे कुछ अत्यधिक धनी लोगों के आँकड़ों से मध्यिका प्रभावित नहीं होती।** — संपत्ति का वितरण भारी रूप से दाईं ओर झुका होता है। अरबपतियों की एक बहुत छोटी संख्या अंकगणितीय औसत को आकाश की ओर खींच लेती है, जबकि मध्यिका ठीक 50वें प्रतिशतक पर स्थिर रहती है।
-
-</details>
-
-**3. यदि किसी आँकड़ा समूह का औसत 50 और मध्यिका 28 है, तो यह अंतर सामान्यतः क्या दर्शाता है?**
-
-- **A.** आँकड़े पूरी तरह से सममित हैं।
-- **B.** कुछ बड़े सकारात्मक मान वितरण को दाईं ओर खींच रहे हैं।
-- **C.** बहुलक ठीक 50 के बराबर होना चाहिए।
-- **D.** गणना में कोई त्रुटि हुई थी, क्योंकि औसत और मध्यिका का समान होना अनिवार्य है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. कुछ बड़े सकारात्मक मान वितरण को दाईं ओर खींच रहे हैं।** — जब औसत मध्यिका से उल्लेखनीय रूप से बड़ा होता है, तो यह सकारात्मक (दाईं ओर) विषमता की ओर संकेत करता है: अत्यधिक उच्च मान औसत को ऊपर खींच लेते हैं जबकि मध्य मान पीछे ही रह जाता है।
-
-</details>
-
-**4. किस परिस्थिति में अंकगणितीय औसत मध्यिका की तुलना में अधिक उपयोगी होता है?**
-
-- **A.** वरिष्ठ भागीदारों के बीच किसी कनिष्ठ कर्मचारी का सामान्य वेतन ज्ञात करते समय।
-- **B.** औसत संपत्ति मूल्य को कुल धारिताओं की संख्या से गुणा करके कुल निवेश संग्रह मूल्य निर्धारित करते समय।
-- **C.** कुछ विलासी संपत्तियों वाले क्षेत्र में घरों की क्रय सामर्थ्य का मूल्यांकन करते समय।
-- **D.** अत्यधिक विषम आँकड़ों वाले म्यूचुअल फंड के सामान्य व्यय अनुपात को मापते समय।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. औसत संपत्ति मूल्य को कुल धारिताओं की संख्या से गुणा करके कुल निवेश संग्रह मूल्य निर्धारित करते समय।** — अंकगणितीय औसत सीधे कुल योग से जुड़ता है: औसत × संख्या = कुल योग। जब कुल मात्रा महत्वपूर्ण होती है (जैसे कुल एकत्र किया गया कर या कुल निवेश संग्रह मूल्य), तो औसत ही आवश्यक पैमाना होता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **संबंधित मार्गदर्शिकाएँ:** [Routine Noise vs Real Moves: Reading Daily Standard Deviation](/hi/guides/daily-standard-deviation-sigma/) · [The March 2021 Shift: Why Like-for-Like NIFTY P/E Starts Here (Part 1 of 2)](/hi/guides/nifty-pe-march-2021-shift/) · [How to Read Historical Ranges Without Turning Them Into Forecasts](/hi/guides/reading-historical-ranges/) · [How to Read Waterfall Calendars, Bridges, and Moving Averages](/hi/guides/waterfall-calendar-bridges-moving-averages/)
-- **शब्दावली:** [अंकगणितीय औसत](/hi/glossary/#arithmetic-mean) · [मध्यिका](/hi/glossary/#median) · [बहुलक](/hi/glossary/#mode) · [असाधारण आँकड़ा (आउटलायर)](/hi/glossary/#outlier) · [विषमता (स्क्यूनेस)](/hi/glossary/#skewness) · [वितरण](/hi/glossary/#distribution)
+*कैसे एक अकेला बड़ा असाधारण आँकड़ा अंकगणितीय औसत को मध्यिका और बहुलक से बहुत ऊपर खींच लेता है।*

@@ -2,73 +2,14 @@
 title: "सरल शब्दों में ड्यूरेशन: लंबी अवधि के बॉन्ड में अधिक उतार-चढ़ाव क्यों होता है"
 slug: "duration-in-plain-words"
 description: "यह समझने का एक सरल उपाय कि प्रतिफल में किसी बदलाव से बॉन्ड के मूल्य में कितना बदलाव आता है, और लंबी परिपक्वता अवधि वाले बॉन्ड अधिक क्यों झूलते हैं।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/duration-in-plain-words/"
 lang: "hi"
-domain: "data"
-track: "Interest Rates and Bonds"
-level: "applied"
-prerequisites: []
-also_covers: ["मैकाले और मॉडिफाइड ड्यूरेशन", "लंबी अवधि के बॉन्ड अधिक क्यों बदलते हैं", "प्रतिफल बदलाव का मूल्य पर प्रभाव"]
-terminal_section: "यील्ड कर्व"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # सरल शब्दों में ड्यूरेशन: लंबी अवधि के बॉन्ड में अधिक उतार-चढ़ाव क्यों होता है
 
-*इस गाइड के अंत तक, आप समझ जाएँगे कि बॉन्ड ड्यूरेशन किस बात को मापता है, इसे मूल्य के अनुमानित बदलाव में कैसे बदला जाता है, और ब्याज़ दरों में बदलाव होने पर लंबी अवधि वाले पत्र अधिक क्यों झूलते हैं।*
-
 दोपहर की चाय पर, विक्रम अपने टैबलेट पर बाज़ार का सारांश देख रहा है। "मानक प्रतिफल आज 1 प्रतिशत अंक गिर गया," वह कहता है। "तो क्या सभी बॉन्ड को एक समान लाभ नहीं मिलना चाहिए?" मीरा सिर हिलाती है। "दस वर्ष का पत्र लगभग 7% चढ़ गया, जबकि दो वर्ष का पत्र कठिनता से 2% हिला।"
 
 दोनों बॉन्ड पर ब्याज़ दर में गिरावट का एक जैसा प्रभाव पड़ा, फिर भी उनके मूल्यों ने पूरी तरह अलग प्रतिक्रिया दी। यहाँ समझने वाली मुख्य कड़ी ड्यूरेशन है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="प्रतिफल में 1% गिरावट का मूल्य पर प्रभाव">
-  <title>प्रतिफल में 1% गिरावट का मूल्य पर प्रभाव</title>
-  <desc>मूल्य संवेदनशीलता तुलना: प्रतिफल में 1% की गिरावट पर अल्पावधि बनाम दीर्घावधि पत्र।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="duration-in-plain-words-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="duration-in-plain-words-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="duration-in-plain-words-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="duration-in-plain-words-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="duration-in-plain-words-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="duration-in-plain-words-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#duration-in-plain-words-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#duration-in-plain-words-hi__blurShadow)"/>
-  </g>
-
-  <g id="duration-in-plain-words-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">प्रतिफल में 1% गिरावट का मूल्य पर प्रभाव</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="540" y="670" width="220" height="120" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="650" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">2.0</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">अल्पावधि पत्र (ड्यूरेशन 2.0)</text></g><g><rect x="1160" y="370" width="220" height="420" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.15s;">7.0</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">दीर्घावधि पत्र (ड्यूरेशन 7.0)</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">मूल्य संवेदनशीलता तुलना: प्रतिफल में 1% की गिरावट पर अल्पावधि बनाम दीर्घावधि पत्र।</figcaption>
-</figure>
 
 ## सी-सॉ और उत्तोलक (लीवर)
 
@@ -113,78 +54,56 @@ last_reviewed: "2026-12-11"
 
 FBIL सरकारी प्रतिभूतियों और कॉरपोरेट ऋणों के लिए दिन के अंत में प्रतिफल वक्र (यील्ड कर्व) प्रकाशित करने के लिए द्वितीयक बाज़ार के वास्तविक सौदों और मतदान तालिकाओं का उपयोग करता है। म्यूचुअल फंड इन दैनिक मूल्य आँकड़ों का उपयोग करके अपने निवेश संग्रह के भारित औसत मॉडिफाइड ड्यूरेशन की गणना करते हैं और अनिवार्य योजना विवरण पत्रों में इन्हें मासिक रूप से प्रकट करते हैं। जब बाज़ार की स्थितियाँ तीव्र गति से बदलती हैं, तो ये प्रकाशित ड्यूरेशन अगले निर्धारित रिपोर्टिंग चक्र में अद्यतन किए जाते हैं।
 
----
-
-## ड्यूरेशन कहाँ भ्रमित करता है
-
 - **प्रतिफल में बड़े बदलाव।** यह सरल सूत्र एक सीधी रेखा मानकर चलता है, किंतु बॉन्ड मूल्य और प्रतिफल के बीच का वास्तविक संबंध एक वक्र (कॉन्वेक्सिटी) होता है। दरों में बड़े बदलावों के लिए, ड्यूरेशन प्रतिफल गिरने पर मूल्य वृद्धि को कम आँकता है और प्रतिफल बढ़ने पर मूल्य हानि को बढ़ा-चढ़ाकर दिखाता है।
 - **वक्र में असमान बदलाव।** ड्यूरेशन मान लेता है कि अल्पकालिक और दीर्घकालिक ब्याज़ दरें पूरी तरह समान मात्रा में बदलती हैं। वास्तविक बाज़ारों में, अल्पकालिक प्रतिफल बढ़ सकता है जबकि दीर्घकालिक प्रतिफल स्थिर रह सकता है, जिससे ड्यूरेशन का केवल एक आँकड़ा अधूरा रह जाता है।
 - **क्रेडिट जोखिम का भ्रम।** ड्यूरेशन केवल ब्याज़ दर जोखिम को अलग करके देखता है। यदि जारीकर्ता को भुगतान करने में कठिनाई होती है या उसकी साख रेटिंग घट जाती है, तो ड्यूरेशन के संकेत के विपरीत उसके बॉन्ड का मूल्य अचानक गिर सकता है।
 - **परिपक्वता तक बनाए रखना।** यदि आप किसी चूक-मुक्त बॉन्ड को उसकी परिपक्वता तिथि तक अपने पास रखने की योजना बनाते हैं, तो ड्यूरेशन के कारण बीच की अवधि में होने वाले मूल्य के उतार-चढ़ाव आपके अंतिम पुनर्भुगतान को नहीं बदलते।
 
----
-
-## चाय की मेज पर वापसी
-
 विक्रम टैबलेट के आँकड़ों को फिर से देखता है। "तो दस वर्ष वाला पत्र इसलिए नहीं उछला कि उसका भाग्य अच्छा था," वह कहता है। "वह इसलिए उछला क्योंकि उसका नकदी प्रवाह दूर है, जिससे उसका ड्यूरेशन 7 हो गया।" मीरा सिर हिलाती है। "पूरी तरह सही—उत्तोलक जितना लंबा होगा, झूला उतना ही बड़ा होगा।"
 
----
+जब ब्याज़ दरें एक प्रतिशत अंक बदलती हैं, तो इस बॉन्ड का ड्यूरेशन इसके मूल्य को कितना झूलने देता है?
 
-## याद रखने योग्य एक प्रश्न
+ड्यूरेशन ब्याज़ दरों में छोटे बदलावों के प्रति मूल्य संवेदनशीलता का अनुमान लगाता है, किंतु यह नहीं बता सकता कि प्रतिफल आगे किस दिशा में जाएगा।
 
-*जब ब्याज़ दरें एक प्रतिशत अंक बदलती हैं, तो इस बॉन्ड का ड्यूरेशन इसके मूल्य को कितना झूलने देता है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** ड्यूरेशन ब्याज़ दरों में छोटे बदलावों के प्रति मूल्य संवेदनशीलता का अनुमान लगाता है, किंतु यह नहीं बता सकता कि प्रतिफल आगे किस दिशा में जाएगा।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">प्रतिफल में 1% गिरावट का मूल्य पर प्रभाव</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="540" y="670" width="220" height="120" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="650" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">2.0</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">अल्पावधि पत्र (ड्यूरेशन 2.0)</text></g><g><rect x="1160" y="370" width="220" height="420" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.15s;">7.0</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">दीर्घावधि पत्र (ड्यूरेशन 7.0)</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [यील्ड कर्व](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. यदि किसी बॉन्ड पोर्टफोलियो का मॉडिफाइड ड्यूरेशन 6 वर्ष है और बाज़ार प्रतिफल 1 प्रतिशत अंक बढ़ जाता है, तो अनुमानित मूल्य बदलाव क्या होगा?**
-
-- **A.** लगभग 6% बढ़ता है
-- **B.** लगभग 6% गिरता है
-- **C.** लगभग 1% गिरता है
-- **D.** परिपक्वता तक अपरिवर्तित रहता है
-
-<details><summary>उत्तर देखें</summary>
-
-**B. लगभग 6% गिरता है** — क्योंकि बॉन्ड के मूल्य और प्रतिफल विपरीत दिशाओं में चलते हैं, प्रतिशत मूल्य बदलाव लगभग −मॉडिफाइड ड्यूरेशन × प्रतिफल बदलाव = −6 × (+1%) = −6% होता है।
-
-</details>
-
-**2. 10-वर्षीय बॉन्ड का मैकाले ड्यूरेशन सामान्यतः 10 वर्षों से कम क्यों होता है?**
-
-- **A.** क्योंकि साख निर्धारण एजेंसियाँ परिपक्वता को बट्टे पर रखती हैं
-- **B.** क्योंकि नियमित कूपन भुगतान 10वें वर्ष से पहले नकदी का एक अंश लौटा देते हैं
-- **C.** क्योंकि महँगाई बॉन्ड के अंकित मूल्य को कम कर देती है
-- **D.** क्योंकि सरकारी बॉन्ड कॉरपोरेट बॉन्ड की तुलना में पहले परिपक्व होते हैं
-
-<details><summary>उत्तर देखें</summary>
-
-**B. क्योंकि नियमित कूपन भुगतान 10वें वर्ष से पहले नकदी का एक अंश लौटा देते हैं** — मैकाले ड्यूरेशन सभी नकदी प्रवाह प्राप्त होने तक का भारित औसत समय है। क्योंकि बीच-बीच में कूपन भुगतान बॉन्ड की पूरी अवधि के दौरान मिलते रहते हैं, इसलिए औसत प्रतीक्षा समय अंतिम परिपक्वता तिथि से कम होता है।
-
-</details>
-
-**3. जैसे-जैसे किसी बॉन्ड का ड्यूरेशन बढ़ता है, उसकी मूल्य संवेदनशीलता पर क्या प्रभाव पड़ता है?**
-
-- **A.** मूल्य संवेदनशीलता घटती है क्योंकि लंबी अवधि के बॉन्ड अधिक स्थिर होते हैं
-- **B.** मूल्य संवेदनशीलता ड्यूरेशन से प्रभावित नहीं होती
-- **C.** मूल्य संवेदनशीलता बढ़ती है, जिससे प्रतिफल में किसी भी बदलाव पर बड़े उतार-चढ़ाव होते हैं
-- **D.** दरों में वृद्धि और कटौती दोनों के लिए मूल्य संवेदनशीलता सकारात्मक हो जाती है
-
-<details><summary>उत्तर देखें</summary>
-
-**C. मूल्य संवेदनशीलता बढ़ती है, जिससे प्रतिफल में किसी भी बदलाव पर बड़े उतार-चढ़ाव होते हैं** — ड्यूरेशन एक उत्तोलक (लीवर) की तरह काम करता है: ड्यूरेशन जितना लंबा होगा, बॉन्ड आधार से उतना ही दूर होगा, जिससे प्रतिफल में किसी भी बदलाव पर प्रतिशत मूल्य में अधिक बड़े बदलाव होंगे।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [ड्यूरेशन](/hi/glossary/#duration) · [मॉडिफाइड ड्यूरेशन](/hi/glossary/#modified-duration) · [मैकाले ड्यूरेशन](/hi/glossary/#macaulay-duration) · [प्रतिफल](/hi/glossary/#yield) · [कॉन्वेक्सिटी](/hi/glossary/#convexity) · [बॉन्ड मूल्य](/hi/glossary/#bond-price)
+*मूल्य संवेदनशीलता तुलना: प्रतिफल में 1% की गिरावट पर अल्पावधि बनाम दीर्घावधि पत्र।*

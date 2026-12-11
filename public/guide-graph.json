@@ -353,15 +353,11 @@
     },
     "annualising-returns-and-volatility": {
       "title": "Annualising: Turning Days and Months into Yearly Numbers",
-      "domain": "concepts",
-      "track": "Numbers and the Maths of Money",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Square Root of Time Rule (√252)",
-        "Scaling Daily Volatility to Annual",
-        "Converting Monthly to Annual Returns"
-      ],
+      "also_covers": [],
       "leads_to": [
         "implied-vs-realised-volatility-india-vix"
       ],
@@ -369,15 +365,11 @@
     },
     "arithmetic-vs-geometric-returns": {
       "title": "Arithmetic vs Geometric Returns: Why −50% Needs +100%",
-      "domain": "concepts",
-      "track": "Numbers and the Maths of Money",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Drawdown Recovery Maths",
-        "Average Return vs Actual Compounded Return",
-        "Volatility Drag"
-      ],
+      "also_covers": [],
       "leads_to": [
         "bogle-return-decomposition",
         "underwater-curves-intra-year-drawdowns",
@@ -388,28 +380,20 @@
     "aum-growth-flows-vs-markets": {
       "title": "AUM Growth: New Money vs Market Movement",
       "domain": "data",
-      "track": "Mutual Fund Industry Data",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Net Inflows vs Mark-to-Market Gains",
-        "Decomposing Mutual Fund AUM Growth",
-        "Organic vs Market-Driven AUM"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/aum-growth-flows-vs-markets/"
     },
     "average-median-mode": {
       "title": "Average, Median and Mode: Which ‘Typical’ Do You Mean?",
-      "domain": "concepts",
-      "track": "Numbers and the Maths of Money",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Mean vs Median in Finance",
-        "When Averages Mislead",
-        "Typical Value in Skewed Data"
-      ],
+      "also_covers": [],
       "leads_to": [
         "daily-standard-deviation-sigma",
         "nifty-pe-march-2021-shift",
@@ -421,28 +405,20 @@
     "base-effects": {
       "title": "Base Effects: Why Last Year Changes This Year’s Headline",
       "domain": "data",
-      "track": "Reading Economic Data",
-      "level": "foundation",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "High Base vs Low Base Effect",
-        "Why Last Year Skews YoY Growth",
-        "Statistical Base Distortion"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/base-effects/"
     },
     "bell-curve-normal-distribution": {
       "title": "The Bell Curve (Normal Distribution): Why It Matters for Market Data",
-      "domain": "concepts",
-      "track": "Statistics for Market Data",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "68-95-99.7 Empirical Rule",
-        "Normal Distribution in Finance",
-        "Standard Deviation Bands"
-      ],
+      "also_covers": [],
       "leads_to": [
         "daily-standard-deviation-sigma",
         "implied-vs-realised-volatility-india-vix"
@@ -451,43 +427,31 @@
     },
     "bond-basics": {
       "title": "Bond Basics: Face Value, Coupon, Maturity and Yield",
-      "domain": "concepts",
-      "track": "Banking, Rates and Bonds",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Face Value, Coupon and Maturity",
-        "Yield to Maturity (YTM) Basics",
-        "How Fixed-Income Bonds Work"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/bond-basics/"
     },
     "bond-prices-and-yields": {
       "title": "Bond Prices and Yields: Why They Move in Opposite Directions",
       "domain": "data",
-      "track": "Interest Rates and Bonds",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Inverse Relationship of Bond Price & Yield",
-        "Interest Rate Sensitivity of Bonds",
-        "Mark-to-Market Bond Moves"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/bond-prices-and-yields/"
     },
     "budget-and-fiscal-deficit": {
       "title": "Government Budget Basics: Revenue, Spending and the Fiscal Deficit",
-      "domain": "concepts",
-      "track": "Economy and Regulation Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Union Budget Revenue & Capex",
-        "Fiscal Deficit as % of GDP",
-        "Government Borrowing & Bond Markets"
-      ],
+      "also_covers": [],
       "leads_to": [
         "budgets-rbi-elections-market-behaviour"
       ],
@@ -496,168 +460,120 @@
     "comparing-countries": {
       "title": "Comparing Countries: Growth, Inflation and Purchasing Power",
       "domain": "data",
-      "track": "Global Context",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "PPP vs Market Exchange Rates",
-        "Cross-Country GDP & Inflation Caveats",
-        "Comparing Global Macro Charts"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/comparing-countries/"
     },
     "correlation-is-not-cause": {
       "title": "Two Lines That Move Together: Correlation Is Not Cause",
       "domain": "data",
-      "track": "Reading Economic Data",
-      "level": "foundation",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Spurious Correlation in Charts",
-        "Co-Movement vs Causation",
-        "Reading Two-Line Macro Charts"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/correlation-is-not-cause/"
     },
     "cpi-vs-wpi": {
       "title": "CPI vs WPI: Two Inflation Numbers, Two Baskets",
       "domain": "data",
-      "track": "Inflation",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Retail Inflation vs Wholesale Inflation",
-        "Consumer vs Producer Price Baskets",
-        "Why CPI and WPI Diverge"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/cpi-vs-wpi/"
     },
     "credit-spreads-explained": {
       "title": "Credit Spreads: How Corporate Bonds Are Paid for Risk",
       "domain": "data",
-      "track": "Interest Rates and Bonds",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "AAA vs AA Corporate Bond Spreads",
-        "Credit Risk Premium Over G-Secs",
-        "Widening vs Tightening Spreads"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/credit-spreads-explained/"
     },
     "crude-oil-and-india": {
       "title": "Crude Oil and India: Import Bill, Inflation and the Rupee",
       "domain": "data",
-      "track": "Rupee and External Sector",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Brent Crude Impact on India",
-        "Oil Import Bill & Current Account",
-        "Crude Prices, Inflation and the Rupee"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/crude-oil-and-india/"
     },
     "current-account-explained": {
       "title": "Current Account and Balance of Payments in Plain Words",
       "domain": "data",
-      "track": "Rupee and External Sector",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Current Account Deficit (CAD)",
-        "Balance of Payments (BoP) Basics",
-        "Capital Account & Remittances"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/current-account-explained/"
     },
     "data-revisions": {
       "title": "Why Numbers Change After Release: Provisional, Advance and Revised",
       "domain": "data",
-      "track": "Reading Economic Data",
-      "level": "foundation",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Advance, Provisional and Final Estimates",
-        "Why GDP & Macro Numbers Change Later",
-        "First Release vs Revised Data"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/data-revisions/"
     },
     "demat-accounts-vs-investors": {
       "title": "Demat Accounts Are Not Investors: Duplicates, Dormant Accounts and Active Users",
       "domain": "data",
-      "track": "Mutual Fund Industry Data",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "NSDL & CDSL Demat Account Counts",
-        "Duplicate & Dormant Demat Accounts",
-        "Active vs Total Demat Users"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/demat-accounts-vs-investors/"
     },
     "duration-in-plain-words": {
       "title": "Duration in Plain Words: Why Longer Bonds Move More",
       "domain": "data",
-      "track": "Interest Rates and Bonds",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Macaulay & Modified Duration",
-        "Why Long-Term Bonds Move More",
-        "Yield Change Price Impact"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/duration-in-plain-words/"
     },
     "exchange-rates-101": {
       "title": "Exchange Rates 101: Reading a Currency Pair",
-      "domain": "concepts",
-      "track": "Economy and Regulation Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Reading USD/INR Quotes",
-        "Rupee Appreciation vs Depreciation",
-        "How Currency Exchange Rates Move"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/exchange-rates-101/"
     },
     "expense-ratio-and-costs": {
       "title": "Expense Ratio and Costs: What Comes Out of Returns",
-      "domain": "concepts",
-      "track": "Mutual Fund Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Total Expense Ratio (TER)",
-        "Impact of Fund Fees Over Time",
-        "Direct vs Regular Cost Drag"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/expense-ratio-and-costs/"
     },
     "fat-tails-and-skew": {
       "title": "Fat Tails and Skew: When the Bell Curve Fails",
-      "domain": "concepts",
-      "track": "Statistics for Market Data",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Extreme Market Days (Tail Risk)",
-        "Asymmetry of Gains and Losses",
-        "Why Normal Distribution Fails in Markets"
-      ],
+      "also_covers": [],
       "leads_to": [
         "rsi-tail-days-streaks-weekdays"
       ],
@@ -665,85 +581,61 @@
     },
     "financial-year-and-quarters": {
       "title": "India’s Financial Year and Quarters",
-      "domain": "concepts",
-      "track": "Numbers and the Maths of Money",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "April–March Fiscal Year (FY)",
-        "Q1 to Q4 Earnings Calendar",
-        "Fiscal Year vs Calendar Year"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/financial-year-and-quarters/"
     },
     "folio-kyc-demat": {
       "title": "Folio, KYC and Demat: The Three Identities of an Investor",
-      "domain": "concepts",
-      "track": "Mutual Fund Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Mutual Fund Folio vs Demat Account",
-        "CKYC & PAN Investor Identity",
-        "SoA vs Demat Holding"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/folio-kyc-demat/"
     },
     "folios-vs-investors": {
       "title": "Folios vs Investors: Why Folio Counts Overstate the Number of People",
       "domain": "data",
-      "track": "Mutual Fund Industry Data",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Unique PAN Investors vs Total Folios",
-        "Why Folio Counts Overstate Participation",
-        "AMFI Investor Metrics"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/folios-vs-investors/"
     },
     "food-inflation-and-monsoon": {
       "title": "Food Prices and the Monsoon: Why Vegetables Move the Headline",
       "domain": "data",
-      "track": "Inflation",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Vegetable & Crop Price Shocks",
-        "Food Weight in India CPI Basket",
-        "Monsoon Impact on Inflation"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/food-inflation-and-monsoon/"
     },
     "forex-reserves-explained": {
       "title": "Forex Reserves: What They Are For",
       "domain": "data",
-      "track": "Rupee and External Sector",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "RBI Foreign Exchange Reserves",
-        "Import Cover in Months",
-        "Valuation Changes in Reserves"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/forex-reserves-explained/"
     },
     "futures-basics": {
       "title": "Futures Contracts: Lot, Expiry, Margin and Mark-to-Market",
-      "domain": "concepts",
-      "track": "Derivatives Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Stock & Index Futures Explained",
-        "Lot Size, Expiry and MTM Settlement",
-        "Futures Margin Basics"
-      ],
+      "also_covers": [],
       "leads_to": [
         "futures-hedgers-speculators-arbitrageurs"
       ],
@@ -751,71 +643,51 @@
     },
     "g-secs-and-t-bills": {
       "title": "Government Securities and Treasury Bills",
-      "domain": "concepts",
-      "track": "Banking, Rates and Bonds",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Government Securities (G-Secs)",
-        "91-Day to 364-Day Treasury Bills",
-        "Sovereign Benchmark Rates"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/g-secs-and-t-bills/"
     },
     "growth-vs-stock-returns": {
       "title": "Growth and Markets: Why a Strong Economy Isn’t a Stock Market Forecast",
       "domain": "data",
-      "track": "Growth and Activity",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "GDP Growth vs NIFTY Returns",
-        "Why Economy and Market Diverge",
-        "Expectations Priced Into Equities"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/growth-vs-stock-returns/"
     },
     "gst-collections-explained": {
       "title": "GST Collections: What the Headline Number Includes",
       "domain": "data",
-      "track": "Growth and Activity",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Gross vs Net GST Collections",
-        "GST Refunds & Formalisation",
-        "Monthly Tax Revenue as Activity Proxy"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/gst-collections-explained/"
     },
     "headline-vs-core-inflation": {
       "title": "Headline vs Core: What Happens When You Strip Out Food and Fuel",
       "domain": "data",
-      "track": "Inflation",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Inflation Excluding Food and Fuel",
-        "Sticky Services Inflation",
-        "Why Households Feel Headline CPI"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/headline-vs-core-inflation/"
     },
     "hedging-basics": {
       "title": "Hedging: Insurance for a Portfolio",
-      "domain": "concepts",
-      "track": "Market Structure and Valuation",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Portfolio Downside Protection",
-        "Offsetting Market Risk",
-        "Hedging vs Speculation"
-      ],
+      "also_covers": [],
       "leads_to": [
         "futures-hedgers-speculators-arbitrageurs"
       ],
@@ -823,15 +695,11 @@
     },
     "how-a-stock-exchange-works": {
       "title": "How a Stock Exchange Works: From Order to Settlement",
-      "domain": "concepts",
-      "track": "Market Structure and Valuation",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Order Matching & Clearing",
-        "T+1 Trade Settlement in India",
-        "Role of NSE, BSE and Clearing Corporations"
-      ],
+      "also_covers": [],
       "leads_to": [
         "what-is-nifty-50",
         "reading-fii-dii-sip-flows"
@@ -840,141 +708,101 @@
     },
     "how-banks-work-crr-slr": {
       "title": "How Banks Work: Deposits, Loans, CRR and SLR",
-      "domain": "concepts",
-      "track": "Banking, Rates and Bonds",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Cash Reserve Ratio (CRR)",
-        "Statutory Liquidity Ratio (SLR)",
-        "Bank Deposits, Credit and Liquidity"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/how-banks-work-crr-slr/"
     },
     "how-to-read-a-data-tile": {
       "title": "How to Read a Data Tile: Latest, Trend and Percentile",
       "domain": "data",
-      "track": "Reading Economic Data",
-      "level": "foundation",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Latest Value, Trend & Percentile",
-        "Reading Economic Dashboard Cards",
-        "Indicator Context vs Signal"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/how-to-read-a-data-tile/"
     },
     "how-to-read-a-sebi-circular": {
       "title": "How to Read a SEBI Circular: Scope, Effective Date and Who It Applies To",
       "domain": "data",
-      "track": "Calendar, Sources and Reading Reports",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "SEBI Circular Applicability & Effective Date",
-        "Regulatory Updates for Investors & MFDs",
-        "Separating Proposals from Final Rules"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/how-to-read-a-sebi-circular/"
     },
     "how-to-read-amfi-monthly-release": {
       "title": "How to Read an AMFI Monthly Release",
       "domain": "data",
-      "track": "Calendar, Sources and Reading Reports",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "AMFI Monthly Industry Summary Tables",
-        "Reading Category Net Flows & SIP Data",
-        "Mapping AMFI PDFs to Dashboard Tiles"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/how-to-read-amfi-monthly-release/"
     },
     "how-to-read-rbi-policy-statement": {
       "title": "How to Read an RBI Policy Statement",
       "domain": "data",
-      "track": "Calendar, Sources and Reading Reports",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "MPC Resolution & Governor Statement",
-        "RBI Inflation & GDP Projections",
-        "What Matters in Bi-Monthly Policy"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/how-to-read-rbi-policy-statement/"
     },
     "iip-and-core-sector": {
       "title": "IIP and Core Sector: What Factory Output Covers (and Doesn’t)",
       "domain": "data",
-      "track": "Growth and Activity",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Index of Industrial Production (IIP)",
-        "Eight Core Industries Weightage",
-        "Factory Output Indicators"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/iip-and-core-sector/"
     },
     "index-numbers-and-base-years": {
       "title": "Index Numbers and Base Years: What Changed When India Reset Its Data in 2026",
       "domain": "data",
-      "track": "Reading Economic Data",
-      "level": "foundation",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "India 2026 CPI & GDP Base Reset",
-        "How Economic Indices Are Weighted",
-        "Handling Series Breaks in History"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/index-numbers-and-base-years/"
     },
     "inflation-rates-growth-dials": {
       "title": "Inflation, Rates and Growth: How the Three Dials Interact",
       "domain": "data",
-      "track": "Putting It Together",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Macro Trilemma: Inflation, Rates & Growth",
-        "How Policy Rates Interact With Growth",
-        "Reading Economy Dials Together"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/inflation-rates-growth-dials/"
     },
     "lakh-crore-million-billion": {
       "title": "Lakh, Crore, Million and Billion: Reading Big Numbers",
-      "domain": "concepts",
-      "track": "Numbers and the Maths of Money",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Indian vs International Numbering",
-        "Lakh Crore to Trillion Conversion",
-        "Reading Economic Big Numbers"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/lakh-crore-million-billion/"
     },
     "leverage-and-margin": {
       "title": "Leverage and Margin: Why Small Deposits Create Big Exposure",
-      "domain": "concepts",
-      "track": "Derivatives Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Margin Trading & Exposure",
-        "How Leverage Magnifies Losses",
-        "Margin Calls Explained"
-      ],
+      "also_covers": [],
       "leads_to": [
         "futures-hedgers-speculators-arbitrageurs"
       ],
@@ -983,28 +811,20 @@
     "macro-data-and-long-term-plans": {
       "title": "Macro Data and a Long-Term Plan: What Deserves Attention and What Is Noise",
       "domain": "data",
-      "track": "Putting It Together",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Macro Signal vs Monthly Noise",
-        "Time Horizon Over Headline Releases",
-        "Staying Grounded During Data Cycles"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/macro-data-and-long-term-plans/"
     },
     "market-participants": {
       "title": "Who Is in the Market: Retail, Institutions, FPIs and DIIs",
-      "domain": "concepts",
-      "track": "Market Structure and Valuation",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "FPI, DII and Retail Investors",
-        "Institutional vs Individual Flows",
-        "Who Trades on Indian Exchanges"
-      ],
+      "also_covers": [],
       "leads_to": [
         "futures-hedgers-speculators-arbitrageurs",
         "reading-fii-dii-sip-flows"
@@ -1014,56 +834,40 @@
     "mf-aum-to-gdp": {
       "title": "Industry Size in Context: MF AUM Relative to GDP",
       "domain": "data",
-      "track": "Mutual Fund Industry Data",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Mutual Fund Penetration in India",
-        "Industry AUM as % of GDP",
-        "Financialisation of Household Savings"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/mf-aum-to-gdp/"
     },
     "money-market-instruments": {
       "title": "Money Market Instruments: T-Bills, CPs, CDs and Repos",
-      "domain": "concepts",
-      "track": "Banking, Rates and Bonds",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Commercial Paper (CP) & Certificate of Deposit (CD)",
-        "Tri-Party Repo (TREPS)",
-        "Short-Term Debt Instruments"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/money-market-instruments/"
     },
     "nominal-vs-real": {
       "title": "Nominal vs Real: Taking Inflation Out of the Number",
       "domain": "data",
-      "track": "Reading Economic Data",
-      "level": "foundation",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Constant Prices vs Current Prices",
-        "Inflation-Adjusted GDP & Rates",
-        "Deflating Rupee Figures"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/nominal-vs-real/"
     },
     "options-basics": {
       "title": "Options Basics: Calls, Puts, Premium and Strike",
-      "domain": "concepts",
-      "track": "Derivatives Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Call and Put Options Explained",
-        "Option Premium and Strike Price",
-        "Right Without Obligation"
-      ],
+      "also_covers": [],
       "leads_to": [
         "implied-vs-realised-volatility-india-vix"
       ],
@@ -1071,29 +875,21 @@
     },
     "passive-funds-and-etfs": {
       "title": "Passive Funds and ETFs: Tracking an Index",
-      "domain": "concepts",
-      "track": "Mutual Fund Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Index Funds vs ETFs in India",
-        "Tracking Error and Tracking Difference",
-        "Low-Cost Passive Investing"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/passive-funds-and-etfs/"
     },
     "percent-percentage-points-basis-points": {
       "title": "Percentages, Percentage Points and Basis Points",
-      "domain": "concepts",
-      "track": "Numbers and the Maths of Money",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Bps Explained (100 bps = 1%)",
-        "Relative vs Absolute Percentage Change",
-        "Rate Cut in Basis Points"
-      ],
+      "also_covers": [],
       "leads_to": [
         "absolute-cagr-xirr",
         "direction-vs-width-market-temperament",
@@ -1103,15 +899,11 @@
     },
     "percentiles-quartiles-ranges": {
       "title": "Percentiles, Quartiles and Ranges",
-      "domain": "concepts",
-      "track": "Statistics for Market Data",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "10-Year Historical Percentile",
-        "Interquartile Range (IQR)",
-        "Ranking Today Against History"
-      ],
+      "also_covers": [],
       "leads_to": [
         "rolling-returns-and-sip-xirr",
         "reading-historical-ranges",
@@ -1122,42 +914,30 @@
     "personal-inflation-vs-cpi": {
       "title": "Your Inflation vs the CPI: Why the Headline Never Matches Your Household",
       "domain": "data",
-      "track": "Inflation",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Household Lifestyle Inflation",
-        "Education & Healthcare Cost Rise",
-        "Why Your Inflation Beats Headline CPI"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/personal-inflation-vs-cpi/"
     },
     "primary-vs-secondary-sources": {
       "title": "Where the Numbers Come From: Primary vs Secondary Sources",
       "domain": "data",
-      "track": "Calendar, Sources and Reading Reports",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Official Regulators vs Media Summaries",
-        "Tracing Data Back to Source",
-        "Data Attribution & Credibility"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/primary-vs-secondary-sources/"
     },
     "probability-plain-words": {
       "title": "Probability in Plain Words: Odds, Frequency and ‘One in Twenty’",
-      "domain": "concepts",
-      "track": "Statistics for Market Data",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Odds and Relative Frequency",
-        "Base Rates in Market Data",
-        "Probability vs Certainty"
-      ],
+      "also_covers": [],
       "leads_to": [
         "daily-standard-deviation-sigma",
         "cost-of-missing-best-days",
@@ -1169,70 +949,50 @@
     "rate-cycles-and-stance": {
       "title": "Rate Cycles and Stance: Hikes, Cuts, Pauses and What ‘Neutral’ Means",
       "domain": "data",
-      "track": "Interest Rates and Bonds",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "MPC Neutral, Accommodative & Withdrawal Stance",
-        "Rate Hike and Cut Cycles",
-        "Reading MPC Vote Splits"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/rate-cycles-and-stance/"
     },
     "rates-and-debt-funds": {
       "title": "How Rate Changes Reach Debt Mutual Funds: Accrual, Duration and Price",
       "domain": "data",
-      "track": "Interest Rates and Bonds",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Accrual vs Duration Strategy",
-        "How RBI Rate Moves Affect Debt Funds",
-        "Debt Fund NAV Sensitivity"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/rates-and-debt-funds/"
     },
     "rbi-inflation-target": {
       "title": "The Inflation Target: What the RBI Is Aiming For",
       "domain": "data",
-      "track": "Inflation",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "4% CPI Target & 2–6% Tolerance Band",
-        "Flexible Inflation Targeting (2026–2031)",
-        "RBI MPC Mandate"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/rbi-inflation-target/"
     },
     "reading-category-flows": {
       "title": "Reading Category Flows: Gross, Net and What Each Category Counts",
       "domain": "data",
-      "track": "Mutual Fund Industry Data",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Gross Sales, Redemptions and Net Flows",
-        "Equity, Debt, Hybrid & Passive Flows",
-        "Why Category Flows Are Not Signals"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/reading-category-flows/"
     },
     "reading-charts-axes-scales": {
       "title": "Reading a Chart: Axes, Scales and Time Windows",
-      "domain": "concepts",
-      "track": "Statistics for Market Data",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Linear vs Logarithmic Chart Scale",
-        "Truncated Y-Axis Misleading Charts",
-        "Choosing Chart Time Windows"
-      ],
+      "also_covers": [],
       "leads_to": [
         "waterfall-calendar-bridges-moving-averages"
       ],
@@ -1241,84 +1001,60 @@
     "reading-gdp-growth": {
       "title": "How to Read GDP: Real vs Nominal, GVA and Growth Rates",
       "domain": "data",
-      "track": "Growth and Activity",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Real GDP vs Nominal GDP",
-        "Gross Value Added (GVA) Explained",
-        "Quarterly vs Annual GDP Prints"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/reading-gdp-growth/"
     },
     "reading-outlooks-and-forecasts": {
       "title": "Forecasts vs Data: How to Read an Outlook Report or Investor Presentation",
       "domain": "data",
-      "track": "Calendar, Sources and Reading Reports",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Facts vs Assumptions in Market Outlooks",
-        "Reading AMC & Research Presentations",
-        "Questioning Consensus Forecasts"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/reading-outlooks-and-forecasts/"
     },
     "real-interest-rates": {
       "title": "Real Interest Rates: Rates After Inflation",
       "domain": "data",
-      "track": "Interest Rates and Bonds",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Repo Rate Minus CPI Inflation",
-        "Positive vs Negative Real Rates",
-        "Real Return on Fixed Deposits"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/real-interest-rates/"
     },
     "release-calendar-explained": {
       "title": "Why Data Arrives When It Does: Reading the Release Calendar",
       "domain": "data",
-      "track": "Calendar, Sources and Reading Reports",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "MoSPI, RBI & AMFI Release Schedule",
-        "Data Reporting Lags",
-        "Using Macro Calendars Calmly"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/release-calendar-explained/"
     },
     "repo-rate-explained": {
       "title": "The Repo Rate: What It Is and How It Reaches Loans and Deposits",
       "domain": "data",
-      "track": "Interest Rates and Bonds",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "RBI Policy Repo Rate",
-        "Monetary Transmission to Home Loans & FDs",
-        "External Benchmark Linked Rates (EBLR)"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/repo-rate-explained/"
     },
     "risk-volatility-and-loss": {
       "title": "Risk, Volatility and Loss Are Different Things",
-      "domain": "concepts",
-      "track": "Market Structure and Valuation",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Volatility vs Permanent Capital Loss",
-        "Goal Shortfall Risk",
-        "Price Swings Are Not Always Risk"
-      ],
+      "also_covers": [],
       "leads_to": [
         "direction-vs-width-market-temperament",
         "implied-vs-realised-volatility-india-vix",
@@ -1328,15 +1064,11 @@
     },
     "samples-windows-overlap": {
       "title": "Samples, Windows and Overlap: How Much History Is Enough?",
-      "domain": "concepts",
-      "track": "Statistics for Market Data",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Sample Size & Start-Date Bias",
-        "Overlapping Data Windows",
-        "How Much Market History Is Enough"
-      ],
+      "also_covers": [],
       "leads_to": [
         "rolling-returns-and-sip-xirr",
         "cost-of-missing-best-days",
@@ -1348,56 +1080,40 @@
     "seasonality-in-data": {
       "title": "Seasonality: Why Some Months Always Look Strong or Weak",
       "domain": "data",
-      "track": "Reading Economic Data",
-      "level": "foundation",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Festival & Monsoon Seasonal Patterns",
-        "Fiscal Year-End Spikes",
-        "Comparing Like-for-Like Months"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/seasonality-in-data/"
     },
     "sebi-mf-categories": {
       "title": "SEBI’s Mutual Fund Categories",
-      "domain": "concepts",
-      "track": "Mutual Fund Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Equity, Debt and Hybrid Fund Categories",
-        "SEBI Scheme Categorisation Rules",
-        "Large, Mid and Small Cap Definitions"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/sebi-mf-categories/"
     },
     "short-selling-basics": {
       "title": "Short Selling and Going Short",
-      "domain": "concepts",
-      "track": "Derivatives Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Profiting From a Falling Price",
-        "Going Short in Equities & Futures",
-        "Short Squeeze Risk"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/short-selling-basics/"
     },
     "simple-vs-compound-interest": {
       "title": "Simple vs Compound Interest",
-      "domain": "concepts",
-      "track": "Numbers and the Maths of Money",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Power of Compounding",
-        "Interest on Interest",
-        "FD vs Compounded Growth"
-      ],
+      "also_covers": [],
       "leads_to": [
         "absolute-cagr-xirr",
         "price-index-vs-tri-dividend-yield"
@@ -1406,15 +1122,11 @@
     },
     "sip-mechanics": {
       "title": "SIP Mechanics: Rupee-Cost Averaging and Cash-Flow Timing",
-      "domain": "concepts",
-      "track": "Mutual Fund Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Rupee-Cost Averaging Explained",
-        "Systematic Investment Plan Timing",
-        "What SIP Does and Does Not Guarantee"
-      ],
+      "also_covers": [],
       "leads_to": [
         "rolling-returns-and-sip-xirr",
         "reading-fii-dii-sip-flows"
@@ -1424,42 +1136,30 @@
     "sip-numbers-explained": {
       "title": "The Four ‘SIP Numbers’: Contributions, Accounts, Registrations and SIP AUM",
       "domain": "data",
-      "track": "Mutual Fund Industry Data",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Monthly SIP Inflows vs SIP AUM",
-        "Contributing vs Outstanding SIP Accounts",
-        "Decoding AMFI SIP Headlines"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/sip-numbers-explained/"
     },
     "sip-registrations-and-stoppages": {
       "title": "SIP Registrations and Stoppages: Reading the Churn Behind the Headline",
       "domain": "data",
-      "track": "Mutual Fund Industry Data",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "SIP Stoppage Ratio Explained",
-        "New SIP Registrations vs Discontinuations",
-        "SIP Churn in Mutual Funds"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/sip-registrations-and-stoppages/"
     },
     "spread-and-standard-deviation": {
       "title": "Spread and Standard Deviation: How Much Numbers Vary",
-      "domain": "concepts",
-      "track": "Statistics for Market Data",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Range and Variance Basics",
-        "Measuring Data Dispersion",
-        "How Wide Numbers Spread"
-      ],
+      "also_covers": [],
       "leads_to": [
         "daily-standard-deviation-sigma",
         "direction-vs-width-market-temperament"
@@ -1469,28 +1169,20 @@
     "system-liquidity-explained": {
       "title": "System Liquidity: Why Surplus and Deficit Matter",
       "domain": "data",
-      "track": "Interest Rates and Bonds",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Banking System Surplus vs Deficit",
-        "LAF & Call Money Rate",
-        "Liquidity Impact on Short-Term Yields"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/system-liquidity-explained/"
     },
     "time-value-of-money": {
       "title": "Time Value of Money: Present and Future Value",
-      "domain": "concepts",
-      "track": "Numbers and the Maths of Money",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Present Value vs Future Value",
-        "Discounting Future Cash Flows",
-        "Why ₹1 Today Beats ₹1 Tomorrow"
-      ],
+      "also_covers": [],
       "leads_to": [
         "absolute-cagr-xirr",
         "real-returns-inflation",
@@ -1500,57 +1192,41 @@
     },
     "trade-basics": {
       "title": "Trade Basics: Exports, Imports and Deficits",
-      "domain": "concepts",
-      "track": "Economy and Regulation Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Exports, Imports and Trade Balance",
-        "Trade Deficit vs Fiscal Deficit",
-        "Merchandise vs Services Trade"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/trade-basics/"
     },
     "us-yields-and-the-dollar": {
       "title": "US Yields and the Dollar: Two Global Dials",
       "domain": "data",
-      "track": "Global Context",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "US 10-Year Treasury Yield",
-        "US Dollar Index (DXY) Explained",
-        "Emerging Market Financial Conditions"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/us-yields-and-the-dollar/"
     },
     "what-is-a-mutual-fund-nav": {
       "title": "What a Mutual Fund Is: Units, NAV and the Structure",
-      "domain": "concepts",
-      "track": "Mutual Fund Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Net Asset Value (NAV) Explained",
-        "Mutual Fund Units & AUM",
-        "AMC, Trustee and Custodian Structure"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/what-is-a-mutual-fund-nav/"
     },
     "what-is-inflation": {
       "title": "What Inflation Is: Purchasing Power in Plain Words",
-      "domain": "concepts",
-      "track": "Banking, Rates and Bonds",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Cost of Living & Purchasing Power",
-        "Inflation Basket Basics",
-        "Why Prices Rise Over Time"
-      ],
+      "also_covers": [],
       "leads_to": [
         "real-returns-inflation"
       ],
@@ -1558,15 +1234,11 @@
     },
     "what-the-rbi-does": {
       "title": "What a Central Bank Does: The RBI in Plain Words",
-      "domain": "concepts",
-      "track": "Banking, Rates and Bonds",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Monetary Policy Committee (MPC)",
-        "Central Bank Roles in India",
-        "RBI Policy Rate & Banking Oversight"
-      ],
+      "also_covers": [],
       "leads_to": [
         "budgets-rbi-elections-market-behaviour"
       ],
@@ -1574,71 +1246,51 @@
     },
     "who-regulates-what": {
       "title": "Who Regulates What: SEBI, RBI, AMFI, IRDAI and PFRDA",
-      "domain": "concepts",
-      "track": "Economy and Regulation Basics",
-      "level": "foundation",
+      "domain": "data",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "SEBI, RBI, IRDAI and PFRDA Roles",
-        "Role of AMFI in Mutual Funds",
-        "Acts vs Circulars vs Guidelines"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/who-regulates-what/"
     },
     "why-india-watches-the-fed": {
       "title": "Why India Watches the US Fed",
       "domain": "data",
-      "track": "Global Context",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "US Federal Reserve Rate Decisions",
-        "FOMC Impact on Indian Flows & Rupee",
-        "Global Liquidity Spillovers"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/why-india-watches-the-fed/"
     },
     "why-the-rupee-moves": {
       "title": "Why the Rupee Moves: Dollar Demand, Oil, Flows and the RBI",
       "domain": "data",
-      "track": "Rupee and External Sector",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "USD/INR Exchange Rate Drivers",
-        "RBI Forex Intervention",
-        "Capital Flows and Rupee Volatility"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/why-the-rupee-moves/"
     },
     "yield-curve-explained": {
       "title": "The Yield Curve: Shape, Slope and the 10-Year Minus 1-Year Gap",
       "domain": "data",
-      "track": "Interest Rates and Bonds",
-      "level": "applied",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "10-Year Minus 1-Year G-Sec Spread",
-        "Steep, Flat and Inverted Yield Curves",
-        "Term Structure of Interest Rates"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/yield-curve-explained/"
     },
     "yoy-vs-mom": {
       "title": "Year-on-Year vs Month-on-Month: Two Ways to Compare",
       "domain": "data",
-      "track": "Reading Economic Data",
-      "level": "foundation",
+      "track": "Foundations",
+      "level": "core",
       "prerequisites": [],
-      "also_covers": [
-        "Year-on-Year Growth Rate",
-        "Month-on-Month Sequential Change",
-        "Comparing Annual vs Monthly Prints"
-      ],
+      "also_covers": [],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/yoy-vs-mom/"
     }

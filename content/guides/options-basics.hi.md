@@ -2,75 +2,16 @@
 title: "ऑप्शन की मूलभूत बातें: कॉल, पुट, प्रीमियम और स्ट्राइक मूल्य"
 slug: "options-basics"
 description: "बाध्यता के बिना अधिकार को समझें, स्ट्राइक मूल्य और प्रीमियम कैसे काम करते हैं, और कॉल तथा पुट ऑप्शन की मूल कार्यप्रणाली क्या है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/options-basics/"
 lang: "hi"
-domain: "concepts"
-track: "Derivatives Basics"
-level: "foundation"
-prerequisites: []
-also_covers: ["कॉल और पुट ऑप्शन की समझ", "ऑप्शन प्रीमियम और स्ट्राइक मूल्य", "बाध्यता के बिना अधिकार"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # ऑप्शन की मूलभूत बातें: कॉल, पुट, प्रीमियम और स्ट्राइक मूल्य
-
-*इस मार्गदर्शिका के अंत तक, आप कॉल और पुट ऑप्शन की मूलभूत बनावट, स्ट्राइक मूल्य और प्रीमियम के आपसी तालमेल और यह समझ पाएँगे कि ऑप्शन बाध्यता के स्थान पर केवल एकतरफ़ा अधिकार क्यों प्रदान करते हैं।*
 
 कार्यालय की रसोई में विक्रम ने अपनी चाय का कप नीचे रखा। "एक साथी ने बताया कि मैं आज ₹20 देकर अगले महीने किसी शेयर को ₹500 पर खरीदने का अधिकार सुरक्षित कर सकता हूँ।"
 
 मीरा ने संदेह से देखा। "और यदि वह भाव गिरकर ₹400 पर आ गया तो? क्या तुम्हें ₹500 देने ही पड़ेंगे?"
 
 ऑप्शन किसी चमत्कारी सुरक्षा कवच या फिर आँख मूँदकर लगाए दाँव जैसे लग सकते हैं। मूल रूप से इनकी बनावट अत्यंत सरल है: एक पक्ष केवल विकल्प खरीदता है, जबकि दूसरा पक्ष अपनी ओर से वचनबद्धता बेचता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="समाप्ति पर कॉल ऑप्शन का शुद्ध प्रतिफल (स्ट्राइक ₹500, प्रीमियम ₹20)">
-  <title>समाप्ति पर कॉल ऑप्शन का शुद्ध प्रतिफल (स्ट्राइक ₹500, प्रीमियम ₹20)</title>
-  <desc>विभिन्न समाप्ति मूल्यों पर ₹20 के प्रीमियम पर खरीदे गए ₹500 स्ट्राइक वाले कॉल ऑप्शन का शुद्ध प्रतिफल रूपरेखा।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="options-basics-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="options-basics-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="options-basics-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="options-basics-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="options-basics-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="options-basics-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#options-basics-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#options-basics-hi__blurShadow)"/>
-  </g>
-
-  <g id="options-basics-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">समाप्ति पर कॉल ऑप्शन का शुद्ध प्रतिफल (स्ट्राइक ₹500, प्रीमियम ₹20)</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="405" y="762" width="119" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="464" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">-20</text><text x="464" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹420 पर</text></g><g><rect x="653" y="762" width="119" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="712" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">-20</text><text x="712" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹480 पर</text></g><g><rect x="901" y="762" width="119" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="960" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">-20</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹500 पर</text></g><g><rect x="1149" y="762" width="119" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.60s;"/><text x="1208" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.85s;">0</text><text x="1208" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹520 पर</text></g><g><rect x="1397" y="370" width="119" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.95s;"/><text x="1456" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:2.20s;">40</text><text x="1456" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹560 पर</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">विभिन्न समाप्ति मूल्यों पर ₹20 के प्रीमियम पर खरीदे गए ₹500 स्ट्राइक वाले कॉल ऑप्शन का शुद्ध प्रतिफल रूपरेखा।</figcaption>
-</figure>
 
 ## बाध्यता के बिना एक अधिकार
 
@@ -114,18 +55,10 @@ last_reviewed: "2026-12-10"
 - **समय मूल्य:** समाप्ति से पहले शेयर के भाव में अनुकूल बदलाव आने की संभावना के लिए खरीदार जो अतिरिक्त राशि चुकाते हैं। जितने अधिक दिन शेष होंगे, बदलाव की संभावना उतनी ही अधिक होगी और समय मूल्य भी उतना ही अधिक होगा।
 - **अपेक्षित अस्थिरता:** जब बाज़ार में बड़े उतार-चढ़ाव की संभावना दिखती है, तो ऑप्शन के दाम बढ़ जाते हैं। बड़े उतार-चढ़ाव से ऑप्शन खरीदार के लाभ की संभावना बढ़ जाती है, जबकि उसकी हानि प्रीमियम तक ही सीमित रहती है। भविष्य के इस उतार-चढ़ाव का जो अनुमान ऑप्शन के मूल्यों में शामिल होता है, उसे ही इंप्लाइड वोलैटिलिटी कहते हैं।
 
----
-
-## ऑप्शन कहाँ काम नहीं आते
-
 - **शून्य-योग परिणाम (जीरो-सम गेम)।** एक्सचेंज शुल्क और लेन-देन की लागत को हटा दें, तो ऑप्शन खरीदार का प्रत्येक रुपया सीधे तौर पर विक्रेता की जेब से ही आता है।
 - **समय का तीव्र क्षय।** शेयरों को अपने पास रखने की तरह यहाँ धैर्य से काम नहीं चलता; ऑप्शन का समय मूल्य प्रतिदिन घटता रहता है। इस दैनिक क्षय को थीटा क्षय कहते हैं, जो समाप्ति के निकट आते ही अत्यंत तीव्र हो जाता है।
 - **लॉटरी का भ्रम।** सीमित हानि का अर्थ यह नहीं कि ऑप्शन खरीदना सुरक्षित है। अधिकांश आउट-ऑफ-द-मनी ऑप्शन अंततः पूरी तरह निष्प्रभावी होकर समाप्त हो जाते हैं, जिससे बार-बार किए गए सौदों में पूँजी धीरे-धीरे समाप्त हो जाती है।
 - **विक्रेता पर असीमित जोखिम।** शांत बाज़ार में ऑप्शन बेचने पर नियमित रूप से छोटा प्रीमियम तो मिलता रहता है, किंतु किसी अप्रत्याशित झटके या बड़ी हलचल के समय विक्रेता को अपार और असीमित हानि का सामना करना पड़ सकता है।
-
----
-
-## चाय ब्रेक पर वापसी
 
 मीरा ने चाय की चुस्की ली। "अर्थात यदि शेयर ₹400 पर आ जाए, तो तुम्हारा कॉल ऑप्शन बिना कोई अतिरिक्त रुपया गँवाए केवल समाप्त हो जाएगा।"
 
@@ -133,75 +66,49 @@ last_reviewed: "2026-12-10"
 
 मीरा बोली, "सीधे शब्दों में, पीछे हटने का अधिकार खरीदने के लिए दिया गया शुल्क।"
 
----
+क्या मैं घटते समय के साथ एकतरफ़ा अधिकार के लिए भुगतान कर रहा हूँ, या फिर एक निश्चित राशि के बदले असीमित देनदारी स्वीकार कर रहा हूँ?
 
-## याद रखने योग्य एक प्रश्न
+ऑप्शन अनुबंध भविष्य के असंतुलित प्रतिफल के लिए वर्तमान की निश्चितता का लेन-देन करते हैं, किंतु समय बीतने के साथ-साथ इनका मूल्य निरंतर घटता जाता है।
 
-*क्या मैं घटते समय के साथ एकतरफ़ा अधिकार के लिए भुगतान कर रहा हूँ, या फिर एक निश्चित राशि के बदले असीमित देनदारी स्वीकार कर रहा हूँ?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** ऑप्शन अनुबंध भविष्य के असंतुलित प्रतिफल के लिए वर्तमान की निश्चितता का लेन-देन करते हैं, किंतु समय बीतने के साथ-साथ इनका मूल्य निरंतर घटता जाता है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">समाप्ति पर कॉल ऑप्शन का शुद्ध प्रतिफल (स्ट्राइक ₹500, प्रीमियम ₹20)</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="405" y="762" width="119" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="464" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">-20</text><text x="464" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹420 पर</text></g><g><rect x="653" y="762" width="119" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="712" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">-20</text><text x="712" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹480 पर</text></g><g><rect x="901" y="762" width="119" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="960" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">-20</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹500 पर</text></g><g><rect x="1149" y="762" width="119" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.60s;"/><text x="1208" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.85s;">0</text><text x="1208" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹520 पर</text></g><g><rect x="1397" y="370" width="119" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.95s;"/><text x="1456" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:2.20s;">40</text><text x="1456" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">शेयर ₹560 पर</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. कॉल ऑप्शन खरीदने पर निवेशक को क्या प्राप्त होता है?**
-
-- **A.** भाव चाहे जो भी हो, समाप्ति पर शेयर खरीदने की बाध्यता
-- **B.** बिना किसी बाध्यता के, स्ट्राइक मूल्य पर शेयर खरीदने का अधिकार
-- **C.** कंपनी से मिलने वाले लाभांश का निश्चित तिमाही भुगतान
-- **D.** शेयर भाव गिरने पर प्रीमियम की राशि की स्वतः वापसी
-
-<details><summary>उत्तर देखें</summary>
-
-**B. बिना किसी बाध्यता के, स्ट्राइक मूल्य पर शेयर खरीदने का अधिकार** — कॉल ऑप्शन खरीदार को समाप्ति पर या उससे पूर्व स्ट्राइक मूल्य पर शेयर खरीदने का कानूनी अधिकार देता है, किंतु इसके लिए कोई विवशता नहीं होती।
-
-</details>
-
-**2. एक निवेशक ₹20 का प्रीमियम देकर ₹500 के स्ट्राइक मूल्य वाला कॉल ऑप्शन खरीदता है। समाप्ति पर शेयर का भाव ₹560 पर बंद होता है। प्रति शेयर शुद्ध लाभ कितना होगा?**
-
-- **A.** ₹40
-- **B.** ₹60
-- **C.** ₹20
-- **D.** ₹80
-
-<details><summary>उत्तर देखें</summary>
-
-**A. ₹40** — सकल लाभ ₹560 − ₹500 = ₹60 है। पहले चुकाए गए ₹20 के प्रीमियम को घटाने के पश्चात, शुद्ध लाभ ₹60 − ₹20 = ₹40 होगा।
-
-</details>
-
-**3. एक निवेशक ₹20 का प्रीमियम देकर ₹500 के स्ट्राइक मूल्य वाला पुट ऑप्शन रखता है। यदि समाप्ति पर शेयर ₹560 पर बंद होता है, तो निवेशक की कुल हानि कितनी होगी?**
-
-- **A.** ₹60
-- **B.** ₹40
-- **C.** ₹20
-- **D.** ₹0
-
-<details><summary>उत्तर देखें</summary>
-
-**C. ₹20** — क्योंकि बाज़ार भाव (₹560) स्ट्राइक मूल्य (₹500) से अधिक है, इसलिए पुट ऑप्शन निष्प्रभावी होकर समाप्त हो जाएगा। खरीदार की हानि केवल पहले चुकाए गए ₹20 के प्रीमियम तक ही सीमित रहेगी।
-
-</details>
-
-**4. समाप्ति तिथि के समीप आने पर ऑप्शन अनुबंध का समय मूल्य क्यों घटने लगता है?**
-
-- **A.** एक्सचेंज के नियमों के कारण दैनिक कटौती अनिवार्य होती है
-- **B.** स्ट्राइक मूल्य स्वतः वर्तमान बाज़ार भाव के निकट आ जाता है
-- **C.** ऑप्शन विक्रेता अपनी धरोहर राशि वापस निकाल लेता है
-- **D.** शेयर के भाव में अनुकूल बदलाव आने के लिए बहुत कम समय शेष रह जाता है
-
-<details><summary>उत्तर देखें</summary>
-
-**D. शेयर के भाव में अनुकूल बदलाव आने के लिए बहुत कम समय शेष रह जाता है** — समय मूल्य अनिश्चितता और संभावना का प्रतीक है। जैसे-जैसे दिन घटते हैं, बड़े अनुकूल परिवर्तनों की संभावना क्षीण होती जाती है, जिससे समय मूल्य घटकर शून्य की ओर बढ़ने लगता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **संबंधित मार्गदर्शिकाएँ:** [Implied vs Realised Volatility: What India VIX Actually Measures](/hi/guides/implied-vs-realised-volatility-india-vix/)
-- **शब्दावली:** [कॉल ऑप्शन](/hi/glossary/#call-option) · [पुट ऑप्शन](/hi/glossary/#put-option) · [स्ट्राइक मूल्य](/hi/glossary/#strike-price) · [ऑप्शन प्रीमियम](/hi/glossary/#option-premium) · [समय क्षय](/hi/glossary/#time-decay) · [आंतरिक मूल्य](/hi/glossary/#intrinsic-value)
+*विभिन्न समाप्ति मूल्यों पर ₹20 के प्रीमियम पर खरीदे गए ₹500 स्ट्राइक वाले कॉल ऑप्शन का शुद्ध प्रतिफल रूपरेखा।*

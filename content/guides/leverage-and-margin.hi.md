@@ -2,75 +2,16 @@
 title: "उत्तोलन (लेवरेज) और मार्जिन: छोटी जमा राशि से बड़ा जोखिम क्यों बनता है"
 slug: "leverage-and-margin"
 description: "छोटी नकद जमा राशि से आप बहुत बड़ी संपत्ति को कैसे नियंत्रित कर सकते हैं, लेवरेज लाभ और हानि दोनों को कैसे कई गुना बढ़ा देता है, और मार्जिन कॉल कैसे काम करता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/leverage-and-margin/"
 lang: "hi"
-domain: "concepts"
-track: "Derivatives Basics"
-level: "foundation"
-prerequisites: []
-also_covers: ["मार्जिन ट्रेडिंग और जोखिम अंश", "लेवरेज हानियों को कैसे बढ़ाता है", "मार्जिन कॉल की प्रक्रिया"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # उत्तोलन (लेवरेज) और मार्जिन: छोटी जमा राशि से बड़ा जोखिम क्यों बनता है
-
-*इस गाइड के अंत तक, आप समझ जाएँगे कि मार्जिन जमा कैसे असामान्य रूप से बड़ा जोखिम पैदा करता है, लेवरेज दोनों दिशाओं में समान रूप से कैसे काम करता है, और मार्जिन कॉल किस स्थिति में आती है।*
 
 कार्यालय की कैंटीन में शाम की चाय की चुस्की लेते हुए, देव अपने फ़ोन की स्क्रीन पर उँगलियाँ चलाता है। "मैं केवल ₹1 लाख अग्रिम देकर ₹5 लाख के शेयर खरीद-बेच सकता हूँ," उसने मीरा से कहा। "मेरा दलाल (ब्रोकर) इसे 5× लेवरेज कहता है।"
 
 मीरा ने चाय का घूँट भरा। "यदि तुम पाँच रुपये की चाल पकड़ने के लिए एक रुपया जमा करते हो, तो सोचो जब वे पाँच रुपये नीचे गिरेंगे तब क्या होगा?"
 
 एक छोटी सी जमा राशि आपको एक बड़ी स्थिति (पोजीशन) की पूरी चाल का लाभ देती है। किंतु क्योंकि लाभ और हानि पूरी संपत्ति के कुल मूल्य पर निश्चित होते हैं, इसलिए लेवरेज आपके प्रतिशत जोखिम को भी उतनी ही तीव्रता से बढ़ा देता है जितनी तीव्रता से आपके लाभ को बढ़ाता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="निवेशित पूँजी पर प्रतिफल: 10% संपत्ति बदलाव">
-  <title>निवेशित पूँजी पर प्रतिफल: 10% संपत्ति बदलाव</title>
-  <desc>मूल संपत्ति में 10% का बदलाव नकद खरीदारों बनाम 5× लेवरेज वाले मार्जिन खरीदारों को कैसे प्रभावित करता है।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="leverage-and-margin-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="leverage-and-margin-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="leverage-and-margin-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="leverage-and-margin-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="leverage-and-margin-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="leverage-and-margin-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#leverage-and-margin-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#leverage-and-margin-hi__blurShadow)"/>
-  </g>
-
-  <g id="leverage-and-margin-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">निवेशित पूँजी पर प्रतिफल: 10% संपत्ति बदलाव</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">10</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">संपत्ति 10% बढ़ी</text></g><g><rect x="1160" y="762" width="220" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">-10</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">संपत्ति 10% गिरी</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">मूल संपत्ति में 10% का बदलाव नकद खरीदारों बनाम 5× लेवरेज वाले मार्जिन खरीदारों को कैसे प्रभावित करता है।</figcaption>
-</figure>
 
 ## बयाना और संपूर्ण जोखिम
 
@@ -113,18 +54,10 @@ last_reviewed: "2026-12-10"
 
 *जिज्ञासु पाठकों के लिए: एक्सचेंज में होने वाले डेरिवेटिव सौदों में खातों का निपटान हर व्यापारिक दिन मार्क-टू-मार्केट प्रक्रिया के माध्यम से होता है। प्रत्येक व्यापारिक सत्र की समाप्ति पर लाभ आपके नकद खाते में जोड़ दिया जाता है और हानि काट ली जाती है।*
 
----
-
-## लेवरेज की सीमाएँ कहाँ सामने आती हैं
-
 - **बराबरी पर लौटने का कठिन गणित।** यदि 5× लेवरेज वाली स्थिति अपने मार्जिन का 50% गँवा देती है, तो आपका नकद ₹20,000 से घटकर ₹10,000 रह जाता है। वापस ₹20,000 पर पहुँचने के लिए आपकी बची हुई पूँजी को दोगुना (+100%) होना पड़ेगा, जिसके लिए मूल संपत्ति में बहुत बड़ी बढ़त की आवश्यकता होगी।
 - **अचानक अंतर (गैप) और भाव-फिसलन का जोखिम।** बाज़ार में तेज़ गिरावट के समय स्वचालित स्टॉप-लॉस या ब्रोकर द्वारा बिकवाली होने से पहले ही भाव आपके सौदे कटने के स्तर से बहुत नीचे कूद सकते हैं। ऐसी स्थिति में आप पर अपनी आरंभिक जमा राशि से भी अधिक की देनदारी निकल सकती है।
 - **उधार की लागत।** मार्जिन वास्तव में उधार लिया गया जोखिम है। जब तक आप लेवरेज वाली स्थिति खुली रखते हैं, तब तक वित्तपोषण शुल्क, ब्याज दरें और रोलओवर शुल्क प्रतिदिन आपकी पूँजी को चुपचाप कम करते रहते हैं।
 - **उतार-चढ़ाव बनाम दीर्घकालिक दिशा।** जो स्थिति छह महीनों में लाभ में आ सकती थी, वह दिन के भीतर आई एक छोटी सी गिरावट में केवल मार्जिन सीमा टूटने के कारण ज़बरन बंद की जा सकती है।
-
----
-
-## कैंटीन की मेज़ पर वापसी
 
 देव अपनी डायरी में लिखे आँकड़ों को ध्यान से देखता है। "तो 5× लेवरेज पर 10% की गिरावट कोई साधारण खरोंच नहीं है। यह मेरी आधी पूँजी को बहा ले जाती है।"
 
@@ -132,75 +65,49 @@ last_reviewed: "2026-12-10"
 
 देव ने अपना ट्रेडिंग ऐप बंद कर दिया। "जमा राशि भले छोटी है, पर जोखिम पूरा है।"
 
----
+यदि यह संपत्ति मेरी मनचाही दिशा में जाने से पहले 10% या 15% नीचे गिरती है, तो क्या मेरे पास मार्जिन कॉल से बचने के लिए पर्याप्त नकद कुशन उपलब्ध है?
 
-## याद रखने योग्य एक प्रश्न
+लेवरेज दोनों तरफ के प्रतिशत परिणामों को समान रूप से बढ़ाता है, जिसका अर्थ है कि यह आपके विश्लेषण की सटीकता को नहीं सुधार सकता और अस्थायी रूप से गलत सिद्ध होने की आपकी संभावना को भारी रूप से घटा देता है।
 
-*यदि यह संपत्ति मेरी मनचाही दिशा में जाने से पहले 10% या 15% नीचे गिरती है, तो क्या मेरे पास मार्जिन कॉल से बचने के लिए पर्याप्त नकद कुशन उपलब्ध है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** लेवरेज दोनों तरफ के प्रतिशत परिणामों को समान रूप से बढ़ाता है, जिसका अर्थ है कि यह आपके विश्लेषण की सटीकता को नहीं सुधार सकता और अस्थायी रूप से गलत सिद्ध होने की आपकी संभावना को भारी रूप से घटा देता है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">निवेशित पूँजी पर प्रतिफल: 10% संपत्ति बदलाव</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">10</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">संपत्ति 10% बढ़ी</text></g><g><rect x="1160" y="762" width="220" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">-10</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">संपत्ति 10% गिरी</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. यदि कोई निवेशक ₹1,00,000 मूल्य की इक्विटी डेरिवेटिव स्थिति रखने के लिए ₹25,000 जमा करता है, तो प्रभावी लेवरेज अनुपात क्या होगा?**
-
-- **A.** 2.5×
-- **B.** 4×
-- **C.** 5×
-- **D.** 0.25×
-
-<details><summary>उत्तर देखें</summary>
-
-**B. 4×** — लेवरेज कुल जोखिम हिस्से को जमा मार्जिन से विभाजित करने पर मिलता है। ₹1,00,000 ÷ ₹25,000 = 4×।
-
-</details>
-
-**2. जब 4× लेवरेज वाली स्थिति से जुड़ी मूल संपत्ति के भाव में 25% की गिरावट आती है, तो क्या होगा?**
-
-- **A.** व्यापारी अपने जमा मार्जिन का 25% गँवा देता है
-- **B.** व्यापारी अपने जमा मार्जिन का 50% गँवा देता है
-- **C.** व्यापारी का पूरा जमा मार्जिन समाप्त हो जाता है (100% हानि)
-- **D.** ब्रोकर हानि उठाता है क्योंकि मार्जिन एक बीमा की तरह काम करता है
-
-<details><summary>उत्तर देखें</summary>
-
-**C. व्यापारी का पूरा जमा मार्जिन समाप्त हो जाता है (100% हानि)** — 4× लेवरेज पर प्रतिशत लाभ और हानि चार गुना बढ़ जाते हैं। मूल संपत्ति में 25% की गिरावट का अर्थ जमा मार्जिन पर 100% की हानि (25% × 4) होती है।
-
-</details>
-
-**3. ब्रोकर मार्जिन कॉल क्यों जारी करता है?**
-
-- **A.** क्योंकि संपत्ति का मूल्य बहुत बढ़ गया है और वह विनियामक स्थिति सीमा को पार कर गया है
-- **B.** क्योंकि व्यापारिक हानियों के कारण खाते की पूँजी आवश्यक मेंटेनेंस मार्जिन से नीचे आ गई है
-- **C.** व्यापारी को यह याद दिलाने के लिए कि वार्षिक ब्रोकरेज खाता रखरखाव शुल्क देय है
-- **D.** ऑप्शन अनुबंध समाप्त होने से पहले व्यापारी को ज़बरन लाभ लेने के लिए
-
-<details><summary>उत्तर देखें</summary>
-
-**B. क्योंकि व्यापारिक हानियों के कारण खाते की पूँजी आवश्यक मेंटेनेंस मार्जिन से नीचे आ गई है** — मार्जिन कॉल तब सक्रिय होती है जब कागज़ी हानियों के कारण व्यापारी की शुद्ध पूँजी अनिवार्य मेंटेनेंस मार्जिन से नीचे चली जाती है, जिसके कारण ज़बरन सौदे कटने से रोकने के लिए शीघ्र नकद जमा करना पड़ता है।
-
-</details>
-
-**4. पूरी नकदी से खरीदी गई संपत्तियों की तुलना में लेवरेज वाली स्थितियों में कौन सा जोखिम विशिष्ट रूप से उपस्थित होता है?**
-
-- **A.** बाज़ार के घंटों के दौरान मूल संपत्ति का भाव घट-बढ़ सकता है
-- **B.** मुद्रास्फीति के कारण निवेशक दशकों में अपनी क्रय शक्ति गँवा सकता है
-- **C.** मूल्य में अस्थायी गिरावट से ज़बरन सौदा कट सकता है, जिससे सुधार से पहले ही हानि पक्की हो जाती है
-- **D.** मूल कंपनी द्वारा दिए जाने वाले लाभांश सदा निरस्त कर दिए जाते हैं
-
-<details><summary>उत्तर देखें</summary>
-
-**C. मूल्य में अस्थायी गिरावट से ज़बरन सौदा कट सकता है, जिससे सुधार से पहले ही हानि पक्की हो जाती है** — बिना लेवरेज वाले नकद निवेशक जब तक चाहें तब तक अस्थायी मंदी में टिके रह सकते हैं, जबकि मार्जिन सीमा टूटने पर ब्रोकर द्वारा लेवरेज वाली स्थितियों को शीघ्र और ज़बरन बंद किया जा सकता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **संबंधित मार्गदर्शिकाएँ:** [Investors, Hedgers, Speculators, and Arbitrageurs: Why Futures Stay Close to Spot](/hi/guides/futures-hedgers-speculators-arbitrageurs/)
-- **शब्दावली:** [मार्जिन](/hi/glossary/#margin) · [उत्तोलन (लेवरेज)](/hi/glossary/#leverage) · [जोखिम अंश (एक्सपोजर)](/hi/glossary/#exposure) · [रखरखाव मार्जिन (मेंटेनेंस मार्जिन)](/hi/glossary/#maintenance-margin) · [मार्जिन कॉल](/hi/glossary/#margin-call) · [मार्क-टू-मार्केट](/hi/glossary/#mark-to-market)
+*मूल संपत्ति में 10% का बदलाव नकद खरीदारों बनाम 5× लेवरेज वाले मार्जिन खरीदारों को कैसे प्रभावित करता है।*

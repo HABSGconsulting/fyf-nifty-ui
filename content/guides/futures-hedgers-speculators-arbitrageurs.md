@@ -143,7 +143,6 @@ Dev nods. "So when futures trade above the Nifty, the market isn't predicting a 
 
 **Honest reflection:** The cost-of-carry rule explains why futures and the cash market stay close. It cannot tell you whether any particular gap will be worth capturing, or whether any strategy will work.
 
-
 **See it on the terminal:** [Volatility and Risk](/#volRiskSection)
 ---
 

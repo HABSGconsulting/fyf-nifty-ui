@@ -2,73 +2,14 @@
 title: "खाद्य मूल्य और मानसून: सब्ज़ियाँ मुख्य मुद्रास्फीति को क्यों हिला देती हैं"
 slug: "food-inflation-and-monsoon"
 description: "मानसून की वर्षा और फ़सल आपूर्ति के झटके जल्द खराब होने वाले खाद्य पदार्थों के मूल्यों को कैसे प्रभावित करते हैं, और सीपीआई में भोजन का बड़ा भार मुख्य मुद्रास्फीति को क्यों संचालित करता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/food-inflation-and-monsoon/"
 lang: "hi"
-domain: "data"
-track: "Inflation"
-level: "applied"
-prerequisites: []
-also_covers: ["सब्ज़ी और फ़सल मूल्य झटके", "भारत के सीपीआई संग्रह में भोजन का भार", "मुद्रास्फीति पर मानसून का प्रभाव"]
-terminal_section: "मुद्रास्फीति और खाद्य भार"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # खाद्य मूल्य और मानसून: सब्ज़ियाँ मुख्य मुद्रास्फीति को क्यों हिला देती हैं
 
-*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि विलंबित मानसून राष्ट्रीय मुद्रास्फीति को कैसे प्रभावित कर सकता है, भोजन का भार मुख्य सूचकांक को कैसे रूप देता है, और फ़सलों के अस्थायी उछाल को अंतर्निहित मूल्य प्रवृत्तियों से कैसे अलग किया जाता है।*
-
 प्रिया रसोई के पटल पर टमाटर और हरी मिर्च निकाल रही है। उसका भाई देव अपने टैबलेट से आँखें उठाकर देखता है। "इस महीने मुख्य मुद्रास्फीति फिर से उछल गई," वह कहता है। प्रिया सब्ज़ियों के बिल को देखकर माथा सिकोड़ती है। "थैले की हर चीज़ तीन सप्ताह में दोगुनी हो गई, जबकि हमारा किराया और फ़ोन का बिल जस का तस स्थिर रहा।"
 
 राष्ट्रीय मुद्रास्फीति का आँकड़ा पूरे देश की हज़ारों वस्तुओं पर दृष्टि रखता है। फिर भी केवल मानसून की एक अनियमित अवधि पूरी अर्थव्यवस्था को अचानक अत्यंत महँगी दिखा सकती है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Contribution to Headline Inflation by Component">
-  <title>Contribution to Headline Inflation by Component</title>
-  <desc>टोकरी का भार खाद्य मूल्य के झटकों को मुख्य मुद्रास्फीति के बदलावों में कैसे बड़ा बना देता है (केवल समझने के उद्देश्य से)।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="food-inflation-and-monsoon-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="food-inflation-and-monsoon-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="food-inflation-and-monsoon-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="food-inflation-and-monsoon-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="food-inflation-and-monsoon-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="food-inflation-and-monsoon-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#food-inflation-and-monsoon-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#food-inflation-and-monsoon-hi__blurShadow)"/>
-  </g>
-
-  <g id="food-inflation-and-monsoon-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Contribution to Headline Inflation by Component</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="453" width="198" height="337" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="433" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">4.5</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Food Contribution (45% weight @ +10%)</text></g><g><rect x="861" y="708" width="198" height="82" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="688" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.15s;">1.1</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Non-Food Contribution (55% weight @ +2%)</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#3730A3" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#3730A3" class="svga-late" style="animation-delay:1.50s;">5.6</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Total Headline Inflation</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">टोकरी का भार खाद्य मूल्य के झटकों को मुख्य मुद्रास्फीति के बदलावों में कैसे बड़ा बना देता है (केवल समझने के उद्देश्य से)।</figcaption>
-</figure>
 
 ## भारी थाली
 
@@ -115,78 +56,56 @@ MoSPI पिछले महीने के लिए प्रत्येक 
 
 *जिज्ञासु पाठकों के लिए: केंद्रीय बैंक प्रायः "कोर मुद्रास्फीति" पर दृष्टि रखते हैं—जिसमें से अत्यधिक उतार-चढ़ाव वाले भोजन और ईंधन घटकों को हटा दिया जाता है—ताकि यह देखा जा सके कि क्या अंतर्निहित औद्योगिक माँग और पारिश्रमिक बढ़ रहे हैं।*
 
----
-
-## मुख्य खाद्य झटके के पीछे क्या छिपा है
-
 - **अस्थिरता को क्रय शक्ति का स्थायी ह्रास मान लेना।** सब्ज़ियों के मूल्यों में तीव्र उछाल एक अस्थायी आपूर्ति झटके को दर्शाता है, न कि मुद्रा की क्रय शक्ति में कोई स्थायी गिरावट।
 - **राष्ट्रीय औसत का क्षेत्रीय मानसून को छिपा देना।** वर्षा सभी राज्यों में समान रूप से नहीं होती। मुख्य खाद्य सूचकांक अधिशेष उत्पादन वाले क्षेत्रों और बाढ़-प्रभावित कमी वाले क्षेत्रों का औसत निकालता है, जिससे स्थानीय विषमताएँ छिप जाती हैं।
 - **आधार प्रभाव का कृत्रिम राहत दिखाना।** जब एक वर्ष में खाद्य मूल्य बहुत बढ़ जाते हैं और अगले वर्ष भी उच्च बने रहते हैं, तो वार्षिक मुद्रास्फीति शून्य हो जाती है, भले ही पूर्ण रुपयों में किराने का सामान महँगा ही बना रहे।
 - **दालों और अनाजों के चक्र का विलंब।** हरी सब्ज़ियाँ जहाँ कुछ हफ़्तों में प्रतिक्रिया देती हैं, वहीं दालें और तिलहन वार्षिक खरीफ़ और रबी की फ़सलों पर निर्भर करते हैं, जिससे आपूर्ति की कमी कई तिमाहियों तक खिंच सकती है।
 
----
-
-## रसोई के पटल पर वापसी
-
 देव अपनी स्क्रीन पर तालिका को फिर से देखता है। "तो जब टमाटर के भाव उछलते हैं, तो राष्ट्रीय सूचकांक का पैंतालीस प्रतिशत भाग शीघ्र झटका अनुभव करता है।" प्रिया सब्ज़ी की टोकरी नीचे रखती है। "और जब दो महीने में अगली फ़सल आती है, तो कारखाने के मूल्यों में बिना किसी बदलाव के भी मुख्य आँकड़ा नीचे आ जाता है।"
 
----
+जब वर्षा वाले महीने के बाद मुख्य मुद्रास्फीति उछलती है, तो क्या दीर्घकालिक जीवन-यापन की लागत बढ़ गई है, या मानसून ने केवल सब्ज़ियों के ट्रकों को रोक दिया था?
 
-## याद रखने योग्य एक प्रश्न
+भोजन का भार यह तो स्पष्ट करता है कि अनियमित ऋतु के कारण मुख्य मुद्रास्फीति में अचानक उछाल क्यों आता है, किंतु यह अनुमान नहीं लगा सकता कि आपूर्ति का झटका अगली फ़सल के साथ समाप्त हो जाएगा या व्यापक पारिश्रमिक और परिवहन लागत में फैल जाएगा।
 
-*जब वर्षा वाले महीने के बाद मुख्य मुद्रास्फीति उछलती है, तो क्या दीर्घकालिक जीवन-यापन की लागत बढ़ गई है, या मानसून ने केवल सब्ज़ियों के ट्रकों को रोक दिया था?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** भोजन का भार यह तो स्पष्ट करता है कि अनियमित ऋतु के कारण मुख्य मुद्रास्फीति में अचानक उछाल क्यों आता है, किंतु यह अनुमान नहीं लगा सकता कि आपूर्ति का झटका अगली फ़सल के साथ समाप्त हो जाएगा या व्यापक पारिश्रमिक और परिवहन लागत में फैल जाएगा।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Contribution to Headline Inflation by Component</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="453" width="198" height="337" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="433" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">4.5</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Food Contribution (45% weight @ +10%)</text></g><g><rect x="861" y="708" width="198" height="82" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="688" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.15s;">1.1</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Non-Food Contribution (55% weight @ +2%)</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#3730A3" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#3730A3" class="svga-late" style="animation-delay:1.50s;">5.6</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Total Headline Inflation</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [मुद्रास्फीति और खाद्य भार](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. खाद्य मूल्यों में 10% की वृद्धि भारत के मुख्य सीपीआई को वस्त्रों या मनोरंजन में 10% की वृद्धि की तुलना में कहीं अधिक क्यों प्रभावित करती है?**
-
-- **A.** खाद्य वस्तुएँ विदेशी मुद्रा का उपयोग करके विदेशों से आयात की जाती हैं।
-- **B.** सीपीआई की टोकरी में खाद्य और पेय पदार्थों का भार लगभग आधा होता है।
-- **C.** खाद्य मूल्य बढ़ने पर औद्योगिक कारखाने कार्य नहीं कर सकते।
-- **D.** कानूनी रूप से वस्त्रों के मूल्य वर्ष में एक से अधिक बार बदलने पर प्रतिबंध है।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. सीपीआई की टोकरी में खाद्य और पेय पदार्थों का भार लगभग आधा होता है।** — क्योंकि खाद्य और पेय पदार्थ कुल सूचकांक भार का लगभग 45% भाग हैं, इसलिए खाद्य मूल्यों में परिवर्तन मुख्य सीपीआई पर छोटी श्रेणियों की तुलना में कहीं अधिक गणितीय प्रभाव डालता है।
-
-</details>
-
-**2. अनाज या दालों की तुलना में सब्ज़ियों के भाव अनियमित मानसून पर बहुत उछाल से क्यों प्रतिक्रिया देते हैं?**
-
-- **A.** सब्ज़ियाँ अत्यधिक नाशवान होती हैं और सीमित भंडारण के साथ उनका फ़सल चक्र बहुत छोटा होता है।
-- **B.** बुवाई के समय वर्षा के स्तर से अनाज और दालें अप्रभावित रहती हैं।
-- **C.** सब्ज़ियों का व्यापार केवल वैश्विक वायदा बाज़ारों पर ही किया जाता है।
-- **D.** सरकारी सहायता पूरे वर्ष सब्ज़ियों के लिए निश्चित खुदरा मूल्यों की गारंटी देती है।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. सब्ज़ियाँ अत्यधिक नाशवान होती हैं और सीमित भंडारण के साथ उनका फ़सल चक्र बहुत छोटा होता है।** — सब्ज़ियाँ शीघ्र खराब हो जाती हैं और उन्हें लंबी अवधि तक सरलता से भंडारित नहीं किया जा सकता, जिसका अर्थ है कि ऋतु के कारण कटाई में कोई भी अचानक व्यवधान शीघ्र मंडी के नकद भाव को हिला देता है।
-
-</details>
-
-**3. मासिक खुदरा मूल्य के आँकड़े कौन सी आधिकारिक संस्था एकत्र करती है और भारत का उपभोक्ता मूल्य सूचकांक प्रकाशित करती है?**
-
-- **A.** भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI)
-- **B.** सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) के अंतर्गत राष्ट्रीय सांख्यिकी कार्यालय
-- **C.** भारतीय रिज़र्व बैंक की मौद्रिक नीति समिति (RBI MPC)
-- **D.** भारतीय खाद्य निगम (FCI)
-
-<details><summary>उत्तर देखें</summary>
-
-**B. सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) के अंतर्गत राष्ट्रीय सांख्यिकी कार्यालय** — सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) के अंतर्गत राष्ट्रीय सांख्यिकी कार्यालय (NSO) भारत में मासिक सीपीआई आँकड़ों का संकलन और प्रकाशन करता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [मुख्य मुद्रास्फीति](/hi/glossary/#headline-inflation) · [उपभोक्ता मूल्य सूचकांक (CPI)](/hi/glossary/#consumer-price-index) · [कोर मुद्रास्फीति](/hi/glossary/#core-inflation) · [भार निर्धारण](/hi/glossary/#weighting) · [आधार प्रभाव](/hi/glossary/#base-effect)
+*टोकरी का भार खाद्य मूल्य के झटकों को मुख्य मुद्रास्फीति के बदलावों में कैसे बड़ा बना देता है (केवल समझने के उद्देश्य से)।*

@@ -2,74 +2,16 @@
 title: "फ़ोलियो, KYC और डीमैट: एक निवेशक की तीन पहचानें"
 slug: "folio-kyc-demat"
 description: "फ़ोलियो, KYC रिकॉर्ड और डीमैट खाता क्या काम करते हैं, एक निवेशक का एक KYC होते हुए भी कई फ़ोलियो क्यों होते हैं, और खाता विवरण (SoA) डीमैट होल्डिंग से कैसे अलग है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/folio-kyc-demat/"
 lang: "hi"
-domain: "concepts"
-track: "Mutual Fund Basics"
-level: "foundation"
-prerequisites: []
-also_covers: ["म्यूचुअल फंड फ़ोलियो बनाम डीमैट खाता", "CKYC और पैन (PAN) निवेशक पहचान", "SoA बनाम डीमैट होल्डिंग"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # फ़ोलियो, KYC और डीमैट: एक निवेशक की तीन पहचानें
-
-*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि प्रत्येक निवेशक पहचानकर्ता क्या कार्य करता है, एक ही KYC होने पर भी आपके कई फ़ोलियो क्यों हो सकते हैं, और फ़ोलियो में यूनिट रखना डीमैट खाते में रखने से किस प्रकार भिन्न है।*
 
 रविवार की सुबह देव अपने इनबॉक्स को घूर रहा है। "मेरे पास एक पैन कार्ड है," उसने अपनी बहन मीरा से कहा, "फिर भी मेरे म्यूचुअल फंड सारांश में चार अलग-अलग खाता संख्याएँ दिख रही हैं, और मेरा ब्रोकर मुझसे पाँचवीं संख्या जोड़ने को कह रहा है।"
 
 मीरा ने चाय की चुस्की ली। "भारतीय नागरिक के रूप में तुम्हारी एक ही पहचान है, किंतु वित्तीय व्यवस्था तुम्हें तीन अलग-अलग चश्मों से देखती है।"
 
 जब आप म्यूचुअल फंड या शेयर खरीदते हैं, तो खाता संख्याएँ उछाल से बढ़ती जाती हैं। यह समझे बिना कि प्रत्येक संख्या क्या काम करती है, फ़ोन नंबर बदलना या अपनी संपत्तियों पर दृष्टि रखना उलझे हुए ईयरफ़ोन सुलझाने जैसा लगने लगता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="निवेशक पहचानकर्ताओं की तुलना">
-  <title>निवेशक पहचानकर्ताओं की तुलना</title>
-  <desc>कार्यक्षेत्र, जारीकर्ता और होल्डिंग व्यवस्था के आधार पर KYC, म्यूचुअल फंड फ़ोलियो और डीमैट खातों की तुलना।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="folio-kyc-demat-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="folio-kyc-demat-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="folio-kyc-demat-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="folio-kyc-demat-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="folio-kyc-demat-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="folio-kyc-demat-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#folio-kyc-demat-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#folio-kyc-demat-hi__blurShadow)"/>
-  </g>
-
-  <g id="folio-kyc-demat-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">निवेशक पहचानकर्ताओं की तुलना</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">KYC / CKYC: पहचान और कर सत्यापन</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">म्यूचुअल फंड फ़ोलियो: विशिष्ट AMC योजनाओं (S</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डीमैट खाता: प्रतिभूतियों के लिए एकीकृत इलेक्</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">KYC / CKYC: मध्यस्थों के माध्यम से केंद्रीय </text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">म्यूचुअल फंड फ़ोलियो: परिसंपत्ति प्रबंधन कंप</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डीमैट खाता: ब्रोकर के माध्यम से डिपॉजिटरी (N</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">कार्यक्षेत्र, जारीकर्ता और होल्डिंग व्यवस्था के आधार पर KYC, म्यूचुअल फंड फ़ोलियो और डीमैट खातों की तुलना।</figcaption>
-</figure>
 
 ## KYC: आपकी सार्वभौमिक सत्यापन पहचान
 
@@ -111,91 +53,57 @@ last_reviewed: "2026-12-10"
 
 देव के पास 1 पैन, 1 KYC रिकॉर्ड, 1 डीमैट खाता और 2 + 2 + 1 = 5 फ़ोलियो हैं। उसकी एकल कानूनी पहचान कई परिचालन फ़ोल्डरों में विभाजित हो जाती है।
 
----
-
-## कहाँ उलझते हैं तार
-
 - **म्यूचुअल फंड के लिए डीमैट अनिवार्य नहीं है।** कई शुरुआती निवेशक मानते हैं कि म्यूचुअल फंड SIP आरंभ करने के लिए डीमैट खाता खोलना आवश्यक है। ऐसा नहीं है। लाखों निवेशक बिना कोई डीमैट खाता खोले अलग-अलग फंड फ़ोलियो के माध्यम से केवल खाता विवरण (SoA) के रूप में म्यूचुअल फंड रखते हैं।
 - **कई फ़ोलियो होने का अर्थ कई निवेशक होना नहीं है।** आपके पास दस AMC में बीस फ़ोलियो हो सकते हैं, किंतु वे सभी बीस आपके एकल पैन और KYC स्थिति से जुड़े रहते हैं। कई फ़ोलियो होने से आपकी कानूनी पहचान में कोई विविधता नहीं आती; यह केवल आपके दस्तावेज़ीकरण को टुकड़ों में बाँटता है।
 - **पते में बदलाव पुराने रिकॉर्ड में अपने आप नहीं दिखता।** एक AMC फ़ोलियो में अपने बैंक खाते या नामांकित व्यक्ति को बदलने से वह आपके अन्य फ़ोलियो में तब तक नहीं बदलता, जब तक कि आप अपने केंद्रीय KYC रिकॉर्ड को अद्यतन न करें या प्रत्येक RTA को अलग से निर्देश न दें।
 - **डीमैट में उपस्थित यूनिट्स आपकी सेवा के मार्ग को सीमित करती हैं।** यदि आप म्यूचुअल फंड यूनिट्स को डीमैट रूप में रखते हैं, तो आपका प्राथमिक सेवा बिंदु आपका ब्रोकर होता है, न कि AMC या RTA। आप यूनिट्स को पुनः भौतिक रूप (रीमैटरियलाइज़) में बदले या स्थानांतरित किए बिना सेवा के माध्यम को सरलता से नहीं बदल सकते।
 
----
-
-## वापस विवरण पर
-
 देव अपनी स्क्रीन की ओर संकेत करता है। "तो KYC मेरा पासपोर्ट है, डीमैट खाता शेयरों के लिए मेरी व्यक्तिगत तिजोरी है, और वे चार फ़ोलियो अलग-अलग फंड हाउस की अलमारियों पर रखी फ़ाइलें भर हैं।"
 
 मीरा सिर हिलाती है। "ठीक यही। एक व्यक्ति, एक पासपोर्ट, किंतु फ़ोल्डर उतने ही जितने आप खोलना चाहें।"
 
----
+जब मैं अपने म्यूचुअल फंड विवरण देखता हूँ, तो क्या मैं किसी RTA के माध्यम से सीधे फंड फ़ोलियो में यूनिट्स रख रहा हूँ, या किसी इलेक्ट्रॉनिक डीमैट खाते में सब एक साथ रखी हुई हैं?
 
-## याद रखने योग्य एक प्रश्न
+फ़ोलियो, KYC और डीमैट खातों के बीच के अंतर को समझना यह स्पष्ट करता है कि आपके रिकॉर्ड किसके पास हैं और सेवा अनुरोध कहाँ भेजे जाने हैं। यह योजना के प्रदर्शन, यूनिट के मूल्यों या बाज़ार के जोखिम को बदले बिना केवल प्रशासनिक सुविधा को व्यवस्थित करता है।
 
-*जब मैं अपने म्यूचुअल फंड विवरण देखता हूँ, तो क्या मैं किसी RTA के माध्यम से सीधे फंड फ़ोलियो में यूनिट्स रख रहा हूँ, या किसी इलेक्ट्रॉनिक डीमैट खाते में सब एक साथ रखी हुई हैं?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** फ़ोलियो, KYC और डीमैट खातों के बीच के अंतर को समझना यह स्पष्ट करता है कि आपके रिकॉर्ड किसके पास हैं और सेवा अनुरोध कहाँ भेजे जाने हैं। यह योजना के प्रदर्शन, यूनिट के मूल्यों या बाज़ार के जोखिम को बदले बिना केवल प्रशासनिक सुविधा को व्यवस्थित करता है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">निवेशक पहचानकर्ताओं की तुलना</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">KYC / CKYC: पहचान और कर सत्यापन</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">म्यूचुअल फंड फ़ोलियो: विशिष्ट AMC योजनाओं (S</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डीमैट खाता: प्रतिभूतियों के लिए एकीकृत इलेक्</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">KYC / CKYC: मध्यस्थों के माध्यम से केंद्रीय </text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">म्यूचुअल फंड फ़ोलियो: परिसंपत्ति प्रबंधन कंप</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डीमैट खाता: ब्रोकर के माध्यम से डिपॉजिटरी (N</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. जब आप पहली बार किसी नए फंड हाउस की म्यूचुअल फंड योजना में निवेश करते हैं, तो आपकी KYC स्थिति का क्या होता है?**
-
-- **A.** आपको आरंभ से नया व्यक्तिगत बायोमेट्रिक KYC सत्यापन जमा करना होगा
-- **B.** नया फंड हाउस बिना नई पहचान माँगे आपके वर्तमान केंद्रीय KYC रिकॉर्ड का सत्यापन कर लेता है
-- **C.** आपका पुराना KYC रिकॉर्ड सदा के लिए निरस्त कर दिया जाता है और उसके स्थान योजना-विशिष्ट पंजीकरण आ जाता है
-- **D.** केवल नए फंड हाउस के लेन-देन पर दृष्टि रखने के लिए आपको दूसरा पैन कार्ड दिया जाता है
-
-<details><summary>उत्तर देखें</summary>
-
-**B. नया फंड हाउस बिना नई पहचान माँगे आपके वर्तमान केंद्रीय KYC रिकॉर्ड का सत्यापन कर लेता है** — एक बार जब आपका KYC पूरा हो जाता है और केंद्रीय रजिस्ट्री (CKYC) में पंजीकृत हो जाता है, तो कोई भी नया फंड हाउस या पंजीकृत मध्यस्थ आपके पैन का उपयोग करके आपके वर्तमान रिकॉर्ड को प्राप्त और सत्यापित कर सकता है।
-
-</details>
-
-**2. कौन-सा कथन म्यूचुअल फंड फ़ोलियो का उचित वर्णन करता है?**
-
-- **A.** यह ऑप्शन के सौदों के लिए आवश्यक सरकार द्वारा जारी एक कर पहचानकर्ता है
-- **B.** यह भौतिक सोने को रखने के लिए केवल शेयर बाज़ारों द्वारा प्रबंधित एक इलेक्ट्रॉनिक लॉकर है
-- **C.** यह आपकी यूनिट्स को दर्ज करने के लिए किसी AMC और उसके RTA द्वारा बनाए रखा जाने वाला एक आंतरिक खाता संख्या है
-- **D.** यह एक कानूनी अनुबंध है जो मुद्रास्फीति से अधिक वार्षिक वास्तविक प्रतिफल की गारंटी देता है
-
-<details><summary>उत्तर देखें</summary>
-
-**C. यह आपकी यूनिट्स को दर्ज करने के लिए किसी AMC और उसके RTA द्वारा बनाए रखा जाने वाला एक आंतरिक खाता संख्या है** — फ़ोलियो एक परिसंपत्ति प्रबंधन कंपनी द्वारा बनाया गया और उसके रजिस्ट्रार और ट्रांसफर एजेंट द्वारा बनाए रखा जाने वाला एक रिकॉर्ड है, जो आपके म्यूचुअल फंड लेन-देन और यूनिट शेष को दर्ज करता है।
-
-</details>
-
-**3. क्या कोई निवेशक डीमैट खाते के बिना म्यूचुअल फंड यूनिट्स खरीद और रख सकता है?**
-
-- **A.** हाँ, यूनिट्स को फंड फ़ोलियो के अंतर्गत सीधे खाता विवरण (SoA) प्रारूप में रखा जा सकता है
-- **B.** नहीं, प्रत्येक म्यूचुअल फंड लेन-देन के लिए कानूनी रूप से एक डिपॉजिटरी पार्टिसिपेंट खाता आवश्यक है
-- **C.** हाँ, किंतु केवल तभी जब निवेशक के पास स्वयं AMC के भौतिक शेयर प्रमाणपत्र हों
-- **D.** नहीं, सेबी का अनिवार्य नियम है कि सभी वित्तीय साधनों को 30 दिनों के भीतर डीमैट में बदला जाना चाहिए
-
-<details><summary>उत्तर देखें</summary>
-
-**A. हाँ, यूनिट्स को फंड फ़ोलियो के अंतर्गत सीधे खाता विवरण (SoA) प्रारूप में रखा जा सकता है** — म्यूचुअल फंड के लिए डीमैट अनिवार्य नहीं है। निवेशक फ़ोलियो के माध्यम से सीधे फंड हाउस के साथ खाता विवरण (SoA) के रूप में यूनिट्स रख सकते हैं।
-
-</details>
-
-**4. देव फंड हाउस X द्वारा प्रबंधित तीन अलग-अलग योजनाओं और फंड हाउस Y द्वारा प्रबंधित दो योजनाओं में निवेश करता है। इन निवेशों में वह न्यूनतम कितने फ़ोलियो रख सकता है?**
-
-- **A.** पाँच फ़ोलियो, क्योंकि नियम के अनुसार प्रत्येक योजना के लिए कानूनी रूप से एक अलग फ़ोलियो आवश्यक है
-- **B.** दो फ़ोलियो, क्योंकि वह प्रत्येक AMC के भीतर कई योजनाओं को एक ही फ़ोलियो में एकीकृत कर सकता है
-- **C.** एक फ़ोलियो, क्योंकि एक ही फ़ोलियो देश भर के सभी पंजीकृत AMC को कवर करता है
-- **D.** शून्य फ़ोलियो, क्योंकि म्यूचुअल फंड बिना डीमैट रूपांतरण के फ़ोलियो जारी नहीं कर सकते
-
-<details><summary>उत्तर देखें</summary>
-
-**B. दो फ़ोलियो, क्योंकि वह प्रत्येक AMC के भीतर कई योजनाओं को एक ही फ़ोलियो में एकीकृत कर सकता है** — क्योंकि फ़ोलियो प्रत्येक परिसंपत्ति प्रबंधन कंपनी के लिए विशिष्ट होते हैं, देव के पास फंड हाउस X में कम से कम एक फ़ोलियो और फंड हाउस Y में कम से कम एक फ़ोलियो होना चाहिए, जिससे न्यूनतम 2 फ़ोलियो बनते हैं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [KYC](/hi/glossary/#kyc) · [CKYC](/hi/glossary/#ckyc) · [फ़ोलियो](/hi/glossary/#folio) · [डीमैट](/hi/glossary/#demat) · [डिपॉजिटरी](/hi/glossary/#depository) · [RTA](/hi/glossary/#rta)
+*कार्यक्षेत्र, जारीकर्ता और होल्डिंग व्यवस्था के आधार पर KYC, म्यूचुअल फंड फ़ोलियो और डीमैट खातों की तुलना।*

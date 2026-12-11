@@ -2,72 +2,14 @@
 title: "महँगाई, ब्याज दरें और संवृद्धि: तीनों आर्थिक पहिए परस्पर कैसे काम करते हैं"
 slug: "inflation-rates-growth-dials"
 description: "महँगाई, नीतिगत ब्याज दरों और आर्थिक संवृद्धि के आपसी प्रभाव को समझें, जहाँ इतिहास किसी यांत्रिक भविष्यवाणी के बजाय केवल एक वर्णनात्मक दृष्टिकोण प्रस्तुत करता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/inflation-rates-growth-dials/"
 lang: "hi"
-domain: "data"
-track: "Putting It Together"
-level: "applied"
-prerequisites: []
-also_covers: ["व्यापक आर्थिक त्रिकोण: महँगाई, दरें और संवृद्धि", "नीतिगत दरें और संवृद्धि का आपसी प्रभाव", "अर्थव्यवस्था के संकेतकों को एक साथ समझना"]
-terminal_section: "संक्षिप्त सारांश पट्टी"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # महँगाई, ब्याज दरें और संवृद्धि: तीनों आर्थिक पहिए परस्पर कैसे काम करते हैं
 
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि महँगाई, नीतिगत ब्याज दरें और आर्थिक संवृद्धि एक-दूसरे पर कैसे दबाव डालते हैं, और ये व्यापक आर्थिक पहिए कभी भी अलग-थलग क्यों नहीं घूमते।*
-
 कार्यालय के भोजनालय के बाहर कुणाल अपने फ़ोन की स्क्रीन देखता है। "केंद्रीय बैंक ने नीतिगत ब्याज दर फिर बढ़ा दी। क्या इससे टमाटर के भाव तुरंत नीचे नहीं आ जाएँगे?" राधिका चाय की चुस्की लेकर सिर हिलाती है। "व्यापारिक ऋण महँगा करने से अगले सप्ताह खेतों में अधिक सब्ज़ियाँ नहीं उग जातीं। ये पहिए परस्पर जुड़े अवश्य हैं, किंतु इनके बीच के तार बहुत लंबे और ढीले हैं।"
 
 अर्थव्यवस्था को एक कसी हुई मशीन की तरह देखना अनपेक्षित वित्तीय झटके देता है। जब वास्तविक लोग और वास्तविक व्यवसाय निर्णय लेते हैं, तब महँगाई, ब्याज दरें और उत्पादन संवृद्धि वास्तव में एक-दूसरे को कैसे प्रभावित करते हैं?
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="तीन आर्थिक पहियों का आपसी प्रभाव">
-  <title>तीन आर्थिक पहियों का आपसी प्रभाव</title>
-  <desc>विभिन्न आर्थिक परिस्थितियों में व्यापक आर्थिक पहियों का आपसी प्रभाव</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="inflation-rates-growth-dials-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="inflation-rates-growth-dials-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="inflation-rates-growth-dials-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="inflation-rates-growth-dials-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="inflation-rates-growth-dials-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="inflation-rates-growth-dials-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#inflation-rates-growth-dials-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#inflation-rates-growth-dials-hi__blurShadow)"/>
-  </g>
-
-  <g id="inflation-rates-growth-dials-hi__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">तीन आर्थिक पहियों का आपसी प्रभाव</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B">मानक नीतिगत प्रतिक्रियाएँ और समझौते</text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">माँग की अत्यधिक तेज़ी: तीव्र व्यय के कारण उच</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सुस्त गतिविधियाँ: महँगाई लक्ष्य से नीचे; निष</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">आपूर्ति का झटका: कमज़ोर माँग के बावजूद जिंसो</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">माँग की अत्यधिक तेज़ी: ऋण घटाने हेतु केंद्री</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सुस्त गतिविधियाँ: ऋण सस्ता करने हेतु केंद्री</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">आपूर्ति का झटका: दर वृद्धि और नाज़ुक कंपनियो</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">विभिन्न आर्थिक परिस्थितियों में व्यापक आर्थिक पहियों का आपसी प्रभाव</figcaption>
-</figure>
 
 ## गतिमान तीन नियंत्रक
 
@@ -105,35 +47,55 @@ last_reviewed: "2026-12-11"
 
 इस बीच, मानक नीतिगत दर (रेपो दर) भारतीय रिज़र्व बैंक (RBI) की छह सदस्यीय मौद्रिक नीति समिति (MPC) द्वारा निर्धारित की जाती है। MPC संवृद्धि के अनुमानों और महँगाई के आँकड़ों की समीक्षा के लिए प्रति दो माह में बैठक करती है, और एक औपचारिक संकल्प तथा मतदान विवरण जारी करती है। चूँकि महँगाई के आँकड़े मासिक होते हैं, GDP त्रैमासिक होती है, और नीतिगत बैठकें प्रति दो माह में होती हैं, इसलिए विश्लेषक निरंतर अलग-अलग समय-सीमाओं के संकेतकों को मिलाकर देख रहे होते हैं।
 
----
-
-## तीनों आर्थिक पहिए क्या नहीं बता सकते
-
 - **यांत्रिक सोच नीतिगत विलंब की उपेक्षा करती है।** दरों को बढ़ाने या घटाने का प्रभाव उपभोक्ता माँग अथवा कंपनियों के नियुक्ति निर्णयों पर स्पष्ट रूप से दिखने में दो से चार तिमाहियों का समय लगता है।
 - **आपूर्ति के झटके मौद्रिक साधनों से नहीं सुधरते।** जब सब्ज़ियों की आवक गिरती है या जलपोत मार्ग बाधित होते हैं, तो ऊँची ब्याज दरें रातों-रात वैकल्पिक वस्तुएँ नहीं बना सकतीं।
 - **शीर्ष आँकड़े आंतरिक विषमताओं को छिपा लेते हैं।** उच्च GDP संवृद्धि के बीच भी ग्रामीण पारिश्रमिक की वृद्धि मंद रह सकती है या भिन्न आय वर्गों में विवेकाधीन उपभोग असंतुलित हो सकता है।
 - **वैश्विक पूँजी प्रवाह घरेलू योजनाओं को प्रभावित करता है।** अंतर्राष्ट्रीय जिंसों के मूल्य और विदेशी मुद्रा विनिमय दरें घरेलू केंद्रीय बैंकों को स्थानीय माँग की स्थिति पर ध्यान दिए बिना कदम उठाने को विवश कर सकती हैं।
 
----
-
-## नुक्कड़ की चाय दुकान पर वापसी
-
 कार्यालय के सहकर्मियों के भीतर जाते ही राधिका अपनी चाय समाप्त करती है। "ब्याज दरों को पुराने वॉटर हीटर के नियंत्रक की तरह समझो," वह कहती है। "तापमान बढ़ाने से हाथ तुरंत नहीं जलता, और घटाने से पानी उसी पल ठंडा नहीं हो जाता।" कुणाल सहमति में सिर हिलाता है। "अर्थात केवल एक पहिए को देखना अधूरा सच है।"
 
----
+जब आप नीतिगत ब्याज दर के निर्णय के विषय में पढ़ते हैं, तो क्या आप केवल तात्कालिक शीर्षक देख रहे हैं या ऋण लागत के माध्यम से महीनों तक चलने वाली शृंखलाबद्ध प्रतिक्रिया को?
 
-## याद रखने योग्य एक प्रश्न
+महँगाई, ब्याज दरों और संवृद्धि का ऐतिहासिक संबंध यह तो स्पष्ट करता है कि आर्थिक नियंत्रक एक-दूसरे पर कैसे दबाव डालते हैं, किंतु यह भविष्य के बाज़ार परिणामों का कोई निश्चित गणितीय सूत्र नहीं दे सकता।
 
-*जब आप नीतिगत ब्याज दर के निर्णय के विषय में पढ़ते हैं, तो क्या आप केवल तात्कालिक शीर्षक देख रहे हैं या ऋण लागत के माध्यम से महीनों तक चलने वाली शृंखलाबद्ध प्रतिक्रिया को?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** महँगाई, ब्याज दरों और संवृद्धि का ऐतिहासिक संबंध यह तो स्पष्ट करता है कि आर्थिक नियंत्रक एक-दूसरे पर कैसे दबाव डालते हैं, किंतु यह भविष्य के बाज़ार परिणामों का कोई निश्चित गणितीय सूत्र नहीं दे सकता।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">तीन आर्थिक पहियों का आपसी प्रभाव</text>
+    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B">मानक नीतिगत प्रतिक्रियाएँ और समझौते</text>
+    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">माँग की अत्यधिक तेज़ी: तीव्र व्यय के कारण उच</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सुस्त गतिविधियाँ: महँगाई लक्ष्य से नीचे; निष</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">आपूर्ति का झटका: कमज़ोर माँग के बावजूद जिंसो</text></g>
+    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">माँग की अत्यधिक तेज़ी: ऋण घटाने हेतु केंद्री</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सुस्त गतिविधियाँ: ऋण सस्ता करने हेतु केंद्री</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">आपूर्ति का झटका: दर वृद्धि और नाज़ुक कंपनियो</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [संक्षिप्त सारांश पट्टी](/economy/)
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [महँगाई / मुद्रास्फीति](/hi/glossary/#inflation) · [रेपो दर](/hi/glossary/#repo-rate) · [मौद्रिक नीति](/hi/glossary/#monetary-policy) · [सकल घरेलू उत्पाद](/hi/glossary/#gross-domestic-product)
+*विभिन्न आर्थिक परिस्थितियों में व्यापक आर्थिक पहियों का आपसी प्रभाव*

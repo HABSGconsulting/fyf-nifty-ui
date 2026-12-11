@@ -2,73 +2,14 @@
 title: "वार्षिकीकरण: दिनों और महीनों को वार्षिक आँकड़ों में बदलना"
 slug: "annualising-returns-and-volatility"
 description: "दैनिक और मासिक आँकड़े किस प्रकार एक वर्ष के मानक में बदलते हैं, और बाज़ार का उतार-चढ़ाव सीधे गुणा होने के बजाय समय के वर्गमूल के अनुपात में क्यों बढ़ता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/annualising-returns-and-volatility/"
 lang: "hi"
-domain: "concepts"
-track: "Numbers and the Maths of Money"
-level: "foundation"
-prerequisites: []
-also_covers: ["समय के वर्गमूल का नियम (√252)", "दैनिक उतार-चढ़ाव को वार्षिक स्तर पर मापना", "मासिक प्रतिफल को वार्षिक में बदलना"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # वार्षिकीकरण: दिनों और महीनों को वार्षिक आँकड़ों में बदलना
 
-*इस मार्गदर्शिका के अंत तक, आप छोटी अवधि के प्रतिफलों को पूरे वर्ष के पैमाने पर बदलना समझ जाएँगे, और यह भी जान जाएँगे कि उतार-चढ़ाव सीधे गुणा होने के बजाय समय के वर्गमूल के अनुसार क्यों बढ़ता है।*
-
 सुबह की चाय पीते हुए अर्जुन ने मीरा को अपने फ़ोन पर निवेश ऐप दिखाया। "इस लिक्विड फंड ने 30 दिनों में 0.6% का लाभ दिया," वह बोला। "इसे बारह से गुणा करें तो यह वर्ष का 7.2% बैठता है।" मीरा थोड़ा ठिठकी। "क्या धन की वृद्धि ऐसे सीधी रेखा में गुणा होकर चलती है?"
 
 छोटी अवधियों के आँकड़ों को पूरे वर्ष की दर में बदलना कागज़ पर सरल दिखता है, पर वास्तविक प्रतिफल में चक्रवृद्धि जुड़ती है और दिन-प्रतिदिन के बाज़ार झटके एक-दूसरे के प्रभाव को काट देते हैं।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="1.0% दैनिक उतार-चढ़ाव को एक वर्ष के पैमाने पर मापना">
-  <title>1.0% दैनिक उतार-चढ़ाव को एक वर्ष के पैमाने पर मापना</title>
-  <desc>उतार-चढ़ाव सीधे गुणे (252×) के बजाय समय के वर्गमूल (√252) के अनुपात में क्यों बढ़ता है।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="annualising-returns-and-volatility-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="annualising-returns-and-volatility-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="annualising-returns-and-volatility-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="annualising-returns-and-volatility-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="annualising-returns-and-volatility-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="annualising-returns-and-volatility-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#annualising-returns-and-volatility-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#annualising-returns-and-volatility-hi__blurShadow)"/>
-  </g>
-
-  <g id="annualising-returns-and-volatility-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">1.0% दैनिक उतार-चढ़ाव को एक वर्ष के पैमाने पर मापना</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="762" width="198" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">1</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">दैनिक आधार उतार-चढ़ाव</text></g><g><rect x="861" y="762" width="198" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">15.87</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">सही पैमाना (√252 ≈ 15.87×)</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">252</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">त्रुटिपूर्ण सीधा गुणा (252×)</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">उतार-चढ़ाव सीधे गुणे (252×) के बजाय समय के वर्गमूल (√252) के अनुपात में क्यों बढ़ता है।</figcaption>
-</figure>
 
 ## एक समान पैमाने पर तुलना
 
@@ -116,77 +57,56 @@ last_reviewed: "2026-12-10"
 
 **भारतीय शेयर बाज़ार सप्ताहांत और आधिकारिक अवकाशों को छोड़कर वर्ष में लगभग 252 व्यावसायिक सत्रों के लिए खुलते हैं।** शेयरों या इक्विटी म्यूचुअल फंड के दैनिक मूल्य उतार-चढ़ाव को वार्षिक आँकड़े में बदलते समय 252 का ही मानक चलन है। दूसरी ओर, ऋणपत्रों और निश्चित आय वाले साधनों के लिए, जहाँ ब्याज प्रत्येक कैलेंडर दिवस पर जुड़ता है, संस्थाएँ 365 दिनों का उपयोग करती हैं।
 
----
-
-## वार्षिकीकरण की सीमाएँ कहाँ सामने आती हैं
-
 - **अति अल्पकालिक आँकड़ों का अत्यधिक विस्तार।** तीन दिन की हलचल को वार्षिक करने का अर्थ है तुरंत वाले शोर को 80 गुना से अधिक बढ़ा देना, जिससे ऐसे अवास्तविक प्रतिशत बन जाते हैं जिन्हें बनाए रखना असंभव है।
 - **दिनों को पूरी तरह स्वतंत्र मान लेना।** वर्गमूल का नियम यह मानता है कि बाज़ार की प्रत्येक दिन की चाल पिछले दिन से सर्वथा स्वतंत्र है। वास्तविक बाज़ार में घबराहट और उत्साह के काल गुच्छों में आते हैं, जिससे वास्तविक उतार-चढ़ाव पुस्तकीय सूत्र से कहीं अधिक उछल जाता है।
 - **वार्षिकीकृत दर को वास्तविक कमाई समझ लेना।** 10 दिनों में वार्षिकीकृत 12% कमाने का अर्थ बैंक खाते में लगभग 0.3% आना है, पूरा 12% नहीं।
 - **कारोबारी दिनों और कैलेंडर दिनों का भ्रम।** इक्विटी के उतार-चढ़ाव में 252 कारोबारी दिनों के स्थान पर 365 दिन लगाने से वार्षिक जोखिम 20% से अधिक बढ़ा हुआ दिखने लगता है।
 
----
-
-## चाय के विराम पर वापसी
-
 अर्जुन ने चाय की चुस्की समाप्त की और दोबारा गणना की। "तो यदि मेरा फंड एक महीने में 0.6% देता है, तो बारह महीनों में चक्रवृद्धि के साथ यह 7.2% नहीं, वरन लगभग 7.4% बनेगा।" मीरा मुस्कराई। "और यदि कोई तुमसे कहे कि शेयर हर दिन 1% हिलता है, तो उसे 252 से गुणा मत करना। केवल सोलह से गुणा करना।"
 
----
+जब मेरे सामने कोई वार्षिकीकृत आँकड़ा आता है, तो वास्तविक मापन अवधि कितनी छोटी थी, और क्या उसमें जोखिम को समय के वर्गमूल से मापा गया था?
 
-## याद रखने योग्य एक प्रश्न
+वार्षिकीकरण अलग-अलग अवधियों को एक साझा भाषा में लाता अवश्य है, किंतु यह केवल चलने की एक गणितीय गति दर्शाता है, न कि आने वाले महीनों की सुनिश्चित वास्तविकता।
 
-*जब मेरे सामने कोई वार्षिकीकृत आँकड़ा आता है, तो वास्तविक मापन अवधि कितनी छोटी थी, और क्या उसमें जोखिम को समय के वर्गमूल से मापा गया था?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** वार्षिकीकरण अलग-अलग अवधियों को एक साझा भाषा में लाता अवश्य है, किंतु यह केवल चलने की एक गणितीय गति दर्शाता है, न कि आने वाले महीनों की सुनिश्चित वास्तविकता।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">1.0% दैनिक उतार-चढ़ाव को एक वर्ष के पैमाने पर मापना</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="762" width="198" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">1</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">दैनिक आधार उतार-चढ़ाव</text></g><g><rect x="861" y="762" width="198" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">15.87</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">सही पैमाना (√252 ≈ 15.87×)</text></g><g><rect x="1274" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">252</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">त्रुटिपूर्ण सीधा गुणा (252×)</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. दैनिक उतार-चढ़ाव को 252 से गुणा करने के बजाय √252 से गुणा करके वार्षिक क्यों बनाया जाता है?**
-
-- **A.** क्योंकि शेयर बाज़ार 24 घंटे के दिन में केवल कुछ ही घंटों के लिए खुलते हैं
-- **B.** क्योंकि दैनिक लाभ और हानि परस्पर एक-दूसरे के प्रभाव को काटते हैं, जिससे प्रसरण जुड़ता है न कि सीधा मानक विचलन
-- **C.** क्योंकि सेबी (SEBI) के नियम निवेश जोखिम को कम दिखाने के लिए वर्गमूल के उपयोग का निर्देश देते हैं
-- **D.** क्योंकि सप्ताहांत और राष्ट्रीय अवकाशों पर मूल्यों में कोई परिवर्तन नहीं हो सकता
-
-<details><summary>उत्तर देखें</summary>
-
-**B. क्योंकि दैनिक लाभ और हानि परस्पर एक-दूसरे के प्रभाव को काटते हैं, जिससे प्रसरण जुड़ता है न कि सीधा मानक विचलन** — स्वतंत्र दैनिक झटके प्रसरण (मानक विचलन के वर्ग) के रूप में जुड़ते हैं। 252 दिनों के कुल प्रसरण को वापस मानक विचलन में बदलने के लिए 252 का वर्गमूल लिया जाता है।
-
-</details>
-
-**2. किसी निवेश ने एक ही सप्ताह में 2.0% का प्रतिफल दिया। इसे 180% से अधिक का वार्षिकीकृत प्रतिफल बताना क्यों भ्रामक है?**
-
-- **A.** यह मान लेता है कि अत्यंत संक्षिप्त अवधि की गति बिना रुके लगातार 52 सप्ताह तक दोहराई जाएगी
-- **B.** चक्रवृद्धि ब्याज केवल उन निवेशों पर लागू होता है जो तीन वर्ष से अधिक रखे जाते हैं
-- **C.** सप्ताहिक प्रतिफल को नियम अनुसार बारह से बड़ी संख्या से गुणा नहीं किया जा सकता
-- **D.** अल्पकालिक लाभ पर कर अधिक लगता है, जो इस सूत्र को निरस्त कर देता है
-
-<details><summary>उत्तर देखें</summary>
-
-**A. यह मान लेता है कि अत्यंत संक्षिप्त अवधि की गति बिना रुके लगातार 52 सप्ताह तक दोहराई जाएगी** — छोटी अवधि का वार्षिकीकरण किसी आवर्धक लेंस की तरह काम करता है: यह मान लेता है कि अल्पकालिक स्थिति पूरे वर्ष हर सप्ताह बनी रहेगी, जिससे अवास्तविक आँकड़े बनते हैं।
-
-</details>
-
-**3. यदि किसी संपत्ति का मासिक उतार-चढ़ाव 3.0% है, तो उसे वार्षिकीकृत उतार-चढ़ाव में बदलने के लिए अनुमानित गुणक क्या होगा?**
-
-- **A.** 12.00
-- **B.** √12 (लगभग 3.46)
-- **C.** 252.00
-- **D.** √252 (लगभग 15.87)
-
-<details><summary>उत्तर देखें</summary>
-
-**B. √12 (लगभग 3.46)** — क्योंकि वर्ष में 12 महीने होते हैं, इसलिए मासिक उतार-चढ़ाव को वार्षिक बनाने के लिए 12 के वर्गमूल (लगभग 3.46) से गुणा किया जाता है।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **संबंधित मार्गदर्शिकाएँ:** [Implied vs Realised Volatility: What India VIX Actually Measures](/hi/guides/implied-vs-realised-volatility-india-vix/)
-- **शब्दावली:** [वार्षिकीकृत प्रतिफल](/hi/glossary/#annualised-return) · [वार्षिकीकृत उतार-चढ़ाव](/hi/glossary/#annualised-volatility) · [चक्रवृद्धि](/hi/glossary/#compounding) · [मानक विचलन](/hi/glossary/#standard-deviation) · [प्रसरण](/hi/glossary/#variance) · [कारोबारी दिन](/hi/glossary/#trading-days)
+*उतार-चढ़ाव सीधे गुणे (252×) के बजाय समय के वर्गमूल (√252) के अनुपात में क्यों बढ़ता है।*

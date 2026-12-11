@@ -2,73 +2,14 @@
 title: "खर्च अनुपात और लागत: प्रतिफल से क्या कटता है"
 slug: "expense-ratio-and-costs"
 description: "निवेश निधि में लागत कहाँ बैठती है, कुल व्यय अनुपात (TER) एनएवी से हर दिन कैसे कटता है, और समय के साथ शुल्क का छोटा अंतर कैसे चक्रवृद्धि बनता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/expense-ratio-and-costs/"
 lang: "hi"
-domain: "concepts"
-track: "Mutual Fund Basics"
-level: "foundation"
-prerequisites: []
-also_covers: ["कुल व्यय अनुपात (TER)", "समय के साथ निधि शुल्क का प्रभाव", "डायरेक्ट बनाम रेगुलर लागत का खिंचाव"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # खर्च अनुपात और लागत: प्रतिफल से क्या कटता है
 
-*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि निधि की लागत कहाँ कटती है, दैनिक शुल्क कटौती कैसे काम करती है, और दशकों में शुल्क का छोटा अंतर कैसे बड़ा प्रभाव डालता है।*
-
 सुबह की चाय पर, विक्रम अपना म्यूचुअल फंड विवरण देख रहा है। अपनी बहन मीरा से वह कहता है, "मेरी निधि ने पिछले वर्ष 12% दिया, और उन्होंने 1% शुल्क लिया। तो मेरे ₹1 लाख पर ₹1,000 कटे, है ना?" मीरा विवरण देखकर माथा सिकोड़ती है। "मुझे यहाँ कोई भी कटौती या पैसे कटने की प्रविष्टि नहीं दिख रही।"
 
 कोई बिल नहीं आता, और आपके बैंक खाते से कभी पैसे नहीं कटते। आपके द्वारा शेष राशि देखने से पहले ही यह लागत चुपचाप घटा दी जाती है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Ending Wealth After 20 Years (₹1 Lakh Starting Balance)">
-  <title>Ending Wealth After 20 Years (₹1 Lakh Starting Balance)</title>
-  <desc>₹1 लाख के आरंभिक निवेश पर 20 वर्षों में 1.0% शुल्क अंतर का प्रभाव (12% सकल प्रतिफल, केवल समझाने के उद्देश्य से)।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="expense-ratio-and-costs-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="expense-ratio-and-costs-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="expense-ratio-and-costs-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="expense-ratio-and-costs-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="expense-ratio-and-costs-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="expense-ratio-and-costs-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#expense-ratio-and-costs-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#expense-ratio-and-costs-hi__blurShadow)"/>
-  </g>
-
-  <g id="expense-ratio-and-costs-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Ending Wealth After 20 Years (₹1 Lakh Starting Balance)</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">964629</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Zero Cost (12% Net)</text></g><g><rect x="861" y="406" width="198" height="384" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="386" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.15s;">883721</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Fund A: 0.5% Fee (11.5% Net)</text></g><g><rect x="1274" y="470" width="198" height="320" rx="18" fill="#3730A3" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="450" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#3730A3" class="svga-late" style="animation-delay:1.50s;">736623</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Fund B: 1.5% Fee (10.5% Net)</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">₹1 लाख के आरंभिक निवेश पर 20 वर्षों में 1.0% शुल्क अंतर का प्रभाव (12% सकल प्रतिफल, केवल समझाने के उद्देश्य से)।</figcaption>
-</figure>
 
 ## हर दिन चुपचाप कटता भाग
 
@@ -107,89 +48,56 @@ last_reviewed: "2026-12-10"
 
 फंड A और फंड B के बीच 1.0% का वार्षिक अंतर केवल ₹1 लाख के आरंभिक निवेश पर लगभग ₹1,47,098 की खाई बना देता है। अधिक शुल्क ने संभावित कुल संपदा का लगभग 15% भाग समाप्त कर दिया।
 
----
-
-## खर्च अनुपात आपको क्या नहीं बताता
-
 - **शून्य शुल्क का अर्थ शून्य लागत नहीं है।** TER में वह दलाली शुल्क शामिल नहीं होता जो निधि अंतर्निहित शेयर खरीदते या बेचते समय चुकाती है, न ही इसमें प्रतिभूति लेन-देन कर (STT), स्टाम्प शुल्क या निवेशक का पूँजीगत लाभ कर शामिल होता है।
 - **कम खर्च का अर्थ सदा अधिक परिणाम नहीं होता।** 0.2% लागत वाली पैसिव इंडेक्स निधि अपने सूचकांक का अनुसरण करती है, जबकि 1.5% शुल्क लेने वाली सक्रिय निधि प्रबंधक के निर्णयों के आधार पर अपने मानक से उत्तम या कमजोर प्रदर्शन कर सकती है।
 - **TER समय के साथ बदलता रहता है।** संपत्ति का आकार बदलने या व्यावसायिक नीतियों के अनुसार फंड हाउस अपने घोषित खर्च अनुपात में बदलाव करते हैं; आज का कम शुल्क विनियामक सीमाओं के भीतर बाद में बढ़ भी सकता है।
 - **नकद का खिंचाव TER से बाहर रहता है।** यदि कोई निधि नए अवसरों की प्रतीक्षा में नकद रखती है, तो उछाल के बाज़ार में वह नकद निवेशित शेयरों की तुलना में कम कमाता है, जिससे प्रतिफल पर एक शांत खिंचाव आता है जो TER अनुपात में नहीं दिखता।
 
----
-
-## वापस बालकनी पर
-
 मीरा जालस्थल पर दैनिक NAV की गणना की ओर संकेत करती है। "पैसे कटने का कोई संदेश इसलिए नहीं आता क्योंकि फंड हाउस भाव निश्चित करने से पहले हर लाख पर प्रतिदिन ₹2.74 काट लेता है।" विक्रम रुकता है। "तो बीस वर्षों में, वह 1% का अंतर लाखों रुपये की खोई हुई वृद्धि में बदल जाता है।" मीरा सहमति में सिर हिलाती है। "लागत भी प्रतिफल की तरह ही निर्दयता से चक्रवृद्धि बनती है।"
 
----
+यह निधि मेरे शेष धन में से प्रतिदिन कितना काट रही है, और मेरी निवेश अवधि के दौरान यह शुल्क चक्रवृद्धि होकर कितना बन जाएगा?
 
-## याद रखने योग्य एक प्रश्न
+खर्च अनुपात आपकी संपत्ति से कटने वाली परिचालन लागत को मापता है, किंतु यह अनुमान नहीं लगा सकता कि किसी फंड प्रबंधक के निर्णय उच्च शुल्क की भरपाई करने जितना मूल्य बना पाएंगे या नहीं।
 
-*यह निधि मेरे शेष धन में से प्रतिदिन कितना काट रही है, और मेरी निवेश अवधि के दौरान यह शुल्क चक्रवृद्धि होकर कितना बन जाएगा?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** खर्च अनुपात आपकी संपत्ति से कटने वाली परिचालन लागत को मापता है, किंतु यह अनुमान नहीं लगा सकता कि किसी फंड प्रबंधक के निर्णय उच्च शुल्क की भरपाई करने जितना मूल्य बना पाएंगे या नहीं।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Ending Wealth After 20 Years (₹1 Lakh Starting Balance)</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">964629</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Zero Cost (12% Net)</text></g><g><rect x="861" y="406" width="198" height="384" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="386" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.15s;">883721</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Fund A: 0.5% Fee (11.5% Net)</text></g><g><rect x="1274" y="470" width="198" height="320" rx="18" fill="#3730A3" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="450" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#3730A3" class="svga-late" style="animation-delay:1.50s;">736623</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Fund B: 1.5% Fee (10.5% Net)</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. निवेशक के म्यूचुअल फंड शेष से कुल व्यय अनुपात (TER) कैसे काटा जाता है?**
-
-- **A.** निवेशक के बैंक खाते में वार्षिक कटौती का बिल भेजकर
-- **B.** दैनिक रूप से बाँटकर और प्रत्येक शाम NAV घोषित होने से पहले सीधे निधि की संपत्ति से घटाकर
-- **C.** केवल फंड यूनिट की वापसी (रिडेम्पशन) के समय कटौती करके
-- **D.** केवल त्रैमासिक लाभांश भुगतानों से काटकर
-
-<details><summary>उत्तर देखें</summary>
-
-**B. दैनिक रूप से बाँटकर और प्रत्येक शाम NAV घोषित होने से पहले सीधे निधि की संपत्ति से घटाकर** — TER एक वार्षिक आँकड़ा है जिसे दैनिक भागों में विभाजित किया जाता है और प्रत्येक शाम नेट एसेट वैल्यू (NAV) प्रकाशित होने से पहले सीधे निवेश संग्रह से घटा लिया जाता है।
-
-</details>
-
-**2. एक ही म्यूचुअल फंड की डायरेक्ट योजना और रेगुलर योजना में संरचनात्मक अंतर क्या है?**
-
-- **A.** डायरेक्ट योजना में रेगुलर योजना की तुलना में अलग कंपनियों के शेयर होते हैं
-- **B.** डायरेक्ट योजना में कोई वितरक कमीशन नहीं होता, जिससे इसका TER कम होता है
-- **C.** रेगुलर योजना का प्रबंधन किसी अन्य पोर्टफोलियो प्रबंधक द्वारा किया जाता है
-- **D.** डायरेक्ट योजना कानूनी रूप से न्यूनतम वार्षिक प्रतिफल की गारंटी देती है
-
-<details><summary>उत्तर देखें</summary>
-
-**B. डायरेक्ट योजना में कोई वितरक कमीशन नहीं होता, जिससे इसका TER कम होता है** — दोनों योजनाएँ पूरी तरह एक जैसे निवेश संग्रह में निवेश करती हैं; रेगुलर योजना का TER अधिक होता है क्योंकि इसमें नियमित वितरक कमीशन जुड़ा होता है।
-
-</details>
-
-**3. म्यूचुअल फंड के प्रकाशित कुल व्यय अनुपात से आम तौर पर कौन सी लागत बाहर रखी जाती है?**
-
-- **A.** रजिस्ट्रार और ट्रांसफर एजेंट शुल्क
-- **B.** प्रतिभूतियों की सुरक्षित देखरेख के लिए कस्टोडियन शुल्क
-- **C.** शेयरों की खरीद-बिक्री के समय लगने वाला दलाली और लेन-देन प्रभार
-- **D.** निवेश प्रबंधन और सलाहकार शुल्क
-
-<details><summary>उत्तर देखें</summary>
-
-**C. शेयरों की खरीद-बिक्री के समय लगने वाला दलाली और लेन-देन प्रभार** — शेयरों के लेन-देन के समय चुकाई गई दलाली और प्रतिभूति लेन-देन कर व्यापार लागत में शामिल होते हैं और प्रकाशित TER से बाहर रहते हैं।
-
-</details>
-
-**4. बीस वर्षों में 1% वार्षिक शुल्क का अंतर कुल संपदा में 1% से कहीं अधिक बड़ा अंतर क्यों पैदा करता है?**
-
-- **A.** क्योंकि फंड हर पाँच वर्ष में अपना घोषित शुल्क दोगुना कर देते हैं
-- **B.** क्योंकि शुल्क के रूप में कटी धनराशि दशकों की चक्रवृद्धि वृद्धि से वंचित रह जाती है
-- **C.** क्योंकि निकास शुल्क (एग्जिट लोड) प्रत्येक महीने जुड़ता जाता है
-- **D.** क्योंकि बाज़ार में गिरावट आने पर रेगुलर योजनाओं पर दंडात्मक शुल्क लगता है
-
-<details><summary>उत्तर देखें</summary>
-
-**B. क्योंकि शुल्क के रूप में कटी धनराशि दशकों की चक्रवृद्धि वृद्धि से वंचित रह जाती है** — जब शुल्क शीघ्र काट लिया जाता है, तो आप न केवल वह मूलधन गँवाते हैं वरन वह सारी भविष्य की चक्रवृद्धि वृद्धि भी खो देते हैं जो वह धन बची हुई अवधि में बना सकता था।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [कुल व्यय अनुपात (TER)](/hi/glossary/#total-expense-ratio) · [नेट एसेट वैल्यू (NAV)](/hi/glossary/#net-asset-value) · [डायरेक्ट प्लान](/hi/glossary/#direct-plan) · [रेगुलर प्लान](/hi/glossary/#regular-plan) · [नकद का खिंचाव (Cash Drag)](/hi/glossary/#cash-drag)
+*₹1 लाख के आरंभिक निवेश पर 20 वर्षों में 1.0% शुल्क अंतर का प्रभाव (12% सकल प्रतिफल, केवल समझाने के उद्देश्य से)।*

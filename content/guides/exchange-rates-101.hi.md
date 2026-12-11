@@ -2,75 +2,16 @@
 title: "विनिमय दर 101: मुद्रा जोड़े को कैसे समझें"
 slug: "exchange-rates-101"
 description: "USD/INR का क्या अर्थ है, बढ़ता भाव रुपये की दुर्बलता क्यों दर्शाता है, और अंतर-बैंक बाजार में माँग और आपूर्ति मिलकर यह दर कैसे निश्चित करते हैं।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/exchange-rates-101/"
 lang: "hi"
-domain: "concepts"
-track: "Economy and Regulation Basics"
-level: "foundation"
-prerequisites: []
-also_covers: ["USD/INR भाव को पढ़ना", "रुपये की मूल्यवृद्धि बनाम मूल्यह्रास", "मुद्रा विनिमय दर में बदलाव कैसे होता है"]
-terminal_section: "मार्गदर्शिकाएँ"
-terminal_anchor: "/guides/"
-last_reviewed: "2026-12-10"
 ---
 
 # विनिमय दर 101: मुद्रा जोड़े को कैसे समझें
-
-*इस मार्गदर्शिका के अंत तक, आप समझ सकेंगे कि USD/INR जैसे मुद्रा जोड़े को कैसे पढ़ा जाए, बढ़ता हुआ भाव रुपये की कमजोरी क्यों दर्शाता है, और बाज़ार इस विनिमय दर को किस प्रकार निर्धारित करता है।*
 
 देव विदेश से आए एक सॉफ्टवेयर बिल का भुगतान करते हुए सिर उठाता है। "USD/INR 82 से बढ़कर 84 हो गया (*केवल उदाहरण के लिए*)," वह मीरा से कहता है। "संख्या बढ़ गई है, तो इसका अर्थ है कि रुपया दृढ़ हुआ है, ठीक है ना?"
 
 मीरा सिर हिलाती है। "संख्या का बढ़ना वास्तव में यह दर्शाता है कि हमारा रुपया कमजोर हुआ है।"
 
 दैनिक जीवन की समझ कहती है कि बढ़ता हुआ अंक अधिक शक्ति का प्रमाण है। किंतु विदेशी मुद्रा विनिमय में, इस वृद्धि का अर्थ है कि आपको केवल एक डॉलर प्राप्त करने के लिए अब अधिक रुपये देने होंगे।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="USD/INR के 82 से 84 होने पर $100 की खरीद पर प्रभाव">
-  <title>USD/INR के 82 से 84 होने पर $100 की खरीद पर प्रभाव</title>
-  <desc>USD/INR के भाव में, दर बढ़ने का अर्थ है प्रत्येक डॉलर के लिए अधिक रुपये चुकाना, जबकि दर घटने का अर्थ है कम रुपये चुकाना (*केवल उदाहरण के लिए*)।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="exchange-rates-101-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="exchange-rates-101-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="exchange-rates-101-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="exchange-rates-101-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="exchange-rates-101-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="exchange-rates-101-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#exchange-rates-101-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#exchange-rates-101-hi__blurShadow)"/>
-  </g>
-
-  <g id="exchange-rates-101-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">USD/INR के 82 से 84 होने पर $100 की खरीद पर प्रभाव</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="380" width="198" height="410" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="360" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">8200</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">USD/INR = 82 पर</text></g><g><rect x="861" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">8400</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">USD/INR = 84 पर</text></g><g><rect x="1274" y="390" width="198" height="400" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="370" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">8000</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">USD/INR = 80 पर</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">USD/INR के भाव में, दर बढ़ने का अर्थ है प्रत्येक डॉलर के लिए अधिक रुपये चुकाना, जबकि दर घटने का अर्थ है कम रुपये चुकाना (*केवल उदाहरण के लिए*)।</figcaption>
-</figure>
 
 ## आधार और उद्धरण: एक मुद्रा जोड़े की संरचना
 
@@ -123,18 +64,10 @@ last_reviewed: "2026-12-10"
 
 इस अंतर को समझना विदेशी बैंक खातों के विवरण में अप्रत्याशित झटकों से बचाता है। जब आप बाज़ार में कोई बदलाव न होने पर भी मुद्रा को एक रूप से दूसरे रूप में और फिर वापस बदलते हैं, तो केवल इस खरीद-बिक्री के अंतर की लागत के कारण ही आपके पास कम रुपये बचते हैं।
 
----
-
-## कहाँ भ्रमित करता है यह भाव
-
 - **मुद्रा के मूल्यह्रास को आर्थिक कमजोरी मान लेना।** कमजोर मुद्रा आयात और विदेश यात्रा को महँगा बना देती है, किंतु यह घरेलू निर्यात को विदेशों में सस्ता और प्रतिस्पर्धी बना देती है। दृढ़ मुद्रा इसके विपरीत प्रभाव डालती है।
 - **थोक स्क्रीन दरों को खुदरा विनिमय मूल्यों के साथ मिला देना।** स्क्रीन पर दिखने वाली दर अंतर-बैंक औसत होती है। खुदरा ग्राहक अतिरिक्त अंतर, कार्ड शुल्क या प्रेषण कमीशन के रूप में अधिक लागत चुकाते हैं।
 - **मुद्रा जोड़े के केवल एक पहलू पर ध्यान देना।** जब USD/INR में उतार-चढ़ाव आता है, तो यह बदलाव घरेलू मुद्रास्फीति, अमेरिकी ब्याज दरों में बदलाव या डॉलर की व्यापक वैश्विक माँग के कारण हो सकता है।
 - **यह मान लेना कि जोड़े को उलट देने पर भी भाव उसी तरह काम करेगा।** यदि इसे INR/USD के रूप में लिखा जाए, तो 1 रुपये का मूल्य लगभग 0.0119 डॉलर होगा। उस उल्टे स्वरूप में, बढ़ती हुई संख्या का अर्थ दृढ़ रुपया होगा। सदा यह पहचानें कि कौन सी मुद्रा पहले लिखी है।
-
----
-
-## वापस स्क्रीन की ओर
 
 देव अपनी स्क्रीन की ओर फिर से देखता है। "तो 82 के स्थान पर 84 होने से, मेरा 100 डॉलर का बिल ₹8,200 से बढ़कर ₹8,400 हो गया।"
 
@@ -142,74 +75,49 @@ last_reviewed: "2026-12-10"
 
 देव मुस्कुराता है। "स्क्रीन पर बड़ा अंक दिख रहा है, किंतु मेरे खाते में क्रय शक्ति घट गई है।"
 
----
+जब किसी मुद्रा का भाव बदलता है, तो आधार स्थान पर कौन सी मुद्रा है, और इसके लिए अधिक भुगतान किसे करना पड़ रहा है?
 
-## याद रखने योग्य एक प्रश्न
+विनिमय दर राष्ट्रीय समृद्धि का कोई सीधा अंक-पत्र होने के बजाय सीमा-पार व्यापार और पूँजी प्रवाह के संतुलन को दर्शाती है।
 
-*जब किसी मुद्रा का भाव बदलता है, तो आधार स्थान पर कौन सी मुद्रा है, और इसके लिए अधिक भुगतान किसे करना पड़ रहा है?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** विनिमय दर राष्ट्रीय समृद्धि का कोई सीधा अंक-पत्र होने के बजाय सीमा-पार व्यापार और पूँजी प्रवाह के संतुलन को दर्शाती है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">USD/INR के 82 से 84 होने पर $100 की खरीद पर प्रभाव</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="380" width="198" height="410" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="360" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">8200</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">USD/INR = 82 पर</text></g><g><rect x="861" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">8400</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">USD/INR = 84 पर</text></g><g><rect x="1274" y="390" width="198" height="400" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="370" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.50s;">8000</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">USD/INR = 80 पर</text></g>
+  </g>
+</svg>
 
----
-
-## अपनी समझ परखें
-
-**1. यदि USD/INR का भाव 83.00 से बढ़कर 85.00 हो जाता है, तो रुपये के साथ क्या हुआ?**
-
-- **A.** रुपये का मूल्य बढ़ गया क्योंकि संख्यात्मक मान बढ़ गया है।
-- **B.** रुपये का मूल्यह्रास हुआ क्योंकि प्रत्येक अमेरिकी डॉलर खरीदने के लिए अब अधिक रुपये चाहिए।
-- **C.** रुपया अपरिवर्तित रहा क्योंकि केवल डॉलर में बदलाव हुआ है।
-- **D.** विदेश में रुपये की क्रय शक्ति ₹2 प्रति डॉलर बढ़ गई।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. रुपये का मूल्यह्रास हुआ क्योंकि प्रत्येक अमेरिकी डॉलर खरीदने के लिए अब अधिक रुपये चाहिए।** — USD/INR के भाव में, USD आधार मुद्रा (1 इकाई) है और INR उद्धरण मुद्रा है। जब यह संख्या बढ़ती है, तो 1 USD खरीदने के लिए अधिक रुपये देने पड़ते हैं, जिसका अर्थ है कि रुपये ने अपनी क्रय शक्ति खो दी है (मूल्यह्रास हुआ)।
-
-</details>
-
-**2. EUR/INR मुद्रा जोड़े में कौन सी मुद्रा आधार मुद्रा है?**
-
-- **A.** भारतीय रुपया (INR)
-- **B.** दोनों मुद्राएँ समान रूप से
-- **C.** यूरो (EUR)
-- **D.** अमेरिकी डॉलर (USD) एक अंतर्निहित मध्यस्थ के रूप में
-
-<details><summary>उत्तर देखें</summary>
-
-**C. यूरो (EUR)** — किसी भी मानक मुद्रा जोड़े के प्रारूप (आधार/उद्धरण) में, पहले लिखी जाने वाली मुद्रा आधार मुद्रा होती है, जो 1 इकाई को दर्शाती है।
-
-</details>
-
-**3. जब अंतर-बैंक दर 84.00 है, तो कोई खुदरा बैंक आपसे 1 अमेरिकी डॉलर के लिए ₹85.50 क्यों लेता है?**
-
-- **A.** अंतर-बैंक दर पिछले वर्ष का एक पुराना सरकारी आँकड़ा है।
-- **B.** बैंक अपना बिक्री भाव बता रहा है, जिसमें परिचालन लागत और व्यापारी लाभ को पूरा करने के लिए थोक अंतर-बैंक दर के ऊपर एक स्प्रेड जुड़ा होता है।
-- **C.** केंद्रीय बैंक के नियमों के अनुसार सभी खुदरा लेन-देन पर ₹1.50 का अनिवार्य निश्चित कर लगाना आवश्यक है।
-- **D.** खुदरा विदेशी मुद्रा लेन-देन का वैश्विक माँग और आपूर्ति से कोई संबंध नहीं होता।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. बैंक अपना बिक्री भाव बता रहा है, जिसमें परिचालन लागत और व्यापारी लाभ को पूरा करने के लिए थोक अंतर-बैंक दर के ऊपर एक स्प्रेड जुड़ा होता है।** — स्क्रीन पर दिखने वाला मूल्य थोक अंतर-बैंक मध्य-दर होता है। खुदरा संस्थान 'बिक्री भाव' पर विदेशी मुद्रा बेचते हैं, जिसमें परिचालन व्यय, तरलता जोखिम और शुल्क को पूरा करने के लिए खरीद-बिक्री भाव का अंतर जुड़ा होता है।
-
-</details>
-
-**4. USD में बिल किए जाने वाले इलेक्ट्रॉनिक पुर्जों का आयात करने वाले किसी भारतीय व्यवसाय को रुपये का मूल्यह्रास सामान्यतः कैसे प्रभावित करता है?**
-
-- **A.** यह उन विदेशी पुर्जों को खरीदने की रुपये में लागत बढ़ा देता है।
-- **B.** यह उन विदेशी पुर्जों को खरीदने की रुपये में लागत घटा देता है।
-- **C.** यह विदेशी मुद्रा लेन-देन की आवश्यकता को पूरी तरह समाप्त कर देता है।
-- **D.** इसका कोई प्रभाव नहीं पड़ता क्योंकि पुर्जों के अनुबंध स्थायी रूप से विनिमय दरों से सुरक्षित होते हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. यह उन विदेशी पुर्जों को खरीदने की रुपये में लागत बढ़ा देता है।** — क्योंकि आयातक रुपये में आय अर्जित करता है किंतु उसे आपूर्तिकर्ताओं को अमेरिकी डॉलर में भुगतान करना पड़ता है, इसलिए उच्च USD/INR विनिमय दर का अर्थ है कि बिल में लिखे प्रत्येक डॉलर के लिए अधिक रुपये खर्च करने होंगे।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [आधार मुद्रा (बेस करेंसी)](/hi/glossary/#base-currency) · [उद्धरण मुद्रा (कोट करेंसी)](/hi/glossary/#quote-currency) · [मुद्रा मूल्यह्रास](/hi/glossary/#currency-depreciation) · [मुद्रा मूल्यवृद्धि](/hi/glossary/#currency-appreciation) · [खरीद-बिक्री भाव का अंतर](/hi/glossary/#bid-ask-spread) · [अंतर-बैंक दर](/hi/glossary/#interbank-rate)
+*USD/INR के भाव में, दर बढ़ने का अर्थ है प्रत्येक डॉलर के लिए अधिक रुपये चुकाना, जबकि दर घटने का अर्थ है कम रुपये चुकाना (*केवल उदाहरण के लिए*)।*

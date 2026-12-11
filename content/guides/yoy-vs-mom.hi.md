@@ -2,73 +2,14 @@
 title: "वर्ष-दर-वर्ष बनाम माह-दर-माह: तुलना करने के दो दृष्टिकोण"
 slug: "yoy-vs-mom"
 description: "एक ही आर्थिक आँकड़ा दो अलग-अलग वृद्धि दरें क्यों दर्शाता है, और यह कैसे समझें कि कोई आँकड़ा दीर्घकालिक झुकाव दिखा रहा है या अल्पकालिक गति।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/yoy-vs-mom/"
 lang: "hi"
-domain: "data"
-track: "Reading Economic Data"
-level: "foundation"
-prerequisites: []
-also_covers: ["वर्ष-दर-वर्ष वृद्धि दर", "माह-दर-माह क्रमिक बदलाव", "वार्षिक बनाम मासिक आँकड़ों की तुलना"]
-terminal_section: "मुद्रास्फीति, आर्थिक वृद्धि"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-10"
 ---
 
 # वर्ष-दर-वर्ष बनाम माह-दर-माह: तुलना करने के दो दृष्टिकोण
 
-*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि एक ही आर्थिक विवरण एक ही समय पर सकारात्मक और नकारात्मक दोनों प्रकार की वृद्धि क्यों दिखा सकता है, और किस पैमाने को कब देखना चाहिए।*
-
 कार्यालय की रसोई में, मीरा सुबह के एक समाचार की ओर संकेत करती है: "नवंबर में कारों की बिक्री 14% उछली।" उसके पास की मेज पर बैठा विक्रम अपने फोन को देखकर भौंहें सिकोड़ता है: "एक अन्य विवरण कह रहा है कि नवंबर में वाहनों की बिक्री 5% गिरी है।" दोनों शीर्षक उसी महीने में उसी विनिर्माता के बारे में बात कर रहे हैं।
 
 दोनों में से कोई भी शीर्षक छपाई की भूल नहीं है। एक नवंबर की तुलना पिछले वर्ष के नवंबर से करता है, जबकि दूसरा नवंबर की तुलना ठीक पहले वाले अक्टूबर से करता है।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="Same Month, Two Different Rulers">
-  <title>Same Month, Two Different Rulers</title>
-  <desc>एक ही मासिक आँकड़ा इस बात पर निर्भर करते हुए कैसे विपरीत वृद्धि दरें दिखाता है कि वह एक महीने पीछे देख रहा है या बारह महीने।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="yoy-vs-mom-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="yoy-vs-mom-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="yoy-vs-mom-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="yoy-vs-mom-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="yoy-vs-mom-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="yoy-vs-mom-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#yoy-vs-mom-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#yoy-vs-mom-hi__blurShadow)"/>
-  </g>
-
-  <g id="yoy-vs-mom-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Same Month, Two Different Rulers</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">14</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Year-on-Year (vs Nov Year 1)</text></g><g><rect x="1160" y="762" width="220" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">-5</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Month-on-Month (vs Oct Year 2)</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">एक ही मासिक आँकड़ा इस बात पर निर्भर करते हुए कैसे विपरीत वृद्धि दरें दिखाता है कि वह एक महीने पीछे देख रहा है या बारह महीने।</figcaption>
-</figure>
 
 ## एक ही नाप के लिए दो अलग पैमाने
 
@@ -115,66 +56,57 @@ YoY पूरे व्यावसायिक चक्र के व्या
 
 इसके विपरीत, केवल क्रमिक माह-दर-माह आँकड़ों पर निर्भर रहने से आप सामान्य सांख्यिकीय शोर, कैलेंडर की विसंगतियों और अस्थायी ऋतु की घटनाओं के भ्रम में फँस सकते हैं। जब विश्लेषक यह जानना चाहते हैं कि क्या अर्थव्यवस्था इसी समय गति पकड़ रही है, तो वे ऐसे माह-दर-माह आँकड़ों को देखते हैं जिनसे मौसमी प्रभावों को हटा दिया गया हो। जब वे यह समझना चाहते हैं कि क्या दीर्घकालिक पथ सुदृढ़ है, तो वे वर्ष-दर-वर्ष रुझानों की जाँच करते हैं।
 
----
-
-## दोनों पैमाने कहाँ भटकाते हैं
-
 - **आधार प्रभाव (बेस इफेक्ट)।** YoY में दिखने वाला भारी उछाल प्रायः वर्तमान की असाधारण शक्ति के बजाय बारह महीने पहले के असामान्य रूप से गिरे हुए आधार को दर्शाता है। एक कारखाना जो पिछले वर्ष अस्थायी रख-रखाव के कारण बंद था और जिसमें लगभग कोई उत्पादन नहीं हुआ, वह इस वर्ष सामान्य परिचालन पर भी तीन अंकों की YoY वृद्धि दिखाएगा।
 - **कैलेंडर का खिसकना।** दिवाली या नवरात्रि जैसे बड़े त्यौहार हर वर्ष अक्टूबर और नवंबर के बीच खिसकते रहते हैं। यदि पिछले वर्ष त्यौहार नवंबर में था और इस वर्ष अक्टूबर में आ गया, तो नवंबर की YoY तुलना अस्वाभाविक रूप से दुर्बल दिखाई देगी।
 - **मासिक उतार-चढ़ाव को वार्षिक मान लेना।** किसी एक महीने की +1.0% की MoM वृद्धि को 12 से गुणा करके "12% वार्षिक दर" का दावा करना अल्पकालिक हलचल, अस्थायी माल निकासी और भावों के तुरंत वाले उछाल को भ्रामक दीर्घकालिक अनुमान बना देता है।
-
----
-
-## कार्यालय की रसोई में वापसी
 
 मीरा विक्रम को बिक्री की तालिका दिखाती है। "तो दोनों शीर्षक अपने स्थान पर उचित थे," वह कहती है। "पिछले वर्ष के आधार की तुलना में नवंबर में 14% की वृद्धि हुई, किंतु अक्टूबर की त्योहारी भीड़ के बाद इसमें 5% की गिरावट भी आई।"
 
 विक्रम सिर हिलाता है। "एक ने वार्षिक स्वास्थ्य को मापा, और दूसरे ने दिवाली के बाद की सुस्ती को।"
 
----
+जब कोई आर्थिक शीर्षक किसी बड़े उछाल की सूचना देता है, तो क्या वह पिछले महीने से तुलना कर रहा है या पिछले वर्ष से?
 
-## याद रखने योग्य एक प्रश्न
+वर्ष-दर-वर्ष और माह-दर-माह तुलनाएँ यह स्पष्ट करती हैं कि दो अलग-अलग समयावधियों में कोई आँकड़ा कैसे बदला, किंतु इनमें से कोई भी पैमाना यह अनुमान नहीं लगा सकता कि यह दिशा अगली तिमाही में भी बनी रहेगी या नहीं।
 
-*जब कोई आर्थिक शीर्षक किसी बड़े उछाल की सूचना देता है, तो क्या वह पिछले महीने से तुलना कर रहा है या पिछले वर्ष से?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** वर्ष-दर-वर्ष और माह-दर-माह तुलनाएँ यह स्पष्ट करती हैं कि दो अलग-अलग समयावधियों में कोई आँकड़ा कैसे बदला, किंतु इनमें से कोई भी पैमाना यह अनुमान नहीं लगा सकता कि यह दिशा अगली तिमाही में भी बनी रहेगी या नहीं।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">Same Month, Two Different Rulers</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B"></text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="540" y="370" width="220" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="650" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">14</text><text x="650" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Year-on-Year (vs Nov Year 1)</text></g><g><rect x="1160" y="762" width="220" height="28" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.90s;"/><text x="1270" y="742" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:1.15s;">-5</text><text x="1270" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">Month-on-Month (vs Oct Year 2)</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [मुद्रास्फीति, आर्थिक वृद्धि](/economy/)
-
----
-
-## अपनी समझ परखें
-
-**1. कोई कंपनी उसी नवंबर माह में 14% की वर्ष-दर-वर्ष बढ़त और साथ ही 5% की माह-दर-माह गिरावट क्यों दर्ज कर सकती है?**
-
-- **A.** लेखा विभाग ने नवंबर के मध्य में अपनी वित्तीय गणना की मुद्रा बदल दी।
-- **B.** नवंबर की बिक्री पिछले नवंबर के स्तर से आगे निकल गई, किंतु पिछले महीने के त्योहारी शिखर से कम रही।
-- **C.** वर्ष-दर-वर्ष आँकड़े कंपनी के ऋण को स्वतः हटा देते हैं जबकि क्रमिक आँकड़े इसे बनाए रखते हैं।
-- **D.** माह-दर-माह आँकड़ों में निर्यात शामिल होता है जबकि वर्ष-दर-वर्ष आँकड़े केवल घरेलू बिक्री की गणना करते हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**B. नवंबर की बिक्री पिछले नवंबर के स्तर से आगे निकल गई, किंतु पिछले महीने के त्योहारी शिखर से कम रही।** — वर्ष-दर-वर्ष तुलना नवंबर की तुलना एक वर्ष पहले के उसी महीने से करती है, जो दीर्घकालिक व्यापार विस्तार को दर्शाती है। माह-दर-माह तुलना नवंबर की क्रमिक तुलना अक्टूबर से करती है, जिसमें अल्पकालिक त्योहारी उछाल देखा गया था।
-
-</details>
-
-**2. किसी उद्योग की स्थिति का मूल्यांकन करने के लिए केवल सीधे माह-दर-माह आँकड़ों पर निर्भर रहने का मुख्य संकट क्या है?**
-
-- **A.** यह सामान्य मौसमी चक्रों (जैसे वर्षा ऋतु में निर्माण कार्यों का रुकना या छुट्टियों में माँग बढ़ना) को वास्तविक आर्थिक बदलाव समझने की भूल कर बैठता है।
-- **B.** यह मूल्य में होने वाले सभी परिवर्तनों की उपेक्षा करता है और केवल उत्पादित इकाइयों की संख्या देखता है।
-- **C.** इसकी गणितीय गणना तब तक नहीं हो सकती जब तक पिछले वर्ष का पूर्ण लेखा-परीक्षण समाप्त न हो जाए।
-- **D.** प्रमुख सांख्यिकीय संस्थाएँ इसे अनिवार्य रूप से तीन वर्ष की देरी के साथ प्रकाशित करती हैं।
-
-<details><summary>उत्तर देखें</summary>
-
-**A. यह सामान्य मौसमी चक्रों (जैसे वर्षा ऋतु में निर्माण कार्यों का रुकना या छुट्टियों में माँग बढ़ना) को वास्तविक आर्थिक बदलाव समझने की भूल कर बैठता है।** — निकटवर्ती महीनों के बीच क्रमिक तुलनाएँ त्योहारी खरीदारी के समय या ऋतु के कारण काम धीमा होने जैसे अनुमानित वार्षिक चक्रों को ध्यान में नहीं रखतीं।
-
-</details>
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [वर्ष-दर-वर्ष (YoY)](/hi/glossary/#year-on-year) · [माह-दर-माह (MoM)](/hi/glossary/#month-on-month) · [आधार प्रभाव](/hi/glossary/#base-effect) · [मौसमी प्रभाव](/hi/glossary/#seasonality) · [क्रमिक वृद्धि](/hi/glossary/#sequential-growth)
+*एक ही मासिक आँकड़ा इस बात पर निर्भर करते हुए कैसे विपरीत वृद्धि दरें दिखाता है कि वह एक महीने पीछे देख रहा है या बारह महीने।*

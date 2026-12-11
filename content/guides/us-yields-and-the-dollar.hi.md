@@ -2,73 +2,14 @@
 title: "अमेरिकी यील्ड और डॉलर: दो वैश्विक संकेतक"
 slug: "us-yields-and-the-dollar"
 description: "समझें कि अमेरिकी 10-वर्षीय ट्रेजरी यील्ड और अमेरिकी डॉलर सूचकांक किस प्रकार वैश्विक तरलता, पूँजी के प्रवाह और उभरते बाज़ारों की ऋण लागत को आकार देते हैं।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/us-yields-and-the-dollar/"
 lang: "hi"
-domain: "data"
-track: "Global Context"
-level: "applied"
-prerequisites: []
-also_covers: ["अमेरिकी 10-वर्षीय ट्रेजरी यील्ड", "अमेरिकी डॉलर सूचकांक (DXY) की व्याख्या", "उभरते बाज़ारों की वित्तीय स्थितियाँ"]
-terminal_section: "वैश्विक संदर्भ"
-terminal_anchor: "/economy/"
-last_reviewed: "2026-12-11"
 ---
 
 # अमेरिकी यील्ड और डॉलर: दो वैश्विक संकेतक
 
-*इस मार्गदर्शिका को पूरा पढ़ने के बाद आप समझ जाएँगे कि अमेरिकी 10-वर्षीय यील्ड और अमेरिकी डॉलर सूचकांक वैश्विक ऋण स्थितियों को कैसे दर्शाते हैं, और उभरते बाज़ार इन पर पैनी दृष्टि क्यों रखते हैं।*
-
 दोपहर के भोजन पर करन वित्तीय समाचार टर्मिनल की ओर संकेत करता है। "हर कोई अमेरिकी सरकारी ऋणपत्र के प्रतिफल और मुद्राओं की एक टोकरी को लेकर इतना चिंतित क्यों रहता है? हम तो भारतीय कंपनियों में निवेश करते हैं, अमेरिकी ऋण में नहीं।" राधिका चमकती स्क्रीन पर दृष्टि डालते हुए कहती है: "क्योंकि जब विश्व की आरक्षित मुद्रा में ऋण लेने की लागत बढ़ती है, तो पूँजी बाहर जाना बंद कर देती है।"
 
 वॉशिंगटन के उधारी मानक में आने वाला बदलाव मुंबई के बॉन्ड प्रतिफल, आयात बिल और इक्विटी प्रवाह तक पहुँच जाता है। इन वैश्विक पैमानों की अनदेखी करने पर घरेलू बाज़ार में होने वाले बड़े उतार-चढ़ाव समझ से परे लगने लगते हैं।
-
----
-
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;" role="img" aria-label="उभरते बाज़ार का यील्ड स्प्रेड बफ़र">
-  <title>उभरते बाज़ार का यील्ड स्प्रेड बफ़र</title>
-  <desc>यील्ड स्प्रेड अंतर: अमेरिकी दरों में बदलाव कैसे उभरते बाज़ार की संपत्तियों के लिए जोखिम प्रीमियम सुरक्षा को बदल देता है।</desc>
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="us-yields-and-the-dollar-hi__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="us-yields-and-the-dollar-hi__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="us-yields-and-the-dollar-hi__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="us-yields-and-the-dollar-hi__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="us-yields-and-the-dollar-hi__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  
-  <g id="us-yields-and-the-dollar-hi__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#us-yields-and-the-dollar-hi__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#us-yields-and-the-dollar-hi__blurShadow)"/>
-  </g>
-
-  <g id="us-yields-and-the-dollar-hi__panel" class="svga-rise">
-    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">उभरते बाज़ार का यील्ड स्प्रेड बफ़र</text>
-    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B">अमेरिकी ट्रेजरी के ऊपर यील्ड स्प्रेड का निदर्शी तुलनात्मक विवरण</text>
-    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
-    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">5.0% सुरक्षा सीमा</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">निम्न अमेरिकी यील्ड (स्प्रेड)</text></g><g><rect x="861" y="580" width="198" height="210" rx="18" fill="#DC2626" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="560" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#DC2626" class="svga-late" style="animation-delay:1.15s;">2.5% सुरक्षा सीमा</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">बढ़ती अमेरिकी यील्ड (स्प्रेड)</text></g><g><rect x="1274" y="412" width="198" height="378" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="392" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.50s;">4.5% सुरक्षा सीमा</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">संतुलित उभरती यील्ड (स्प्रेड)</text></g>
-  </g>
-</svg>
-  <figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">यील्ड स्प्रेड अंतर: अमेरिकी दरों में बदलाव कैसे उभरते बाज़ार की संपत्तियों के लिए जोखिम प्रीमियम सुरक्षा को बदल देता है।</figcaption>
-</figure>
 
 ## वैश्विक साख को आकार देने वाले दो पैमाने
 
@@ -116,35 +57,56 @@ last_reviewed: "2026-12-11"
 
 दूसरा, घरेलू केंद्रीय बैंकों के सामने नीतिगत सीमाएँ आ जाती हैं। यदि अमेरिकी यील्ड बढ़ने के समय कोई उभरता बाज़ार ब्याज दरों में कटौती करता है, तो उसकी मुद्रा तेज़ी से गिर सकती है। मुद्रा के अत्यधिक मूल्यह्रास और पूँजी के बाहर जाने से रोकने के लिए, घरेलू केंद्रीय बैंक ब्याज दरों को स्थानीय आर्थिक स्थितियों की तुलना में अधिक ऊँचा रख सकते हैं।
 
----
-
-## ये संकेतक क्या नहीं बता सकते
-
 - **यांत्रिक सहसंबंध का भ्रम।** अमेरिकी यील्ड में वृद्धि से शेयरों में स्वतः ही गिरावट नहीं आती; मज़बूत वैश्विक विकास उच्च छूट दरों के बावजूद कंपनियों की कमाई को सहारा दे सकता है।
 - **DXY की बनावट का पूर्वाग्रह।** डॉलर सूचकांक यूरो और येन जैसी विकसित मुद्राओं पर नज़र रखता है, जिससे उभरते बाज़ार की मुद्राओं की तुलना में डॉलर की वास्तविक शक्ति को समझने में भूल हो सकती है।
 - **घरेलू सुरक्षा घेरे का अंतर।** बड़े विदेशी मुद्रा भंडार, कम विदेशी-मुद्रा संप्रभु ऋण और मज़बूत आंतरिक विकास वाले देश वैश्विक कड़ेपन को कमज़ोर बाहरी देनदार देशों की तुलना में कहीं बेहतर ढंग से झेल लेते हैं।
 - **वास्तविक बनाम सांकेतिक का संशय।** महँगाई के कारण बढ़ने वाली सांकेतिक अमेरिकी यील्ड का व्यवहार केंद्रीय बैंक की सख़्त नीतियों से बढ़ने वाली वास्तविक यील्ड से सर्वथा भिन्न होता है।
 
----
-
-## ट्रेडिंग डेस्क स्क्रीन पर वापसी
-
 करन एक नई दृष्टि के साथ टर्मिनल मॉनिटर को फिर से देखता है। "तो जब अमेरिकी 10-वर्षीय यील्ड चढ़ती है, तो पूरी दुनिया के लिए अपेक्षित प्रतिफल की न्यूनतम सीमा भी उसके साथ बढ़ जाती है।" राधिका सिर हिलाती है: "सटीक बात। आप समुद्र के ज्वार को देखे बिना अपनी नाव का स्तर नहीं समझ सकते।"
 
----
+आप जिस बाज़ार चाल का विश्लेषण कर रहे हैं, वह घरेलू कंपनी के बुनियादी तथ्यों से संचालित है या डॉलर की वैश्विक लागत में आए बदलाव से?
 
-## याद रखने योग्य एक प्रश्न
+अमेरिकी यील्ड और डॉलर सूचकांक पर नज़र रखने से वैश्विक पूँजी के ज्वार-भाटे को समझा जा सकता है, किंतु यह अल्पकालिक घरेलू बाज़ार की दिशा का पूर्वानुमान नहीं लगा सकता और न ही कंपनियों के गहन विश्लेषण का विकल्प बन सकता है।
 
-*आप जिस बाज़ार चाल का विश्लेषण कर रहे हैं, वह घरेलू कंपनी के बुनियादी तथ्यों से संचालित है या डॉलर की वैश्विक लागत में आए बदलाव से?*
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
+  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
+  <defs>
+    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF6EE"/>
+      <stop offset="0.55" stop-color="#F4EDE1"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
+      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
+                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
+      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    </defs>
+  
+  <g id="fyf_visual__ambientGroup" class="svga-amb">
+    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
+    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
+  </g>
 
-**सीधी बात:** अमेरिकी यील्ड और डॉलर सूचकांक पर नज़र रखने से वैश्विक पूँजी के ज्वार-भाटे को समझा जा सकता है, किंतु यह अल्पकालिक घरेलू बाज़ार की दिशा का पूर्वानुमान नहीं लगा सकता और न ही कंपनियों के गहन विश्लेषण का विकल्प बन सकता है।
+  <g id="fyf_visual__panel" class="svga-rise">
+    <rect x="220" y="110" width="1480" height="860" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
+    <text x="960" y="205" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="48" font-weight="900" fill="#1E293B">उभरते बाज़ार का यील्ड स्प्रेड बफ़र</text>
+    <text x="960" y="258" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="600" fill="#64748B">अमेरिकी ट्रेजरी के ऊपर यील्ड स्प्रेड का निदर्शी तुलनात्मक विवरण</text>
+    <line x1="340" y1="790" x2="1580" y2="790" stroke="#D6CBB8" stroke-width="3"/>
+    <g><rect x="447" y="370" width="198" height="420" rx="18" fill="#0F766E" class="svga-candle" style="animation-delay:0.55s;"/><text x="546" y="350" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#0F766E" class="svga-late" style="animation-delay:0.80s;">5.0% सुरक्षा सीमा</text><text x="546" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">निम्न अमेरिकी यील्ड (स्प्रेड)</text></g><g><rect x="861" y="580" width="198" height="210" rx="18" fill="#DC2626" class="svga-candle" style="animation-delay:0.90s;"/><text x="960" y="560" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#DC2626" class="svga-late" style="animation-delay:1.15s;">2.5% सुरक्षा सीमा</text><text x="960" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">बढ़ती अमेरिकी यील्ड (स्प्रेड)</text></g><g><rect x="1274" y="412" width="198" height="378" rx="18" fill="#C2410C" class="svga-candle" style="animation-delay:1.25s;"/><text x="1373" y="392" text-anchor="middle" font-family="Inter, Nirmala UI, sans-serif" font-size="40" font-weight="900" fill="#C2410C" class="svga-late" style="animation-delay:1.50s;">4.5% सुरक्षा सीमा</text><text x="1373" y="842" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="30" font-weight="700" fill="#1E293B">संतुलित उभरती यील्ड (स्प्रेड)</text></g>
+  </g>
+</svg>
 
-**टर्मिनल पर देखें:** [वैश्विक संदर्भ](/economy/)
-
----
-
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह बाज़ार और आर्थिक आँकड़ों की कार्यप्रणाली समझाती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
-
-### आगे पढ़ें
-
-- **शब्दावली:** [अमेरिकी ट्रेजरी यील्ड](/hi/glossary/#us-treasury-yield) · [डॉलर सूचकांक (DXY)](/hi/glossary/#dollar-index) · [यील्ड स्प्रेड (प्रतिफल अंतर)](/hi/glossary/#yield-spread) · [पूँजी पलायन](/hi/glossary/#capital-flight) · [आयातित मुद्रास्फीति](/hi/glossary/#imported-inflation)
+*यील्ड स्प्रेड अंतर: अमेरिकी दरों में बदलाव कैसे उभरते बाज़ार की संपत्तियों के लिए जोखिम प्रीमियम सुरक्षा को बदल देता है।*
