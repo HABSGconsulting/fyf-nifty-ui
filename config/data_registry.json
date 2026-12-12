@@ -1,0 +1,10 @@
+{
+  "datasets": [
+    {"id": "nifty_price", "label": "NIFTY 50 prices", "kind": "snapshots_dir", "path": "data/snapshots", "max_age_trading_days": 2},
+    {"id": "nifty_futures", "label": "NIFTY futures term structure", "kind": "json_field", "path": "public/futures/latest.json", "field": "trade_date", "max_age_trading_days": 2}
+  ],
+  "reminders": {
+    "repo_verified_max_age_days": 60,
+    "holiday_list_min_year_from_month": 12
+  }
+}

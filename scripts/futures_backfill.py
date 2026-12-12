@@ -18,6 +18,7 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT_DIR / "scripts"))
 
 from futures_fetch import (
+    LEGACY_URL_ALT_TPL,
     LEGACY_URL_TPL,
     MONTH_UPPER,
     UDIFF_URL_TPL,
@@ -64,13 +65,10 @@ def backfill_range(start_date: date, end_date: date, spot_csv: Path | None = Non
         try:
             use_udiff = cur >= UDIFF_CUTOVER
             zbytes, src_name, used_format = None, "", ""
-            urls = (
-                [("udiff", UDIFF_URL_TPL.format(ymd=cur.strftime("%Y%m%d"))),
-                 ("legacy", LEGACY_URL_TPL.format(yyyy=cur.year, MON=MONTH_UPPER[cur.month], dd=f"{cur.day:02d}"))]
-                if use_udiff else
-                [("legacy", LEGACY_URL_TPL.format(yyyy=cur.year, MON=MONTH_UPPER[cur.month], dd=f"{cur.day:02d}")),
-                 ("udiff", UDIFF_URL_TPL.format(ymd=cur.strftime("%Y%m%d")))]
-            )
+            leg = [("legacy", t.format(yyyy=cur.year, MON=MONTH_UPPER[cur.month], dd=f"{cur.day:02d}"))
+                   for t in (LEGACY_URL_TPL, LEGACY_URL_ALT_TPL)]
+            udi = [("udiff", UDIFF_URL_TPL.format(ymd=cur.strftime("%Y%m%d")))]
+            urls = (udi + leg) if use_udiff else (leg + udi)
             for fmt, url in urls:
                 try:
                     zbytes = download_zip_bytes(url, settings["user_agent"], max_retries=2)

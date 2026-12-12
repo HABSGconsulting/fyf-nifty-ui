@@ -16,5 +16,6 @@
   "max_spot_day_move_pct": 12.0,
   "consecutive_failures_alert_threshold": 2,
   "user_agent": "FundYourFreedom-Markets-EOD/1.0 (+https://markets.fundyourfreedom.in)",
-  "repo_verified_as_of": "2026-12-12"
+  "repo_verified_as_of": "2026-12-12",
+  "max_catchup_days": 30
 }
