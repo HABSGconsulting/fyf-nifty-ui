@@ -203,7 +203,7 @@ def build_wording(daily: dict, headline: dict, near_c: dict, next_c: dict, sprea
         med_txt = f" ({med5:.2f}% on a 5-day median)" if med5 is not None else ""
         extra_parts.append(f"With {dte} days to expiry that is {ann:.2f}% a year{med_txt}, against an RBI repo rate of {repo_str}%.")
     if excess is not None and pct_1y is not None:
-        extra_parts.append(f"The gap over repo, {excess:+.2f} percentage points, was at or above its level on {pct_1y:.0f}% of days in the past year.")
+        extra_parts.append(f"The gap over repo, {excess:+.2f} percentage points, is higher than or equal to the gap on {pct_1y:.0f}% of days in the past year.")
 
     mislead = (
         "Annualising stretches a small gap over a short period into a yearly figure, so a few points of difference can move it a lot, especially close to expiry. "

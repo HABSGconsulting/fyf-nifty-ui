@@ -402,7 +402,7 @@
       notes.push("Annualised, the " + aN.month_abbr + " contract carries " + num(aN.ann_basis_pct, 2) + "% against " + num(a0.ann_basis_pct, 2) + "% for " + a0.month_abbr + (Math.abs(diff) < 0.15 ? " — the curve is close to flat." : diff > 0 ? " — the curve rises with distance." : " — the curve falls with distance."));
     }
     if (L.pct_1y != null) {
-      notes.push("The current gap over repo, " + sgn(hc.excess_over_repo_pp, 2, " pp") + ", was at or above its level on " + num(L.pct_1y, 0) + "% of the past " + n1 + " sessions. The near-month future closed below the index on " + L.discount_days_1y + " of " + L.discount_obs_1y + " sessions in that period.");
+      notes.push("The current gap over repo, " + sgn(hc.excess_over_repo_pp, 2, " pp") + ", is higher than or equal to the gap on " + num(L.pct_1y, 0) + "% of the past " + n1 + " sessions. The near-month future closed below the index on " + L.discount_days_1y + " of " + L.discount_obs_1y + " sessions in that period.");
     }
     notes.push("The repo rate moved to " + num(L.repo_rate, 2) + "% on " + (L.repo_effective_human || "its last change") + ". When the repo rate changes, the same premium means a different gap over repo, which is why this page measures the gap rather than the premium alone.");
     $("futNotes").innerHTML = notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("");
