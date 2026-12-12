@@ -77,15 +77,15 @@
     }
     var oi = T.overnight_vs_intraday;
     var kp = '<div class="fp-kpis dp-kpis">' +
-      kpi("Move vs today's usual size", sg(T.ewma_z, 2, "σ"), "Usual daily size now " + n(T.ewma_sigma_pct, 2) + "% (updates after every day). Fixed 1-year yardstick: " + sg(T.fixed_z, 2, "σ")) +
+      kpi("Move vs the 1-year norm", sg(T.fixed_z, 2, "σ"), "Same yardstick as the top card: daily σ " + n(T.fixed_sigma_pct, 2) + "% over the past year. Measured against recent turbulence instead (σ " + n(T.ewma_sigma_pct, 2) + "%): " + sg(T.ewma_z, 2, "σ")) +
       kpi("Bigger than", n(T.rank_abs_1y, 0) + "%", "of the last " + T.n_1y + " sessions' moves; about 1 day in " + n(T.one_in_n_1y, 0) + " is this large or larger") +
-      kpi("Close within the day", n(100 * (T.close_location || 0), 0) + "%", "0% = closed at the low, 100% = at the high") +
+      (T.close_location != null ? kpi("Close within the day", n(100 * T.close_location, 0) + "%", "0% = closed at the low, 100% = at the high") : kpi("Close within the day", "—", "waiting for the confirmed final bar")) +
       '</div>';
     var body = kp + split +
       (oi ? '<p class="dp-note">Over the last ' + oi.n + ' sessions the overnight gaps added up to ' + sg(oi.overnight_cum_pct, 1, "%") + ' and the open-to-close moves to ' + sg(oi.intraday_cum_pct, 1, "%") + '. On ' + oi.gap_dominated_days_pct + '% of days the gap was larger than the move after the open.</p>' : "") +
-      (flags.length ? '<p class="dp-warn">Data check: ' + esc(flags.join("; ")) + '. The gap and range readings for today are provisional until the full day is confirmed.</p>' : "") +
+      (flags.length ? '<p class="dp-warn">Data check: ' + esc(flags.join("; ")) + '. Today\'s gap, range and close-position readings are hidden until the session\'s final bar is confirmed.</p>' : "") +
       maths("today's move",
-        "<p>σ<sub>t</sub> (usual size) uses an exponentially weighted variance: σ²<sub>t+1</sub> = 0.94·σ²<sub>t</sub> + 0.06·r²<sub>t</sub>. Recent big days count more, so the yardstick rises after turbulence and falls in calm spells.</p>" +
+        "<p>The headline σ is the top card's: today's simple % move ÷ the standard deviation of daily % moves over the past year. The second figure, σ<sub>t</sub>, uses an exponentially weighted variance: σ²<sub>t+1</sub> = 0.94·σ²<sub>t</sub> + 0.06·r²<sub>t</sub>. Recent big days count more, so the yardstick rises after turbulence and falls in calm spells.</p>" +
         "<p>Today: r = ln(" + n(T.close, 2) + " / " + n(T.prev_close, 2) + ") = " + sg(T.ret_pct, 2, "%") + "; σ before today = " + n(T.ewma_sigma_pct, 2) + "%; z = r / σ = " + sg(T.ewma_z, 2) + ".</p>" +
         "<p>'Bigger than' is the share of the last " + T.n_1y + " absolute daily moves smaller than today's, counted directly from history, with no bell-curve assumption.</p>");
     grid.appendChild(card("Today in context", "How unusual was the latest session, by measures that adapt to the market's current mood", body, "dp-wide"));

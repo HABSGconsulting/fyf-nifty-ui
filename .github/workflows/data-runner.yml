@@ -56,7 +56,7 @@ jobs:
       - name: Unit tests
         id: tests
         continue-on-error: true
-        run: python -m unittest tests.test_futures_module tests.test_snapshot_rules
+        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules
 
       # ---------------- Prices, VIX, valuation (engine/) ----------------
       - name: Stage snapshots & archives
@@ -158,6 +158,14 @@ jobs:
         continue-on-error: true
         run: python scripts/deep_analytics.py
 
+      - name: Cross-asset history (non-critical)
+        continue-on-error: true
+        run: python scripts/fetch_macro_history.py
+
+      - name: Deep analytics II (non-critical)
+        continue-on-error: true
+        run: python scripts/deep_analytics2.py
+
       - name: Data health (writes public/status.json)
         id: health
         continue-on-error: true
@@ -169,7 +177,7 @@ jobs:
           git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
           for p in data/snapshots data/history_archive.json data/valuation_archive.json public/chart-data.json \
-                   data/futures public/futures public/deep public/status.json; do
+                   data/futures public/futures public/deep data/macro public/status.json; do
             [ -e "$p" ] && git add "$p"
           done
           if git diff --cached --quiet; then echo "No data changes to commit."; exit 0; fi
