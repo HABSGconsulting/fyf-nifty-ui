@@ -23,9 +23,10 @@ log = logging.getLogger("fetch_valuation")
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "application/json, text/plain, */*",
-    "Content-Type": "application/json; charset=utf-8",
-    "Referer": "https://www.niftyindices.com/reports/historical-data",
-    "Origin": "https://www.niftyindices.com",
+    "Content-Type": "application/json; charset=UTF-8",
+    "X-Requested-With": "XMLHttpRequest",
+    "Referer": "https://niftyindices.com/reports/historical-data",
+    "Origin": "https://niftyindices.com",
 }
 
 
@@ -46,16 +47,21 @@ def _parse_nse_date(s: str):
 
 
 def _fetch_nse_indices_chunk(index_name: str, start_dt: date, end_dt: date) -> list:
-    url = "https://www.niftyindices.com/Backpage.aspx/getpepbHistoricaldataDBtoString"
+    # Form that works for other open-source clients: host WITHOUT "www", an "indexName" key,
+    # and the inner cinfo written as a single-quoted string.
+    url = "https://niftyindices.com/Backpage.aspx/getpepbHistoricaldataDBtoString"
     payload = {
-        "cinfo": json.dumps({
-            "name": index_name,
-            "startDate": start_dt.strftime("%d-%b-%Y"),
-            "endDate": end_dt.strftime("%d-%b-%Y"),
-        })
+        "cinfo": "{'name':'%s','startDate':'%s','endDate':'%s','indexName':'%s'}" % (
+            index_name, start_dt.strftime("%d-%b-%Y"), end_dt.strftime("%d-%b-%Y"), index_name)
     }
-    resp = requests.post(url, json=payload, headers=HEADERS, timeout=20)
-    resp.raise_for_status()
+    sess = requests.Session()
+    try:                                   # warm-up visit: the site sets cookies it expects on the data call
+        sess.get("https://niftyindices.com/reports/historical-data", headers={"User-Agent": HEADERS["User-Agent"]}, timeout=20)
+    except Exception:
+        pass
+    resp = sess.post(url, json=payload, headers=HEADERS, timeout=30)
+    if resp.status_code != 200 or not resp.text.lstrip().startswith("{"):
+        raise RuntimeError(f"HTTP {resp.status_code}, body starts: {resp.text[:120]!r}")
     raw = resp.json()
     d_str = raw.get("d")
     if not d_str:

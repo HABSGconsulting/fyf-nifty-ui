@@ -627,3 +627,5 @@ html, body {
 .dp-table th, .dp-table td { white-space: normal; vertical-align: top; }
 .dp-sub { margin: 12px 0 2px; font-size: 12px; font-weight: 700; color: var(--ink); }
 .dp-click tbody tr { cursor: pointer; } .dp-click tbody tr:hover, .dp-click tbody tr.is-active { background: var(--surface-2); }
+.dp-dot { fill: var(--teal); opacity: .5; } .dp-now { stroke: var(--ink); stroke-width: 1.4; stroke-dasharray: 3 3; }
+.dp-table tr.is-active td { background: var(--surface-2); font-weight: 700; }
