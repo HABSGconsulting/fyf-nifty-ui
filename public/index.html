@@ -286,6 +286,19 @@
       <div class="tm-sector-grid" id="sectorGrid"></div>
     </section>
 
+    <!-- DEEP READ: statistics from the full record (filled by deep-panel.js; hidden if deep/latest.json is unavailable) -->
+    <section class="tm-panel fp-panel dp-panel" id="deepPanel" aria-labelledby="dpTitle" hidden>
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker" id="dpKicker">DEEP READ</span>
+          <h2 id="dpTitle">Deep Read — How Unusual Is This, Measured</h2>
+        </div>
+      </div>
+      <p class="fp-lead" id="dpLead"></p>
+      <div class="fp-grid dp-grid" id="dpGrid"></div>
+      <div class="tm-inline-disclaimer"><strong>Education, not advice:</strong> These are descriptive statistics of past data, each with its sample size. They are not a forecast, a signal or a recommendation. <span id="dpQuality"></span></div>
+    </section>
+
     <!-- DERIVATIVES: NIFTY FUTURES TERM STRUCTURE (filled by futures-panel.js; hidden if futures data is unavailable) -->
     <section class="tm-panel fp-panel" id="futuresPanel" aria-labelledby="futTitle" hidden>
       <div class="tm-section-head">
@@ -691,5 +704,6 @@
 
   <script src="./app.js?v=7" defer></script>
   <script src="./futures-panel.js?v=2" defer></script>
+  <script src="./deep-panel.js?v=1" defer></script>
 </body>
 </html>
