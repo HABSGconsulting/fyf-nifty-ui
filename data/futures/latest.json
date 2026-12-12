@@ -149,8 +149,8 @@
       "why_misleads": "Annualising stretches a small gap over a short period into a yearly figure, so a few points of difference can move it a lot, especially close to expiry. The premium is not a forecast of where the index will go. It mostly reflects the cost of funding, dividends the index pays but futures do not, margin and trading costs, and demand for leveraged exposure.",
       "how_it_works": "Holding the shares means paying for them today; holding a future means paying later. So the future is priced above the index by roughly the interest on the money you keep, less the dividends you miss. Arbitrageurs trade away gaps that grow too large, and the premium shrinks to zero on expiry day.",
       "question_to_keep": "If the future must meet the index on expiry day, what is the premium paying for in between?",
-      "guide_label": "Read the full guide: Investors, Hedgers, Speculators and Arbitrageurs",
-      "guide_url": "/guides/futures-hedgers-speculators-arbitrageurs/",
+      "guide_label": "Read the full guide: Why a Future Trades Above the Index",
+      "guide_url": "/guides/futures-premium-repo-and-carry/",
       "personal_context_note": "An index reading can explain how futures are priced, but it cannot know your goals, time horizon or risk tolerance. Futures use leverage and losses can exceed the margin deposited. This page is for education and does not encourage trading."
     },
     "small_popups": {
