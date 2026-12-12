@@ -9,7 +9,7 @@
   "low": 25704.4,
   "close": 25719.45,
   "prev_close": 25963.35,
-  "volume": 0,
+  "volume": 306400,
   "pct_change": -0.94,
   "direction": "loss",
   "intraday_range_pts": 303.85,
@@ -23,5 +23,6 @@
   "rsi_14": null,
   "significant_move": false,
   "_source": "yfinance_bulk",
-  "_fetched_at": "2026-12-10T13:32:40+05:30"
+  "_final": true,
+  "_fetched_at": "2026-12-12T23:01:19+05:30"
 }

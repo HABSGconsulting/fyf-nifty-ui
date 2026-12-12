@@ -16,12 +16,13 @@
   "intraday_range_pct": 0.81,
   "bar_base": 25893.25,
   "bar_top": 26150.55,
-  "sma_20": 25172.42,
-  "sma_50": 23774.32,
-  "sma_200": 24006.44,
-  "above_sma_200": true,
-  "rsi_14": 66.03,
+  "sma_20": null,
+  "sma_50": null,
+  "sma_200": null,
+  "above_sma_200": null,
+  "rsi_14": null,
   "significant_move": false,
   "_source": "yfinance_bulk",
-  "_fetched_at": "2026-12-08T15:31:53+05:30"
+  "_final": true,
+  "_fetched_at": "2026-12-12T23:01:19+05:30"
 }
