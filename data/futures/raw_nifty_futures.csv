@@ -1,0 +1,4 @@
+trade_date,expiry_date,rank,settle_price,close_price,open_interest,volume,lot_size,spot_close,spot_source,source_file,source_sha1,ingested_at_utc
+2026-12-11,2026-12-29,1,26016.70,26016.70,11736075,53114,65,25921.80,NSE Bhavcopy Underlying,BhavCopy_NSE_FO_0_0_0_20261211_F_0000.csv.zip,029a271978122fe8ae9a74dd5efee720903bca95,2026-12-12T14:37:34+00:00
+2026-12-11,2027-01-25,2,26190.30,26190.30,1240655,5177,65,25921.80,NSE Bhavcopy Underlying,BhavCopy_NSE_FO_0_0_0_20261211_F_0000.csv.zip,029a271978122fe8ae9a74dd5efee720903bca95,2026-12-12T14:37:34+00:00
+2026-12-11,2027-02-23,3,26342.20,26342.20,273065,1671,65,25921.80,NSE Bhavcopy Underlying,BhavCopy_NSE_FO_0_0_0_20261211_F_0000.csv.zip,029a271978122fe8ae9a74dd5efee720903bca95,2026-12-12T14:37:34+00:00

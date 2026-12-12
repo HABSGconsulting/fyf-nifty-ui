@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-12-11",
+  "window_days": 1,
+  "p25_excess_1y": null,
+  "p75_excess_1y": null,
+  "series": [
+    {
+      "date": "2026-12-11",
+      "spot": 25921.8,
+      "headline_ann_basis": 7.42,
+      "repo_rate": 6.0,
+      "excess_over_repo_pp": 1.42,
+      "headline_expiry": "2026-12-29",
+      "rolled": false
+    }
+  ]
+}

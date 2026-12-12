@@ -1,0 +1,4 @@
+trade_date,expiry_date,expiry_label,month_abbr,month_full,rank,settle_price,close_price,spot_close,open_interest,volume,lot_size,dte,basis_pts,basis_pct,ann_basis_pct,excess_over_repo_pp,fair_value,premium_over_fair_pts,notional_inr,contract_value_lakh,day_change_pct
+2026-12-11,2026-12-29,Tue 29 Dec 2026,Dec,December,1,26016.7,26016.7,25921.8,11736075,53114,65,18,94.9,0.366,7.42,1.42,25985.72,30.98,1691085.5,16.91,
+2026-12-11,2027-01-25,Mon 25 Jan 2027,Jan,January,2,26190.3,26190.3,25921.8,1240655,5177,65,45,268.5,1.036,8.4,2.4,26081.59,108.71,1702369.5,17.02,
+2026-12-11,2027-02-23,Tue 23 Feb 2027,Feb,February,3,26342.2,26342.2,25921.8,273065,1671,65,74,420.4,1.622,8.0,2.0,26184.57,157.63,1712243.0,17.12,

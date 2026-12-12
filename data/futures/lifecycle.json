@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-11",
+  "current_expiry": "2026-12-29",
+  "contracts": [
+    {
+      "expiry_date": "2026-12-29",
+      "points": [
+        {
+          "trade_date": "2026-12-11",
+          "dte": 18,
+          "basis_pts": 94.9,
+          "basis_pct": 0.366
+        }
+      ]
+    },
+    {
+      "expiry_date": "2027-01-25",
+      "points": [
+        {
+          "trade_date": "2026-12-11",
+          "dte": 45,
+          "basis_pts": 268.5,
+          "basis_pct": 1.036
+        }
+      ]
+    },
+    {
+      "expiry_date": "2027-02-23",
+      "points": [
+        {
+          "trade_date": "2026-12-11",
+          "dte": 74,
+          "basis_pts": 420.4,
+          "basis_pct": 1.622
+        }
+      ]
+    }
+  ],
+  "median_path": [
+    {
+      "dte": 74,
+      "median_basis_pts": 420.4,
+      "n": 1
+    },
+    {
+      "dte": 45,
+      "median_basis_pts": 268.5,
+      "n": 1
+    },
+    {
+      "dte": 18,
+      "median_basis_pts": 94.9,
+      "n": 1
+    }
+  ]
+}
