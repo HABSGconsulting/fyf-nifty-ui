@@ -75,43 +75,33 @@ lang: "hi"
 
 पैसे के समय मूल्य को समझने से यह स्पष्ट हो जाता है कि धन की राशि जितना ही उसका समय भी महत्वपूर्ण है, यद्यपि यह भविष्य की मुद्रास्फीति या बाज़ार की ब्याज दरों का पूरी तरह सटीक पूर्वानुमान नहीं लगा सकता।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="fyf_visual__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
-  </g>
-
-  <g id="fyf_visual__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">पैसे के समय मूल्य की कार्यप्रणाली</text>
-    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="375" cy="362" r="32" fill="#0F766E"/><text x="375" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="375" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">वर्तमान मूल्य (PV)</text><text x="375" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">आज उपलब्ध धन (उदा.</text><text x="375" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">₹1,00,000)</text></g><line x1="556" y1="580" x2="584" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="584,580 572,571 572,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="590" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="765" cy="362" r="32" fill="#3730A3"/><text x="765" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="765" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">चक्रवृद्धि (आगे की</text><text x="765" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">ओर)</text><text x="765" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">भविष्य का मूल्य जानने के</text><text x="765" y="577" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">लिए समय के साथ PV को (1 +</text><text x="765" y="611" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">r)^n से गुणा करता है</text></g><line x1="946" y1="580" x2="974" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="974,580 962,571 962,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="980" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1155" cy="362" r="32" fill="#C2410C"/><text x="1155" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1155" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">भविष्य का मूल्य</text><text x="1155" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">(FV)</text><text x="1155" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">भविष्य में कुल प्राप्त</text><text x="1155" y="577" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">राशि (उदा. 10% की दर पर 2</text><text x="1155" y="611" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">वर्ष बाद ₹1,21,000)</text></g><line x1="1336" y1="580" x2="1364" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:1.30s;"/><polygon points="1364,580 1352,571 1352,589" fill="#64748B" class="svga-late" style="animation-delay:1.30s;"/><g class="svga-btn" style="animation-delay:1.45s;"><rect x="1370" y="300" width="350" height="560" rx="24" fill="#FBF8F3" stroke="#DC2626" stroke-width="3"/><circle cx="1545" cy="362" r="32" fill="#DC2626"/><text x="1545" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">4</text><text x="1545" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">बट्टाकरण (पीछे की</text><text x="1545" y="476" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">ओर)</text><text x="1545" y="543" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">आज का समतुल्य मूल्य</text><text x="1545" y="577" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">निकालने के लिए FV को (1 +</text><text x="1545" y="611" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">r)^n से भाग देता है</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
+<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
+  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">पैसे के समय मूल्य की कार्यप्रणाली</tspan></text>
+  
+<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
+  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
+  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
+  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">वर्तमान मूल्य (PV)</tspan></text>
+  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">आज उपलब्ध धन (उदा.</tspan><tspan x="148.5" dy="17.6">₹1,00,000)</tspan></text>
+  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
+  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
+  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
+  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
+  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">चक्रवृद्धि (आगे की ओर)</tspan></text>
+  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">भविष्य का मूल्य जानने के लिए</tspan><tspan x="369.5" dy="17.6">समय के साथ PV को (1 + r)^n</tspan><tspan x="369.5" dy="17.6">से गुणा करता है</tspan></text>
+  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
+  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
+  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
+  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
+  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">भविष्य का मूल्य (FV)</tspan></text>
+  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">भविष्य में कुल प्राप्त राशि</tspan><tspan x="590.5" dy="17.6">(उदा. 10% की दर पर 2 वर्ष</tspan><tspan x="590.5" dy="17.6">बाद ₹1,21,000)</tspan></text>
+  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
+  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
+  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
+  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">बट्टाकरण (पीछे की ओर)</tspan></text>
+  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">आज का समतुल्य मूल्य निकालने</tspan><tspan x="811.5" dy="17.6">के लिए FV को (1 + r)^n से भाग</tspan><tspan x="811.5" dy="17.6">देता है</tspan></text>
 </svg>
 
 *चक्रवृद्धि कैसे वर्तमान मूल्य को भविष्य के मूल्य में आगे बढ़ाती है, जबकि बट्टाकरण भविष्य के नकदी प्रवाह को खींचकर आज के मूल्य पर ले आता है।*

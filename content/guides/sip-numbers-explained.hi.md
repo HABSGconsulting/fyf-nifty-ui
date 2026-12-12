@@ -76,44 +76,32 @@ AMFI प्रत्येक माह के पहले दस कारो�
 
 यद्यपि SIP के आँकड़े पूरे उद्योग के स्तर पर लेनदेन की मात्रा, पंजीकरण और कुल संपत्ति मूल्य को स्पष्ट करते हैं, किंतु वे किसी एक फंड के भविष्य के प्रदर्शन का अनुमान नहीं लगा सकते और न ही यह निश्चित कर सकते हैं कि कोई SIP आपकी व्यक्तिगत वित्तीय स्थिति के अनुकूल है या नहीं।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="fyf_visual__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
-  </g>
-
-  <g id="fyf_visual__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">चार SIP मापदंड एक नज़र में</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मासिक निवेश: महीने के दौरान अंदर आने वाले नए</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">SIP AUM: SIP में संचित कुल निवेशक संपत्ति को</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कुल सक्रिय खाते: पंजीकृत निवेश निर्देशों की </text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">पंजीकरण बनाम निरस्तीकरण: निर्देशों के वास्तव</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मासिक निवेश: निकाले गए धन और बाज़ार मूल्यांक</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">SIP AUM: शेयर बाज़ार के व्यापक मूल्य परिवर्त</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">कुल सक्रिय खाते: म्यूचुअल फंड फ़ोलियो की गणन</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">पंजीकरण बनाम निरस्तीकरण: यह नहीं दिखाता कि ब</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
+<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
+  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">चार SIP मापदंड एक नज़र में</tspan></text>
+  
+<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
+  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
+  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Pro</tspan></text>
+  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
+  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">मासिक निवेश: महीने के दौरान अंदर आने वाले नए कुल</tspan><tspan x="90.0" dy="18.9">नकदी प्रवाह को मापता है</tspan></text>
+  <circle cx="76.0" cy="237.0" r="4" fill="#0F766E"/>
+  <text x="90.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">SIP AUM: SIP में संचित कुल निवेशक संपत्ति को</tspan><tspan x="90.0" dy="18.9">मापता है</tspan></text>
+  <circle cx="76.0" cy="295.0" r="4" fill="#0F766E"/>
+  <text x="90.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">कुल सक्रिय खाते: पंजीकृत निवेश निर्देशों की कुल संख्या</tspan><tspan x="90.0" dy="18.9">को दर्शाता है</tspan></text>
+  <circle cx="76.0" cy="353.0" r="4" fill="#0F766E"/>
+  <text x="90.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">पंजीकरण बनाम निरस्तीकरण: निर्देशों के वास्तविक</tspan><tspan x="90.0" dy="18.9">बदलाव और बंद होने की दर को उजागर करता है</tspan></text>
+  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
+  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
+  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Con</tspan></text>
+  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
+  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">मासिक निवेश: निकाले गए धन और बाज़ार मूल्यांकन में</tspan><tspan x="530.0" dy="18.9">आई गिरावट को अनदेखा करता है</tspan></text>
+  <circle cx="516.0" cy="237.0" r="4" fill="#C2410C"/>
+  <text x="530.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">SIP AUM: शेयर बाज़ार के व्यापक मूल्य परिवर्तनों</tspan><tspan x="530.0" dy="18.9">से सर्वाधिक प्रभावित होता है</tspan></text>
+  <circle cx="516.0" cy="295.0" r="4" fill="#C2410C"/>
+  <text x="530.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">कुल सक्रिय खाते: म्यूचुअल फंड फ़ोलियो की गणना करता</tspan><tspan x="530.0" dy="18.9">है, अलग-अलग व्यक्तियों की नहीं</tspan></text>
+  <circle cx="516.0" cy="353.0" r="4" fill="#C2410C"/>
+  <text x="530.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">पंजीकरण बनाम निरस्तीकरण: यह नहीं दिखाता कि बैंक</tspan><tspan x="530.0" dy="18.9">खातों से किस्तें सफलतापूर्वक कट रही हैं या नहीं</tspan></text>
 </svg>
 
 *मासिक प्रकाशित होने वाले चार SIP मापदंड किस प्रकार म्यूचुअल फंड की गतिविधियों के अलग-अलग पक्षों को मापते हैं।*

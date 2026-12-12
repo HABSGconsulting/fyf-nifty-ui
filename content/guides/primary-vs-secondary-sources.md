@@ -63,43 +63,27 @@ Can I locate the official regulatory release behind this headline, or am I tradi
 
 Verifying primary sources requires extra minutes of reading dry tables, but it protects you from acting on distorted echoes.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="fyf_visual__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
-  </g>
-
-  <g id="fyf_visual__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">The Data Chain: Origin to Headline</text>
-    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B">Information changes as it passes through each reporting layer</text>
-    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="440" cy="362" r="32" fill="#0F766E"/><text x="440" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="440" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Primary Filing</text><text x="440" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Regulators like RBI or</text><text x="440" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">AMFI release raw</text><text x="440" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">statistical tables with</text><text x="440" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">strict footnotes.</text></g><line x1="686" y1="580" x2="714" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="714,580 702,571 702,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="720" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="960" cy="362" r="32" fill="#3730A3"/><text x="960" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="960" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Secondary Summary</text><text x="960" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Financial journalists</text><text x="960" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">extract highlights,</text><text x="960" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">creating headlines for</text><text x="960" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">public readability.</text></g><line x1="1206" y1="580" x2="1234" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="1234,580 1222,571 1222,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="1240" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1480" cy="362" r="32" fill="#C2410C"/><text x="1480" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1480" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">Tertiary Echo</text><text x="1480" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">Social media feeds</text><text x="1480" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">amplify sensational</text><text x="1480" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">fragments while stripping</text><text x="1480" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">original context.</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
+<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
+  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">The Data Chain: Origin to Headline</tspan></text>
+  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">Information changes as it passes through each reporting layer</tspan></text>
+<rect x="52.0" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
+  <circle cx="185.3" cy="192.1" r="18" fill="#0F766E"/>
+  <text x="185.3" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
+  <text x="185.3" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">Primary Filing</tspan></text>
+  <text x="185.3" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">Regulators like RBI or AMFI release</tspan><tspan x="185.3" dy="17.6">raw statistical tables with strict</tspan><tspan x="185.3" dy="17.6">footnotes.</tspan></text>
+  <line x1="322.7" y1="309.1" x2="332.7" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,303.1 L 342.7,309.1 L 332.7,315.1 Z" fill="#64748B"/>
+  <rect x="346.7" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
+  <circle cx="480.0" cy="192.1" r="18" fill="#C2410C"/>
+  <text x="480.0" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
+  <text x="480.0" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">Secondary Summary</tspan></text>
+  <text x="480.0" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">Financial journalists extract</tspan><tspan x="480.0" dy="17.6">highlights, creating headlines for</tspan><tspan x="480.0" dy="17.6">public readability.</tspan></text>
+  <line x1="617.3" y1="309.1" x2="627.3" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,303.1 L 637.3,309.1 L 627.3,315.1 Z" fill="#64748B"/>
+  <rect x="641.3" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
+  <circle cx="774.7" cy="192.1" r="18" fill="#3730A3"/>
+  <text x="774.7" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
+  <text x="774.7" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">Tertiary Echo</tspan></text>
+  <text x="774.7" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">Social media feeds amplify</tspan><tspan x="774.7" dy="17.6">sensational fragments while stripping</tspan><tspan x="774.7" dy="17.6">original context.</tspan></text>
 </svg>
 
 *How financial data transforms from raw primary filing to public summary.*

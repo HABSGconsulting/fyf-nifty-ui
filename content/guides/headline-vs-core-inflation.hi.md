@@ -65,44 +65,32 @@ MoSPI हेडलाइन अखिल भारतीय CPI बनाने 
 
 कोर मुद्रास्फीति मौद्रिक नीति के निर्णयों के लिए व्यापक मूल्यों की आंतरिक गति को दर्शाती है, किंतु यह आपका किराना बिल नहीं भर सकती और न ही आपके मासिक बजट को खाद्य पदार्थों के झटकों से बचा सकती है।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#C2410C" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#C2410C" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="fyf_visual__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
-  </g>
-
-  <g id="fyf_visual__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">हेडलाइन बनाम कोर मुद्रास्फीति एक नज़र में</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B">समझें कि क्या गिना जाता है और कौन किस माप पर निर्भर करता है</text>
-    <g class="svga-btn" style="animation-delay:0.45s;"><rect x="210" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><rect x="210" y="290" width="710" height="82" rx="24" fill="#0F766E" fill-opacity="0.14"/><text x="565" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#0F766E"></text><circle cx="258" cy="432" r="7" fill="#0F766E"/><text x="282" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सम्मिलित घटक: पूरी टोकरी (खाद्य, ईंधन, निर्म</text><circle cx="258" cy="518" r="7" fill="#0F766E"/><text x="282" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">अस्थिरता: उच्च; मौसम और कच्चे तेल की आपूर्ति</text><circle cx="258" cy="604" r="7" fill="#0F766E"/><text x="282" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य पाठक: परिवार, वेतनभोगी, बजट का ध्यान र</text><circle cx="258" cy="690" r="7" fill="#0F766E"/><text x="282" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डेटा का स्रोत: आधिकारिक सांख्यिकी संस्थाओं (</text></g>
-    <g class="svga-btn" style="animation-delay:0.80s;"><rect x="1000" y="290" width="710" height="620" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><rect x="1000" y="290" width="710" height="82" rx="24" fill="#C2410C" fill-opacity="0.14"/><text x="1355" y="342" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="32" font-weight="900" fill="#C2410C"></text><circle cx="1048" cy="432" r="7" fill="#C2410C"/><text x="1072" y="440" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">सम्मिलित घटक: अस्थिर वस्तुओं को बाहर रखता है</text><circle cx="1048" cy="518" r="7" fill="#C2410C"/><text x="1072" y="526" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">अस्थिरता: निम्न; धीमे और चिपचिपे मूल्य परिवर</text><circle cx="1048" cy="604" r="7" fill="#C2410C"/><text x="1072" y="612" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">मुख्य पाठक: केंद्रीय बैंक, व्यापक आर्थिक विश</text><circle cx="1048" cy="690" r="7" fill="#C2410C"/><text x="1072" y="698" font-family="Nirmala UI, Inter, sans-serif" font-size="26" font-weight="700" fill="#1E293B">डेटा का स्रोत: हेडलाइन सूचकांक से विशिष्ट सम</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
+<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
+  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">हेडलाइन बनाम कोर मुद्रास्फीति एक नज़र में</tspan></text>
+  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">समझें कि क्या गिना जाता है और कौन किस माप पर निर्भर करता है</tspan></text>
+<rect x="52.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
+  <rect x="52.0" y="122.2" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
+  <text x="260.0" y="150.2" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">हेडलाइन CPI</tspan></text>
+  <circle cx="76.0" cy="199.2" r="4" fill="#0F766E"/>
+  <text x="90.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">सम्मिलित घटक: पूरी टोकरी (खाद्य, ईंधन, निर्मित</tspan><tspan x="90.0" dy="18.9">वस्तुएँ, सेवाएँ)</tspan></text>
+  <circle cx="76.0" cy="257.2" r="4" fill="#0F766E"/>
+  <text x="90.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">अस्थिरता: उच्च; मौसम और कच्चे तेल की आपूर्ति के</tspan><tspan x="90.0" dy="18.9">झटकों से उछलती है</tspan></text>
+  <circle cx="76.0" cy="315.2" r="4" fill="#0F766E"/>
+  <text x="90.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">मुख्य पाठक: परिवार, वेतनभोगी, बजट का ध्यान रखने</tspan><tspan x="90.0" dy="18.9">वाले खरीदार</tspan></text>
+  <circle cx="76.0" cy="373.2" r="4" fill="#0F766E"/>
+  <text x="90.0" y="378.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">डेटा का स्रोत: आधिकारिक सांख्यिकी संस्थाओं (MoSPI)</tspan><tspan x="90.0" dy="18.9">द्वारा सीधे प्रकाशित</tspan></text>
+  <rect x="492.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
+  <rect x="492.0" y="122.2" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
+  <text x="700.0" y="150.2" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">कोर मुद्रास्फीति</tspan></text>
+  <circle cx="516.0" cy="199.2" r="4" fill="#C2410C"/>
+  <text x="530.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">सम्मिलित घटक: अस्थिर वस्तुओं को बाहर रखता है</tspan><tspan x="530.0" dy="18.9">(प्रायः खाद्य और ईंधन)</tspan></text>
+  <circle cx="516.0" cy="257.2" r="4" fill="#C2410C"/>
+  <text x="530.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">अस्थिरता: निम्न; धीमे और चिपचिपे मूल्य परिवर्तनों</tspan><tspan x="530.0" dy="18.9">को दर्शाती है</tspan></text>
+  <circle cx="516.0" cy="315.2" r="4" fill="#C2410C"/>
+  <text x="530.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">मुख्य पाठक: केंद्रीय बैंक, व्यापक आर्थिक विश्लेषक,</tspan><tspan x="530.0" dy="18.9">नीति योजनाकार</tspan></text>
+  <circle cx="516.0" cy="373.2" r="4" fill="#C2410C"/>
+  <text x="530.0" y="378.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">डेटा का स्रोत: हेडलाइन सूचकांक से विशिष्ट समूहों को</tspan><tspan x="530.0" dy="18.9">घटाकर निकाली गई</tspan></text>
 </svg>
 
 *घटकों, अस्थिरता और उपयोगिता के आधार पर हेडलाइन बनाम कोर मुद्रास्फीति की तुलना।*

@@ -61,43 +61,27 @@ lang: "hi"
 
 प्राथमिक स्रोतों की पुष्टि करने के लिए नीरस तालिकाओं को पढ़ने में कुछ अतिरिक्त मिनट लगते हैं, किंतु यह आपको विकृत गूँज के आधार पर अनुचित कदम उठाने से बचाता है।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#3730A3" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#3730A3" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="fyf_visual__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
-  </g>
-
-  <g id="fyf_visual__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="172" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">आँकड़ों की श्रृंखला: मूल से समाचार शीर्षक तक</text>
-    <text x="960" y="226" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B">सूचना जैसे-जैसे प्रत्येक विवरण स्तर से गुज़रती है, उसमें परिवर्तन आता जाता है</text>
-    <g class="svga-btn" style="animation-delay:0.40s;"><rect x="200" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#0F766E" stroke-width="3"/><circle cx="440" cy="362" r="32" fill="#0F766E"/><text x="440" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">1</text><text x="440" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">प्राथमिक प्रलेख</text><text x="440" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">RBI या AMFI जैसे नियामक</text><text x="440" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">कठोर पाद-टिप्पणियों के</text><text x="440" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">साथ मूल सांख्यिकीय</text><text x="440" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">तालिकाएँ जारी करते हैं।</text></g><line x1="686" y1="580" x2="714" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.60s;"/><polygon points="714,580 702,571 702,589" fill="#64748B" class="svga-late" style="animation-delay:0.60s;"/><g class="svga-btn" style="animation-delay:0.75s;"><rect x="720" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#3730A3" stroke-width="3"/><circle cx="960" cy="362" r="32" fill="#3730A3"/><text x="960" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">2</text><text x="960" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">द्वितीयक सारांश</text><text x="960" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">वित्तीय पत्रकार मुख्य अंश</text><text x="960" y="549" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">निकालते हैं, जिससे पाठकों</text><text x="960" y="583" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">की सरलता के लिए शीर्षक</text><text x="960" y="617" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="600" fill="#64748B">तैयार किए जाते हैं।</text></g><line x1="1206" y1="580" x2="1234" y2="580" stroke="#64748B" stroke-width="4" class="svga-late" style="animation-delay:0.95s;"/><polygon points="1234,580 1222,571 1222,589" fill="#64748B" class="svga-late" style="animation-delay:0.95s;"/><g class="svga-btn" style="animation-delay:1.10s;"><rect x="1240" y="300" width="480" height="560" rx="24" fill="#FBF8F3" stroke="#C2410C" stroke-width="3"/><circle cx="1480" cy="362" r="32" fill="#C2410C"/><text x="1480" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">3</text><text x="1480" y="442" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="27" font-weight="900" fill="#1E293B">तृतीयक गूँज</text><text x="1480" y="515" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">सामाजिक मंचों के संवाद</text><text x="1480" y="545" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">मूल संदर्भ को हटाकर</text><text x="1480" y="575" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">सनसनीखेज़ टुकड़ों को</text><text x="1480" y="605" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">बढ़ा-चढ़ाकर प्रस्तुत करते</text><text x="1480" y="635" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="21" font-weight="600" fill="#64748B">हैं।</text></g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
+<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
+  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">आँकड़ों की श्रृंखला: मूल से समाचार शीर्षक तक</tspan></text>
+  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">सूचना जैसे-जैसे प्रत्येक विवरण स्तर से गुज़रती है, उसमें परिवर्तन आता जाता है</tspan></text>
+<rect x="52.0" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
+  <circle cx="185.3" cy="192.1" r="18" fill="#0F766E"/>
+  <text x="185.3" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
+  <text x="185.3" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">प्राथमिक प्रलेख</tspan></text>
+  <text x="185.3" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">RBI या AMFI जैसे नियामक कठोर</tspan><tspan x="185.3" dy="17.6">पाद-टिप्पणियों के साथ मूल सांख्यिकीय तालिकाएँ</tspan><tspan x="185.3" dy="17.6">जारी करते हैं।</tspan></text>
+  <line x1="322.7" y1="309.1" x2="332.7" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,303.1 L 342.7,309.1 L 332.7,315.1 Z" fill="#64748B"/>
+  <rect x="346.7" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
+  <circle cx="480.0" cy="192.1" r="18" fill="#C2410C"/>
+  <text x="480.0" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
+  <text x="480.0" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">द्वितीयक सारांश</tspan></text>
+  <text x="480.0" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">वित्तीय पत्रकार मुख्य अंश निकालते हैं, जिससे</tspan><tspan x="480.0" dy="17.6">पाठकों की सरलता के लिए शीर्षक तैयार किए</tspan><tspan x="480.0" dy="17.6">जाते हैं।</tspan></text>
+  <line x1="617.3" y1="309.1" x2="627.3" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,303.1 L 637.3,309.1 L 627.3,315.1 Z" fill="#64748B"/>
+  <rect x="641.3" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
+  <circle cx="774.7" cy="192.1" r="18" fill="#3730A3"/>
+  <text x="774.7" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
+  <text x="774.7" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">तृतीयक गूँज</tspan></text>
+  <text x="774.7" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">सामाजिक मंचों के संवाद मूल संदर्भ को हटाकर</tspan><tspan x="774.7" dy="17.6">सनसनीखेज़ टुकड़ों को बढ़ा-चढ़ाकर प्रस्तुत</tspan><tspan x="774.7" dy="17.6">करते हैं।</tspan></text>
 </svg>
 
 *वित्तीय आँकड़े मूल प्राथमिक प्रलेख से सार्वजनिक सारांश में कैसे परिवर्तित होते हैं।*

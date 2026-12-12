@@ -61,44 +61,46 @@ lang: "hi"
 
 यील्ड कर्व आज के समय में विभिन्न परिपक्वता अवधियों में पूँजी के मूल्य को स्पष्ट रूप से मापता है। यह केवल यह दर्शाता है कि खरीदार और विक्रेता आज किस स्तर पर सहमत हुए हैं, न कि यह कि कल अर्थव्यवस्था का ऋतु कैसा रहेगा।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" style="width:100%;height:auto;display:block;border-radius:14px;">
-  <style><![CDATA[.svga-rise{animation:svgaRise .9s ease both}.svga-ma{stroke-dasharray:1;stroke-dashoffset:1;animation:svgaDraw 2.2s ease-out both}.svga-late{animation:svgaFadeIn .6s ease-out both}.svga-btn{animation:svgaSlideUp .7s ease-out both}@keyframes svgaRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}@keyframes svgaFadeIn{from{opacity:0}to{opacity:1}}@keyframes svgaDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes svgaSlideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}]]></style>
-  <defs>
-    <radialGradient id="fyf_visual__studio" cx="1000" cy="520" r="1100" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#FAF6EE"/>
-      <stop offset="0.55" stop-color="#F4EDE1"/>
-      <stop offset="1" stop-color="#EAE0CE"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__screenGlow" cx="980" cy="560" r="620" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(980 560) scale(0.85 1) translate(-980 -560)">
-      <stop offset="0" stop-color="#0F766E" stop-opacity="0.18"/>
-      <stop offset="0.55" stop-color="#0F766E" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="fyf_visual__floorGlow" cx="960" cy="1010" r="430" gradientUnits="userSpaceOnUse"
-                    gradientTransform="translate(960 1010) scale(1 0.12) translate(-960 -1010)">
-      <stop offset="0" stop-color="#DCEBFF" stop-opacity="0.34"/>
-      <stop offset="1" stop-color="#DCEBFF" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="fyf_visual__blurBig" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-    <filter id="fyf_visual__blurShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
-    </filter>
-    </defs>
-  <g id="fyf_visual__ambientGroup" class="svga-amb">
-    <rect width="1920" height="1080" fill="url(#fyf_visual__screenGlow)"/>
-    <ellipse cx="1010" cy="1010" rx="300" ry="30" fill="#000000" fill-opacity="0.55" filter="url(#fyf_visual__blurShadow)"/>
-  </g>
-
-  <g id="fyf_visual__panel" class="svga-rise">
-    <rect x="140" y="80" width="1640" height="920" rx="34" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="3"/>
-    <text x="960" y="168" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="46" font-weight="900" fill="#1E293B">Yield Curve Postures Across Maturities</text>
-    <text x="960" y="218" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="600" fill="#64748B"></text>
-    <line x1="300.0" y1="760.0" x2="1640.0" y2="760.0" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="768.0" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">6</text><line x1="300.0" y1="642.5" x2="1640.0" y2="642.5" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="650.5" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">6</text><line x1="300.0" y1="525.0" x2="1640.0" y2="525.0" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="533.0" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">7</text><line x1="300.0" y1="407.5" x2="1640.0" y2="407.5" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="415.5" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">7</text><line x1="300.0" y1="290.0" x2="1640.0" y2="290.0" stroke="#D6CBB8" stroke-width="1.8" stroke-dasharray="6 6"/><text x="280.0" y="298.0" text-anchor="end" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#64748B">8</text><line x1="300.0" y1="760.0" x2="1640.0" y2="760.0" stroke="#1E293B" stroke-width="3"/>
-    <text x="300.0" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">1Y</text><text x="746.7" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">3Y</text><text x="1193.3" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">5Y</text><text x="1640.0" y="806.0" text-anchor="middle" font-family="Nirmala UI, Inter, sans-serif" font-size="23" font-weight="700" fill="#1E293B">10Y</text><polyline points="300.0,714.5 746.7,588.2 1193.3,461.8 1640.0,335.5" fill="none" stroke="#0F766E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" class="svga-ma" style="animation-duration:2.0s;animation-delay:0.4s;"/><circle cx="300.0" cy="714.5" r="7" fill="#0F766E" class="svga-late" style="animation-delay:1.4s;"/><circle cx="746.7" cy="588.2" r="7" fill="#0F766E" class="svga-late" style="animation-delay:1.4s;"/><circle cx="1193.3" cy="461.8" r="7" fill="#0F766E" class="svga-late" style="animation-delay:1.4s;"/><circle cx="1640.0" cy="335.5" r="7" fill="#0F766E" class="svga-late" style="animation-delay:1.4s;"/><polyline points="300.0,461.8 746.7,461.8 1193.3,461.8 1640.0,461.8" fill="none" stroke="#C2410C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" class="svga-ma" style="animation-duration:2.0s;animation-delay:0.8s;"/><circle cx="300.0" cy="461.8" r="7" fill="#C2410C" class="svga-late" style="animation-delay:1.7s;"/><circle cx="746.7" cy="461.8" r="7" fill="#C2410C" class="svga-late" style="animation-delay:1.7s;"/><circle cx="1193.3" cy="461.8" r="7" fill="#C2410C" class="svga-late" style="animation-delay:1.7s;"/><circle cx="1640.0" cy="461.8" r="7" fill="#C2410C" class="svga-late" style="animation-delay:1.7s;"/><polyline points="300.0,430.2 746.7,461.8 1193.3,493.4 1640.0,525.0" fill="none" stroke="#3730A3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="1" class="svga-ma" style="animation-duration:2.0s;animation-delay:1.2s;"/><circle cx="300.0" cy="430.2" r="7" fill="#3730A3" class="svga-late" style="animation-delay:2.0s;"/><circle cx="746.7" cy="461.8" r="7" fill="#3730A3" class="svga-late" style="animation-delay:2.0s;"/><circle cx="1193.3" cy="493.4" r="7" fill="#3730A3" class="svga-late" style="animation-delay:2.0s;"/><circle cx="1640.0" cy="525.0" r="7" fill="#3730A3" class="svga-late" style="animation-delay:2.0s;"/><rect x="420" y="876" width="28" height="10" rx="5" fill="#0F766E"/><text x="460" y="889" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="800" fill="#1E293B">Normal</text><rect x="860" y="876" width="28" height="10" rx="5" fill="#C2410C"/><text x="900" y="889" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="800" fill="#1E293B">Flat</text><rect x="1300" y="876" width="28" height="10" rx="5" fill="#3730A3"/><text x="1340" y="889" font-family="Nirmala UI, Inter, sans-serif" font-size="25" font-weight="800" fill="#1E293B">Inverted</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
+<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
+  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Yield Curve Postures Across Maturities</tspan></text>
+  
+<line x1="108.0" y1="418.0" x2="892.0" y2="418.0" stroke="#E7DFD1" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="98.0" y="422.0" fill="#64748B" font-size="12" font-weight="600" text-anchor="end" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="98.0" dy="0.0">6</tspan></text>
+  <line x1="108.0" y1="341.5" x2="892.0" y2="341.5" stroke="#E7DFD1" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="98.0" y="345.5" fill="#64748B" font-size="12" font-weight="600" text-anchor="end" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="98.0" dy="0.0">6</tspan></text>
+  <line x1="108.0" y1="265.0" x2="892.0" y2="265.0" stroke="#E7DFD1" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="98.0" y="269.0" fill="#64748B" font-size="12" font-weight="600" text-anchor="end" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="98.0" dy="0.0">7</tspan></text>
+  <line x1="108.0" y1="188.5" x2="892.0" y2="188.5" stroke="#E7DFD1" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="98.0" y="192.5" fill="#64748B" font-size="12" font-weight="600" text-anchor="end" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="98.0" dy="0.0">7</tspan></text>
+  <line x1="108.0" y1="112.0" x2="892.0" y2="112.0" stroke="#E7DFD1" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="98.0" y="116.0" fill="#64748B" font-size="12" font-weight="600" text-anchor="end" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="98.0" dy="0.0">8</tspan></text>
+  <line x1="108.0" y1="418.0" x2="892.0" y2="418.0" stroke="#D6CBB8" stroke-width="1.5"/>
+  <text x="108.0" y="438.0" fill="#1E293B" font-size="12" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="108.0" dy="0.0">1Y</tspan></text>
+  <text x="369.3" y="438.0" fill="#1E293B" font-size="12" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="369.3" dy="0.0">3Y</tspan></text>
+  <text x="630.7" y="438.0" fill="#1E293B" font-size="12" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="630.7" dy="0.0">5Y</tspan></text>
+  <text x="892.0" y="438.0" fill="#1E293B" font-size="12" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="892.0" dy="0.0">10Y</tspan></text>
+  <polyline points="108.0,388.4 369.3,306.1 630.7,223.9 892.0,141.6" fill="none" stroke="#0F766E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="108.0" cy="388.4" r="4.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="369.3" cy="306.1" r="4.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="630.7" cy="223.9" r="4.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="892.0" cy="141.6" r="4.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="108.0" y="468.0" width="18" height="6" rx="3" fill="#0F766E"/>
+  <text x="132.0" y="474.0" fill="#1E293B" font-size="13" font-weight="700" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif"><tspan x="132.0" dy="0.0">Normal</tspan></text>
+  <polyline points="108.0,223.9 369.3,223.9 630.7,223.9 892.0,223.9" fill="none" stroke="#C2410C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="108.0" cy="223.9" r="4.5" fill="#C2410C" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="369.3" cy="223.9" r="4.5" fill="#C2410C" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="630.7" cy="223.9" r="4.5" fill="#C2410C" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="892.0" cy="223.9" r="4.5" fill="#C2410C" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="348.0" y="468.0" width="18" height="6" rx="3" fill="#C2410C"/>
+  <text x="372.0" y="474.0" fill="#1E293B" font-size="13" font-weight="700" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif"><tspan x="372.0" dy="0.0">Flat</tspan></text>
+  <polyline points="108.0,203.3 369.3,223.9 630.7,244.4 892.0,265.0" fill="none" stroke="#3730A3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="108.0" cy="203.3" r="4.5" fill="#3730A3" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="369.3" cy="223.9" r="4.5" fill="#3730A3" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="630.7" cy="244.4" r="4.5" fill="#3730A3" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="892.0" cy="265.0" r="4.5" fill="#3730A3" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="588.0" y="468.0" width="18" height="6" rx="3" fill="#3730A3"/>
+  <text x="612.0" y="474.0" fill="#1E293B" font-size="13" font-weight="700" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif"><tspan x="612.0" dy="0.0">Inverted</tspan></text>
 </svg>
 
 *यील्ड कर्व के तीन पारम्परिक रूप: सामान्य (ऊपर की ओर), समतल, और उल्टा।*
