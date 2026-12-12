@@ -56,22 +56,6 @@ lang: "hi"
 
 घंटीनुमा वक्र यादृच्छिक उतार-चढ़ाव के लिए एक व्यवस्थित मानक प्रदान करता है, किंतु यह कभी नहीं बता सकता कि वास्तविक संसार की घबराहट कब इसकी व्यवस्थित सांख्यिकीय सीमाओं को तोड़कर बाहर निकल जाएगी।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">68-95-99.7 अनुभवजन्य नियम</tspan></text>
-  
-<polygon points="360.0,440.0 360.0,259.3 372.0,241.2 384.0,223.6 396.0,206.8 408.0,191.1 420.0,177.0 432.0,164.9 444.0,155.1 456.0,147.9 468.0,143.5 480.0,142.0 492.0,143.5 504.0,147.9 516.0,155.1 528.0,164.9 540.0,177.0 552.0,191.1 564.0,206.8 576.0,223.6 588.0,241.2 600.0,259.3 600.0,440.0" fill="#0F766E" fill-opacity="0.18"/>
-  <line x1="72.0" y1="440.0" x2="888.0" y2="440.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <line x1="480.0" y1="142.0" x2="480.0" y2="440.0" stroke="#0F766E" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <polyline points="96.0,438.2 108.0,437.6 120.0,436.7 132.0,435.6 144.0,434.1 156.0,432.2 168.0,429.9 180.0,426.9 192.0,423.3 204.0,418.8 216.0,413.5 228.0,407.1 240.0,399.7 252.0,391.0 264.0,381.0 276.0,369.7 288.0,357.1 300.0,343.3 312.0,328.2 324.0,312.0 336.0,294.9 348.0,277.3 360.0,259.3 372.0,241.2 384.0,223.6 396.0,206.8 408.0,191.1 420.0,177.0 432.0,164.9 444.0,155.1 456.0,147.9 468.0,143.5 480.0,142.0 492.0,143.5 504.0,147.9 516.0,155.1 528.0,164.9 540.0,177.0 552.0,191.1 564.0,206.8 576.0,223.6 588.0,241.2 600.0,259.3 612.0,277.3 624.0,294.9 636.0,312.0 648.0,328.2 660.0,343.3 672.0,357.1 684.0,369.7 696.0,381.0 708.0,391.0 720.0,399.7 732.0,407.1 744.0,413.5 756.0,418.8 768.0,423.3 780.0,426.9 792.0,429.9 804.0,432.2 816.0,434.1 828.0,435.6 840.0,436.7 852.0,437.6 864.0,438.2" fill="none" stroke="#0F766E" stroke-width="3.5" stroke-linecap="round"/>
-  <text x="480.0" y="464.0" fill="#1E293B" font-size="14" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif"><tspan x="480.0" dy="0.0">Mean (0)</tspan></text>
-  <text x="360.0" y="464.0" fill="#64748B" font-size="13" font-weight="700" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="360.0" dy="0.0">-1σ</tspan></text>
-  <text x="600.0" y="464.0" fill="#64748B" font-size="13" font-weight="700" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="600.0" dy="0.0">+1σ</tspan></text>
-  <text x="480.0" y="314.8" fill="#0F766E" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif"><tspan x="480.0" dy="0.0">~68% inside ±1σ</tspan><tspan x="480.0" dy="17.9">±1σ</tspan></text>
-</svg>
-
-*मानक विचलन पट्टियों के आर-पार 68-95-99.7 अनुभवजन्य नियम को दर्शाता मानक सामान्य वितरण।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/bell-curve-normal-distribution.hi.svg" alt="घंटीनुमा वक्र जो 1 मानक विचलन के भीतर 68%, 2 के भीतर 95% और 3 के भीतर 99.7% मान दर्शाता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>सामान्य घंटीनुमा वक्र में परिणाम औसत के इर्द-गिर्द कैसे सिमटते हैं</figcaption>

@@ -80,23 +80,6 @@ lang: "hi"
 
 यद्यपि वास्तविक ब्याज दरें यह दर्शाती हैं कि ऐतिहासिक रूप से क्रय शक्ति में क्या बदलाव आया, वे भविष्य की महँगाई का अनुमान नहीं लगा सकतीं और न ही यह सुनिश्चित कर सकती हैं कि आधिकारिक सूचकांक आपके व्यक्तिगत खर्चों से मेल खाता हो।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">अंकित बनाम महँगाई: वास्तविक दर की पहचान</tspan></text>
-  
-<text x="332.0" y="158.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">व्यवस्था A (ऊँची दर, ऊँची</tspan><tspan x="332.0" dy="17.9">महँगाई)</tspan></text>
-  <rect x="348.0" y="148.7" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="167.7" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">8</tspan></text>
-  <text x="332.0" y="290.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">व्यवस्था B (मध्यम दर, कम</tspan><tspan x="332.0" dy="17.9">महँगाई)</tspan></text>
-  <rect x="348.0" y="280.0" width="300.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="658.0" y="299.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="658.0" dy="0.0">5</tspan></text>
-  <text x="332.0" y="430.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">व्यवस्था C (तटस्थ)</tspan></text>
-  <rect x="348.0" y="411.3" width="390.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="748.0" y="430.3" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="748.0" dy="0.0">6.5</tspan></text>
-</svg>
-
-*तीन परिदृश्यों में महँगाई की तुलना में अंकित ब्याज दर, जो दर्शाती है कि अंकित प्रतिफल ऊँचा होने पर भी शुद्ध वास्तविक दर कैसे ऋणात्मक हो सकती है।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/real-interest-rates.hi.svg" alt="तीन ब्याज दर व्यवस्थाओं की तुलना जो दर्शाती है कि अंकित दर में से महँगाई घटाने पर वास्तविक लाभ और क्रय शक्ति कैसे तय होती है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>महँगाई कैसे तय करती है कि अंकित ब्याज दर से वास्तव में क्या मिला</figcaption>

@@ -78,22 +78,7 @@ When a bond yields more than the sovereign curve, what part of the extra yield p
 
 Credit spreads show how much extra compensation investors demand for business risk today, but they cannot prevent sudden defaults or ensure liquidity when conditions turn stormy.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Yield Components by Credit Quality</tspan></text>
-  
-<text x="332.0" y="167.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">10-Year G-Sec</tspan></text>
-  <rect x="348.0" y="148.7" width="361.3" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="719.3" y="167.7" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="719.3" dy="0.0">7</tspan></text>
-  <text x="332.0" y="299.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">10-Year AAA Corporate</tspan></text>
-  <rect x="348.0" y="280.0" width="438.7" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="796.7" y="299.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="796.7" dy="0.0">8.5</tspan></text>
-  <text x="332.0" y="430.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">10-Year AA Corporate</tspan></text>
-  <rect x="348.0" y="411.3" width="480.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="838.0" y="430.3" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">9.3</tspan></text>
-</svg>
-
-*Credit spreads stack on top of the sovereign baseline according to credit tier (*illustration only*).*
+illustration only*).*
 
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/credit-spreads-explained.en.svg" alt="Comparison of 10-year bond yields across Government G-Sec at 7 percent, AAA corporate bond at 8.5 percent, and AA corporate bond at 9.3 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">

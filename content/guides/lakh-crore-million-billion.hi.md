@@ -83,29 +83,6 @@ lang: "hi"
 
 संख्याओं के स्वरूप को बदलने से समाचार शीर्षकों और बजट विवरणों में आंकड़ों का वास्तविक आकार स्पष्ट रूप से समझ आता है, किंतु यह आपको यह नहीं बता सकता कि कोई सार्वजनिक व्यय, कंपनी का मूल्यांकन, या घाटा समझदारी भरा और टिकाऊ है या नहीं।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Zero Count Across Scales</tspan></text>
-  
-<text x="332.0" y="141.4" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">1 Lakh</tspan></text>
-  <rect x="348.0" y="122.4" width="200.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="558.0" y="141.4" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="558.0" dy="0.0">5</tspan></text>
-  <text x="332.0" y="220.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">1 Million</tspan></text>
-  <rect x="348.0" y="201.2" width="240.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="598.0" y="220.2" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="598.0" dy="0.0">6</tspan></text>
-  <text x="332.0" y="299.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">1 Crore</tspan></text>
-  <rect x="348.0" y="280.0" width="280.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="638.0" y="299.0" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="638.0" dy="0.0">7</tspan></text>
-  <text x="332.0" y="377.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">1 Billion</tspan></text>
-  <rect x="348.0" y="358.8" width="360.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="718.0" y="377.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="718.0" dy="0.0">9</tspan></text>
-  <text x="332.0" y="456.6" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">1 Trillion / Lakh Crore</tspan></text>
-  <rect x="348.0" y="437.6" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="456.6" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">12</tspan></text>
-</svg>
-
-*मानक भारतीय और अंतर्राष्ट्रीय संख्यात्मक इकाइयों में शून्यों की संख्या की तुलना।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/lakh-crore-million-billion.hi.svg" alt="भारतीय पद, शून्य संख्या और अंतर्राष्ट्रीय समकक्षों की तुलनात्मक तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>संख्या प्रणालियों के बीच रूपांतरण के मुख्य आधार</figcaption>

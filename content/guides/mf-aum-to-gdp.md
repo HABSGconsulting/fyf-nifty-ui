@@ -64,32 +64,6 @@ When an industry milestone is announced, is the headline driven by market rallie
 
 While the ratio of mutual fund assets to gross domestic product offers a helpful bird's-eye view of institutional financial depth, it cannot reveal who owns those assets, how evenly they are distributed across cities, or how much households keep in bank deposits and physical savings.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Anatomy of the AUM-to-GDP Ratio</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Side A</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">AUM is a stock: It is the total market value</tspan><tspan x="90.0" dy="18.9">of all investments held across all mutual</tspan><tspan x="90.0" dy="18.9">fun…</tspan></text>
-  <circle cx="76.0" cy="257.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="262.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">GDP is a flow: It is the total rupee value of</tspan><tspan x="90.0" dy="18.9">all goods and services produced inside the</tspan><tspan x="90.0" dy="18.9">c…</tspan></text>
-  <circle cx="76.0" cy="335.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="340.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Numerator (Industry AUM): The Association</tspan><tspan x="90.0" dy="18.9">of Mutual Funds in India (AMFI) compiles</tspan><tspan x="90.0" dy="18.9">and pub…</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Side B</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Denominator (Nominal GDP): The National</tspan><tspan x="530.0" dy="18.9">Statistical Office (NSO), under the</tspan><tspan x="530.0" dy="18.9">Ministry of St…</tspan></text>
-  <circle cx="516.0" cy="257.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="262.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Corporate and treasury balances dilute</tspan><tspan x="530.0" dy="18.9">household depth. A meaningful portion of</tspan><tspan x="530.0" dy="18.9">mutual fun…</tspan></text>
-  <circle cx="516.0" cy="335.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="340.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">It ignores other massive savings pools.</tspan><tspan x="530.0" dy="18.9">Mutual funds are only one avenue for</tspan><tspan x="530.0" dy="18.9">household wea…</tspan></text>
-</svg>
-
-*Comparing the two sides of the MF AUM to GDP ratio.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/mf-aum-to-gdp.en.svg" alt="Comparison between Mutual Fund AUM as a point-in-time stock and GDP as an annual flow of economic output." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>Comparing an accumulated stock against an annual economic flow</figcaption>

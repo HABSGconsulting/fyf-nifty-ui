@@ -79,23 +79,6 @@ When someone quotes an average, did a few extreme outliers build that number, an
 
 While summary numbers conveniently compress disparate lives or market data into a single digit that reveals the centre of gravity, they cannot tell you whether anyone inside that group actually resembles the average.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Mean vs Median in Skewed Income Data (₹)</tspan></text>
-  
-<text x="332.0" y="167.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Mode (Most Common)</tspan></text>
-  <rect x="348.0" y="148.7" width="160.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="518.0" y="167.7" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="518.0" dy="0.0">40000</tspan></text>
-  <text x="332.0" y="299.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Median (Middle Value)</tspan></text>
-  <rect x="348.0" y="280.0" width="160.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="518.0" y="299.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="518.0" dy="0.0">40000</tspan></text>
-  <text x="332.0" y="430.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Mean (Arithmetic Average)</tspan></text>
-  <rect x="348.0" y="411.3" width="480.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="838.0" y="430.3" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">120000</tspan></text>
-</svg>
-
-*How a single large outlier pulls the arithmetic mean far above the median and mode.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/average-median-mode.en.svg" alt="Comparison of monthly income metrics showing how the mean reaches 120000 rupees while the median and mode remain at 40000 rupees." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>How one extreme outlier skews the arithmetic mean vs median</figcaption>

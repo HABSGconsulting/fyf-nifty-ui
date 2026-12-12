@@ -70,24 +70,6 @@ lang: "hi"
 
 यद्यपि ऋणपत्र का यह संतुलन ढाँचा ऋण निवेश संग्रह के दैनिक उतार-चढ़ाव को स्पष्ट करता है, किंतु यह अनुमान नहीं लगा सकता कि केंद्रीय बैंक अपनी नीतिगत दरों को आगे किस दिशा में ले जाएगा या प्रतिफल अपने चक्र के उच्चतम स्तर पर कब पहुँचेगा।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">बाज़ार प्रतिफल बदलाव पर ऋणपत्र मूल्य की प्रतिक्रिया</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="138.0" width="110.0" height="294.0" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="126.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">160</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">दरें गिरकर 5% हुईं</tspan></text>
-  <rect x="425.0" y="248.2" width="110.0" height="183.8" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="236.2" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">100</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">मूल निर्गम 8% पर</tspan></text>
-  <rect x="710.3" y="285.0" width="110.0" height="147.0" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="273.0" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">80</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">दरें बढ़कर 10% हुईं</tspan></text>
-</svg>
-
-*अलग-अलग बाज़ार प्रतिफल परिवेश में ₹8 का निश्चित वार्षिक कूपन कैसे पुनर्मूल्यांकित होता है (केवल उदाहरण के लिए)।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/bond-prices-and-yields.hi.svg" alt="5%, 8% और 10% बाज़ार प्रतिफल पर ₹8 कूपन वाले बॉन्ड की कीमतों की तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>प्रचलित दरों के अनुसार ₹8 वार्षिक कूपन का पुनर्मूल्यांकन</figcaption>

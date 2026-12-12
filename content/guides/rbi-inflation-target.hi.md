@@ -68,24 +68,6 @@ lang: "hi"
 
 केंद्रीय बैंक के 4% लक्ष्य और सहनशीलता पट्टी को समझना नीतिगत निर्णयों को स्पष्ट करता है, किंतु यह आपकी व्यक्तिगत बचत को आपके घर में बढ़ते विशिष्ट व्यय से नहीं बचाता।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">भारत मुद्रास्फीति लक्ष्य गलियारा</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">मुख्य सीपीआई अधिदेश</tspan></text>
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="340.7" width="110.0" height="91.3" rx="10" fill="#3730A3"/>
-  <text x="194.7" y="328.7" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">2.0%</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">निचली सीमा</tspan></text>
-  <rect x="425.0" y="249.5" width="110.0" height="182.5" rx="10" fill="#0F766E"/>
-  <text x="480.0" y="237.5" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">4.0%</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">केंद्रीय लक्ष्य</tspan></text>
-  <rect x="710.3" y="158.2" width="110.0" height="273.8" rx="10" fill="#DC2626"/>
-  <text x="765.3" y="146.2" fill="#DC2626" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">6.0%</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">ऊपरी सीमा</tspan></text>
-</svg>
-
-*आरबीआई मुद्रास्फीति लक्ष्यीकरण गलियारा: ±2% सहनशीलता पट्टी के साथ 4.0% का केंद्रीय आधार।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/rbi-inflation-target.hi.svg" alt="भारत के CPI महँगाई ढाँचे का स्पेक्ट्रम: 2% निचली सीमा, 4% केंद्रीय लक्ष्य और 6% ऊपरी सीमा।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>±2% सहनशीलता पट्टी के भीतर निश्चित 4% का केंद्रीय लक्ष्य</figcaption>

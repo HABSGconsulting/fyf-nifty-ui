@@ -76,37 +76,6 @@ lang: "hi"
 
 यद्यपि फ़ोलियो की संख्या फंड हाउसों के प्रशासनिक विस्तार और लेन-देन की गतिविधि को दर्शाती है, किंतु यह यह प्रकट नहीं कर सकती कि वास्तव में कितने अलग-अलग परिवारों के पास संपत्ति है या धन का वितरण कितना व्यापक है।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">अनेक फ़ोलियो से एक निवेशक तक</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">फंड फ़ोलियो (एएमसी)</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">विभिन्न म्यूचुअल फंड हाउसों में</tspan><tspan x="148.5" dy="17.6">खुली दर्जनों योजना खाते (उदा.,</tspan><tspan x="148.5" dy="17.6">पूरे उद्योग में 20 करोड़</tspan><tspan x="148.5" dy="17.6">फ़ोलियो)।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">डीमैट खाते (डिपॉजिटरी)</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">एनएसडीएल और सीडीएसएल के</tspan><tspan x="369.5" dy="17.6">पास शेयर और इकाइयाँ रखने वाले</tspan><tspan x="369.5" dy="17.6">ब्रोकिंग और डिपॉजिटरी खाते</tspan><tspan x="369.5" dy="17.6">(उदा., 16 करोड़ डीमैट खाते)।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">विशिष्ट पैन छन्नी</tspan><tspan x="590.5" dy="20.5">(आयकर / केवाईसी)</tspan></text>
-  <text x="590.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">प्राथमिक स्थायी खाता संख्या</tspan><tspan x="590.5" dy="17.6">द्वारा दोहराव हटाने पर</tspan><tspan x="590.5" dy="17.6">अतिरिक्त खाते अलग हो जाते हैं।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">वास्तविक विशिष्ट व्यक्ति</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">बाज़ार में भाग लेने वाले</tspan><tspan x="811.5" dy="17.6">अलग-अलग वास्तविक निवेशकों की</tspan><tspan x="811.5" dy="17.6">सही संख्या (उदा., 5 करोड़</tspan><tspan x="811.5" dy="17.6">विशिष्ट पैन)।</tspan></text>
-</svg>
-
-*पैन सत्यापन के माध्यम से कई खाते कैसे सिमटकर एक विशिष्ट निवेशक बन जाते हैं।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/folios-vs-investors.hi.svg" alt="पिरामिड आरेख जो शीर्ष पर वास्तविक निवेशकों के विशिष्ट पैन, मध्य में डीमैट खाते और आधार में भारी संख्या में फ़ोलियो दर्शाता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>वास्तविक लोगों की तुलना में प्रशासनिक खाते कैसे कई गुना बढ़ते हैं</figcaption>

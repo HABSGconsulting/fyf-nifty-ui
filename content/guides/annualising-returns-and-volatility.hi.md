@@ -68,23 +68,6 @@ lang: "hi"
 
 वार्षिकीकरण अलग-अलग अवधियों को एक साझा भाषा में लाता अवश्य है, किंतु यह केवल चलने की एक गणितीय गति दर्शाता है, न कि आने वाले महीनों की सुनिश्चित वास्तविकता।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">1.0% दैनिक उतार-चढ़ाव को एक वर्ष के पैमाने पर मापना</tspan></text>
-  
-<text x="332.0" y="167.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">दैनिक आधार उतार-चढ़ाव</tspan></text>
-  <rect x="348.0" y="148.7" width="10.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="368.0" y="167.7" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="368.0" dy="0.0">1</tspan></text>
-  <text x="332.0" y="299.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">सही पैमाना (√252 ≈ 15.87×)</tspan></text>
-  <rect x="348.0" y="280.0" width="30.2" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="388.2" y="299.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="388.2" dy="0.0">15.87</tspan></text>
-  <text x="332.0" y="430.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">त्रुटिपूर्ण सीधा गुणा (252×)</tspan></text>
-  <rect x="348.0" y="411.3" width="480.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="838.0" y="430.3" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">252</tspan></text>
-</svg>
-
-*उतार-चढ़ाव सीधे गुणे (252×) के बजाय समय के वर्गमूल (√252) के अनुपात में क्यों बढ़ता है।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/annualising-returns-and-volatility.hi.svg" alt="तुलना तालिका जो दर्शाती है कि दैनिक, साप्ताहिक और मासिक उतार-चढ़ाव वर्गमूल गुणक के साथ कैसे वार्षिक बनता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>उतार-चढ़ाव सीधे गुणे के बजाय समय के वर्गमूल के अनुपात में क्यों बढ़ता है</figcaption>

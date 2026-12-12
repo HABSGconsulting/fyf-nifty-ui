@@ -56,36 +56,6 @@ lang: "hi"
 
 यद्यपि अस्थिरता और स्थायी हानि के अंतर को समझ लेने से गिरावट का मानसिक कष्ट समाप्त नहीं हो जाता, किंतु यह वह तार्किक समझ अवश्य देता है जो बाज़ार के अस्थायी शोर को एक स्थायी वित्तीय घाव बनने से रोक सके।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">अस्थिरता, स्थायी हानि और लक्ष्य से चूकने के जोखिम की तुलना</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Volatility</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">दृश्यता: उच्च: दैनिक स्क्रीन और विवरणों पर</tspan><tspan x="90.0" dy="18.9">स्पष्ट दिखाई देती है</tspan></text>
-  <circle cx="76.0" cy="237.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">मुख्य कारण: बाज़ार की धारणा और नकदी उपलब्धता में</tspan><tspan x="90.0" dy="18.9">बदलाव</tspan></text>
-  <circle cx="76.0" cy="295.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">क्या यह सुधर सकता है?: हाँ: जब समय के साथ</tspan><tspan x="90.0" dy="18.9">अंतर्निहित कमाई में चक्रवृद्धि होती है</tspan></text>
-  <circle cx="76.0" cy="353.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">सर्वोत्तम सुरक्षा: पर्याप्त समय सीमा और</tspan><tspan x="90.0" dy="18.9">भावनात्मक धैर्य</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Permanent Loss</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">दृश्यता: मध्यम: बिकवाली करने या कंपनी के डूबने पर</tspan><tspan x="530.0" dy="18.9">सामने आती है</tspan></text>
-  <circle cx="516.0" cy="237.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">मुख्य कारण: व्यवसाय का नष्ट होना या निचले स्तर</tspan><tspan x="530.0" dy="18.9">पर घबराहट में बिकवाली</tspan></text>
-  <circle cx="516.0" cy="295.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">क्या यह सुधर सकता है?: नहीं: पूँजी या क्रय शक्ति</tspan><tspan x="530.0" dy="18.9">सदा के लिए नष्ट हो जाती है</tspan></text>
-  <circle cx="516.0" cy="353.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">सर्वोत्तम सुरक्षा: व्यापक विविधीकरण और मूल</tspan><tspan x="530.0" dy="18.9">वित्तीय मजबूती की निरंतर जाँच</tspan></text>
-</svg>
-
-*अस्थिरता, स्थायी हानि और लक्ष्य से चूकने का जोखिम अपने उद्भव, दृश्यता और परिणाम में कैसे भिन्न हैं।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/risk-volatility-and-loss.hi.svg" alt="तुलना तालिका जो बाज़ार सुधार, व्यवसाय विफलता और घबराहट में बिकवाली के आरंभिक, न्यूनतम और अंतिम मूल्यों को दर्शाती है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>बाज़ार के उतार-चढ़ाव और स्थायी पूँजी क्षति में अंतर</figcaption>

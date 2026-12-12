@@ -70,26 +70,6 @@ lang: "hi"
 
 विनिमय दर दो अर्थव्यवस्थाओं के बीच व्यापार का निपटारा करने वाली एक खुली नीलामी है, किंतु यह न तो अंतरराष्ट्रीय जिंसों की चाल पहले से बता सकती है और न ही केंद्रीय बैंक का भंडार मूलभूत व्यापारिक वास्तविकताओं को सदा के लिए दबा सकता है।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">USD/INR बाज़ार संचालक एवं दिशात्मक दबाव</tspan></text>
-  
-<text x="332.0" y="151.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">कच्चे तेल के बढ़ते आयात बिल</tspan></text>
-  <rect x="348.0" y="132.2" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="151.2" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">85</tspan></text>
-  <text x="332.0" y="240.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">विदेशी पोर्टफोलियो पूँजी का निरंतर</tspan><tspan x="332.0" dy="17.9">आगमन</tspan></text>
-  <rect x="348.0" y="230.8" width="84.7" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="442.7" y="249.8" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="442.7" dy="0.0">15</tspan></text>
-  <text x="332.0" y="339.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">सुरक्षा की तलाश में डॉलर की ओर</tspan><tspan x="332.0" dy="17.9">वैश्विक झुकाव</tspan></text>
-  <rect x="348.0" y="329.2" width="451.8" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="809.8" y="348.2" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="809.8" dy="0.0">80</tspan></text>
-  <text x="332.0" y="437.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">RBI द्वारा विदेशी मुद्रा भंडार से</tspan><tspan x="332.0" dy="17.9">डॉलर की बिक्री</tspan></text>
-  <rect x="348.0" y="427.8" width="112.9" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="470.9" y="446.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="470.9" dy="0.0">20</tspan></text>
-</svg>
-
-*अल्पकालिक USD/INR चाल के मुख्य संचालक और मुद्रा के दबाव पर उनका दिशात्मक प्रभाव।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/why-the-rupee-moves.hi.svg" alt="तुलना तालिका जो दर्शाती है कि कच्चे तेल के बिल, विदेशी पूँजी और जोखिम से बचने की भावना USD/INR विनिमय दर को कैसे बदलती हैं।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>बाज़ार की गतिविधियाँ कैसे डॉलर माँग और रुपये को प्रभावित करती हैं</figcaption>

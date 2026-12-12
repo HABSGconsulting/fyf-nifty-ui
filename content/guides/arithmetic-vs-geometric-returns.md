@@ -73,27 +73,6 @@ When reviewing past performance, am I looking at a simple average or the true co
 
 Knowing the recovery arithmetic reveals why protecting capital from deep drawdowns matters far more to your final wealth than chasing volatile peaks.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Drawdown Loss vs Required Gain to Break Even</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="109.8" y="420.0" width="98.4" height="12.0" rx="10" fill="#0F766E"/>
-  <text x="159.0" y="408.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="159.0" dy="0.0">11.1</tspan></text>
-  <text x="159.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="159.0" dy="0.0">10% Loss</tspan></text>
-  <rect x="323.8" y="413.6" width="98.4" height="18.4" rx="10" fill="#C2410C"/>
-  <text x="373.0" y="401.6" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="373.0" dy="0.0">25</tspan></text>
-  <text x="373.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="373.0" dy="0.0">20% Loss</tspan></text>
-  <rect x="537.8" y="358.5" width="98.4" height="73.5" rx="10" fill="#3730A3"/>
-  <text x="587.0" y="346.5" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="587.0" dy="0.0">100</tspan></text>
-  <text x="587.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="587.0" dy="0.0">50% Loss</tspan></text>
-  <rect x="751.8" y="138.0" width="98.4" height="294.0" rx="10" fill="#DC2626"/>
-  <text x="801.0" y="126.0" fill="#DC2626" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="801.0" dy="0.0">400</tspan></text>
-  <text x="801.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="801.0" dy="0.0">80% Loss</tspan></text>
-</svg>
-
-*Drawdowns vs required recovery gains illustrating the non-linear math of wealth restoration.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/arithmetic-vs-geometric-returns.en.svg" alt="Comparison of portfolio loss percentages against the gain required on remaining capital to recover to the starting value." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>Asymmetry of losses shrinks the capital base</figcaption>

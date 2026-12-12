@@ -81,23 +81,7 @@ When a currency quote moves, which currency sits in the base position, and who p
 
 An exchange rate reflects the balance of cross-border trade and capital flows rather than a single scorecard of national prosperity.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Impact of USD/INR Moving from 82 to 84 on a $100</tspan><tspan x="480.0" dy="30.7">Purchase</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="174.3" width="110.0" height="257.7" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="162.3" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">8200</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">At USD/INR = 82</tspan></text>
-  <rect x="425.0" y="168.0" width="110.0" height="264.0" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="156.0" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">8400</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">At USD/INR = 84</tspan></text>
-  <rect x="710.3" y="180.6" width="110.0" height="251.4" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="168.6" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">8000</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">At USD/INR = 80</tspan></text>
-</svg>
-
-*In a USD/INR quote, a higher rate means paying more rupees for each dollar, while a lower rate means paying fewer rupees (*illustration only*).*
+illustration only*).*
 
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/exchange-rates-101.en.svg" alt="Anatomy diagram explaining base currency USD, quote currency INR, and the quoted price showing rupees needed for one dollar." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">

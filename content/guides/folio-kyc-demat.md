@@ -68,32 +68,6 @@ When I look at my mutual fund statements, am I holding units directly in fund fo
 
 Knowing the difference between folios, KYC, and demat accounts clarifies who holds your records and where service requests go, changing administrative convenience without altering scheme performance, unit values, or market risk.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Investor Identifiers Compared</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Primary Purpose</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">KYC / CKYC: Identity and tax verification</tspan></text>
-  <circle cx="76.0" cy="217.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Mutual Fund Folio: Tracks units in specific</tspan><tspan x="90.0" dy="18.9">AMC schemes (SoA)</tspan></text>
-  <circle cx="76.0" cy="275.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="280.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Demat Account: Consolidated electronic</tspan><tspan x="90.0" dy="18.9">vault for securities</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Issued By</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">KYC / CKYC: Central Registry (CKYCR) via</tspan><tspan x="530.0" dy="18.9">Intermediaries</tspan></text>
-  <circle cx="516.0" cy="237.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Mutual Fund Folio: Asset Management</tspan><tspan x="530.0" dy="18.9">Company / RTA</tspan></text>
-  <circle cx="516.0" cy="295.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Demat Account: Depositories (NSDL/CDSL)</tspan><tspan x="530.0" dy="18.9">via Broker</tspan></text>
-</svg>
-
-*Comparison of KYC, mutual fund folios, and demat accounts across scope, issuer, and holding mechanism.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/folio-kyc-demat.en.svg" alt="Hub and spoke diagram showing PAN and KYC at the center connecting to AMC folios, broker demat, and bank records." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>How one PAN connects to KYC, multiple folios, and demat accounts</figcaption>

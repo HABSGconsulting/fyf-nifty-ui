@@ -67,31 +67,6 @@ When a headline highlights record fund flows, am I looking at gross sales, true 
 
 Monthly category flows document where investors put their money last month and describe past collective sentiment, but they cannot reveal whether those capital allocators were right or where prices will go next.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">From Gross Inflow to Net Category Flow</tspan></text>
-  
-<rect x="52.0" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="185.3" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="185.3" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">Step 1</tspan></text>
-  <text x="185.3" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">Total fresh money entering the</tspan><tspan x="185.3" dy="17.6">category via SIPs, lump-sums, and</tspan><tspan x="185.3" dy="17.6">switches.</tspan></text>
-  <line x1="322.7" y1="299.0" x2="332.7" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,293.0 L 342.7,299.0 L 332.7,305.0 Z" fill="#64748B"/>
-  <rect x="346.7" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="480.0" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="480.0" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">Step 2</tspan></text>
-  <text x="480.0" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">Total capital pulled out through unit</tspan><tspan x="480.0" dy="17.6">sales or outward switches.</tspan></text>
-  <line x1="617.3" y1="299.0" x2="627.3" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,293.0 L 637.3,299.0 L 627.3,305.0 Z" fill="#64748B"/>
-  <rect x="641.3" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="774.7" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="774.7" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">Step 3</tspan></text>
-  <text x="774.7" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">The retained cash balance: positive</tspan><tspan x="774.7" dy="17.6">indicates category expansion,</tspan><tspan x="774.7" dy="17.6">negative indicates…</tspan></text>
-</svg>
-
-*How gross sales and redemptions combine to create reported net category flow.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/reading-category-flows.en.svg" alt="Waterfall chart starting at 80,000 crore gross sales minus 55,000 crore redemptions to reach 25,000 crore net flow." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>How monthly redemptions reduce total gross investments</figcaption>

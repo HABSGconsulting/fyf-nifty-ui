@@ -72,24 +72,6 @@ When yields change on the screen, am I holding this paper to maturity or selling
 
 While the bond seesaw explains daily fluctuations in debt portfolio values, it cannot predict which way the central bank will move policy rates next or tell you when yields have reached their cycle peak.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Bond Price Response to Shifting Market Yields</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="138.0" width="110.0" height="294.0" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="126.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">160</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">Rates fall to 5%</tspan></text>
-  <rect x="425.0" y="248.2" width="110.0" height="183.8" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="236.2" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">100</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">Original issue at 8%</tspan></text>
-  <rect x="710.3" y="285.0" width="110.0" height="147.0" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="273.0" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">80</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">Rates rise to 10%</tspan></text>
-</svg>
-
-*How a fixed ₹8 annual coupon reprices across different market yield environments (illustration only).*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/bond-prices-and-yields.en.svg" alt="Comparison showing bond price at 5%, 8%, and 10% market yields for a fixed 8 rupee coupon." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>Fixed ₹8 annual coupon repricing to match prevailing rates</figcaption>

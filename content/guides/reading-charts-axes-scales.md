@@ -63,36 +63,6 @@ Before I react to how steep the line looks, where do the axes start, and what do
 
 Because a chart's visual slope is merely an artifact of axis boundaries, aspect ratio, and scale type, accurately reading data requires checking the numbers printed on the rulers rather than trusting the emotional impression of the line.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 607" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="575" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Chart Framing: Scale and Axis Tradeoffs</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="461.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">What It Highlights</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Truncated Y-Axis (Non-Zero Floor): Small,</tspan><tspan x="90.0" dy="18.9">subtle movements within a narrow trading</tspan><tspan x="90.0" dy="18.9">range</tspan></text>
-  <circle cx="76.0" cy="257.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="262.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Linear Vertical Scale: Absolute rupee or</tspan><tspan x="90.0" dy="18.9">point additions side by side</tspan></text>
-  <circle cx="76.0" cy="315.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="320.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Logarithmic Vertical Scale: Equal</tspan><tspan x="90.0" dy="18.9">percentage changes and compounding rates</tspan><tspan x="90.0" dy="18.9">over decades</tspan></text>
-  <circle cx="76.0" cy="393.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="398.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Selective Time Window: Performance over a</tspan><tspan x="90.0" dy="18.9">specific chosen calendar span</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="461.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Where It Misleads</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Truncated Y-Axis (Non-Zero Floor):</tspan><tspan x="530.0" dy="18.9">Magnifies minor noise into apparent crises</tspan><tspan x="530.0" dy="18.9">or breakouts</tspan></text>
-  <circle cx="516.0" cy="257.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="262.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Linear Vertical Scale: Makes steady</tspan><tspan x="530.0" dy="18.9">compound growth look like an exponential</tspan><tspan x="530.0" dy="18.9">blow-off</tspan></text>
-  <circle cx="516.0" cy="335.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="340.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Logarithmic Vertical Scale: Visually</tspan><tspan x="530.0" dy="18.9">compresses absolute rupee losses during</tspan><tspan x="530.0" dy="18.9">severe drawdowns</tspan></text>
-  <circle cx="516.0" cy="413.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="418.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Selective Time Window: Hides preceding</tspan><tspan x="530.0" dy="18.9">peaks or troughs to manufacture false</tspan><tspan x="530.0" dy="18.9">trends</tspan></text>
-</svg>
-
-*Comparing common chart construction choices, what they emphasize, and how they can mislead.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/reading-charts-axes-scales.en.svg" alt="Visual drop of a 2 percent index change on a full 0 to 100 axis versus a truncated 97 to 100 axis." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>A 2% index drop takes over 2/3 of the frame when truncated</figcaption>

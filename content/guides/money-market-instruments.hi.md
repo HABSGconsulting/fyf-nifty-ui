@@ -63,36 +63,6 @@ lang: "hi"
 
 यद्यपि मुद्रा बाज़ार के साधन तरलता प्रदान करने और अल्प अवधि में मूलधन की रक्षा करने में उत्कृष्ट हैं, वे कई वर्षों की महँगाई के विरुद्ध क्रय शक्ति की रक्षा नहीं कर सकते और न ही असुरक्षित ऋण पर उधारकर्ता के साख जोखिम को समाप्त कर सकते हैं।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">मुद्रा बाज़ार के साधनों की तुलना</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Instrument</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">ट्रेजरी बिल</tspan></text>
-  <circle cx="76.0" cy="217.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">TREPS / रेपो</tspan></text>
-  <circle cx="76.0" cy="255.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="260.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">सर्टिफिकेट ऑफ डिपॉजिट</tspan></text>
-  <circle cx="76.0" cy="293.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="298.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">कमर्शियल पेपर</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Issuer</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">केंद्र सरकार</tspan></text>
-  <circle cx="516.0" cy="217.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">बाज़ार प्रतिभागी</tspan></text>
-  <circle cx="516.0" cy="255.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="260.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">वाणिज्यिक बैंक</tspan></text>
-  <circle cx="516.0" cy="293.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="298.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">कंपनियाँ / एनबीएफसी</tspan></text>
-</svg>
-
-*जारीकर्ता के साख प्रकार, सुरक्षा समर्थन और सामान्य समय-सीमा के आधार पर भारत के चार प्रमुख मुद्रा बाज़ार साधनों की तुलना।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/money-market-instruments.hi.svg" alt="ट्रेजरी बिल, CP, CD और रेपो के जारीकर्ता, प्रकृति और सामान्य अवधि की तुलना तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>अल्पकालिक थोक उधार साधनों की तुलना</figcaption>

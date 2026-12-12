@@ -58,32 +58,6 @@ lang: "hi"
 
 महँगाई, ब्याज दरों और संवृद्धि का ऐतिहासिक संबंध यह तो स्पष्ट करता है कि आर्थिक नियंत्रक एक-दूसरे पर कैसे दबाव डालते हैं, किंतु यह भविष्य के बाज़ार परिणामों का कोई निश्चित गणितीय सूत्र नहीं दे सकता।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">तीन आर्थिक पहियों का आपसी प्रभाव</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">मानक नीतिगत प्रतिक्रियाएँ और समझौते</tspan></text>
-<rect x="52.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="122.2" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="150.2" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">नीतिगत नियंत्रक</tspan></text>
-  <circle cx="76.0" cy="199.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">माँग की अत्यधिक तेज़ी: तीव्र व्यय के कारण उच्च</tspan><tspan x="90.0" dy="18.9">महँगाई</tspan></text>
-  <circle cx="76.0" cy="257.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">सुस्त गतिविधियाँ: महँगाई लक्ष्य से नीचे; निष्क्रिय</tspan><tspan x="90.0" dy="18.9">पड़े कारखाने</tspan></text>
-  <circle cx="76.0" cy="315.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">आपूर्ति का झटका: कमज़ोर माँग के बावजूद जिंसों के</tspan><tspan x="90.0" dy="18.9">मूल्य में उछाल</tspan></text>
-  <rect x="492.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="122.2" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="150.2" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">संवृद्धि से समझौता</tspan></text>
-  <circle cx="516.0" cy="199.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">माँग की अत्यधिक तेज़ी: ऋण घटाने हेतु केंद्रीय बैंक</tspan><tspan x="530.0" dy="18.9">द्वारा दरों में वृद्धि</tspan></text>
-  <circle cx="516.0" cy="257.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">सुस्त गतिविधियाँ: ऋण सस्ता करने हेतु केंद्रीय बैंक</tspan><tspan x="530.0" dy="18.9">द्वारा दरों में कटौती</tspan></text>
-  <circle cx="516.0" cy="315.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">आपूर्ति का झटका: दर वृद्धि और नाज़ुक कंपनियों के</tspan><tspan x="530.0" dy="18.9">बीच केंद्रीय बैंक का संतुलन</tspan></text>
-</svg>
-
-*विभिन्न आर्थिक परिस्थितियों में व्यापक आर्थिक पहियों का आपसी प्रभाव*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/inflation-rates-growth-dials.hi.svg" alt="सुलभ, तटस्थ और कड़े नीतिगत परिवेश में 10 लाख के ऋण पर वार्षिक ब्याज की तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>आर्थिक चक्रों में नीतिगत बदलाव ऋण लागत को कैसे बदलते हैं</figcaption>

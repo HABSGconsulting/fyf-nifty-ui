@@ -74,26 +74,6 @@ lang: "hi"
 
 संभावना कई आवर्तनों में परिणामों के भार को मापती है, किंतु यह कभी नहीं बता सकती कि किसी विशेष दिन क्या होगा, और न ही यह वचन दे सकती है कि दुर्लभ घटनाएँ अपनी बारी की प्रतीक्षा करेंगी।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">संभावना की भाषा का वार्षिक आवृत्ति में रूपांतरण</tspan></text>
-  
-<text x="332.0" y="151.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">तीन में से दो दिन (66.7%)</tspan></text>
-  <rect x="348.0" y="132.2" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="151.2" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">167</tspan></text>
-  <text x="332.0" y="249.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">चार में से एक दिन (25.0%)</tspan></text>
-  <rect x="348.0" y="230.8" width="181.1" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="539.1" y="249.8" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="539.1" dy="0.0">63</tspan></text>
-  <text x="332.0" y="348.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">बीस में से एक दिन (5.0%)</tspan></text>
-  <rect x="348.0" y="329.2" width="37.4" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="395.4" y="348.2" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="395.4" dy="0.0">13</tspan></text>
-  <text x="332.0" y="446.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">सौ में से एक दिन (1.0%)</tspan></text>
-  <rect x="348.0" y="427.8" width="10.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="368.0" y="446.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="368.0" dy="0.0">3</tspan></text>
-</svg>
-
-*सामान्य संभावना कथनों को स्पष्ट प्रतिशत और 250 दिनों के कारोबारी वर्ष में अपेक्षित घटनाओं में बदलना (केवल उदाहरणार्थ)।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/probability-plain-words.hi.svg" alt="संभावना के विभिन्न कथनों, उनके प्रतिशत, 100 सत्रों में आवृत्ति और बाज़ार संदर्भ की तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>आम बोलचाल के कथनों का प्रतिशत और आवृत्ति में अनुवाद</figcaption>

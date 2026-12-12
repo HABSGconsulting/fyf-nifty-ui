@@ -73,26 +73,6 @@ Is my debt fund category relying on daily coupon accrual, or is its return ridin
 
 A debt fund's duration reveals how sharply its NAV will react to yield shifts today, but it cannot predict which direction interest rates or credit ratings will move tomorrow.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">NAV Price Reaction to a 1% Fall in Market Yields</tspan></text>
-  
-<text x="332.0" y="151.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Overnight / Liquid Fund</tspan></text>
-  <rect x="348.0" y="132.2" width="10.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="368.0" y="151.2" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="368.0" dy="0.0">0.1</tspan></text>
-  <text x="332.0" y="249.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Short Duration Fund</tspan></text>
-  <rect x="348.0" y="230.8" width="120.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="478.0" y="249.8" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="478.0" dy="0.0">2</tspan></text>
-  <text x="332.0" y="348.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Medium Duration Fund</tspan></text>
-  <rect x="348.0" y="329.2" width="240.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="598.0" y="348.2" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="598.0" dy="0.0">4</tspan></text>
-  <text x="332.0" y="446.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Long Duration / Gilt Fund</tspan></text>
-  <rect x="348.0" y="427.8" width="480.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="838.0" y="446.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">8</tspan></text>
-</svg>
-
-*Higher modified duration magnifies price sensitivity to interest rate shifts, while low-duration categories rely almost purely on accrual.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/rates-and-debt-funds.en.svg" alt="Comparison of coupon accrual and duration price changes as the two return drivers in debt mutual funds." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>How accrual and duration shape fund NAVs</figcaption>

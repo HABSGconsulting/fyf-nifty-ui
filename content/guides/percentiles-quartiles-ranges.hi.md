@@ -70,29 +70,6 @@ lang: "hi"
 
 पर्सेंटाइल रैंक इस बात का मूल्यवान ऐतिहासिक दृष्टिकोण देते हैं कि आज का दिन विगत समय की तुलना में कहाँ ठहरता है, किंतु वे यह नहीं बता सकते कि ये स्वरूप आगे भी बने रहेंगे या कोई उच्च स्तर वहीं से लौटेगा अथवा और ऊपर चढ़ेगा।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">100 ऐतिहासिक अवलोकनों का सांकेतिक वितरण</tspan></text>
-  
-<text x="332.0" y="141.4" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">न्यूनतम से Q1 (निचला 25%)</tspan></text>
-  <rect x="348.0" y="122.4" width="240.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="598.0" y="141.4" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="598.0" dy="0.0">16</tspan></text>
-  <text x="332.0" y="220.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Q1 से मध्यिका (IQR निचला)</tspan></text>
-  <rect x="348.0" y="201.2" width="300.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="658.0" y="220.2" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="658.0" dy="0.0">20</tspan></text>
-  <text x="332.0" y="299.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">मध्यिका से Q3 (IQR ऊपरी)</tspan></text>
-  <rect x="348.0" y="280.0" width="360.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="718.0" y="299.0" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="718.0" dy="0.0">24</tspan></text>
-  <text x="332.0" y="377.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Q3 से 80वाँ पर्सेंटाइल</tspan></text>
-  <rect x="348.0" y="358.8" width="390.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="748.0" y="377.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="748.0" dy="0.0">26</tspan></text>
-  <text x="332.0" y="456.6" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">80वाँ पर्सेंटाइल से अधिकतम</tspan></text>
-  <rect x="348.0" y="437.6" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="456.6" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">32</tspan></text>
-</svg>
-
-*एक उदाहरण विस्तार में ऐतिहासिक अवलोकनों का चतुर्थक और पर्सेंटाइल में विभाजन।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/percentiles-quartiles-ranges.hi.svg" alt="चतुर्थक स्तर, काल्पनिक P/E मान और उनकी व्याख्या दर्शाने वाली तुलना तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>ऐतिहासिक आँकड़े किस प्रकार मुख्य संदर्भ स्तरों में बँटते हैं</figcaption>

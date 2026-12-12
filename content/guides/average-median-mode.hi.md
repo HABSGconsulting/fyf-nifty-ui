@@ -77,23 +77,6 @@ lang: "hi"
 
 यद्यपि सारांश आँकड़े अलग-अलग जीवन या बाज़ार के आँकड़ों को सुविधापूर्वक एक संख्या में समेट देते हैं जो गुरुत्वाकर्षण के केंद्र को दर्शाती है, किंतु वे यह नहीं बता सकते कि उस समूह के भीतर कोई व्यक्ति वास्तव में उस औसत से मेल खाता भी है या नहीं।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">विषम आय आँकड़ों में औसत बनाम मध्यिका (₹)</tspan></text>
-  
-<text x="332.0" y="167.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">बहुलक (सर्वाधिक आवृत्ति)</tspan></text>
-  <rect x="348.0" y="148.7" width="160.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="518.0" y="167.7" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="518.0" dy="0.0">40000</tspan></text>
-  <text x="332.0" y="299.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">मध्यिका (मध्य मान)</tspan></text>
-  <rect x="348.0" y="280.0" width="160.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="518.0" y="299.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="518.0" dy="0.0">40000</tspan></text>
-  <text x="332.0" y="430.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">औसत (अंकगणितीय औसत)</tspan></text>
-  <rect x="348.0" y="411.3" width="480.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="838.0" y="430.3" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">120000</tspan></text>
-</svg>
-
-*कैसे एक अकेला बड़ा असाधारण आँकड़ा अंकगणितीय औसत को मध्यिका और बहुलक से बहुत ऊपर खींच लेता है।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/average-median-mode.hi.svg" alt="मासिक आय का तुलनात्मक चार्ट जो दर्शाता है कि औसत ₹120000 हो जाता है जबकि मध्यिका और बहुलक ₹40000 पर रहते हैं।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>एक असाधारण आँकड़ा मध्यिका की तुलना में औसत को कैसे खींचता है</figcaption>

@@ -58,36 +58,6 @@ When an asset price falls, am I observing a temporary quote swing, an irreversib
 
 While distinguishing volatility from permanent loss does not make drawdowns painless, it provides the logical framework needed to prevent turning temporary market noise into an irreversible financial wound.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Comparing Volatility, Permanent Loss, and Goal</tspan><tspan x="480.0" dy="30.7">Shortfall</tspan></text>
-  
-<rect x="52.0" y="132.0" width="416.0" height="364.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="132.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="160.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Volatility</tspan></text>
-  <circle cx="76.0" cy="209.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="214.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Visibility: High: visible on daily screens and</tspan><tspan x="90.0" dy="18.9">statements</tspan></text>
-  <circle cx="76.0" cy="267.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="272.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Primary Driver: Market sentiment and</tspan><tspan x="90.0" dy="18.9">liquidity shifts</tspan></text>
-  <circle cx="76.0" cy="325.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="330.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Can It Recover?: Yes: when underlying</tspan><tspan x="90.0" dy="18.9">earnings compound over time</tspan></text>
-  <circle cx="76.0" cy="383.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="388.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Best Defence: Adequate time horizon and</tspan><tspan x="90.0" dy="18.9">emotional patience</tspan></text>
-  <rect x="492.0" y="132.0" width="416.0" height="364.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="132.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="160.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Permanent Loss</tspan></text>
-  <circle cx="516.0" cy="209.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="214.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Visibility: Moderate: realised on exit or</tspan><tspan x="530.0" dy="18.9">insolvency</tspan></text>
-  <circle cx="516.0" cy="267.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="272.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Primary Driver: Business ruin or panic</tspan><tspan x="530.0" dy="18.9">selling at bottoms</tspan></text>
-  <circle cx="516.0" cy="325.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="330.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Can It Recover?: No: capital or purchasing</tspan><tspan x="530.0" dy="18.9">power is permanently destroyed</tspan></text>
-  <circle cx="516.0" cy="383.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="388.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Best Defence: Broad diversification and</tspan><tspan x="530.0" dy="18.9">fundamental solvency checks</tspan></text>
-</svg>
-
-*How volatility, permanent loss, and goal shortfall differ in origin, visibility, and consequence.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/risk-volatility-and-loss.en.svg" alt="Comparison table showing initial, trough, and end values across market correction, business failure, and panic redemption." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>How market swings differ from actual capital destruction</figcaption>

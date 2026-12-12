@@ -56,31 +56,6 @@ lang: "hi"
 
 मूल परिपत्रों को स्वयं पढ़ना आपको सनसनीखेज समाचारों से बचाता है, यद्यपि तकनीकी अनुपालन विवरणों को समझने के लिए थोड़ा धैर्य और संदर्भों की सावधानीपूर्वक जाँच आवश्यक होती है।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">नियामक दस्तावेज़ का मूल्यांकन</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">समाचारों के शीर्षकों को बाध्यकारी नियमों से अलग करने के तीन चरण</tspan></text>
-<rect x="52.0" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="185.3" cy="192.1" r="18" fill="#0F766E"/>
-  <text x="185.3" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">दस्तावेज़ का प्रकार देखें</tspan></text>
-  <text x="185.3" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">जाँचें कि यह परामर्श पत्र है, मास्टर</tspan><tspan x="185.3" dy="17.6">परिपत्र है, या बाध्यकारी संचालन निर्देश।</tspan></text>
-  <line x1="322.7" y1="309.1" x2="332.7" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,303.1 L 342.7,309.1 L 332.7,315.1 Z" fill="#64748B"/>
-  <rect x="346.7" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="480.0" cy="192.1" r="18" fill="#C2410C"/>
-  <text x="480.0" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">लक्षित संस्था पहचानें</tspan></text>
-  <text x="480.0" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">शीर्षक देखें कि यह शेयर बाज़ारों, दलालों, या</tspan><tspan x="480.0" dy="17.6">निवेशकों पर लागू होता है।</tspan></text>
-  <line x1="617.3" y1="309.1" x2="627.3" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,303.1 L 637.3,309.1 L 627.3,315.1 Z" fill="#64748B"/>
-  <rect x="641.3" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="774.7" cy="192.1" r="18" fill="#3730A3"/>
-  <text x="774.7" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">प्रभावी तिथि ढूँढें</tspan></text>
-  <text x="774.7" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">लागू होने वाला खंड देखें कि नियम वास्तव में</tspan><tspan x="774.7" dy="17.6">किस दिन से प्रभावी हो रहे हैं।</tspan></text>
-</svg>
-
-*बिना घबराए किसी नियामक अद्यतन को परखने और जाँचने का तरीका।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/how-to-read-a-sebi-circular.hi.svg" alt="SEBI परिपत्र की जाँच के तीन मुख्य बिंदु: लक्षित संस्था, प्रभावी तिथि और संशोधित प्रावधान।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>नियामक शोर को छाँटने और वास्तविक प्रभाव जानने का तरीका</figcaption>

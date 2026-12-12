@@ -65,28 +65,7 @@ Does this fund's regulated category mandate match the timeline and volatility to
 
 Regulatory categories define where a fund is allowed to invest, but they cannot guarantee the returns or safety of those permitted assets.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Minimum Equity Mandate by Category (%)</tspan></text>
-  
-<text x="332.0" y="141.4" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Large Cap</tspan></text>
-  <rect x="348.0" y="122.4" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="141.4" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">80</tspan></text>
-  <text x="332.0" y="220.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Mid / Small Cap</tspan></text>
-  <rect x="348.0" y="201.2" width="390.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="748.0" y="220.2" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="748.0" dy="0.0">65</tspan></text>
-  <text x="332.0" y="299.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Aggressive Hybrid</tspan></text>
-  <rect x="348.0" y="280.0" width="390.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="748.0" y="299.0" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="748.0" dy="0.0">65</tspan></text>
-  <text x="332.0" y="377.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Multi Cap (per tier)</tspan></text>
-  <rect x="348.0" y="358.8" width="150.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="508.0" y="377.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="508.0" dy="0.0">25</tspan></text>
-  <text x="332.0" y="456.6" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Conservative Hybrid</tspan></text>
-  <rect x="348.0" y="437.6" width="60.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="418.0" y="456.6" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="418.0" dy="0.0">10</tspan></text>
-</svg>
-
-*Minimum required equity exposure across selected SEBI mutual fund categories (*illustration only*).*
+illustration only*).*
 
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/sebi-mf-categories.en.svg" alt="SEBI categorises mutual funds into five broad groups: Equity, Debt, Hybrid, Solution-Oriented, and Other schemes." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">

@@ -60,32 +60,6 @@ When you read about a policy rate decision, are you watching the immediate headl
 
 Historical interactions between inflation, interest rates, and growth explain how economic levers press against each other, but they cannot provide an exact formula for future market outcomes.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Interactions Across the Three Economic Dials</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">Standard policy responses and trade-offs</tspan></text>
-<rect x="52.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="122.2" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="150.2" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Policy Lever</tspan></text>
-  <circle cx="76.0" cy="199.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Overheating Demand: High inflation driven</tspan><tspan x="90.0" dy="18.9">by fast spending</tspan></text>
-  <circle cx="76.0" cy="257.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Sluggish Activity: Inflation falls below</tspan><tspan x="90.0" dy="18.9">target; idle factories</tspan></text>
-  <circle cx="76.0" cy="315.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Supply Shock: Commodity spikes lift prices</tspan><tspan x="90.0" dy="18.9">despite weak demand</tspan></text>
-  <rect x="492.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="122.2" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="150.2" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Growth Trade-off</tspan></text>
-  <circle cx="516.0" cy="199.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Overheating Demand: Central bank raises</tspan><tspan x="530.0" dy="18.9">lending rates to curb credit</tspan></text>
-  <circle cx="516.0" cy="257.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Sluggish Activity: Central bank lowers</tspan><tspan x="530.0" dy="18.9">rates to cheapen loans</tspan></text>
-  <circle cx="516.0" cy="315.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Supply Shock: Central bank balances rate</tspan><tspan x="530.0" dy="18.9">hikes vs fragile firms</tspan></text>
-</svg>
-
-*How the macro dials interact under different economic conditions*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/inflation-rates-growth-dials.en.svg" alt="Comparison of annual interest on a 10 lakh loan across easy, neutral, and tight monetary policy environments." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>How policy shifts alter borrowing costs across economic cycles</figcaption>

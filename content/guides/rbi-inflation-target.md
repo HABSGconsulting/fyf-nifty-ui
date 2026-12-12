@@ -70,24 +70,6 @@ Is policy treating the boundary as an acceptable resting place, or fighting to r
 
 Knowing the central bank's 4% target and tolerance band clarifies policy actions, but it does not protect your personal savings from the specific costs rising in your household.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">India Inflation Target Corridor</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">Headline CPI Mandate</tspan></text>
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="340.7" width="110.0" height="91.3" rx="10" fill="#3730A3"/>
-  <text x="194.7" y="328.7" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">2.0%</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">Lower Bound</tspan></text>
-  <rect x="425.0" y="249.5" width="110.0" height="182.5" rx="10" fill="#0F766E"/>
-  <text x="480.0" y="237.5" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">4.0%</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">Target Anchor</tspan></text>
-  <rect x="710.3" y="158.2" width="110.0" height="273.8" rx="10" fill="#DC2626"/>
-  <text x="765.3" y="146.2" fill="#DC2626" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">6.0%</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">Upper Bound</tspan></text>
-</svg>
-
-*The RBI inflation targeting corridor: 4.0% center with a ±2% tolerance band.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/rbi-inflation-target.en.svg" alt="Spectrum showing India&#x27;s CPI inflation band: 2 percent lower limit, 4 percent central target, and 6 percent upper limit." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>A precise 4% anchor inside a ±2% tolerance corridor</figcaption>

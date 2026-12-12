@@ -85,21 +85,6 @@ When I see a big headline number, did I check the currency symbol before reactin
 
 Converting between number formats brings clarity to news headlines and budget reports by revealing the exact size of figures, but it cannot tell you whether a public expenditure, corporate valuation, or deficit is prudent or sustainable.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Zero Count Across Scales</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="211.0" y="138.0" width="110.0" height="294.0" rx="10" fill="#0F766E"/>
-  <text x="266.0" y="126.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="266.0" dy="0.0">60</tspan></text>
-  <text x="266.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="266.0" dy="0.0">Option 1</tspan></text>
-  <rect x="639.0" y="236.0" width="110.0" height="196.0" rx="10" fill="#C2410C"/>
-  <text x="694.0" y="224.0" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="694.0" dy="0.0">40</tspan></text>
-  <text x="694.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="694.0" dy="0.0">Option 2</tspan></text>
-</svg>
-
-*Zero count comparison across standard Indian and International numerical units.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/lakh-crore-million-billion.en.svg" alt="Comparison table matching Indian terms, zero counts, and international equivalents." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>Key anchor points to convert across counting systems</figcaption>

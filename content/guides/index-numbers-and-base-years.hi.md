@@ -67,21 +67,6 @@ lang: "hi"
 
 यद्यपि आधार वर्ष का बदलाव यह सुधारता है कि आर्थिक आँकड़े आधुनिक व्यय को कितनी सटीकता से दर्शाते हैं, किंतु यह आपके द्वारा चुकाए गए पिछले भावों को नहीं बदल सकता और न ही यह बता सकता है कि भविष्य के व्यय महँगाई को कैसा रूप देंगे।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">पुराने बनाम नए भार का प्रभाव</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="211.0" y="138.0" width="110.0" height="294.0" rx="10" fill="#0F766E"/>
-  <text x="266.0" y="126.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="266.0" dy="0.0">115</tspan></text>
-  <text x="266.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="266.0" dy="0.0">पुरानी टोकरी सूचकांक</tspan></text>
-  <rect x="639.0" y="140.6" width="110.0" height="291.4" rx="10" fill="#C2410C"/>
-  <text x="694.0" y="128.6" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="694.0" dy="0.0">114</tspan></text>
-  <text x="694.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="694.0" dy="0.0">नई टोकरी सूचकांक</tspan></text>
-</svg>
-
-*बिना किसी मूल्य परिवर्तन के केवल भार बदलने से कुल सूचकांक कैसे बदल जाता है (उदाहरणात्मक)*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/index-numbers-and-base-years.hi.svg" alt="समान कीमतों के बावजूद पुराने भार के तहत 115 से नए भार के तहत 114 तक सूचकांक स्कोर में गिरावट दर्शाती तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>समान वस्तु भाव होने पर भी नए भार से सूचकांक अंक 115 से घटकर 114 हुआ</figcaption>

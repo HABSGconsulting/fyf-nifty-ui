@@ -70,23 +70,6 @@ Is the market movement you are analyzing driven by domestic company fundamentals
 
 Tracking US yields and the dollar index explains global capital tides, but it cannot predict short-term domestic market directions or substitute for bottom-up asset analysis.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Emerging Market Yield Spread Buffer</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">Illustrative comparison of yield spread over US Treasuries</tspan></text>
-<text x="332.0" y="184.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Low US Yield (Spread)</tspan></text>
-  <rect x="348.0" y="165.5" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="184.5" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">5.0% buffer</tspan></text>
-  <text x="332.0" y="309.1" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Rising US Yield (Spread)</tspan></text>
-  <rect x="348.0" y="290.1" width="240.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="598.0" y="309.1" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="598.0" dy="0.0">2.5% buffer</tspan></text>
-  <text x="332.0" y="433.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Compensated EM Yield</tspan></text>
-  <rect x="348.0" y="414.7" width="432.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="790.0" y="433.7" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="790.0" dy="0.0">4.5% buffer</tspan></text>
-</svg>
-
-*The Yield Spread Gap: How US rate shifts alter the risk premium buffer for emerging market assets.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/us-yields-and-the-dollar.en.svg" alt="Comparison of US baseline yields, emerging market yields, yield spreads, and resulting capital flow direction across scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>How changing US yields shift foreign investment direction</figcaption>

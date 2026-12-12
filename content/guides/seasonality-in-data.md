@@ -64,21 +64,6 @@ Am I comparing this number to the peak of a festival, or to the exact same calen
 
 Year-on-year comparisons wash away predictable calendar swings, but they cannot tell you whether a sudden shift reflects temporary weather or a true change in consumer appetite.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Sequential Drop vs Like-for-Like Growth</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="211.0" y="138.0" width="110.0" height="294.0" rx="10" fill="#0F766E"/>
-  <text x="266.0" y="126.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="266.0" dy="0.0">60</tspan></text>
-  <text x="266.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="266.0" dy="0.0">Option 1</tspan></text>
-  <rect x="639.0" y="236.0" width="110.0" height="196.0" rx="10" fill="#C2410C"/>
-  <text x="694.0" y="224.0" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="694.0" dy="0.0">40</tspan></text>
-  <text x="694.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="694.0" dy="0.0">Option 2</tspan></text>
-</svg>
-
-*Sequential comparison highlights normal seasonal swings, while year-on-year comparison reveals true trend growth (illustration only).*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/seasonality-in-data.en.svg" alt="Comparison of sequential month-on-month analysis versus year-on-year analysis for seasonal economic data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>Why comparing adjacent months misleads during seasonal swings</figcaption>

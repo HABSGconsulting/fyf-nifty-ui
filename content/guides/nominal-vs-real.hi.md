@@ -59,24 +59,6 @@ lang: "hi"
 
 सांकेतिक आँकड़ों को वास्तविक मूल्यों में बदलने से यह स्पष्ट हो जाता है कि वास्तविक क्रय शक्ति बढ़ी या नहीं, किंतु यह भविष्य की महँगाई का अनुमान नहीं लगा सकता, करों के प्रभाव को समाप्त नहीं कर सकता, और न ही यह सुनिश्चित कर सकता है कि भविष्य के वास्तविक प्रतिफल सदा सकारात्मक ही रहेंगे।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">तीन स्थितियों में सांकेतिक बनाम वास्तविक</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="402.6" width="110.0" height="29.4" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="390.6" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">10</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">GDP वृद्धि</tspan></text>
-  <rect x="425.0" y="411.4" width="110.0" height="20.6" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="399.4" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">7</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">जमा प्रतिफल</tspan></text>
-  <rect x="710.3" y="138.0" width="110.0" height="294.0" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="126.0" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">100</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">10-वर्षीय AUM वृद्धि</tspan></text>
-</svg>
-
-*तीन सामान्य वित्तीय पैमानों पर सांकेतिक मुख्य आँकड़े बनाम उनके वास्तविक महँगाई-समायोजित मूल्य।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/nominal-vs-real.hi.svg" alt="तालिका जिसमें GDP वृद्धि और बैंक जमा के लिए सांकेतिक आँकड़ा, महँगाई और वास्तविक प्रतिफल दिखाया गया है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>महँगाई कैसे मुख्य आँकड़ों को वास्तविक क्रय शक्ति में बदल देती है</figcaption>

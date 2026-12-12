@@ -67,36 +67,6 @@ When inflation figures drop, is everyday living truly cheaper, or did analysts s
 
 Core inflation reveals the underlying momentum of broad prices for monetary policy decisions, but it cannot pay your grocery bill or shield your monthly budget from volatile food costs.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Headline vs Core Inflation at a Glance</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">Understanding what gets counted and who relies on which metric</tspan></text>
-<rect x="52.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="122.2" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="150.2" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Headline CPI</tspan></text>
-  <circle cx="76.0" cy="199.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Components Included: Entire basket (food,</tspan><tspan x="90.0" dy="18.9">fuel, manufactured goods, services)</tspan></text>
-  <circle cx="76.0" cy="257.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Volatility: High; spikes with weather and</tspan><tspan x="90.0" dy="18.9">crude oil supply shocks</tspan></text>
-  <circle cx="76.0" cy="315.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Primary Audience: Households, wage</tspan><tspan x="90.0" dy="18.9">earners, budget shoppers</tspan></text>
-  <circle cx="76.0" cy="373.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="378.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Data Source: Published directly by official</tspan><tspan x="90.0" dy="18.9">statistics agencies (MoSPI)</tspan></text>
-  <rect x="492.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="122.2" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="150.2" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Core Inflation</tspan></text>
-  <circle cx="516.0" cy="199.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Components Included: Excludes volatile</tspan><tspan x="530.0" dy="18.9">items (typically food and fuel)</tspan></text>
-  <circle cx="516.0" cy="257.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Volatility: Low; reflects gradual, sticky</tspan><tspan x="530.0" dy="18.9">price shifts</tspan></text>
-  <circle cx="516.0" cy="315.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Primary Audience: Central banks,</tspan><tspan x="530.0" dy="18.9">macroeconomic analysts, policy planners</tspan></text>
-  <circle cx="516.0" cy="373.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="378.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Data Source: Derived by subtracting</tspan><tspan x="530.0" dy="18.9">specific groups from headline index</tspan></text>
-</svg>
-
-*Comparison of headline vs core inflation characteristics across components, volatility, and audience.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/headline-vs-core-inflation.en.svg" alt="Comparison between Headline inflation covering all consumer items and Core inflation stripping volatile food and fuel." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>How overall living costs differ from persistent price trends</figcaption>

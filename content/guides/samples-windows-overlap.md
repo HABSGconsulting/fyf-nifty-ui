@@ -77,20 +77,6 @@ When a chart boasts hundreds of rolling windows, how many completely separate, n
 
 Rolling windows reveal how much your results depend on the luck of your start month, but they cannot manufacture new market history or turn a single fifteen-year economic cycle into dozens of independent trials.
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Apparent Samples vs Independent History (15-Year</tspan><tspan x="480.0" dy="30.7">Dataset)</tspan></text>
-  
-<text x="332.0" y="223.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Overlapping 5-Yr Windows</tspan></text>
-  <rect x="348.0" y="204.0" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="223.0" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">121</tspan></text>
-  <text x="332.0" y="405.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Non-Overlapping 5-Yr Blocks</tspan></text>
-  <rect x="348.0" y="386.0" width="11.9" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="369.9" y="405.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="369.9" dy="0.0">3</tspan></text>
-</svg>
-
-*Apparent sample count from overlapping rolling windows versus truly independent market periods across 15 years.*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/samples-windows-overlap.en.svg" alt="Comparison of 3 truly independent periods versus 121 overlapping rolling windows from 15 years of data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>15 years of monthly data for a 5-year investment period</figcaption>

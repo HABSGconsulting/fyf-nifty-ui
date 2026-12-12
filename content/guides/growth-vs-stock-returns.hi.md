@@ -63,26 +63,6 @@ GDP के आँकड़े तिमाही समाप्त होने
 
 यद्यपि राष्ट्रीय GDP के आँकड़े घरेलू अर्थव्यवस्था के ऐतिहासिक आकार और कुल उत्पादन को दर्शाते हैं, वे यह प्रकट नहीं कर सकते कि शेयर के भाव सस्ते हैं या नहीं, वर्तमान कंपनियाँ अपने लाभ के अनुपात की रक्षा कर पाएँगी या नहीं, अथवा बाज़ार आगे किस दिशा में जाएगा।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">GDP उत्पादन इक्विटी प्रतिफल के समान क्यों नहीं है</tspan></text>
-  
-<text x="332.0" y="151.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">राष्ट्रीय आर्थिक विस्तार</tspan></text>
-  <rect x="348.0" y="132.2" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="151.2" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">100</tspan></text>
-  <text x="332.0" y="249.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">सूचीबद्ध कॉर्पोरेट आय का हिस्सा</tspan></text>
-  <rect x="348.0" y="230.8" width="312.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="670.0" y="249.8" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="670.0" dy="0.0">65</tspan></text>
-  <text x="332.0" y="339.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">प्रति-शेयर EPS (डाइल्यूशन व</tspan><tspan x="332.0" dy="17.9">IPO के बाद)</tspan></text>
-  <rect x="348.0" y="329.2" width="216.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="574.0" y="348.2" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="574.0" dy="0.0">45</tspan></text>
-  <text x="332.0" y="437.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">निवेशक प्रतिफल (मूल्यांकन</tspan><tspan x="332.0" dy="17.9">बदलाव के बाद)</tspan></text>
-  <rect x="348.0" y="427.8" width="168.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="526.0" y="446.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="526.0" dy="0.0">35</tspan></text>
-</svg>
-
-*तीन सामान्य बाधाओं के कारण राष्ट्रीय आर्थिक वृद्धि किस प्रकार प्रति-शेयर इक्विटी प्रतिफल से भिन्न हो जाती है।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/growth-vs-stock-returns.hi.svg" alt="तीन परिदृश्यों में वास्तविक GDP वृद्धि, अपेक्षित वृद्धि और बाज़ार की प्रतिक्रिया दर्शाने वाली तुलना तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>बाज़ार की अपेक्षाएँ शेयरों के भाव में उतार-चढ़ाव कैसे तय करती हैं</figcaption>

@@ -60,24 +60,6 @@ lang: "hi"
 
 यद्यपि व्यवस्थित निवेश योजना मासिक आय के साथ निवेश का तालमेल बैठाने और ख़रीद के समय का अनुमान लगाने के मोह से बचने की एक व्यावहारिक व्यवस्था है, किंतु यह संपत्ति के उतार-चढ़ाव को मिटा नहीं सकती और न ही किसी संचित संग्रह को बाज़ार की व्यापक गिरावट से सुरक्षित रख सकती है।
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">प्रति ₹10,000 किस्त ख़रीदी गई इकाइयाँ</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="285.0" width="110.0" height="147.0" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="273.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">50</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">माह 1 (NAV ₹200)</tspan></text>
-  <rect x="425.0" y="138.0" width="110.0" height="294.0" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="126.0" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">100</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">माह 2 (NAV ₹100)</tspan></text>
-  <rect x="710.3" y="285.0" width="110.0" height="147.0" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="273.0" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">50</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">माह 3 (NAV ₹200)</tspan></text>
-</svg>
-
-*मूल्यों में उतार-चढ़ाव होने पर निश्चित रुपया किस्तों से कैसे असमान इकाइयाँ प्राप्त होती हैं (माह 1: ₹200 एनएवी, माह 2: ₹100 एनएवी, माह 3: ₹200 एनएवी)।*
-
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/sip-mechanics.hi.svg" alt="तालिका जिसमें ₹10,000 की 3 मासिक किस्तों द्वारा अलग-अलग NAV पर इकाइयाँ ख़रीदने और औसत लागत घटने का विवरण है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
   <figcaption>निश्चित मासिक किस्तें NAV के उतार-चढ़ाव में कैसे इकाइयाँ संचित करती हैं</figcaption>
