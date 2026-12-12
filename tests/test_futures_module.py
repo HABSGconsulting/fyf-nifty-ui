@@ -160,6 +160,14 @@ class TestFuturesModule(unittest.TestCase):
             self.assertEqual(len(m3), 3)
             self.assertEqual(m3[0]["settle_price"], "25830.00")  # revision replaces, never duplicates
 
+    def test_expiry_acceptance_holiday_shift_and_sep_2025(self):
+        from scripts.futures_validate import _expiry_acceptable as ok
+        self.assertTrue(ok(date(2023, 3, 29), date(2023, 3, 30)))   # holiday shift
+        self.assertTrue(ok(date(2025, 9, 25), date(2025, 9, 30)))   # Sep 2025 Thursday listing
+        self.assertTrue(ok(date(2026, 12, 29), date(2026, 12, 29)))
+        self.assertFalse(ok(date(2026, 12, 22), date(2026, 12, 29)))  # a week early is a surprise
+        self.assertFalse(ok(date(2026, 12, 30), date(2026, 12, 29)))  # later than the rule
+
     def test_expiry_rule_by_era(self):
         self.assertEqual(expected_monthly_expiry(2026, 2, set()), date(2026, 2, 24))
         self.assertEqual(expected_monthly_expiry(2025, 8, set()), date(2025, 8, 28))  # last Thursday (old rule)
