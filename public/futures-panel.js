@@ -121,7 +121,7 @@
       { k: "Interest at repo", v: carry, from: 0, to: carry, t: "delta" },
       { k: "Dividends missed", v: div, from: carry, to: fair, t: "delta" },
       { k: "Rough fair gap", v: fair, from: 0, to: fair, t: "sub" },
-      { k: "Unexplained", v: resid, from: fair, to: fair + resid, t: "delta" },
+      { k: "Not explained", v: resid, from: fair, to: fair + resid, t: "delta" },
       { k: "Actual gap", v: total, from: 0, to: total, t: "total" }
     ];
     var all = [0];
@@ -190,7 +190,18 @@
     }
     var line = "";
     pts.forEach(function (p, i) { line += (i ? "L" : "M") + xs(i).toFixed(1) + " " + ys(p[key]).toFixed(1); });
-    svg.appendChild(el("path", { d: line, "class": "fp-line" }));
+    // daily series: faint raw line + 5-session median on top (calmer, same data)
+    var smooth = !long && pts.length >= 10;
+    svg.appendChild(el("path", { d: line, "class": smooth ? "fp-line fp-line-faint" : "fp-line" }));
+    if (smooth) {
+      var sd = "";
+      pts.forEach(function (p, i) {
+        var win = pts.slice(Math.max(0, i - 4), i + 1).map(function (q) { return q[key]; }).sort(function (a, b) { return a - b; });
+        var med = win.length % 2 ? win[(win.length - 1) / 2] : (win[win.length / 2 - 1] + win[win.length / 2]) / 2;
+        sd += (i ? "L" : "M") + xs(i).toFixed(1) + " " + ys(med).toFixed(1);
+      });
+      svg.appendChild(el("path", { d: sd, "class": "fp-line fp-line-med" }));
+    }
     if (mode === "ann") svg.appendChild(el("path", { d: repoD, "class": "fp-repo-path" }));
     var lastP = pts[pts.length - 1];
     svg.appendChild(el("circle", { cx: xs(pts.length - 1), cy: ys(lastP[key]), r: 4, "class": "fp-dot" }));
@@ -288,7 +299,7 @@
       band = quart(data.map(function (p) { return p.excess_over_repo_pp; }).filter(function (v) { return v != null; }));
       note = "one point per week since " + D.long.start.slice(0, 4);
     } else {
-      data = ser; band = { p25: L.p25_excess_1y, p75: L.p75_excess_1y }; note = "daily, past year";
+      data = ser; band = { p25: L.p25_excess_1y, p75: L.p75_excess_1y }; note = "daily, past year; the bold line is the 5-session median, the faint line the daily value";
     }
     var enough = data.filter(function (p) { return p.headline_ann_basis != null; }).length >= 20;
     function setCard(c, title, sub, inner, readout) {
