@@ -72,7 +72,7 @@ also_covers: ["Odds and Relative Frequency", "Base Rates in Market Data", "Proba
 
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/probability-plain-words.hi.svg" alt="सरल शब्दों में संभावना: संयोग, आवृत्ति और &#x27;बीस में से एक&#x27;" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>सामान्य संभावना कथनों को स्पष्ट प्रतिशत और 250 दिनों के कारोबारी वर्ष में अपेक्षित घटनाओं में बदलना (केवल उदाहरणार्थ)।</figcaption>
+  <figcaption>सामान्य संभावना कथनों को स्पष्ट प्रतिशत और 250 दिनों के व्यावसायिक वर्ष में अपेक्षित घटनाओं में बदलना (केवल उदाहरणार्थ)।</figcaption>
 </figure>
 
 - **गुच्छों में आना।** यादृच्छिक प्रक्रियाओं में स्वाभाविक रूप से लगातार एक जैसे परिणाम आ सकते हैं। लगातार तीन दुर्लभ दिन देख लेने से यह सिद्ध नहीं होता कि अंतर्निहित संभावना स्थायी रूप से बदल गई है।
