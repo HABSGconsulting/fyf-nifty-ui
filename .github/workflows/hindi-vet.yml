@@ -10,8 +10,8 @@ on:
 
 jobs:
   hindi:
-    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.6.1
+    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1
     with:
       paths: 'content/**/*.hi.md'
-      version: 'v1.6.1'
+      version: 'v1'
       all_files: ${{ github.event_name == 'workflow_dispatch' }}
