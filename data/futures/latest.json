@@ -2,7 +2,7 @@
   "trade_date": "2026-12-11",
   "trade_date_human": "11 December 2026",
   "spot_close": 25921.8,
-  "spot_day_change_pct": null,
+  "spot_day_change_pct": 0.79,
   "spot_source": "NSE Bhavcopy Underlying",
   "headline_rank": 1,
   "headline_expiry": "2026-12-29",
@@ -15,15 +15,17 @@
   "headline_excess_over_repo_pp": 1.42,
   "headline_5d_median": 7.42,
   "state_label": "Premium",
-  "pct_1y": null,
-  "pct_3y": null,
-  "n_1y": 1,
-  "n_3y": 1,
-  "p25_excess_1y": null,
-  "p75_excess_1y": null,
-  "discount_days_1y": 0,
-  "discount_obs_1y": 1,
-  "above_repo_days_1y": 1,
+  "pct_1y": 70.4,
+  "pct_3y": 65.1,
+  "pct_all": 76.4,
+  "n_all": 3955,
+  "n_1y": 250,
+  "n_3y": 750,
+  "p25_excess_1y": -1.95,
+  "p75_excess_1y": 1.95,
+  "discount_days_1y": 28,
+  "discount_obs_1y": 250,
+  "above_repo_days_1y": 138,
   "repo_rate": 6.0,
   "repo_effective_date": "2026-12-04",
   "repo_effective_human": "4 December 2026",
@@ -57,7 +59,7 @@
   "rollover_pct": null,
   "rollover_median_12_expiries": null,
   "total_oi": 13249795,
-  "oi_change_pct": null,
+  "oi_change_pct": 1.31,
   "lot_size": 65,
   "one_lot_value_lakh": 16.91,
   "contracts": [
@@ -83,7 +85,7 @@
       "premium_over_fair_pts": 30.98,
       "notional_inr": 1691085.5,
       "contract_value_lakh": 16.91,
-      "day_change_pct": null
+      "day_change_pct": 0.68
     },
     {
       "trade_date": "2026-12-11",
@@ -107,7 +109,7 @@
       "premium_over_fair_pts": 108.71,
       "notional_inr": 1702369.5,
       "contract_value_lakh": 17.02,
-      "day_change_pct": null
+      "day_change_pct": 0.68
     },
     {
       "trade_date": "2026-12-11",
@@ -131,7 +133,7 @@
       "premium_over_fair_pts": 157.63,
       "notional_inr": 1712243.0,
       "contract_value_lakh": 17.12,
-      "day_change_pct": null
+      "day_change_pct": 0.66
     }
   ],
   "rolled_today": false,
@@ -143,7 +145,7 @@
     "main_popup": {
       "kicker": "FUTURES TERM STRUCTURE",
       "title": "Futures Premium Explained",
-      "live_paragraph": "The December Nifty future closed at 26,016.70 on 11 December 2026, 94.90 points above the index close of 25,921.80. With 18 days to expiry that is 7.42% a year (7.42% on a 5-day median), against an RBI repo rate of 6.00%.",
+      "live_paragraph": "The December Nifty future closed at 26,016.70 on 11 December 2026, 94.90 points above the index close of 25,921.80. With 18 days to expiry that is 7.42% a year (7.42% on a 5-day median), against an RBI repo rate of 6.00%. The gap over repo, +1.42 percentage points, was at or above its level on 70% of days in the past year.",
       "why_misleads": "Annualising stretches a small gap over a short period into a yearly figure, so a few points of difference can move it a lot, especially close to expiry. The premium is not a forecast of where the index will go. It mostly reflects the cost of funding, dividends the index pays but futures do not, margin and trading costs, and demand for leveraged exposure.",
       "how_it_works": "Holding the shares means paying for them today; holding a future means paying later. So the future is priced above the index by roughly the interest on the money you keep, less the dividends you miss. Arbitrageurs trade away gaps that grow too large, and the premium shrinks to zero on expiry day.",
       "question_to_keep": "If the future must meet the index on expiry day, what is the premium paying for in between?",

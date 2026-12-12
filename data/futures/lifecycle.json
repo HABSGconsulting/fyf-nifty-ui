@@ -3,8 +3,3641 @@
   "current_expiry": "2026-12-29",
   "contracts": [
     {
+      "expiry_date": "2026-03-30",
+      "points": [
+        {
+          "trade_date": "2025-12-31",
+          "dte": 89,
+          "basis_pts": 487.5,
+          "basis_pct": 1.866
+        },
+        {
+          "trade_date": "2026-01-01",
+          "dte": 88,
+          "basis_pts": 474.45,
+          "basis_pct": 1.815
+        },
+        {
+          "trade_date": "2026-01-02",
+          "dte": 87,
+          "basis_pts": 444.05,
+          "basis_pct": 1.687
+        },
+        {
+          "trade_date": "2026-01-05",
+          "dte": 84,
+          "basis_pts": 407.1,
+          "basis_pct": 1.551
+        },
+        {
+          "trade_date": "2026-01-06",
+          "dte": 83,
+          "basis_pts": 431.8,
+          "basis_pct": 1.649
+        },
+        {
+          "trade_date": "2026-01-07",
+          "dte": 82,
+          "basis_pts": 426.95,
+          "basis_pct": 1.633
+        },
+        {
+          "trade_date": "2026-01-08",
+          "dte": 81,
+          "basis_pts": 450.55,
+          "basis_pct": 1.741
+        },
+        {
+          "trade_date": "2026-01-09",
+          "dte": 80,
+          "basis_pts": 441.7,
+          "basis_pct": 1.72
+        },
+        {
+          "trade_date": "2026-01-12",
+          "dte": 77,
+          "basis_pts": 407.95,
+          "basis_pct": 1.582
+        },
+        {
+          "trade_date": "2026-01-13",
+          "dte": 76,
+          "basis_pts": 376.7,
+          "basis_pct": 1.464
+        },
+        {
+          "trade_date": "2026-01-14",
+          "dte": 75,
+          "basis_pts": 381.3,
+          "basis_pct": 1.486
+        },
+        {
+          "trade_date": "2026-01-16",
+          "dte": 73,
+          "basis_pts": 376.75,
+          "basis_pct": 1.466
+        },
+        {
+          "trade_date": "2026-01-19",
+          "dte": 70,
+          "basis_pts": 339.2,
+          "basis_pct": 1.326
+        },
+        {
+          "trade_date": "2026-01-20",
+          "dte": 69,
+          "basis_pts": 360.2,
+          "basis_pct": 1.428
+        },
+        {
+          "trade_date": "2026-01-21",
+          "dte": 68,
+          "basis_pts": 342.2,
+          "basis_pct": 1.36
+        },
+        {
+          "trade_date": "2026-01-22",
+          "dte": 67,
+          "basis_pts": 398.5,
+          "basis_pct": 1.576
+        },
+        {
+          "trade_date": "2026-01-23",
+          "dte": 66,
+          "basis_pts": 339.05,
+          "basis_pct": 1.354
+        },
+        {
+          "trade_date": "2026-01-27",
+          "dte": 62,
+          "basis_pts": 393.9,
+          "basis_pct": 1.565
+        },
+        {
+          "trade_date": "2026-01-28",
+          "dte": 61,
+          "basis_pts": 287.55,
+          "basis_pct": 1.135
+        },
+        {
+          "trade_date": "2026-01-29",
+          "dte": 60,
+          "basis_pts": 288.2,
+          "basis_pct": 1.134
+        },
+        {
+          "trade_date": "2026-01-30",
+          "dte": 59,
+          "basis_pts": 262.15,
+          "basis_pct": 1.035
+        },
+        {
+          "trade_date": "2026-02-02",
+          "dte": 56,
+          "basis_pts": 209.0,
+          "basis_pct": 0.833
+        },
+        {
+          "trade_date": "2026-02-03",
+          "dte": 55,
+          "basis_pts": 249.15,
+          "basis_pct": 0.968
+        },
+        {
+          "trade_date": "2026-02-04",
+          "dte": 54,
+          "basis_pts": 237.1,
+          "basis_pct": 0.92
+        },
+        {
+          "trade_date": "2026-02-05",
+          "dte": 53,
+          "basis_pts": 248.7,
+          "basis_pct": 0.97
+        },
+        {
+          "trade_date": "2026-02-06",
+          "dte": 52,
+          "basis_pts": 198.2,
+          "basis_pct": 0.771
+        },
+        {
+          "trade_date": "2026-02-09",
+          "dte": 49,
+          "basis_pts": 201.5,
+          "basis_pct": 0.779
+        },
+        {
+          "trade_date": "2026-02-10",
+          "dte": 48,
+          "basis_pts": 203.55,
+          "basis_pct": 0.785
+        },
+        {
+          "trade_date": "2026-02-11",
+          "dte": 47,
+          "basis_pts": 197.15,
+          "basis_pct": 0.76
+        },
+        {
+          "trade_date": "2026-02-12",
+          "dte": 46,
+          "basis_pts": 218.1,
+          "basis_pct": 0.845
+        },
+        {
+          "trade_date": "2026-02-13",
+          "dte": 45,
+          "basis_pts": 217.5,
+          "basis_pct": 0.854
+        },
+        {
+          "trade_date": "2026-02-16",
+          "dte": 42,
+          "basis_pts": 196.25,
+          "basis_pct": 0.764
+        },
+        {
+          "trade_date": "2026-02-17",
+          "dte": 41,
+          "basis_pts": 173.3,
+          "basis_pct": 0.674
+        },
+        {
+          "trade_date": "2026-02-18",
+          "dte": 40,
+          "basis_pts": 164.65,
+          "basis_pct": 0.638
+        },
+        {
+          "trade_date": "2026-02-19",
+          "dte": 39,
+          "basis_pts": 145.65,
+          "basis_pct": 0.572
+        },
+        {
+          "trade_date": "2026-02-20",
+          "dte": 38,
+          "basis_pts": 171.35,
+          "basis_pct": 0.67
+        },
+        {
+          "trade_date": "2026-02-23",
+          "dte": 35,
+          "basis_pts": 146.7,
+          "basis_pct": 0.571
+        },
+        {
+          "trade_date": "2026-02-24",
+          "dte": 34,
+          "basis_pts": 175.65,
+          "basis_pct": 0.691
+        },
+        {
+          "trade_date": "2026-02-25",
+          "dte": 33,
+          "basis_pts": 146.3,
+          "basis_pct": 0.574
+        },
+        {
+          "trade_date": "2026-02-26",
+          "dte": 32,
+          "basis_pts": 139.25,
+          "basis_pct": 0.546
+        },
+        {
+          "trade_date": "2026-02-27",
+          "dte": 31,
+          "basis_pts": 159.95,
+          "basis_pct": 0.635
+        },
+        {
+          "trade_date": "2026-03-02",
+          "dte": 28,
+          "basis_pts": 116.5,
+          "basis_pct": 0.469
+        },
+        {
+          "trade_date": "2026-03-04",
+          "dte": 26,
+          "basis_pts": 104.2,
+          "basis_pct": 0.426
+        },
+        {
+          "trade_date": "2026-03-05",
+          "dte": 25,
+          "basis_pts": 88.4,
+          "basis_pct": 0.357
+        },
+        {
+          "trade_date": "2026-03-06",
+          "dte": 24,
+          "basis_pts": 95.25,
+          "basis_pct": 0.39
+        },
+        {
+          "trade_date": "2026-03-09",
+          "dte": 21,
+          "basis_pts": 94.45,
+          "basis_pct": 0.393
+        },
+        {
+          "trade_date": "2026-03-10",
+          "dte": 20,
+          "basis_pts": 132.0,
+          "basis_pct": 0.544
+        },
+        {
+          "trade_date": "2026-03-11",
+          "dte": 19,
+          "basis_pts": 72.25,
+          "basis_pct": 0.303
+        },
+        {
+          "trade_date": "2026-03-12",
+          "dte": 18,
+          "basis_pts": 89.35,
+          "basis_pct": 0.378
+        },
+        {
+          "trade_date": "2026-03-13",
+          "dte": 17,
+          "basis_pts": 48.2,
+          "basis_pct": 0.208
+        },
+        {
+          "trade_date": "2026-03-16",
+          "dte": 14,
+          "basis_pts": 20.4,
+          "basis_pct": 0.087
+        },
+        {
+          "trade_date": "2026-03-17",
+          "dte": 13,
+          "basis_pts": 36.25,
+          "basis_pct": 0.154
+        },
+        {
+          "trade_date": "2026-03-18",
+          "dte": 12,
+          "basis_pts": -1.4,
+          "basis_pct": -0.006
+        },
+        {
+          "trade_date": "2026-03-19",
+          "dte": 11,
+          "basis_pts": 52.65,
+          "basis_pct": 0.229
+        },
+        {
+          "trade_date": "2026-03-20",
+          "dte": 10,
+          "basis_pts": 26.0,
+          "basis_pct": 0.112
+        },
+        {
+          "trade_date": "2026-03-23",
+          "dte": 7,
+          "basis_pts": 2.25,
+          "basis_pct": 0.01
+        },
+        {
+          "trade_date": "2026-03-24",
+          "dte": 6,
+          "basis_pts": 16.0,
+          "basis_pct": 0.07
+        },
+        {
+          "trade_date": "2026-03-25",
+          "dte": 5,
+          "basis_pts": -6.45,
+          "basis_pct": -0.028
+        },
+        {
+          "trade_date": "2026-03-27",
+          "dte": 3,
+          "basis_pts": -3.0,
+          "basis_pct": -0.013
+        },
+        {
+          "trade_date": "2026-03-30",
+          "dte": 0,
+          "basis_pts": 0.0,
+          "basis_pct": 0.0
+        }
+      ]
+    },
+    {
+      "expiry_date": "2026-04-28",
+      "points": [
+        {
+          "trade_date": "2026-01-28",
+          "dte": 90,
+          "basis_pts": 436.05,
+          "basis_pct": 1.721
+        },
+        {
+          "trade_date": "2026-01-29",
+          "dte": 89,
+          "basis_pts": 439.3,
+          "basis_pct": 1.728
+        },
+        {
+          "trade_date": "2026-01-30",
+          "dte": 88,
+          "basis_pts": 428.35,
+          "basis_pct": 1.692
+        },
+        {
+          "trade_date": "2026-02-02",
+          "dte": 85,
+          "basis_pts": 345.0,
+          "basis_pct": 1.375
+        },
+        {
+          "trade_date": "2026-02-03",
+          "dte": 84,
+          "basis_pts": 394.45,
+          "basis_pct": 1.533
+        },
+        {
+          "trade_date": "2026-02-04",
+          "dte": 83,
+          "basis_pts": 386.7,
+          "basis_pct": 1.5
+        },
+        {
+          "trade_date": "2026-02-05",
+          "dte": 82,
+          "basis_pts": 404.3,
+          "basis_pct": 1.577
+        },
+        {
+          "trade_date": "2026-02-06",
+          "dte": 81,
+          "basis_pts": 351.8,
+          "basis_pct": 1.369
+        },
+        {
+          "trade_date": "2026-02-09",
+          "dte": 78,
+          "basis_pts": 360.0,
+          "basis_pct": 1.392
+        },
+        {
+          "trade_date": "2026-02-10",
+          "dte": 77,
+          "basis_pts": 360.15,
+          "basis_pct": 1.389
+        },
+        {
+          "trade_date": "2026-02-11",
+          "dte": 76,
+          "basis_pts": 358.55,
+          "basis_pct": 1.381
+        },
+        {
+          "trade_date": "2026-02-12",
+          "dte": 75,
+          "basis_pts": 372.8,
+          "basis_pct": 1.445
+        },
+        {
+          "trade_date": "2026-02-13",
+          "dte": 74,
+          "basis_pts": 384.0,
+          "basis_pct": 1.508
+        },
+        {
+          "trade_date": "2026-02-16",
+          "dte": 71,
+          "basis_pts": 355.05,
+          "basis_pct": 1.382
+        },
+        {
+          "trade_date": "2026-02-17",
+          "dte": 70,
+          "basis_pts": 329.0,
+          "basis_pct": 1.279
+        },
+        {
+          "trade_date": "2026-02-18",
+          "dte": 69,
+          "basis_pts": 325.15,
+          "basis_pct": 1.259
+        },
+        {
+          "trade_date": "2026-02-19",
+          "dte": 68,
+          "basis_pts": 306.85,
+          "basis_pct": 1.205
+        },
+        {
+          "trade_date": "2026-02-20",
+          "dte": 67,
+          "basis_pts": 327.85,
+          "basis_pct": 1.282
+        },
+        {
+          "trade_date": "2026-02-23",
+          "dte": 64,
+          "basis_pts": 302.0,
+          "basis_pct": 1.175
+        },
+        {
+          "trade_date": "2026-02-24",
+          "dte": 63,
+          "basis_pts": 344.15,
+          "basis_pct": 1.354
+        },
+        {
+          "trade_date": "2026-02-25",
+          "dte": 62,
+          "basis_pts": 309.3,
+          "basis_pct": 1.214
+        },
+        {
+          "trade_date": "2026-02-26",
+          "dte": 61,
+          "basis_pts": 296.45,
+          "basis_pct": 1.163
+        },
+        {
+          "trade_date": "2026-02-27",
+          "dte": 60,
+          "basis_pts": 320.35,
+          "basis_pct": 1.272
+        },
+        {
+          "trade_date": "2026-03-02",
+          "dte": 57,
+          "basis_pts": 274.5,
+          "basis_pct": 1.104
+        },
+        {
+          "trade_date": "2026-03-04",
+          "dte": 55,
+          "basis_pts": 260.5,
+          "basis_pct": 1.064
+        },
+        {
+          "trade_date": "2026-03-05",
+          "dte": 54,
+          "basis_pts": 244.1,
+          "basis_pct": 0.986
+        },
+        {
+          "trade_date": "2026-03-06",
+          "dte": 53,
+          "basis_pts": 253.55,
+          "basis_pct": 1.037
+        },
+        {
+          "trade_date": "2026-03-09",
+          "dte": 50,
+          "basis_pts": 257.75,
+          "basis_pct": 1.073
+        },
+        {
+          "trade_date": "2026-03-10",
+          "dte": 49,
+          "basis_pts": 284.0,
+          "basis_pct": 1.171
+        },
+        {
+          "trade_date": "2026-03-11",
+          "dte": 48,
+          "basis_pts": 235.25,
+          "basis_pct": 0.986
+        },
+        {
+          "trade_date": "2026-03-12",
+          "dte": 47,
+          "basis_pts": 243.25,
+          "basis_pct": 1.029
+        },
+        {
+          "trade_date": "2026-03-13",
+          "dte": 46,
+          "basis_pts": 201.6,
+          "basis_pct": 0.871
+        },
+        {
+          "trade_date": "2026-03-16",
+          "dte": 43,
+          "basis_pts": 155.7,
+          "basis_pct": 0.665
+        },
+        {
+          "trade_date": "2026-03-17",
+          "dte": 42,
+          "basis_pts": 186.25,
+          "basis_pct": 0.79
+        },
+        {
+          "trade_date": "2026-03-18",
+          "dte": 41,
+          "basis_pts": 144.9,
+          "basis_pct": 0.609
+        },
+        {
+          "trade_date": "2026-03-19",
+          "dte": 40,
+          "basis_pts": 196.25,
+          "basis_pct": 0.853
+        },
+        {
+          "trade_date": "2026-03-20",
+          "dte": 39,
+          "basis_pts": 159.8,
+          "basis_pct": 0.691
+        },
+        {
+          "trade_date": "2026-03-23",
+          "dte": 36,
+          "basis_pts": 135.55,
+          "basis_pct": 0.602
+        },
+        {
+          "trade_date": "2026-03-24",
+          "dte": 35,
+          "basis_pts": 143.5,
+          "basis_pct": 0.626
+        },
+        {
+          "trade_date": "2026-03-25",
+          "dte": 34,
+          "basis_pts": 120.75,
+          "basis_pct": 0.518
+        },
+        {
+          "trade_date": "2026-03-27",
+          "dte": 32,
+          "basis_pts": 89.1,
+          "basis_pct": 0.39
+        },
+        {
+          "trade_date": "2026-03-30",
+          "dte": 29,
+          "basis_pts": 94.8,
+          "basis_pct": 0.425
+        },
+        {
+          "trade_date": "2026-04-01",
+          "dte": 27,
+          "basis_pts": 120.7,
+          "basis_pct": 0.532
+        },
+        {
+          "trade_date": "2026-04-02",
+          "dte": 26,
+          "basis_pts": 53.5,
+          "basis_pct": 0.236
+        },
+        {
+          "trade_date": "2026-04-06",
+          "dte": 22,
+          "basis_pts": 88.75,
+          "basis_pct": 0.386
+        },
+        {
+          "trade_date": "2026-04-07",
+          "dte": 21,
+          "basis_pts": 27.45,
+          "basis_pct": 0.119
+        },
+        {
+          "trade_date": "2026-04-08",
+          "dte": 20,
+          "basis_pts": 60.45,
+          "basis_pct": 0.252
+        },
+        {
+          "trade_date": "2026-04-09",
+          "dte": 19,
+          "basis_pts": 86.2,
+          "basis_pct": 0.363
+        },
+        {
+          "trade_date": "2026-04-10",
+          "dte": 18,
+          "basis_pts": 50.4,
+          "basis_pct": 0.21
+        },
+        {
+          "trade_date": "2026-04-13",
+          "dte": 15,
+          "basis_pts": 16.05,
+          "basis_pct": 0.067
+        },
+        {
+          "trade_date": "2026-04-15",
+          "dte": 13,
+          "basis_pts": 6.4,
+          "basis_pct": 0.026
+        },
+        {
+          "trade_date": "2026-04-16",
+          "dte": 12,
+          "basis_pts": -0.95,
+          "basis_pct": -0.004
+        },
+        {
+          "trade_date": "2026-04-17",
+          "dte": 11,
+          "basis_pts": 14.45,
+          "basis_pct": 0.059
+        },
+        {
+          "trade_date": "2026-04-20",
+          "dte": 8,
+          "basis_pts": -33.05,
+          "basis_pct": -0.136
+        },
+        {
+          "trade_date": "2026-04-21",
+          "dte": 7,
+          "basis_pts": 7.9,
+          "basis_pct": 0.032
+        },
+        {
+          "trade_date": "2026-04-22",
+          "dte": 6,
+          "basis_pts": 3.1,
+          "basis_pct": 0.013
+        },
+        {
+          "trade_date": "2026-04-23",
+          "dte": 5,
+          "basis_pts": -10.05,
+          "basis_pct": -0.042
+        },
+        {
+          "trade_date": "2026-04-24",
+          "dte": 4,
+          "basis_pts": 24.85,
+          "basis_pct": 0.104
+        },
+        {
+          "trade_date": "2026-04-27",
+          "dte": 1,
+          "basis_pts": 27.4,
+          "basis_pct": 0.114
+        },
+        {
+          "trade_date": "2026-04-28",
+          "dte": 0,
+          "basis_pts": 0.0,
+          "basis_pct": 0.0
+        }
+      ]
+    },
+    {
+      "expiry_date": "2026-05-26",
+      "points": [
+        {
+          "trade_date": "2026-02-25",
+          "dte": 90,
+          "basis_pts": 423.2,
+          "basis_pct": 1.661
+        },
+        {
+          "trade_date": "2026-02-26",
+          "dte": 89,
+          "basis_pts": 415.95,
+          "basis_pct": 1.631
+        },
+        {
+          "trade_date": "2026-02-27",
+          "dte": 88,
+          "basis_pts": 419.55,
+          "basis_pct": 1.666
+        },
+        {
+          "trade_date": "2026-03-02",
+          "dte": 85,
+          "basis_pts": 369.8,
+          "basis_pct": 1.487
+        },
+        {
+          "trade_date": "2026-03-04",
+          "dte": 83,
+          "basis_pts": 383.1,
+          "basis_pct": 1.565
+        },
+        {
+          "trade_date": "2026-03-05",
+          "dte": 82,
+          "basis_pts": 352.6,
+          "basis_pct": 1.424
+        },
+        {
+          "trade_date": "2026-03-06",
+          "dte": 81,
+          "basis_pts": 364.85,
+          "basis_pct": 1.492
+        },
+        {
+          "trade_date": "2026-03-09",
+          "dte": 78,
+          "basis_pts": 382.55,
+          "basis_pct": 1.592
+        },
+        {
+          "trade_date": "2026-03-10",
+          "dte": 77,
+          "basis_pts": 408.4,
+          "basis_pct": 1.683
+        },
+        {
+          "trade_date": "2026-03-11",
+          "dte": 76,
+          "basis_pts": 364.35,
+          "basis_pct": 1.527
+        },
+        {
+          "trade_date": "2026-03-12",
+          "dte": 75,
+          "basis_pts": 371.15,
+          "basis_pct": 1.57
+        },
+        {
+          "trade_date": "2026-03-13",
+          "dte": 74,
+          "basis_pts": 352.4,
+          "basis_pct": 1.522
+        },
+        {
+          "trade_date": "2026-03-16",
+          "dte": 71,
+          "basis_pts": 305.6,
+          "basis_pct": 1.305
+        },
+        {
+          "trade_date": "2026-03-17",
+          "dte": 70,
+          "basis_pts": 314.65,
+          "basis_pct": 1.334
+        },
+        {
+          "trade_date": "2026-03-18",
+          "dte": 69,
+          "basis_pts": 273.8,
+          "basis_pct": 1.151
+        },
+        {
+          "trade_date": "2026-03-19",
+          "dte": 68,
+          "basis_pts": 330.85,
+          "basis_pct": 1.438
+        },
+        {
+          "trade_date": "2026-03-20",
+          "dte": 67,
+          "basis_pts": 307.6,
+          "basis_pct": 1.331
+        },
+        {
+          "trade_date": "2026-03-23",
+          "dte": 64,
+          "basis_pts": 275.65,
+          "basis_pct": 1.224
+        },
+        {
+          "trade_date": "2026-03-24",
+          "dte": 63,
+          "basis_pts": 271.9,
+          "basis_pct": 1.187
+        },
+        {
+          "trade_date": "2026-03-25",
+          "dte": 62,
+          "basis_pts": 240.65,
+          "basis_pct": 1.033
+        },
+        {
+          "trade_date": "2026-03-27",
+          "dte": 60,
+          "basis_pts": 224.3,
+          "basis_pct": 0.983
+        },
+        {
+          "trade_date": "2026-03-30",
+          "dte": 57,
+          "basis_pts": 234.0,
+          "basis_pct": 1.048
+        },
+        {
+          "trade_date": "2026-04-01",
+          "dte": 55,
+          "basis_pts": 255.4,
+          "basis_pct": 1.126
+        },
+        {
+          "trade_date": "2026-04-02",
+          "dte": 54,
+          "basis_pts": 191.1,
+          "basis_pct": 0.841
+        },
+        {
+          "trade_date": "2026-04-06",
+          "dte": 50,
+          "basis_pts": 218.15,
+          "basis_pct": 0.95
+        },
+        {
+          "trade_date": "2026-04-07",
+          "dte": 49,
+          "basis_pts": 159.85,
+          "basis_pct": 0.691
+        },
+        {
+          "trade_date": "2026-04-08",
+          "dte": 48,
+          "basis_pts": 185.15,
+          "basis_pct": 0.772
+        },
+        {
+          "trade_date": "2026-04-09",
+          "dte": 47,
+          "basis_pts": 214.0,
+          "basis_pct": 0.9
+        },
+        {
+          "trade_date": "2026-04-10",
+          "dte": 46,
+          "basis_pts": 166.3,
+          "basis_pct": 0.691
+        },
+        {
+          "trade_date": "2026-04-13",
+          "dte": 43,
+          "basis_pts": 146.15,
+          "basis_pct": 0.613
+        },
+        {
+          "trade_date": "2026-04-15",
+          "dte": 41,
+          "basis_pts": 132.5,
+          "basis_pct": 0.547
+        },
+        {
+          "trade_date": "2026-04-16",
+          "dte": 40,
+          "basis_pts": 131.45,
+          "basis_pct": 0.543
+        },
+        {
+          "trade_date": "2026-04-17",
+          "dte": 39,
+          "basis_pts": 146.85,
+          "basis_pct": 0.603
+        },
+        {
+          "trade_date": "2026-04-20",
+          "dte": 36,
+          "basis_pts": 106.45,
+          "basis_pct": 0.437
+        },
+        {
+          "trade_date": "2026-04-21",
+          "dte": 35,
+          "basis_pts": 139.6,
+          "basis_pct": 0.568
+        },
+        {
+          "trade_date": "2026-04-22",
+          "dte": 34,
+          "basis_pts": 132.3,
+          "basis_pct": 0.543
+        },
+        {
+          "trade_date": "2026-04-23",
+          "dte": 33,
+          "basis_pts": 84.85,
+          "basis_pct": 0.351
+        },
+        {
+          "trade_date": "2026-04-24",
+          "dte": 32,
+          "basis_pts": 129.05,
+          "basis_pct": 0.54
+        },
+        {
+          "trade_date": "2026-04-27",
+          "dte": 29,
+          "basis_pts": 117.0,
+          "basis_pct": 0.486
+        },
+        {
+          "trade_date": "2026-04-28",
+          "dte": 28,
+          "basis_pts": 73.3,
+          "basis_pct": 0.305
+        },
+        {
+          "trade_date": "2026-04-29",
+          "dte": 27,
+          "basis_pts": 74.35,
+          "basis_pct": 0.308
+        },
+        {
+          "trade_date": "2026-04-30",
+          "dte": 26,
+          "basis_pts": 100.65,
+          "basis_pct": 0.419
+        },
+        {
+          "trade_date": "2026-05-04",
+          "dte": 22,
+          "basis_pts": 86.7,
+          "basis_pct": 0.359
+        },
+        {
+          "trade_date": "2026-05-05",
+          "dte": 21,
+          "basis_pts": 73.5,
+          "basis_pct": 0.306
+        },
+        {
+          "trade_date": "2026-05-06",
+          "dte": 20,
+          "basis_pts": 116.45,
+          "basis_pct": 0.479
+        },
+        {
+          "trade_date": "2026-05-07",
+          "dte": 19,
+          "basis_pts": 56.15,
+          "basis_pct": 0.231
+        },
+        {
+          "trade_date": "2026-05-08",
+          "dte": 18,
+          "basis_pts": 58.45,
+          "basis_pct": 0.242
+        },
+        {
+          "trade_date": "2026-05-11",
+          "dte": 15,
+          "basis_pts": 52.65,
+          "basis_pct": 0.221
+        },
+        {
+          "trade_date": "2026-05-12",
+          "dte": 14,
+          "basis_pts": 45.15,
+          "basis_pct": 0.193
+        },
+        {
+          "trade_date": "2026-05-13",
+          "dte": 13,
+          "basis_pts": 49.8,
+          "basis_pct": 0.213
+        },
+        {
+          "trade_date": "2026-05-14",
+          "dte": 12,
+          "basis_pts": 10.5,
+          "basis_pct": 0.044
+        },
+        {
+          "trade_date": "2026-05-15",
+          "dte": 11,
+          "basis_pts": 0.4,
+          "basis_pct": 0.002
+        },
+        {
+          "trade_date": "2026-05-18",
+          "dte": 8,
+          "basis_pts": 8.05,
+          "basis_pct": 0.034
+        },
+        {
+          "trade_date": "2026-05-19",
+          "dte": 7,
+          "basis_pts": -6.0,
+          "basis_pct": -0.025
+        },
+        {
+          "trade_date": "2026-05-20",
+          "dte": 6,
+          "basis_pts": 9.5,
+          "basis_pct": 0.04
+        },
+        {
+          "trade_date": "2026-05-21",
+          "dte": 5,
+          "basis_pts": -23.3,
+          "basis_pct": -0.099
+        },
+        {
+          "trade_date": "2026-05-22",
+          "dte": 4,
+          "basis_pts": 24.7,
+          "basis_pct": 0.104
+        },
+        {
+          "trade_date": "2026-05-25",
+          "dte": 1,
+          "basis_pts": 31.3,
+          "basis_pct": 0.13
+        },
+        {
+          "trade_date": "2026-05-26",
+          "dte": 0,
+          "basis_pts": 0.0,
+          "basis_pct": 0.0
+        }
+      ]
+    },
+    {
+      "expiry_date": "2026-06-30",
+      "points": [
+        {
+          "trade_date": "2026-04-01",
+          "dte": 90,
+          "basis_pts": 397.9,
+          "basis_pct": 1.754
+        },
+        {
+          "trade_date": "2026-04-02",
+          "dte": 89,
+          "basis_pts": 338.1,
+          "basis_pct": 1.489
+        },
+        {
+          "trade_date": "2026-04-06",
+          "dte": 85,
+          "basis_pts": 379.15,
+          "basis_pct": 1.651
+        },
+        {
+          "trade_date": "2026-04-07",
+          "dte": 84,
+          "basis_pts": 328.55,
+          "basis_pct": 1.421
+        },
+        {
+          "trade_date": "2026-04-08",
+          "dte": 83,
+          "basis_pts": 335.05,
+          "basis_pct": 1.396
+        },
+        {
+          "trade_date": "2026-04-09",
+          "dte": 82,
+          "basis_pts": 377.6,
+          "basis_pct": 1.588
+        },
+        {
+          "trade_date": "2026-04-10",
+          "dte": 81,
+          "basis_pts": 319.6,
+          "basis_pct": 1.329
+        },
+        {
+          "trade_date": "2026-04-13",
+          "dte": 78,
+          "basis_pts": 310.25,
+          "basis_pct": 1.301
+        },
+        {
+          "trade_date": "2026-04-15",
+          "dte": 76,
+          "basis_pts": 291.0,
+          "basis_pct": 1.201
+        },
+        {
+          "trade_date": "2026-04-16",
+          "dte": 75,
+          "basis_pts": 290.65,
+          "basis_pct": 1.201
+        },
+        {
+          "trade_date": "2026-04-17",
+          "dte": 74,
+          "basis_pts": 299.45,
+          "basis_pct": 1.23
+        },
+        {
+          "trade_date": "2026-04-20",
+          "dte": 71,
+          "basis_pts": 241.85,
+          "basis_pct": 0.993
+        },
+        {
+          "trade_date": "2026-04-21",
+          "dte": 70,
+          "basis_pts": 263.5,
+          "basis_pct": 1.072
+        },
+        {
+          "trade_date": "2026-04-22",
+          "dte": 69,
+          "basis_pts": 275.5,
+          "basis_pct": 1.13
+        },
+        {
+          "trade_date": "2026-04-23",
+          "dte": 68,
+          "basis_pts": 237.55,
+          "basis_pct": 0.983
+        },
+        {
+          "trade_date": "2026-04-24",
+          "dte": 67,
+          "basis_pts": 253.55,
+          "basis_pct": 1.061
+        },
+        {
+          "trade_date": "2026-04-27",
+          "dte": 64,
+          "basis_pts": 236.1,
+          "basis_pct": 0.98
+        },
+        {
+          "trade_date": "2026-04-28",
+          "dte": 63,
+          "basis_pts": 205.8,
+          "basis_pct": 0.858
+        },
+        {
+          "trade_date": "2026-04-29",
+          "dte": 62,
+          "basis_pts": 201.85,
+          "basis_pct": 0.835
+        },
+        {
+          "trade_date": "2026-04-30",
+          "dte": 61,
+          "basis_pts": 213.05,
+          "basis_pct": 0.888
+        },
+        {
+          "trade_date": "2026-05-04",
+          "dte": 57,
+          "basis_pts": 193.5,
+          "basis_pct": 0.802
+        },
+        {
+          "trade_date": "2026-05-05",
+          "dte": 56,
+          "basis_pts": 182.3,
+          "basis_pct": 0.759
+        },
+        {
+          "trade_date": "2026-05-06",
+          "dte": 55,
+          "basis_pts": 213.95,
+          "basis_pct": 0.879
+        },
+        {
+          "trade_date": "2026-05-07",
+          "dte": 54,
+          "basis_pts": 165.05,
+          "basis_pct": 0.678
+        },
+        {
+          "trade_date": "2026-05-08",
+          "dte": 53,
+          "basis_pts": 163.05,
+          "basis_pct": 0.674
+        },
+        {
+          "trade_date": "2026-05-11",
+          "dte": 50,
+          "basis_pts": 158.75,
+          "basis_pct": 0.667
+        },
+        {
+          "trade_date": "2026-05-12",
+          "dte": 49,
+          "basis_pts": 148.85,
+          "basis_pct": 0.637
+        },
+        {
+          "trade_date": "2026-05-13",
+          "dte": 48,
+          "basis_pts": 159.3,
+          "basis_pct": 0.68
+        },
+        {
+          "trade_date": "2026-05-14",
+          "dte": 47,
+          "basis_pts": 104.2,
+          "basis_pct": 0.44
+        },
+        {
+          "trade_date": "2026-05-15",
+          "dte": 46,
+          "basis_pts": 96.3,
+          "basis_pct": 0.407
+        },
+        {
+          "trade_date": "2026-05-18",
+          "dte": 43,
+          "basis_pts": 90.15,
+          "basis_pct": 0.381
+        },
+        {
+          "trade_date": "2026-05-19",
+          "dte": 42,
+          "basis_pts": 83.2,
+          "basis_pct": 0.352
+        },
+        {
+          "trade_date": "2026-05-20",
+          "dte": 41,
+          "basis_pts": 96.6,
+          "basis_pct": 0.408
+        },
+        {
+          "trade_date": "2026-05-21",
+          "dte": 40,
+          "basis_pts": 72.1,
+          "basis_pct": 0.305
+        },
+        {
+          "trade_date": "2026-05-22",
+          "dte": 39,
+          "basis_pts": 82.1,
+          "basis_pct": 0.346
+        },
+        {
+          "trade_date": "2026-05-25",
+          "dte": 36,
+          "basis_pts": 74.7,
+          "basis_pct": 0.311
+        },
+        {
+          "trade_date": "2026-05-26",
+          "dte": 35,
+          "basis_pts": 65.2,
+          "basis_pct": 0.273
+        },
+        {
+          "trade_date": "2026-05-27",
+          "dte": 34,
+          "basis_pts": 89.55,
+          "basis_pct": 0.375
+        },
+        {
+          "trade_date": "2026-05-29",
+          "dte": 32,
+          "basis_pts": 201.05,
+          "basis_pct": 0.854
+        },
+        {
+          "trade_date": "2026-06-01",
+          "dte": 29,
+          "basis_pts": 79.4,
+          "basis_pct": 0.34
+        },
+        {
+          "trade_date": "2026-06-02",
+          "dte": 28,
+          "basis_pts": 119.55,
+          "basis_pct": 0.509
+        },
+        {
+          "trade_date": "2026-06-03",
+          "dte": 27,
+          "basis_pts": 110.1,
+          "basis_pct": 0.47
+        },
+        {
+          "trade_date": "2026-06-04",
+          "dte": 26,
+          "basis_pts": 95.05,
+          "basis_pct": 0.406
+        },
+        {
+          "trade_date": "2026-06-05",
+          "dte": 25,
+          "basis_pts": 85.0,
+          "basis_pct": 0.364
+        },
+        {
+          "trade_date": "2026-06-08",
+          "dte": 22,
+          "basis_pts": 51.6,
+          "basis_pct": 0.223
+        },
+        {
+          "trade_date": "2026-06-09",
+          "dte": 21,
+          "basis_pts": 89.0,
+          "basis_pct": 0.383
+        },
+        {
+          "trade_date": "2026-06-10",
+          "dte": 20,
+          "basis_pts": 25.15,
+          "basis_pct": 0.108
+        },
+        {
+          "trade_date": "2026-06-11",
+          "dte": 19,
+          "basis_pts": 38.4,
+          "basis_pct": 0.166
+        },
+        {
+          "trade_date": "2026-06-12",
+          "dte": 18,
+          "basis_pts": 63.7,
+          "basis_pct": 0.27
+        },
+        {
+          "trade_date": "2026-06-15",
+          "dte": 15,
+          "basis_pts": 62.7,
+          "basis_pct": 0.263
+        },
+        {
+          "trade_date": "2026-06-16",
+          "dte": 14,
+          "basis_pts": 11.85,
+          "basis_pct": 0.049
+        },
+        {
+          "trade_date": "2026-06-17",
+          "dte": 13,
+          "basis_pts": 8.3,
+          "basis_pct": 0.034
+        },
+        {
+          "trade_date": "2026-06-18",
+          "dte": 12,
+          "basis_pts": 24.5,
+          "basis_pct": 0.101
+        },
+        {
+          "trade_date": "2026-06-19",
+          "dte": 11,
+          "basis_pts": 43.8,
+          "basis_pct": 0.182
+        },
+        {
+          "trade_date": "2026-06-22",
+          "dte": 8,
+          "basis_pts": 20.9,
+          "basis_pct": 0.087
+        },
+        {
+          "trade_date": "2026-06-23",
+          "dte": 7,
+          "basis_pts": 28.4,
+          "basis_pct": 0.119
+        },
+        {
+          "trade_date": "2026-06-24",
+          "dte": 6,
+          "basis_pts": 30.15,
+          "basis_pct": 0.126
+        },
+        {
+          "trade_date": "2026-06-25",
+          "dte": 5,
+          "basis_pts": 46.3,
+          "basis_pct": 0.192
+        },
+        {
+          "trade_date": "2026-06-29",
+          "dte": 1,
+          "basis_pts": 26.65,
+          "basis_pct": 0.111
+        },
+        {
+          "trade_date": "2026-06-30",
+          "dte": 0,
+          "basis_pts": 0.0,
+          "basis_pct": 0.0
+        }
+      ]
+    },
+    {
+      "expiry_date": "2026-07-28",
+      "points": [
+        {
+          "trade_date": "2026-04-29",
+          "dte": 90,
+          "basis_pts": 350.75,
+          "basis_pct": 1.451
+        },
+        {
+          "trade_date": "2026-04-30",
+          "dte": 89,
+          "basis_pts": 342.45,
+          "basis_pct": 1.427
+        },
+        {
+          "trade_date": "2026-05-04",
+          "dte": 85,
+          "basis_pts": 330.4,
+          "basis_pct": 1.37
+        },
+        {
+          "trade_date": "2026-05-05",
+          "dte": 84,
+          "basis_pts": 313.0,
+          "basis_pct": 1.302
+        },
+        {
+          "trade_date": "2026-05-06",
+          "dte": 83,
+          "basis_pts": 352.85,
+          "basis_pct": 1.45
+        },
+        {
+          "trade_date": "2026-05-07",
+          "dte": 82,
+          "basis_pts": 293.65,
+          "basis_pct": 1.207
+        },
+        {
+          "trade_date": "2026-05-08",
+          "dte": 81,
+          "basis_pts": 300.95,
+          "basis_pct": 1.245
+        },
+        {
+          "trade_date": "2026-05-11",
+          "dte": 78,
+          "basis_pts": 290.45,
+          "basis_pct": 1.22
+        },
+        {
+          "trade_date": "2026-05-12",
+          "dte": 77,
+          "basis_pts": 277.45,
+          "basis_pct": 1.187
+        },
+        {
+          "trade_date": "2026-05-13",
+          "dte": 76,
+          "basis_pts": 262.5,
+          "basis_pct": 1.121
+        },
+        {
+          "trade_date": "2026-05-14",
+          "dte": 75,
+          "basis_pts": 218.8,
+          "basis_pct": 0.924
+        },
+        {
+          "trade_date": "2026-05-15",
+          "dte": 74,
+          "basis_pts": 196.7,
+          "basis_pct": 0.832
+        },
+        {
+          "trade_date": "2026-05-18",
+          "dte": 71,
+          "basis_pts": 195.25,
+          "basis_pct": 0.826
+        },
+        {
+          "trade_date": "2026-05-19",
+          "dte": 70,
+          "basis_pts": 178.2,
+          "basis_pct": 0.755
+        },
+        {
+          "trade_date": "2026-05-20",
+          "dte": 69,
+          "basis_pts": 187.2,
+          "basis_pct": 0.791
+        },
+        {
+          "trade_date": "2026-05-21",
+          "dte": 68,
+          "basis_pts": 160.0,
+          "basis_pct": 0.676
+        },
+        {
+          "trade_date": "2026-05-22",
+          "dte": 67,
+          "basis_pts": 181.6,
+          "basis_pct": 0.766
+        },
+        {
+          "trade_date": "2026-05-25",
+          "dte": 64,
+          "basis_pts": 178.3,
+          "basis_pct": 0.742
+        },
+        {
+          "trade_date": "2026-05-26",
+          "dte": 63,
+          "basis_pts": 151.0,
+          "basis_pct": 0.631
+        },
+        {
+          "trade_date": "2026-05-27",
+          "dte": 62,
+          "basis_pts": 182.45,
+          "basis_pct": 0.763
+        },
+        {
+          "trade_date": "2026-05-29",
+          "dte": 60,
+          "basis_pts": 304.85,
+          "basis_pct": 1.295
+        },
+        {
+          "trade_date": "2026-06-01",
+          "dte": 57,
+          "basis_pts": 185.9,
+          "basis_pct": 0.795
+        },
+        {
+          "trade_date": "2026-06-02",
+          "dte": 56,
+          "basis_pts": 222.15,
+          "basis_pct": 0.946
+        },
+        {
+          "trade_date": "2026-06-03",
+          "dte": 55,
+          "basis_pts": 210.8,
+          "basis_pct": 0.901
+        },
+        {
+          "trade_date": "2026-06-04",
+          "dte": 54,
+          "basis_pts": 188.45,
+          "basis_pct": 0.805
+        },
+        {
+          "trade_date": "2026-06-05",
+          "dte": 53,
+          "basis_pts": 175.6,
+          "basis_pct": 0.751
+        },
+        {
+          "trade_date": "2026-06-08",
+          "dte": 50,
+          "basis_pts": 149.4,
+          "basis_pct": 0.646
+        },
+        {
+          "trade_date": "2026-06-09",
+          "dte": 49,
+          "basis_pts": 183.1,
+          "basis_pct": 0.788
+        },
+        {
+          "trade_date": "2026-06-10",
+          "dte": 48,
+          "basis_pts": 129.95,
+          "basis_pct": 0.56
+        },
+        {
+          "trade_date": "2026-06-11",
+          "dte": 47,
+          "basis_pts": 134.2,
+          "basis_pct": 0.579
+        },
+        {
+          "trade_date": "2026-06-12",
+          "dte": 46,
+          "basis_pts": 149.0,
+          "basis_pct": 0.631
+        },
+        {
+          "trade_date": "2026-06-15",
+          "dte": 43,
+          "basis_pts": 156.0,
+          "basis_pct": 0.654
+        },
+        {
+          "trade_date": "2026-06-16",
+          "dte": 42,
+          "basis_pts": 98.75,
+          "basis_pct": 0.412
+        },
+        {
+          "trade_date": "2026-06-17",
+          "dte": 41,
+          "basis_pts": 96.6,
+          "basis_pct": 0.401
+        },
+        {
+          "trade_date": "2026-06-18",
+          "dte": 40,
+          "basis_pts": 110.6,
+          "basis_pct": 0.458
+        },
+        {
+          "trade_date": "2026-06-19",
+          "dte": 39,
+          "basis_pts": 129.6,
+          "basis_pct": 0.54
+        },
+        {
+          "trade_date": "2026-06-22",
+          "dte": 36,
+          "basis_pts": 117.9,
+          "basis_pct": 0.489
+        },
+        {
+          "trade_date": "2026-06-23",
+          "dte": 35,
+          "basis_pts": 126.3,
+          "basis_pct": 0.53
+        },
+        {
+          "trade_date": "2026-06-24",
+          "dte": 34,
+          "basis_pts": 103.55,
+          "basis_pct": 0.431
+        },
+        {
+          "trade_date": "2026-06-25",
+          "dte": 33,
+          "basis_pts": 114.5,
+          "basis_pct": 0.476
+        },
+        {
+          "trade_date": "2026-06-29",
+          "dte": 29,
+          "basis_pts": 91.45,
+          "basis_pct": 0.382
+        },
+        {
+          "trade_date": "2026-06-30",
+          "dte": 28,
+          "basis_pts": 143.35,
+          "basis_pct": 0.601
+        },
+        {
+          "trade_date": "2026-07-01",
+          "dte": 27,
+          "basis_pts": 86.75,
+          "basis_pct": 0.361
+        },
+        {
+          "trade_date": "2026-07-02",
+          "dte": 26,
+          "basis_pts": 89.3,
+          "basis_pct": 0.369
+        },
+        {
+          "trade_date": "2026-07-03",
+          "dte": 25,
+          "basis_pts": 81.85,
+          "basis_pct": 0.337
+        },
+        {
+          "trade_date": "2026-07-06",
+          "dte": 22,
+          "basis_pts": 52.55,
+          "basis_pct": 0.215
+        },
+        {
+          "trade_date": "2026-07-07",
+          "dte": 21,
+          "basis_pts": 41.6,
+          "basis_pct": 0.171
+        },
+        {
+          "trade_date": "2026-07-08",
+          "dte": 20,
+          "basis_pts": 30.15,
+          "basis_pct": 0.126
+        },
+        {
+          "trade_date": "2026-07-09",
+          "dte": 19,
+          "basis_pts": 36.5,
+          "basis_pct": 0.152
+        },
+        {
+          "trade_date": "2026-07-10",
+          "dte": 18,
+          "basis_pts": 35.0,
+          "basis_pct": 0.145
+        },
+        {
+          "trade_date": "2026-07-13",
+          "dte": 15,
+          "basis_pts": 31.8,
+          "basis_pct": 0.131
+        },
+        {
+          "trade_date": "2026-07-14",
+          "dte": 14,
+          "basis_pts": -27.85,
+          "basis_pct": -0.116
+        },
+        {
+          "trade_date": "2026-07-15",
+          "dte": 13,
+          "basis_pts": -10.7,
+          "basis_pct": -0.044
+        },
+        {
+          "trade_date": "2026-07-16",
+          "dte": 12,
+          "basis_pts": 23.65,
+          "basis_pct": 0.098
+        },
+        {
+          "trade_date": "2026-07-17",
+          "dte": 11,
+          "basis_pts": -12.6,
+          "basis_pct": -0.052
+        },
+        {
+          "trade_date": "2026-07-20",
+          "dte": 8,
+          "basis_pts": 21.0,
+          "basis_pct": 0.087
+        },
+        {
+          "trade_date": "2026-07-21",
+          "dte": 7,
+          "basis_pts": -7.1,
+          "basis_pct": -0.029
+        },
+        {
+          "trade_date": "2026-07-22",
+          "dte": 6,
+          "basis_pts": -7.85,
+          "basis_pct": -0.033
+        },
+        {
+          "trade_date": "2026-07-23",
+          "dte": 5,
+          "basis_pts": 4.0,
+          "basis_pct": 0.017
+        },
+        {
+          "trade_date": "2026-07-24",
+          "dte": 4,
+          "basis_pts": 39.05,
+          "basis_pct": 0.164
+        },
+        {
+          "trade_date": "2026-07-27",
+          "dte": 1,
+          "basis_pts": 32.05,
+          "basis_pct": 0.134
+        },
+        {
+          "trade_date": "2026-07-28",
+          "dte": 0,
+          "basis_pts": 0.0,
+          "basis_pct": 0.0
+        }
+      ]
+    },
+    {
+      "expiry_date": "2026-08-25",
+      "points": [
+        {
+          "trade_date": "2026-05-27",
+          "dte": 90,
+          "basis_pts": 299.75,
+          "basis_pct": 1.254
+        },
+        {
+          "trade_date": "2026-05-29",
+          "dte": 88,
+          "basis_pts": 405.25,
+          "basis_pct": 1.721
+        },
+        {
+          "trade_date": "2026-06-01",
+          "dte": 85,
+          "basis_pts": 286.0,
+          "basis_pct": 1.223
+        },
+        {
+          "trade_date": "2026-06-02",
+          "dte": 84,
+          "basis_pts": 317.85,
+          "basis_pct": 1.354
+        },
+        {
+          "trade_date": "2026-06-03",
+          "dte": 83,
+          "basis_pts": 303.6,
+          "basis_pct": 1.297
+        },
+        {
+          "trade_date": "2026-06-04",
+          "dte": 82,
+          "basis_pts": 279.35,
+          "basis_pct": 1.193
+        },
+        {
+          "trade_date": "2026-06-05",
+          "dte": 81,
+          "basis_pts": 281.2,
+          "basis_pct": 1.203
+        },
+        {
+          "trade_date": "2026-06-08",
+          "dte": 78,
+          "basis_pts": 259.2,
+          "basis_pct": 1.121
+        },
+        {
+          "trade_date": "2026-06-09",
+          "dte": 77,
+          "basis_pts": 288.9,
+          "basis_pct": 1.243
+        },
+        {
+          "trade_date": "2026-06-10",
+          "dte": 76,
+          "basis_pts": 232.45,
+          "basis_pct": 1.001
+        },
+        {
+          "trade_date": "2026-06-11",
+          "dte": 75,
+          "basis_pts": 235.8,
+          "basis_pct": 1.018
+        },
+        {
+          "trade_date": "2026-06-12",
+          "dte": 74,
+          "basis_pts": 250.6,
+          "basis_pct": 1.061
+        },
+        {
+          "trade_date": "2026-06-15",
+          "dte": 71,
+          "basis_pts": 253.0,
+          "basis_pct": 1.061
+        },
+        {
+          "trade_date": "2026-06-16",
+          "dte": 70,
+          "basis_pts": 205.05,
+          "basis_pct": 0.855
+        },
+        {
+          "trade_date": "2026-06-17",
+          "dte": 69,
+          "basis_pts": 199.9,
+          "basis_pct": 0.83
+        },
+        {
+          "trade_date": "2026-06-18",
+          "dte": 68,
+          "basis_pts": 214.4,
+          "basis_pct": 0.887
+        },
+        {
+          "trade_date": "2026-06-19",
+          "dte": 67,
+          "basis_pts": 248.6,
+          "basis_pct": 1.035
+        },
+        {
+          "trade_date": "2026-06-22",
+          "dte": 64,
+          "basis_pts": 235.7,
+          "basis_pct": 0.978
+        },
+        {
+          "trade_date": "2026-06-23",
+          "dte": 63,
+          "basis_pts": 246.4,
+          "basis_pct": 1.034
+        },
+        {
+          "trade_date": "2026-06-24",
+          "dte": 62,
+          "basis_pts": 215.05,
+          "basis_pct": 0.895
+        },
+        {
+          "trade_date": "2026-06-25",
+          "dte": 61,
+          "basis_pts": 217.3,
+          "basis_pct": 0.903
+        },
+        {
+          "trade_date": "2026-06-29",
+          "dte": 57,
+          "basis_pts": 196.05,
+          "basis_pct": 0.819
+        },
+        {
+          "trade_date": "2026-06-30",
+          "dte": 56,
+          "basis_pts": 246.15,
+          "basis_pct": 1.031
+        },
+        {
+          "trade_date": "2026-07-01",
+          "dte": 55,
+          "basis_pts": 189.45,
+          "basis_pct": 0.789
+        },
+        {
+          "trade_date": "2026-07-02",
+          "dte": 54,
+          "basis_pts": 178.3,
+          "basis_pct": 0.738
+        },
+        {
+          "trade_date": "2026-07-03",
+          "dte": 53,
+          "basis_pts": 174.35,
+          "basis_pct": 0.718
+        },
+        {
+          "trade_date": "2026-07-06",
+          "dte": 50,
+          "basis_pts": 140.65,
+          "basis_pct": 0.576
+        },
+        {
+          "trade_date": "2026-07-07",
+          "dte": 49,
+          "basis_pts": 131.1,
+          "basis_pct": 0.537
+        },
+        {
+          "trade_date": "2026-07-08",
+          "dte": 48,
+          "basis_pts": 125.35,
+          "basis_pct": 0.525
+        },
+        {
+          "trade_date": "2026-07-09",
+          "dte": 47,
+          "basis_pts": 128.0,
+          "basis_pct": 0.534
+        },
+        {
+          "trade_date": "2026-07-10",
+          "dte": 46,
+          "basis_pts": 121.8,
+          "basis_pct": 0.503
+        },
+        {
+          "trade_date": "2026-07-13",
+          "dte": 43,
+          "basis_pts": 119.1,
+          "basis_pct": 0.492
+        },
+        {
+          "trade_date": "2026-07-14",
+          "dte": 42,
+          "basis_pts": 67.95,
+          "basis_pct": 0.283
+        },
+        {
+          "trade_date": "2026-07-15",
+          "dte": 41,
+          "basis_pts": 89.1,
+          "basis_pct": 0.37
+        },
+        {
+          "trade_date": "2026-07-16",
+          "dte": 40,
+          "basis_pts": 117.85,
+          "basis_pct": 0.49
+        },
+        {
+          "trade_date": "2026-07-17",
+          "dte": 39,
+          "basis_pts": 68.7,
+          "basis_pct": 0.282
+        },
+        {
+          "trade_date": "2026-07-20",
+          "dte": 36,
+          "basis_pts": 114.0,
+          "basis_pct": 0.47
+        },
+        {
+          "trade_date": "2026-07-21",
+          "dte": 35,
+          "basis_pts": 87.5,
+          "basis_pct": 0.362
+        },
+        {
+          "trade_date": "2026-07-22",
+          "dte": 34,
+          "basis_pts": 83.45,
+          "basis_pct": 0.348
+        },
+        {
+          "trade_date": "2026-07-23",
+          "dte": 33,
+          "basis_pts": 64.6,
+          "basis_pct": 0.271
+        },
+        {
+          "trade_date": "2026-07-24",
+          "dte": 32,
+          "basis_pts": 107.15,
+          "basis_pct": 0.451
+        },
+        {
+          "trade_date": "2026-07-27",
+          "dte": 29,
+          "basis_pts": 105.85,
+          "basis_pct": 0.441
+        },
+        {
+          "trade_date": "2026-07-28",
+          "dte": 28,
+          "basis_pts": 113.45,
+          "basis_pct": 0.473
+        },
+        {
+          "trade_date": "2026-07-29",
+          "dte": 27,
+          "basis_pts": 61.3,
+          "basis_pct": 0.253
+        },
+        {
+          "trade_date": "2026-07-30",
+          "dte": 26,
+          "basis_pts": 40.85,
+          "basis_pct": 0.168
+        },
+        {
+          "trade_date": "2026-07-31",
+          "dte": 25,
+          "basis_pts": 69.0,
+          "basis_pct": 0.283
+        },
+        {
+          "trade_date": "2026-08-03",
+          "dte": 22,
+          "basis_pts": -124.9,
+          "basis_pct": -0.504
+        },
+        {
+          "trade_date": "2026-08-04",
+          "dte": 21,
+          "basis_pts": -59.3,
+          "basis_pct": -0.241
+        },
+        {
+          "trade_date": "2026-08-05",
+          "dte": 20,
+          "basis_pts": 23.05,
+          "basis_pct": 0.094
+        },
+        {
+          "trade_date": "2026-08-06",
+          "dte": 19,
+          "basis_pts": 103.4,
+          "basis_pct": 0.42
+        },
+        {
+          "trade_date": "2026-08-07",
+          "dte": 18,
+          "basis_pts": 84.35,
+          "basis_pct": 0.343
+        },
+        {
+          "trade_date": "2026-08-10",
+          "dte": 15,
+          "basis_pts": 75.9,
+          "basis_pct": 0.309
+        },
+        {
+          "trade_date": "2026-08-11",
+          "dte": 14,
+          "basis_pts": 68.8,
+          "basis_pct": 0.281
+        },
+        {
+          "trade_date": "2026-08-12",
+          "dte": 13,
+          "basis_pts": 34.55,
+          "basis_pct": 0.141
+        },
+        {
+          "trade_date": "2026-08-13",
+          "dte": 12,
+          "basis_pts": 72.15,
+          "basis_pct": 0.296
+        },
+        {
+          "trade_date": "2026-08-14",
+          "dte": 11,
+          "basis_pts": 83.6,
+          "basis_pct": 0.343
+        },
+        {
+          "trade_date": "2026-08-17",
+          "dte": 8,
+          "basis_pts": 105.05,
+          "basis_pct": 0.433
+        },
+        {
+          "trade_date": "2026-08-18",
+          "dte": 7,
+          "basis_pts": 75.2,
+          "basis_pct": 0.311
+        },
+        {
+          "trade_date": "2026-08-19",
+          "dte": 6,
+          "basis_pts": 39.3,
+          "basis_pct": 0.163
+        },
+        {
+          "trade_date": "2026-08-20",
+          "dte": 5,
+          "basis_pts": 61.15,
+          "basis_pct": 0.252
+        },
+        {
+          "trade_date": "2026-08-21",
+          "dte": 4,
+          "basis_pts": 34.0,
+          "basis_pct": 0.14
+        },
+        {
+          "trade_date": "2026-08-24",
+          "dte": 1,
+          "basis_pts": -9.45,
+          "basis_pct": -0.039
+        },
+        {
+          "trade_date": "2026-08-25",
+          "dte": 0,
+          "basis_pts": 0.0,
+          "basis_pct": 0.0
+        }
+      ]
+    },
+    {
+      "expiry_date": "2026-09-29",
+      "points": [
+        {
+          "trade_date": "2026-07-01",
+          "dte": 90,
+          "basis_pts": 345.95,
+          "basis_pct": 1.441
+        },
+        {
+          "trade_date": "2026-07-02",
+          "dte": 89,
+          "basis_pts": 338.5,
+          "basis_pct": 1.4
+        },
+        {
+          "trade_date": "2026-07-03",
+          "dte": 88,
+          "basis_pts": 343.45,
+          "basis_pct": 1.415
+        },
+        {
+          "trade_date": "2026-07-06",
+          "dte": 85,
+          "basis_pts": 312.65,
+          "basis_pct": 1.28
+        },
+        {
+          "trade_date": "2026-07-07",
+          "dte": 84,
+          "basis_pts": 300.5,
+          "basis_pct": 1.232
+        },
+        {
+          "trade_date": "2026-07-08",
+          "dte": 83,
+          "basis_pts": 287.95,
+          "basis_pct": 1.206
+        },
+        {
+          "trade_date": "2026-07-09",
+          "dte": 82,
+          "basis_pts": 288.9,
+          "basis_pct": 1.206
+        },
+        {
+          "trade_date": "2026-07-10",
+          "dte": 81,
+          "basis_pts": 266.6,
+          "basis_pct": 1.101
+        },
+        {
+          "trade_date": "2026-07-13",
+          "dte": 78,
+          "basis_pts": 261.6,
+          "basis_pct": 1.081
+        },
+        {
+          "trade_date": "2026-07-14",
+          "dte": 77,
+          "basis_pts": 214.35,
+          "basis_pct": 0.891
+        },
+        {
+          "trade_date": "2026-07-15",
+          "dte": 76,
+          "basis_pts": 230.1,
+          "basis_pct": 0.956
+        },
+        {
+          "trade_date": "2026-07-16",
+          "dte": 75,
+          "basis_pts": 270.65,
+          "basis_pct": 1.124
+        },
+        {
+          "trade_date": "2026-07-17",
+          "dte": 74,
+          "basis_pts": 206.0,
+          "basis_pct": 0.847
+        },
+        {
+          "trade_date": "2026-07-20",
+          "dte": 71,
+          "basis_pts": 249.3,
+          "basis_pct": 1.029
+        },
+        {
+          "trade_date": "2026-07-21",
+          "dte": 70,
+          "basis_pts": 231.4,
+          "basis_pct": 0.957
+        },
+        {
+          "trade_date": "2026-07-22",
+          "dte": 69,
+          "basis_pts": 234.05,
+          "basis_pct": 0.975
+        },
+        {
+          "trade_date": "2026-07-23",
+          "dte": 68,
+          "basis_pts": 212.9,
+          "basis_pct": 0.892
+        },
+        {
+          "trade_date": "2026-07-24",
+          "dte": 67,
+          "basis_pts": 244.45,
+          "basis_pct": 1.029
+        },
+        {
+          "trade_date": "2026-07-27",
+          "dte": 64,
+          "basis_pts": 241.25,
+          "basis_pct": 1.005
+        },
+        {
+          "trade_date": "2026-07-28",
+          "dte": 63,
+          "basis_pts": 251.45,
+          "basis_pct": 1.048
+        },
+        {
+          "trade_date": "2026-07-29",
+          "dte": 62,
+          "basis_pts": 180.9,
+          "basis_pct": 0.746
+        },
+        {
+          "trade_date": "2026-07-30",
+          "dte": 61,
+          "basis_pts": 157.15,
+          "basis_pct": 0.646
+        },
+        {
+          "trade_date": "2026-07-31",
+          "dte": 60,
+          "basis_pts": 183.9,
+          "basis_pct": 0.754
+        },
+        {
+          "trade_date": "2026-08-03",
+          "dte": 57,
+          "basis_pts": -14.3,
+          "basis_pct": -0.058
+        },
+        {
+          "trade_date": "2026-08-04",
+          "dte": 56,
+          "basis_pts": 68.6,
+          "basis_pct": 0.279
+        },
+        {
+          "trade_date": "2026-08-05",
+          "dte": 55,
+          "basis_pts": 145.35,
+          "basis_pct": 0.59
+        },
+        {
+          "trade_date": "2026-08-06",
+          "dte": 54,
+          "basis_pts": 225.4,
+          "basis_pct": 0.915
+        },
+        {
+          "trade_date": "2026-08-07",
+          "dte": 53,
+          "basis_pts": 219.05,
+          "basis_pct": 0.892
+        },
+        {
+          "trade_date": "2026-08-10",
+          "dte": 50,
+          "basis_pts": 207.1,
+          "basis_pct": 0.842
+        },
+        {
+          "trade_date": "2026-08-11",
+          "dte": 49,
+          "basis_pts": 202.4,
+          "basis_pct": 0.827
+        },
+        {
+          "trade_date": "2026-08-12",
+          "dte": 48,
+          "basis_pts": 166.95,
+          "basis_pct": 0.683
+        },
+        {
+          "trade_date": "2026-08-13",
+          "dte": 47,
+          "basis_pts": 206.15,
+          "basis_pct": 0.845
+        },
+        {
+          "trade_date": "2026-08-14",
+          "dte": 46,
+          "basis_pts": 221.0,
+          "basis_pct": 0.907
+        },
+        {
+          "trade_date": "2026-08-17",
+          "dte": 43,
+          "basis_pts": 245.85,
+          "basis_pct": 1.012
+        },
+        {
+          "trade_date": "2026-08-18",
+          "dte": 42,
+          "basis_pts": 205.0,
+          "basis_pct": 0.849
+        },
+        {
+          "trade_date": "2026-08-19",
+          "dte": 41,
+          "basis_pts": 160.5,
+          "basis_pct": 0.667
+        },
+        {
+          "trade_date": "2026-08-20",
+          "dte": 40,
+          "basis_pts": 160.75,
+          "basis_pct": 0.663
+        },
+        {
+          "trade_date": "2026-08-21",
+          "dte": 39,
+          "basis_pts": 139.1,
+          "basis_pct": 0.574
+        },
+        {
+          "trade_date": "2026-08-24",
+          "dte": 36,
+          "basis_pts": 105.05,
+          "basis_pct": 0.434
+        },
+        {
+          "trade_date": "2026-08-25",
+          "dte": 35,
+          "basis_pts": 137.15,
+          "basis_pct": 0.564
+        },
+        {
+          "trade_date": "2026-08-26",
+          "dte": 34,
+          "basis_pts": 221.35,
+          "basis_pct": 0.914
+        },
+        {
+          "trade_date": "2026-08-27",
+          "dte": 33,
+          "basis_pts": 191.05,
+          "basis_pct": 0.793
+        },
+        {
+          "trade_date": "2026-08-28",
+          "dte": 32,
+          "basis_pts": 166.25,
+          "basis_pct": 0.688
+        },
+        {
+          "trade_date": "2026-08-31",
+          "dte": 29,
+          "basis_pts": 171.0,
+          "basis_pct": 0.71
+        },
+        {
+          "trade_date": "2026-09-01",
+          "dte": 28,
+          "basis_pts": 34.5,
+          "basis_pct": 0.143
+        },
+        {
+          "trade_date": "2026-09-02",
+          "dte": 27,
+          "basis_pts": 85.85,
+          "basis_pct": 0.359
+        },
+        {
+          "trade_date": "2026-09-03",
+          "dte": 26,
+          "basis_pts": 126.65,
+          "basis_pct": 0.531
+        },
+        {
+          "trade_date": "2026-09-04",
+          "dte": 25,
+          "basis_pts": 150.4,
+          "basis_pct": 0.629
+        },
+        {
+          "trade_date": "2026-09-07",
+          "dte": 22,
+          "basis_pts": 88.55,
+          "basis_pct": 0.372
+        },
+        {
+          "trade_date": "2026-09-08",
+          "dte": 21,
+          "basis_pts": 114.5,
+          "basis_pct": 0.484
+        },
+        {
+          "trade_date": "2026-09-09",
+          "dte": 20,
+          "basis_pts": 120.7,
+          "basis_pct": 0.515
+        },
+        {
+          "trade_date": "2026-09-10",
+          "dte": 19,
+          "basis_pts": 6.2,
+          "basis_pct": 0.026
+        },
+        {
+          "trade_date": "2026-09-11",
+          "dte": 18,
+          "basis_pts": 87.1,
+          "basis_pct": 0.372
+        },
+        {
+          "trade_date": "2026-09-15",
+          "dte": 14,
+          "basis_pts": 105.3,
+          "basis_pct": 0.455
+        },
+        {
+          "trade_date": "2026-09-16",
+          "dte": 13,
+          "basis_pts": 54.7,
+          "basis_pct": 0.236
+        },
+        {
+          "trade_date": "2026-09-17",
+          "dte": 12,
+          "basis_pts": 62.8,
+          "basis_pct": 0.27
+        },
+        {
+          "trade_date": "2026-09-18",
+          "dte": 11,
+          "basis_pts": 32.1,
+          "basis_pct": 0.137
+        },
+        {
+          "trade_date": "2026-09-21",
+          "dte": 8,
+          "basis_pts": 32.0,
+          "basis_pct": 0.137
+        },
+        {
+          "trade_date": "2026-09-22",
+          "dte": 7,
+          "basis_pts": 65.6,
+          "basis_pct": 0.281
+        },
+        {
+          "trade_date": "2026-09-23",
+          "dte": 6,
+          "basis_pts": 3.0,
+          "basis_pct": 0.013
+        },
+        {
+          "trade_date": "2026-09-24",
+          "dte": 5,
+          "basis_pts": 45.5,
+          "basis_pct": 0.197
+        },
+        {
+          "trade_date": "2026-09-25",
+          "dte": 4,
+          "basis_pts": 46.2,
+          "basis_pct": 0.2
+        },
+        {
+          "trade_date": "2026-09-28",
+          "dte": 1,
+          "basis_pts": 39.35,
+          "basis_pct": 0.173
+        },
+        {
+          "trade_date": "2026-09-29",
+          "dte": 0,
+          "basis_pts": 0.0,
+          "basis_pct": 0.0
+        }
+      ]
+    },
+    {
+      "expiry_date": "2026-10-27",
+      "points": [
+        {
+          "trade_date": "2026-07-29",
+          "dte": 90,
+          "basis_pts": 316.6,
+          "basis_pct": 1.306
+        },
+        {
+          "trade_date": "2026-07-30",
+          "dte": 89,
+          "basis_pts": 291.45,
+          "basis_pct": 1.199
+        },
+        {
+          "trade_date": "2026-07-31",
+          "dte": 88,
+          "basis_pts": 314.7,
+          "basis_pct": 1.291
+        },
+        {
+          "trade_date": "2026-08-03",
+          "dte": 85,
+          "basis_pts": 112.8,
+          "basis_pct": 0.455
+        },
+        {
+          "trade_date": "2026-08-04",
+          "dte": 84,
+          "basis_pts": 205.6,
+          "basis_pct": 0.835
+        },
+        {
+          "trade_date": "2026-08-05",
+          "dte": 83,
+          "basis_pts": 287.85,
+          "basis_pct": 1.169
+        },
+        {
+          "trade_date": "2026-08-06",
+          "dte": 82,
+          "basis_pts": 358.3,
+          "basis_pct": 1.454
+        },
+        {
+          "trade_date": "2026-08-07",
+          "dte": 81,
+          "basis_pts": 348.75,
+          "basis_pct": 1.419
+        },
+        {
+          "trade_date": "2026-08-10",
+          "dte": 78,
+          "basis_pts": 343.2,
+          "basis_pct": 1.396
+        },
+        {
+          "trade_date": "2026-08-11",
+          "dte": 77,
+          "basis_pts": 337.4,
+          "basis_pct": 1.379
+        },
+        {
+          "trade_date": "2026-08-12",
+          "dte": 76,
+          "basis_pts": 305.25,
+          "basis_pct": 1.249
+        },
+        {
+          "trade_date": "2026-08-13",
+          "dte": 75,
+          "basis_pts": 342.75,
+          "basis_pct": 1.405
+        },
+        {
+          "trade_date": "2026-08-14",
+          "dte": 74,
+          "basis_pts": 358.4,
+          "basis_pct": 1.471
+        },
+        {
+          "trade_date": "2026-08-17",
+          "dte": 71,
+          "basis_pts": 383.15,
+          "basis_pct": 1.578
+        },
+        {
+          "trade_date": "2026-08-18",
+          "dte": 70,
+          "basis_pts": 340.0,
+          "basis_pct": 1.408
+        },
+        {
+          "trade_date": "2026-08-19",
+          "dte": 69,
+          "basis_pts": 298.7,
+          "basis_pct": 1.241
+        },
+        {
+          "trade_date": "2026-08-20",
+          "dte": 68,
+          "basis_pts": 286.95,
+          "basis_pct": 1.184
+        },
+        {
+          "trade_date": "2026-08-21",
+          "dte": 67,
+          "basis_pts": 269.9,
+          "basis_pct": 1.113
+        },
+        {
+          "trade_date": "2026-08-24",
+          "dte": 64,
+          "basis_pts": 222.85,
+          "basis_pct": 0.92
+        },
+        {
+          "trade_date": "2026-08-25",
+          "dte": 63,
+          "basis_pts": 255.85,
+          "basis_pct": 1.051
+        },
+        {
+          "trade_date": "2026-08-26",
+          "dte": 62,
+          "basis_pts": 354.25,
+          "basis_pct": 1.463
+        },
+        {
+          "trade_date": "2026-08-27",
+          "dte": 61,
+          "basis_pts": 313.65,
+          "basis_pct": 1.302
+        },
+        {
+          "trade_date": "2026-08-28",
+          "dte": 60,
+          "basis_pts": 278.75,
+          "basis_pct": 1.153
+        },
+        {
+          "trade_date": "2026-08-31",
+          "dte": 57,
+          "basis_pts": 287.5,
+          "basis_pct": 1.194
+        },
+        {
+          "trade_date": "2026-09-01",
+          "dte": 56,
+          "basis_pts": 133.5,
+          "basis_pct": 0.555
+        },
+        {
+          "trade_date": "2026-09-02",
+          "dte": 55,
+          "basis_pts": 188.75,
+          "basis_pct": 0.789
+        },
+        {
+          "trade_date": "2026-09-03",
+          "dte": 54,
+          "basis_pts": 230.15,
+          "basis_pct": 0.964
+        },
+        {
+          "trade_date": "2026-09-04",
+          "dte": 53,
+          "basis_pts": 251.7,
+          "basis_pct": 1.053
+        },
+        {
+          "trade_date": "2026-09-07",
+          "dte": 50,
+          "basis_pts": 196.65,
+          "basis_pct": 0.827
+        },
+        {
+          "trade_date": "2026-09-08",
+          "dte": 49,
+          "basis_pts": 215.5,
+          "basis_pct": 0.912
+        },
+        {
+          "trade_date": "2026-09-09",
+          "dte": 48,
+          "basis_pts": 228.7,
+          "basis_pct": 0.976
+        },
+        {
+          "trade_date": "2026-09-10",
+          "dte": 47,
+          "basis_pts": 106.2,
+          "basis_pct": 0.452
+        },
+        {
+          "trade_date": "2026-09-11",
+          "dte": 46,
+          "basis_pts": 188.5,
+          "basis_pct": 0.806
+        },
+        {
+          "trade_date": "2026-09-15",
+          "dte": 42,
+          "basis_pts": 213.4,
+          "basis_pct": 0.923
+        },
+        {
+          "trade_date": "2026-09-16",
+          "dte": 41,
+          "basis_pts": 153.0,
+          "basis_pct": 0.659
+        },
+        {
+          "trade_date": "2026-09-17",
+          "dte": 40,
+          "basis_pts": 171.4,
+          "basis_pct": 0.737
+        },
+        {
+          "trade_date": "2026-09-18",
+          "dte": 39,
+          "basis_pts": 133.9,
+          "basis_pct": 0.574
+        },
+        {
+          "trade_date": "2026-09-21",
+          "dte": 36,
+          "basis_pts": 130.0,
+          "basis_pct": 0.555
+        },
+        {
+          "trade_date": "2026-09-22",
+          "dte": 35,
+          "basis_pts": 172.6,
+          "basis_pct": 0.74
+        },
+        {
+          "trade_date": "2026-09-23",
+          "dte": 34,
+          "basis_pts": 101.8,
+          "basis_pct": 0.434
+        },
+        {
+          "trade_date": "2026-09-24",
+          "dte": 33,
+          "basis_pts": 123.0,
+          "basis_pct": 0.533
+        },
+        {
+          "trade_date": "2026-09-25",
+          "dte": 32,
+          "basis_pts": 123.1,
+          "basis_pct": 0.532
+        },
+        {
+          "trade_date": "2026-09-28",
+          "dte": 29,
+          "basis_pts": 130.45,
+          "basis_pct": 0.573
+        },
+        {
+          "trade_date": "2026-09-29",
+          "dte": 28,
+          "basis_pts": 149.5,
+          "basis_pct": 0.658
+        },
+        {
+          "trade_date": "2026-09-30",
+          "dte": 27,
+          "basis_pts": 86.85,
+          "basis_pct": 0.384
+        },
+        {
+          "trade_date": "2026-10-01",
+          "dte": 26,
+          "basis_pts": 108.35,
+          "basis_pct": 0.483
+        },
+        {
+          "trade_date": "2026-10-05",
+          "dte": 22,
+          "basis_pts": 65.05,
+          "basis_pct": 0.288
+        },
+        {
+          "trade_date": "2026-10-06",
+          "dte": 21,
+          "basis_pts": 19.3,
+          "basis_pct": 0.085
+        },
+        {
+          "trade_date": "2026-10-07",
+          "dte": 20,
+          "basis_pts": 29.85,
+          "basis_pct": 0.132
+        },
+        {
+          "trade_date": "2026-10-08",
+          "dte": 19,
+          "basis_pts": 61.4,
+          "basis_pct": 0.276
+        },
+        {
+          "trade_date": "2026-10-09",
+          "dte": 18,
+          "basis_pts": 92.15,
+          "basis_pct": 0.409
+        },
+        {
+          "trade_date": "2026-10-12",
+          "dte": 15,
+          "basis_pts": 23.15,
+          "basis_pct": 0.104
+        },
+        {
+          "trade_date": "2026-10-13",
+          "dte": 14,
+          "basis_pts": 112.85,
+          "basis_pct": 0.497
+        },
+        {
+          "trade_date": "2026-10-14",
+          "dte": 13,
+          "basis_pts": 25.8,
+          "basis_pct": 0.114
+        },
+        {
+          "trade_date": "2026-10-15",
+          "dte": 12,
+          "basis_pts": -12.55,
+          "basis_pct": -0.055
+        },
+        {
+          "trade_date": "2026-10-16",
+          "dte": 11,
+          "basis_pts": -26.95,
+          "basis_pct": -0.116
+        },
+        {
+          "trade_date": "2026-10-19",
+          "dte": 8,
+          "basis_pts": 6.25,
+          "basis_pct": 0.027
+        },
+        {
+          "trade_date": "2026-10-21",
+          "dte": 6,
+          "basis_pts": -68.05,
+          "basis_pct": -0.298
+        },
+        {
+          "trade_date": "2026-10-22",
+          "dte": 5,
+          "basis_pts": 23.65,
+          "basis_pct": 0.104
+        },
+        {
+          "trade_date": "2026-10-23",
+          "dte": 4,
+          "basis_pts": -23.4,
+          "basis_pct": -0.104
+        },
+        {
+          "trade_date": "2026-10-26",
+          "dte": 1,
+          "basis_pts": 14.1,
+          "basis_pct": 0.062
+        },
+        {
+          "trade_date": "2026-10-27",
+          "dte": 0,
+          "basis_pts": 0.0,
+          "basis_pct": 0.0
+        }
+      ]
+    },
+    {
+      "expiry_date": "2026-11-23",
+      "points": [
+        {
+          "trade_date": "2026-08-26",
+          "dte": 89,
+          "basis_pts": 474.95,
+          "basis_pct": 1.962
+        },
+        {
+          "trade_date": "2026-08-27",
+          "dte": 88,
+          "basis_pts": 434.35,
+          "basis_pct": 1.803
+        },
+        {
+          "trade_date": "2026-08-28",
+          "dte": 87,
+          "basis_pts": 395.05,
+          "basis_pct": 1.634
+        },
+        {
+          "trade_date": "2026-08-31",
+          "dte": 84,
+          "basis_pts": 407.2,
+          "basis_pct": 1.691
+        },
+        {
+          "trade_date": "2026-09-01",
+          "dte": 83,
+          "basis_pts": 257.0,
+          "basis_pct": 1.068
+        },
+        {
+          "trade_date": "2026-09-02",
+          "dte": 82,
+          "basis_pts": 297.95,
+          "basis_pct": 1.246
+        },
+        {
+          "trade_date": "2026-09-03",
+          "dte": 81,
+          "basis_pts": 334.65,
+          "basis_pct": 1.402
+        },
+        {
+          "trade_date": "2026-09-04",
+          "dte": 80,
+          "basis_pts": 364.3,
+          "basis_pct": 1.524
+        },
+        {
+          "trade_date": "2026-09-07",
+          "dte": 77,
+          "basis_pts": 303.65,
+          "basis_pct": 1.277
+        },
+        {
+          "trade_date": "2026-09-08",
+          "dte": 76,
+          "basis_pts": 316.5,
+          "basis_pct": 1.339
+        },
+        {
+          "trade_date": "2026-09-09",
+          "dte": 75,
+          "basis_pts": 337.1,
+          "basis_pct": 1.439
+        },
+        {
+          "trade_date": "2026-09-10",
+          "dte": 74,
+          "basis_pts": 220.5,
+          "basis_pct": 0.939
+        },
+        {
+          "trade_date": "2026-09-11",
+          "dte": 73,
+          "basis_pts": 287.9,
+          "basis_pct": 1.23
+        },
+        {
+          "trade_date": "2026-09-15",
+          "dte": 69,
+          "basis_pts": 317.4,
+          "basis_pct": 1.373
+        },
+        {
+          "trade_date": "2026-09-16",
+          "dte": 68,
+          "basis_pts": 254.9,
+          "basis_pct": 1.098
+        },
+        {
+          "trade_date": "2026-09-17",
+          "dte": 67,
+          "basis_pts": 275.6,
+          "basis_pct": 1.184
+        },
+        {
+          "trade_date": "2026-09-18",
+          "dte": 66,
+          "basis_pts": 233.4,
+          "basis_pct": 1.0
+        },
+        {
+          "trade_date": "2026-09-21",
+          "dte": 63,
+          "basis_pts": 242.1,
+          "basis_pct": 1.034
+        },
+        {
+          "trade_date": "2026-09-22",
+          "dte": 62,
+          "basis_pts": 273.5,
+          "basis_pct": 1.172
+        },
+        {
+          "trade_date": "2026-09-23",
+          "dte": 61,
+          "basis_pts": 214.4,
+          "basis_pct": 0.914
+        },
+        {
+          "trade_date": "2026-09-24",
+          "dte": 60,
+          "basis_pts": 239.7,
+          "basis_pct": 1.039
+        },
+        {
+          "trade_date": "2026-09-25",
+          "dte": 59,
+          "basis_pts": 236.6,
+          "basis_pct": 1.022
+        },
+        {
+          "trade_date": "2026-09-28",
+          "dte": 56,
+          "basis_pts": 244.95,
+          "basis_pct": 1.075
+        },
+        {
+          "trade_date": "2026-09-29",
+          "dte": 55,
+          "basis_pts": 263.1,
+          "basis_pct": 1.158
+        },
+        {
+          "trade_date": "2026-09-30",
+          "dte": 54,
+          "basis_pts": 207.85,
+          "basis_pct": 0.919
+        },
+        {
+          "trade_date": "2026-10-01",
+          "dte": 53,
+          "basis_pts": 216.05,
+          "basis_pct": 0.964
+        },
+        {
+          "trade_date": "2026-10-05",
+          "dte": 49,
+          "basis_pts": 167.05,
+          "basis_pct": 0.741
+        },
+        {
+          "trade_date": "2026-10-06",
+          "dte": 48,
+          "basis_pts": 115.3,
+          "basis_pct": 0.506
+        },
+        {
+          "trade_date": "2026-10-07",
+          "dte": 47,
+          "basis_pts": 134.45,
+          "basis_pct": 0.595
+        },
+        {
+          "trade_date": "2026-10-08",
+          "dte": 46,
+          "basis_pts": 164.0,
+          "basis_pct": 0.738
+        },
+        {
+          "trade_date": "2026-10-09",
+          "dte": 45,
+          "basis_pts": 191.15,
+          "basis_pct": 0.849
+        },
+        {
+          "trade_date": "2026-10-12",
+          "dte": 42,
+          "basis_pts": 129.85,
+          "basis_pct": 0.581
+        },
+        {
+          "trade_date": "2026-10-13",
+          "dte": 41,
+          "basis_pts": 215.55,
+          "basis_pct": 0.949
+        },
+        {
+          "trade_date": "2026-10-14",
+          "dte": 40,
+          "basis_pts": 133.3,
+          "basis_pct": 0.589
+        },
+        {
+          "trade_date": "2026-10-15",
+          "dte": 39,
+          "basis_pts": 90.15,
+          "basis_pct": 0.392
+        },
+        {
+          "trade_date": "2026-10-16",
+          "dte": 38,
+          "basis_pts": 80.95,
+          "basis_pct": 0.35
+        },
+        {
+          "trade_date": "2026-10-19",
+          "dte": 35,
+          "basis_pts": 119.85,
+          "basis_pct": 0.524
+        },
+        {
+          "trade_date": "2026-10-21",
+          "dte": 33,
+          "basis_pts": 33.65,
+          "basis_pct": 0.148
+        },
+        {
+          "trade_date": "2026-10-22",
+          "dte": 32,
+          "basis_pts": 113.85,
+          "basis_pct": 0.502
+        },
+        {
+          "trade_date": "2026-10-23",
+          "dte": 31,
+          "basis_pts": 61.3,
+          "basis_pct": 0.271
+        },
+        {
+          "trade_date": "2026-10-26",
+          "dte": 28,
+          "basis_pts": 138.2,
+          "basis_pct": 0.607
+        },
+        {
+          "trade_date": "2026-10-27",
+          "dte": 27,
+          "basis_pts": 94.05,
+          "basis_pct": 0.413
+        },
+        {
+          "trade_date": "2026-10-28",
+          "dte": 26,
+          "basis_pts": 79.15,
+          "basis_pct": 0.349
+        },
+        {
+          "trade_date": "2026-10-29",
+          "dte": 25,
+          "basis_pts": 110.65,
+          "basis_pct": 0.482
+        },
+        {
+          "trade_date": "2026-10-30",
+          "dte": 24,
+          "basis_pts": 45.8,
+          "basis_pct": 0.199
+        },
+        {
+          "trade_date": "2026-11-02",
+          "dte": 21,
+          "basis_pts": -33.4,
+          "basis_pct": -0.142
+        },
+        {
+          "trade_date": "2026-11-03",
+          "dte": 20,
+          "basis_pts": -30.35,
+          "basis_pct": -0.127
+        },
+        {
+          "trade_date": "2026-11-04",
+          "dte": 19,
+          "basis_pts": 10.1,
+          "basis_pct": 0.042
+        },
+        {
+          "trade_date": "2026-11-05",
+          "dte": 18,
+          "basis_pts": 51.4,
+          "basis_pct": 0.209
+        },
+        {
+          "trade_date": "2026-11-06",
+          "dte": 17,
+          "basis_pts": 2.05,
+          "basis_pct": 0.008
+        },
+        {
+          "trade_date": "2026-11-09",
+          "dte": 14,
+          "basis_pts": -11.45,
+          "basis_pct": -0.046
+        },
+        {
+          "trade_date": "2026-11-11",
+          "dte": 12,
+          "basis_pts": -40.85,
+          "basis_pct": -0.162
+        },
+        {
+          "trade_date": "2026-11-12",
+          "dte": 11,
+          "basis_pts": 9.35,
+          "basis_pct": 0.037
+        },
+        {
+          "trade_date": "2026-11-13",
+          "dte": 10,
+          "basis_pts": 26.7,
+          "basis_pct": 0.106
+        },
+        {
+          "trade_date": "2026-11-16",
+          "dte": 7,
+          "basis_pts": 2.5,
+          "basis_pct": 0.01
+        },
+        {
+          "trade_date": "2026-11-17",
+          "dte": 6,
+          "basis_pts": 27.9,
+          "basis_pct": 0.11
+        },
+        {
+          "trade_date": "2026-11-18",
+          "dte": 5,
+          "basis_pts": 11.35,
+          "basis_pct": 0.045
+        },
+        {
+          "trade_date": "2026-11-19",
+          "dte": 4,
+          "basis_pts": 18.7,
+          "basis_pct": 0.073
+        },
+        {
+          "trade_date": "2026-11-20",
+          "dte": 3,
+          "basis_pts": -25.3,
+          "basis_pct": -0.098
+        },
+        {
+          "trade_date": "2026-11-23",
+          "dte": 0,
+          "basis_pts": 0.0,
+          "basis_pct": 0.0
+        }
+      ]
+    },
+    {
       "expiry_date": "2026-12-29",
       "points": [
+        {
+          "trade_date": "2026-09-30",
+          "dte": 90,
+          "basis_pts": 352.95,
+          "basis_pct": 1.56
+        },
+        {
+          "trade_date": "2026-10-01",
+          "dte": 89,
+          "basis_pts": 357.35,
+          "basis_pct": 1.594
+        },
+        {
+          "trade_date": "2026-10-05",
+          "dte": 85,
+          "basis_pts": 290.05,
+          "basis_pct": 1.286
+        },
+        {
+          "trade_date": "2026-10-06",
+          "dte": 84,
+          "basis_pts": 246.5,
+          "basis_pct": 1.082
+        },
+        {
+          "trade_date": "2026-10-07",
+          "dte": 83,
+          "basis_pts": 273.15,
+          "basis_pct": 1.208
+        },
+        {
+          "trade_date": "2026-10-08",
+          "dte": 82,
+          "basis_pts": 304.6,
+          "basis_pct": 1.37
+        },
+        {
+          "trade_date": "2026-10-09",
+          "dte": 81,
+          "basis_pts": 322.05,
+          "basis_pct": 1.43
+        },
+        {
+          "trade_date": "2026-10-12",
+          "dte": 78,
+          "basis_pts": 268.05,
+          "basis_pct": 1.199
+        },
+        {
+          "trade_date": "2026-10-13",
+          "dte": 77,
+          "basis_pts": 352.55,
+          "basis_pct": 1.552
+        },
+        {
+          "trade_date": "2026-10-14",
+          "dte": 76,
+          "basis_pts": 280.4,
+          "basis_pct": 1.239
+        },
+        {
+          "trade_date": "2026-10-15",
+          "dte": 75,
+          "basis_pts": 233.65,
+          "basis_pct": 1.016
+        },
+        {
+          "trade_date": "2026-10-16",
+          "dte": 74,
+          "basis_pts": 217.55,
+          "basis_pct": 0.94
+        },
+        {
+          "trade_date": "2026-10-19",
+          "dte": 71,
+          "basis_pts": 268.55,
+          "basis_pct": 1.173
+        },
+        {
+          "trade_date": "2026-10-21",
+          "dte": 69,
+          "basis_pts": 180.65,
+          "basis_pct": 0.792
+        },
+        {
+          "trade_date": "2026-10-22",
+          "dte": 68,
+          "basis_pts": 242.05,
+          "basis_pct": 1.067
+        },
+        {
+          "trade_date": "2026-10-23",
+          "dte": 67,
+          "basis_pts": 199.5,
+          "basis_pct": 0.883
+        },
+        {
+          "trade_date": "2026-10-26",
+          "dte": 64,
+          "basis_pts": 292.5,
+          "basis_pct": 1.286
+        },
+        {
+          "trade_date": "2026-10-27",
+          "dte": 63,
+          "basis_pts": 248.75,
+          "basis_pct": 1.093
+        },
+        {
+          "trade_date": "2026-10-28",
+          "dte": 62,
+          "basis_pts": 229.95,
+          "basis_pct": 1.013
+        },
+        {
+          "trade_date": "2026-10-29",
+          "dte": 61,
+          "basis_pts": 263.65,
+          "basis_pct": 1.149
+        },
+        {
+          "trade_date": "2026-10-30",
+          "dte": 60,
+          "basis_pts": 182.7,
+          "basis_pct": 0.793
+        },
+        {
+          "trade_date": "2026-11-02",
+          "dte": 57,
+          "basis_pts": 93.8,
+          "basis_pct": 0.4
+        },
+        {
+          "trade_date": "2026-11-03",
+          "dte": 56,
+          "basis_pts": 95.95,
+          "basis_pct": 0.403
+        },
+        {
+          "trade_date": "2026-11-04",
+          "dte": 55,
+          "basis_pts": 153.4,
+          "basis_pct": 0.64
+        },
+        {
+          "trade_date": "2026-11-05",
+          "dte": 54,
+          "basis_pts": 182.5,
+          "basis_pct": 0.744
+        },
+        {
+          "trade_date": "2026-11-06",
+          "dte": 53,
+          "basis_pts": 129.25,
+          "basis_pct": 0.516
+        },
+        {
+          "trade_date": "2026-11-09",
+          "dte": 50,
+          "basis_pts": 135.85,
+          "basis_pct": 0.542
+        },
+        {
+          "trade_date": "2026-11-11",
+          "dte": 48,
+          "basis_pts": 105.05,
+          "basis_pct": 0.416
+        },
+        {
+          "trade_date": "2026-11-12",
+          "dte": 47,
+          "basis_pts": 163.55,
+          "basis_pct": 0.646
+        },
+        {
+          "trade_date": "2026-11-13",
+          "dte": 46,
+          "basis_pts": 186.6,
+          "basis_pct": 0.742
+        },
+        {
+          "trade_date": "2026-11-16",
+          "dte": 43,
+          "basis_pts": 158.5,
+          "basis_pct": 0.627
+        },
+        {
+          "trade_date": "2026-11-17",
+          "dte": 42,
+          "basis_pts": 190.4,
+          "basis_pct": 0.75
+        },
+        {
+          "trade_date": "2026-11-18",
+          "dte": 41,
+          "basis_pts": 176.65,
+          "basis_pct": 0.7
+        },
+        {
+          "trade_date": "2026-11-19",
+          "dte": 40,
+          "basis_pts": 186.7,
+          "basis_pct": 0.732
+        },
+        {
+          "trade_date": "2026-11-20",
+          "dte": 39,
+          "basis_pts": 131.3,
+          "basis_pct": 0.509
+        },
+        {
+          "trade_date": "2026-11-23",
+          "dte": 36,
+          "basis_pts": 155.05,
+          "basis_pct": 0.612
+        },
+        {
+          "trade_date": "2026-11-25",
+          "dte": 34,
+          "basis_pts": 117.75,
+          "basis_pct": 0.456
+        },
+        {
+          "trade_date": "2026-11-26",
+          "dte": 33,
+          "basis_pts": 144.9,
+          "basis_pct": 0.56
+        },
+        {
+          "trade_date": "2026-11-27",
+          "dte": 32,
+          "basis_pts": 92.1,
+          "basis_pct": 0.36
+        },
+        {
+          "trade_date": "2026-11-30",
+          "dte": 29,
+          "basis_pts": -15.35,
+          "basis_pct": -0.059
+        },
+        {
+          "trade_date": "2026-12-01",
+          "dte": 28,
+          "basis_pts": 197.65,
+          "basis_pct": 0.763
+        },
+        {
+          "trade_date": "2026-12-02",
+          "dte": 27,
+          "basis_pts": 66.6,
+          "basis_pct": 0.259
+        },
+        {
+          "trade_date": "2026-12-03",
+          "dte": 26,
+          "basis_pts": 140.8,
+          "basis_pct": 0.549
+        },
+        {
+          "trade_date": "2026-12-04",
+          "dte": 25,
+          "basis_pts": 144.7,
+          "basis_pct": 0.563
+        },
+        {
+          "trade_date": "2026-12-07",
+          "dte": 22,
+          "basis_pts": 69.1,
+          "basis_pct": 0.267
+        },
+        {
+          "trade_date": "2026-12-08",
+          "dte": 21,
+          "basis_pts": 168.65,
+          "basis_pct": 0.65
+        },
+        {
+          "trade_date": "2026-12-09",
+          "dte": 20,
+          "basis_pts": 104.65,
+          "basis_pct": 0.403
+        },
+        {
+          "trade_date": "2026-12-10",
+          "dte": 19,
+          "basis_pts": 121.35,
+          "basis_pct": 0.472
+        },
         {
           "trade_date": "2026-12-11",
           "dte": 18,
@@ -17,6 +3650,186 @@
       "expiry_date": "2027-01-25",
       "points": [
         {
+          "trade_date": "2026-10-28",
+          "dte": 89,
+          "basis_pts": 326.95,
+          "basis_pct": 1.44
+        },
+        {
+          "trade_date": "2026-10-29",
+          "dte": 88,
+          "basis_pts": 380.35,
+          "basis_pct": 1.658
+        },
+        {
+          "trade_date": "2026-10-30",
+          "dte": 87,
+          "basis_pts": 299.5,
+          "basis_pct": 1.299
+        },
+        {
+          "trade_date": "2026-11-02",
+          "dte": 84,
+          "basis_pts": 217.5,
+          "basis_pct": 0.928
+        },
+        {
+          "trade_date": "2026-11-03",
+          "dte": 83,
+          "basis_pts": 214.95,
+          "basis_pct": 0.903
+        },
+        {
+          "trade_date": "2026-11-04",
+          "dte": 82,
+          "basis_pts": 267.8,
+          "basis_pct": 1.118
+        },
+        {
+          "trade_date": "2026-11-05",
+          "dte": 81,
+          "basis_pts": 298.2,
+          "basis_pct": 1.215
+        },
+        {
+          "trade_date": "2026-11-06",
+          "dte": 80,
+          "basis_pts": 237.05,
+          "basis_pct": 0.947
+        },
+        {
+          "trade_date": "2026-11-09",
+          "dte": 77,
+          "basis_pts": 261.45,
+          "basis_pct": 1.044
+        },
+        {
+          "trade_date": "2026-11-11",
+          "dte": 75,
+          "basis_pts": 264.45,
+          "basis_pct": 1.047
+        },
+        {
+          "trade_date": "2026-11-12",
+          "dte": 74,
+          "basis_pts": 314.85,
+          "basis_pct": 1.244
+        },
+        {
+          "trade_date": "2026-11-13",
+          "dte": 73,
+          "basis_pts": 330.2,
+          "basis_pct": 1.313
+        },
+        {
+          "trade_date": "2026-11-16",
+          "dte": 70,
+          "basis_pts": 314.6,
+          "basis_pct": 1.244
+        },
+        {
+          "trade_date": "2026-11-17",
+          "dte": 69,
+          "basis_pts": 347.7,
+          "basis_pct": 1.37
+        },
+        {
+          "trade_date": "2026-11-18",
+          "dte": 68,
+          "basis_pts": 341.65,
+          "basis_pct": 1.354
+        },
+        {
+          "trade_date": "2026-11-19",
+          "dte": 67,
+          "basis_pts": 367.6,
+          "basis_pct": 1.441
+        },
+        {
+          "trade_date": "2026-11-20",
+          "dte": 66,
+          "basis_pts": 303.2,
+          "basis_pct": 1.175
+        },
+        {
+          "trade_date": "2026-11-23",
+          "dte": 63,
+          "basis_pts": 313.25,
+          "basis_pct": 1.236
+        },
+        {
+          "trade_date": "2026-11-25",
+          "dte": 61,
+          "basis_pts": 284.45,
+          "basis_pct": 1.102
+        },
+        {
+          "trade_date": "2026-11-26",
+          "dte": 60,
+          "basis_pts": 304.0,
+          "basis_pct": 1.174
+        },
+        {
+          "trade_date": "2026-11-27",
+          "dte": 59,
+          "basis_pts": 246.1,
+          "basis_pct": 0.961
+        },
+        {
+          "trade_date": "2026-11-30",
+          "dte": 56,
+          "basis_pts": 137.35,
+          "basis_pct": 0.525
+        },
+        {
+          "trade_date": "2026-12-01",
+          "dte": 55,
+          "basis_pts": 362.95,
+          "basis_pct": 1.402
+        },
+        {
+          "trade_date": "2026-12-02",
+          "dte": 54,
+          "basis_pts": 233.5,
+          "basis_pct": 0.91
+        },
+        {
+          "trade_date": "2026-12-03",
+          "dte": 53,
+          "basis_pts": 302.4,
+          "basis_pct": 1.179
+        },
+        {
+          "trade_date": "2026-12-04",
+          "dte": 52,
+          "basis_pts": 315.9,
+          "basis_pct": 1.229
+        },
+        {
+          "trade_date": "2026-12-07",
+          "dte": 49,
+          "basis_pts": 239.2,
+          "basis_pct": 0.923
+        },
+        {
+          "trade_date": "2026-12-08",
+          "dte": 48,
+          "basis_pts": 339.45,
+          "basis_pct": 1.309
+        },
+        {
+          "trade_date": "2026-12-09",
+          "dte": 47,
+          "basis_pts": 280.65,
+          "basis_pct": 1.081
+        },
+        {
+          "trade_date": "2026-12-10",
+          "dte": 46,
+          "basis_pts": 293.25,
+          "basis_pct": 1.14
+        },
+        {
           "trade_date": "2026-12-11",
           "dte": 45,
           "basis_pts": 268.5,
@@ -28,6 +3841,78 @@
       "expiry_date": "2027-02-23",
       "points": [
         {
+          "trade_date": "2026-11-25",
+          "dte": 90,
+          "basis_pts": 445.05,
+          "basis_pct": 1.724
+        },
+        {
+          "trade_date": "2026-11-26",
+          "dte": 89,
+          "basis_pts": 472.6,
+          "basis_pct": 1.826
+        },
+        {
+          "trade_date": "2026-11-27",
+          "dte": 88,
+          "basis_pts": 415.8,
+          "basis_pct": 1.624
+        },
+        {
+          "trade_date": "2026-11-30",
+          "dte": 85,
+          "basis_pts": 292.25,
+          "basis_pct": 1.118
+        },
+        {
+          "trade_date": "2026-12-01",
+          "dte": 84,
+          "basis_pts": 501.85,
+          "basis_pct": 1.938
+        },
+        {
+          "trade_date": "2026-12-02",
+          "dte": 83,
+          "basis_pts": 389.2,
+          "basis_pct": 1.516
+        },
+        {
+          "trade_date": "2026-12-03",
+          "dte": 82,
+          "basis_pts": 451.4,
+          "basis_pct": 1.76
+        },
+        {
+          "trade_date": "2026-12-04",
+          "dte": 81,
+          "basis_pts": 476.3,
+          "basis_pct": 1.853
+        },
+        {
+          "trade_date": "2026-12-07",
+          "dte": 78,
+          "basis_pts": 387.7,
+          "basis_pct": 1.496
+        },
+        {
+          "trade_date": "2026-12-08",
+          "dte": 77,
+          "basis_pts": 480.85,
+          "basis_pct": 1.854
+        },
+        {
+          "trade_date": "2026-12-09",
+          "dte": 76,
+          "basis_pts": 425.45,
+          "basis_pct": 1.639
+        },
+        {
+          "trade_date": "2026-12-10",
+          "dte": 75,
+          "basis_pts": 450.55,
+          "basis_pct": 1.752
+        },
+        {
           "trade_date": "2026-12-11",
           "dte": 74,
           "basis_pts": 420.4,
@@ -38,19 +3923,394 @@
   ],
   "median_path": [
     {
+      "dte": 90,
+      "median_basis_pts": 352.95,
+      "n": 9
+    },
+    {
+      "dte": 89,
+      "median_basis_pts": 357.35,
+      "n": 11
+    },
+    {
+      "dte": 88,
+      "median_basis_pts": 415.8,
+      "n": 9
+    },
+    {
+      "dte": 87,
+      "median_basis_pts": 395.05,
+      "n": 3
+    },
+    {
+      "dte": 85,
+      "median_basis_pts": 312.65,
+      "n": 9
+    },
+    {
+      "dte": 84,
+      "median_basis_pts": 317.85,
+      "n": 11
+    },
+    {
+      "dte": 83,
+      "median_basis_pts": 319.33,
+      "n": 12
+    },
+    {
+      "dte": 82,
+      "median_basis_pts": 328.6,
+      "n": 12
+    },
+    {
+      "dte": 81,
+      "median_basis_pts": 328.35,
+      "n": 12
+    },
+    {
+      "dte": 80,
+      "median_basis_pts": 364.3,
+      "n": 3
+    },
+    {
+      "dte": 78,
+      "median_basis_pts": 310.25,
+      "n": 9
+    },
+    {
+      "dte": 77,
+      "median_basis_pts": 337.4,
+      "n": 11
+    },
+    {
+      "dte": 76,
+      "median_basis_pts": 305.25,
+      "n": 11
+    },
+    {
+      "dte": 75,
+      "median_basis_pts": 313.88,
+      "n": 12
+    },
+    {
       "dte": 74,
-      "median_basis_pts": 420.4,
-      "n": 1
+      "median_basis_pts": 299.45,
+      "n": 11
+    },
+    {
+      "dte": 73,
+      "median_basis_pts": 330.2,
+      "n": 3
+    },
+    {
+      "dte": 71,
+      "median_basis_pts": 260.77,
+      "n": 8
+    },
+    {
+      "dte": 70,
+      "median_basis_pts": 314.6,
+      "n": 9
+    },
+    {
+      "dte": 69,
+      "median_basis_pts": 275.5,
+      "n": 11
+    },
+    {
+      "dte": 68,
+      "median_basis_pts": 254.9,
+      "n": 11
+    },
+    {
+      "dte": 67,
+      "median_basis_pts": 269.9,
+      "n": 11
+    },
+    {
+      "dte": 66,
+      "median_basis_pts": 303.2,
+      "n": 3
+    },
+    {
+      "dte": 64,
+      "median_basis_pts": 238.68,
+      "n": 8
+    },
+    {
+      "dte": 63,
+      "median_basis_pts": 250.1,
+      "n": 10
+    },
+    {
+      "dte": 62,
+      "median_basis_pts": 235.3,
+      "n": 10
+    },
+    {
+      "dte": 61,
+      "median_basis_pts": 263.65,
+      "n": 9
+    },
+    {
+      "dte": 60,
+      "median_basis_pts": 278.75,
+      "n": 9
+    },
+    {
+      "dte": 59,
+      "median_basis_pts": 246.1,
+      "n": 3
+    },
+    {
+      "dte": 57,
+      "median_basis_pts": 194.78,
+      "n": 8
+    },
+    {
+      "dte": 56,
+      "median_basis_pts": 182.3,
+      "n": 9
+    },
+    {
+      "dte": 55,
+      "median_basis_pts": 213.95,
+      "n": 11
+    },
+    {
+      "dte": 54,
+      "median_basis_pts": 207.85,
+      "n": 11
+    },
+    {
+      "dte": 53,
+      "median_basis_pts": 217.55,
+      "n": 10
+    },
+    {
+      "dte": 52,
+      "median_basis_pts": 257.05,
+      "n": 2
+    },
+    {
+      "dte": 50,
+      "median_basis_pts": 177.7,
+      "n": 8
+    },
+    {
+      "dte": 49,
+      "median_basis_pts": 192.3,
+      "n": 10
+    },
+    {
+      "dte": 48,
+      "median_basis_pts": 166.95,
+      "n": 11
+    },
+    {
+      "dte": 47,
+      "median_basis_pts": 163.55,
+      "n": 11
+    },
+    {
+      "dte": 46,
+      "median_basis_pts": 186.6,
+      "n": 11
     },
     {
       "dte": 45,
-      "median_basis_pts": 268.5,
-      "n": 1
+      "median_basis_pts": 217.5,
+      "n": 3
+    },
+    {
+      "dte": 43,
+      "median_basis_pts": 155.7,
+      "n": 7
+    },
+    {
+      "dte": 42,
+      "median_basis_pts": 186.25,
+      "n": 9
+    },
+    {
+      "dte": 41,
+      "median_basis_pts": 148.95,
+      "n": 10
+    },
+    {
+      "dte": 40,
+      "median_basis_pts": 147.03,
+      "n": 10
+    },
+    {
+      "dte": 39,
+      "median_basis_pts": 132.6,
+      "n": 10
+    },
+    {
+      "dte": 38,
+      "median_basis_pts": 126.15,
+      "n": 2
+    },
+    {
+      "dte": 36,
+      "median_basis_pts": 115.95,
+      "n": 8
+    },
+    {
+      "dte": 35,
+      "median_basis_pts": 137.15,
+      "n": 9
+    },
+    {
+      "dte": 34,
+      "median_basis_pts": 117.75,
+      "n": 9
+    },
+    {
+      "dte": 33,
+      "median_basis_pts": 118.75,
+      "n": 8
+    },
+    {
+      "dte": 32,
+      "median_basis_pts": 123.1,
+      "n": 9
+    },
+    {
+      "dte": 31,
+      "median_basis_pts": 110.62,
+      "n": 2
+    },
+    {
+      "dte": 29,
+      "median_basis_pts": 100.32,
+      "n": 8
+    },
+    {
+      "dte": 28,
+      "median_basis_pts": 119.55,
+      "n": 9
+    },
+    {
+      "dte": 27,
+      "median_basis_pts": 86.75,
+      "n": 9
+    },
+    {
+      "dte": 26,
+      "median_basis_pts": 97.85,
+      "n": 10
+    },
+    {
+      "dte": 25,
+      "median_basis_pts": 88.4,
+      "n": 7
+    },
+    {
+      "dte": 24,
+      "median_basis_pts": 70.53,
+      "n": 2
+    },
+    {
+      "dte": 22,
+      "median_basis_pts": 67.07,
+      "n": 8
+    },
+    {
+      "dte": 21,
+      "median_basis_pts": 57.55,
+      "n": 10
+    },
+    {
+      "dte": 20,
+      "median_basis_pts": 45.3,
+      "n": 10
+    },
+    {
+      "dte": 19,
+      "median_basis_pts": 58.77,
+      "n": 10
     },
     {
       "dte": 18,
-      "median_basis_pts": 94.9,
-      "n": 1
+      "median_basis_pts": 74.03,
+      "n": 10
+    },
+    {
+      "dte": 17,
+      "median_basis_pts": 25.12,
+      "n": 2
+    },
+    {
+      "dte": 15,
+      "median_basis_pts": 42.23,
+      "n": 6
+    },
+    {
+      "dte": 14,
+      "median_basis_pts": 32.77,
+      "n": 8
+    },
+    {
+      "dte": 13,
+      "median_basis_pts": 30.17,
+      "n": 8
+    },
+    {
+      "dte": 12,
+      "median_basis_pts": 10.5,
+      "n": 9
+    },
+    {
+      "dte": 11,
+      "median_basis_pts": 14.45,
+      "n": 9
+    },
+    {
+      "dte": 10,
+      "median_basis_pts": 26.35,
+      "n": 2
+    },
+    {
+      "dte": 8,
+      "median_basis_pts": 20.9,
+      "n": 7
+    },
+    {
+      "dte": 7,
+      "median_basis_pts": 5.2,
+      "n": 8
+    },
+    {
+      "dte": 6,
+      "median_basis_pts": 9.5,
+      "n": 9
+    },
+    {
+      "dte": 5,
+      "median_basis_pts": 11.35,
+      "n": 9
+    },
+    {
+      "dte": 4,
+      "median_basis_pts": 24.85,
+      "n": 7
+    },
+    {
+      "dte": 3,
+      "median_basis_pts": -14.15,
+      "n": 2
+    },
+    {
+      "dte": 1,
+      "median_basis_pts": 27.4,
+      "n": 7
+    },
+    {
+      "dte": 0,
+      "median_basis_pts": 0.0,
+      "n": 9
     }
   ]
 }
