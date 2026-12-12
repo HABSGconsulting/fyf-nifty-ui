@@ -63,6 +63,22 @@ def expected_monthly_expiry(year: int, month: int, holidays: set[date]) -> date:
     return cur
 
 
+def _expiry_acceptable(exp: date, rule_exp: date) -> bool:
+    """The exchange file is the authority; warn only on a real surprise.
+
+    Accepted: the rule date; a date 1-3 days EARLIER on a weekday (a holiday we may not have
+    listed, e.g. 2023-03-29 when 30 March was a holiday); and the Thursday date of the
+    September 2025 series, which was listed before the Tuesday rule took effect.
+    """
+    if exp == rule_exp:
+        return True
+    if exp < rule_exp and (rule_exp - exp).days <= 3 and exp.weekday() < 5:
+        return True
+    if (exp.year, exp.month) == (2025, 9) and exp.weekday() == 3 and exp.day >= 22:
+        return True
+    return False
+
+
 def check_schema_udiff(columns: Iterable[str]) -> None:
     col_set = {c.strip() for c in columns}
     missing = sorted(REQUIRED_UDIFF_COLS - col_set)
@@ -110,7 +126,7 @@ def validate_daily_rows(
     # Expiry rule check (last Tuesday or previous trading day) -> warn on mismatch
     for exp in expiries[:3]:
         rule_exp = expected_monthly_expiry(exp.year, exp.month, holidays)
-        if exp != rule_exp:
+        if not _expiry_acceptable(exp, rule_exp):
             warnings.append(
                 f"{trade_date}: contract expiry {exp} differs from the exchange expiry rule ({rule_exp}); verify NSE calendar"
             )
