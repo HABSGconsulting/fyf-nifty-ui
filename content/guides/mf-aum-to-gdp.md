@@ -3,6 +3,13 @@ title: "Industry Size in Context: MF AUM Relative to GDP"
 slug: "mf-aum-to-gdp"
 description: "How comparing mutual fund assets to gross domestic product puts industry scale in perspective, how the ratio is built, and where it misleads."
 lang: "en"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "SIP and AUM, Growth"
+also_covers: ["Mutual Fund Penetration in India", "Industry AUM as % of GDP", "Financialisation of Household Savings"]
 ---
 
 # Industry Size in Context: MF AUM Relative to GDP
@@ -53,6 +60,11 @@ When this percentage climbs over time, people often call it rising mutual fund p
 
 Because the denominator is revised across multi-year cycles while the numerator is reported monthly, published ratios often use projected or provisional annual GDP figures for the most recent period.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/mf-aum-to-gdp.en.svg" alt="Comparison between Mutual Fund AUM as a point-in-time stock and GDP as an annual flow of economic output." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Comparing an accumulated stock against an annual economic flow</figcaption>
+</figure>
+
 - **AUM includes market appreciation.** When equity or bond markets rise sharply, total AUM expands even if everyday citizens did not deposit a single new rupee. A rising ratio can reflect an asset price surge rather than new saver participation.
 - **Corporate and treasury balances dilute household depth.** A meaningful portion of mutual fund assets, especially in overnight, liquid, and ultra-short debt schemes, belongs to corporate treasuries, banks, and institutional cash desks. The headline percentage does not mean retail families own that fraction of national income.
 - **It ignores other massive savings pools.** Mutual funds are only one avenue for household wealth. In India, bank fixed deposits, provident funds, life insurance reserves, small savings schemes, real estate, and physical gold hold deep pools of domestic savings. A modest mutual fund ratio does not imply households are not saving.
@@ -63,8 +75,3 @@ Priya checks the worked example on the table. "So if AUM is ₹50 lakh crore aga
 When an industry milestone is announced, is the headline driven by market rallies, institutional treasury cash, or genuine broadening of everyday household participation?
 
 While the ratio of mutual fund assets to gross domestic product offers a helpful bird's-eye view of institutional financial depth, it cannot reveal who owns those assets, how evenly they are distributed across cities, or how much households keep in bank deposits and physical savings.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/mf-aum-to-gdp.en.svg" alt="Comparison between Mutual Fund AUM as a point-in-time stock and GDP as an annual flow of economic output." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Comparing an accumulated stock against an annual economic flow</figcaption>
-</figure>

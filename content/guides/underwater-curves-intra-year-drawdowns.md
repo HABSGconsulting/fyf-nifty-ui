@@ -2,13 +2,14 @@
 title: "Underwater Curves and Intra-Year Dips: The Admission Price of Equity"
 slug: "underwater-curves-intra-year-drawdowns"
 description: "Why a year can end up and still contain a deep fall, how an underwater curve shows depth and duration, and how to read recovery time as a range."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/underwater-curves-intra-year-drawdowns/"
 track: "Volatility & Risk"
-terminal_section: "ATH & Drawdown Tracker"
-terminal_anchor: "/#drawdownTrackerSection"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#drawdownTrackerSection"
+terminal_section: "ATH & Drawdown Tracker"
 prerequisites: ["arithmetic-vs-geometric-returns", "risk-volatility-and-loss"]
 also_covers: ["Peak-to-Trough Market Fall", "Maximum Drawdown & Recovery Time", "Intra-Year Market Corrections"]
 ---
@@ -33,12 +34,10 @@ In 2020, the Nifty 50 price index closed about 14.9% above its level at the end 
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">An underwater curve tracks the drop from previous all-time peaks down to the trough, staying negative until a full recovery to new highs.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/underwater-curves-intra-year-drawdowns.en.svg" alt="Comparison between calendar-year returns that measure end-to-end performance and drawdowns that measure peak-to-trough falls." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Two distinct metrics describing the same investment journey</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## The Underwater Curve
 
@@ -112,8 +111,3 @@ Farhan looks at the underwater curve for 2020. It dropped to −38% by late Marc
 
 - **Related Guides:** [Direction vs Width: Why "Elevated Swings" Doesn't Mean a Falling Market](/guides/direction-vs-width-market-temperament/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/) · [Why Rolling Returns and SIP XIRR Give a Fuller Picture](/guides/rolling-returns-and-sip-xirr/)
 - **Glossary Terms:** [Drawdown](/glossary/#drawdown) · [Underwater Curve](/glossary/#underwater-curve)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/underwater-curves-intra-year-drawdowns.en.svg" alt="Comparison between calendar-year returns that measure end-to-end performance and drawdowns that measure peak-to-trough falls." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Two distinct metrics describing the same investment journey</figcaption>
-</figure>

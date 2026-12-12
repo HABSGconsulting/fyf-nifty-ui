@@ -2,14 +2,14 @@
 title: "सामान्य शोर बनाम वास्तविक चाल: दैनिक मानक विचलन पढ़ना"
 slug: "daily-standard-deviation-sigma"
 description: "दैनिक मानक विचलन की सहायता से कैसे परखें कि किसी दिन की चाल सामान्य है या असामान्य, और यह उत्तर हालिया अस्थिरता के साथ क्यों बदलता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/daily-standard-deviation-sigma/"
 lang: "hi"
+canonical: "https://markets.fundyourfreedom.in/hi/guides/daily-standard-deviation-sigma/"
 track: "Foundations"
-terminal_section: "बंद स्तर"
-terminal_anchor: "/#hero-quote"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "core"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#hero-quote"
+terminal_section: "बंद स्तर"
 prerequisites: ["average-median-mode", "probability-plain-words", "spread-and-standard-deviation", "bell-curve-normal-distribution"]
 also_covers: ["1-Sigma Daily Move", "Market Noise vs Significant Move", "Daily Return Volatility"]
 ---
@@ -34,12 +34,9 @@ also_covers: ["1-Sigma Daily Move", "Market Noise vs Significant Move", "Daily R
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">दैनिक चाल की मानक विचलन से तुलना: लगभग 68% दिन ±1 SD के भीतर रहते हैं, जबकि ईशा का −1.8% उतार 1 और 2 SD के बीच बैठता है।</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/daily-standard-deviation-sigma.hi.svg" alt="सामान्य शोर बनाम वास्तविक चाल: दैनिक मानक विचलन पढ़ना" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## आश्चर्य मापने का पैमाना
 
@@ -106,8 +103,3 @@ SD वार्षिक अस्थिरता और इंडिया VIX 
 
 - **संबंधित मार्गदर्शिकाएँ:** [इंप्लाइड बनाम रियलाइज़्ड वोलैटिलिटी: इंडिया VIX वास्तव में क्या मापता है](/hi/guides/implied-vs-realised-volatility-india-vix/)
 - **शब्दकोश पद:** [मानक विचलन](/hi/glossary/#standard-deviation) · [भारी पूँछ](/hi/glossary/#fat-tails) · [रियलाइज़्ड वोलैटिलिटी](/hi/glossary/#realised-volatility)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/daily-standard-deviation-sigma.hi.svg" alt="घंटी का वक्र जो दैनिक बाज़ार चाल दर्शाता है जहाँ 68% दिन ±1 सिग्मा में रहते हैं और 1.8% की चाल 1 सिग्मा से बाहर होती है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>1% मानक विचलन आधार के विरुद्ध दैनिक उतार-चढ़ाव को समझना</figcaption>
-</figure>

@@ -79,16 +79,17 @@
   </header>
   <main>
     <article class="duck-prose" lang="hi">
-              <span class="duck-kicker">अर्थव्यवस्था · आधारभूत बातें</span>
+              <span class="duck-kicker">मूल अवधारणा · Statistics for Market Data</span>
               <h1>नमूने, अवधियाँ और ओवरलैप: कितना इतिहास पर्याप्त है?</h1>
-              
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> Sample Size &amp; Start-Date Bias · Overlapping Data Windows · How Much Market History Is Enough</p>
               <div class="duck-meta">
                 <span>लाइव देखें: <a href="/">टर्मिनल</a></span>
                 <span>·</span>
                 <span>समीक्षा 2026-12-10</span>
               </div>
               
-              <p>सुबह की चाय पर, देवांश अपना लैपटॉप मीरा की ओर घुमाता है। "इस पुराने आँकड़ों की जाँच को देखो। मैंने 121 पाँच-वर्षीय रोलिंग परीक्षण किए, और प्रत्येक लाभ पर समाप्त हुआ। यह 121 स्वतंत्र परीक्षण हैं।"</p>
+              <p><em>इस गाइड के अंत तक, आप समझ जाएँगे कि आरंभ तिथियाँ बाज़ार के अध्ययनों को क्यों झुका देती हैं, रोलिंग अवधियाँ बड़े नमूने का भ्रम कैसे पैदा करती हैं, और पूरी तरह स्वतंत्र अवधियों की गणना कैसे की जाती है।</em></p>
+<p>सुबह की चाय पर, देवांश अपना लैपटॉप मीरा की ओर घुमाता है। "इस पुराने आँकड़ों की जाँच को देखो। मैंने 121 पाँच-वर्षीय रोलिंग परीक्षण किए, और प्रत्येक लाभ पर समाप्त हुआ। यह 121 स्वतंत्र परीक्षण हैं।"</p>
 <p>मीरा तिथि वाले स्तंभ को ध्यान से देखती है। "तुम्हारा डेटा 15 वर्षों का है। 15 वर्षों में 121 स्वतंत्र पाँच-वर्षीय यात्राएँ कैसे समा सकती हैं?"</p>
 <p>एक स्प्रेडशीट केवल एक सूत्र से 121 पंक्तियाँ बना सकती है, किंतु अंकगणित नया इतिहास नहीं रच सकता। रोलिंग अवधियाँ उन्हीं घटनाओं को दर्जनों बार दोहराती हैं।</p>
 <h2>बड़ी संख्याओं का भ्रम</h2>
@@ -112,6 +113,10 @@
 <h2>आरंभ-तिथि और अंत-तिथि का पूर्वाग्रह</h2>
 <p><strong>बिंदु-से-बिंदु की तुलना अपनी दो सीमा-तिथियों के स्वभाव की बंधक होती है।</strong> यदि कोई विश्लेषक बाज़ार के किसी बड़े घबराहट वाले निचले स्तर से शुरुआत करके और आर्थिक विस्तार के चरम शिखर पर समाप्त करते हुए 10-वर्षीय इक्विटी प्रतिफल मापता है, तो वार्षिक प्रतिफल असाधारण दिखाई देगा।</p>
 <p>आरंभ तिथि को केवल चार महीने पीछे पिछले शिखर पर खिसका दें, और परिकलित प्रतिफल कई प्रतिशत अंक गिर सकता है। यही आरंभ-तिथि पूर्वाग्रह है। जब भी कोई एक सुंदर तालिका प्रस्तुत करके दिखाए कि किसी संपत्ति ने पाँच या दस वर्षों में एक विशिष्ट प्रतिफल दिया, तो पूछें कि यदि आप आरंभ तिथि को छह महीने आगे या पीछे खिसका दें तो क्या होगा। यदि निष्कर्ष में भारी बदलाव आता है, तो वह परिणाम कैलेंडर का एक संयोग था, संपत्ति का कोई स्थायी गुण नहीं।</p>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/samples-windows-overlap.hi.svg" alt="नमूने, अवधियाँ और ओवरलैप: कितना इतिहास पर्याप्त है?" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>15 वर्षों के दौरान ओवरलैपिंग रोलिंग अवधियों से दिखने वाली नमूनों की संख्या बनाम पूरी तरह स्वतंत्र बाज़ार अवधियाँ।</figcaption>
+</figure>
 <ul>
 <li><strong>झूठी सांख्यिकीय सार्थकता।</strong> 500 ओवरलैपिंग अवधियाँ बनाने से 500 स्वतंत्र परीक्षणों जैसा सांख्यिकीय भरोसा नहीं मिलता; इसमें मानक त्रुटियों को बहुत कम करके आँका जाता है।</li>
 <li><strong>काल की अनदेखी।</strong> यदि 20 वर्षों का नमूना पूरी तरह से घटती ब्याज दरों के वैश्विक माहौल में था, तो उसके भीतर की सभी 180 रोलिंग पाँच-वर्षीय अवधियाँ उस अकेले संरचनात्मक सहारे को साझा करती हैं।</li>
@@ -123,9 +128,6 @@
 <p>देवांश परीक्षण वाला टैब बंद कर देता है। "तो 121 रोलिंग चरण मेरे प्रवेश के समय की जाँच करते हैं, किंतु रणनीति की वास्तविक जाँच केवल कई दशक ही कर सकते हैं।"</p>
 <p>जब कोई चार्ट सैकड़ों रोलिंग अवधियों का दावा करता है, तो डेटा ने वास्तव में कितनी पूरी तरह अलग, बिना ओवरलैप वाली अवधियों को देखा है?</p>
 <p>रोलिंग अवधियाँ यह उजागर करती हैं कि आपके परिणाम आपके प्रवेश के महीने के भाग्य पर कितने निर्भर हैं, किंतु वे बाज़ार का नया इतिहास नहीं बना सकतीं और न ही एक 15-वर्षीय आर्थिक चक्र को दर्जनों स्वतंत्र परीक्षणों में बदल सकती हैं।</p>
-<p>&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;"&gt; &lt;rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/&gt; &lt;text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"&gt;&lt;tspan x="480.0" dy="0.0"&gt;दिखने वाले नमूने बनाम स्वतंत्र इतिहास (15-वर्षीय डेटा)&lt;/tspan&gt;&lt;/text&gt;</p>
-<p>&lt;text x="332.0" y="191.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"&gt;&lt;tspan x="332.0" dy="0.0"&gt;ओवरलैपिंग 5-वर्षीय अवधियाँ&lt;/tspan&gt;&lt;tspan x="332.0" dy="17.9"&gt;(मासिक)&lt;/tspan&gt;&lt;/text&gt; &lt;rect x="348.0" y="181.5" width="480.0" height="38.0" rx="8" fill="#0F766E"/&gt; &lt;text x="838.0" y="200.5" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"&gt;&lt;tspan x="838.0" dy="0.0"&gt;121&lt;/tspan&gt;&lt;/text&gt; &lt;text x="332.0" y="397.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"&gt;&lt;tspan x="332.0" dy="0.0"&gt;गैर-ओवरलैपिंग 5-वर्षीय खंड&lt;/tspan&gt;&lt;/text&gt; &lt;rect x="348.0" y="378.5" width="11.9" height="38.0" rx="8" fill="#C2410C"/&gt; &lt;text x="369.9" y="397.5" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"&gt;&lt;tspan x="369.9" dy="0.0"&gt;3&lt;/tspan&gt;&lt;/text&gt; &lt;/svg&gt;</p>
-<p><em>15 वर्षों के दौरान ओवरलैपिंग रोलिंग अवधियों से दिखने वाली नमूनों की संख्या बनाम पूरी तरह स्वतंत्र बाज़ार अवधियाँ।</em></p>
               <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/rolling-returns-and-sip-xirr/">रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं</a><a class="gd-pill" href="/hi/guides/cost-of-missing-best-days/">बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं</a><a class="gd-pill" href="/hi/guides/reading-historical-ranges/">ऐतिहासिक सीमाएँ को भविष्यवाणी बनाए बिना कैसे पढ़ें</a><a class="gd-pill" href="/hi/guides/rsi-tail-days-streaks-weekdays/">RSI, बड़े चाल वाले दिन, लगातार सत्र और वार-आधारित दावे</a></div></div>
               
             </article>

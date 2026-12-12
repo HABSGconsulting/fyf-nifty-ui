@@ -2,14 +2,14 @@
 title: "RSI, बड़े चाल वाले दिन, लगातार सत्र और वार-आधारित दावे"
 slug: "rsi-tail-days-streaks-weekdays"
 description: "'सोमवार बाज़ार के लिए बुरे होते हैं' जैसे दावे को कैसे परखें, और नमूने के आकार के साथ RSI, लगातार सत्र व 2% वाले दिन क्या बताते और क्या नहीं बताते।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/rsi-tail-days-streaks-weekdays/"
 lang: "hi"
+canonical: "https://markets.fundyourfreedom.in/hi/guides/rsi-tail-days-streaks-weekdays/"
 track: "Charts"
-terminal_section: "लगातार सत्र और फैलाव"
-terminal_anchor: "/#streaksGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#streaksGrid"
+terminal_section: "लगातार सत्र और फैलाव"
 prerequisites: ["probability-plain-words", "fat-tails-and-skew", "samples-windows-overlap"]
 also_covers: ["Relative Strength Index (RSI)", "2% Tail Days & Winning Streaks", "Day-of-Week Market Myths"]
 ---
@@ -44,12 +44,9 @@ also_covers: ["Relative Strength Index (RSI)", "2% Tail Days & Winning Streaks",
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">2026 के नमूने में सप्ताह के दिनों के अनुसार बढ़त वाले सत्रों का प्रतिशत: यह अंतर सामान्य सांख्यिकीय उतार-चढ़ाव के भीतर है।</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rsi-tail-days-streaks-weekdays.hi.svg" alt="RSI, बड़े चाल वाले दिन, लगातार सत्र और वार-आधारित दावे" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## लगातार सत्र संयोग से भी बनते हैं
 
@@ -115,8 +112,3 @@ also_covers: ["Relative Strength Index (RSI)", "2% Tail Days & Winning Streaks",
 
 - **संबंधित मार्गदर्शिकाएँ:** [वॉटरफॉल कैलेंडर, सेतु (ब्रिज) और चलते औसत कैसे पढ़ें](/hi/guides/waterfall-calendar-bridges-moving-averages/) · [बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं](/hi/guides/cost-of-missing-best-days/)
 - **शब्दकोश पद:** [RSI](/hi/glossary/#rsi) · [बड़े चाल वाला दिन](/hi/glossary/#tail-day) · [नमूने का आकार](/hi/glossary/#sample-size)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/rsi-tail-days-streaks-weekdays.hi.svg" alt="2026 में Nifty 50 के वार-वार बढ़त वाले दिनों का प्रतिशत तुलना बार चार्ट, जो 42% से 57% के बीच है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>विभिन्न वारों में बढ़त वाले सत्रों का प्रतिशत केवल सांख्यिकीय शोर दर्शाता है</figcaption>
-</figure>

@@ -3,6 +3,11 @@ title: "Samples, Windows and Overlap: How Much History Is Enough?"
 slug: "samples-windows-overlap"
 description: "Why start and end dates tilt conclusions, how rolling windows share common history, and how many truly independent samples market data gives you."
 lang: "en"
+track: "Statistics for Market Data"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Sample Size & Start-Date Bias", "Overlapping Data Windows", "How Much Market History Is Enough"]
 ---
 
 # Samples, Windows and Overlap: How Much History Is Enough?
@@ -62,6 +67,11 @@ Rolling windows remain valuable because they show path dependency: they demonstr
 
 Shift the start date backward by just four months into the prior peak, and the calculated return can collapse by several percentage points. This is start-date bias. Whenever someone presents a neat table showing that an asset delivered a specific return over five or ten years, ask what happens if you move the start date six months forward or back. If the conclusion changes drastically, the finding was an accident of the calendar, not a reliable property of the asset.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/samples-windows-overlap.en.svg" alt="Comparison of 3 truly independent periods versus 121 overlapping rolling windows from 15 years of data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>15 years of monthly data for a 5-year investment period</figcaption>
+</figure>
+
 - **False statistical significance.** Generating 500 overlapping windows does not provide the statistical confidence of 500 independent trials; the standard errors are heavily underestimated.
 - **Regime blindness.** If a 20-year sample took place entirely within a global falling-interest-rate environment, all 180 rolling five-year windows inside it share that single structural tailwind.
 - **Endpoint hijacking.** A sudden 20% market plunge in the final month will penalize every single rolling window that happens to terminate in that month.
@@ -76,8 +86,3 @@ Devansh closes the backtest tab. "So 121 rolling passes test my entry timing, bu
 When a chart boasts hundreds of rolling windows, how many completely separate, non-overlapping periods did the data actually live through?
 
 Rolling windows reveal how much your results depend on the luck of your start month, but they cannot manufacture new market history or turn a single fifteen-year economic cycle into dozens of independent trials.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/samples-windows-overlap.en.svg" alt="Comparison of 3 truly independent periods versus 121 overlapping rolling windows from 15 years of data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>15 years of monthly data for a 5-year investment period</figcaption>
-</figure>

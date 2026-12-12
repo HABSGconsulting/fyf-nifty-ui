@@ -3,6 +3,11 @@ title: "Who Is in the Market: Retail, Institutions, FPIs and DIIs"
 slug: "market-participants"
 description: "Who trades on Indian stock exchanges, how retail, FPIs, and DIIs differ in capital, mandate, and horizon, and how their trading shows up in exchange data."
 lang: "en"
+track: "Market Structure and Valuation"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["FPI, DII and Retail Investors", "Institutional vs Individual Flows", "Who Trades on Indian Exchanges"]
 ---
 
 # Who Is in the Market: Retail, Institutions, FPIs and DIIs
@@ -54,6 +59,11 @@ A news anchor will announce: "FPIs pulled out ₹2,000 crore." That phrasing mak
 
 **Shares cannot be sold into thin air; every sell order requires an exact matching buy order.** When FPIs register a net sale of ₹2,000 crore, other participants in the domestic market—such as DIIs, retail traders, and proprietary desks—collectively registered a net purchase of exactly ₹2,000 crore. The market cleared.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/market-participants.en.svg" alt="Comparison of gross buying, gross selling, and net flow for FPIs, DIIs, and Retail investors in a single market session." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Gross buying, gross selling, and net flow across participants</figcaption>
+</figure>
+
 - **Net flows do not set market direction on their own.** A group can sell net ₹2,000 crore on a day the index finishes higher, because aggressive domestic buyers may have bid prices up to complete their own trades.
 - **No single camp is a single brain.** When data shows "FPIs bought net ₹1,000 crore," some foreign funds were aggressive buyers while others were heavy sellers. Lumping hundreds of separate global institutions into one label conceals their internal disagreements.
 - **Derivatives can offset cash moves.** An institution that sells ₹500 crore in the cash market may simultaneously purchase index futures in the derivatives market. Looking only at cash shares misses the overall balance sheet position.
@@ -64,8 +74,3 @@ Tarun looks down at the table. "So when FPIs sold ₹10,000 crore, they also bou
 When a headline highlights a net institutional flow, what was the gross trading volume behind it, and who took the other side?
 
 Participant flow numbers show who settled trades on a past session, but they cannot tell you what any participant will do tomorrow.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/market-participants.en.svg" alt="Comparison of gross buying, gross selling, and net flow for FPIs, DIIs, and Retail investors in a single market session." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Gross buying, gross selling, and net flow across participants</figcaption>
-</figure>

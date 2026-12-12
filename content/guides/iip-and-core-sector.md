@@ -3,6 +3,13 @@ title: "IIP and Core Sector: What Factory Output Covers (and Doesn’t)"
 slug: "iip-and-core-sector"
 description: "How the Index of Industrial Production tracks physical factory output, why eight core industries lead the gauge, and what factory data leaves out."
 lang: "en"
+track: "Growth and Activity"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Growth"
+also_covers: ["Index of Industrial Production (IIP)", "Eight Core Industries Weightage", "Factory Output Indicators"]
 ---
 
 # IIP and Core Sector: What Factory Output Covers (and Doesn’t)
@@ -54,6 +61,11 @@ Because thousands of factories must submit raw volume figures, early releases ar
 
 When statistical agencies update the base year, two things happen. They assign fresh weights reflecting modern production shares, and they refresh the representative basket of goods. A base update changes the historical baseline against which current output is compared, preventing obsolete products from distorting modern factory activity.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/iip-and-core-sector.en.svg" alt="Pie breakdown of IIP showing Manufacturing at 75 percent, Mining at 15 percent, and Electricity at 10 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Manufacturing drives the bulk of industrial production</figcaption>
+</figure>
+
 - **Zero services.** Services represent over half of domestic economic activity, but call centres, software companies, transport networks, and banking contribute nothing to industrial output.
 - **Informal blind spots.** The monthly survey primarily samples registered factories and formal production units, missing small informal workshops that feel economic shifts first.
 - **Lumpy capital goods.** Items like industrial turbines or ship engines take months to finish, producing sudden monthly spikes that look like rapid growth but merely reflect delivery dates.
@@ -64,8 +76,3 @@ Meera taps Dev's tablet. "So our coding sprint and the clinic down the road are 
 When factory output accelerates, did broader domestic demand pick up, or did a few heavy industrial plants simply clear a production backlog?
 
 Industrial production measures the physical pulse of factories and mines, but it cannot tell you how the vast service economy is performing or where overall corporate earnings will go.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/iip-and-core-sector.en.svg" alt="Pie breakdown of IIP showing Manufacturing at 75 percent, Mining at 15 percent, and Electricity at 10 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Manufacturing drives the bulk of industrial production</figcaption>
-</figure>

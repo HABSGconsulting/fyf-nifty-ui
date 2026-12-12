@@ -3,6 +3,13 @@ title: "CPI vs WPI: Two Inflation Numbers, Two Baskets"
 slug: "cpi-vs-wpi"
 description: "What each index measures, whose prices it follows, and why retail and wholesale inflation can point in different directions."
 lang: "en"
+track: "Inflation"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Inflation"
+also_covers: ["Retail Inflation vs Wholesale Inflation", "Consumer vs Producer Price Baskets", "Why CPI and WPI Diverge"]
 ---
 
 # CPI vs WPI: Two Inflation Numbers, Two Baskets
@@ -42,6 +49,11 @@ Wholesale and retail prices track different stages of the economic pipeline, so 
 
 **A divergence between the two indexes simply reflects where price pressures are currently absorbed.** If companies squeeze their margins to avoid passing raw material hikes to consumers, WPI can rise sharply while CPI remains calm. Conversely, if service sector costs rise while industrial goods stay flat, CPI can climb while WPI looks muted.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/cpi-vs-wpi.en.svg" alt="Comparison between CPI retail inflation and WPI wholesale inflation baskets and coverage." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Comparing wholesale and retail inflation measurements</figcaption>
+</figure>
+
 - **Different weights.** WPI gives massive weight to manufactured products, fuel, and raw materials, completely ignoring services like healthcare, school fees, and rent that dominate actual household budgets. If steel or crude oil prices plunge on global exchanges, WPI can drop sharply even while your local grocery and utility bills stay completely flat or continue to climb.
 - **Lagging transmission.** Wholesale price shifts take months to filter through supply chains, transport networks, and distributor margins before appearing on retail store shelves. A factory gate price cut for packaged snacks rarely lowers the corner shop price immediately, meaning WPI acts as an early pipeline signal rather than an instant mirror of consumer reality.
 - **Tax inclusion and retail markups.** Wholesale prices are tracked at the factory gate before certain indirect taxes and distribution margins are added, whereas retail prices include every local tax, logistics cost, and final retailer markup. Comparing them directly is like comparing the wholesale cost of raw fabric to the price of a stitched designer outfit in a high street store.
@@ -52,10 +64,3 @@ Amit shakes his head. "So the wholesale drop reflects factory gate conditions, n
 When headline inflation figures are published, are they measuring factory gates or neighborhood shops?
 
 These two inflation indexes describe different parts of the economic chain and cannot replace your personal experience of household expenses.
-
-illustration only*).*
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/cpi-vs-wpi.en.svg" alt="Comparison between CPI retail inflation and WPI wholesale inflation baskets and coverage." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Comparing wholesale and retail inflation measurements</figcaption>
-</figure>

@@ -3,6 +3,11 @@ title: "Reading a Chart: Axes, Scales and Time Windows"
 slug: "reading-charts-axes-scales"
 description: "How linear vs log scales, truncated vertical axes, and arbitrary start dates reshape chart lines, and how to read the underlying data with clear eyes."
 lang: "en"
+track: "Statistics for Market Data"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Linear vs Logarithmic Chart Scale", "Truncated Y-Axis Misleading Charts", "Choosing Chart Time Windows"]
 ---
 
 # Reading a Chart: Axes, Scales and Time Windows
@@ -52,6 +57,11 @@ Suppose an investment experiences a sharp market crash, dropping from ₹100 to 
 
 Both charts show genuine historical transactions. Neither chart is fabricated. Yet the two windows deliver diametrically opposite emotional verdicts because one anchors to a peak and the other anchors to a trough.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-charts-axes-scales.en.svg" alt="Visual drop of a 2 percent index change on a full 0 to 100 axis versus a truncated 97 to 100 axis." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>A 2% index drop takes over 2/3 of the frame when truncated</figcaption>
+</figure>
+
 - **Visual slope is not percentage volatility.** A wide, short aspect ratio makes wild price swings look gentle, while a tall, narrow aspect ratio makes gentle fluctuations look frantic.
 - **Zero-baselines are not universal rules for line charts.** Forcing a zero floor on bond yields or currency rates hides meaningful macroeconomic shifts; the danger is forgetting to check whether zero is present.
 - **Log scales hide raw rupee destruction during drawdowns.** While log scales clarify long-term growth rates, a 50% plunge looks visually identical whether you lose ₹5,000 or ₹50 lakh.
@@ -62,8 +72,3 @@ Divya checks the numbers along the vertical edge of her screen. "So a drop from 
 Before I react to how steep the line looks, where do the axes start, and what do the scale ticks actually measure?
 
 Because a chart's visual slope is merely an artifact of axis boundaries, aspect ratio, and scale type, accurately reading data requires checking the numbers printed on the rulers rather than trusting the emotional impression of the line.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/reading-charts-axes-scales.en.svg" alt="Visual drop of a 2 percent index change on a full 0 to 100 axis versus a truncated 97 to 100 axis." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>A 2% index drop takes over 2/3 of the frame when truncated</figcaption>
-</figure>

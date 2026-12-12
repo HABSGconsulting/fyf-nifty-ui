@@ -3,9 +3,18 @@ title: "AMFI की मासिक रिपोर्ट कैसे पढ़
 slug: "how-to-read-amfi-monthly-release"
 description: "AMFI के मासिक आँकड़ों की तालिकाओं को समझना, सकल बनाम शुद्ध प्रवाह को डिकोड करना, SIP के झुकाव देखना और कच्चे आँकड़ों को ट्रैकिंग टाइल्स से जोड़ना।"
 lang: "hi"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "संग्रह, SIP और AUM"
+also_covers: ["AMFI Monthly Industry Summary Tables", "Reading Category Net Flows & SIP Data", "Mapping AMFI PDFs to Dashboard Tiles"]
 ---
 
 # AMFI की मासिक रिपोर्ट कैसे पढ़ें
+
+*इस गाइड के अंत तक, आप AMFI के मासिक विवरण को पढ़ना, सामान्य परिवारों की लंबी अवधि की बचत को कंपनियों की अस्थायी नकदी से अलग करना और मुख्य शीर्षकों में छिपी बातों को पहचानना सीख जाएँगे।*
 
 देव सुबह की चाय के साथ अपने फोन पर दृष्टि डालता है। "पिछले महीने उद्योग में आने वाला धन एक नए शिखर पर पहुँच गया," वह कहता है। उसकी सहयोगी मीरा अपनी स्क्रीन उसकी ओर घुमाती है। "क्या इसका अर्थ यह है कि परिवारों ने शेयर खरीदे हैं, या फिर कंपनियों ने सप्ताहांत के लिए अपनी तिजोरी की नकदी यहाँ रखी है?"
 
@@ -53,6 +62,11 @@ lang: "hi"
 
 *जिज्ञासु पाठकों के लिए:* फोलियो की संख्या पंजीकृत खातों को गिनती है, अलग-अलग व्यक्तियों को नहीं। एक ही निवेशक के पास विभिन्न फंडों में तीन SIP फोलियो हो सकते हैं, जिसका अर्थ है कि तीन फोलियो बढ़ने का यह अर्थ कतई नहीं है कि बाज़ार में तीन नए परिवार जुड़े हैं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-to-read-amfi-monthly-release.hi.svg" alt="AMFI की मासिक रिपोर्ट कैसे पढ़ें" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>सकल प्राप्तियों की तुलना निकासी से करने पर स्पष्ट होता है कि बिक्री के मुख्य शीर्षक वास्तविक शुद्ध परिसंपत्ति वृद्धि को बढ़ा-चढ़ाकर क्यों दिखाते हैं (केवल उदाहरणार्थ)।</figcaption>
+</figure>
+
 - **AUM की वृद्धि बाज़ार के उतार-चढ़ाव और नई बचत को मिला देती है।** प्रबंधनाधीन परिसंपत्तियाँ (AUM) केवल इसलिए भी बढ़ सकती हैं क्योंकि अंतर्निहित शेयरों के भाव बढ़ गए, भले ही उस महीने ग्राहकों ने शुद्ध रूप से धन निकाला हो।
 - **कैलेंडर तिमाही का भटकाव।** संस्थागत कोषागारों द्वारा तिमाही के अंत में तुलन-पत्र (बैलेंस शीट) के प्रबंधन के कारण ऋण फंडों के आँकड़ों में भारी उतार-चढ़ाव आता है, जिसका खुदरा निवेशकों के झुकाव से कोई संबंध नहीं होता।
 - **फोलियो की संख्या एक ही निवेशक को कई बार गिनती है।** चार अलग-अलग योजनाओं में निवेश रखने वाला एक व्यक्ति रिपोर्ट में चार अलग फोलियो के रूप में दर्ज होता है, जिसका अर्थ है कि फोलियो वृद्धि नए निवेशकों की वास्तविक संख्या को बढ़ा-चढ़ाकर दिखाती है।
@@ -63,18 +77,3 @@ lang: "hi"
 जब कोई शीर्षक म्यूचुअल फंड के किसी रिकॉर्ड आँकड़े को दर्शाता है, तो क्या वह सकल आवक है, खुदरा निवेशकों का शुद्ध प्रवाह है, या फिर कंपनियों की अस्थायी नकदी?
 
 AMFI की मासिक रिपोर्ट विभिन्न फंड श्रेणियों में उद्योग के पिछले लेन-देन को दर्ज करती है, किंतु यह भविष्य में बाज़ार की दिशा या किसी निवेश की निरंतर उपयुक्तता का संकेत नहीं दे सकती।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">सकल आवक बनाम निकासी बनाम शुद्ध आवक</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="211.0" y="138.0" width="110.0" height="294.0" rx="10" fill="#0F766E"/>
-  <text x="266.0" y="126.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="266.0" dy="0.0">60</tspan></text>
-  <text x="266.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="266.0" dy="0.0">Metric A</tspan></text>
-  <rect x="639.0" y="236.0" width="110.0" height="196.0" rx="10" fill="#C2410C"/>
-  <text x="694.0" y="224.0" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="694.0" dy="0.0">40</tspan></text>
-  <text x="694.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="694.0" dy="0.0">Metric B</tspan></text>
-</svg>
-
-*सकल प्राप्तियों की तुलना निकासी से करने पर स्पष्ट होता है कि बिक्री के मुख्य शीर्षक वास्तविक शुद्ध परिसंपत्ति वृद्धि को बढ़ा-चढ़ाकर क्यों दिखाते हैं (केवल उदाहरणार्थ)।*

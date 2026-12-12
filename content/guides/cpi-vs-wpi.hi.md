@@ -3,9 +3,18 @@ title: "CPI बनाम WPI: महँगाई के दो आँकड़�
 slug: "cpi-vs-wpi"
 description: "प्रत्येक सूचकांक क्या मापता है, किन मूल्यों का अनुसरण करता है, और क्यों खुदरा तथा थोक महँगाई अलग-अलग दिशाओं में जा सकते हैं।"
 lang: "hi"
+track: "Inflation"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "महँगाई को समझना"
+also_covers: ["Retail Inflation vs Wholesale Inflation", "Consumer vs Producer Price Baskets", "Why CPI and WPI Diverge"]
 ---
 
 # CPI बनाम WPI: महँगाई के दो आँकड़े, दो अलग टोकरियाँ
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि उपभोक्ता जो भुगतान करते हैं और उत्पादक जो शुल्क लेते हैं, उनमें क्या अंतर है, और क्यों CPI तथा WPI महँगाई के बदलावों के बारे में दो अलग कहानियाँ सुना सकते हैं।*
 
 अमित थोक महँगाई में गिरावट के बारे में एक मुख्य समाचार देखता है, फिर अपने पड़ोस की किराने की दुकान के बिल को देखता है जो बढ़ गया है। वह दुकानदार से पूछता है, "थोक मूल्य गिर कैसे सकते हैं जबकि मेरी टोकरी का खर्च बढ़ रहा है?"
 
@@ -40,6 +49,11 @@ lang: "hi"
 
 **दोनों सूचकांकों के बीच का अंतर केवल यह दर्शाता है कि महँगाई का दबाव वर्तमान में कहाँ सोखा जा रहा है।** यदि कंपनियाँ कच्चे माल की बढ़ोतरी को उपभोक्ताओं तक पहुँचाने से बचने के लिए अपने लाभ के अनुपात को कम करती हैं, तो WPI तीव्रता से बढ़ सकता है जबकि CPI शांत रहता है। इसके विपरीत, यदि सेवा क्षेत्र की लागत बढ़ती है जबकि औद्योगिक वस्तुएँ स्थिर रहती हैं, तो CPI ऊपर जा सकता है जबकि WPI धीमा दिख सकता है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/cpi-vs-wpi.hi.svg" alt="CPI बनाम WPI: महँगाई के दो आँकड़े, दो अलग टोकरियाँ" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>प्रमुख आर्थिक क्षेत्रों में CPI और WPI संरचना की तुलना (*केवल चित्रण के लिए*)।</figcaption>
+</figure>
+
 - **अलग-अलग भार।** WPI निर्मित उत्पादों, ईंधन और कच्चे माल को भारी भार देता है, स्वास्थ्य सेवा, स्कूल शुल्क और किराए जैसी आवश्यक सेवाओं को पूरी तरह से अनदेखा करता है जो वास्तविक घरेलू बजट पर प्रबल हैं। यदि वैश्विक बाज़ारों में स्टील या कच्चे तेल के मूल्य गिरते हैं, तो WPI तीव्रता से गिर सकता है, भले ही आपके स्थानीय किराने और उपयोगिता बिल पूरी तरह से स्थिर रहें या बढ़ना जारी रखें।
 - **संचरण में देरी।** थोक मूल्य बदलाव खुदरा दुकान की अलमारियों पर दिखाई देने से पहले आपूर्ति श्रृंखलाओं, परिवहन नेटवर्क और वितरक मार्जिन के माध्यम से फ़िल्टर होने में महीनों का समय लेते हैं। पैकेटबंद स्नैक्स के लिए कारखाने के द्वार पर मूल्य में कटौती संभवतः ही कभी कोने की दुकान के मूल्य को तत्काल कम करती है, जिसका अर्थ है कि WPI एक तत्काल उपभोक्ता वास्तविकता के दर्पण के बजाय एक प्रारंभिक पाइपलाइन संकेत के रूप में कार्य करता है।
 - **कर समावेशन और खुदरा मार्कअप।** थोक मूल्यों को कारखाने के द्वार पर ट्रैक किया जाता है, इससे पहले कि कुछ अप्रत्यक्ष कर और वितरण मार्जिन जोड़े जाएँ, जबकि खुदरा मूल्यों में हर स्थानीय कर, रसद लागत और अंतिम खुदरा मार्कअप शामिल होता है। उनकी सीधे तुलना करना कच्चे कपड़े की थोक लागत की तुलना हाई स्ट्रीट स्टोर में सिले हुए डिज़ाइनर परिधान के मूल्य से करने जैसा है।
@@ -50,24 +64,3 @@ lang: "hi"
 जब मुख्य महँगाई के आँकड़े प्रकाशित होते हैं, तो क्या वे कारखाने के द्वारों को माप रहे हैं या पड़ोस की दुकानों को?
 
 ये दो महँगाई सूचकांक आर्थिक श्रृंखला के अलग-अलग हिस्सों का वर्णन करते हैं और घरेलू खर्चों के आपके व्यक्तिगत अनुभव की स्थान नहीं ले सकते।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">बास्केट संरचना की तुलना</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="109.8" y="420.0" width="98.4" height="12.0" rx="10" fill="#0F766E"/>
-  <text x="159.0" y="408.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="159.0" dy="0.0">0</tspan></text>
-  <text x="159.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="159.0" dy="0.0">खाद्य और पेय पदार्थ</tspan></text>
-  <rect x="323.8" y="420.0" width="98.4" height="12.0" rx="10" fill="#C2410C"/>
-  <text x="373.0" y="408.0" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="373.0" dy="0.0">0</tspan></text>
-  <text x="373.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="373.0" dy="0.0">विनिर्मित वस्तुएं</tspan></text>
-  <rect x="537.8" y="420.0" width="98.4" height="12.0" rx="10" fill="#3730A3"/>
-  <text x="587.0" y="408.0" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="587.0" dy="0.0">0</tspan></text>
-  <text x="587.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="587.0" dy="0.0">ईंधन और बिजली</tspan></text>
-  <rect x="751.8" y="420.0" width="98.4" height="12.0" rx="10" fill="#DC2626"/>
-  <text x="801.0" y="408.0" fill="#DC2626" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="801.0" dy="0.0">0</tspan></text>
-  <text x="801.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="801.0" dy="0.0">सेवाएं</tspan></text>
-</svg>
-
-*प्रमुख आर्थिक क्षेत्रों में CPI और WPI संरचना की तुलना (*केवल चित्रण के लिए*)।*

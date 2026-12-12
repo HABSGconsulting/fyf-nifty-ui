@@ -3,6 +3,13 @@ title: "Reading Category Flows: Gross, Net and What Each Category Counts"
 slug: "reading-category-flows"
 description: "How mutual fund category flows are reported, how gross sales differ from net inflows, what each asset bucket holds, and why flows do not predict markets."
 lang: "en"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Category flows"
+also_covers: ["Gross Sales, Redemptions and Net Flows", "Equity, Debt, Hybrid & Passive Flows", "Why Category Flows Are Not Signals"]
 ---
 
 # Reading Category Flows: Gross, Net and What Each Category Counts
@@ -56,6 +63,11 @@ AMFI releases the compiled industry-wide totals usually within the first ten cal
 
 In reality, retail flows tend to be pro-cyclical: people commit the highest volume of capital after a category has experienced a strong, sustained run. A record net inflow into small-cap or thematic equity funds typically measures peak public enthusiasm for past returns, not an informed forecast of future gains.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-category-flows.en.svg" alt="Waterfall chart starting at 80,000 crore gross sales minus 55,000 crore redemptions to reach 25,000 crore net flow." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How monthly redemptions reduce total gross investments</figcaption>
+</figure>
+
 - **Gross turnover versus net growth.** A fund house showing massive gross sales may simultaneously experience high client churn, leaving net assets stagnant.
 - **Quarter-end institutional distortion.** Institutional advance tax payments routinely pull lakhs of crores out of liquid and debt funds every March, June, September, and December, only for the cash to return days later. Treating these institutional movements as long-term market sentiment misreads standard corporate cash-flow timing.
 - **Asset price changes versus cash flows.** Total industry Assets Under Management (AUM) can jump simply because stock prices rose, even if net monthly cash flows were negative. Flow measures physical cash moved, while AUM reflects cash plus market price appreciation.
@@ -66,8 +78,3 @@ Meera points to the redemptions column on the screen. "So when people read ₹80
 When a headline highlights record fund flows, am I looking at gross sales, true net additions, or institutional quarter-end plumbing?
 
 Monthly category flows document where investors put their money last month and describe past collective sentiment, but they cannot reveal whether those capital allocators were right or where prices will go next.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/reading-category-flows.en.svg" alt="Waterfall chart starting at 80,000 crore gross sales minus 55,000 crore redemptions to reach 25,000 crore net flow." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How monthly redemptions reduce total gross investments</figcaption>
-</figure>

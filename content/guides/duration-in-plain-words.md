@@ -3,6 +3,13 @@ title: "Duration in Plain Words: Why Longer Bonds Move More"
 slug: "duration-in-plain-words"
 description: "A simple way to see how much a bond's price changes for a given change in yield, and why longer maturities swing more."
 lang: "en"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Yield curve"
+also_covers: ["Macaulay & Modified Duration", "Why Long-Term Bonds Move More", "Yield Change Price Impact"]
 ---
 
 # Duration in Plain Words: Why Longer Bonds Move More
@@ -66,17 +73,3 @@ Vikram looks down at the tablet numbers again. "So the ten-year paper didn't jum
 When interest rates shift by one percentage point, how far does this bond's duration allow its price to swing?
 
 Duration estimates price sensitivity to small interest rate moves, but it cannot tell you which way yields will head next.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Price Impact of a 1% Drop in Yield</tspan></text>
-  
-<text x="332.0" y="200.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Short Paper (Duration 2.0)</tspan></text>
-  <rect x="348.0" y="181.5" width="137.1" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="495.1" y="200.5" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="495.1" dy="0.0">2.0</tspan></text>
-  <text x="332.0" y="397.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Long Paper (Duration 7.0)</tspan></text>
-  <rect x="348.0" y="378.5" width="480.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="838.0" y="397.5" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">7.0</tspan></text>
-</svg>
-
-*Price sensitivity comparison: Short vs Long paper for a 1% drop in yield.*

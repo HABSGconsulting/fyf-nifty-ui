@@ -1,0 +1,21 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:ce9a3e6cc8e828f87914f8f1849b8cf00c31028d3d4f3ad9885c6bfb4fae7848" data-template="pyramid" data-variant="pyramid.inverted" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Four Layers of an RBI Policy Statement</title>
+  <desc>Pyramid showing the four structural layers of an RBI policy statement from macro forecasts up to the policy repo rate.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Four Layers of an RBI Policy Statement</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Unpacking the MPC announcement beyond the headline repo rate</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Educational visual • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <polygon data-ref="p1" data-role="pyramid-layer" data-width="847.5" fill="#0F766E" points="140.0,192.0 1060.0,192.0 987.5,265.5 212.5,265.5"/>
+  <text data-ref="layers.p1.label" data-role="layer-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="middle" x="600.0" y="238.8">Macro Projections</text>
+  <polygon data-ref="p2" data-role="pyramid-layer" data-width="702.5" fill="#1D4ED8" points="212.5,273.5 987.5,273.5 915.0,347.0 285.0,347.0"/>
+  <text data-ref="layers.p2.label" data-role="layer-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="middle" x="600.0" y="320.2">Voting Split</text>
+  <polygon data-ref="p3" data-role="pyramid-layer" data-width="557.5" fill="#B45309" points="285.0,355.0 915.0,355.0 842.5,428.5 357.5,428.5"/>
+  <text data-ref="layers.p3.label" data-role="layer-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="middle" x="600.0" y="401.8">Policy Stance</text>
+  <polygon data-ref="p4" data-role="pyramid-layer" data-width="412.5" fill="#7C3AED" points="357.5,436.5 842.5,436.5 770.0,510.0 430.0,510.0"/>
+  <text data-ref="layers.p4.label" data-role="layer-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="middle" x="600.0" y="483.2">Policy Repo Rate</text>
+</svg>

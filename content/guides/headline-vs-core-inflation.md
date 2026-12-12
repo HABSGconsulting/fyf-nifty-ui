@@ -3,6 +3,13 @@ title: "Headline vs Core: What Happens When You Strip Out Food and Fuel"
 slug: "headline-vs-core-inflation"
 description: "Understand why economists strip food and fuel from CPI inflation to find core inflation, how it is derived, and why headline still rules household budgets."
 lang: "en"
+track: "Inflation"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Inflation"
+also_covers: ["Inflation Excluding Food and Fuel", "Sticky Services Inflation", "Why Households Feel Headline CPI"]
 ---
 
 # Headline vs Core: What Happens When You Strip Out Food and Fuel
@@ -56,6 +63,11 @@ A central banker reading 3.0% core inflation sees weak underlying demand that mi
 
 MoSPI collects primary price data across hundreds of rural and urban markets to construct the headline All-India CPI. While MoSPI releases detailed sub-indices, it does not mandate a single statutory core inflation metric. Instead, the Reserve Bank of India (RBI), financial institutions, and research analysts derive core inflation themselves by subtracting the weighted food and fuel components from the total headline index. When MoSPI revises provisional headline data the following month, derived core figures are adjusted accordingly.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/headline-vs-core-inflation.en.svg" alt="Comparison between Headline inflation covering all consumer items and Core inflation stripping volatile food and fuel." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How overall living costs differ from persistent price trends</figcaption>
+</figure>
+
 - **Core does not reflect household survival.** Removing food and fuel removes nearly half of an average Indian family's monthly budget, making core a poor indicator of immediate household pain.
 - **Transitory food spikes can turn persistent.** If food prices remain elevated for many months, workers demand higher wages and restaurants raise menu prices, spilling volatile food inflation into broad core inflation.
 - **Fuel affects everything indirectly.** Even if fuel is stripped from the index, diesel price hikes raise freight charges across textiles, manufactured goods, and medicines over time.
@@ -66,8 +78,3 @@ Karan smiles and shows his mother the sub-index breakdown. "You are completely r
 When inflation figures drop, is everyday living truly cheaper, or did analysts simply subtract the items I bought this morning?
 
 Core inflation reveals the underlying momentum of broad prices for monetary policy decisions, but it cannot pay your grocery bill or shield your monthly budget from volatile food costs.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/headline-vs-core-inflation.en.svg" alt="Comparison between Headline inflation covering all consumer items and Core inflation stripping volatile food and fuel." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How overall living costs differ from persistent price trends</figcaption>
-</figure>

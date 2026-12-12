@@ -1,0 +1,35 @@
+<svg data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:3578f064a238e0dc88cdb70e2dfbf761898cfc76ab7fd4683e743bf2acb8c5e9" data-template="tradeoff_matrix" data-variant="matrix.cards" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>YoY बनाम MoM: तुलना के दो नज़रिए</title>
+  <desc>वर्ष-दर-वर्ष और माह-दर-माह वृद्धि संकेतकों की तुलना, जो समय सीमा और उपयोग के आधार पर अंतर दर्शाती है।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">YoY बनाम MoM: तुलना के दो नज़रिए</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">एक ही मासिक आँकड़ा दीर्घकालिक रुझान और अल्पकालिक गति कैसे दिखाता है</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">शैक्षिक दृश्य • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="left" data-role="matrix-col" fill="#FFFFFF" height="318.0" rx="8.0" stroke="#0F766E" stroke-width="2.5" width="538.0" x="48.0" y="192.0"/>
+  <rect data-ref="left.bar" data-role="matrix-head-bg" fill="#0F766E" height="54.0" rx="8.0" width="538.0" x="48.0" y="192.0"/>
+  <text data-ref="left.heading" data-role="col-heading" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" lang="hi" text-anchor="start" x="70.0" y="229.0">वर्ष-दर-वर्ष (YoY)</text>
+  <circle cx="74.0" cy="289.5" data-ref="l1.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l1" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="90.0" y="280.6"><tspan x="90.0" y="280.6">चालू माह की तुलना पिछले वर्ष के उसी कैलेंडर</tspan><tspan x="90.0" y="310.4">माह से करता है</tspan></text>
+  <circle cx="74.0" cy="348.5" data-ref="l2.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l2" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="90.0" y="339.6"><tspan x="90.0" y="339.6">मानसून और त्योहारों जैसे मौसमी उतार-चढ़ाव के</tspan><tspan x="90.0" y="369.4">प्रभाव को खत्म करता है</tspan></text>
+  <circle cx="74.0" cy="407.5" data-ref="l3.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l3" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="90.0" y="398.6"><tspan x="90.0" y="398.6">व्यावसायिक चक्र के दीर्घकालिक और बुनियादी</tspan><tspan x="90.0" y="428.4">रुझान को मापता है</tspan></text>
+  <circle cx="74.0" cy="466.5" data-ref="l4.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l4" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="90.0" y="457.6"><tspan x="90.0" y="457.6">अल्पकालिक मोड़ों और तत्काल गति बदलावों को छुपा</tspan><tspan x="90.0" y="487.4">सकता है</tspan></text>
+  <rect data-ref="right" data-role="matrix-col" fill="#FFFFFF" height="318.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="538.0" x="614.0" y="192.0"/>
+  <rect data-ref="right.bar" data-role="matrix-head-bg" fill="#0B4F4A" height="54.0" rx="8.0" width="538.0" x="614.0" y="192.0"/>
+  <text data-ref="right.heading" data-role="col-heading" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" lang="hi" text-anchor="start" x="636.0" y="229.0">माह-दर-माह (MoM)</text>
+  <circle cx="640.0" cy="289.5" data-ref="r1.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r1" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="656.0" y="295.5">चालू माह की तुलना ठीक पिछले महीने से करता है</text>
+  <circle cx="640.0" cy="348.5" data-ref="r2.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r2" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="656.0" y="339.6"><tspan x="656.0" y="339.6">तुरंत आने वाली क्रमिक गति और दिशा बदलावों को</tspan><tspan x="656.0" y="369.4">तुरंत पकड़ता है</tspan></text>
+  <circle cx="640.0" cy="407.5" data-ref="r3.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r3" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="656.0" y="398.6"><tspan x="656.0" y="398.6">नीतिगत बदलावों और कीमतों के ताज़ा असर को तेज़ी</tspan><tspan x="656.0" y="428.4">से दर्शाता है</tspan></text>
+  <circle cx="640.0" cy="466.5" data-ref="r4.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r4" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="656.0" y="457.6"><tspan x="656.0" y="457.6">स्वाभाविक मौसमी बदलावों के कारण झूठे भ्रम पैदा</tspan><tspan x="656.0" y="487.4">कर सकता है</tspan></text>
+</svg>

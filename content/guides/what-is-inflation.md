@@ -3,6 +3,11 @@ title: "What Inflation Is: Purchasing Power in Plain Words"
 slug: "what-is-inflation"
 description: "Why prices rise, how a representative basket measures purchasing power, and why your personal cost of living rarely matches the headline rate."
 lang: "en"
+track: "Banking, Rates and Bonds"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Cost of Living & Purchasing Power", "Inflation Basket Basics", "Why Prices Rise Over Time"]
 ---
 
 # What Inflation Is: Purchasing Power in Plain Words
@@ -57,6 +62,11 @@ Crop damage can trigger a sudden spike in vegetable prices through a supply shoc
 
 A simple mental shortcut is the rule of 72. Divide 72 by the annual inflation rate to find roughly how many years it takes for prices to double. At a steady 6% annual rate, prices double in about 12 years (72 ÷ 6). That means ₹1,00,000 kept in physical cash without earning returns buys half as much after a dozen years.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-is-inflation.en.svg" alt="Pie chart breakdown of illustrative inflation basket weights: Food 45%, Miscellaneous 30%, Housing 15%, Transport 10%." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Illustrative weights of household expenditure categories</figcaption>
+</figure>
+
 - **Your personal basket differs.** The official index averages spending across millions of households. If food takes up 60% of your personal budget while the index assigns it 45%, a food price surge hits you much harder than the headline suggests.
 - **Quality improvements mask price shifts.** If a device costs 10% more this year but includes twice the memory and durability, statisticians adjust for that added quality. Your wallet still spends 10% more rupees today, even if the item improved.
 - **Averages smooth out local extremes.** National inflation blends figures from rural farming hubs, coastal ports, and dense metros. Rapid rent jumps in a major city get diluted by calmer housing costs elsewhere across the country.
@@ -66,8 +76,3 @@ Tarun looks at the receipt again. "So 5% was the average change across an entire
 Which items in my household budget are rising faster than the official national headline?
 
 A national inflation rate measures the average price drift of a standard consumer basket, but it cannot reflect your individual spending habits or predict how your specific bills fluctuate next.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/what-is-inflation.en.svg" alt="Pie chart breakdown of illustrative inflation basket weights: Food 45%, Miscellaneous 30%, Housing 15%, Transport 10%." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Illustrative weights of household expenditure categories</figcaption>
-</figure>

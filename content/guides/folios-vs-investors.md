@@ -3,6 +3,13 @@ title: "Folios vs Investors: Why Folio Counts Overstate the Number of People"
 slug: "folios-vs-investors"
 description: "Why mutual fund folio counts far exceed the number of actual investors, how one person accumulates dozens of folios, and how AMFI counts unique PANs."
 lang: "en"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Investor participation"
+also_covers: ["Unique PAN Investors vs Total Folios", "Why Folio Counts Overstate Participation", "AMFI Investor Metrics"]
 ---
 
 # Folios vs Investors: Why Folio Counts Overstate the Number of People
@@ -65,6 +72,11 @@ Depositories (NSDL and CDSL) separately report demat account additions under SEB
 
 **A folio does not disappear simply because you sold your mutual fund units.** Unless you explicitly request an account closure, fund houses keep zero-balance folios open for operational and tax-reporting continuity. If you invested ₹10,000 five years ago and later switched or redeemed the entire sum, that folio often remains counted in gross administrative tallies until closed or systematically purged.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/folios-vs-investors.en.svg" alt="Hierarchy showing unique PANs at the top base of real humans, demat accounts in the middle, and numerous mutual fund folios at the base." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How administrative accounts multiply over unique humans</figcaption>
+</figure>
+
 - **Headline population hype.** Citing gross folio milestones makes it sound like a giant fraction of the country participates, hiding how concentrated actual financial participation remains.
 - **Double-counting active wealth.** Ten folios owned by one wealthy professional holding ₹1 lakh in each are counted as ten accounts, identical in weight to ten separate rural families starting ₹1,000 SIPs.
 - **Dormant and dead accounts.** A folio emptied two years ago may still sit in gross tallies, inflating industry activity long after the investor stopped putting money to work.
@@ -77,8 +89,3 @@ Meera nodded. "Exactly. But under the tax system, he is still just one PAN. The 
 When a release announces a milestone in account numbers, is it reporting administrative folders or unique PANs?
 
 While folio counts reflect the administrative breadth and transaction activity of fund houses, they cannot reveal how many distinct households actually own assets or how widely wealth is distributed.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/folios-vs-investors.en.svg" alt="Hierarchy showing unique PANs at the top base of real humans, demat accounts in the middle, and numerous mutual fund folios at the base." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How administrative accounts multiply over unique humans</figcaption>
-</figure>

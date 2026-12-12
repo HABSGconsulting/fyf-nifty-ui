@@ -2,13 +2,14 @@
 title: "Why the Best and Worst Market Days Often Cluster Together"
 slug: "cost-of-missing-best-days"
 description: "Why big up days and big down days tend to arrive in the same weeks, and what past data shows about how a handful of days can shape long-run returns."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/cost-of-missing-best-days/"
 track: "Volatility & Risk"
-terminal_section: "Missing Best Days"
-terminal_anchor: "/#missingBestGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#missingBestGrid"
+terminal_section: "Missing Best Days"
 prerequisites: ["arithmetic-vs-geometric-returns", "probability-plain-words", "samples-windows-overlap"]
 also_covers: ["Volatility Clustering in Equities", "Market Timing Risk", "Best and Worst Trading Days"]
 ---
@@ -38,12 +39,10 @@ This is one episode, not proof of a rule. Whether it repeats depends on the peri
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How missing just a handful of the best trading days erodes 21-year compounding (Nifty 50 TRI, 2005–2026 data).</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/cost-of-missing-best-days.en.svg" alt="Comparison table showing the four largest falls alongside the four largest rises in Nifty 50 between March and April 2020." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Largest daily moves in Nifty 50 arrived within the same 6-week storm</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Why They Travel Together
 
@@ -102,8 +101,3 @@ Kavya shows Imran the March 2020 table. "The worst day and the best days were th
 
 - **Related Guides:** [Routine Noise vs Real Moves: Reading Daily Standard Deviation](/guides/daily-standard-deviation-sigma/) · [Underwater Curves and Intra-Year Dips: The Admission Price of Equity](/guides/underwater-curves-intra-year-drawdowns/) · [Why Rolling Returns and SIP XIRR Give a Fuller Picture](/guides/rolling-returns-and-sip-xirr/)
 - **Glossary Terms:** [Volatility Clustering](/glossary/#volatility-clustering) · [Total Return Index (TRI)](/glossary/#tri)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/cost-of-missing-best-days.en.svg" alt="Comparison table showing the four largest falls alongside the four largest rises in Nifty 50 between March and April 2020." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Largest daily moves in Nifty 50 arrived within the same 6-week storm</figcaption>
-</figure>

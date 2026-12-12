@@ -3,6 +3,11 @@ title: "Annualising: Turning Days and Months into Yearly Numbers"
 slug: "annualising-returns-and-volatility"
 description: "How daily and monthly figures scale to a yearly standard, and why volatility scales with the square root of time rather than simple multiplication."
 lang: "en"
+track: "Numbers and the Maths of Money"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Square Root of Time Rule (√252)", "Scaling Daily Volatility to Annual", "Converting Monthly to Annual Returns"]
 ---
 
 # Annualising: Turning Days and Months into Yearly Numbers
@@ -59,6 +64,11 @@ Because the square root of 252 is approximately **15.87**, a 1.0% daily volatili
 
 **Indian equity markets operate on approximately 252 trading sessions a year, leaving out weekends and exchange holidays.** When converting daily price movement in stocks or equity mutual funds to a yearly figure, 252 is the standard convention. For fixed-income instruments that accrue interest every calendar day, institutions use 365 days instead.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/annualising-returns-and-volatility.en.svg" alt="Comparison table showing how daily, weekly, and monthly volatility scales to annual numbers using square root multipliers." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Why volatility scales with square root of time instead of multiplication</figcaption>
+</figure>
+
 - **Extreme short-term magnification.** Annualising a three-day move multiplies temporary noise by more than 80 times, creating absurd percentage rates that nobody could ever sustain.
 - **Assuming independent days.** The square root rule assumes each day's market move is completely independent of yesterday's. In real markets, panics and rallies cluster together, making true volatility jump higher than the textbook formula predicts.
 - **Confusing an annualised rate with an earned return.** Earning an annualised 12% over 10 days puts roughly 0.3% into your bank account, not 12%.
@@ -69,8 +79,3 @@ Arjun finishes his chai and recalculates. "So if my fund earns 0.6% in a month, 
 When I see an annualised number, how short was the actual measurement window, and did it scale risk with the square root of time?
 
 Annualising turns different holding periods into a common language, but it reflects a mathematical rate of travel rather than the reality of what future months will bring.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/annualising-returns-and-volatility.en.svg" alt="Comparison table showing how daily, weekly, and monthly volatility scales to annual numbers using square root multipliers." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Why volatility scales with square root of time instead of multiplication</figcaption>
-</figure>

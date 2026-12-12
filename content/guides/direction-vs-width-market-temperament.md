@@ -2,13 +2,14 @@
 title: "Direction vs Width: Why 'Elevated Swings' Doesn't Mean a Falling Market"
 slug: "direction-vs-width-market-temperament"
 description: "How direction (which way the market moved) and width (how wide its swings were) are two separate questions, and how the terminal's market temperament matrix shows both together."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/direction-vs-width-market-temperament/"
 track: "Volatility & Risk"
-terminal_section: "Market temperament"
-terminal_anchor: "/#regimePanel"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#regimePanel"
+terminal_section: "Market temperament"
 prerequisites: ["percent-percentage-points-basis-points", "spread-and-standard-deviation", "risk-volatility-and-loss"]
 also_covers: ["Sideways vs Trending Markets", "Intraday Range Expansion", "2-Axis Market Regime Matrix"]
 ---
@@ -34,12 +35,10 @@ Both can be true, because they are answering different questions.
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">Direction and swing width answer two separate questions. A market can advance sharply or stay flat while experiencing elevated day-to-day turbulence.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/direction-vs-width-market-temperament.en.svg" alt="Comparison of market direction versus swing width showing net change versus day-to-day high-low ranges." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Net return tells where it ended; swing width shows the turbulence along the way</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Two Weeks, Same Direction
 
@@ -116,8 +115,3 @@ Her flatmate shrugs. "So 'volatile' doesn't mean the market fell." Neha nods. "I
 
 - **Related Guides:** [Routine Noise vs Real Moves: Reading Daily Standard Deviation](/guides/daily-standard-deviation-sigma/) · [Implied vs Realised Volatility: What India VIX Actually Measures](/guides/implied-vs-realised-volatility-india-vix/)
 - **Glossary Terms:** [Daily Range](/glossary/#daily-range) · [Market Temperament](/glossary/#market-temperament)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/direction-vs-width-market-temperament.en.svg" alt="Comparison of market direction versus swing width showing net change versus day-to-day high-low ranges." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Net return tells where it ended; swing width shows the turbulence along the way</figcaption>
-</figure>

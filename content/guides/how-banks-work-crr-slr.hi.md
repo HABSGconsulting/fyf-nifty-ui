@@ -3,9 +3,16 @@ title: "बैंक कैसे काम करते हैं: जमा, �
 slug: "how-banks-work-crr-slr"
 description: "बैंक जमा राशि को ऋण में कैसे बदलते हैं, CRR और SLR जैसी आरक्षित सीमाएँ क्यों बनाई गई हैं, और नकदी उपलब्धता पूरे बैंकिंग तंत्र को कैसे चलायमान रखती है।"
 lang: "hi"
+track: "Banking, Rates and Bonds"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Cash Reserve Ratio (CRR)", "Statutory Liquidity Ratio (SLR)", "Bank Deposits, Credit and Liquidity"]
 ---
 
 # बैंक कैसे काम करते हैं: जमा, ऋण, CRR और SLR
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि वाणिज्यिक बैंक जमा राशि से ऋण कैसे बनाते हैं, CRR और SLR जैसे सुरक्षा घेरे क्यों आवश्यक हैं, और तरलता कैसे पूरे तंत्र को थामे रखती है।*
 
 कार्यालय के पास चाय की थड़ी पर, देव अपने बचत खाते में ₹50,000 का अंतरण पूरा करता है। "यह सोचकर मन को शांति मिलती है कि यह धन बैंक की तिजोरी में सुरक्षित रखा है," वह कहता है। उसकी सहकर्मी मीरा हँस पड़ती है। "देव, तुम्हारी स्क्रीन का चक्र घूमना बंद होने से पहले ही वह नकदी किसी के गृह ऋण के रूप में बाज़ार में जा चुकी होगी।"
 
@@ -48,6 +55,11 @@ lang: "hi"
 
 *जिज्ञासु पाठकों के लिए: इन अनुपातों की गणना के लिए उपयोग किए जाने वाले जमा आधार को शुद्ध माँग और समय देनदारियाँ (NDTL) कहा जाता है, जिसमें शीघ्र निकाली जा सकने वाली माँग जमा और सावधि जमा दोनों सम्मिलित होती हैं।*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-banks-work-crr-slr.hi.svg" alt="बैंक कैसे काम करते हैं: जमा, ऋण, CRR और SLR" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>कैसे ₹100 की जमा राशि केंद्रीय बैंक के नकद भंडार, तरल सरकारी बॉन्ड और वाणिज्यिक ऋण में बँट जाती है।</figcaption>
+</figure>
+
 - **शोधन-क्षमता (सॉल्वेंसी) बनाम तरलता।** किसी बैंक के पास उसकी कुल देनदारियों से अधिक मूल्य की दीर्घकालिक संपत्तियाँ हो सकती हैं, जिससे कागज़ पर वह पूरी तरह शोधन-क्षम दिखता है। फिर भी, यदि एक ही दोपहर में बहुत सारे जमाकर्ता तत्काल नकदी माँगने लगें और उन संपत्तियों को बेचने से पहले ही बैंक की तरल आरक्षित राशि समाप्त हो जाए, तो वह तरलता के गंभीर संकट में फँस जाता है।
 - **स्थिर गुणक की भ्रांति।** पाठ्यपुस्तकें प्रायः दावा करती हैं कि आरक्षित अनुपात एक निश्चित सूत्र के अनुसार मुद्रा का स्वतः विस्तार करते हैं। वास्तव में, आधुनिक वाणिज्यिक बैंक केवल अतिरिक्त आरक्षित नकदी को गुणा करके नहीं, वरन सक्षम उधारकर्ताओं की माँग और पूँजी पर्याप्तता के नियमों के आधार पर ऋण सृजन करते हैं।
 - **SLR में शून्य जोखिम मान लेना।** यद्यपि SLR के अंतर्गत रखे गए सरकारी ऋणपत्रों में भुगतान चूकने का जोखिम न के बराबर होता है, किंतु बाज़ार में ब्याज दरों के उतार-चढ़ाव के साथ उनके बाज़ार मूल्य घटते-बढ़ते रहते हैं। लंबी अवधि के बॉन्ड रखने से बैंक पर बॉन्ड के मूल्यों में होने वाले उतार-चढ़ाव का प्रभाव अवश्य पड़ता है।
@@ -59,34 +71,3 @@ lang: "hi"
 बैंकिंग तंत्र का मूल्यांकन करते समय, वास्तविक संकट इस बात का होता है कि उधारकर्ता वर्षों तक ऋण नहीं चुका पाएँगे, या इस बात का कि जमाकर्ता मिनटों में अपनी नकदी वापस माँगने आ खड़े हों?
 
 CRR और SLR दैनिक तरलता के अनिवार्य सुरक्षा घेरे प्रदान करते हैं, किंतु यदि जमाकर्ताओं का भरोसा पूरी तरह टूट जाए और हर कोई एक साथ अपना धन वापस माँगने लगे, तो कोई भी आरक्षित अनुपात बैंक को बचा नहीं सकता।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">बैंक जमा के ₹100 वास्तव में कहाँ जाते हैं</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">ग्राहक की जमा</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">₹100 बैंक में माँग या मियादी</tspan><tspan x="148.5" dy="17.6">देनदारी के रूप में आते हैं।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">CRR का हिस्सा</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">₹4 (4%) बिना किसी ब्याज के</tspan><tspan x="369.5" dy="17.6">केंद्रीय बैंक के पास शुद्ध नकदी</tspan><tspan x="369.5" dy="17.6">के रूप में सुरक्षित रखे जाते हैं।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">SLR का हिस्सा</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">₹18 (18%) सुरक्षित सरकारी</tspan><tspan x="590.5" dy="17.6">ऋणपत्रों में लगाए जाते हैं जो</tspan><tspan x="590.5" dy="17.6">ब्याज अर्जित करते हैं।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">उधार योग्य कोष</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">₹78 (78%) उपभोक्ता ऋण, गृह</tspan><tspan x="811.5" dy="17.6">ऋण और व्यापारिक ऋण के रूप में</tspan><tspan x="811.5" dy="17.6">बाज़ार में दिए जाते हैं।</tspan></text>
-</svg>
-
-*कैसे ₹100 की जमा राशि केंद्रीय बैंक के नकद भंडार, तरल सरकारी बॉन्ड और वाणिज्यिक ऋण में बँट जाती है।*

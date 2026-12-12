@@ -3,9 +3,18 @@ title: "ब्याज दरों में बदलाव डेट म्�
 slug: "rates-and-debt-funds"
 description: "ब्याज दरों में उतार-चढ़ाव डेट म्यूचुअल फंड को कैसे प्रभावित करते हैं, ब्याज उपार्जन अवधि को कैसे संतुलित करता है, और प्रतिफल बढ़ने पर ऋणपत्रों के मूल्य क्यों गिरते हैं।"
 lang: "hi"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "प्रतिफल वक्र, ब्याज दरें"
+also_covers: ["Accrual vs Duration Strategy", "How RBI Rate Moves Affect Debt Funds", "Debt Fund NAV Sensitivity"]
 ---
 
 # ब्याज दरों में बदलाव डेट म्यूचुअल फंड तक कैसे पहुँचते हैं: उपार्जन, अवधि और मूल्य
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि ब्याज दरों के बदलाव डेट म्यूचुअल फंड के मूल्य को कैसे प्रभावित करते हैं, ब्याज उपार्जन अवधि के उतार-चढ़ाव को कैसे संतुलित करता है, और प्रतिफल बढ़ने पर ऋणपत्रों के मूल्य क्यों गिरते हैं।*
 
 चाय पीते हुए, वरुण अपने बैंकिंग ऐप पर दृष्टि डालता है। "भारतीय रिज़र्व बैंक ने अभी रेपो दर घटाई है," वह कहता है। "मेरे डेट फंड का एनएवी तो शीघ्र उछलना चाहिए।" मीरा अपनी चाय रोकती है। "यह इस बात पर निर्भर करता है कि उसमें कौन-से ऋणपत्र हैं। कुछ तो हिलते भी नहीं, और कुछ तो रिज़र्व बैंक की घोषणा से पहले ही चाल दिखा देते हैं।"
 
@@ -60,6 +69,11 @@ lang: "hi"
 
 ब्याज दर में शुरुआती वृद्धि से कागज़ पर तत्काल ₹400 की गिरावट दिखती है। फिर भी, निवेश संग्रह को उसका निर्धारित कूपन मिलता रहता है, जिससे वर्ष भर में ₹600 की आय होती है। यह उपार्जन धीरे-धीरे मूल्य में आई गिरावट के प्रभाव को कम कर देता है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rates-and-debt-funds.hi.svg" alt="ब्याज दरों में बदलाव डेट म्यूचुअल फंड तक कैसे पहुँचते हैं: उपार्जन, अवधि और मूल्य" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>अधिक संशोधित अवधि ब्याज दरों के बदलावों के प्रति मूल्य की संवेदनशीलता को बढ़ा देती है, जबकि कम अवधि वाली श्रेणियाँ लगभग पूरी तरह से उपार्जन पर निर्भर रहती हैं।</figcaption>
+</figure>
+
 - **नीतिगत दरें बनाम बाज़ार प्रतिफल।** रिज़र्व बैंक केवल रातों-रात (ओवरनाइट) की रेपो दर निश्चित करता है, जबकि 5-वर्षीय या 10-वर्षीय ऋणपत्रों पर बाज़ार का प्रतिफल भविष्य के अनुमानों के आधार पर महीनों पहले ही बदल जाता है। जब तक दर में कटौती की आधिकारिक घोषणा होती है, बाज़ार के ऋणपत्र पहले ही उस बदलाव को समाहित कर चुके होते हैं।
 - **क्रेडिट जोखिम और अवधि जोखिम एक नहीं हैं।** असामान्य रूप से अधिक प्रतिफल देने वाली डेट श्रेणी प्रायः लंबी अवधि के बजाय क्रेडिट जोखिम ले रही होती है। कंपनी द्वारा भुगतान में चूक या क्रेडिट रेटिंग में गिरावट एनएवी को नीचे खींच लेगी, चाहे ब्याज दरें कितनी भी गिर जाएँ।
 - **परिपक्वता तक प्रतिफल (YTM) कोई निश्चित प्रतिफल नहीं है।** YTM केवल एक वर्तमान स्थिति का अनुमान है, जो यह मानकर चलता है कि सभी ऋणपत्र परिपक्वता तक रखे जाएँगे और मिले हुए सारे ब्याज को उसी दर पर दोबारा निवेश किया जाएगा।
@@ -70,23 +84,3 @@ lang: "hi"
 क्या मेरी डेट फंड श्रेणी दैनिक कूपन उपार्जन पर निर्भर है, या इसका प्रतिफल बाज़ार की ब्याज दरों के उतार-चढ़ाव से संचालित हो रहा है?
 
 डेट फंड की अवधि यह तो स्पष्ट दिखाती है कि आज प्रतिफल बदलने पर उसका एनएवी कितना तीव्र बदलेगा, किंतु यह अनुमान नहीं लगा सकती कि कल ब्याज दरें या कंपनियों की साख किस दिशा में जाएगी।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">बाज़ार प्रतिफल में 1% की गिरावट पर एनएवी मूल्य की प्रतिक्रिया</tspan></text>
-  
-<text x="332.0" y="142.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">ओवरनाइट / लिक्विड फंड (~0.1</tspan><tspan x="332.0" dy="17.9">वर्ष अवधि)</tspan></text>
-  <rect x="348.0" y="132.2" width="10.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="368.0" y="151.2" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="368.0" dy="0.0">0.1</tspan></text>
-  <text x="332.0" y="240.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">शॉर्ट ड्यूरेशन फंड (~2 वर्ष</tspan><tspan x="332.0" dy="17.9">अवधि)</tspan></text>
-  <rect x="348.0" y="230.8" width="120.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="478.0" y="249.8" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="478.0" dy="0.0">2</tspan></text>
-  <text x="332.0" y="339.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">मीडियम ड्यूरेशन फंड (~4 वर्ष</tspan><tspan x="332.0" dy="17.9">अवधि)</tspan></text>
-  <rect x="348.0" y="329.2" width="240.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="598.0" y="348.2" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="598.0" dy="0.0">4</tspan></text>
-  <text x="332.0" y="437.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">लॉन्ग ड्यूरेशन / गिल्ट फंड (~8</tspan><tspan x="332.0" dy="17.9">वर्ष अवधि)</tspan></text>
-  <rect x="348.0" y="427.8" width="480.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="838.0" y="446.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">8</tspan></text>
-</svg>
-
-*अधिक संशोधित अवधि ब्याज दरों के बदलावों के प्रति मूल्य की संवेदनशीलता को बढ़ा देती है, जबकि कम अवधि वाली श्रेणियाँ लगभग पूरी तरह से उपार्जन पर निर्भर रहती हैं।*

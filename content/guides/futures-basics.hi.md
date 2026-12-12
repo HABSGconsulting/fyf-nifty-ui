@@ -3,9 +3,16 @@ title: "वायदा अनुबंध (फ्यूचर्स): लॉट
 slug: "futures-basics"
 description: "फ्यूचर्स अनुबंध क्या है, लॉट का आकार, समाप्ति तिथि और मार्जिन कैसे काम करते हैं, और मार्क-टू-मार्केट दैनिक लाभ और हानि का नकद निपटान क्यों करता है।"
 lang: "hi"
+track: "Derivatives Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Stock & Index Futures Explained", "Lot Size, Expiry and MTM Settlement", "Futures Margin Basics"]
 ---
 
 # वायदा अनुबंध (फ्यूचर्स): लॉट, समाप्ति, मार्जिन और मार्क-टू-मार्केट
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि फ्यूचर्स अनुबंध क्या दर्शाता है, मार्जिन लीवरेज की सुविधा कैसे देता है, और दैनिक मार्क-टू-मार्केट निपटान कैसे कार्य करता है।*
 
 सुबह की चाय पर देव अपने फ़ोन की ओर संकेत करता है। "मैंने अगले महीने के निफ्टी फ्यूचर्स खरीदे थे, पर दलाल ने शाम तक खाते से नकद राशि काट ली।" तरुण अपनी चाय से दृष्टि उठाकर देखता है। "यदि अनुबंध अगले महीने समाप्त होना है, तो आज तुम्हारे खाते से नकदी क्यों जा रही है?"
 
@@ -58,6 +65,11 @@ lang: "hi"
 
 प्रत्येक नए दिन की शुरुआत पिछले दिन के अंतिम निपटान मूल्य से नए सिरे से होती है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/futures-basics.hi.svg" alt="वायदा अनुबंध (फ्यूचर्स): लॉट, समाप्ति, मार्जिन और मार्क-टू-मार्केट" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>प्रत्येक सत्र के अंत में दैनिक मार्क-टू-मार्केट (MTM) निपटान मूल्य के अंतर को कैसे चुकता करता है।</figcaption>
+</figure>
+
 - **दैनिक नकदी का घर्षण:** क्योंकि MTM निपटान हर दिन होता है, इसलिए आपकी स्थिति के विपरीत दिन के भीतर आने वाला एक अस्थायी झटका भी मार्जिन कॉल ला सकता है। इससे आपको अतिरिक्त नकदी डालने या भविष्य के किसी भी सुधार से पहले ही सौदे से बाहर कर दिए जाने के लिए विवश होना पड़ता है।
 - **बढ़ी हुई हानि:** लीवरेज दोनों दिशाओं में समान रूप से प्रभाव को बड़ा कर देता है। ₹1,00,000 के अनुबंध मूल्य पर 5% की गिरावट ₹5,000 समाप्त कर देती है, जो आपके ₹20,000 के आरंभिक मार्जिन पर सीधे 25% की हानि है।
 - **समाप्ति के साथ मूल्य का अंतर:** फ्यूचर्स अनुबंध का भाव प्रायः नकद बाज़ार भाव से थोड़ा ऊपर या नीचे रहता है। यह अंतर, जिसे वायदा-नकद अंतर (बेसिस) कहा जाता है, घटता-बढ़ता रहता है और समाप्ति पर शून्य हो जाता है।
@@ -68,34 +80,3 @@ lang: "hi"
 यदि इस फ्यूचर्स स्थिति में आज केवल 3% की गिरावट आती है, तो शाम तक मेरे जमा मार्जिन का कितना भाग समाप्त हो जाएगा?
 
 दैनिक मार्क-टू-मार्केट निपटान पूरे शेयर बाज़ार में दोनों पक्षों की सुरक्षा सुनिश्चित करता है, किंतु यह अल्पावधि के मूल्य उतार-चढ़ाव को अनुबंध धारक के लिए तुरंत वाला नकद हानि में बदल देता है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">दैनिक मार्क-टू-मार्केट चक्र</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">सौदा प्रवेश</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">खरीदार एक पूरा लॉट</tspan><tspan x="148.5" dy="17.6">(₹1,00,000 मूल्य) नियंत्रित</tspan><tspan x="148.5" dy="17.6">करने के लिए आरंभिक मार्जिन</tspan><tspan x="148.5" dy="17.6">(उदा. ₹20,000) जमा करता है।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">सत्र की समाप्ति</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">शेयर बाज़ार सभी अनुबंधों के लिए</tspan><tspan x="369.5" dy="17.6">दिन के आधिकारिक बंद निपटान</tspan><tspan x="369.5" dy="17.6">मूल्य की गणना करता है।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">MTM की गणना</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">दिन का लाभ या हानि = (आज का</tspan><tspan x="590.5" dy="17.6">बंद भाव − कल का बंद भाव) ×</tspan><tspan x="590.5" dy="17.6">लॉट आकार।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">नकद प्रवाह निपटान</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">लाभ मार्जिन खाते में जोड़ दिया</tspan><tspan x="811.5" dy="17.6">जाता है; हानि अगले सत्र के</tspan><tspan x="811.5" dy="17.6">खुलने से पहले तुरंत काट ली जाती</tspan><tspan x="811.5" dy="17.6">है।</tspan></text>
-</svg>
-
-*प्रत्येक सत्र के अंत में दैनिक मार्क-टू-मार्केट (MTM) निपटान मूल्य के अंतर को कैसे चुकता करता है।*

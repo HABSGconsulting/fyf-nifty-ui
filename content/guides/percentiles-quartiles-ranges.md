@@ -3,6 +3,11 @@ title: "Percentiles, Quartiles and Ranges"
 slug: "percentiles-quartiles-ranges"
 description: "What 'higher than 80% of the last 10 years' means, how to slice historical data into quartiles, and how to read a range of market outcomes."
 lang: "en"
+track: "Statistics for Market Data"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["10-Year Historical Percentile", "Interquartile Range (IQR)", "Ranking Today Against History"]
 ---
 
 # Percentiles, Quartiles and Ranges
@@ -59,6 +64,11 @@ To see where typical days clustered, subtract Q1 from Q3. In this example, the i
 
 A percentile tells you how rare a reading is, not how many rupees or valuation points separate it from the neighbor next door.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/percentiles-quartiles-ranges.en.svg" alt="Comparison table displaying quartile levels, illustrative P/E values, and their ranking interpretations." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How historical observations split into key benchmark levels</figcaption>
+</figure>
+
 - **Rank is not magnitude.** Moving from the 80th percentile to the 90th percentile does not mean valuations rose 10%. It only means another slice of history was crossed, even if the underlying number barely shifted.
 - **The lookback window defines the rank.** A reading that ranks at the 85th percentile over a quiet 3-year window might rank at the 55th percentile over a volatile 10-year period that included severe crashes and bubbles.
 - **History is not a ceiling.** Reaching the 95th percentile does not mean a number cannot climb higher. It only records what happened within the recorded sample, not what is possible in the future.
@@ -71,8 +81,3 @@ Tanya sips her tea. "Exactly. It tells you where today stands in the lineup, not
 When a chart highlights an extreme percentile, how long was the lookback window, and how wide is the actual numerical gap from the median?
 
 Percentile ranks provide valuable historical perspective on where today sits relative to the past, but they cannot tell you if those patterns will persist or signal whether a high ranking will revert or climb even higher.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/percentiles-quartiles-ranges.en.svg" alt="Comparison table displaying quartile levels, illustrative P/E values, and their ranking interpretations." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How historical observations split into key benchmark levels</figcaption>
-</figure>

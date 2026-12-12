@@ -3,9 +3,18 @@ title: "देशों की तुलना: आर्थिक वृद्�
 slug: "comparing-countries"
 description: "विभिन्न देशों के तुलनात्मक चार्ट में सावधानी क्यों आवश्यक है: परिभाषाएँ, विनिमय दरें और क्रय शक्ति का समायोजन।"
 lang: "hi"
+track: "Global Context"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "वैश्विक संदर्भ"
+also_covers: ["PPP vs Market Exchange Rates", "Cross-Country GDP & Inflation Caveats", "Comparing Global Macro Charts"]
 ---
 
 # देशों की तुलना: आर्थिक वृद्धि, महँगाई और क्रय शक्ति
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि सीमाओं के पार वृद्धि और महँगाई की तुलना करना सीधा क्यों नहीं होता, क्रय शक्ति समता (PPP) अर्थव्यवस्था के आकार की तुलना को कैसे बदल देती है, और किसी भी अंतरराष्ट्रीय चार्ट पर भरोसा करने से पहले कौन-से तीन प्रश्न पूछने चाहिए।*
 
 सुबह की चाय के समय, देव अपनी स्क्रीन पर दिख रहे एक आरेख पर उँगली रखता है। "इस चार्ट को देखो—डॉलर में हमारी अर्थव्यवस्था उनकी तुलना में छोटी है, किंतु हमारा उत्पादन उनसे दोगुनी गति से बढ़ रहा है।"
 
@@ -64,6 +73,11 @@ lang: "hi"
 
 क्योंकि दर्जनों देशों से मूल्य के आँकड़े एकत्र करने और उनकी पुष्टि करने में कई महीने लगते हैं, इसलिए वैश्विक तुलना के मानक प्रायः वार्षिक या छमाही आधार पर प्रकाशित होते हैं। जब भी राष्ट्रीय एजेंसियाँ अपने घरेलू आधार वर्ष को अद्यतन करती हैं या उपभोक्ता टोकरी के भार को पुनर्संतुलित करती हैं, तो पुराने आँकड़ों को भी संशोधित किया जाता है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/comparing-countries.hi.svg" alt="देशों की तुलना: आर्थिक वृद्धि, महँगाई और क्रय शक्ति" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>बाज़ार विनिमय दरों बनाम क्रय शक्ति समता (PPP) के अंतर्गत दो उदाहरणात्मक अर्थव्यवस्थाओं की तुलना।</figcaption>
+</figure>
+
 - **मुद्रा के उतार-चढ़ाव की अनदेखी।** जब किसी देश की मुद्रा अमेरिकी डॉलर के मुकाबले कमजोर होती है, तो बाज़ार दर पर उसकी अर्थव्यवस्था रातोंरात घटती हुई दिख सकती है, भले ही उसके वास्तविक कारखानों ने अधिक माल का उत्पादन किया हो।
 - **अलग-अलग आधार वर्ष।** देशों के सांख्यिकी विभाग वास्तविक वृद्धि को एक निश्चित आधार वर्ष से जोड़कर आँकते हैं। एक दशक के अंतर वाले आधार वर्षों का उपयोग करने वाले दो देशों की तुलना करने से उनकी वृद्धि की दिशा विकृत दिखती है।
 - **अनौपचारिक अर्थव्यवस्था की अनदेखी।** नकदी या अनौपचारिक उत्पादन को सभी देशों में एक समान रूप से दर्ज नहीं किया जाता, जिससे आधिकारिक सांख्यिकीय तुलनाएँ स्वाभाविक रूप से उन अर्थव्यवस्थाओं के पक्ष में झुक जाती हैं जो पूरी तरह औपचारिक हैं।
@@ -76,23 +90,3 @@ lang: "hi"
 जब दो देशों को किसी चार्ट पर आमने-सामने रखा जाता है, तो क्या उनकी तुलना वैश्विक बाज़ार की शक्ति पर की जा रही है या स्थानीय क्रय शक्ति की वास्तविकता पर?
 
 यद्यपि देशों की रैंकिंग जटिल राष्ट्रों को एक ही संख्या में समेट देती है, किंतु यह कभी नहीं बता सकती कि देश के भीतर धन का बँटवारा कैसा है या किसी साधारण परिवार का दैनिक जीवन कितना सहज है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">बाज़ार दरें बनाम PPP उत्पादन (उदाहरणात्मक सूचकांक)</tspan></text>
-  
-<text x="332.0" y="151.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">उन्नत अर्थव्यवस्था (बाज़ार)</tspan></text>
-  <rect x="348.0" y="132.2" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="151.2" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">100</tspan></text>
-  <text x="332.0" y="249.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">विकासशील अर्थव्यवस्था (बाज़ार)</tspan></text>
-  <rect x="348.0" y="230.8" width="168.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="526.0" y="249.8" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="526.0" dy="0.0">35</tspan></text>
-  <text x="332.0" y="348.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">उन्नत अर्थव्यवस्था (PPP)</tspan></text>
-  <rect x="348.0" y="329.2" width="480.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="838.0" y="348.2" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">100</tspan></text>
-  <text x="332.0" y="446.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">विकासशील अर्थव्यवस्था (PPP)</tspan></text>
-  <rect x="348.0" y="427.8" width="360.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="718.0" y="446.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="718.0" dy="0.0">75</tspan></text>
-</svg>
-
-*बाज़ार विनिमय दरों बनाम क्रय शक्ति समता (PPP) के अंतर्गत दो उदाहरणात्मक अर्थव्यवस्थाओं की तुलना।*

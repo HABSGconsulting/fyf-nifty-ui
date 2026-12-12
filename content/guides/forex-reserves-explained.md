@@ -3,6 +3,13 @@ title: "Forex Reserves: What They Are For"
 slug: "forex-reserves-explained"
 description: "What foreign exchange reserves hold, why headline totals swing without active trading, and how import cover gauges external resilience."
 lang: "en"
+track: "Rupee and External Sector"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Currency"
+also_covers: ["RBI Foreign Exchange Reserves", "Import Cover in Months", "Valuation Changes in Reserves"]
 ---
 
 # Forex Reserves: What They Are For
@@ -58,6 +65,11 @@ If a country imports an illustrative $50 billion of goods every month and holds 
 
 **The Reserve Bank of India publishes the official reserve data weekly in its Weekly Statistical Supplement.** The data represents the position as of the preceding Friday, released on Friday evening with a one-week reporting lag. Routine revisions occur as definitive custody statements arrive from overseas depository institutions. Annual balance-sheet disclosures provide the deeper accounting breakdown between operational currency purchases and balance-sheet revaluations.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/forex-reserves-explained.en.svg" alt="Hub and spoke diagram showing the four components of foreign exchange reserves: FCA, Gold, SDR, and RTP." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Components comprising a nation&#x27;s external emergency buffer</figcaption>
+</figure>
+
 - **Intervention vs revaluation.** A headline rise does not prove the central bank absorbed dollars to suppress currency strength, nor does a decline prove it sold dollars to defend the exchange rate.
 - **Gross vs net reserves.** The headline shows gross assets, omitting forward-market commitments where the central bank has promised to deliver foreign currency at a future date.
 - **Opportunity cost.** Reserves parked in low-yielding overseas sovereign bills generate modest returns while the central bank pays domestic interest on the bonds issued to sterilise those inflows.
@@ -68,8 +80,3 @@ If a country imports an illustrative $50 billion of goods every month and holds 
 When reserves rise or fall, did the central bank actually enter the market, or did exchange rates and gold prices simply move the ledger?
 
 Forex reserve totals show the size of an external liquidity shield at prevailing market exchange rates, but they cannot predict future currency direction or substitute for durable trade competitiveness.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/forex-reserves-explained.en.svg" alt="Hub and spoke diagram showing the four components of foreign exchange reserves: FCA, Gold, SDR, and RTP." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Components comprising a nation&#x27;s external emergency buffer</figcaption>
-</figure>

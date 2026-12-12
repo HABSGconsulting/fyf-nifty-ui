@@ -3,6 +3,13 @@ title: "Food Prices and the Monsoon: Why Vegetables Move the Headline"
 slug: "food-inflation-and-monsoon"
 description: "How monsoon rainfall and crop supply shocks swing perishable food prices, and why food's large share in the CPI basket drives headline inflation."
 lang: "en"
+track: "Inflation"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Inflation"
+also_covers: ["Vegetable & Crop Price Shocks", "Food Weight in India CPI Basket", "Monsoon Impact on Inflation"]
 ---
 
 # Food Prices and the Monsoon: Why Vegetables Move the Headline
@@ -58,6 +65,11 @@ Food generated 4.5 points out of the total 5.6% headline print, accounting for a
 
 *For the curious: central banks often monitor "core inflation"—which strips out volatile food and fuel components—to observe whether underlying industrial demand and wages are heating up.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/food-inflation-and-monsoon.en.svg" alt="Pie breakdown of India&#x27;s CPI basket showing food and beverages at 45 percent and non-food items at 55 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Food and beverages command nearly half of India&#x27;s inflation index</figcaption>
+</figure>
+
 - **Volatility masquerading as permanent debasement.** A spike in vegetable prices reflects a temporary supply shock, not a permanent debasement of currency purchasing power.
 - **National averages obscuring regional monsoons.** Rains do not fall evenly across states. A headline food index averages surplus producing zones with flood-hit deficit pockets, masking stark local variations.
 - **Base effects creating phantom relief.** When food prices surge in one year and stay high the next year, measured year-on-year inflation drops to zero even though groceries remain costly in absolute rupees.
@@ -68,8 +80,3 @@ Dev looks back at the table on his screen. "So when tomatoes spike, forty-five p
 When headline inflation spikes after a stormy month, did long-term living costs rise, or did the monsoon merely delay the vegetable trucks?
 
 Food weight explains why erratic weather drives sudden headline inflation surges, but it cannot predict whether a supply shock will dissipate with the next harvest or spill into broader wages and transport costs.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/food-inflation-and-monsoon.en.svg" alt="Pie breakdown of India&#x27;s CPI basket showing food and beverages at 45 percent and non-food items at 55 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Food and beverages command nearly half of India&#x27;s inflation index</figcaption>
-</figure>

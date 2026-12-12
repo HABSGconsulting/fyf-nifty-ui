@@ -3,6 +3,11 @@ title: "Passive Funds and ETFs: Tracking an Index"
 slug: "passive-funds-and-etfs"
 description: "How index funds and ETFs mirror a benchmark, how they differ in trading and structure, and what tracking error reveals about replication quality."
 lang: "en"
+track: "Mutual Fund Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Index Funds vs ETFs in India", "Tracking Error and Tracking Difference", "Low-Cost Passive Investing"]
 ---
 
 # Passive Funds and ETFs: Tracking an Index
@@ -48,6 +53,11 @@ An ETF trades on the stock exchange during market hours just like an individual 
 
 Three structural forces cause these gaps. First, the total expense ratio deducted daily by the fund house creates a steady drag. Second, funds must hold a small cushion of cash to handle sudden investor redemptions, leaving a tiny fraction uninvested during market rallies. Third, when the underlying index rebalances, buying and selling constituent shares incurs unavoidable transaction costs and price friction.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/passive-funds-and-etfs.en.svg" alt="Comparison of Index Funds and ETFs across purchase channel, account needed, pricing, and execution cost." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Key structural differences between passive investment vehicles</figcaption>
+</figure>
+
 - **Zero tracking error is impossible.** Deducting even a minimal annual management fee guarantees that a passive fund will deliver less than its gross index over time.
 - **ETF screen prices can detach from NAV.** In thinly traded ETFs, the real-time bid-ask quote on the exchange can sit above or below the actual value of underlying shares, creating unexpected entry or exit costs.
 - **Low cost does not mean low volatility.** A low-cost index vehicle simply removes manager risk; it absorbs every single drop and spike of the broader equity market with zero shielding.
@@ -57,33 +67,3 @@ Dev glances back at his screen. "So the index fund gives me simple end-of-day NA
 When picking a passive vehicle, is the real drag coming from the stated expense ratio or from the invisible friction of tracking difference and trading spreads?
 
 Passive funds replicate the broad market cheaply and transparently, but they leave your capital fully exposed to systemic downturns while steadily lagging the benchmark by the cost of running the fund.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Index Funds vs ETFs Comparison</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Side A</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Trading Mechanism: End-of-day single NAV</tspan><tspan x="90.0" dy="18.9">from fund house</tspan></text>
-  <circle cx="76.0" cy="237.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Account Requirement: Standard mutual fund</tspan><tspan x="90.0" dy="18.9">folio (no demat needed)</tspan></text>
-  <circle cx="76.0" cy="295.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Hidden Friction: Cash buffer drag and</tspan><tspan x="90.0" dy="18.9">standard exit loads</tspan></text>
-  <circle cx="76.0" cy="353.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Systematic SIP: Seamless rupee-based</tspan><tspan x="90.0" dy="18.9">recurring debits</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Side B</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Trading Mechanism: Intraday exchange</tspan><tspan x="530.0" dy="18.9">trading at market price</tspan></text>
-  <circle cx="516.0" cy="237.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Account Requirement: Demat and trading</tspan><tspan x="530.0" dy="18.9">account required</tspan></text>
-  <circle cx="516.0" cy="295.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Hidden Friction: Bid-ask spread and broker</tspan><tspan x="530.0" dy="18.9">commissions</tspan></text>
-  <circle cx="516.0" cy="353.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Systematic SIP: Requires broker-specific</tspan><tspan x="530.0" dy="18.9">stock SIPs in whole units</tspan></text>
-</svg>
-
-*Comparing structural mechanics between Index Funds and ETFs.*

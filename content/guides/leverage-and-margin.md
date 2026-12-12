@@ -3,6 +3,11 @@ title: "Leverage and Margin: Why Small Deposits Create Big Exposure"
 slug: "leverage-and-margin"
 description: "How a small cash deposit lets you control a much larger asset, why leverage multiplies both gains and losses, and how a margin call works."
 lang: "en"
+track: "Derivatives Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Margin Trading & Exposure", "How Leverage Magnifies Losses", "Margin Calls Explained"]
 ---
 
 # Leverage and Margin: Why Small Deposits Create Big Exposure
@@ -56,6 +61,11 @@ If you do not wire the funds quickly, the broker does not wait. They automatical
 
 *For the curious: in exchange-traded derivatives, accounts are settled every single day through a process known as mark-to-market. Profits are credited and losses are deducted from your cash balance at the close of each trading session.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/leverage-and-margin.en.svg" alt="Comparison table illustrating returns and losses on 100000 cash versus 20000 margin with 5x leverage under a 10 percent move." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Impact of a 10% move on cash capital versus 5x margin</figcaption>
+</figure>
+
 - **Asymmetric recovery math.** If a 5× leveraged position loses 50% of its margin, your cash drops from ₹20,000 to ₹10,000. To get back to ₹20,000, your remaining capital must now double (+100%), requiring a massive move in the underlying asset.
 - **Gap risk and slippage.** In sharp market drops, prices can leap past your liquidation point before an automatic stop-loss or broker sale executes. You can end up owing more than your initial deposit.
 - **Borrowing costs.** Margin is borrowed exposure. Financing charges, interest rates, and rollover fees silently chip away at your capital every day you keep a leveraged position open.
@@ -70,8 +80,3 @@ Dev closes his trading app. "The deposit is small, but the risk is full-sized."
 If this asset drops 10% or 15% before going where I expect, do I have enough cash cushion to survive the margin call?
 
 Leverage magnifies percentage outcomes symmetrically, meaning it cannot improve your analytical accuracy and drastically reduces your room to be temporarily wrong.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/leverage-and-margin.en.svg" alt="Comparison table illustrating returns and losses on 100000 cash versus 20000 margin with 5x leverage under a 10 percent move." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Impact of a 10% move on cash capital versus 5x margin</figcaption>
-</figure>

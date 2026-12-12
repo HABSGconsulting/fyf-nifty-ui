@@ -3,9 +3,18 @@ title: "पूर्वानुमान बनाम आँकड़े: प�
 slug: "reading-outlooks-and-forecasts"
 description: "शोध रिपोर्टों और निवेशक प्रस्तुतियों में अंकेक्षित तथ्यों, प्रबंधन की मान्यताओं और लक्षित पूर्वानुमानों को अलग करने की विधि।"
 lang: "hi"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "ज्ञान संग्रह"
+also_covers: ["Facts vs Assumptions in Market Outlooks", "Reading AMC & Research Presentations", "Questioning Consensus Forecasts"]
 ---
 
 # पूर्वानुमान बनाम आँकड़े: परिदृश्य रिपोर्ट या निवेशक प्रस्तुति कैसे पढ़ें
+
+*इस मार्गदर्शिका के अंत तक, आप दर्ज ऐतिहासिक तथ्यों को भविष्योन्मुखी मान्यताओं से अलग करना और किसी भी वित्तीय अनुमान की जाँच करना सीख जाएँगे।*
 
 दोपहर की चाय के समय करन अपने लैपटॉप स्क्रीन पर बीस पन्नों की एक चमचमाती बाज़ार परिदृश्य रिपोर्ट की ओर संकेत करता है। "इस ब्रोकरेज रिपोर्ट को देखो," वह कहता है। "वे अगले वर्ष आय में 18% वृद्धि का अनुमान लगा रहे हैं।" देव एक घूँट लेता है और कीबोर्ड दबाता है। "मुझे अंतिम पृष्ठ दिखाओ। क्या यह अंकेक्षित परिणाम है या किसी की इच्छाओं की सूची?"
 
@@ -59,6 +68,11 @@ lang: "hi"
 
 जब कोई प्रस्तुति किसी बहुत बड़े परिणाम का पूर्वानुमान लगाती है, तो देखें कि व्यापक बाज़ार में ऐसा परिणाम कितनी बार घटित होता है। यदि कोई उद्योग सामान्यतः प्रति वर्ष 8% की दर से बढ़ता है, तो 25% वार्षिक विस्तार का दावा करने वाली प्रस्तुति के लिए केवल आशावादी शब्दों की नहीं, बल्कि असाधारण संरचनात्मक लाभों की आवश्यकता होती है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-outlooks-and-forecasts.hi.svg" alt="पूर्वानुमान बनाम आँकड़े: परिदृश्य रिपोर्ट या निवेशक प्रस्तुति कैसे पढ़ें" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>किसी भी भविष्योन्मुखी बाज़ार रिपोर्ट में मिलने वाली तीन स्पष्ट परतें।</figcaption>
+</figure>
+
 - **शुद्धता का भ्रम।** किसी लक्ष्य संख्या को दशमलव के दो अंकों तक लिखना निश्चितता का ऐसा भ्रम उत्पन्न करता है जहाँ केवल व्यापक विस्तार ही संभव होता है।
 - **बारीक अक्षरों में मान्यताओं को छिपाना।** आक्रामक अनुमान प्रायः अत्यंत असामान्य पृष्ठभूमि स्थितियों पर निर्भर होते हैं—जैसे कि वस्तुओं के सर्वकालिक न्यूनतम मूल्य—जो पाद-टिप्पणियों के बारीक अक्षरों में दबे होते हैं।
 - **अध्ययनों में बचे हुओं को देखने की भूल।** प्रस्तुतियाँ प्रायः अपने पुराने सफल अनुमानों को तो सामने रखती हैं, किंतु उन पुराने पूर्वानुमानों को चुपचाप हटा देती हैं जो पूर्णतः असत्य सिद्ध हुए थे।
@@ -69,28 +83,3 @@ lang: "hi"
 इस अनुमान के वास्तव में सच होने के लिए कौन-सी विशेष मान्यता का सत्य सिद्ध होना आवश्यक है?
 
 एक परिदृश्य रिपोर्ट चुनी गई मान्यताओं पर निर्मित विश्लेषणात्मक ढाँचा मात्र है, अनिश्चित वित्तीय भविष्य का कोई विश्वसनीय पूर्व-दर्शन नहीं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">प्रस्तुति की तीन परतें</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">जो घटित हुआ उसे केवल अनुमानित बातों से अलग करना</tspan></text>
-<rect x="52.0" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="185.3" cy="192.1" r="18" fill="#0F766E"/>
-  <text x="185.3" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">अंकेक्षित तथ्य</tspan></text>
-  <text x="185.3" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">वैधानिक प्रकटीकरण और आधिकारिक आर्थिक</tspan><tspan x="185.3" dy="17.6">रिपोर्टों द्वारा सत्यापित ऐतिहासिक आँकड़े।</tspan></text>
-  <line x1="322.7" y1="309.1" x2="332.7" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,303.1 L 342.7,309.1 L 332.7,315.1 Z" fill="#64748B"/>
-  <rect x="346.7" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="480.0" cy="192.1" r="18" fill="#C2410C"/>
-  <text x="480.0" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">मान्यताएँ</tspan></text>
-  <text x="480.0" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">लागत, नीति और बाज़ार वृद्धि के संबंध में</tspan><tspan x="480.0" dy="17.6">अप्रमाणित आधारभूत स्थितियाँ।</tspan></text>
-  <line x1="617.3" y1="309.1" x2="627.3" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,303.1 L 637.3,309.1 L 627.3,315.1 Z" fill="#64748B"/>
-  <rect x="641.3" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="774.7" cy="192.1" r="18" fill="#3730A3"/>
-  <text x="774.7" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">परिणामी पूर्वानुमान</tspan></text>
-  <text x="774.7" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">गणना की गई अंतिम संख्याएँ जो अंतर्निहित</tspan><tspan x="774.7" dy="17.6">मान्यताओं के बदलते ही ढह जाती हैं।</tspan></text>
-</svg>
-
-*किसी भी भविष्योन्मुखी बाज़ार रिपोर्ट में मिलने वाली तीन स्पष्ट परतें।*

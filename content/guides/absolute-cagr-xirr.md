@@ -2,13 +2,14 @@
 title: "How to Read a Return: Absolute, CAGR and XIRR"
 slug: "absolute-cagr-xirr"
 description: "Why the same rupee outcome can be quoted as Absolute Return, CAGR, or XIRR, and how to match the right return measure to the way your money went in."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/absolute-cagr-xirr/"
 track: "Foundations"
-terminal_section: "Trailing returns"
-terminal_anchor: "/#returnsGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "core"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#returnsGrid"
+terminal_section: "Trailing returns"
 prerequisites: ["percent-percentage-points-basis-points", "simple-vs-compound-interest", "time-value-of-money"]
 also_covers: ["Point-to-Point Return vs Annualised Return", "SIP Return Calculation (XIRR)", "Compounded Annual Growth Rate"]
 ---
@@ -35,12 +36,10 @@ Absolute return counts the distance. CAGR and XIRR check the watch.
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">Choosing the right return metric based on holding period and cash flow timing.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/absolute-cagr-xirr.en.svg" alt="Comparison of when to use Absolute Return, CAGR, and XIRR based on holding period and cash flow timing." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Match your return metric to cash flows and time horizon</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## One Lump Sum
 
@@ -115,8 +114,3 @@ Then Meera asks her uncle: "Did it all go in at once?" "Over four years," he say
 
 - **Related Guides:** [Rolling Returns and SIP XIRR](/guides/rolling-returns-and-sip-xirr/) · [Real Returns: What Inflation Does to ₹1 Lakh](/guides/real-returns-inflation/)
 - **Glossary Terms:** [Absolute Return](/glossary/#absolute-return) · [CAGR](/glossary/#cagr) · [XIRR](/glossary/#xirr)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/absolute-cagr-xirr.en.svg" alt="Comparison of when to use Absolute Return, CAGR, and XIRR based on holding period and cash flow timing." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Match your return metric to cash flows and time horizon</figcaption>
-</figure>

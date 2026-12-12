@@ -3,6 +3,11 @@ title: "Average, Median and Mode: Which ‘Typical’ Do You Mean?"
 slug: "average-median-mode"
 description: "Three ways to describe a typical value, how extreme outliers pull the arithmetic mean, and when the median gives a truer picture."
 lang: "en"
+track: "Numbers and the Maths of Money"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Mean vs Median in Finance", "When Averages Mislead", "Typical Value in Skewed Data"]
 ---
 
 # Average, Median and Mode: Which ‘Typical’ Do You Mean?
@@ -65,6 +70,11 @@ Money, however, has a hard floor at zero and an unbounded ceiling. One company i
 
 But if you want to know what a representative resident actually experiences, the median is indispensable. It ignores whether Resident 5 earns ₹4,40,000 or ₹44,00,000—the median remains ₹40,000 either way.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/average-median-mode.en.svg" alt="Comparison of monthly income metrics showing how the mean reaches 120000 rupees while the median and mode remain at 40000 rupees." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How one extreme outlier skews the arithmetic mean vs median</figcaption>
+</figure>
+
 - **Skewed financial ratios.** When tracking index valuation, a handful of loss-making or ultra-expensive firms can distort the arithmetic average P/E. A median P/E protects against these isolated distortions.
 - **Bimodal splits.** If half a class scores 20% and the other half scores 90%, the average score is 55%. Yet not a single student actually scored near 55%. The mean invents a middle that nobody lives in.
 - **Zero dispersion context.** A median of ₹50,000 could describe five people earning exactly ₹50,000, or people earning ₹10,000, ₹20,000, ₹50,000, ₹90,000, and ₹5,00,000. A single summary number never reveals the width of the spread underneath.
@@ -78,8 +88,3 @@ Priya nods. "Now everyone sees both truths: the total wealth in the building, an
 When someone quotes an average, did a few extreme outliers build that number, and what does the median say instead?
 
 While summary numbers conveniently compress disparate lives or market data into a single digit that reveals the centre of gravity, they cannot tell you whether anyone inside that group actually resembles the average.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/average-median-mode.en.svg" alt="Comparison of monthly income metrics showing how the mean reaches 120000 rupees while the median and mode remain at 40000 rupees." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How one extreme outlier skews the arithmetic mean vs median</figcaption>
-</figure>

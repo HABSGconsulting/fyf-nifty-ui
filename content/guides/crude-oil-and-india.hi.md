@@ -3,9 +3,18 @@ title: "कच्चा तेल और भारत: आयात बिल, �
 slug: "crude-oil-and-india"
 description: "वैश्विक कच्चे तेल की कीमतें भारत के आयात बिल, रुपये की विनिमय दर और घरेलू महँगाई को कैसे प्रभावित करती हैं।"
 lang: "hi"
+track: "Rupee and External Sector"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "मुद्रा विनिमय"
+also_covers: ["Brent Crude Impact on India", "Oil Import Bill & Current Account", "Crude Prices, Inflation and the Rupee"]
 ---
 
 # कच्चा तेल और भारत: आयात बिल, महँगाई और रुपया
+
+*इस गाइड के अंत तक, आप समझ जाएँगे कि कच्चा तेल भारत के आयात बिल को कैसे बढ़ाता है, रुपये पर दबाव क्यों डालता है, और आम उपभोक्ता तक महँगाई के रूप में कैसे पहुँचता है।*
 
 देव पेट्रोल पंप पर कतार में खड़े होकर अपने फोन पर समाचार देखता है। "आज अंतरराष्ट्रीय बाज़ार में कच्चा तेल दस डॉलर प्रति बैरल बढ़ गया," वह कहता है। "कल से पेट्रोल-डीजल के दाम फिर भागेंगे।"
 
@@ -58,6 +67,11 @@ lang: "hi"
 
 कर प्रायः एक सुरक्षा कवच की तरह काम करते हैं। जब वैश्विक कच्चे तेल के दाम गिरते हैं, तो केंद्र या राज्य सरकारें पूरी गिरावट का लाभ उपभोक्ताओं को देने के बजाय राजस्व जुटाने के लिए कर बढ़ा सकती हैं। इसके विपरीत, जब कीमतें बहुत अधिक बढ़ जाती हैं, तो सरकारें कर घटा सकती हैं या सरकारी तेल कंपनियाँ उपभोक्ताओं को बचाने के लिए अस्थायी घाटा खुद झेल लेती हैं। यही कारण है कि ब्रेंट क्रूड में 10% की बढ़त का अर्थ पंप पर सीधे 10% की बढ़त नहीं होता।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/crude-oil-and-india.hi.svg" alt="कच्चा तेल और भारत: आयात बिल, महँगाई और रुपया" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>अंतरराष्ट्रीय कच्चे तेल की कीमतों में उछाल भारतीय अर्थव्यवस्था में कैसे फैलता है।</figcaption>
+</figure>
+
 - **पूँजी प्रवाह तेल के प्रभाव को दबा सकता है।** तेल आयात बिल बढ़ने से रुपया तभी कमजोर होता है जब अन्य विदेशी पूँजी प्रवाह इसकी भरपाई न कर रहे हों। दृढ़ विदेशी संस्थागत निवेश, विदेशों से आने वाला धन या बाहरी वाणिज्यिक उधार कच्चे तेल के उछाल के बावजूद रुपये को स्थिर रख सकते हैं।
 - **भारत परिष्कृत पेट्रोलियम उत्पादों का निर्यात भी करता है।** भारत कच्चा तेल आयात करता है, किंतु उसका विशाल रिफाइनरी क्षेत्र डीजल और विमान ईंधन जैसे परिष्कृत उत्पादों का बड़ा निर्यातक भी है। रिफाइनिंग लाभ बढ़ने से कच्चे तेल के आयात बिल का बोझ कुछ कम हो जाता है।
 - **पंप पर भाव स्थिर रहने का अर्थ शून्य प्रभाव नहीं है।** यदि कच्चे तेल के बढ़ने पर खुदरा दाम स्थिर रखे जाते हैं, तो वित्तीय बोझ केवल घरेलू बजट से हटकर तेल कंपनियों के बहीखाते या सरकारी सब्सिडी पर चला जाता है।
@@ -70,34 +84,3 @@ lang: "hi"
 जब वैश्विक कच्चा तेल चढ़ता है, तो बढ़ी हुई लागत का बोझ खुदरा पंप कीमतों, सरकारी कर राजस्व, या रुपये की विनिमय दर में से कौन उठा रहा है?
 
 इंडियन क्रूड बास्केट पर दृष्टि रखने से बाहरी व्यापार के दबाव और डॉलर की माँग को समझा जा सकता है, किंतु यह पहले से नहीं बताया जा सकता कि सरकार, रिज़र्व बैंक और तेल कंपनियाँ इस बोझ को सब्सिडी, कर और आम जनता के बीच किस तरह बाँटेंगी।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">क्रूड मूल्य संचरण के मार्ग</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">वैश्विक कच्चे तेल में</tspan><tspan x="148.5" dy="20.5">उछाल</tspan></text>
-  
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">डॉलर की माँग में वृद्धि</tspan></text>
-  
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">मुद्रा और घाटे पर दबाव</tspan></text>
-  
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">अप्रत्यक्ष महँगाई</tspan></text>
-  
-</svg>
-
-*अंतरराष्ट्रीय कच्चे तेल की कीमतों में उछाल भारतीय अर्थव्यवस्था में कैसे फैलता है।*

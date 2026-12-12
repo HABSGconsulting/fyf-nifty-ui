@@ -2,13 +2,14 @@
 title: "The Denominator Trap: What the FTSE 100 Teaches About Trailing P/E (Part 2 of 2)"
 slug: "pe-denominator-trap"
 description: "Why a P/E can shoot up without prices rising, how falling earnings create that, and why P/B and dividend yield belong beside it, using the FTSE 100 in 2020."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/pe-denominator-trap/"
 track: "Valuation"
-terminal_section: "Valuation Context"
-terminal_anchor: "/#valuationPanel"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#valuationPanel"
+terminal_section: "Valuation Context"
 prerequisites: ["nifty-pe-march-2021-shift"]
 also_covers: ["P/B and Other Valuation Ratios"]
 ---
@@ -29,12 +30,10 @@ Dhruv sees a headline: "Valuations hit a record high" (*a hypothetical headline*
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">In 2020, the FTSE 100 fell 14% while earnings collapsed by 90%, causing the trailing P/E ratio to artificially shoot up to roughly 170.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/pe-denominator-trap.en.svg" alt="FTSE 100 in 2020: index price fell 14% while earnings crashed 90%, causing trailing P/E to artificially spike." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Prices fell slightly while earnings collapsed, blowing up the trailing P/E</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## The FTSE 100 in 2020
 
@@ -104,8 +103,3 @@ Ira nods. "The headline told us the ratio rose. It didn't say which side of the 
 
 - **Related Guides:** [The March 2021 Shift: Why Apples-to-Apples NIFTY P/E Starts Here (Part 1 of 2)](/guides/nifty-pe-march-2021-shift/) · [Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts](/guides/bogle-return-decomposition/)
 - **Glossary Terms:** [P/E Ratio](/glossary/#pe-ratio) · [P/B Ratio](/glossary/#pb-ratio) · [Dividend Yield](/glossary/#dividend-yield)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/pe-denominator-trap.en.svg" alt="FTSE 100 in 2020: index price fell 14% while earnings crashed 90%, causing trailing P/E to artificially spike." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Prices fell slightly while earnings collapsed, blowing up the trailing P/E</figcaption>
-</figure>

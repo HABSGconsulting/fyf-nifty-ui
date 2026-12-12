@@ -3,6 +3,13 @@ title: "How Rate Changes Reach Debt Mutual Funds: Accrual, Duration and Price"
 slug: "rates-and-debt-funds"
 description: "How interest rate movements flow into debt mutual funds, how accrual balances duration, and why bond prices fall when yields rise."
 lang: "en"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Yield curve, Rates"
+also_covers: ["Accrual vs Duration Strategy", "How RBI Rate Moves Affect Debt Funds", "Debt Fund NAV Sensitivity"]
 ---
 
 # How Rate Changes Reach Debt Mutual Funds: Accrual, Duration and Price
@@ -62,6 +69,11 @@ Suppose you allocate ₹10,000 across a debt fund category with a 6.0% starting 
 
 The initial rate hike inflicts an immediate paper markdown of ₹400. However, the portfolio continues earning its underlying coupon, generating ₹600 over the year. The accrual gradually cushions the price blow.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rates-and-debt-funds.en.svg" alt="Comparison of coupon accrual and duration price changes in debt mutual funds." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How accrual and duration drive returns differently</figcaption>
+</figure>
+
 - **Policy rates vs market yields.** The RBI sets the overnight repo rate, but market yields on 5-year or 10-year bonds move months ahead based on forward expectations. By the time a rate cut is officially announced, market bond prices have often already absorbed the move.
 - **Credit risk is not duration risk.** A debt category offering an unusually high yield often takes on credit risk rather than high duration. Default risk or a credit rating downgrade will drag an NAV down regardless of rate cuts.
 - **Yield to Maturity (YTM) is not a locked return.** YTM is a portfolio snapshot assuming all bonds are held until maturity and all coupons are reinvested at that same rate.
@@ -72,8 +84,3 @@ Varun checks his debt fund category factsheet on his phone. "Average maturity is
 Is my debt fund category relying on daily coupon accrual, or is its return riding on market interest rate moves?
 
 A debt fund's duration reveals how sharply its NAV will react to yield shifts today, but it cannot predict which direction interest rates or credit ratings will move tomorrow.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/rates-and-debt-funds.en.svg" alt="Comparison of coupon accrual and duration price changes as the two return drivers in debt mutual funds." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How accrual and duration shape fund NAVs</figcaption>
-</figure>

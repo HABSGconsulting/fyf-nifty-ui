@@ -3,6 +3,13 @@ title: "Demat Accounts Are Not Investors: Duplicates, Dormant Accounts and Activ
 slug: "demat-accounts-vs-investors"
 description: "Why demat counts rise faster than the number of individual investors, how duplicates and dormancy distort headlines, and how to measure real market participation."
 lang: "en"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Investor participation"
+also_covers: ["NSDL & CDSL Demat Account Counts", "Duplicate & Dormant Demat Accounts", "Active vs Total Demat Users"]
 ---
 
 # Demat Accounts Are Not Investors: Duplicates, Dormant Accounts and Active Users
@@ -53,6 +60,11 @@ When mutual fund industry releases announce record folio additions, the same dup
 
 These monthly releases report gross openings and cumulative totals. Closures are subtracted, but inactive or zero-balance accounts remain on the ledger indefinitely until an investor explicitly pays fees or files a formal closure request. Separately, stock exchanges report active client counts based on Unique Client Codes (UCC) that traded at least once in the trailing twelve months, providing a truer snapshot of active retail engagement.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/demat-accounts-vs-investors.en.svg" alt="Funnel showing drop from 100 total demat accounts to 60 unique PANs, 40 funded, 25 annual active, and 12 monthly active." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Drop-off per 100 opened demat accounts</figcaption>
+</figure>
+
 - **Cumulative inertia.** Demat numbers almost never shrink rapidly because opening an account takes five minutes on an app, but formally closing one requires clearing balances and submitting signed requests.
 - **App-switching inflation.** An active investor moving from an older full-service broker to a low-cost discount broker adds a new account without adding a new investor to the country.
 - **Zero-balance dormancy.** Millions of accounts opened for single initial public offerings (IPOs) sit entirely empty once shares are sold or allotment fails.
@@ -63,8 +75,3 @@ Meera points at the headline on Dev's phone. "If you have two broker apps and I 
 When a headline celebrates record demat growth, are you looking at accounts, unique citizens, or active traders?
 
 While demat account counts show how easily platforms can onboard users, they cannot reveal how many households hold meaningful wealth in the market or whether new users will stay after their first downturn.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/demat-accounts-vs-investors.en.svg" alt="Comparison bar chart illustrating drop-off from 100 total accounts to 60 unique PANs, 40 funded, 25 yearly active, and 12 monthly active." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Illustrative drop-off per 100 opened accounts</figcaption>
-</figure>

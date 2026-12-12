@@ -3,6 +3,13 @@ title: "Inflation, Rates and Growth: How the Three Dials Interact"
 slug: "inflation-rates-growth-dials"
 description: "Understand how inflation, interest rates, and economic growth interact as economic dials, using history as a descriptive lens rather than a mechanical forecast."
 lang: "en"
+track: "Putting It Together"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Snapshot strip"
+also_covers: ["Macro Trilemma: Inflation, Rates & Growth", "How Policy Rates Interact With Growth", "Reading Economy Dials Together"]
 ---
 
 # Inflation, Rates and Growth: How the Three Dials Interact
@@ -49,6 +56,11 @@ External shocks can also disrupt the classic playbook. If inflation surges becau
 
 Meanwhile, the benchmark policy rate (the repo rate) is set by the Reserve Bank of India’s (RBI) six-member Monetary Policy Committee (MPC). The MPC meets bi-monthly to review growth projections and inflation prints, issuing a formal policy resolution and voting record. Because inflation figures are monthly, GDP is quarterly, and policy meetings occur on a distinct bi-monthly cycle, observers are always reading different indicators across staggered time horizons.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/inflation-rates-growth-dials.en.svg" alt="Comparison of annual interest on a 10 lakh loan across easy, neutral, and tight monetary policy environments." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How policy shifts alter borrowing costs across economic cycles</figcaption>
+</figure>
+
 - **Mechanical thinking ignores policy lags.** Raising or lowering rates takes between two and four quarters to noticeably alter consumer demand or corporate hiring decisions.
 - **Supply shocks defy monetary tools.** When vegetable supplies plunge or shipping routes clog, higher borrowing rates cannot manufacture replacement goods overnight.
 - **Headline metrics mask domestic divergence.** Robust headline GDP growth can coincide with subdued rural wage gains or uneven consumer discretionary spending across distinct household income tiers.
@@ -59,8 +71,3 @@ Radhika finishes her tea as the office crowd filters inside. "Think of rates lik
 When you read about a policy rate decision, are you watching the immediate headline or the months-long chain reaction through borrowing costs?
 
 Historical interactions between inflation, interest rates, and growth explain how economic levers press against each other, but they cannot provide an exact formula for future market outcomes.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/inflation-rates-growth-dials.en.svg" alt="Comparison of annual interest on a 10 lakh loan across easy, neutral, and tight monetary policy environments." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How policy shifts alter borrowing costs across economic cycles</figcaption>
-</figure>

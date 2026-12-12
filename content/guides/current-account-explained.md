@@ -3,6 +3,13 @@ title: "Current Account and Balance of Payments in Plain Words"
 slug: "current-account-explained"
 description: "How a country tracks its income and spending with the world, what a current account deficit means, and how capital flows fund the difference."
 lang: "en"
+track: "Rupee and External Sector"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Currency"
+also_covers: ["Current Account Deficit (CAD)", "Balance of Payments (BoP) Basics", "Capital Account & Remittances"]
 ---
 
 # Current Account and Balance of Payments in Plain Words
@@ -57,6 +64,11 @@ When foreign firms build local plants (Foreign Direct Investment) or buy domesti
 
 **In India, the Balance of Payments data is compiled and released by the Reserve Bank of India (RBI).** The central bank publishes these figures quarterly, usually with a lag of roughly two to three months after the quarter ends. The RBI gathers raw inputs from Directorate General of Commercial Intelligence and Statistics (DGCI&S) customs merchandise trade data, authorised foreign exchange dealer banks, and regulatory reporting on foreign investment. Preliminary quarterly numbers are routinely revised in subsequent releases as updated banking statements and reconciled shipping documents arrive.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/current-account-explained.en.svg" alt="Waterfall chart starting with a 60 billion dollar trade deficit, adding 35 billion in services and 15 billion in remittances to reach a 10 billion deficit." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Merchandise deficit is cushioned by services and remittances</figcaption>
+</figure>
+
 - **A deficit is not automatically bad.** A developing economy importing modern capital goods, industrial machinery, and energy to build highways and factories often runs a current account deficit. If the spending boosts productive capacity, it can be paid back sustainably.
 - **The mix of financing matters more than the headline gap.** A deficit funded by long-term foreign direct investment is stable because factories cannot easily flee overnight. A deficit funded by hot portfolio money or short-term foreign debt is vulnerable to sudden reversals when global sentiment turns.
 - **Surpluses are not pure triumphs.** An economy running a persistent current account surplus may simply suffer from weak domestic consumption or low internal investment, exporting its excess savings abroad instead of using them at home.
@@ -67,8 +79,3 @@ When foreign firms build local plants (Foreign Direct Investment) or buy domesti
 When you read that the current account deficit widened, was the shortfall driven by imported factory equipment, and did stable long-term investments finance it?
 
 While the current account records past cross-border economic flows, it cannot predict exchange rate swings, future commodity price spikes, or whether foreign investors will keep supplying capital tomorrow.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/current-account-explained.en.svg" alt="Waterfall chart starting with a 60 billion dollar trade deficit, adding 35 billion in services and 15 billion in remittances to reach a 10 billion deficit." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Merchandise deficit is cushioned by services and remittances</figcaption>
-</figure>

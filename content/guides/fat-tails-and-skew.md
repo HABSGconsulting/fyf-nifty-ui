@@ -3,6 +3,11 @@ title: "Fat Tails and Skew: When the Bell Curve Fails"
 slug: "fat-tails-and-skew"
 description: "Why extreme market swings happen far more often than textbook curves predict, and why gains and losses rarely balance symmetrically."
 lang: "en"
+track: "Statistics for Market Data"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Extreme Market Days (Tail Risk)", "Asymmetry of Gains and Losses", "Why Normal Distribution Fails in Markets"]
 ---
 
 # Fat Tails and Skew: When the Bell Curve Fails
@@ -50,6 +55,11 @@ Most equity indices exhibit negative skew: gradual, compounding gains built over
 
 In a standard normal curve, 99.7% of days fall within ±3%, leaving exactly 3 days outside (1,000 × 0.003 = 3). But in real markets, that outer zone can easily see 15 to 25 sessions across 1,000 trading days. Even worse, those extreme days often group together during turbulent weeks rather than scattering politely across the calendar.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/fat-tails-and-skew.en.svg" alt="Comparison showing how textbook normal distribution assumes symmetrical thin tails while real markets exhibit fat tails and negative skew." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Why normal distribution models fail to capture financial market risk</figcaption>
+</figure>
+
 - **Normalising extreme shocks.** Treating market returns as normal variables makes severe drawdowns appear to be impossible bad luck rather than standard structural risks.
 - **Equating volatility with complete risk.** A single standard deviation figure tells you average width, but it hides whether risk comes from occasional massive drops or steady minor ripples.
 - **Assuming symmetry in recovery.** A 50% fall requires a 100% gain just to break even. Because severe downside skew produces larger percentage losses, recovering from the left tail is mathematically harder.
@@ -62,8 +72,3 @@ Meera nods. "Exactly. The bell curve is great for measuring factory screws. In m
 When evaluating a risk model, does it assume rare crashes are impossible flukes, or does it respect the reality of fat tails?
 
 Fat tails and skew explain why financial surprises hit more frequently and severely than tidy formulas predict, yet they still cannot pinpoint when the next extreme shock will arrive or how deep it will cut.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/fat-tails-and-skew.en.svg" alt="Comparison showing how textbook normal distribution assumes symmetrical thin tails while real markets exhibit fat tails and negative skew." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Why normal distribution models fail to capture financial market risk</figcaption>
-</figure>

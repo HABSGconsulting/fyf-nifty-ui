@@ -3,9 +3,18 @@ title: "मौसमी उतार-चढ़ाव: कुछ महीने 
 slug: "seasonality-in-data"
 description: "त्योहार, फसल चक्र और वित्तीय वर्ष का अंत कैसे आर्थिक आँकड़ों में आवर्ती उतार-चढ़ाव लाते हैं, और कैलेंडर के इस स्वाभाविक प्रवाह को स्थायी दिशा समझने की भूल से कैसे बचें।"
 lang: "hi"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "जीएसटी, आईआईपी, खाद्य मूल्य"
+also_covers: ["Festival & Monsoon Seasonal Patterns", "Fiscal Year-End Spikes", "Comparing Like-for-Like Months"]
 ---
 
 # मौसमी उतार-चढ़ाव: कुछ महीने सदा दृढ़ या कमजोर क्यों दिखते हैं
+
+*इस गाइड के अंत तक, आप समझ जाएँगे कि आर्थिक आँकड़ों में कुछ महीनों के दौरान बनावटी उछाल या गिरावट क्यों दिखती है, और वास्तविक अंतर्निहित दिशा को पहचानने के लिए अवधियों की उचित तुलना कैसे की जाए।*
 
 देव अपनी चाय रखकर टैबलेट की ओर संकेत करता है। "नवंबर में गाड़ियों की बिक्री 18% गिर गई। क्या अर्थव्यवस्था किसी बड़ी रुकावट की चपेट में आ गई है?" मीरा स्क्रीन पर दृष्टि डालती है। "या फिर सबने अपनी गाड़ियाँ अक्टूबर में दिवाली के दौरान ही खरीद ली थीं?"
 
@@ -51,6 +60,11 @@ lang: "hi"
 
 जब मौसमी रूप से समायोजित संख्या बढ़ती है, तो इसका अर्थ है कि गतिविधि कैलेंडर के सामान्य प्रवाह से अधिक तीव्र गति से बढ़ी है। यदि यह गिरती है, तो इसका अर्थ है कि गतिविधि सामान्य त्योहारी या फसल वाले महीने के मानक से कमजोर थी। फिर भी, क्योंकि भारत में अधिकांश सार्वजनिक आँकड़े बिना किसी मौसमी समायोजन के प्रस्तुत किए जाते हैं, इसलिए चालू महीने की तुलना पिछले वर्ष के उसी महीने से करना ही आपका सबसे विश्वसनीय दैनिक कवच है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/seasonality-in-data.hi.svg" alt="मौसमी उतार-चढ़ाव: कुछ महीने सदा दृढ़ या कमजोर क्यों दिखते हैं" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>क्रमिक तुलना सामान्य मौसमी उतार-चढ़ाव को दिखाती है, जबकि वर्ष-दर-वर्ष तुलना वास्तविक रुझान की वृद्धि को स्पष्ट करती है (केवल समझाने के लिए)।</figcaption>
+</figure>
+
 - **बदलते त्योहारों की तिथियाँ।** चंद्र पंचांग पर आधारित त्योहार हर वर्ष ठीक एक ही तिथि पर नहीं आते। यदि दिवाली एक वर्ष अक्टूबर के अंत में और अगले वर्ष नवंबर के मध्य में पड़ती है, तो वर्ष-दर-वर्ष तुलना भी प्रभावित हो जाती है क्योंकि त्योहारी खरीदारी अलग-अलग महीनों में दर्ज होती है।
 - **कार्य दिवसों की असमान संख्या।** फरवरी में केवल 28 दिन होते हैं, जबकि मार्च में 31 दिन। कैलेंडर दिवसों के अतिरिक्त, सार्वजनिक अवकाश और सप्ताहांत भी हर वर्ष बदलते हैं। पाँच रविवार वाले महीने में चार रविवार वाले महीने की तुलना में कारखानों के चलने के दिन कम होते हैं, जिससे माँग में कमी न होने पर भी उत्पादन के आँकड़े गिर जाते हैं।
 - **कठिन मौसमी व्यवधान।** अत्यधिक सूखा महीना या असमय की प्रचंड गर्मी मौसमी मंदी का आभास करा सकती है या उसे बढ़ा सकती है, जिससे ऋतु के प्रभाव और वास्तविक आर्थिक सुस्ती के बीच अंतर करना कठिन हो जाता है।
@@ -61,17 +75,3 @@ lang: "hi"
 क्या मैं इस संख्या की तुलना किसी त्योहारी उछाल से कर रहा हूँ, या एक वर्ष पहले के ठीक उसी कैलेंडर ऋतु से?
 
 वर्ष-दर-वर्ष की तुलना कैलेंडर के पूर्वानुमेय उतार-चढ़ाव को तो दूर कर देती है, किंतु यह नहीं बता सकती कि अचानक आया बदलाव केवल क्षणिक ऋतु के कारण है या उपभोक्ता की वास्तविक माँग में कोई परिवर्तन हुआ है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Sequential Drop vs Like-for-Like Growth</tspan></text>
-  
-<text x="332.0" y="200.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">MoM Move (Oct to Nov)</tspan></text>
-  <rect x="348.0" y="181.5" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="200.5" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">-21.4</tspan></text>
-  <text x="332.0" y="397.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">YoY Move (Nov over Nov)</tspan></text>
-  <rect x="348.0" y="378.5" width="224.3" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="582.3" y="397.5" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="582.3" dy="0.0">10</tspan></text>
-</svg>
-
-*क्रमिक तुलना सामान्य मौसमी उतार-चढ़ाव को दिखाती है, जबकि वर्ष-दर-वर्ष तुलना वास्तविक रुझान की वृद्धि को स्पष्ट करती है (केवल समझाने के लिए)।*

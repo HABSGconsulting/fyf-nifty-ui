@@ -3,6 +3,13 @@ title: "AUM Growth: New Money vs Market Movement"
 slug: "aum-growth-flows-vs-markets"
 description: "Why mutual fund AUM can rise without a single new investor, and how to separate net inflows from market gains."
 lang: "en"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "SIP and AUM"
+also_covers: ["Net Inflows vs Mark-to-Market Gains", "Decomposing Mutual Fund AUM Growth", "Organic vs Market-Driven AUM"]
 ---
 
 # AUM Growth: New Money vs Market Movement
@@ -69,6 +76,11 @@ AMFI releases comprehensive mutual fund data around the tenth of every calendar 
 
 Because AMFI collects primary transactional filings directly from all registered AMCs, the headline numbers rarely require significant retrospective revisions, though occasional reclassifications occur when schemes merge.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/aum-growth-flows-vs-markets.en.svg" alt="Waterfall chart decomposing starting AUM of 10,000 crore to ending AUM of 10,500 crore via market gains and net outflows." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Market gains vs net investor flows over a year</figcaption>
+</figure>
+
 - **Lumping debt and liquid funds with equities.** Corporate treasuries park hundreds of crores in liquid funds on Friday and pull them out on Monday. These massive short-term flow swings distort total industry AUM figures without reflecting retail investing trends.
 - **The base effect on percentage gains.** A 10% market rise on a mature ₹50,000 crore fund adds ₹5,000 crore to AUM without any effort, while a younger ₹500 crore fund working aggressively to gather ₹250 crore in net flows shows an AUM gain of just half that amount.
 - **Reinvested dividends masking exits.** In schemes with reinvestment options, internal payouts re-enter the scheme automatically, sometimes recorded under gross purchases despite representing no new external savings.
@@ -81,8 +93,3 @@ Tanya nods. "Check the AMFI monthly bulletin for net inflows. The asset total te
 When a fund house reports an asset jump, how much came from fresh client cheques and how much was simply the market lifting the boats?
 
 Headline AUM reflects the current market worth of managed assets, but only net new cash flows reveal whether investors are placing fresh trust in the fund.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/aum-growth-flows-vs-markets.en.svg" alt="Waterfall chart decomposing starting AUM of 10,000 crore to ending AUM of 10,500 crore via market gains and net outflows." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Market gains vs net investor flows over a year</figcaption>
-</figure>

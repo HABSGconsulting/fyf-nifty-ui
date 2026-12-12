@@ -2,14 +2,14 @@
 title: "मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है (भाग 1 / 2)"
 slug: "nifty-pe-march-2021-shift"
 description: "निफ्टी P/E के चार्ट अतीत पर असहमत क्यों हो सकते हैं, 31 मार्च 2021 को NSE ने क्या बदला, और कैसे जाँचें कि चार्ट कब पृथक से समेकित आय पर बदला।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/nifty-pe-march-2021-shift/"
 lang: "hi"
+canonical: "https://markets.fundyourfreedom.in/hi/guides/nifty-pe-march-2021-shift/"
 track: "Valuation"
-terminal_section: "मूल्यांकन संदर्भ"
-terminal_anchor: "/#valuationPanel"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#valuationPanel"
+terminal_section: "मूल्यांकन संदर्भ"
 prerequisites: ["average-median-mode"]
 also_covers: ["Standalone vs Consolidated NIFTY P/E", "NSE P/E Methodology Change", "Like-for-Like Valuation History"]
 ---
@@ -32,12 +32,9 @@ also_covers: ["Standalone vs Consolidated NIFTY P/E", "NSE P/E Methodology Chang
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">31 मार्च 2021 को कीमतों में बिना किसी परिवर्तन के केवल एकल से समेकित आय पर जाने के कारण निफ्टी 50 P/E लगभग 40 से गिरकर 33 पर आ गया।</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/nifty-pe-march-2021-shift.hi.svg" alt="मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है (भाग 1 / 2)" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## पृथक (Standalone) बनाम समेकित (Consolidated)
 
@@ -112,8 +109,3 @@ also_covers: ["Standalone vs Consolidated NIFTY P/E", "NSE P/E Methodology Chang
 
 - **संबंधित मार्गदर्शिकाएँ:** [बोगल का प्रतिफल विभाजन: आय, लाभांश और गुणांक में बदलाव](/hi/guides/bogle-return-decomposition/) · [प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल](/hi/guides/price-index-vs-tri-dividend-yield/)
 - **शब्दकोश पद:** [P/E अनुपात](/hi/glossary/#pe-ratio) · [पृथक बनाम समेकित](/hi/glossary/#standalone-consolidated) · [मध्यिका](/hi/glossary/#median)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/nifty-pe-march-2021-shift.hi.svg" alt="31 मार्च 2021 को कीमतों में बिना बदलाव के एकल से समेकित आय अपनाने पर NIFTY 50 P/E 40 से घटकर 33 हो गया।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>एकल से समेकित आय पर जाने से P/E अनुपात रातोंरात कम हो गया</figcaption>
-</figure>

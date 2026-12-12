@@ -3,6 +3,13 @@ title: "The Four ‘SIP Numbers’: Contributions, Accounts, Registrations and S
 slug: "sip-numbers-explained"
 description: "Why 'SIP data' combines four distinct metrics—contributions, accounts, registrations, and AUM—and how to identify which number answers which question."
 lang: "en"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "SIP and AUM"
+also_covers: ["Monthly SIP Inflows vs SIP AUM", "Contributing vs Outstanding SIP Accounts", "Decoding AMFI SIP Headlines"]
 ---
 
 # The Four ‘SIP Numbers’: Contributions, Accounts, Registrations and SIP AUM
@@ -63,6 +70,11 @@ Tracking both additions and discontinuations reveals investor behavior. A strong
 
 AMFI releases this data within the first ten business days of each month. Because the figures are aggregated from official registrar logs (such as CAMS and KFintech), top-line monthly contribution revisions are rare and minor. Industry standards define when a failed debit becomes a discontinued mandate.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sip-numbers-explained.en.svg" alt="Hub and spoke diagram showing the four core SIP metrics: Monthly Contributions, Outstanding Accounts, Registrations, and SIP AUM." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Flow, count, churn, and stock measure different facets of SIP data</figcaption>
+</figure>
+
 - **Unique human participation.** SIP accounts track folios, not unique tax identifiers. A surge in accounts often means existing investors added schemes, not that millions of new citizens began investing.
 - **Net cash retention.** Monthly contributions measure gross money coming in. They do not show redemptions withdrawn from those same SIP folios during the month.
 - **Investor discipline versus market prices.** A rising SIP AUM can simply reflect an equity market rally rather than disciplined investor habits, while falling AUM can conceal aggressive dip buying.
@@ -77,8 +89,3 @@ Dev folds the paper. "One term, four different dials."
 When an SIP headline announces a record, is it measuring fresh cash entering the door, or the market value of what is already inside?
 
 While SIP figures describe industry-wide volumes, registrations, and aggregate asset values, they cannot predict individual fund performance or determine whether an SIP fits your personal financial situation.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/sip-numbers-explained.en.svg" alt="Hub and spoke diagram showing the four core SIP metrics: Monthly Contributions, Outstanding Accounts, Registrations, and SIP AUM." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Flow, count, churn, and stock measure different facets of SIP data</figcaption>
-</figure>

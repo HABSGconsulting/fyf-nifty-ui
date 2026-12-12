@@ -3,9 +3,18 @@ title: "एसआईपी पंजीकरण और समाप्ति: �
 slug: "sip-registrations-and-stoppages"
 description: "नए पंजीकरण, बंद होते खाते और सक्रिय खाते आपस में कैसे जुड़ते हैं, एसआईपी समाप्ति अनुपात क्या मापता है, और मासिक समाचारों के पीछे के बदलाव को कैसे पढ़ें।"
 lang: "hi"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "एसआईपी और एयूएम"
+also_covers: ["SIP Stoppage Ratio Explained", "New SIP Registrations vs Discontinuations", "SIP Churn in Mutual Funds"]
 ---
 
 # एसआईपी पंजीकरण और समाप्ति: मुख्य समाचार के पीछे के बदलाव को समझना
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि नए पंजीकरण, बंद खाते और सक्रिय एसआईपी खाते आपस में कैसे तालमेल रखते हैं, और मासिक प्रवाह के पीछे छिपे वास्तविक बदलाव को कैसे देखा जाता है।*
 
 रविवार की सुबह, देव ने अपने टैबलेट से नज़रें उठाईं। "म्यूचुअल फंड के लिए एक और कीर्तिमान महीना—50 लाख नए एसआईपी खाते पंजीकृत हुए हैं।" प्रिया ने चाय की चुस्की ली। "और कितने बंद हुए?"
 
@@ -58,6 +67,11 @@ $$\text{एसआईपी समाप्ति अनुपात} = \frac{\te
 
 इसके विपरीत, जब वर्तमान लंबी अवधि के निवेशक चरणबद्ध वृद्धि (स्टेप-अप) वाली एसआईपी चलाते हैं जो हर वर्ष योगदान को 10% बढ़ा देती है, तो कुल रुपये का प्रवाह समाप्ति अनुपात बढ़ने पर भी बढ़ सकता है। खातों के फेरबदल और सकल मासिक योगदान दोनों की एक साथ जाँच करने से कोई एक आँकड़ा समग्र उद्योग की गति के प्रति आपका दृष्टिकोण भ्रमित नहीं कर पाता।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sip-registrations-and-stoppages.hi.svg" alt="एसआईपी पंजीकरण और समाप्ति: मुख्य समाचार के पीछे के बदलाव को समझना" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>म्यूचुअल फंड उद्योग में सक्रिय एसआईपी खातों का मासिक जीवन-चक्र।</figcaption>
+</figure>
+
 - **फोलियो संख्या का अर्थ अलग-अलग निवेशक नहीं होता।** एक अकेला निवेशक प्रायः विभिन्न योजनाओं या फंड घरानों में पाँच अलग-अलग मासिक एसआईपी चलाता है। यदि वह तीन बंद करता है और दो आरंभ करता है, तो आँकड़ों में तीन समाप्त और दो पंजीकृत दर्ज होते हैं, भले ही बाज़ार में कोई नया व्यक्ति न आया हो और न ही बाहर गया हो।
 - **परिपक्वता और घबराहट में की गई निकासी एक साथ मिल जाती हैं।** AMFI पूर्व-निर्धारित समय समाप्त होने वाले अधिदेशों और अपनी इच्छा से समय से पहले निरस्त किए गए खातों को एक ही श्रेणी में रखता है। अपनी निश्चित योजना पूरी करने वाली दस वर्ष की अनुशासित एसआईपी और दो महीने बाद घबराकर बंद की गई एसआईपी, दोनों बहीखाते में एक जैसी ही दिखती हैं।
 - **रोकने (पॉज़) की सुविधा चक्र को अस्पष्ट करती है।** कई फंड मंच दो से तीन महीने के लिए अस्थायी ठहराव की सुविधा देते हैं। ठहराई गई एसआईपी शीघ्र औपचारिक समाप्ति के रूप में नहीं दिखती, जिससे निवेशकों की हिचकिचाहट का वास्तविक प्रभाव तब तक टल जाता है जब तक कि स्वतः निरस्तीकरण के नियम लागू न हो जाएँ।
@@ -69,34 +83,3 @@ $$\text{एसआईपी समाप्ति अनुपात} = \frac{\te
 जब कोई मुख्य समाचार नए एसआईपी पंजीकरण के रिकॉर्ड की बात करता है, तो उन नए जुड़ावों में से कितने प्रतिशत ने केवल बंद या समाप्त हो चुके अधिदेशों का स्थान लिया है?
 
 यद्यपि समाप्ति अनुपात पर दृष्टि रखने से यह स्पष्ट हो जाता है कि म्यूचुअल फंड की गति निवेशकों की निरंतर आदत से आ रही है या केवल विपणन के फेरबदल से, फिर भी ये समग्र आँकड़े आपको यह नहीं बता सकते कि व्यक्तिगत निवेशकों ने लाभ सुरक्षित करने के लिए एसआईपी रोकी, अपने निवेश संग्रह का पुनर्संतुलन किया, या घबराहट में हानि काटकर बाहर निकल गए।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">मासिक एसआईपी खाता बही</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">प्रारंभिक सक्रिय आधार</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">कैलेंडर महीने की शुरुआत में</tspan><tspan x="148.5" dy="17.6">सक्रिय एसआईपी अधिदेश</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">नए पंजीकरण (+)</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">खुदरा और संस्थागत निवेशकों</tspan><tspan x="369.5" dy="17.6">द्वारा स्वीकृत नए सकल</tspan><tspan x="369.5" dy="17.6">एसआईपी अधिदेश</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">समाप्त खाते (−)</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">रोके गए, अवधि पूरी होने पर</tspan><tspan x="590.5" dy="17.6">परिपक्व हुए, या लगातार 3</tspan><tspan x="590.5" dy="17.6">असफल भुगतानों के बाद निरस्त</tspan><tspan x="590.5" dy="17.6">अधिदेश</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">अंतिम सक्रिय आधार</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">अगले महीने के भुगतान चक्र में</tspan><tspan x="811.5" dy="17.6">जाने वाले शेष शुद्ध सक्रिय खाते</tspan></text>
-</svg>
-
-*म्यूचुअल फंड उद्योग में सक्रिय एसआईपी खातों का मासिक जीवन-चक्र।*

@@ -3,6 +3,13 @@ title: "Base Effects: Why Last Year Changes This Year’s Headline"
 slug: "base-effects"
 description: "How an unusually high or low month a year ago moves today’s headline growth rate even when nothing changed in the current period."
 lang: "en"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "Inflation, Growth"
+also_covers: ["High Base vs Low Base Effect", "Why Last Year Skews YoY Growth", "Statistical Base Distortion"]
 ---
 
 # Base Effects: Why Last Year Changes This Year’s Headline
@@ -60,6 +67,11 @@ Readers seeing "Sales Plunge 20%" assume the plant is failing. In truth, the pla
 - **Check absolute quantities.** Did the country produce more electricity in total kilowatt-hours, or did a percentage move because last year had three weeks of floods?
 - **Read month-on-month (MoM) figures.** If output grew 1% from last month, the engine is ticking forward steadily, even if the YoY headline reads negative due to an old spike.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/base-effects.en.svg" alt="Comparison of low base effect flattering recovery versus high base effect punishing solid growth." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the denominator twists annual growth headlines</figcaption>
+</figure>
+
 - **Treating base effects as genuine turning points.** A sharp drop in headline inflation often reflects an expensive vegetable spike dropping out of the calculation twelve months later, rather than cooling price pressure today.
 - **Assuming a high percentage means high capacity.** A 40% growth figure coming off a near-zero lockdown month can still leave a business far below where it was three years earlier.
 - **Confusing seasonal baselines with irregular shocks.** Seasonal adjustments account for festival timing, but single-month tax rule changes or strikes create sharp statistical bumps that linger for exactly twelve months.
@@ -70,8 +82,3 @@ Priya shows Vikram the production history. "Last year they made 20,000 cars duri
 When a headline reports a dramatic percentage jump or collapse, what happened to the denominator twelve months ago?
 
 Year-on-year percentages describe the distance between two fixed points on a calendar, but they cannot reveal an economy's underlying health unless you know whether the starting point was normal, depressed, or artificially elevated.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/base-effects.en.svg" alt="Comparison of low base effect flattering recovery versus high base effect punishing solid growth." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How the denominator twists annual growth headlines</figcaption>
-</figure>

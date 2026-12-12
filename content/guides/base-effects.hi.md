@@ -3,9 +3,18 @@ title: "आधार प्रभाव: पिछला वर्ष आज क
 slug: "base-effects"
 description: "एक वर्ष पहले का असामान्य रूप से ऊँचा या नीचा महीना आज की मुख्य वृद्धि दर को कैसे बदल देता है, भले ही वर्तमान अवधि में कुछ भी न बदला हो।"
 lang: "hi"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "मुद्रास्फीति, विकास"
+also_covers: ["High Base vs Low Base Effect", "Why Last Year Skews YoY Growth", "Statistical Base Distortion"]
 ---
 
 # आधार प्रभाव: पिछला वर्ष आज की मुख्य सुर्खी को कैसे बदल देता है
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि अतीत के अप्रत्याशित झटके आज के वृद्धि आँकड़ों को कैसे विकृत करते हैं, और वास्तविक आर्थिक गति तथा सांख्यिकीय आधार प्रभाव के बीच अंतर कैसे किया जाए।*
 
 रविवार की सुबह, विक्रम अपने टैबलेट से पढ़कर सुनाता है: "इस महीने कारों की बिक्री 50% उछल गई! अर्थव्यवस्था में भारी तेजी है।" प्रिया अपने चाय के प्याले से दृष्टि उठाकर पूछती है: "क्या पिछले वर्ष ठीक इसी महीने कारखाने बंद नहीं थे?"
 
@@ -58,6 +67,11 @@ lang: "hi"
 - **पूर्ण मात्रा की जाँच करें।** क्या देश ने कुल किलोवाट-घंटे में अधिक बिजली बनाई, या प्रतिशत इसलिए बदल गया क्योंकि पिछले वर्ष तीन सप्ताह बाढ़ थी?
 - **माह-दर-माह (MoM) आँकड़े पढ़ें।** यदि उत्पादन पिछले महीने से 1% बढ़ा है, तो इंजन लगातार आगे बढ़ रहा है, भले ही पिछले वर्ष के पुराने उछाल के कारण वार्षिक सुर्खी नकारात्मक दिख रही हो।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/base-effects.hi.svg" alt="आधार प्रभाव: पिछला वर्ष आज की मुख्य सुर्खी को कैसे बदल देता है" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>मासिक उत्पादन की ठीक वही 100 इकाइयाँ पिछले वर्ष के आधार के अनुसार कैसे पूरी तरह से विपरीत सुर्खियाँ पैदा करती हैं।</figcaption>
+</figure>
+
 - **आधार प्रभाव को वास्तविक मोड़ समझ लेना।** मुख्य मुद्रास्फीति में भारी गिरावट प्रायः बारह महीने पहले सब्जियों के भाव में आए तेज उछाल के गणना से बाहर निकल जाने के कारण होती है, न कि आज मूल्य दबाव के घटने से।
 - **यह मान लेना कि ऊँचे प्रतिशत का अर्थ उच्च क्षमता है।** लगभग शून्य उत्पादन वाले लॉकडाउन महीने के बाद 40% की वृद्धि भी किसी व्यवसाय को तीन वर्ष पहले के स्तर से काफी नीचे रख सकती है।
 - **मौसमी आधारों और आकस्मिक झटकों में अंतर न कर पाना।** मौसमी समायोजन त्योहारों के समय को संतुलित कर लेते हैं, किंतु किसी एक महीने में कर नियमों में बदलाव या हड़ताल ऐसे सांख्यिकीय उतार-चढ़ाव लाते हैं जो ठीक बारह महीनों तक प्रभाव दिखाते हैं।
@@ -68,21 +82,3 @@ lang: "hi"
 जब कोई सुर्खी किसी नाटकीय प्रतिशत उछाल या गिरावट की सूचना देती है, तो बारह महीने पहले हर (denominator) के साथ क्या हुआ था?
 
 वर्ष-दर-वर्ष प्रतिशत कैलेंडर के दो निश्चित बिंदुओं के बीच की दूरी बताते हैं, किंतु वे किसी अर्थव्यवस्था के अंतर्निहित स्वास्थ्य को तब तक प्रकट नहीं कर सकते जब तक आप यह न जान लें कि आरंभिक बिंदु सामान्य था, दबा हुआ था या कृत्रिम रूप से ऊँचा था।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">The Base Effect Illusion</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="138.0" width="110.0" height="294.0" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="126.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">100</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">Year 1 (Normal)</tspan></text>
-  <rect x="425.0" y="285.0" width="110.0" height="147.0" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="273.0" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">50</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">Year 2 (Disrupted)</tspan></text>
-  <rect x="710.3" y="138.0" width="110.0" height="294.0" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="126.0" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">100</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">Year 3 (Recovery)</tspan></text>
-</svg>
-
-*मासिक उत्पादन की ठीक वही 100 इकाइयाँ पिछले वर्ष के आधार के अनुसार कैसे पूरी तरह से विपरीत सुर्खियाँ पैदा करती हैं।*

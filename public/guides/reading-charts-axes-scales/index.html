@@ -79,9 +79,9 @@
   </header>
   <main>
     <article class="duck-prose">
-          <span class="duck-kicker">Economy · Foundations</span>
+          <span class="duck-kicker">Concepts · Statistics for Market Data</span>
           <h1>Reading a Chart: Axes, Scales and Time Windows</h1>
-          
+          <p class="gd-also-covers"><strong>Also covers:</strong> Linear vs Logarithmic Chart Scale · Truncated Y-Axis Misleading Charts · Choosing Chart Time Windows</p>
           <div class="duck-meta">
             <span>View live: <a href="/">Live View</a></span>
             <span>·</span>
@@ -112,6 +112,10 @@
 <p><strong>Where a chart starts and stops often controls the emotional narrative more than the line itself.</strong> By cherry-picking the start date—often called endpoint selection or start-date bias—a presenter can make the exact same asset look like a triumph or a disaster.</p>
 <p>Suppose an investment experiences a sharp market crash, dropping from ₹100 to ₹60 over six months, followed by a steady recovery to ₹90 over the next two years. If a chart sets its start date at the ₹100 peak, the viewer sees an asset down 10% (from 100 to 90). If the presenter shifts the window forward just six months to start at the ₹60 bottom, the chart displays a soaring 50% gain (from 60 to 90).</p>
 <p>Both charts show genuine historical transactions. Neither chart is fabricated. Yet the two windows deliver diametrically opposite emotional verdicts because one anchors to a peak and the other anchors to a trough.</p>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-charts-axes-scales.en.svg" alt="Visual drop of a 2 percent index change on a full 0 to 100 axis versus a truncated 97 to 100 axis." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>A 2% index drop takes over 2/3 of the frame when truncated</figcaption>
+</figure>
 <ul>
 <li><strong>Visual slope is not percentage volatility.</strong> A wide, short aspect ratio makes wild price swings look gentle, while a tall, narrow aspect ratio makes gentle fluctuations look frantic.</li>
 <li><strong>Zero-baselines are not universal rules for line charts.</strong> Forcing a zero floor on bond yields or currency rates hides meaningful macroeconomic shifts; the danger is forgetting to check whether zero is present.</li>
@@ -121,10 +125,6 @@
 <p>Divya checks the numbers along the vertical edge of her screen. "So a drop from 100 to 98 took up two-thirds of the screen simply because the designer set the bottom at 97." Vikram nods. "Change the frame, and you change the panic."</p>
 <p>Before I react to how steep the line looks, where do the axes start, and what do the scale ticks actually measure?</p>
 <p>Because a chart's visual slope is merely an artifact of axis boundaries, aspect ratio, and scale type, accurately reading data requires checking the numbers printed on the rulers rather than trusting the emotional impression of the line.</p>
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/reading-charts-axes-scales.en.svg" alt="Visual drop of a 2 percent index change on a full 0 to 100 axis versus a truncated 97 to 100 axis." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>A 2% index drop takes over 2/3 of the frame when truncated</figcaption>
-</figure>
           <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">Where this is used</div><div class="gd-pill-row"><a class="gd-pill" href="/guides/waterfall-calendar-bridges-moving-averages/">How to Read the Waterfall Calendar, Bridges and Moving Averages</a></div></div>
           
         </article>

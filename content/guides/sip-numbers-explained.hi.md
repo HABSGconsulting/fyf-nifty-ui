@@ -3,9 +3,18 @@ title: "चार ‘SIP आँकड़े’: मासिक निवेश, �
 slug: "sip-numbers-explained"
 description: "‘SIP डेटा’ क्यों चार अलग-अलग मापदंडों—मासिक निवेश, कुल खाते, पंजीकरण और AUM—का मेल है, और यह कैसे पहचानें कि कौन-सा आँकड़ा किस प्रश्न का उत्तर देता है।"
 lang: "hi"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "SIP और AUM"
+also_covers: ["Monthly SIP Inflows vs SIP AUM", "Contributing vs Outstanding SIP Accounts", "Decoding AMFI SIP Headlines"]
 ---
 
 # चार ‘SIP आँकड़े’: मासिक निवेश, खाते, नए पंजीकरण और SIP AUM
+
+*इस मार्गदर्शिका के अंत तक, आप मासिक SIP रिपोर्ट में प्रकाशित चार अलग-अलग मापदंडों को समझ जाएँगे, नए नकदी प्रवाह और संचित पूँजी में भेद कर सकेंगे, और जान पाएँगे कि आपका कौन-सा प्रश्न किस आँकड़े से हल होता है।*
 
 देव सुबह की फ़िल्टर कॉफ़ी पीते हुए व्यापारिक समाचार-पत्र पढ़ रहा है: "SIP संग्रह ने बनाया एक और नया कीर्तिमान।" उसकी सहकर्मी मीरा आगे झुककर पूछती है, "क्या इसका अर्थ यह है कि अधिक नए लोग जुड़े हैं, बाज़ार में उछाल आई है, या पहले से उपस्थित निवेशकों ने ही अधिक राशि लगाई है?"
 
@@ -61,6 +70,11 @@ lang: "hi"
 
 AMFI प्रत्येक माह के पहले दस कारोबारी दिनों के भीतर यह आँकड़े जारी करती है। क्योंकि ये संख्याएँ आधिकारिक रजिस्ट्रार रिकॉर्ड (जैसे CAMS और KFintech) से एकत्रित की जाती हैं, इसलिए मासिक योगदान के प्राथमिक आँकड़ों में संशोधन बहुत कम और नगण्य होते हैं। उद्योग के नियम यह निर्धारित करते हैं कि बैंक से किस्त कटने में कितनी बार विफलता होने पर उस निर्देश को बंद माना जाएगा।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sip-numbers-explained.hi.svg" alt="चार ‘SIP आँकड़े’: मासिक निवेश, खाते, नए पंजीकरण और SIP AUM" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>मासिक प्रकाशित होने वाले चार SIP मापदंड किस प्रकार म्यूचुअल फंड की गतिविधियों के अलग-अलग पक्षों को मापते हैं।</figcaption>
+</figure>
+
 - **वास्तविक नए लोगों की भागीदारी।** SIP खाते फ़ोलियो की गिनती करते हैं, अलग-अलग कर पहचानकर्ताओं की नहीं। खातों में भारी उछाल का अर्थ प्रायः यह होता है कि वर्तमान निवेशकों ने ही नई योजनाएँ जोड़ी हैं, न कि लाखों नए नागरिकों ने निवेश आरंभ किया है।
 - **शुद्ध पूँजी का ठहराव।** मासिक योगदान केवल अंदर आने वाली कुल राशि को मापता है। यह उस महीने उन्हीं SIP फ़ोलियो से निकाले गए धन (वापसी) को नहीं दर्शाता।
 - **निवेशक का अनुशासन बनाम बाज़ार के भाव।** बढ़ता हुआ SIP AUM अनुशासित निवेश व्यवहार के स्थान पर केवल शेयर बाज़ार की उछाल का परिणाम हो सकता है, जबकि गिरता हुआ AUM गिरावट में की गई आक्रामक खरीदारी को छिपा सकता है।
@@ -75,33 +89,3 @@ AMFI प्रत्येक माह के पहले दस कारो�
 जब SIP का कोई समाचार शीर्षक नए कीर्तिमान की घोषणा करता है, तो क्या वह अंदर आने वाली नई पूँजी को माप रहा है, या जो पहले से अंदर है उसके बाज़ार मूल्य को?
 
 यद्यपि SIP के आँकड़े पूरे उद्योग के स्तर पर लेनदेन की मात्रा, पंजीकरण और कुल संपत्ति मूल्य को स्पष्ट करते हैं, किंतु वे किसी एक फंड के भविष्य के प्रदर्शन का अनुमान नहीं लगा सकते और न ही यह निश्चित कर सकते हैं कि कोई SIP आपकी व्यक्तिगत वित्तीय स्थिति के अनुकूल है या नहीं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">चार SIP मापदंड एक नज़र में</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Pro</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">मासिक निवेश: महीने के दौरान अंदर आने वाले नए कुल</tspan><tspan x="90.0" dy="18.9">नकदी प्रवाह को मापता है</tspan></text>
-  <circle cx="76.0" cy="237.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">SIP AUM: SIP में संचित कुल निवेशक संपत्ति को</tspan><tspan x="90.0" dy="18.9">मापता है</tspan></text>
-  <circle cx="76.0" cy="295.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">कुल सक्रिय खाते: पंजीकृत निवेश निर्देशों की कुल संख्या</tspan><tspan x="90.0" dy="18.9">को दर्शाता है</tspan></text>
-  <circle cx="76.0" cy="353.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">पंजीकरण बनाम निरस्तीकरण: निर्देशों के वास्तविक</tspan><tspan x="90.0" dy="18.9">बदलाव और बंद होने की दर को उजागर करता है</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Con</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">मासिक निवेश: निकाले गए धन और बाज़ार मूल्यांकन में</tspan><tspan x="530.0" dy="18.9">आई गिरावट को अनदेखा करता है</tspan></text>
-  <circle cx="516.0" cy="237.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">SIP AUM: शेयर बाज़ार के व्यापक मूल्य परिवर्तनों</tspan><tspan x="530.0" dy="18.9">से सर्वाधिक प्रभावित होता है</tspan></text>
-  <circle cx="516.0" cy="295.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">कुल सक्रिय खाते: म्यूचुअल फंड फ़ोलियो की गणना करता</tspan><tspan x="530.0" dy="18.9">है, अलग-अलग व्यक्तियों की नहीं</tspan></text>
-  <circle cx="516.0" cy="353.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">पंजीकरण बनाम निरस्तीकरण: यह नहीं दिखाता कि बैंक</tspan><tspan x="530.0" dy="18.9">खातों से किस्तें सफलतापूर्वक कट रही हैं या नहीं</tspan></text>
-</svg>
-
-*मासिक प्रकाशित होने वाले चार SIP मापदंड किस प्रकार म्यूचुअल फंड की गतिविधियों के अलग-अलग पक्षों को मापते हैं।*

@@ -3,9 +3,16 @@ title: "खर्च अनुपात और लागत: प्रतिफ�
 slug: "expense-ratio-and-costs"
 description: "निवेश निधि में लागत कहाँ बैठती है, कुल व्यय अनुपात (TER) एनएवी से हर दिन कैसे कटता है, और समय के साथ शुल्क का छोटा अंतर कैसे चक्रवृद्धि बनता है।"
 lang: "hi"
+track: "Mutual Fund Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Total Expense Ratio (TER)", "Impact of Fund Fees Over Time", "Direct vs Regular Cost Drag"]
 ---
 
 # खर्च अनुपात और लागत: प्रतिफल से क्या कटता है
+
+*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि निधि की लागत कहाँ कटती है, दैनिक शुल्क कटौती कैसे काम करती है, और दशकों में शुल्क का छोटा अंतर कैसे बड़ा प्रभाव डालता है।*
 
 सुबह की चाय पर, विक्रम अपना म्यूचुअल फंड विवरण देख रहा है। अपनी बहन मीरा से वह कहता है, "मेरी निधि ने पिछले वर्ष 12% दिया, और उन्होंने 1% शुल्क लिया। तो मेरे ₹1 लाख पर ₹1,000 कटे, है ना?" मीरा विवरण देखकर माथा सिकोड़ती है। "मुझे यहाँ कोई भी कटौती या पैसे कटने की प्रविष्टि नहीं दिख रही।"
 
@@ -48,6 +55,11 @@ lang: "hi"
 
 फंड A और फंड B के बीच 1.0% का वार्षिक अंतर केवल ₹1 लाख के आरंभिक निवेश पर लगभग ₹1,47,098 की खाई बना देता है। अधिक शुल्क ने संभावित कुल संपदा का लगभग 15% भाग समाप्त कर दिया।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/expense-ratio-and-costs.hi.svg" alt="खर्च अनुपात और लागत: प्रतिफल से क्या कटता है" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>₹1 लाख के आरंभिक निवेश पर 20 वर्षों में 1.0% शुल्क अंतर का प्रभाव (12% सकल प्रतिफल, केवल समझाने के उद्देश्य से)।</figcaption>
+</figure>
+
 - **शून्य शुल्क का अर्थ शून्य लागत नहीं है।** TER में वह दलाली शुल्क शामिल नहीं होता जो निधि अंतर्निहित शेयर खरीदते या बेचते समय चुकाती है, न ही इसमें प्रतिभूति लेन-देन कर (STT), स्टाम्प शुल्क या निवेशक का पूँजीगत लाभ कर शामिल होता है।
 - **कम खर्च का अर्थ सदा अधिक परिणाम नहीं होता।** 0.2% लागत वाली पैसिव इंडेक्स निधि अपने सूचकांक का अनुसरण करती है, जबकि 1.5% शुल्क लेने वाली सक्रिय निधि प्रबंधक के निर्णयों के आधार पर अपने मानक से उत्तम या कमजोर प्रदर्शन कर सकती है।
 - **TER समय के साथ बदलता रहता है।** संपत्ति का आकार बदलने या व्यावसायिक नीतियों के अनुसार फंड हाउस अपने घोषित खर्च अनुपात में बदलाव करते हैं; आज का कम शुल्क विनियामक सीमाओं के भीतर बाद में बढ़ भी सकता है।
@@ -58,20 +70,3 @@ lang: "hi"
 यह निधि मेरे शेष धन में से प्रतिदिन कितना काट रही है, और मेरी निवेश अवधि के दौरान यह शुल्क चक्रवृद्धि होकर कितना बन जाएगा?
 
 खर्च अनुपात आपकी संपत्ति से कटने वाली परिचालन लागत को मापता है, किंतु यह अनुमान नहीं लगा सकता कि किसी फंड प्रबंधक के निर्णय उच्च शुल्क की भरपाई करने जितना मूल्य बना पाएंगे या नहीं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Ending Wealth After 20 Years (₹1 Lakh Starting</tspan><tspan x="480.0" dy="30.7">Balance)</tspan></text>
-  
-<text x="332.0" y="192.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Zero Cost (12% Net)</tspan></text>
-  <rect x="348.0" y="173.7" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="192.7" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">964629</tspan></text>
-  <text x="332.0" y="314.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Fund A: 0.5% Fee (11.5% Net)</tspan></text>
-  <rect x="348.0" y="295.0" width="439.7" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="797.7" y="314.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="797.7" dy="0.0">883721</tspan></text>
-  <text x="332.0" y="435.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Fund B: 1.5% Fee (10.5% Net)</tspan></text>
-  <rect x="348.0" y="416.3" width="366.5" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="724.5" y="435.3" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="724.5" dy="0.0">736623</tspan></text>
-</svg>
-
-*₹1 लाख के आरंभिक निवेश पर 20 वर्षों में 1.0% शुल्क अंतर का प्रभाव (12% सकल प्रतिफल, केवल समझाने के उद्देश्य से)।*

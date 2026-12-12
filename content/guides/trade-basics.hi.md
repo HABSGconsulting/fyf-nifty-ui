@@ -3,9 +3,16 @@ title: "व्यापार के मूल सिद्धांत: नि�
 slug: "trade-basics"
 description: "व्यापार घाटा क्या है, वस्तुएँ और सेवाएँ इसे कैसे आकार देती हैं, और यह सरकार के राजकोषीय घाटे से पूरी तरह भिन्न क्यों है।"
 lang: "hi"
+track: "Economy and Regulation Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Exports, Imports and Trade Balance", "Trade Deficit vs Fiscal Deficit", "Merchandise vs Services Trade"]
 ---
 
 # व्यापार के मूल सिद्धांत: निर्यात, आयात और घाटा
+
+*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि जब कोई देश अपनी बिक्री से अधिक ख़रीदारी करता है तब क्या होता है, वस्तुएँ और सेवाएँ एक-दूसरे को कैसे संतुलित करती हैं, और व्यापार घाटा सरकार का राजकोषीय घाटा क्यों नहीं है।*
 
 सुबह की चाय पीते हुए, विक्रम ने व्यापार वाले पन्ने की ओर संकेत किया। "भारत का घाटा फिर बढ़ गया," उसने एक गहरी साँस ली। "सरकार निश्चित ही बहुत अधिक खर्च कर रही होगी।"
 
@@ -54,6 +61,11 @@ lang: "hi"
 
 *जिज्ञासु पाठकों के लिए: जब अर्थशास्त्री "जुड़वाँ घाटे" (ट्विन डेफिसिट) की बात करते हैं, तो वे उन अवधियों का वर्णन करते हैं जब केंद्र सरकार निवेशकों से भारी उधार लेती है और साथ ही व्यापक देश विदेशों में अपनी बिक्री से कहीं अधिक आयात करता है।*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/trade-basics.hi.svg" alt="व्यापार के मूल सिद्धांत: निर्यात, आयात और घाटा" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>दो राष्ट्रीय बही-खातों की तुलना: व्यापार घाटा बनाम राजकोषीय घाटा।</figcaption>
+</figure>
+
 - **घाटा कोई व्यावसायिक हानि नहीं है।** जब आप किराने का सामान खरीदते हैं, तो आप स्थानीय दुकानदार के साथ व्यक्तिगत "व्यापार घाटे" में होते हैं क्योंकि आप भोजन खरीदते हैं और बदले में उन्हें कुछ नहीं बेचते। फिर भी आपको पोषण प्राप्त हुआ। जो देश पूँजीगत मशीनरी या कच्चा ईंधन आयात कर रहा है, वह अपनी घरेलू उत्पादक क्षमता का निर्माण कर रहा है, न कि दिवालिया हो रहा है।
 - **वस्तु व्यापार की सुर्खियाँ सेवाओं को छोड़ देती हैं।** संचार माध्यम प्रायः मासिक वस्तु व्यापार के अंतर को प्रमुखता से दिखाते हैं क्योंकि बंदरगाह सीमा शुल्क के आँकड़े बहुत शीघ्र संकलित हो जाते हैं। क्योंकि सेवाओं के आँकड़े जुटाने में अधिक समय लगता है, इसलिए प्रारंभिक सुर्खियाँ देश के व्यापारिक अंतर को अंतिम संयुक्त योग की तुलना में बहुत बड़ा दिखाती हैं।
 - **मुद्रा में परिवर्तन व्यापार बदले बिना भी संतुलन बिगाड़ देता है।** यदि डॉलर के मुकाबले घरेलू मुद्रा दुर्बल होती है, तो विदेशी तेल के उसी बैरल को खरीदने की रुपये में लागत तत्काल बढ़ जाती है। कागज़ पर व्यापार घाटा बढ़ जाता है, भले ही आयातित तेल की भौतिक मात्रा में कोई परिवर्तन न हुआ हो।
@@ -66,33 +78,3 @@ lang: "hi"
 जब कोई शीर्षक बढ़ते घाटे का उल्लेख करता है, तो क्या वह हमारी अर्थव्यवस्था द्वारा आयात की जाने वाली वस्तुओं को दर्शा रहा है या उस कर को जिसे जुटाने में हमारी सरकार चूक गई?
 
 व्यापार घाटा केवल पूरे देश के वैश्विक वाणिज्य के शुद्ध संतुलन को दर्शाता है, न कि उसके शासकीय अधिकारियों के वित्तीय स्वास्थ्य या राजकोषीय अनुशासन को।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">व्यापार घाटा बनाम राजकोषीय घाटा एक नज़र में</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">व्यापार घाटा</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">मुख्य प्रतिभागी: सभी घरेलू व्यवसाय, उपभोक्ता और</tspan><tspan x="90.0" dy="18.9">विदेशी आपूर्तिकर्ता</tspan></text>
-  <circle cx="76.0" cy="237.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">मूल माप: आयातित वस्तुओं और सेवाओं का मूल्य घटा</tspan><tspan x="90.0" dy="18.9">निर्यात मूल्य</tspan></text>
-  <circle cx="76.0" cy="295.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">समाधान तंत्र: विदेशी मुद्रा बाज़ार, प्रत्यक्ष विदेशी</tspan><tspan x="90.0" dy="18.9">निवेश, बाह्य भंडार</tspan></text>
-  <circle cx="76.0" cy="353.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">सामान्य भ्रांति: राष्ट्रीय बजट दिवालियापन या सरकारी</tspan><tspan x="90.0" dy="18.9">ऋण समझने का भ्रम</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">राजकोषीय घाटा</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">मुख्य प्रतिभागी: संप्रभु सरकार और करदाता</tspan></text>
-  <circle cx="516.0" cy="217.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">मूल माप: सरकारी बजट व्यय घटा कर राजस्व</tspan></text>
-  <circle cx="516.0" cy="255.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="260.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">समाधान तंत्र: सरकारी ऋणपत्र और ट्रेजरी बिल जारी</tspan><tspan x="530.0" dy="18.9">करना</tspan></text>
-  <circle cx="516.0" cy="313.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="318.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">सामान्य भ्रांति: विदेशी व्यापार संतुलन और मुद्रा</tspan><tspan x="530.0" dy="18.9">विनिमय समझने का भ्रम</tspan></text>
-</svg>
-
-*दो राष्ट्रीय बही-खातों की तुलना: व्यापार घाटा बनाम राजकोषीय घाटा।*

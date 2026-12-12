@@ -3,6 +3,13 @@ title: "How to Read a SEBI Circular: Scope, Effective Date and Who It Applies To
 slug: "how-to-read-a-sebi-circular"
 description: "Learn how to parse official SEBI circulars, identify effective dates and recipient scope, and avoid common financial headline traps."
 lang: "en"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Regulatory tracker"
+also_covers: ["SEBI Circular Applicability & Effective Date", "Regulatory Updates for Investors & MFDs", "Separating Proposals from Final Rules"]
 ---
 
 # How to Read a SEBI Circular: Scope, Effective Date and Who It Applies To
@@ -47,6 +54,11 @@ Consider this breakdown across typical document classes (*illustration only*):
 
 Every published circular receives a unique chronological identifier (such as `SEBI/HO/MIRSD/.../P/CIR/YYYY/N`), linking it directly to the responsible internal department. Revisions follow a formal pattern: an amending circular references the past code, quotes the replaced section, and provides new operational deadlines. If industry associations request extended technical preparation, SEBI issues a brief extension circular modifying only the effective date.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-to-read-a-sebi-circular.en.svg" alt="Checklist detailing the three core elements to inspect in a SEBI circular: addressee scope, effective date, and modified provisions." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How to filter regulatory noise and verify actual impact</figcaption>
+</figure>
+
 - **Treating discussion papers as final law.** A consultation paper or study group report is a draft seeking public comments; it carries zero immediate legal force until formal rules are notified.
 - **Ignoring the transitional transition window.** News feeds often scream that a practice is stopped today, missing the circular's clause granting six months for system migration.
 - **Confusing intermediary compliance with retail mandates.** Changes to how mutual funds disclose risk or how brokers report margin do not mean you must submit new paperwork.
@@ -57,8 +69,3 @@ Rohan opens SEBI's official portal and finds the circular behind Karan's headlin
 Does this document issue an enforceable operational command today, or is it a proposal gathering public feedback?
 
 Reading primary circulars protects you from alarmist secondary commentary, though understanding technical compliance details still demands patience and careful reference checks.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/how-to-read-a-sebi-circular.en.svg" alt="Checklist detailing the three core elements to inspect in a SEBI circular: addressee scope, effective date, and modified provisions." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How to filter regulatory noise and verify actual impact</figcaption>
-</figure>

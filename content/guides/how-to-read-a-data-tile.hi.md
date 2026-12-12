@@ -3,9 +3,18 @@ title: "डेटा टाइल कैसे पढ़ें: नवीन आ
 slug: "how-to-read-a-data-tile"
 description: "आर्थिक डैशबोर्ड कार्ड पर दिखने वाला मूल्य, बदलाव, पर्सेन्टाइल रैंक और व्याख्या रेखा क्या बताते हैं, और इनमें से कोई भी अकेले भविष्य का अनुमान क्यों नहीं लगा सकता।"
 lang: "hi"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "सभी टाइलें"
+also_covers: ["Latest Value, Trend & Percentile", "Reading Economic Dashboard Cards", "Indicator Context vs Signal"]
 ---
 
 # डेटा टाइल कैसे पढ़ें: नवीन आँकड़ा, झुकाव और पर्सेन्टाइल
+
+*इस मार्गदर्शिका के अंत तक, आप किसी डेटा टाइल के चारों भागों—नवीन आँकड़ा, अल्पकालिक बदलाव, ऐतिहासिक पर्सेन्टाइल और सारांश टिप्पणी—को बीते संदर्भ और भविष्य की निश्चितता के बीच भ्रमित हुए बिना समझना सीख जाएँगे।*
 
 देव अपने पटल पर डैशबोर्ड टाइल को देखता है। "मुख्य महँगाई 5.2% पर है, पिछले महीने से 0.4% कम, और 60वें पर्सेन्टाइल पर बैठी है," वह कहता है। मीरा आगे झुकती है। "क्या इसका अर्थ है कि मूल्य शांत हो रहे हैं, या हम केवल एक गर्म महीने की तुलना और भी गर्म वर्ष से कर रहे हैं?"
 
@@ -50,6 +59,11 @@ lang: "hi"
 
 यह टिप्पणी एक व्याख्यात्मक सहायता है, कोई भविष्य बताने वाला सूत्र नहीं। यह आपको मानसिक गणना से बचाने के लिए वर्तमान स्थिति को संक्षेप में प्रस्तुत करती है, जिससे आपको एक दृष्टि में यह देखने में सहायता मिलती है कि संकेतक किसी चरम क्षेत्र में है या अपने ऐतिहासिक मध्य के निकट है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-to-read-a-data-tile.hi.svg" alt="डेटा टाइल कैसे पढ़ें: नवीन आँकड़ा, झुकाव और पर्सेन्टाइल" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>एक मानक डेटा टाइल के चार घटक कैसे एक अकेले कच्चे आँकड़े के ऊपर संदर्भ की परतें जोड़ते हैं।</figcaption>
+</figure>
+
 - **वर्तमान वास्तविकता के रूप में दिखने वाली देरी।** आर्थिक आँकड़े हफ़्तों या महीनों के विलंब से आते हैं, जिसका अर्थ है कि एक टाइल उन परिस्थितियों को दर्शाती है जो आँकड़ा प्रकाशित होने से बहुत पहले ही बन रही थीं।
 - **अवलोकन अवधि की विकृति।** असामान्य रूप से मंदी वाले तीन वर्षों पर आकलित 90वाँ पर्सेन्टाइल ऐतिहासिक रूप से चरम दिखाई देगा, भले ही वह पूरे आर्थिक चक्र में एक साधारण स्तर का प्रतिनिधित्व करता हो।
 - **धीमी गति को गिरावट समझ लेना।** वृद्धि या महँगाई की टाइल पर नकारात्मक बदलाव ऊपर की ओर एक छोटा कदम दिखाता है, संकुचन या गिरते मूल्य स्तरों में बदलाव नहीं।
@@ -60,34 +74,3 @@ lang: "hi"
 जब मैं इस डेटा टाइल को देखता हूँ, तो क्या मैं यह पढ़ रहा हूँ कि पिछले महीने कोई संकेतक कहाँ था, या यह मान बैठता हूँ कि यह मुझे बताता है कि आगे क्या होगा?
 
 एक डेटा टाइल आपको स्पष्ट ऐतिहासिक निर्देशांक देती है—स्तर, दिशा और सापेक्ष स्थिति—किंतु यह मोड़ के बिंदुओं, नीतिगत परिवर्तनों या अप्रत्याशित आपूर्ति के झटकों का अनुमान नहीं लगा सकती।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">डेटा टाइल की संरचना</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">ताज़ा आँकड़ा</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">वस्तुस्थिति: अंतिम दर्ज अवधि</tspan><tspan x="148.5" dy="17.6">के अंत में यह पैमाना कहाँ खड़ा</tspan><tspan x="148.5" dy="17.6">था।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">डेल्टा और तीर</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">रुझान: ठीक पिछली रिलीज़ की तुलना</tspan><tspan x="369.5" dy="17.6">में बदलाव और गति।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">पर्सेन्टाइल रैंक</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">मानक: पुराने इतिहास के सापेक्ष</tspan><tspan x="590.5" dy="17.6">यह स्तर कितना ऊँचा या नीचा है।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">सारांश टैग</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">दौर: सहज भाषा में निष्कर्ष कि</tspan><tspan x="811.5" dy="17.6">स्थिति ऊँची है, तटस्थ है या</tspan><tspan x="811.5" dy="17.6">सुस्त है।</tspan></text>
-</svg>
-
-*एक मानक डेटा टाइल के चार घटक कैसे एक अकेले कच्चे आँकड़े के ऊपर संदर्भ की परतें जोड़ते हैं।*

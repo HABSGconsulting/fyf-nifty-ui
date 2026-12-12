@@ -3,6 +3,11 @@ title: "Who Regulates What: SEBI, RBI, AMFI, IRDAI and PFRDA"
 slug: "who-regulates-what"
 description: "How Indian financial regulators split their turfs across banking, markets, insurance, and pensions, and how to tell an Act from a circular."
 lang: "en"
+track: "Economy and Regulation Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["SEBI, RBI, IRDAI and PFRDA Roles", "Role of AMFI in Mutual Funds", "Acts vs Circulars vs Guidelines"]
 ---
 
 # Who Regulates What: SEBI, RBI, AMFI, IRDAI and PFRDA
@@ -55,6 +60,11 @@ In this portfolio, 40% of the capital sits under banking rules (₹40,000 ÷ ₹
 3. **Circulars and Master Directions:** Operational compliance directives sent by the regulator to regulated institutions. They detail how regulations must be implemented day to day and are legally binding.
 4. **Guidance Notes, FAQs, and Best Practices:** Interpretative clarifications published by regulators or industry bodies like AMFI. They explain intent or recommend standards, but cannot override an Act or gazetted regulation.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/who-regulates-what.en.svg" alt="Comparison table showing financial products, their supervisory regulators, and regulatory status in India." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How supervisory boundaries divide across typical assets</figcaption>
+</figure>
+
 - **Hybrid products.** Unit-linked insurance plans (ULIPs) combine insurance protection with stock market investments. Despite holding equity units, they are licensed and regulated by IRDAI, not SEBI.
 - **The distributor vs product distinction.** A bank branch may sell you a mutual fund or life insurance. The bank as a corporate agent is supervised by RBI, but the underlying product is governed by SEBI or IRDAI.
 - **Industry codes vs statutory penalties.** An AMFI best-practice guideline encourages mutual funds to follow uniform reporting, but formal enforcement and penal powers rest solely with SEBI.
@@ -66,8 +76,3 @@ Divya smiles. "And if I want to read a rule that carries legal force, I check a 
 When an entity sells me an investment, which statutory regulator holds the legal power to discipline it?
 
 Knowing which authority regulates each financial asset helps you find the right ombudsman, but it cannot protect you from market price fluctuations or investment losses.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/who-regulates-what.en.svg" alt="Comparison table showing financial products, their supervisory regulators, and regulatory status in India." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How supervisory boundaries divide across typical assets</figcaption>
-</figure>

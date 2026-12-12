@@ -3,6 +3,13 @@ title: "The Repo Rate: What It Is and How It Reaches Loans and Deposits"
 slug: "repo-rate-explained"
 description: "What the RBI repo rate means in plain English, how banks transmit policy rate changes to loans and fixed deposits, and why transmission takes time."
 lang: "en"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Rates and liquidity"
+also_covers: ["RBI Policy Repo Rate", "Monetary Transmission to Home Loans & FDs", "External Benchmark Linked Rates (EBLR)"]
 ---
 
 # The Repo Rate: What It Is and How It Reaches Loans and Deposits
@@ -47,6 +54,11 @@ Consider an illustrative floating home loan of ₹50 lakh (*illustration only*).
 
 *For the curious: Transmission speed also depends on systemic liquidity. When banks sit on surplus liquidity, rate cuts travel swiftly; when deposits are scarce, banks keep fixed deposit yields elevated even after policy rate reductions.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/repo-rate-explained.en.svg" alt="Step-by-step transmission flow showing how RBI repo rate cuts move through commercial banks to retail loans and fixed deposits." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>The monetary transmission path from RBI to retail loans and deposits</figcaption>
+</figure>
+
 - **Immediate resets.** A policy rate move does not reset your home loan the next morning. Most retail loan agreements schedule resets quarterly, meaning your rate changes on a predefined calendar cycle.
 - **Symmetric speed.** Banks historically pass on rate hikes to borrowers faster than they pass on rate cuts, while doing the reverse for depositors to protect net interest margins.
 - **All loans follow the repo rate.** Older floating loans tied to internal benchmarks like the Marginal Cost of Funds Based Lending Rate (MCLR) or Base Rate adjust much slower than modern externally benchmarked loans.
@@ -61,8 +73,3 @@ Dev opens his loan dashboard. "And my home loan will reset on the next scheduled
 Is my borrowing or saving tied directly to an external benchmark, and when is its next scheduled reset date?
 
 Tracking the repo rate clarifies why the price of credit changes across the economy, but it cannot predict future inflation, future committee decisions, or the exact pricing strategy of your individual bank.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/repo-rate-explained.en.svg" alt="Step-by-step transmission flow showing how RBI repo rate cuts move through commercial banks to retail loans and fixed deposits." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>The monetary transmission path from RBI to retail loans and deposits</figcaption>
-</figure>

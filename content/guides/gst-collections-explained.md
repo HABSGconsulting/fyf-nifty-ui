@@ -3,6 +3,13 @@ title: "GST Collections: What the Headline Number Includes"
 slug: "gst-collections-explained"
 description: "How to read monthly GST collection headlines, what separates gross from net revenue, and why collection growth is not the same as economic growth."
 lang: "en"
+track: "Growth and Activity"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Growth"
+also_covers: ["Gross vs Net GST Collections", "GST Refunds & Formalisation", "Monthly Tax Revenue as Activity Proxy"]
 ---
 
 # GST Collections: What the Headline Number Includes
@@ -48,6 +55,11 @@ Imagine an economy where shops sell 100 units at ₹1,000 each with an 18% tax r
 
 Because businesses file returns right up to the final days of a month, the first-day figure is an initial tally that captures payments credited by midnight of the final day. Detailed reconciliations and net receipts net of refunds are published subsequently in monthly economic reviews, where audit revisions and delayed adjustments regularly modify the comparative baseline.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/gst-collections-explained.en.svg" alt="Waterfall chart showing Gross GST of 180000 crore minus 20000 crore in refunds leaving 160000 crore in Net GST" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How refunds impact what the treasury actually retains</figcaption>
+</figure>
+
 - **Treating inflation as real growth.** Because GST is an ad valorem percentage tax, rising commodity or retail prices lift the collection tally even when physical quantities sold decline.
 - **Ignoring compliance gains.** Electronic waybills and digital matching catch untaxed supply chains. That broadens the tax base, but confusing administrative efficiency with sudden economic expansion distorts real consumer health.
 - **Overlooking seasonal filing quirks.** March activity creates huge April collections due to year-end ledger balance clearances, while festive calendar shifts between October and November shuffle tax receipts across quarters.
@@ -58,8 +70,3 @@ Meera points at the payment slip on the counter. "If prices go up 6% and digital
 When monthly tax collections surge, did citizens buy more physical goods, or did inflation, tighter audits, and delayed refunds expand the rupee ledger?
 
 While monthly GST numbers show how much indirect tax flowed through the government's digital gateway, they do not reveal household savings rates, informal sector pain, or whether consumer purchasing power actually expanded over the same window.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/gst-collections-explained.en.svg" alt="Waterfall chart showing Gross GST of 180000 crore minus 20000 crore in refunds leaving 160000 crore in Net GST" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How refunds impact what the treasury actually retains</figcaption>
-</figure>

@@ -3,9 +3,18 @@ title: "IIP और कोर सेक्टर: कारखानों का
 slug: "iip-and-core-sector"
 description: "औद्योगिक उत्पादन सूचकांक भौतिक कारखानों के उत्पादन को कैसे मापता है, आठ मूलभूत उद्योग इस पैमाने का नेतृत्व क्यों करते हैं, और कारखानों के आँकड़े किन बातों को छोड़ देते हैं।"
 lang: "hi"
+track: "Growth and Activity"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "विकास"
+also_covers: ["Index of Industrial Production (IIP)", "Eight Core Industries Weightage", "Factory Output Indicators"]
 ---
 
 # IIP और कोर सेक्टर: कारखानों का उत्पादन क्या दिखाता है (और क्या छोड़ देता है)
+
+*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि औद्योगिक उत्पादन क्या मापता है, मूलभूत उद्योग कारखानों के उत्पादन को कैसे आगे बढ़ाते हैं, और भौतिक उत्पादन पूरी अर्थव्यवस्था की केवल एक अधूरी कहानी क्यों बताता है।*
 
 देव कैफ़ेटेरिया में चाय पीते हुए अपने टैबलेट से नज़रें ऊपर उठाता है। "पिछले महीने कारखानों का उत्पादन 3.9% बढ़ा," वह कहता है। "लगता है पूरी अर्थव्यवस्था में गति आ रही है।" उसकी सहयोगी मीरा सिर हिलाती है। "क्या इसमें वह सब गिना गया है जो हमारी तकनीकी टीम ने बनाया, या जो हम अस्पताल दिखाने गए थे?"
 
@@ -52,6 +61,11 @@ lang: "hi"
 
 जब सांख्यिकी एजेंसियाँ आधार वर्ष को नवीनीकृत करती हैं, तो दो बातें होती हैं। वे आधुनिक उत्पादन हिस्सेदारी को दर्शाते हुए नए भार सौंपती हैं, और प्रतिनिधि वस्तुओं की सूची को नवीन करती हैं। आधार वर्ष का यह बदलाव उस ऐतिहासिक आधार रेखा को बदल देता है जिससे वर्तमान उत्पादन की तुलना की जाती है, ताकि पुराने पड़ चुके उत्पाद आधुनिक कारखानों की गतिविधि के स्वरूप को न बिगाड़ें।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/iip-and-core-sector.hi.svg" alt="IIP और कोर सेक्टर: कारखानों का उत्पादन क्या दिखाता है (और क्या छोड़ देता है)" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>कच्चे माल से लेकर आधिकारिक सूचकांक जारी होने तक भौतिक उत्पादन का प्रवाह।</figcaption>
+</figure>
+
 - **सेवा क्षेत्र का पूरी तरह अभाव।** सेवाएँ घरेलू आर्थिक गतिविधि के आधे से अधिक हिस्से का प्रतिनिधित्व करती हैं, किंतु कॉल सेंटर, सॉफ्टवेयर कंपनियाँ, परिवहन तंत्र और बैंकिंग औद्योगिक उत्पादन में कुछ भी नहीं जोड़ते।
 - **अनौपचारिक क्षेत्र की अनदेखी।** मासिक सर्वेक्षण मुख्य रूप से पंजीकृत कारखानों और औपचारिक उत्पादन इकाइयों से ही नमूने लेता है, जिससे वे छोटी अनौपचारिक कार्यशालाएँ छूट जाती हैं जो आर्थिक बदलावों को सबसे पहले अनुभव करती हैं।
 - **पूँजीगत सामान की अनियमितता।** औद्योगिक टर्बाइन या जहाजों के इंजन जैसी वस्तुओं को पूरा होने में महीनों लगते हैं, जिससे अचानक किसी महीने भारी उछाल दिख सकता है जो तीव्र वृद्धि जैसा लगता है, किंतु वह केवल सुपुर्दगी की दिनांक का परिणाम होता है।
@@ -62,34 +76,3 @@ lang: "hi"
 जब कारखानों का उत्पादन उछाल पकड़ता है, तो क्या व्यापक घरेलू माँग में सुधार हुआ है, या फिर कुछ बड़े भारी उद्योगों ने केवल अपने पुराने रुके हुए उत्पादन को पूरा किया है?
 
 औद्योगिक उत्पादन कारखानों और खदानों की भौतिक स्थिति को मापता है, किंतु यह आपको यह नहीं बता सकता कि विशाल सेवा अर्थव्यवस्था कैसा प्रदर्शन कर रही है या कंपनियों की कुल कमाई किस दिशा में जाएगी।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">कारखाने के फर्श से प्रकाशित सूचकांक तक</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">बुनियादी इनपुट</tspan></text>
-  
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">कारखाना उत्पादन</tspan></text>
-  
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">आँकड़ों का संकलन</tspan></text>
-  
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">मासिक प्रकाशन</tspan></text>
-  
-</svg>
-
-*कच्चे माल से लेकर आधिकारिक सूचकांक जारी होने तक भौतिक उत्पादन का प्रवाह।*

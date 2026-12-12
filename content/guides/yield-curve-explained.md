@@ -3,6 +3,13 @@ title: "The Yield Curve: Shape, Slope and the 10-Year Minus 1-Year Gap"
 slug: "yield-curve-explained"
 description: "What steep, flat, and inverted yield curves describe, how the 10-year minus 1-year gap is built, and why bond slope is a thermometer, not a crystal ball."
 lang: "en"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Yield curve"
+also_covers: ["10-Year Minus 1-Year G-Sec Spread", "Steep, Flat and Inverted Yield Curves", "Term Structure of Interest Rates"]
 ---
 
 # The Yield Curve: Shape, Slope and the 10-Year Minus 1-Year Gap
@@ -52,6 +59,11 @@ When this spread widens, commentators say the curve is *steepening*. When it shr
 
 **In India, the sovereign yield curve is compiled daily by Financial Benchmark India Private Limited (FBIL) using trade data from the Clearing Corporation of India (CCIL).** Secondary market transactions in Government of India dated securities (G-Secs) and Treasury Bills are aggregated at the end of every trading session. FBIL fits a smooth mathematical curve through traded prices and yields, publishing the benchmark curve each evening. Unlike macro surveys, these yields are market-clearing prices reflecting real capital commitments, not revised statistical estimates.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/yield-curve-explained.en.svg" alt="Comparison table illustrating 1-year and 10-year yields and the resulting term spread across four yield curve postures." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the 10-year minus 1-year yield gap shapes the curve</figcaption>
+</figure>
+
 - **A thermometer, not a forecast.** An inverted or flat curve reflects what traders are paying to hedge or position today. It does not guarantee an economic slump or an imminent central bank rate cut.
 - **Policy intervention at the short end.** The 1-year rate is heavily steered by the Reserve Bank of India's policy repo rate and near-term liquidity operations. A jump in short yields often reflects cash friction rather than long-term pessimism.
 - **Global capital flows.** Foreign buying or statutory liquidity requirements from domestic institutions can pin down 10-year yields regardless of local economic views, warping the slope.
@@ -62,8 +74,3 @@ Varun looks back at the 70 basis point difference on his screen. "So a 0.70 perc
 When someone cites a flat or steep yield curve, are they reading today's cost of capital or pretending it can predict the future?
 
 The yield curve cleanly measures the price of time across maturities right now, describing where buyers and sellers settled today rather than what economic weather will arrive tomorrow.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/yield-curve-explained.en.svg" alt="Comparison table illustrating 1-year and 10-year yields and the resulting term spread across four yield curve postures." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How the 10-year minus 1-year yield gap shapes the curve</figcaption>
-</figure>

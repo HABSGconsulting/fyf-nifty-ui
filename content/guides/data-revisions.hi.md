@@ -3,9 +3,18 @@ title: "जारी होने के बाद आँकड़े क्य�
 slug: "data-revisions"
 description: "अग्रिम अनुमान से लेकर अंतिम आँकड़े तक किसी आर्थिक संख्या की पूरी यात्रा, और शुरुआती सुर्खियों को केवल एक कच्चा प्रारूप क्यों मानना चाहिए।"
 lang: "hi"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "वृद्धि, जीएसटी, एम्फी आँकड़े"
+also_covers: ["Advance, Provisional and Final Estimates", "Why GDP & Macro Numbers Change Later", "First Release vs Revised Data"]
 ---
 
 # जारी होने के बाद आँकड़े क्यों बदलते हैं: अनंतिम, अग्रिम और संशोधित
+
+*इस पाठ के अंत तक, आप किसी आर्थिक आँकड़े की पूरी विकास-यात्रा, आधिकारिक संख्याओं में संशोधन के कारण, और शुरुआती सुर्खियों को अंतिम सत्य के बजाय केवल प्रारंभिक अनुमान के रूप में देखना समझ जाएँगे।*
 
 सुबह की चाय पर, सिद्धार्थ अपने फोन को देखकर माथे पर बल डालता है। "सुर्खी कहती है कि तिमाही उत्पादन 7.2% की दर से बढ़ा, किंतु पिछले वर्ष की यह रिपोर्ट अब उसी तिमाही को 6.4% दिखा रही है।" तन्वी चाय की चुस्की लेती है। "क्या किसी ने लेखा-जोखा में भूल की, या उन्होंने चुपचाप पिछला इतिहास ही बदल दिया?"
 
@@ -65,6 +74,11 @@ lang: "hi"
 
 *जिज्ञासु पाठकों के लिए: आधार अवधि में होने वाले संशोधन प्रायः यह स्पष्ट करते हैं कि वर्तमान आर्थिक गतिविधि में कोई बदलाव न दिखने पर भी विकास दर की सुर्खी अचानक क्यों उछल जाती है।*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/data-revisions.hi.svg" alt="जारी होने के बाद आँकड़े क्यों बदलते हैं: अनंतिम, अग्रिम और संशोधित" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>प्रारंभिक अनुमान से लेकर अंतिम ऐतिहासिक अभिलेख तक किसी आधिकारिक आर्थिक आँकड़े की जीवन-यात्रा।</figcaption>
+</figure>
+
 - **दिशात्मक पूर्वाग्रह (डायरेक्शनल बायस)।** अर्थव्यवस्था के मोड़ पर—जैसे अचानक मंदी या तीव्र सुधार—प्रारंभिक मॉडल प्रायः यह मान लेते हैं कि पुरानी गति जारी रहेगी। इसका अर्थ है कि मंदी के समय अग्रिम अनुमानों को प्रायः घटाया जाता है और उछाल के समय बढ़ाया जाता है।
 - **सुर्खियों का स्थायी भ्रम।** समाचार माध्यमों की पट्टियाँ बड़ी उत्तेजना के साथ त्वरित संख्या का प्रसारण करती हैं, किंतु अठारह महीने बाद प्रकाशित होने वाला शांत संशोधन कभी मुख्य पृष्ठ पर स्थान नहीं पाता।
 - **झूठी सटीकता।** 6.3% के अग्रिम अनुमान को 6.1% से पूरी तरह भिन्न मानना एक ऐसी सटीकता की कल्पना करना है जो प्रारंभिक नमूना सर्वेक्षण गणितीय रूप से कभी नहीं दे सकते।
@@ -76,28 +90,3 @@ lang: "hi"
 जब कोई आर्थिक सुर्खी सामने आती है, तो क्या यह संख्या एक अग्रिम अनुमान है, या अंतिम आँकड़े आ चुके हैं?
 
 यद्यपि संशोधन किसी प्रारंभिक झलक से पूर्ण ऐतिहासिक अभिलेख तक की स्वाभाविक प्रगति को दर्शाते हैं, वे यह भविष्यवाणी नहीं कर सकते कि अगला प्रारंभिक अनुमान ऊपर संशोधित होगा या नीचे, अथवा उस अंतिम चित्र को स्थिर होने में कितना समय लगेगा।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Life Cycle of an Economic Number</tspan></text>
-  
-<rect x="52.0" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="185.3" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="185.3" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">Early snapshot using partial surveys</tspan><tspan x="185.3" dy="17.6">and historical trends</tspan></text>
-  <line x1="322.7" y1="299.0" x2="332.7" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,293.0 L 342.7,299.0 L 332.7,305.0 Z" fill="#64748B"/>
-  <rect x="346.7" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="480.0" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="480.0" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">Direct corporate and tax filings</tspan><tspan x="480.0" dy="17.6">replace early assumptions</tspan></text>
-  <line x1="617.3" y1="299.0" x2="627.3" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,293.0 L 637.3,299.0 L 627.3,305.0 Z" fill="#64748B"/>
-  <rect x="641.3" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="774.7" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="774.7" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">Comprehensive audited reports and</tspan><tspan x="774.7" dy="17.6">census data lock the record</tspan></text>
-</svg>
-
-*प्रारंभिक अनुमान से लेकर अंतिम ऐतिहासिक अभिलेख तक किसी आधिकारिक आर्थिक आँकड़े की जीवन-यात्रा।*

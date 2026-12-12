@@ -3,6 +3,11 @@ title: "SIP Mechanics: Rupee-Cost Averaging and Cash-Flow Timing"
 slug: "sip-mechanics"
 description: "How a Systematic Investment Plan buys units across market cycles, how rupee-cost averaging works mathematically, and why timing instalments cannot remove market risk."
 lang: "en"
+track: "Mutual Fund Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Rupee-Cost Averaging Explained", "Systematic Investment Plan Timing", "What SIP Does and Does Not Guarantee"]
 ---
 
 # SIP Mechanics: Rupee-Cost Averaging and Cash-Flow Timing
@@ -51,6 +56,11 @@ In a market that climbs steadily, a lump sum invested on day one puts every rupe
 
 At that stage, a 10% market drop removes ₹2.5 lakh from your portfolio in days, while your fresh ₹10,000 purchase merely buys a small handful of discounted units. The disciplined schedule continues, but the cushion of rupee-cost averaging fades as your total wealth grows.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sip-mechanics.en.svg" alt="Comparison table illustrating 3 monthly instalments of 10000 rupees buying units at varying NAV prices, lowering the average cost." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How fixed monthly instalments accumulate units across NAV fluctuations</figcaption>
+</figure>
+
 - **Downside protection.** A SIP does not prevent losses. When the underlying market falls, the entire accumulated corpus drops in value regardless of how gradually you bought it.
 - **Superiority over lump sum.** A SIP is not mathematically superior in all environments; in a steady bull market, staggering purchases delivers a lower return than deploying capital immediately.
 - **Guaranteed positive returns.** Staggering purchases across a declining market only results in a gain if the asset eventually recovers above your average cost. If an asset permanently declines, averaging down simply accumulates losses.
@@ -61,8 +71,3 @@ Dev reviews the three-month numbers on his napkin. "So a SIP lowers my average c
 Is my monthly instalment still large enough to average down my total portfolio, or has accumulated wealth made market direction the dominant force?
 
 While a Systematic Investment Plan is a practical mechanism for matching investments to monthly income and avoiding the temptation to time purchases, it cannot eliminate asset volatility or protect an accumulated portfolio from a broader market decline.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/sip-mechanics.en.svg" alt="Comparison table illustrating 3 monthly instalments of 10000 rupees buying units at varying NAV prices, lowering the average cost." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How fixed monthly instalments accumulate units across NAV fluctuations</figcaption>
-</figure>

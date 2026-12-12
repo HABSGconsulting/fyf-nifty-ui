@@ -3,6 +3,13 @@ title: "Seasonality: Why Some Months Always Look Strong or Weak"
 slug: "seasonality-in-data"
 description: "How festivals, harvests, and fiscal year-ends create repeating rhythms in economic numbers, and how to read data without mistaking a regular calendar pulse for a lasting trend."
 lang: "en"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "GST, IIP, food prices"
+also_covers: ["Festival & Monsoon Seasonal Patterns", "Fiscal Year-End Spikes", "Comparing Like-for-Like Months"]
 ---
 
 # Seasonality: Why Some Months Always Look Strong or Weak
@@ -53,6 +60,11 @@ In Year 2, dispatches fell from 1,12,000 units to 88,000 units between October a
 
 When a seasonally adjusted number rises, you know the activity grew faster than the calendar's normal rhythm. If it falls, activity was weaker than what a typical festive or harvest month usually produces. However, because raw public data in India is often reported without seasonal adjustments, comparing the current month to the same month of the previous year remains your most reliable everyday shield.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/seasonality-in-data.en.svg" alt="Comparison of sequential month-on-month analysis versus year-on-year analysis for seasonal economic data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Why comparing adjacent months misleads during seasonal swings</figcaption>
+</figure>
+
 - **Shifting holiday calendars.** Festivals tied to lunar calendars do not fall on the exact same date every year. If Diwali falls in late October one year and mid-November the next, even year-on-year comparisons get distorted because festive buying lands in different reporting months.
 - **Unequal working days.** February has only 28 days, while March has 31. Beyond calendar days, public holidays and weekends vary each year. A month with five Sundays has fewer operational factory days than the same month with four, pulling down production numbers through no fault of demand.
 - **Extreme weather disruptions.** An unusually dry month or an unseasonal heatwave can mimic or amplify a seasonal slowdown, making it hard to tell weather friction apart from lasting economic fatigue.
@@ -63,8 +75,3 @@ Dev taps his screen again, pulling up the sales sheet from twelve months earlier
 Am I comparing this number to the peak of a festival, or to the exact same calendar season one year ago?
 
 Year-on-year comparisons wash away predictable calendar swings, but they cannot tell you whether a sudden shift reflects temporary weather or a true change in consumer appetite.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/seasonality-in-data.en.svg" alt="Comparison of sequential month-on-month analysis versus year-on-year analysis for seasonal economic data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Why comparing adjacent months misleads during seasonal swings</figcaption>
-</figure>

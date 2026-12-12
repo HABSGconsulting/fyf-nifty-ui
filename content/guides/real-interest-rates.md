@@ -3,6 +3,13 @@ title: "Real Interest Rates: Rates After Inflation"
 slug: "real-interest-rates"
 description: "How the repo rate compares to inflation, why a positive or negative sign transforms your purchasing power, and how high nominal rates can still leave you behind."
 lang: "en"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Rates (derived tile)"
+also_covers: ["Repo Rate Minus CPI Inflation", "Positive vs Negative Real Rates", "Real Return on Fixed Deposits"]
 ---
 
 # Real Interest Rates: Rates After Inflation
@@ -69,6 +76,11 @@ If inflation instead accelerates to 8.00%, the basket of goods costs ₹1,08,000
 
 A sticker rate of 7.50% is meaningless without knowing whether prices climbed 4%, 6%, or 8%.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/real-interest-rates.en.svg" alt="Comparison of three interest rate regimes showing how nominal rates minus inflation determine real returns and purchasing power." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How inflation changes what nominal interest rates actually deliver</figcaption>
+</figure>
+
 - **Backward vs Forward Inflation.** Subtracting last month's past inflation from today's rate gives a backward-looking real rate. Your actual real return depends on the inflation that happens during your holding period, which nobody knows in advance.
 - **Taxes Erode the Nominal Leg First.** Tax authorities levy income tax on the entire nominal interest payout, not just the real gain. If you earn 7.00% interest and face a 30.00% tax slab, you keep 4.90%. With 5.00% inflation, an apparently positive pre-tax rate of +2.00% becomes a negative post-tax rate of −0.10%.
 - **Wholesale vs Retail Disconnect.** The real rate looks different depending on whether you subtract Wholesale Price Index (WPI) inflation or CPI inflation. Corporate borrowers care about output prices, while households care about grocery baskets.
@@ -81,8 +93,3 @@ Meera nods, checking her deposit slip. "The bank prints the sticker. Inflation d
 When you see an interest rate, are prices rising faster or slower than that number?
 
 While real interest rates show how purchasing power shifted historically, they cannot predict future inflation or ensure that official baskets match your personal expenses.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/real-interest-rates.en.svg" alt="Comparison of three interest rate regimes showing how nominal rates minus inflation determine real returns and purchasing power." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How inflation changes what nominal interest rates actually deliver</figcaption>
-</figure>

@@ -3,9 +3,18 @@ title: "सकल घरेलू उत्पाद (GDP) को कैसे �
 slug: "reading-gdp-growth"
 description: "GDP क्या मापता है, कैसे वास्तविक वृद्धि नाममात्र की वृद्धि से मूल्यवृद्धि को अलग करती है, GVA आपूर्ति को कैसे दर्शाता है, और त्रैमासिक आर्थिक आँकड़ों को कैसे पढ़ना चाहिए।"
 lang: "hi"
+track: "Growth and Activity"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "आर्थिक वृद्धि"
+also_covers: ["Real GDP vs Nominal GDP", "Gross Value Added (GVA) Explained", "Quarterly vs Annual GDP Prints"]
 ---
 
 # सकल घरेलू उत्पाद (GDP) को कैसे समझें: वास्तविक बनाम नाममात्र, GVA और वृद्धि दरें
+
+*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि सकल घरेलू उत्पाद में क्या गिना जाता है, वास्तविक वृद्धि नाममात्र की वृद्धि से अलग क्यों होती है, GVA उत्पादन से कैसे जुड़ता है, और त्रैमासिक GDP की सुर्खियों को उचित तरीके से कैसे समझें।*
 
 शाम की चाय पर देव एक शीर्षक की ओर संकेत करता है: "इस वर्ष अर्थव्यवस्था में 10% का विस्तार!" मीरा उस लेख पर दृष्टि डालती है। "नीचे लिखे छोटे अक्षरों को देखो। यह नाममात्र की वृद्धि है। वास्तविक आँकड़ा तो 6% का है।" देव हाथ में चाय का गिलास लिए रुक जाता है। "क्या हमने सचमुच 10% अधिक वस्तुओं का उत्पादन किया है, या फिर केवल उन पर लिखे मूल्य बढ़ गए हैं?"
 
@@ -58,6 +67,11 @@ lang: "hi"
 
 **अधिकांश भारतीय त्रैमासिक रिपोर्टें किसी तिमाही की तुलना पिछले वर्ष की उसी तिमाही (YoY) से करती हैं, जिससे मौसमी उतार-चढ़ाव का भ्रम नहीं होता।** भारत की आर्थिक गतिविधियाँ त्योहारों और फसलों की कटाई वाली तिमाहियों में उछाल से बढ़ती हैं और मानसून के महीनों में धीमी पड़ जाती हैं। सीधे एक तिमाही की तुलना पिछली तिमाही (QoQ) से करने पर नियमित मौसमी बदलावों को अचानक आई उछाल या मंदी समझने की भूल हो सकती है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-gdp-growth.hi.svg" alt="सकल घरेलू उत्पाद (GDP) को कैसे समझें: वास्तविक बनाम नाममात्र, GVA और वृद्धि दरें" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>विभिन्न क्षेत्रों के उत्पादन से लेकर शुद्ध करों के माध्यम से वास्तविक आर्थिक उत्पादन तक का प्रवाह।</figcaption>
+</figure>
+
 - **असंगठित क्षेत्र से जुड़ी कमियाँ।** शुरुआती अनुमान काफी हद तक संगठित और औपचारिक कंपनियों के आँकड़ों पर निर्भर होते हैं। जब नीतियों या ऋण उपलब्धता का प्रभाव संगठित और असंगठित इकाइयों पर अलग-अलग पड़ता है, तो आरंभिक अनुमान असंगठित अर्थव्यवस्था की स्थिति को पूरी तरह उचित नहीं दिखा पाते।
 - **आधार प्रभाव (बेस इफेक्ट)।** आर्थिक मंदी या पिछले दुर्बल वर्ष के बाद दिखने वाली ऊँची वृद्धि दर किसी अप्रत्याशित उछाल का प्रमाण नहीं होती; यह केवल पिछले वर्ष के निचले शुरुआती स्तर का परिणाम होती है।
 - **असमानता और बँटवारा।** GDP पूरे देश के कुल उत्पादन की मात्रा को मापता है, यह नहीं कि वह लाभ परिवारों के बीच कैसे बँटा है। देश का औसत स्तर बढ़ना संभव है जबकि आम लोगों की मध्यिका आय वहीं की वहीं ठहरी रहे।
@@ -68,34 +82,3 @@ lang: "hi"
 जब कोई शीर्षक आर्थिक वृद्धि की बात करता है, तो क्या वह वास्तविक उत्पादन के विस्तार की जानकारी दे रहा है या केवल महँगाई के कारण बढ़े हुए भावों की?
 
 GDP के आँकड़े बाज़ार में होने वाले कुल लेन-देन को मापते हैं, किंतु वे यह नहीं बता सकते कि वह धन समाज में कितनी बराबरी से बँटा है या सामान्य परिवारों का जीवन स्तर सचमुच सुधरा भी है या नहीं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">उत्पादन से वास्तविक GDP तक</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">विभिन्न क्षेत्रों का</tspan><tspan x="148.5" dy="20.5">उत्पादन</tspan></text>
-  <text x="148.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">खेत, कारखाने और सेवा क्षेत्र</tspan><tspan x="148.5" dy="17.6">कुल बिक्री में से मध्यवर्ती</tspan><tspan x="148.5" dy="17.6">लागत घटाकर सकल मूल्य वर्धन</tspan><tspan x="148.5" dy="17.6">(GVA) तैयार करते हैं।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">शुद्ध उत्पाद कर</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">वस्तुओं और सेवाओं पर जुटाए गए</tspan><tspan x="369.5" dy="17.6">अप्रत्यक्ष करों को जोड़ें, फिर</tspan><tspan x="369.5" dy="17.6">सरकार द्वारा दी गई सब्सिडी</tspan><tspan x="369.5" dy="17.6">घटाएँ।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">नाममात्र GDP</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">प्राप्त हुआ यह आँकड़ा आज के</tspan><tspan x="590.5" dy="17.6">प्रचलित बाज़ार भावों पर मापा</tspan><tspan x="590.5" dy="17.6">गया देश का कुल व्यय है।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">वास्तविक GDP</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">स्थिर आधार मूल्यों पर वास्तविक</tspan><tspan x="811.5" dy="17.6">उत्पादन वृद्धि जानने के लिए</tspan><tspan x="811.5" dy="17.6">GDP डिफ्लेटर की सहायता से</tspan><tspan x="811.5" dy="17.6">महँगाई का प्रभाव हटाएँ।</tspan></text>
-</svg>
-
-*विभिन्न क्षेत्रों के उत्पादन से लेकर शुद्ध करों के माध्यम से वास्तविक आर्थिक उत्पादन तक का प्रवाह।*

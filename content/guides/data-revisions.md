@@ -3,6 +3,13 @@ title: "Why Numbers Change After Release: Provisional, Advance and Revised"
 slug: "data-revisions"
 description: "The life cycle of an economic data point from advance estimate to final print, and why early headlines are best read as drafts."
 lang: "en"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "Growth, GST, AMFI data"
+also_covers: ["Advance, Provisional and Final Estimates", "Why GDP & Macro Numbers Change Later", "First Release vs Revised Data"]
 ---
 
 # Why Numbers Change After Release: Provisional, Advance and Revised
@@ -67,6 +74,11 @@ Suppose the previous year's output is revised downward from 100 units to 96 unit
 
 *For the curious: revisions to the base period often explain why a growth headline jumps even when current economic activity feels completely unchanged.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/data-revisions.en.svg" alt="Three stages of economic data release: Advance estimate based on proxies, Provisional based on surveys, and Final based on audited accounts." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How official numbers evolve from early estimates to final records</figcaption>
+</figure>
+
 - **Directional Bias.** In economic turning points—such as sudden slowdowns or rapid recoveries—early models often assume past momentum continues, meaning advance prints frequently get revised downward during downturns and upward during booms.
 - **Headline Permanence.** Breaking news banners broadcast the flash number with great excitement, but the quiet revision published eighteen months later rarely makes the front page.
 - **False Precision.** Reading an advance estimate of 6.3% as fundamentally distinct from 6.1% assumes an accuracy that early sample surveys cannot mathematically deliver.
@@ -78,28 +90,3 @@ Siddharth puts his cup down. "Next time I see a flash economic release, I'll tre
 When an economic headline breaks, is this number an advance estimate, or has the final data arrived?
 
 While revisions describe the natural progression from an early snapshot to a complete historical record, they cannot predict whether the next preliminary estimate will be revised up or down, or how long that final picture will take to settle.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Life Cycle of an Economic Number</tspan></text>
-  
-<rect x="52.0" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="185.3" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="185.3" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">Step 1</tspan></text>
-  <text x="185.3" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">Early snapshot using partial surveys</tspan><tspan x="185.3" dy="17.6">and historical trends</tspan></text>
-  <line x1="322.7" y1="299.0" x2="332.7" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,293.0 L 342.7,299.0 L 332.7,305.0 Z" fill="#64748B"/>
-  <rect x="346.7" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="480.0" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="480.0" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">Step 2</tspan></text>
-  <text x="480.0" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">Direct corporate and tax filings</tspan><tspan x="480.0" dy="17.6">replace early assumptions</tspan></text>
-  <line x1="617.3" y1="299.0" x2="627.3" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,293.0 L 637.3,299.0 L 627.3,305.0 Z" fill="#64748B"/>
-  <rect x="641.3" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="774.7" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="774.7" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">Step 3</tspan></text>
-  <text x="774.7" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">Comprehensive audited reports and</tspan><tspan x="774.7" dy="17.6">census data lock the record</tspan></text>
-</svg>
-
-*The life cycle of an official economic figure from early estimate to final historical record.*

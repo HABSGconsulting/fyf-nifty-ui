@@ -3,6 +3,13 @@ title: "Credit Spreads: How Corporate Bonds Are Paid for Risk"
 slug: "credit-spreads-explained"
 description: "Why a corporate bond yields more than a government bond, what a credit spread measures, and what widening spreads reveal about market stress."
 lang: "en"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Yield curve (optional)"
+also_covers: ["AAA vs AA Corporate Bond Spreads", "Credit Risk Premium Over G-Secs", "Widening vs Tightening Spreads"]
 ---
 
 # Credit Spreads: How Corporate Bonds Are Paid for Risk
@@ -68,6 +75,11 @@ FBIL calculates benchmark yield curves every business day after market close. Th
 
 Because many corporate bonds do not trade every single day, the published spreads reflect a combination of traded yields and matrix pricing models. Once published each evening, daily benchmark curves are final and rarely revised retroactively.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/credit-spreads-explained.en.svg" alt="Comparison of 10-year bond yields across Government G-Sec at 7 percent, AAA corporate bond at 8.5 percent, and AA corporate bond at 9.3 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Additional yield demanded for corporate credit risk over 10-year G-Sec</figcaption>
+</figure>
+
 - **Credit risk is not the only driver.** A corporate spread bundles default risk, tax differentials, and liquidity risk into one number. A wider spread often reflects illiquidity rather than imminent default.
 - **Spreads can widen while yields fall.** If the sovereign yield drops from 7.00% to 5.50% during a rate-cut cycle, but a corporate bond yield slips only to 7.20%, the absolute corporate yield fell, but the spread widened from 150 bps to 170 bps.
 - **Rating agencies lag the market.** An agency rating can remain unchanged even after bond market participants have already dumped the bond, widening its spread well ahead of an official downgrade.
@@ -77,10 +89,3 @@ Meera picks up the brochure again. "So the extra 1.5% is 150 basis points. It pa
 When a bond yields more than the sovereign curve, what part of the extra yield pays for default risk and what part pays for poor liquidity?
 
 Credit spreads show how much extra compensation investors demand for business risk today, but they cannot prevent sudden defaults or ensure liquidity when conditions turn stormy.
-
-illustration only*).*
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/credit-spreads-explained.en.svg" alt="Comparison of 10-year bond yields across Government G-Sec at 7 percent, AAA corporate bond at 8.5 percent, and AA corporate bond at 9.3 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Additional yield demanded for corporate credit risk over 10-year G-Sec</figcaption>
-</figure>

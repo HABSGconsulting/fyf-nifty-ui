@@ -3,6 +3,11 @@ title: "Spread and Standard Deviation: How Much Numbers Vary"
 slug: "spread-and-standard-deviation"
 description: "How range, variance, and standard deviation measure the spread of data around an average, explained step by step with everyday numbers."
 lang: "en"
+track: "Statistics for Market Data"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Range and Variance Basics", "Measuring Data Dispersion", "How Wide Numbers Spread"]
 ---
 
 # Spread and Standard Deviation: How Much Numbers Vary
@@ -68,6 +73,11 @@ Now look at Route B:
 
 *For the curious: dividing by the number of observations gives the population variance. When working with a small sample drawn from a larger universe, textbooks often divide by one less than the count to correct for sample bias.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/spread-and-standard-deviation.en.svg" alt="Four sequential steps to compute standard deviation: find deviations, square them, calculate variance, and take the square root." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>From raw deviations to the final measure in original units</figcaption>
+</figure>
+
 - **Outlier sensitivity.** Because distances are squared before averaging, a single extreme number pulls the standard deviation upward far more violently than an everyday fluctuation.
 - **Symmetry assumption.** Standard deviation treats swings above the average and swings below the average as equally wide, but real-world data like stock market crashes or hospital queues often slant heavily in one direction.
 - **Ignoring the average scale.** A standard deviation of ₹10 is massive if an item costs ₹20, but negligible if an item costs ₹1,00,000; spread must always be read in context of the baseline level.
@@ -82,8 +92,3 @@ Meera puts her pen down. "Both routes take 30 minutes on average, but Route B ha
 When an average looks manageable, how wide is the standard deviation around that middle mark?
 
 Standard deviation measures how widely historical numbers spread around their average, but it cannot guarantee that tomorrow's reality will stay within past boundaries.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/spread-and-standard-deviation.en.svg" alt="Four sequential steps to compute standard deviation: find deviations, square them, calculate variance, and take the square root." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>From raw deviations to the final measure in original units</figcaption>
-</figure>

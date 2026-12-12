@@ -2,13 +2,14 @@
 title: "Reading FII, DII and SIP Flows Without Guessing Why"
 slug: "reading-fii-dii-sip-flows"
 description: "What daily FII and DII flow data shows, what it cannot show, and how to quote a flow number without turning it into a story."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/reading-fii-dii-sip-flows/"
 track: "Market Structure"
-terminal_section: "Trailing Returns"
-terminal_anchor: "/#returnsGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#returnsGrid"
+terminal_section: "Trailing Returns"
 prerequisites: ["how-a-stock-exchange-works", "market-participants", "sip-mechanics"]
 also_covers: ["Foreign vs Domestic Institutional Flows", "FII Selling and DII Buying", "Flow Data vs Market Direction"]
 ---
@@ -40,12 +41,10 @@ The table says nothing about why anyone traded.
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">Every rupee sold by one participant is bought by another. Net flows reflect matched transactions across categories, not market direction or sentiment reasons.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-fii-dii-sip-flows.en.svg" alt="Illustrative net institutional flows showing FIIs selling 5000 crore while DIIs buy 4000 crore and others buy 1000 crore." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Every rupee sold by one group is bought by another</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Two Real Windows
 
@@ -121,8 +120,3 @@ Net flow = gross purchases − gross sales. Across all participants, net flows s
 
 - **Related Guides:** [A Flat Index, an Active Market](/guides/flat-index-active-market/) · [Reading Historical Ranges Without Turning Them Into Forecasts](/guides/reading-historical-ranges/)
 - **Glossary Terms:** [FII / FPI](/glossary/#fii) · [DII](/glossary/#dii) · [SIP](/glossary/#sip)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/reading-fii-dii-sip-flows.en.svg" alt="Illustrative net institutional flows showing FIIs selling 5000 crore while DIIs buy 4000 crore and others buy 1000 crore." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Every rupee sold by one group is bought by another</figcaption>
-</figure>

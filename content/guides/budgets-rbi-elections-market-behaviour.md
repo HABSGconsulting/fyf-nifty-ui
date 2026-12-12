@@ -2,13 +2,14 @@
 title: "Budgets, RBI Meetings and Elections: How the Market Behaved Around Them"
 slug: "budgets-rbi-elections-market-behaviour"
 description: "How wide the Nifty's moves have been on past Budget days, RBI policy days and election result days compared with ordinary days, shown as ranges with the sample size."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/budgets-rbi-elections-market-behaviour/"
 track: "Market Structure"
-terminal_section: "Waterfall Calendar"
-terminal_anchor: "/#waterfallWrap"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#waterfallWrap"
+terminal_section: "Waterfall Calendar"
 prerequisites: ["percentiles-quartiles-ranges", "what-the-rbi-does", "budget-and-fiscal-deficit"]
 also_covers: ["Event-Day Volatility", "Union Budget & Election Market Moves", "Scheduled Policy Events"]
 ---
@@ -29,12 +30,10 @@ The baseline depends on the window and on how "ordinary" is defined. One study c
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">Average absolute closing move on Nifty across ordinary days compared to key scheduled policy events.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/budgets-rbi-elections-market-behaviour.en.svg" alt="Bar chart comparing Nifty 50 average absolute daily moves: all sessions at 0.73%, non-RBI days at 0.57%, RBI days at 0.48%, and Budget days at 1.06%." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Average absolute closing move compared across trading sessions</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## What the Past Shows
 
@@ -107,8 +106,3 @@ Zoya shows her father the table. "Budget days have been bigger on average," she 
 
 - **Related Guides:** [Reading Historical Ranges Without Turning Them Into Forecasts](/guides/reading-historical-ranges/) · [Reading FII, DII and SIP Flows Without Guessing Why](/guides/reading-fii-dii-sip-flows/)
 - **Glossary Terms:** [Realised Volatility](/glossary/#realised-volatility) · [Median](/glossary/#median) · [Sample Size](/glossary/#sample-size)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/budgets-rbi-elections-market-behaviour.en.svg" alt="Comparison of Nifty 50 average absolute daily moves on ordinary days versus RBI policy, Union Budget, and Election result days." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Average absolute closing move on Nifty 50 across key events</figcaption>
-</figure>

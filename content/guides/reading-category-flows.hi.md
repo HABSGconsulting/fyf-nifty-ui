@@ -3,9 +3,18 @@ title: "श्रेणी प्रवाह को समझना: सकल,
 slug: "reading-category-flows"
 description: "म्यूचुअल फंड में श्रेणीवार प्रवाह कैसे दर्ज होता है, सकल बिक्री शुद्ध प्रवाह से कैसे भिन्न है, प्रत्येक संपत्ति वर्ग में क्या शामिल है, और यह प्रवाह बाज़ार की दिशा क्यों नहीं दर्शाता।"
 lang: "hi"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "श्रेणी प्रवाह"
+also_covers: ["Gross Sales, Redemptions and Net Flows", "Equity, Debt, Hybrid & Passive Flows", "Why Category Flows Are Not Signals"]
 ---
 
 # श्रेणी प्रवाह को समझना: सकल, शुद्ध और प्रत्येक श्रेणी का वास्तविक अर्थ
+
+*इस पाठ के अंत तक, आप सकल बिक्री और शुद्ध प्रवाह के बीच का अंतर जान जाएँगे, चार मुख्य म्यूचुअल फंड श्रेणियों के स्वभाव को समझ सकेंगे, और यह जान पाएँगे कि मासिक प्रवाह के समाचार कोई व्यापारिक संकेत नहीं होते।*
 
 दिव्या ने जलपान गृह की मेज़ पर अपना फोन आगे बढ़ाया। "यह शीर्षक देखो—निवेशकों ने पिछले महीने म्यूचुअल फंड में ₹80,000 करोड़ झोंक दिए।" मीरा ने नीचे दी गई तालिका को ध्यान से देखा। "यह तो सकल बिक्री है। वास्तविक शुद्ध वृद्धि तो कठिनता से ₹25,000 करोड़ रही।"
 
@@ -54,6 +63,11 @@ AMFI सामान्यतः अगले महीने के पहल�
 
 वास्तव में, खुदरा प्रवाह प्रायः बाज़ार चक्र के पीछे चलता है: लोग सबसे अधिक पूँजी तब लगाते हैं जब कोई श्रेणी पहले ही लंबी बढ़त देख चुकी हो। स्मॉल-कैप या थीम आधारित इक्विटी फंड में रिकॉर्ड शुद्ध प्रवाह केवल पिछले प्रतिफल के प्रति लोगों के चरम उत्साह को दर्शाता है, भविष्य के लाभ का कोई निश्चित अनुमान नहीं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-category-flows.hi.svg" alt="श्रेणी प्रवाह को समझना: सकल, शुद्ध और प्रत्येक श्रेणी का वास्तविक अर्थ" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>सकल बिक्री और वापसी मिलकर किस प्रकार शुद्ध श्रेणी प्रवाह तय करते हैं।</figcaption>
+</figure>
+
 - **सकल लेन-देन बनाम वास्तविक शुद्ध वृद्धि।** कोई फंड हाउस भारी सकल बिक्री दिखा सकता है, किंतु यदि साथ ही पुराने ग्राहक तीव्रता से बाहर निकल रहे हों, तो शुद्ध संपत्ति जस की तस बनी रह सकती है।
 - **तिमाही समाप्ति पर संस्थागत उतार-चढ़ाव।** हर मार्च, जून, सितंबर और दिसंबर में अग्रिम कर भुगतान के कारण लिक्विड और ऋण फंडों से लाखों करोड़ रुपये बाहर निकल जाते हैं, जो कुछ ही दिनों बाद लौट आते हैं। इन संस्थागत गतिविधियों को बाज़ार की दीर्घकालिक धारणा मान लेना नकदी के सामान्य समय-चक्र को गलत समझना है।
 - **संपत्ति मूल्यों में बदलाव बनाम नकद प्रवाह।** उद्योग की कुल प्रबंधनाधीन संपत्ति (AUM) केवल शेयर मूल्य बढ़ने से भी उछल सकती है, भले ही शुद्ध मासिक नकद प्रवाह ऋणात्मक रहा हो। प्रवाह केवल आए और गए नकद को मापता है, जबकि AUM में नकद के साथ बाज़ार मूल्य में हुई वृद्धि भी शामिल होती है।
@@ -64,28 +78,3 @@ AMFI सामान्यतः अगले महीने के पहल�
 जब कोई समाचार रिकॉर्ड फंड प्रवाह का दावा करता है, तो क्या मैं सकल बिक्री देख रहा हूँ, वास्तविक शुद्ध वृद्धि, या केवल तिमाही समाप्ति का संस्थागत नकद प्रबंधन?
 
 मासिक श्रेणी प्रवाह यह तो भली-भाँति दर्ज करता है कि निवेशकों ने पिछले महीने अपना धन कहाँ लगाया और अतीत की सामूहिक भावना क्या थी, किंतु यह कभी नहीं बता सकता कि वे निर्णय उचित थे या आगे कीमतें कहाँ जाएँगी।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">सकल प्रवाह से शुद्ध श्रेणी प्रवाह तक</tspan></text>
-  
-<rect x="52.0" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="185.3" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="185.3" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">SIP, एकमुश्त निवेश और स्थानांतरण के</tspan><tspan x="185.3" dy="17.6">माध्यम से श्रेणी में आने वाला कुल नया धन।</tspan></text>
-  <line x1="322.7" y1="299.0" x2="332.7" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,293.0 L 342.7,299.0 L 332.7,305.0 Z" fill="#64748B"/>
-  <rect x="346.7" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="480.0" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="480.0" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">यूनिटों की बिक्री या अन्यत्र स्थानांतरण के</tspan><tspan x="480.0" dy="17.6">माध्यम से बाहर निकाला गया कुल धन।</tspan></text>
-  <line x1="617.3" y1="299.0" x2="627.3" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,293.0 L 637.3,299.0 L 627.3,305.0 Z" fill="#64748B"/>
-  <rect x="641.3" y="144.0" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="774.7" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="774.7" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">बची हुई वास्तविक नकदी: धनात्मक मान श्रेणी</tspan><tspan x="774.7" dy="17.6">के विस्तार को और ऋणात्मक मान संकुचन को</tspan><tspan x="774.7" dy="17.6">दर्शाता है।</tspan></text>
-</svg>
-
-*सकल बिक्री और वापसी मिलकर किस प्रकार शुद्ध श्रेणी प्रवाह तय करते हैं।*

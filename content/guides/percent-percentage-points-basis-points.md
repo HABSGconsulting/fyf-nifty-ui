@@ -3,6 +3,11 @@ title: "Percentages, Percentage Points and Basis Points"
 slug: "percent-percentage-points-basis-points"
 description: "Why a fall from 8% to 6% is 2 percentage points, 25% lower, and 200 basis points, and how keeping them distinct protects your calculations."
 lang: "en"
+track: "Numbers and the Maths of Money"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Bps Explained (100 bps = 1%)", "Relative vs Absolute Percentage Change", "Rate Cut in Basis Points"]
 ---
 
 # Percentages, Percentage Points and Basis Points
@@ -59,6 +64,11 @@ Returning to Dev and Meera's loan: a drop of 2 percentage points equals exactly 
 
 If it later falls back from 6% to 5%, it falls by that same 1 percentage point (100 bps). But in relative percentage terms, it dropped by only 16.67% ((6 − 5) ÷ 6 = 1 ÷ 6 = 0.1667). Basis points treat every step with absolute consistency regardless of direction, because they never change their baseline.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/percent-percentage-points-basis-points.en.svg" alt="Comparison table showing loan rate, annual interest, and interest savings between starting point, 2 percent cut, and 2 percentage point cut." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Comparing starting rate, true 2% cut, and 2 percentage point cut</figcaption>
+</figure>
+
 - **Expense ratios and fee drag.** An investment fee rising from 0.5% to 1.0% sounds minor if framed as "half a percent more", but the fee has actually surged by 100% (a doubling of fees) and 50 basis points.
 - **Tax rate adjustments.** If a dividend distribution tax moves from 10% to 12%, that is a 2 percentage point increase, but your tax bill on those payouts has risen by 20%.
 - **Small bases magnify relative changes.** A move from 0.10% to 0.20% is only 10 basis points, yet it represents a 100% doubling, which can create alarmist headlines if relative percentages are quoted without absolute context.
@@ -69,8 +79,3 @@ Dev taps the table with his pen. "So when the paper says 2%, they really meant 2
 When someone quotes a percentage move in an interest rate or fee, are they describing the arithmetic gap between the numbers, or the relative change from the baseline?
 
 Knowing the arithmetic difference between percentage points and basis points clarifies past statements and invoices, but it cannot predict how rates or expenses will shift in the future.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/percent-percentage-points-basis-points.en.svg" alt="Comparison table showing loan rate, annual interest, and interest savings between starting point, 2 percent cut, and 2 percentage point cut." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Comparing starting rate, true 2% cut, and 2 percentage point cut</figcaption>
-</figure>

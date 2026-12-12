@@ -3,6 +3,11 @@ title: "India’s Financial Year and Quarters"
 slug: "financial-year-and-quarters"
 description: "How India's April-to-March financial year works, what Q1 to Q4 mean on corporate earnings scorecards, and how they differ from calendar quarters."
 lang: "en"
+track: "Numbers and the Maths of Money"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["April–March Fiscal Year (FY)", "Q1 to Q4 Earnings Calendar", "Fiscal Year vs Calendar Year"]
 ---
 
 # India’s Financial Year and Quarters
@@ -55,6 +60,11 @@ Suppose a retail business earns ₹100 crore in Q1, ₹110 crore in Q2, ₹140 c
 
 When reading global financial press, a headline mentioning "fourth-quarter results" in January usually refers to October through December. For an Indian domestic bank or manufacturer, that same October-to-December period is Q3.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/financial-year-and-quarters.en.svg" alt="Four financial quarters in India: Q1 from Apr-Jun, Q2 from Jul-Sep, Q3 from Oct-Dec, and Q4 from Jan-Mar." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the April to March fiscal cycle divides into four reporting periods</figcaption>
+</figure>
+
 - **Calendar mismatch.** Assuming Q1 means January, February, and March leads to reading corporate scorecards three months off schedule.
 - **Seasonality illusions.** Sequential comparisons can mistake predictable seasonal dips, such as construction slowing during heavy monsoons, for permanent business decline.
 - **Fiscal naming conventions.** Crossing borders without checking calendar rules confuses domestic reports with overseas multinational announcements that use January-ending fiscal years.
@@ -65,8 +75,3 @@ Meera taps the quarterly table on her phone screen. "So a Q1 report appearing in
 When you read a quarterly earnings headline, are you looking at a sequential comparison with the previous three months or a year-on-year comparison against the same season last year?
 
 Knowing the quarterly cycle clarifies corporate reporting schedules, but it cannot tell you whether a company's underlying operational health is genuinely improving or deteriorating.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/financial-year-and-quarters.en.svg" alt="Four financial quarters in India: Q1 from Apr-Jun, Q2 from Jul-Sep, Q3 from Oct-Dec, and Q4 from Jan-Mar." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How the April to March fiscal cycle divides into four reporting periods</figcaption>
-</figure>

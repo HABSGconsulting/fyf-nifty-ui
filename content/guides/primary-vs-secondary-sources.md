@@ -3,6 +3,13 @@ title: "Where the Numbers Come From: Primary vs Secondary Sources"
 slug: "primary-vs-secondary-sources"
 description: "Learn the difference between primary financial publishers and secondary summaries, how to trace data to its origin, and why citation matters."
 lang: "en"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Methodology"
+also_covers: ["Official Regulators vs Media Summaries", "Tracing Data Back to Source", "Data Attribution & Credibility"]
 ---
 
 # Where the Numbers Come From: Primary vs Secondary Sources
@@ -52,6 +59,11 @@ Official releases operate on predetermined public calendars. MoSPI issues nation
 
 **Clear financial education always documents the exact regulatory origin, timestamp, and methodology behind every figure.** When this terminal displays a metric, it attributes the primary publisher by name, points to the underlying schedule, and clarifies whether the figure is an official close or an analytical model. A credible chart never hides where the numbers were born.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/primary-vs-secondary-sources.en.svg" alt="Comparison of primary, secondary, and tertiary financial data sources showing entity examples, typical formats, and information risks." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How financial data transforms from origin to social feeds</figcaption>
+</figure>
+
 - **The Selective Window Trap.** Secondary reporters frequently truncate chart axes or choose convenient starting dates to make an ordinary fluctuation look like an unprecedented crisis.
 - **Conflating Opinions with Filings.** Commentators often package their subjective forecasts alongside actual primary releases, making speculation look like regulatory fact.
 - **Ignoring Statutory Footnotes.** Primary tables include vital notes defining exclusions and revisions; secondary reports almost always cut these footnotes for brevity.
@@ -62,8 +74,3 @@ Karan opens AMFI's official web portal on his phone and checks the actual monthl
 Can I locate the official regulatory release behind this headline, or am I trading on somebody's retelling?
 
 Verifying primary sources requires extra minutes of reading dry tables, but it protects you from acting on distorted echoes.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/primary-vs-secondary-sources.en.svg" alt="Comparison of primary, secondary, and tertiary financial data sources showing entity examples, typical formats, and information risks." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How financial data transforms from origin to social feeds</figcaption>
-</figure>

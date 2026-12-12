@@ -3,6 +3,11 @@ title: "What a Central Bank Does: The RBI in Plain Words"
 slug: "what-the-rbi-does"
 description: "What the Reserve Bank of India does, how monetary policy and the repo rate work, and why central bank decisions ripple through everyday loans and savings."
 lang: "en"
+track: "Banking, Rates and Bonds"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Monetary Policy Committee (MPC)", "Central Bank Roles in India", "RBI Policy Rate & Banking Oversight"]
 ---
 
 # What a Central Bank Does: The RBI in Plain Words
@@ -61,6 +66,11 @@ In India, this target is set within a flexible inflation-targeting framework. Th
 - **Manager of foreign exchange reserves:** It holds foreign currency and gold reserves, occasionally intervening in currency markets to cushion sharp, panic-driven swings in the rupee exchange rate.
 - **Debt manager to the government:** It coordinates bond auctions when central and state governments borrow money from the public to finance public spending.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-the-rbi-does.en.svg" alt="Four-step transmission flow showing how RBI repo rate adjustments change commercial bank borrowing costs and retail loan interest rates." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>From RBI&#x27;s policy rate to everyday loan EMIs</figcaption>
+</figure>
+
 - **Supply shocks.** Higher interest rates make borrowing expensive, but they cannot produce missing rainfall, rebuild broken supply chains, or drill more oil. When prices spike because of external supply bottlenecks, lifting interest rates slows business activity without immediately creating new supply.
 - **Transmission lags.** Commercial banks do not alter retail lending and deposit rates the instant the central bank votes on the policy rate. Existing fixed deposits, long-term loans, and banking balance sheets adjust over months, meaning policy changes take time to reach ordinary households.
 - **Currency control limits.** The central bank can smooth out erratic daily volatility by buying or selling foreign currencies, but it cannot permanently peg the exchange rate against broad global trends without draining its foreign currency reserves.
@@ -71,8 +81,3 @@ Karan finishes his chai. "So the RBI doesn't touch my personal bank account; it 
 When the central bank moves the policy rate, is it trying to curb rising prices or inject energy into a slowing economy?
 
 While the central bank sets the broad cost of credit and guards the financial system, it cannot prevent overseas supply disruptions, eliminate economic downturns, or guarantee what individual commercial banks charge for retail loans.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/what-the-rbi-does.en.svg" alt="Four-step transmission flow showing how RBI repo rate adjustments change commercial bank borrowing costs and retail loan interest rates." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>From RBI&#x27;s policy rate to everyday loan EMIs</figcaption>
-</figure>

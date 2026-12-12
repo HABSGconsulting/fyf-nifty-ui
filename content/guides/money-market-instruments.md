@@ -3,6 +3,11 @@ title: "Money Market Instruments: T-Bills, CPs, CDs and Repos"
 slug: "money-market-instruments"
 description: "How governments, banks, and corporations borrow for days and months using T-Bills, Commercial Papers, Certificates of Deposit, and Repos."
 lang: "en"
+track: "Banking, Rates and Bonds"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Commercial Paper (CP) & Certificate of Deposit (CD)", "Tri-Party Repo (TREPS)", "Short-Term Debt Instruments"]
 ---
 
 # Money Market Instruments: T-Bills, CPs, CDs and Repos
@@ -54,6 +59,11 @@ In a standard repo, Party A needs cash for two days. Party A sells government bo
 
 In India, Tri-Party Repo (TREPS) facilitates this on a clearing platform with an exchange intermediary acting as the third party. TREPS allows mutual funds and corporate treasuries to deploy billions of rupees safely overnight, keeping systemic default risk close to zero through central counterparty clearing.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/money-market-instruments.en.svg" alt="Comparison table of T-Bills, CP, CD, and Repo showing issuer, nature, and typical tenor." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Short-term wholesale borrowing instruments compared</figcaption>
+</figure>
+
 - **Credit risk in unsecured paper.** Commercial Paper is an unsecured promissory note. Even highly rated corporates can encounter sudden liquidity crises, meaning higher yield on CP reflects genuine credit exposure.
 - **Face value vs trading price.** Money market instruments trade daily in secondary markets. If market yields rise sharply, prices of existing 90-day or 180-day papers drop slightly, which can produce brief mark-to-market fluctuations.
 - **Not an ordinary fixed deposit.** Certificates of Deposit are wholesale, tradable instruments issued in substantial lot sizes to institutions, unlike standard retail bank deposits that carry deposit insurance up to statutory thresholds.
@@ -64,8 +74,3 @@ Meera points to her laptop screen. "Our idle surplus went into an overnight repo
 When a short-term fund offers an extra fraction of yield, is it lending to the sovereign, a bank, or an unsecured corporate borrower?
 
 While money market instruments excel at providing liquidity and preserving principal over brief horizons, they cannot protect purchasing power against multi-year inflation or eliminate borrower credit risk on unsecured debt.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/money-market-instruments.en.svg" alt="Comparison table of T-Bills, CP, CD, and Repo showing issuer, nature, and typical tenor." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Short-term wholesale borrowing instruments compared</figcaption>
-</figure>

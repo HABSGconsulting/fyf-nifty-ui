@@ -1,0 +1,28 @@
+<svg data-highlight="b3" data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:f885ed78d857ae26d744ff39a7e98bf82762c522961ae08661885f9b6d37e111" data-template="comparison_bars" data-variant="bars.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Liquidity Shifts Overnight Borrowing Rates</title>
+  <desc>Comparison of overnight lending rates across liquidity states: SDF floor at 6.25%, neutral repo at 6.50%, and MSF ceiling at 6.75%.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Liquidity Shifts Overnight Borrowing Rates</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">How cash surplus or deficit swings market rates within the corridor</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#E4DDD0" stroke-width="1.0" x1="318.0" x2="318.0" y1="226.0" y2="510.0"/>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="698.0" x="318.0" y="245.3"/>
+  <rect data-ref="b1" data-role="bar" data-value="6.2500" fill="#0F766E" height="56.0" rx="8.0" width="646.3" x="318.0" y="245.3"/>
+  <text data-decimals="2" data-ref="bars.b1.value" data-role="value-label" data-unit="percent" data-value="6.2500" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="980.3" y="283.3">6.25%</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="265.8"><tspan x="300.0" y="265.8">Deep Surplus</tspan><tspan x="300.0" y="298.9">(SDF)</tspan></text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="698.0" x="318.0" y="340.0"/>
+  <rect data-ref="b2" data-role="bar" data-value="6.5000" fill="#5B6E68" height="56.0" rx="8.0" width="672.1" x="318.0" y="340.0"/>
+  <text data-decimals="2" data-ref="bars.b2.value" data-role="value-label" data-unit="percent" data-value="6.5000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="1006.1" y="378.0">6.50%</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="377.0">Neutral Cash</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="698.0" x="318.0" y="434.7"/>
+  <rect data-highlight="true" data-ref="b3" data-role="bar" data-value="6.7500" fill="#0B4F4A" height="56.0" rx="8.0" width="698.0" x="318.0" y="434.7"/>
+  <text data-decimals="2" data-ref="bars.b3.value" data-role="value-label" data-unit="percent" data-value="6.7500" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="en" text-anchor="start" x="1032.0" y="472.7">6.75%</text>
+  <text data-ref="bars.b3.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="end" x="300.0" y="455.1"><tspan x="300.0" y="455.1">Deep Deficit</tspan><tspan x="300.0" y="488.2">(MSF)</tspan></text>
+  <line data-ref="r1" data-role="reference-line" data-value="6.5000" stroke="#B91C1C" stroke-dasharray="8 6" stroke-width="2.5" x1="990.1" x2="990.1" y1="222.0" y2="510.0"/>
+  <text data-ref="r1.label" data-role="reference-label" fill="#B91C1C" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="en" text-anchor="middle" x="990.1" y="212.0">Repo Rate Anchor</text>
+</svg>

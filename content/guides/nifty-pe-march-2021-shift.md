@@ -2,13 +2,14 @@
 title: "The March 2021 Shift: Why Apples-to-Apples NIFTY P/E Starts Here (Part 1 of 2)"
 slug: "nifty-pe-march-2021-shift"
 description: "Why NIFTY P/E charts can disagree about the past, what NSE changed on 31 March 2021, and how to check where a chart switches from standalone to consolidated earnings."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/nifty-pe-march-2021-shift/"
 track: "Valuation"
-terminal_section: "Valuation Context"
-terminal_anchor: "/#valuationPanel"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#valuationPanel"
+terminal_section: "Valuation Context"
 prerequisites: ["average-median-mode"]
 also_covers: ["Standalone vs Consolidated NIFTY P/E", "NSE P/E Methodology Change", "Like-for-Like Valuation History"]
 ---
@@ -31,12 +32,10 @@ The index level is not the numerator. It is a scaled number, set to a base, whil
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">On 31 March 2021, NIFTY 50 P/E dropped from ~40 to ~33 due to the switch from standalone to consolidated earnings, without any change in stock prices.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/nifty-pe-march-2021-shift.en.svg" alt="NIFTY 50 P/E dropped from 40 to 33 on 31 March 2021 due to switching from standalone to consolidated earnings without price changes." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Switching from standalone to consolidated earnings reduced P/E overnight</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Standalone vs Consolidated
 
@@ -108,8 +107,3 @@ Veer checks the notes. One chart shows the old readings as originally published.
 
 - **Related Guides:** [Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts](/guides/bogle-return-decomposition/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/)
 - **Glossary Terms:** [P/E Ratio](/glossary/#pe-ratio) · [Standalone vs Consolidated](/glossary/#standalone-consolidated) · [Median](/glossary/#median)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/nifty-pe-march-2021-shift.en.svg" alt="NIFTY 50 P/E dropped from 40 to 33 on 31 March 2021 due to switching from standalone to consolidated earnings without price changes." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Switching from standalone to consolidated earnings reduced P/E overnight</figcaption>
-</figure>

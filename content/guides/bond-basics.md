@@ -3,6 +3,11 @@ title: "Bond Basics: Face Value, Coupon, Maturity and Yield"
 slug: "bond-basics"
 description: "The four fundamental numbers on every bond, how market prices shift yields, and why coupon rate and realized return are not the same thing."
 lang: "en"
+track: "Banking, Rates and Bonds"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Face Value, Coupon and Maturity", "Yield to Maturity (YTM) Basics", "How Fixed-Income Bonds Work"]
 ---
 
 # Bond Basics: Face Value, Coupon, Maturity and Yield
@@ -59,6 +64,11 @@ When price rises, yield falls. When price falls, yield rises. This seesaw is the
 
 *For the curious:* Current yield ignores the capital gain or loss you experience when the bond matures at par. A broader measure, **Yield to Maturity (YTM)**, accounts for all remaining coupon payments plus the eventual return of the ₹1,000 face value, assuming you hold the bond until its final day.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bond-basics.en.svg" alt="Anatomy diagram breaking down the 4 core components of a bond contract: face value, coupon rate, maturity date, and market price." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>The four core numbers that govern bond returns</figcaption>
+</figure>
+
 - **Coupon is not yield.** Advertising an 8% coupon tells you only what the certificate pays on its face value, not what return you pocket if you pay ₹1,050 for it in the secondary market.
 - **Yield to Maturity assumes full reinvestment.** YTM calculations mathematically assume every interim coupon payment is reinvested at that exact same YTM rate until maturity. If interest rates drop in the interim, your actual realized return from reinvesting coupons will be lower.
 - **Face value is not market value.** Seeing ₹1,000 face value on your statement does not mean you can cash out at ₹1,000 tomorrow. If prevailing rates have risen since you purchased, your bond's current selling value will sit at a discount.
@@ -71,8 +81,3 @@ Varun nods. "So the coupon is what the issuer promised at the start, but the yie
 When looking at a bond, am I quoting the interest rate printed on the paper or the yield dictated by the price I am paying?
 
 While these four numbers describe the mechanics of a debt contract and its current market quote, they cannot guarantee an issuer will never default nor predict where broader interest rates will move next.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/bond-basics.en.svg" alt="Anatomy diagram breaking down the 4 core components of a bond contract: face value, coupon rate, maturity date, and market price." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>The four core numbers that govern bond returns</figcaption>
-</figure>

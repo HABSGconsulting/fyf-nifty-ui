@@ -3,6 +3,13 @@ title: "How to Read an AMFI Monthly Release"
 slug: "how-to-read-amfi-monthly-release"
 description: "How to navigate the monthly AMFI data tables, decode gross versus net flows, track SIP trends, and map raw release tables to tracking tiles."
 lang: "en"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Library, SIP and AUM"
+also_covers: ["AMFI Monthly Industry Summary Tables", "Reading Category Net Flows & SIP Data", "Mapping AMFI PDFs to Dashboard Tiles"]
 ---
 
 # How to Read an AMFI Monthly Release
@@ -55,6 +62,11 @@ Total SIP contribution records the gross rupees collected through automated stan
 
 *For the curious:* Folio counts track registered accounts, not individual people. One investor might own three SIP folios across different funds, meaning a rise of three folios does not necessarily mean three fresh families entered the market.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-to-read-amfi-monthly-release.en.svg" alt="Waterfall chart showing gross inflows of 45,000 crore reduced by 35,000 crore in redemptions to yield 10,000 crore in net inflows." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How redemptions reduce headline inflows to true net investment</figcaption>
+</figure>
+
 - **AUM growth conflates markets with fresh savings.** Assets Under Management (AUM) can climb simply because underlying stock prices appreciated, even during a month of net client withdrawals.
 - **Calendar quarter distortion.** Month-end balance sheet management by institutional treasuries regularly causes wild swings in debt fund numbers that have nothing to do with retail sentiment.
 - **Folio counts double-count investors.** One individual holding four separate schemes appears as four distinct folios in the release, meaning folio growth overstates the number of new unique investors.
@@ -65,8 +77,3 @@ Meera opens the category table on her laptop. "Look at debt funds: ₹60,000 cro
 When a headline highlights a record mutual fund number, is it gross receipts, net retail flow, or corporate treasury float?
 
 AMFI monthly releases capture past industry transactions across fund categories, but they cannot indicate future market direction or the ongoing suitability of any investment.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/how-to-read-amfi-monthly-release.en.svg" alt="Waterfall chart showing gross inflows of 45,000 crore reduced by 35,000 crore in redemptions to yield 10,000 crore in net inflows." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How redemptions reduce headline inflows to true net investment</figcaption>
-</figure>

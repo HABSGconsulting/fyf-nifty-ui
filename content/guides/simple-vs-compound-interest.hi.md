@@ -3,9 +3,16 @@ title: "साधारण बनाम चक्रवृद्धि ब्य
 slug: "simple-vs-compound-interest"
 description: "ब्याज पर मिलने वाला ब्याज लंबी अवधि को कैसे नया आकार देता है, चक्रवृद्धि बढ़त सीधी रेखा से कैसे अलग होती है, और यह कैसे पहचानें कि आपके धन पर कौन सा गणित काम कर रहा है।"
 lang: "hi"
+track: "Numbers and the Maths of Money"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Power of Compounding", "Interest on Interest", "FD vs Compounded Growth"]
 ---
 
 # साधारण बनाम चक्रवृद्धि ब्याज
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि समय के साथ साधारण और चक्रवृद्धि ब्याज के रास्ते कैसे अलग होते हैं, गणना की आवृत्ति इस अंतर को कैसे गति देती है, और ब्याज द्वारा स्वयं ब्याज अर्जित करना कैसे धीरे-धीरे खाते की राशि को पूरी तरह बदल देता है।*
 
 रविवार की शाम चाय की चुस्कियों के बीच, देव अपनी बहन मीरा को 10 वर्ष की सावधि जमा का एक प्रस्ताव दिखाता है, जिसमें 8% वार्षिक ब्याज मिल रहा है (*केवल उदाहरण के लिए*)। "8% पर 10 वर्ष का अर्थ है मुझे कुल 80% प्रतिफल मिलेगा," देव ने कहा। मीरा ने विवरण-पुस्तिका की ओर देखा। "केवल तब, यदि तुम प्रत्येक वर्ष मिलने वाला ब्याज निकाल लो। यदि तुम इसे जमा रहने दो, तो शेष राशि दोगुने से भी अधिक हो जाएगी।"
 
@@ -53,6 +60,11 @@ lang: "hi"
 
 *जिज्ञासु पाठकों के लिए: साधारण ब्याज का सूत्र रैखिक है: मूलधन × (1 + दर × समय)। चक्रवृद्धि का सूत्र घातीय है: मूलधन × (1 + दर)^समय। समय बढ़ने पर एक सीधी रेखा कभी भी घातीय गति की बराबरी नहीं कर सकती।*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/simple-vs-compound-interest.hi.svg" alt="साधारण बनाम चक्रवृद्धि ब्याज" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>10, 20 और 30 वर्षों में 8% वार्षिक साधारण बनाम चक्रवृद्धि ब्याज पर निवेश किए गए ₹1 लाख की तुलना (केवल उदाहरणार्थ)।</figcaption>
+</figure>
+
 - **निकाली गई कमाई वक्र की गति रोक देती है।** यदि आप किसी निवेश से मासिक या वार्षिक लाभांश निकाल कर खर्च करने का विकल्प चुनते हैं, तो आपका धन वापस साधारण ब्याज के नियमों पर काम करने लगता है।
 - **चक्रवृद्धि की आवृत्ति समय-अवधि से कम महत्वपूर्ण है।** यद्यपि त्रैमासिक या दैनिक चक्रवृद्धि वार्षिक चक्रवृद्धि की तुलना में थोड़ा अधिक प्रभावी प्रतिफल देती है, फिर भी ब्याज मासिक जमा हो रहा है या त्रैमासिक, इससे कहीं अधिक प्रभाव इस बात का पड़ता है कि धन कितने समय तक निवेशित रहा।
 - **महँगाई उल्टी दिशा में चक्रवृद्धि गति से बढ़ती है।** जिस प्रकार आपकी संपत्तियों पर चक्रवृद्धि ब्याज बढ़ता है, उसी प्रकार दैनिक जीवन की कीमतें आपकी क्रय शक्ति के विरुद्ध चक्रवृद्धि गति से घटती हैं, जिससे पिछली कीमतों के गुणक के रूप में जीवन-यापन की लागत बढ़ती जाती है।
@@ -63,21 +75,3 @@ lang: "hi"
 किसी ब्याज दर का मूल्यांकन करते समय, क्या पिछली कमाई बाहर निकाली जा रही है या पुनः अर्जित करने के लिए भीतर ही छोड़ी जा रही है?
 
 चक्रवृद्धि लंबी अवधि में भारी गणितीय अंतर उत्पन्न करती है, किंतु इसके लिए धैर्य और बिना रुकावट निरंतर पुनर्निवेश की आवश्यकता होती है, जिसे दैनिक जीवन के प्रलोभन प्रायः भंग कर देते हैं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Simple vs Compound Growth on ₹1 Lakh (8%)</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="276.4" width="110.0" height="155.6" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="264.4" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">180000</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">10 Years</tspan></text>
-  <rect x="425.0" y="207.2" width="110.0" height="224.8" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="195.2" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">260000</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">20 Years</tspan></text>
-  <rect x="710.3" y="138.0" width="110.0" height="294.0" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="126.0" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">340000</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">30 Years</tspan></text>
-</svg>
-
-*10, 20 और 30 वर्षों में 8% वार्षिक साधारण बनाम चक्रवृद्धि ब्याज पर निवेश किए गए ₹1 लाख की तुलना (केवल उदाहरणार्थ)।*

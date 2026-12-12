@@ -3,6 +3,11 @@ title: "Folio, KYC and Demat: The Three Identities of an Investor"
 slug: "folio-kyc-demat"
 description: "What a folio, a KYC record, and a demat account each do, why an investor often has one KYC but several folios, and how Statement of Account differs from demat holding."
 lang: "en"
+track: "Mutual Fund Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Mutual Fund Folio vs Demat Account", "CKYC & PAN Investor Identity", "SoA vs Demat Holding"]
 ---
 
 # Folio, KYC and Demat: The Three Identities of an Investor
@@ -55,6 +60,11 @@ Imagine Dev invests ₹10,000 across five mutual fund schemes managed by three d
 
 Dev has 1 PAN, 1 KYC record, 1 Demat account, and 2 + 2 + 1 = 5 folios. His single legal identity splits into multiple operational folders.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/folio-kyc-demat.en.svg" alt="Hub and spoke diagram showing PAN and KYC at the center connecting to AMC folios, broker demat, and bank records." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How one PAN connects to KYC, multiple folios, and demat accounts</figcaption>
+</figure>
+
 - **Demat is not mandatory for mutual funds.** Many beginners believe you must open a demat account to start a mutual fund SIP. You do not. Millions of investors hold mutual funds exclusively in Statement of Account form across individual fund folios without ever opening a demat account.
 - **Multiple folios do not mean multiple investors.** You can have twenty folios across ten AMCs, but all twenty remain tied to your single PAN and KYC status. Having multiple folios does not diversify your legal identity; it merely fragments your paperwork.
 - **Address changes do not sync automatically across older records.** Updating your bank account or nominee inside one AMC folio does not update it in your other folios unless you update your central KYC record or instruct each RTA separately.
@@ -67,8 +77,3 @@ Meera nods. "Exactly. One person, one passport, but as many folders as you choos
 When I look at my mutual fund statements, am I holding units directly in fund folios through an RTA, or pooled inside an electronic demat account?
 
 Knowing the difference between folios, KYC, and demat accounts clarifies who holds your records and where service requests go, changing administrative convenience without altering scheme performance, unit values, or market risk.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/folio-kyc-demat.en.svg" alt="Hub and spoke diagram showing PAN and KYC at the center connecting to AMC folios, broker demat, and bank records." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How one PAN connects to KYC, multiple folios, and demat accounts</figcaption>
-</figure>

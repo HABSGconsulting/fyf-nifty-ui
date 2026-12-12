@@ -3,9 +3,16 @@ title: "बाज़ार में कौन है: खुदरा, सं�
 slug: "market-participants"
 description: "भारतीय शेयर बाज़ारों में कौन व्यापार करता है, पूँजी, नियमों और समय-सीमा में खुदरा, FPI और DII कैसे भिन्न हैं, और उनका व्यापार विनिमय आँकड़ों में कैसे दिखता है।"
 lang: "hi"
+track: "Market Structure and Valuation"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["FPI, DII and Retail Investors", "Institutional vs Individual Flows", "Who Trades on Indian Exchanges"]
 ---
 
 # बाज़ार में कौन है: खुदरा, संस्थागत, विदेशी (FPI) और घरेलू (DII) निवेशक
+
+*इस पाठ के अंत तक, आप भारतीय बाज़ारों में लेन-देन करने वाले मुख्य समूहों, उनके कारणों और बिना किसी भ्रम के उनके आँकड़ों को पढ़ने का तरीका समझ जाएँगे।*
 
 दोपहर की चाय पर तरुण ने अपना फोन देखा। "विदेशी निवेशकों ने आज ₹2,000 करोड़ के शेयर बेच दिए," उसने कहा। "अब बाज़ार नीचे गिरेगा।" उसकी बहन मीरा ने चाय की चुस्की ली। "यदि उन्होंने ₹2,000 करोड़ का माल बेचा, तो उनसे ₹2,000 करोड़ का माल खरीदा किसने?"
 
@@ -52,6 +59,11 @@ lang: "hi"
 
 **शेयर हवा में नहीं बेचे जा सकते; हर बिक्री आदेश के सामने उतना ही खरीद आदेश होना आवश्यक है।** जब FPI ₹2,000 करोड़ की शुद्ध बिक्री दर्ज करते हैं, तो घरेलू बाज़ार के अन्य प्रतिभागियों—जैसे DII, खुदरा व्यापारियों और स्वामित्व ट्रेडिंग डेस्क—ने मिलकर ठीक ₹2,000 करोड़ की शुद्ध खरीद दर्ज की होती है। इस प्रकार बाज़ार में लेन-देन पूरा हुआ।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/market-participants.hi.svg" alt="बाज़ार में कौन है: खुदरा, संस्थागत, विदेशी (FPI) और घरेलू (DII) निवेशक" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>पूँजी के स्रोत, निवेश की सामान्य अवधि और संचालन संबंधी नियमों के आधार पर बाज़ार के प्राथमिक प्रतिभागियों की तुलना।</figcaption>
+</figure>
+
 - **शुद्ध प्रवाह अकेले बाज़ार की दिशा निश्चित नहीं करते।** कोई समूह उस दिन भी शुद्ध ₹2,000 करोड़ बेच सकता है जिस दिन सूचकांक ऊपर बंद हुआ हो, क्योंकि उत्साही घरेलू खरीदारों ने अपने सौदे पूरे करने के लिए ऊँचे भाव पर बोलियाँ लगाई होंगी।
 - **कोई भी समूह एक अकेला मस्तिष्क नहीं है।** जब आँकड़ा कहता है कि "FPI ने शुद्ध ₹1,000 करोड़ खरीदे," तो कुछ विदेशी फंड आक्रामक खरीदार थे जबकि अन्य भारी बिकवाली कर रहे थे। सैकड़ों स्वतंत्र वैश्विक संस्थाओं को एक ही नाम में समेट देने से उनके आपसी मतभेद छिप जाते हैं।
 - **डेरिवेटिव्स नकद बाज़ार के सौदों की भरपाई कर सकते हैं।** एक संस्था जो नकद बाज़ार में ₹500 करोड़ बेचती है, वह उसी समय डेरिवेटिव्स बाज़ार में सूचकांक फ्यूचर्स खरीद सकती है। केवल नकद शेयरों को देखने से उनकी पूरी वित्तीय स्थिति का पता नहीं चलता।
@@ -62,33 +74,3 @@ lang: "hi"
 जब कोई समाचार किसी संस्था के शुद्ध प्रवाह पर ध्यान दिलाए, तो उसके पीछे कुल सकल व्यापार कितना था और दूसरी ओर कौन था?
 
 प्रतिभागियों के पूँजी प्रवाह के आँकड़े यह बताते हैं कि बीते सत्र में किसने लेन-देन निपटाया, किंतु वे यह कभी नहीं बता सकते कि कोई प्रतिभागी कल क्या करेगा।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">बाज़ार के प्रतिभागियों की तुलना</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">पूँजी का स्रोत</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">खुदरा: व्यक्तिगत पारिवारिक बचत</tspan></text>
-  <circle cx="76.0" cy="217.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">DII (म्यूचुअल फंड, बीमा कंपनियाँ): घरेलू बचत और</tspan><tspan x="90.0" dy="18.9">पेंशन की संचित निधि</tspan></text>
-  <circle cx="76.0" cy="275.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="280.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">FPI (वैश्विक फंड): विदेशी निधियाँ, पेंशन और वैश्विक</tspan><tspan x="90.0" dy="18.9">फंड</tspan></text>
-  <circle cx="76.0" cy="333.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="338.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">स्वामित्व व HFT: दलाली कंपनियों की अपनी पूँजी</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">सामान्य अवधि</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">खुदरा: काफी भिन्न (दिन के भीतर से कई वर्षों तक)</tspan></text>
-  <circle cx="516.0" cy="217.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">DII (म्यूचुअल फंड, बीमा कंपनियाँ): कई वर्षों के</tspan><tspan x="530.0" dy="18.9">निवेश चक्र</tspan></text>
-  <circle cx="516.0" cy="275.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="280.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">FPI (वैश्विक फंड): मध्यम से लंबी अवधि</tspan></text>
-  <circle cx="516.0" cy="313.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="318.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">स्वामित्व व HFT: दिन के भीतर से अति-अल्पकालिक</tspan></text>
-</svg>
-
-*पूँजी के स्रोत, निवेश की सामान्य अवधि और संचालन संबंधी नियमों के आधार पर बाज़ार के प्राथमिक प्रतिभागियों की तुलना।*

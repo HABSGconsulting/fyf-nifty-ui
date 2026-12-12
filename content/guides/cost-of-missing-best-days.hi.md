@@ -2,14 +2,14 @@
 title: "बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं"
 slug: "cost-of-missing-best-days"
 description: "बड़ी बढ़त और बड़ी गिरावट के दिन एक ही सप्ताहों में क्यों आते हैं, और पुराने आँकड़े क्या दिखाते हैं कि कुछ ही दिन दीर्घकालिक प्रतिफल को कैसे आकार देते हैं।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/cost-of-missing-best-days/"
 lang: "hi"
+canonical: "https://markets.fundyourfreedom.in/hi/guides/cost-of-missing-best-days/"
 track: "Volatility & Risk"
-terminal_section: "सर्वोत्तम दिन छूटने की लागत"
-terminal_anchor: "/#missingBestGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#missingBestGrid"
+terminal_section: "सर्वोत्तम दिन छूटने की लागत"
 prerequisites: ["arithmetic-vs-geometric-returns", "probability-plain-words", "samples-windows-overlap"]
 also_covers: ["Volatility Clustering in Equities", "Market Timing Risk", "Best and Worst Trading Days"]
 ---
@@ -39,12 +39,9 @@ also_covers: ["Volatility Clustering in Equities", "Market Timing Risk", "Best a
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">मात्र कुछ सर्वोत्तम व्यापारिक दिन छूट जाने से 21 वर्षों के चक्रवृद्धि लाभ पर पड़ने वाला प्रभाव (निफ्टी 50 टीआरआई, 2005–2026 आँकड़े)।</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/cost-of-missing-best-days.hi.svg" alt="बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## वे साथ क्यों चलते हैं
 
@@ -106,8 +103,3 @@ also_covers: ["Volatility Clustering in Equities", "Market Timing Risk", "Best a
 
 - **संबंधित मार्गदर्शिकाएँ:** [सामान्य शोर बनाम वास्तविक चाल: दैनिक मानक विचलन पढ़ना](/hi/guides/daily-standard-deviation-sigma/) · [शिखर से नीचे के वक्र और वर्ष के भीतर गिरावट: इक्विटी का प्रवेश मूल्य](/hi/guides/underwater-curves-intra-year-drawdowns/) · [रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं](/hi/guides/rolling-returns-and-sip-xirr/)
 - **शब्दकोश पद:** [अस्थिरता का गुच्छा](/hi/glossary/#volatility-clustering) · [टोटल रिटर्न इंडेक्स (TRI)](/hi/glossary/#tri)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/cost-of-missing-best-days.hi.svg" alt="मार्च और अप्रैल 2020 के दौरान निफ्टी 50 की चार सबसे बड़ी गिरावटों और चार सबसे बड़ी बढ़तों की तुलना करने वाली तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>निफ्टी 50 की सबसे बड़ी दैनिक चालें छह सप्ताह की उथल-पुथल में ही आईं</figcaption>
-</figure>

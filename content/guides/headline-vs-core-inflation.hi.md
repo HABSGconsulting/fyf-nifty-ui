@@ -3,9 +3,18 @@ title: "हेडलाइन बनाम कोर: खाद्य और ई
 slug: "headline-vs-core-inflation"
 description: "समझें कि अर्थशास्त्री कोर मुद्रास्फीति जानने के लिए CPI से खाद्य और ईंधन को क्यों हटाते हैं, इसकी गणना कैसे होती है, और क्यों घरेलू बजट पर अब भी हेडलाइन का ही राज चलता है।"
 lang: "hi"
+track: "Inflation"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "मुद्रास्फीति"
+also_covers: ["Inflation Excluding Food and Fuel", "Sticky Services Inflation", "Why Households Feel Headline CPI"]
 ---
 
 # हेडलाइन बनाम कोर: खाद्य और ईंधन को अलग करने पर क्या होता है
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि विश्लेषक अत्यधिक उतार-चढ़ाव वाली वस्तुओं को हटाकर कोर मुद्रास्फीति की गणना क्यों करते हैं, यह हेडलाइन CPI से कैसे भिन्न है, और आपकी जेब दोनों को कैसे अनुभव करती है।*
 
 करण गर्म फ़िल्टर चाय की चुस्कियों के बीच सुबह का समाचार-पत्र देख रहा है। "मुख्य समाचार कह रहा है कि खुदरा मुद्रास्फीति घटकर 4.2% पर आ गई है," वह कहता है। उसकी माँ सब्जी का थैला धम्म से नीचे रखती हैं। "यह बात उस विक्रेता को बताओ जिसने आज मुझसे टमाटर के ₹80 लिए हैं। किसकी महँगाई कम हुई है?"
 
@@ -54,6 +63,11 @@ lang: "hi"
 
 MoSPI हेडलाइन अखिल भारतीय CPI बनाने के लिए सैकड़ों ग्रामीण और शहरी बाज़ारों से प्राथमिक मूल्य डेटा एकत्र करता है। यद्यपि MoSPI विस्तृत उप-सूचकांक जारी करता है, किंतु वह कोई एकमात्र वैधानिक कोर मुद्रास्फीति संख्या तय नहीं करता। इसके स्थान पर, भारतीय रिज़र्व बैंक (RBI), वित्तीय संस्थान और शोध विश्लेषक कुल हेडलाइन सूचकांक में से भारित खाद्य और ईंधन घटकों को घटाकर स्वयं कोर मुद्रास्फीति निकालते हैं। जब MoSPI अगले महीने अनंतिम हेडलाइन डेटा को संशोधित करता है, तो निकाली गई कोर संख्याएँ भी उसी अनुसार बदल दी जाती हैं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/headline-vs-core-inflation.hi.svg" alt="हेडलाइन बनाम कोर: खाद्य और ईंधन को अलग करने पर क्या होता है" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>घटकों, अस्थिरता और उपयोगिता के आधार पर हेडलाइन बनाम कोर मुद्रास्फीति की तुलना।</figcaption>
+</figure>
+
 - **कोर संख्या परिवारों के वास्तविक निर्वाह को नहीं दर्शाती।** खाद्य और ईंधन को हटाने का अर्थ है एक सामान्य भारतीय परिवार के मासिक बजट का लगभग आधा भाग हटा देना, जिससे कोर तात्कालिक पारिवारिक कठिनाई का सही संकेतक नहीं रह जाता।
 - **अस्थायी खाद्य उछाल स्थायी रूप ले सकता है।** यदि खाद्य पदार्थ कई महीनों तक महँगे रहें, तो श्रमिक अधिक वेतन माँगते हैं और भोजनालय अपने मेनू के दाम बढ़ा देते हैं, जिससे खाद्य की अस्थिर महँगाई व्यापक कोर मुद्रास्फीति में फैल जाती है।
 - **ईंधन परोक्ष रूप से हर चीज़ को प्रभावित करता है।** भले ही ईंधन को सूचकांक से बाहर कर दिया जाए, किंतु डीज़ल के बढ़ते मूल्य समय के साथ वस्त्रों, निर्मित वस्तुओं और औषधियों के ढुलाई भाड़े को बढ़ा देते हैं।
@@ -64,33 +78,3 @@ MoSPI हेडलाइन अखिल भारतीय CPI बनाने 
 जब मुद्रास्फीति के आँकड़े गिरते हैं, तो क्या दैनिक जीवन सचमुच सस्ता हुआ है, या विश्लेषकों ने केवल वही वस्तुएँ हटा दी हैं जो मैंने आज सुबह खरीदी थीं?
 
 कोर मुद्रास्फीति मौद्रिक नीति के निर्णयों के लिए व्यापक मूल्यों की आंतरिक गति को दर्शाती है, किंतु यह आपका किराना बिल नहीं भर सकती और न ही आपके मासिक बजट को खाद्य पदार्थों के झटकों से बचा सकती है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">हेडलाइन बनाम कोर मुद्रास्फीति एक नज़र में</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">समझें कि क्या गिना जाता है और कौन किस माप पर निर्भर करता है</tspan></text>
-<rect x="52.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="122.2" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="150.2" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">हेडलाइन CPI</tspan></text>
-  <circle cx="76.0" cy="199.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">सम्मिलित घटक: पूरी टोकरी (खाद्य, ईंधन, निर्मित</tspan><tspan x="90.0" dy="18.9">वस्तुएँ, सेवाएँ)</tspan></text>
-  <circle cx="76.0" cy="257.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">अस्थिरता: उच्च; मौसम और कच्चे तेल की आपूर्ति के</tspan><tspan x="90.0" dy="18.9">झटकों से उछलती है</tspan></text>
-  <circle cx="76.0" cy="315.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">मुख्य पाठक: परिवार, वेतनभोगी, बजट का ध्यान रखने</tspan><tspan x="90.0" dy="18.9">वाले खरीदार</tspan></text>
-  <circle cx="76.0" cy="373.2" r="4" fill="#0F766E"/>
-  <text x="90.0" y="378.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">डेटा का स्रोत: आधिकारिक सांख्यिकी संस्थाओं (MoSPI)</tspan><tspan x="90.0" dy="18.9">द्वारा सीधे प्रकाशित</tspan></text>
-  <rect x="492.0" y="122.2" width="416.0" height="373.8" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="122.2" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="150.2" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">कोर मुद्रास्फीति</tspan></text>
-  <circle cx="516.0" cy="199.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="204.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">सम्मिलित घटक: अस्थिर वस्तुओं को बाहर रखता है</tspan><tspan x="530.0" dy="18.9">(प्रायः खाद्य और ईंधन)</tspan></text>
-  <circle cx="516.0" cy="257.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="262.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">अस्थिरता: निम्न; धीमे और चिपचिपे मूल्य परिवर्तनों</tspan><tspan x="530.0" dy="18.9">को दर्शाती है</tspan></text>
-  <circle cx="516.0" cy="315.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="320.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">मुख्य पाठक: केंद्रीय बैंक, व्यापक आर्थिक विश्लेषक,</tspan><tspan x="530.0" dy="18.9">नीति योजनाकार</tspan></text>
-  <circle cx="516.0" cy="373.2" r="4" fill="#C2410C"/>
-  <text x="530.0" y="378.2" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">डेटा का स्रोत: हेडलाइन सूचकांक से विशिष्ट समूहों को</tspan><tspan x="530.0" dy="18.9">घटाकर निकाली गई</tspan></text>
-</svg>
-
-*घटकों, अस्थिरता और उपयोगिता के आधार पर हेडलाइन बनाम कोर मुद्रास्फीति की तुलना।*

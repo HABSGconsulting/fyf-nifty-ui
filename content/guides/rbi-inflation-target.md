@@ -3,6 +3,13 @@ title: "The Inflation Target: What the RBI Is Aiming For"
 slug: "rbi-inflation-target"
 description: "Understand India's 4% CPI inflation target, the 2% to 6% tolerance band, how the RBI aims for price stability, and what it means for money."
 lang: "en"
+track: "Inflation"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Inflation, Rates"
+also_covers: ["4% CPI Target & 2–6% Tolerance Band", "Flexible Inflation Targeting (2026–2031)", "RBI MPC Mandate"]
 ---
 
 # The Inflation Target: What the RBI Is Aiming For
@@ -57,6 +64,11 @@ Over three years, letting inflation drift near the 6% boundary adds nearly ₹6,
 
 *For the curious: Under the RBI Act, a failure of monetary policy occurs only if average headline CPI inflation remains above 6% or below 2% for three consecutive quarters, requiring a formal explanatory report to the central government.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rbi-inflation-target.en.svg" alt="Spectrum showing India&#x27;s CPI inflation band: 2 percent lower limit, 4 percent central target, and 6 percent upper limit." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>A precise 4% anchor inside a ±2% tolerance corridor</figcaption>
+</figure>
+
 - **Inside the band does not mean mission accomplished.** A print of 5.5% avoids triggering statutory failure reports, but it still erodes purchasing power faster than the 4% anchor intended.
 - **The national basket is not your personal basket.** Headline CPI weights food at nearly 46%. If you spend heavily on urban housing, healthcare, or private education, your experienced inflation rate will diverge sharply from the official index.
 - **Tolerance is not permanence.** The band is meant for temporary absorption of transient supply shocks. When inflation lingers near 5.5% for extended periods, underlying expectations harden, demanding higher interest rates to cool down.
@@ -69,8 +81,3 @@ Her uncle nods, setting down his cup. "So it's not that things got cheaper; the 
 Is policy treating the boundary as an acceptable resting place, or fighting to return to the 4% anchor?
 
 Knowing the central bank's 4% target and tolerance band clarifies policy actions, but it does not protect your personal savings from the specific costs rising in your household.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/rbi-inflation-target.en.svg" alt="Spectrum showing India&#x27;s CPI inflation band: 2 percent lower limit, 4 percent central target, and 6 percent upper limit." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>A precise 4% anchor inside a ±2% tolerance corridor</figcaption>
-</figure>

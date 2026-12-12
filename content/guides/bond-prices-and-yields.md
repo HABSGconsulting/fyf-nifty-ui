@@ -3,6 +3,13 @@ title: "Bond Prices and Yields: Why They Move in Opposite Directions"
 slug: "bond-prices-and-yields"
 description: "Why an existing bond loses value when new bonds pay more, how mark-to-market repricing works, and how to read the bond seesaw."
 lang: "en"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Rates, Yield curve"
+also_covers: ["Inverse Relationship of Bond Price & Yield", "Interest Rate Sensitivity of Bonds", "Mark-to-Market Bond Moves"]
 ---
 
 # Bond Prices and Yields: Why They Move in Opposite Directions
@@ -59,6 +66,11 @@ This sensitivity is measured as duration. A bond portfolio with a duration of se
 
 These published yields are market-clearing rates, not administrative decrees. Unlike bank deposits, benchmark bond yields update continuously throughout every trading session. Benchmark figures reflect actual secondary trades without retrospective revisions, while illiquid bonds rely on matrix spreads assessed against sovereign curves.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bond-prices-and-yields.en.svg" alt="Comparison showing bond price at 5%, 8%, and 10% market yields for a fixed 8 rupee coupon." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Fixed ₹8 annual coupon repricing to match prevailing rates</figcaption>
+</figure>
+
 - **Paper loss versus default.** A falling bond price does not mean the issuer stopped paying. If you hold a government bond until maturity, you still receive every promised coupon and the original principal.
 - **Yield to maturity is not a locked return.** A published yield assumes every future coupon is reinvested at that exact same interest rate, which rarely occurs in practice.
 - **Credit spreads can swamp rate cuts.** A corporate bond price can tumble even when national interest rates fall if the market suspects the borrowing company may fail to repay.
@@ -71,8 +83,3 @@ Vikram nods. "So higher rates hurt what I already own today, but pay more on the
 When yields change on the screen, am I holding this paper to maturity or selling it into the market today?
 
 While the bond seesaw explains daily fluctuations in debt portfolio values, it cannot predict which way the central bank will move policy rates next or tell you when yields have reached their cycle peak.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/bond-prices-and-yields.en.svg" alt="Comparison showing bond price at 5%, 8%, and 10% market yields for a fixed 8 rupee coupon." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Fixed ₹8 annual coupon repricing to match prevailing rates</figcaption>
-</figure>

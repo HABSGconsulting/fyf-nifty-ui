@@ -3,9 +3,18 @@ title: "आँकड़े उसी समय क्यों आते है�
 slug: "release-calendar-explained"
 description: "आँकड़ा-प्रकाशन में देरी कैसे काम करती है, कौन-से आँकड़े प्रारंभिक अनुमान होते हैं, और हर नए आँकड़े के पीछे भागे बिना इस कैलेंडर का उपयोग कैसे करें।"
 lang: "hi"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "आँकड़ा-प्रकाशन कैलेंडर"
+also_covers: ["MoSPI, RBI & AMFI Release Schedule", "Data Reporting Lags", "Using Macro Calendars Calmly"]
 ---
 
 # आँकड़े उसी समय क्यों आते हैं: आँकड़ा-प्रकाशन कैलेंडर को समझना
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि आर्थिक रिपोर्टें वास्तविक सच्चाई से पीछे क्यों चलती हैं, संशोधनों की प्रक्रिया कैसे काम करती है, और प्रकाशन कैलेंडर को शांति से कैसे पढ़ा जाता है।*
 
 कार्यालय के पास चाय की दुकान पर, विक्रम अपने फ़ोन की ओर संकेत करता है। "समाचार कह रहा है कि GDP उछाल से बढ़ी है, पर यह तो तीन महीने पुरानी बात कर रहा है।" मीरा अपनी चाय हिलाती है। "महीना समाप्त होने के दो सप्ताह बाद ही महँगाई के आँकड़े आ जाते हैं, किंतु GDP में पूरे दो महीने का समय लग जाता है। इतनी प्रतीक्षा क्यों?"
 
@@ -56,6 +65,11 @@ lang: "hi"
 
 **कैलेंडर को आर्थिक दिशा समझने के लिए पढ़ें, शीघ्र होने वाली मूल्य हलचलों का अनुमान लगाने के लिए नहीं।** बाज़ार पहले से ही अपेक्षाओं को भाव में शामिल कर लेते हैं, इसलिए शीघ्र दिखने वाली प्रतिक्रिया मूल आर्थिक स्थिति के स्थान पर आम सहमति से अलग आए अप्रत्याशित बदलाव को दर्शाती है। केवल एक प्रारंभिक संख्या पर उलझने के बजाय लगातार कई महीनों के आँकड़ों को मिलाकर देखें।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/release-calendar-explained.hi.svg" alt="आँकड़े उसी समय क्यों आते हैं: आँकड़ा-प्रकाशन कैलेंडर को समझना" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>सर्वेक्षण संग्रह से लेकर अंतिम संशोधन तक आर्थिक आँकड़े की यात्रा।</figcaption>
+</figure>
+
 - **बीते समय को दिखाने वाला दर्पण।** GDP का आँकड़ा आपको यह बताता है कि महीनों पहले अर्थव्यवस्था ने कैसा प्रदर्शन किया, न कि यह कि वह कल किस दिशा में जा रही है।
 - **प्रारंभिक अनुमान का भ्रम।** पहले अनुमान को ही अंतिम सत्य मान लेना आने वाली तिमाहियों में होने वाले सामान्य ऊर्ध्वमुखी या अधोमुखी संशोधनों को अनदेखा कर देता है।
 - **एक साथ कई आँकड़ों का जमावड़ा।** एक ही सप्ताह में कई आँकड़े आने से भ्रामक सुर्खियाँ बन सकती हैं, जहाँ कारखानों का उत्पादन धीमा पड़ रहा होता है जबकि उपभोक्ता विश्वास में वृद्धि दिख रही होती है।
@@ -66,34 +80,3 @@ lang: "hi"
 जब कोई बड़ी सुर्खी किसी अचानक आर्थिक बदलाव की घोषणा करती है, तो क्या वह कोई नया झुकाव है या केवल पिछले महीने के अनुमान का संशोधन मात्र है?
 
 एक निश्चित कैलेंडर यह तो स्पष्ट रूप से दिखा देता है कि पुरानी परिस्थितियों में अर्थव्यवस्था ने कैसा प्रदर्शन किया, पर यह नहीं बता सकता कि आने वाले नीतिगत बदलाव या अप्रत्याशित घटनाएँ कल की दिशा को कैसे बदल देंगी।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">आँकड़ा प्रक्रिया: सर्वेक्षण से अंतिम प्रकाशन तक</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">ज़मीनी सर्वेक्षण</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">सभी क्षेत्रों से ज़मीनी दौरे,</tspan><tspan x="148.5" dy="17.6">कारखाने के विवरण और कर</tspan><tspan x="148.5" dy="17.6">दस्तावेज़ एकत्र किए जाते हैं।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">प्रारंभिक आँकड़ा</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">तय कैलेंडर तिथि पर उपलब्ध</tspan><tspan x="369.5" dy="17.6">नमूना सीमा का उपयोग करके पहला</tspan><tspan x="369.5" dy="17.6">अनुमान जारी किया जाता है।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">सत्यापन व जाँच</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">अगले कुछ सप्ताहों में बाद में आने</tspan><tspan x="590.5" dy="17.6">वाले दस्तावेज़ और पूर्ण</tspan><tspan x="590.5" dy="17.6">प्रशासनिक आँकड़े शामिल होते हैं।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">अंतिम संशोधन</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">आधिकारिक आँकड़ों में प्रारंभिक</tspan><tspan x="811.5" dy="17.6">अनुमान की जगह संशोधित और</tspan><tspan x="811.5" dy="17.6">अंतिम संख्या दर्ज की जाती है।</tspan></text>
-</svg>
-
-*सर्वेक्षण संग्रह से लेकर अंतिम संशोधन तक आर्थिक आँकड़े की यात्रा।*

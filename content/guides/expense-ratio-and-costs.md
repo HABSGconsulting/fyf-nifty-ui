@@ -3,6 +3,11 @@ title: "Expense Ratio and Costs: What Comes Out of Returns"
 slug: "expense-ratio-and-costs"
 description: "Where costs sit in an investment fund, how the Total Expense Ratio is sliced daily from NAV, and how small fee differences compound over time."
 lang: "en"
+track: "Mutual Fund Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Total Expense Ratio (TER)", "Impact of Fund Fees Over Time", "Direct vs Regular Cost Drag"]
 ---
 
 # Expense Ratio and Costs: What Comes Out of Returns
@@ -50,6 +55,11 @@ Here is an invented example comparing ₹1,00,000 invested for 20 years at an il
 
 The 1.0% annual difference between Fund A and Fund B leaves a gap of about ₹1,47,098 on a single initial ₹1 lakh deposit. The higher fee erased nearly 15% of the total potential wealth.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/expense-ratio-and-costs.en.svg" alt="Anatomy breakdown of the Total Expense Ratio including management fees, distributor commission, custody, and registrar charges." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Running costs bundled into a single annual fee</figcaption>
+</figure>
+
 - **Zero fee does not mean zero cost.** TER excludes brokerage paid when the fund buys or sells underlying stocks, securities transaction tax (STT), stamp duty, and investor capital gains tax.
 - **Lower expense does not guarantee higher outcome.** A passive index fund with 0.2% cost tracks its index, while an active fund charging 1.5% might outperform or underperform its benchmark depending on manager decisions.
 - **TER changes over time.** Fund houses adjust their stated expense ratios as asset sizes shift or commercial strategies change; a low fee today may adjust upward later within regulatory caps.
@@ -60,21 +70,3 @@ Meera points to the daily NAV calculation on the website. "There is no debit ale
 How much is this fund deducting from my balance each day, and what does that fee compound to over my investment horizon?
 
 Expense ratios measure the operational cost deducted from your assets, but they cannot predict whether a fund manager's decisions will create enough value to offset higher fees.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Ending Wealth After 20 Years (₹1 Lakh Starting</tspan><tspan x="480.0" dy="30.7">Balance)</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="168.0" width="110.0" height="264.0" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="156.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">964629</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">Zero Cost (12% Net)</tspan></text>
-  <rect x="425.0" y="190.1" width="110.0" height="241.9" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="178.1" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">883721</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">Fund A: 0.5% Fee</tspan></text>
-  <rect x="710.3" y="230.4" width="110.0" height="201.6" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="218.4" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">736623</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">Fund B: 1.5% Fee</tspan></text>
-</svg>
-
-*How a 1.0% fee difference widens over 20 years on a ₹1 lakh starting investment (12% gross return, illustration only).*

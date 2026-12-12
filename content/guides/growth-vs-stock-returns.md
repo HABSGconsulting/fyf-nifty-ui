@@ -3,6 +3,13 @@ title: "Growth and Markets: Why a Strong Economy Isn’t a Stock Market Forecast
 slug: "growth-vs-stock-returns"
 description: "Why GDP growth and index returns often diverge, how markets price expectations in advance, and why an expanding economy does not guarantee equity gains."
 lang: "en"
+track: "Growth and Activity"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Growth"
+also_covers: ["GDP Growth vs NIFTY Returns", "Why Economy and Market Diverge", "Expectations Priced Into Equities"]
 ---
 
 # Growth and Markets: Why a Strong Economy Isn’t a Stock Market Forecast
@@ -54,6 +61,11 @@ The broader economy physically doubled its output and listed corporate revenue s
 
 GDP figures are released roughly two months after the quarter ends. Because extensive economic data takes months to gather across states, MoSPI follows a standard revision schedule: initial provisional releases undergo first, second, and final revisions over two to three years as annual corporate filings and audited state accounts become available. By the time final official GDP figures are settled, stock markets have already traded through several subsequent business cycles.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/growth-vs-stock-returns.en.svg" alt="Comparison table showing actual GDP growth versus expected growth and resulting market reactions across three scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How market expectations shape equity price moves</figcaption>
+</figure>
+
 - **Starting valuations matter more than growth.** An investor buying a high-growth economy at a price-to-earnings multiple of 35 may earn far less over a decade than an investor buying a stagnant economy at a multiple of 8.
 - **Foreign revenue disconnect.** Many large index constituents generate significant revenue and profits outside the domestic borders, while domestic GDP measures only activity within the nation.
 - **Capital destruction during expansion.** Rapid economic growth often invites intense competitive price wars and excessive corporate borrowing, destroying return on capital even as physical output rises.
@@ -64,8 +76,3 @@ Mira sketches two circles on a napkin. "GDP is the entire pond, Dev. The stock i
 Was this market move driven by unexpected business progress, or was high economic growth already priced into the starting valuation?
 
 While national GDP statistics reflect the historical scale and aggregate output of the domestic economy, they cannot reveal whether share prices are cheap, whether incumbent firms will protect their profit margins, or which way the market will move next.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/growth-vs-stock-returns.en.svg" alt="Comparison table showing actual GDP growth versus expected growth and resulting market reactions across three scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How market expectations shape equity price moves</figcaption>
-</figure>

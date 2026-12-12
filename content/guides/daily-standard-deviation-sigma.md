@@ -2,13 +2,14 @@
 title: "Routine Noise vs Real Moves: Reading Daily Standard Deviation"
 slug: "daily-standard-deviation-sigma"
 description: "How to use daily standard deviation to judge whether a market move is routine or unusual, and why the answer depends on recent volatility."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/daily-standard-deviation-sigma/"
 track: "Foundations"
-terminal_section: "Closing level"
-terminal_anchor: "/#hero-quote"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "core"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#hero-quote"
+terminal_section: "Closing level"
 prerequisites: ["average-median-mode", "probability-plain-words", "spread-and-standard-deviation", "bell-curve-normal-distribution"]
 also_covers: ["1-Sigma Daily Move", "Market Noise vs Significant Move", "Daily Return Volatility"]
 ---
@@ -33,12 +34,10 @@ We will use 1% as a round number (*illustration only*). Watch what happens to th
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How a daily move compares to standard deviation: about 68% fall within ±1 SD, while Isha's −1.8% move sits between 1 and 2 SD.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/daily-standard-deviation-sigma.en.svg" alt="Bell curve showing daily market moves where 68% fall within plus or minus 1 sigma and an observed move of 1.8% falls beyond 1 sigma." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Interpreting daily swings against a 1% standard deviation baseline</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## A Ruler for Surprise
 
@@ -105,8 +104,3 @@ Her friend replies with a thumbs up. The same -1.8% would be a jolt in a calm mo
 
 - **Related Guides:** [Implied vs Realised Volatility: What India VIX Actually Measures](/guides/implied-vs-realised-volatility-india-vix/)
 - **Glossary Terms:** [Standard Deviation](/glossary/#standard-deviation) · [Fat Tails](/glossary/#fat-tails) · [Realised Volatility](/glossary/#realised-volatility)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/daily-standard-deviation-sigma.en.svg" alt="Bell curve showing daily market moves where 68% fall within plus or minus 1 sigma and an observed move of 1.8% falls beyond 1 sigma." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Interpreting daily swings against a 1% standard deviation baseline</figcaption>
-</figure>

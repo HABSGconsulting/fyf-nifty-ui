@@ -2,13 +2,14 @@
 title: "A Flat Index, an Active Market"
 slug: "flat-index-active-market"
 description: "How a flat NIFTY can hide opposite sector moves underneath, and what 'breadth' means when you read a market summary."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/flat-index-active-market/"
 track: "Market Structure"
-terminal_section: "Sector Pulse"
-terminal_anchor: "/#sectorPanel"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#sectorPanel"
+terminal_section: "Sector Pulse"
 prerequisites: ["what-is-nifty-50"]
 also_covers: ["Sector Rotation Inside NIFTY 50", "Market Breadth vs Index Level", "Index Divergence"]
 ---
@@ -35,12 +36,10 @@ That last figure also explains Aarav's cousin. A single bank stock can fall on a
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How opposing sector contributions cancel each other out to leave the headline index flat at 0.00%.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/flat-index-active-market.en.svg" alt="Comparison bar chart showing Nifty IT up 1.5 percent, FMCG down 0.9 percent, and Bank up 0.2 percent against a flat Nifty 50 at 0.11 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Opposing sector moves on 9 Dec 2026 left NIFTY nearly unchanged</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## How Opposites Cancel
 
@@ -114,8 +113,3 @@ The headline summarised the whole market in one number. It left out how widely t
 
 - **Related Guides:** [What the NIFTY 50 Actually Is](/guides/what-is-nifty-50/) · [Why the Best and Worst Market Days Often Cluster Together](/guides/cost-of-missing-best-days/)
 - **Glossary Terms:** [Index Weight](/glossary/#index-weight) · [Market Breadth](/glossary/#market-breadth) · [Free Float](/glossary/#free-float)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/flat-index-active-market.en.svg" alt="Comparison bar chart showing Nifty IT up 1.5 percent, FMCG down 0.9 percent, and Bank up 0.2 percent against a flat Nifty 50 at 0.11 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Opposing sector moves on 9 Dec 2026 left NIFTY nearly unchanged</figcaption>
-</figure>

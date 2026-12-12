@@ -3,6 +3,13 @@ title: "How to Read GDP: Real vs Nominal, GVA and Growth Rates"
 slug: "reading-gdp-growth"
 description: "What GDP measures, how real growth strips out price rises from nominal growth, how GVA maps supply, and how to read quarterly economic releases."
 lang: "en"
+track: "Growth and Activity"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Growth"
+also_covers: ["Real GDP vs Nominal GDP", "Gross Value Added (GVA) Explained", "Quarterly vs Annual GDP Prints"]
 ---
 
 # How to Read GDP: Real vs Nominal, GVA and Growth Rates
@@ -60,6 +67,11 @@ Initial quarterly releases rely on high-frequency indicators, formal-sector corp
 
 **Most Indian quarterly releases compare a quarter to the same three months of the previous year (YoY), avoiding misleading seasonal swings.** India's economic activity surges during festive and harvest quarters and softens during monsoon months. Comparing sequential quarters directly (quarter-on-quarter) can mistake routine seasonal rhythms for sudden booms or slumps.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-gdp-growth.en.svg" alt="Comparison between Nominal GDP measured at current prices and Real GDP adjusted for inflation using base year prices." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How inflation distorts economic growth figures</figcaption>
+</figure>
+
 - **Informal sector blind spots.** Early estimates rely heavily on formal, organised corporate benchmarks. When policy or credit shifts affect formal and informal firms differently, initial estimates may not capture the informal economy accurately.
 - **The base effect.** A high growth rate after an economic shutdown or weak prior year does not signify an unprecedented boom; it reflects a depressed starting denominator.
 - **Inequality and distribution.** GDP measures aggregate production volume across the nation, not how gains are divided among households. Average national expansion can occur alongside stagnant median wages.
@@ -70,8 +82,3 @@ Dev looks back at his phone. "So if prices jumped 4% and nominal GDP grew 10%, t
 When a headline announces economic growth, is it reporting real output expansion or nominal price increases?
 
 GDP figures measure aggregate market transactions, but they cannot tell you how broadly that wealth is distributed or whether living standards improved for ordinary households.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/reading-gdp-growth.en.svg" alt="Comparison between Nominal GDP measured at current prices and Real GDP adjusted for inflation using base year prices." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How inflation distorts economic growth figures</figcaption>
-</figure>

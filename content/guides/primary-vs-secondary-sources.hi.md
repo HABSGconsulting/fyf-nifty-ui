@@ -3,9 +3,18 @@ title: "आँकड़े कहाँ से आते हैं: प्रा
 slug: "primary-vs-secondary-sources"
 description: "प्राथमिक वित्तीय प्रकाशकों और द्वितीयक सारांशों के बीच अंतर, आँकड़ों को उनके मूल तक खोजने की विधि, और स्रोत का उल्लेख क्यों आवश्यक है, इसे समझें।"
 lang: "hi"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "पद्धति और कार्यप्रणाली"
+also_covers: ["Official Regulators vs Media Summaries", "Tracing Data Back to Source", "Data Attribution & Credibility"]
 ---
 
 # आँकड़े कहाँ से आते हैं: प्राथमिक बनाम द्वितीयक स्रोत
+
+*इस मार्गदर्शिका के अंत तक, आप भारतीय वित्तीय आँकड़ों को उनके प्राथमिक प्रकाशकों तक खोजना, द्वितीयक सारांशों में विकृतियों को पहचानना, और दावों की स्वतंत्र रूप से पुष्टि करना सीख जाएँगे।*
 
 कार्यालय के जलपान कक्ष में करण अपने प्रातःकालीन समाचारों से दृष्टि उठाता है। "प्रिया, यह शीर्षक देखो—इसमें लिखा है कि पिछले महीने म्यूचुअल फंडों में नकद स्तर 40% तक गिर गया!"
 प्रिया अपनी चाय का घूँट लेती है। "करण, यह संख्या वास्तव में किसने प्रकाशित की है? AMFI के आधिकारिक बुलेटिन ने, या यह केवल किसी दलाल का चुना हुआ स्क्रीनशॉट है?"
@@ -50,6 +59,11 @@ lang: "hi"
 
 **स्पष्ट वित्तीय शिक्षण हमेशा प्रत्येक संख्या के पीछे के सटीक विनियामक मूल, समय-मुहर और कार्यप्रणाली का प्रलेखन करता है।** जब यह टर्मिनल किसी मानक को प्रदर्शित करता है, तो यह प्राथमिक प्रकाशक के नाम का उल्लेख करता है, संबंधित मूल अनुसूची की ओर संकेत करता है, और यह स्पष्ट करता है कि संख्या आधिकारिक बंद भाव है या कोई विश्लेषणात्मक मॉडल। एक विश्वसनीय चार्ट कभी यह नहीं छिपाता कि संख्याएँ कहाँ से उत्पन्न हुई हैं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/primary-vs-secondary-sources.hi.svg" alt="आँकड़े कहाँ से आते हैं: प्राथमिक बनाम द्वितीयक स्रोत" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>वित्तीय आँकड़े मूल प्राथमिक प्रलेख से सार्वजनिक सारांश में कैसे परिवर्तित होते हैं।</figcaption>
+</figure>
+
 - **सुविधानुसार चुनी गई समय-सीमा का जाल।** द्वितीयक विवरणकर्ता प्रायः चार्ट के अक्षों को छोटा कर देते हैं या अपनी सुविधा की आरंभिक तिथियाँ चुन लेते हैं, जिससे सामान्य उतार-चढ़ाव भी अभूतपूर्व संकट जैसा दिखने लगता है।
 - **व्यक्तिगत विचारों को विनियामक विवरण समझना।** टिप्पणीकार अक्सर अपने व्यक्तिगत पूर्वानुमानों को वास्तविक प्राथमिक विज्ञप्तियों के साथ जोड़कर प्रस्तुत करते हैं, जिससे अटकलें भी विनियामक तथ्य जैसी लगने लगती हैं।
 - **सांविधिक पाद-टिप्पणियों की अनदेखी।** प्राथमिक तालिकाओं में अपवादों और संशोधनों को परिभाषित करने वाली महत्वपूर्ण टिप्पणियाँ होती हैं; द्वितीयक विवरण संक्षिप्तता के नाम पर प्रायः इन पाद-टिप्पणियों को हटा देते हैं।
@@ -60,28 +74,3 @@ lang: "hi"
 क्या मैं इस शीर्षक के पीछे की आधिकारिक विनियामक विज्ञप्ति ढूँढ सकता हूँ, या मैं किसी अन्य के दोहराए गए विवरण पर निर्णय ले रहा हूँ?
 
 प्राथमिक स्रोतों की पुष्टि करने के लिए नीरस तालिकाओं को पढ़ने में कुछ अतिरिक्त मिनट लगते हैं, किंतु यह आपको विकृत गूँज के आधार पर अनुचित कदम उठाने से बचाता है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">आँकड़ों की श्रृंखला: मूल से समाचार शीर्षक तक</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">सूचना जैसे-जैसे प्रत्येक विवरण स्तर से गुज़रती है, उसमें परिवर्तन आता जाता है</tspan></text>
-<rect x="52.0" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="185.3" cy="192.1" r="18" fill="#0F766E"/>
-  <text x="185.3" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">प्राथमिक प्रलेख</tspan></text>
-  <text x="185.3" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">RBI या AMFI जैसे नियामक कठोर</tspan><tspan x="185.3" dy="17.6">पाद-टिप्पणियों के साथ मूल सांख्यिकीय तालिकाएँ</tspan><tspan x="185.3" dy="17.6">जारी करते हैं।</tspan></text>
-  <line x1="322.7" y1="309.1" x2="332.7" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,303.1 L 342.7,309.1 L 332.7,315.1 Z" fill="#64748B"/>
-  <rect x="346.7" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="480.0" cy="192.1" r="18" fill="#C2410C"/>
-  <text x="480.0" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">द्वितीयक सारांश</tspan></text>
-  <text x="480.0" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">वित्तीय पत्रकार मुख्य अंश निकालते हैं, जिससे</tspan><tspan x="480.0" dy="17.6">पाठकों की सरलता के लिए शीर्षक तैयार किए</tspan><tspan x="480.0" dy="17.6">जाते हैं।</tspan></text>
-  <line x1="617.3" y1="309.1" x2="627.3" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,303.1 L 637.3,309.1 L 627.3,315.1 Z" fill="#64748B"/>
-  <rect x="641.3" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="774.7" cy="192.1" r="18" fill="#3730A3"/>
-  <text x="774.7" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">तृतीयक गूँज</tspan></text>
-  <text x="774.7" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">सामाजिक मंचों के संवाद मूल संदर्भ को हटाकर</tspan><tspan x="774.7" dy="17.6">सनसनीखेज़ टुकड़ों को बढ़ा-चढ़ाकर प्रस्तुत</tspan><tspan x="774.7" dy="17.6">करते हैं।</tspan></text>
-</svg>
-
-*वित्तीय आँकड़े मूल प्राथमिक प्रलेख से सार्वजनिक सारांश में कैसे परिवर्तित होते हैं।*

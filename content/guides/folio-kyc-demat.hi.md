@@ -3,9 +3,16 @@ title: "फ़ोलियो, KYC और डीमैट: एक निवे�
 slug: "folio-kyc-demat"
 description: "फ़ोलियो, KYC रिकॉर्ड और डीमैट खाता क्या काम करते हैं, एक निवेशक का एक KYC होते हुए भी कई फ़ोलियो क्यों होते हैं, और खाता विवरण (SoA) डीमैट होल्डिंग से कैसे अलग है।"
 lang: "hi"
+track: "Mutual Fund Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Mutual Fund Folio vs Demat Account", "CKYC & PAN Investor Identity", "SoA vs Demat Holding"]
 ---
 
 # फ़ोलियो, KYC और डीमैट: एक निवेशक की तीन पहचानें
+
+*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि प्रत्येक निवेशक पहचानकर्ता क्या कार्य करता है, एक ही KYC होने पर भी आपके कई फ़ोलियो क्यों हो सकते हैं, और फ़ोलियो में यूनिट रखना डीमैट खाते में रखने से किस प्रकार भिन्न है।*
 
 रविवार की सुबह देव अपने इनबॉक्स को घूर रहा है। "मेरे पास एक पैन कार्ड है," उसने अपनी बहन मीरा से कहा, "फिर भी मेरे म्यूचुअल फंड सारांश में चार अलग-अलग खाता संख्याएँ दिख रही हैं, और मेरा ब्रोकर मुझसे पाँचवीं संख्या जोड़ने को कह रहा है।"
 
@@ -53,6 +60,11 @@ lang: "hi"
 
 देव के पास 1 पैन, 1 KYC रिकॉर्ड, 1 डीमैट खाता और 2 + 2 + 1 = 5 फ़ोलियो हैं। उसकी एकल कानूनी पहचान कई परिचालन फ़ोल्डरों में विभाजित हो जाती है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/folio-kyc-demat.hi.svg" alt="फ़ोलियो, KYC और डीमैट: एक निवेशक की तीन पहचानें" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>कार्यक्षेत्र, जारीकर्ता और होल्डिंग व्यवस्था के आधार पर KYC, म्यूचुअल फंड फ़ोलियो और डीमैट खातों की तुलना।</figcaption>
+</figure>
+
 - **म्यूचुअल फंड के लिए डीमैट अनिवार्य नहीं है।** कई शुरुआती निवेशक मानते हैं कि म्यूचुअल फंड SIP आरंभ करने के लिए डीमैट खाता खोलना आवश्यक है। ऐसा नहीं है। लाखों निवेशक बिना कोई डीमैट खाता खोले अलग-अलग फंड फ़ोलियो के माध्यम से केवल खाता विवरण (SoA) के रूप में म्यूचुअल फंड रखते हैं।
 - **कई फ़ोलियो होने का अर्थ कई निवेशक होना नहीं है।** आपके पास दस AMC में बीस फ़ोलियो हो सकते हैं, किंतु वे सभी बीस आपके एकल पैन और KYC स्थिति से जुड़े रहते हैं। कई फ़ोलियो होने से आपकी कानूनी पहचान में कोई विविधता नहीं आती; यह केवल आपके दस्तावेज़ीकरण को टुकड़ों में बाँटता है।
 - **पते में बदलाव पुराने रिकॉर्ड में अपने आप नहीं दिखता।** एक AMC फ़ोलियो में अपने बैंक खाते या नामांकित व्यक्ति को बदलने से वह आपके अन्य फ़ोलियो में तब तक नहीं बदलता, जब तक कि आप अपने केंद्रीय KYC रिकॉर्ड को अद्यतन न करें या प्रत्येक RTA को अलग से निर्देश न दें।
@@ -65,29 +77,3 @@ lang: "hi"
 जब मैं अपने म्यूचुअल फंड विवरण देखता हूँ, तो क्या मैं किसी RTA के माध्यम से सीधे फंड फ़ोलियो में यूनिट्स रख रहा हूँ, या किसी इलेक्ट्रॉनिक डीमैट खाते में सब एक साथ रखी हुई हैं?
 
 फ़ोलियो, KYC और डीमैट खातों के बीच के अंतर को समझना यह स्पष्ट करता है कि आपके रिकॉर्ड किसके पास हैं और सेवा अनुरोध कहाँ भेजे जाने हैं। यह योजना के प्रदर्शन, यूनिट के मूल्यों या बाज़ार के जोखिम को बदले बिना केवल प्रशासनिक सुविधा को व्यवस्थित करता है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">निवेशक पहचानकर्ताओं की तुलना</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">प्राथमिक उद्देश्य</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">KYC / CKYC: पहचान और कर सत्यापन</tspan></text>
-  <circle cx="76.0" cy="217.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">म्यूचुअल फंड फ़ोलियो: विशिष्ट AMC योजनाओं (SoA)</tspan><tspan x="90.0" dy="18.9">में यूनिट्स का हिसाब रखना</tspan></text>
-  <circle cx="76.0" cy="275.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="280.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">डीमैट खाता: प्रतिभूतियों के लिए एकीकृत इलेक्ट्रॉनिक</tspan><tspan x="90.0" dy="18.9">तिजोरी</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">जारीकर्ता</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">KYC / CKYC: मध्यस्थों के माध्यम से केंद्रीय</tspan><tspan x="530.0" dy="18.9">रजिस्ट्री (CKYCR)</tspan></text>
-  <circle cx="516.0" cy="237.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">म्यूचुअल फंड फ़ोलियो: परिसंपत्ति प्रबंधन कंपनी</tspan><tspan x="530.0" dy="18.9">(AMC) / RTA</tspan></text>
-  <circle cx="516.0" cy="295.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">डीमैट खाता: ब्रोकर के माध्यम से डिपॉजिटरी</tspan><tspan x="530.0" dy="18.9">(NSDL/CDSL)</tspan></text>
-</svg>
-
-*कार्यक्षेत्र, जारीकर्ता और होल्डिंग व्यवस्था के आधार पर KYC, म्यूचुअल फंड फ़ोलियो और डीमैट खातों की तुलना।*

@@ -3,6 +3,11 @@ title: "Hedging: Insurance for a Portfolio"
 slug: "hedging-basics"
 description: "What it means to hedge an investment, how offsetting positions reduce downside at a cost, and how hedging differs from speculation."
 lang: "en"
+track: "Market Structure and Valuation"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Portfolio Downside Protection", "Offsetting Market Risk", "Hedging vs Speculation"]
 ---
 
 # Hedging: Insurance for a Portfolio
@@ -56,6 +61,11 @@ Hedging turns an uncertain outcome into a narrower, predictable range. Speculati
 
 If you continuously insure a portfolio against drops every month, the accumulated cost of those protective contracts slowly chips away at your compounding. Over many years, paying for continuous full protection can cost more than simply enduring the occasional market downturn.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/hedging-basics.en.svg" alt="Comparison of hedging and speculation across existing exposure, purpose, and upside trade-off" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Key differences in purpose, underlying risk, and payoff goals</figcaption>
+</figure>
+
 - **Cost drag.** Buying continuous insurance bleeds cash in calm years. If the market stays quiet or drifts upward, protective contracts expire worthless month after month.
 - **Basis mismatch.** A hedge must match the exact risk you own. Insuring a basket of mid-sized software companies with a broad national index contract can fail if software plunges while the broad market holds firm.
 - **Over-hedging.** Taking an offsetting position larger than your actual asset reverses the equation. What began as insurance quietly transforms into an unhedged speculative bet in the opposite direction.
@@ -68,29 +78,3 @@ Meera puts down her mug. "Exactly. If the sun stays out, I lose five thousand ru
 Am I taking this offsetting position to defend an asset I already own, or am I taking a brand new gamble on market direction?
 
 Hedging protects an existing portfolio from catastrophic drops, but protection is never free because it converts an open-ended risk into a defined, known cost.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Hedging vs Unhedged Exposure</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Unhedged Portfolio</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Severe Market Drop (−10%): −₹10,000 loss</tspan></text>
-  <circle cx="76.0" cy="217.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Flat Market (0%): ₹0 change</tspan></text>
-  <circle cx="76.0" cy="255.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="260.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">Strong Market Rally (+10%): +₹10,000 gain</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="119.1" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Hedged Portfolio (Net of</tspan><tspan x="700.0" dy="21.8">Cost)</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Severe Market Drop (−10%): −₹2,000 limited</tspan><tspan x="530.0" dy="18.9">loss</tspan></text>
-  <circle cx="516.0" cy="237.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Flat Market (0%): −₹2,000 cost drag</tspan></text>
-  <circle cx="516.0" cy="275.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="280.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">Strong Market Rally (+10%): +₹8,000 capped</tspan><tspan x="530.0" dy="18.9">gain</tspan></text>
-</svg>
-
-*How a hedge shapes investment outcomes across market conditions.*

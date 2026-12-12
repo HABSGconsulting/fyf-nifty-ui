@@ -3,9 +3,16 @@ title: "ऑप्शन की मूलभूत बातें: कॉल, �
 slug: "options-basics"
 description: "बाध्यता के बिना अधिकार को समझें, स्ट्राइक मूल्य और प्रीमियम कैसे काम करते हैं, और कॉल तथा पुट ऑप्शन की मूल कार्यप्रणाली क्या है।"
 lang: "hi"
+track: "Derivatives Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Call and Put Options Explained", "Option Premium and Strike Price", "Right Without Obligation"]
 ---
 
 # ऑप्शन की मूलभूत बातें: कॉल, पुट, प्रीमियम और स्ट्राइक मूल्य
+
+*इस मार्गदर्शिका के अंत तक, आप कॉल और पुट ऑप्शन की मूलभूत बनावट, स्ट्राइक मूल्य और प्रीमियम के आपसी तालमेल और यह समझ पाएँगे कि ऑप्शन बाध्यता के स्थान पर केवल एकतरफ़ा अधिकार क्यों प्रदान करते हैं।*
 
 कार्यालय की रसोई में विक्रम ने अपनी चाय का कप नीचे रखा। "एक साथी ने बताया कि मैं आज ₹20 देकर अगले महीने किसी शेयर को ₹500 पर खरीदने का अधिकार सुरक्षित कर सकता हूँ।"
 
@@ -55,6 +62,11 @@ lang: "hi"
 - **समय मूल्य:** समाप्ति से पहले शेयर के भाव में अनुकूल बदलाव आने की संभावना के लिए खरीदार जो अतिरिक्त राशि चुकाते हैं। जितने अधिक दिन शेष होंगे, बदलाव की संभावना उतनी ही अधिक होगी और समय मूल्य भी उतना ही अधिक होगा।
 - **अपेक्षित अस्थिरता:** जब बाज़ार में बड़े उतार-चढ़ाव की संभावना दिखती है, तो ऑप्शन के दाम बढ़ जाते हैं। बड़े उतार-चढ़ाव से ऑप्शन खरीदार के लाभ की संभावना बढ़ जाती है, जबकि उसकी हानि प्रीमियम तक ही सीमित रहती है। भविष्य के इस उतार-चढ़ाव का जो अनुमान ऑप्शन के मूल्यों में शामिल होता है, उसे ही इंप्लाइड वोलैटिलिटी कहते हैं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/options-basics.hi.svg" alt="ऑप्शन की मूलभूत बातें: कॉल, पुट, प्रीमियम और स्ट्राइक मूल्य" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>विभिन्न समाप्ति मूल्यों पर ₹20 के प्रीमियम पर खरीदे गए ₹500 स्ट्राइक वाले कॉल ऑप्शन का शुद्ध प्रतिफल रूपरेखा।</figcaption>
+</figure>
+
 - **शून्य-योग परिणाम (जीरो-सम गेम)।** एक्सचेंज शुल्क और लेन-देन की लागत को हटा दें, तो ऑप्शन खरीदार का प्रत्येक रुपया सीधे तौर पर विक्रेता की जेब से ही आता है।
 - **समय का तीव्र क्षय।** शेयरों को अपने पास रखने की तरह यहाँ धैर्य से काम नहीं चलता; ऑप्शन का समय मूल्य प्रतिदिन घटता रहता है। इस दैनिक क्षय को थीटा क्षय कहते हैं, जो समाप्ति के निकट आते ही अत्यंत तीव्र हो जाता है।
 - **लॉटरी का भ्रम।** सीमित हानि का अर्थ यह नहीं कि ऑप्शन खरीदना सुरक्षित है। अधिकांश आउट-ऑफ-द-मनी ऑप्शन अंततः पूरी तरह निष्प्रभावी होकर समाप्त हो जाते हैं, जिससे बार-बार किए गए सौदों में पूँजी धीरे-धीरे समाप्त हो जाती है।
@@ -69,26 +81,3 @@ lang: "hi"
 क्या मैं घटते समय के साथ एकतरफ़ा अधिकार के लिए भुगतान कर रहा हूँ, या फिर एक निश्चित राशि के बदले असीमित देनदारी स्वीकार कर रहा हूँ?
 
 ऑप्शन अनुबंध भविष्य के असंतुलित प्रतिफल के लिए वर्तमान की निश्चितता का लेन-देन करते हैं, किंतु समय बीतने के साथ-साथ इनका मूल्य निरंतर घटता जाता है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">समाप्ति पर कॉल ऑप्शन का शुद्ध प्रतिफल (स्ट्राइक ₹500,</tspan><tspan x="480.0" dy="30.7">प्रीमियम ₹20)</tspan></text>
-  
-<text x="332.0" y="168.4" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">शेयर ₹420 पर</tspan></text>
-  <rect x="348.0" y="149.4" width="240.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="598.0" y="168.4" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="598.0" dy="0.0">-20</tspan></text>
-  <text x="332.0" y="241.2" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">शेयर ₹480 पर</tspan></text>
-  <rect x="348.0" y="222.2" width="240.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="598.0" y="241.2" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="598.0" dy="0.0">-20</tspan></text>
-  <text x="332.0" y="314.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">शेयर ₹500 पर</tspan></text>
-  <rect x="348.0" y="295.0" width="240.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="598.0" y="314.0" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="598.0" dy="0.0">-20</tspan></text>
-  <text x="332.0" y="386.8" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">शेयर ₹520 पर</tspan></text>
-  <rect x="348.0" y="367.8" width="10.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="368.0" y="386.8" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="368.0" dy="0.0">0</tspan></text>
-  <text x="332.0" y="459.6" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">शेयर ₹560 पर</tspan></text>
-  <rect x="348.0" y="440.6" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="459.6" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">40</tspan></text>
-</svg>
-
-*विभिन्न समाप्ति मूल्यों पर ₹20 के प्रीमियम पर खरीदे गए ₹500 स्ट्राइक वाले कॉल ऑप्शन का शुद्ध प्रतिफल रूपरेखा।*

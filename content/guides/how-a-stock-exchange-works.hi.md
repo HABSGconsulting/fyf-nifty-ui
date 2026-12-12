@@ -3,9 +3,16 @@ title: "शेयर बाज़ार कैसे काम करता है:
 slug: "how-a-stock-exchange-works"
 description: "एक सौदा आपके फ़ोन से निकलकर एक्सचेंज की ऑर्डर बुक, क्लियरिंग और नेटिंग से होता हुआ आपके डीमैट खाते में अंतिम निपटान तक कैसे पहुँचता है।"
 lang: "hi"
+track: "Market Structure and Valuation"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Order Matching & Clearing", "T+1 Trade Settlement in India", "Role of NSE, BSE and Clearing Corporations"]
 ---
 
 # शेयर बाज़ार कैसे काम करता है: आदेश से लेकर निपटान तक
+
+*इस गाइड के अंत तक, आप जान जाएँगे कि जब आप ख़रीदने या बेचने का बटन दबाते हैं तो क्या होता है, दूसरी ओर से शेयर मिलना कौन सुनिश्चित करता है, और एक सौदा ऑर्डर मिलान से डीमैट में शेयर आने तक कैसे आगे बढ़ता है।*
 
 कार्यालय में चाय के विश्राम के दौरान, अर्जुन अपना फ़ोन देखता है। "मैंने सुबह 10:15 बजे ख़रीदने का बटन दबाया था, और ऐप ने शीघ्र सौदा पूरा दिखा दिया। तो अब ये शेयर मेरे हो गए, उचित है ना?"
 
@@ -57,6 +64,11 @@ lang: "hi"
 
 दो केंद्रीय डिपॉजिटरी—NSDL और CDSL—भारतीय शेयरों को इलेक्ट्रॉनिक रूप में सुरक्षित रखती हैं, ठीक वैसे ही जैसे बैंक डिजिटल बही-खातों में धन रखते हैं। आपका डिपॉजिटरी प्रतिभागी (आपका दलाल या बैंक) आपकी ओर से खाता रखता है। निपटान के दिन, क्लियरिंग निगम विक्रेता के दलाल को शुद्ध राशि भेजता है और डिपॉजिटरी को खरीदार के डीमैट खाते में इलेक्ट्रॉनिक शेयर जमा करने का निर्देश देता है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-a-stock-exchange-works.hi.svg" alt="शेयर बाज़ार कैसे काम करता है: आदेश से लेकर निपटान तक" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>आदेश देने से लेकर अंतिम स्वामित्व मिलने तक एक शेयर सौदे के चार मुख्य चरण।</figcaption>
+</figure>
+
 - **काम पूरा करना बनाम निपटान:** आदेश के मिलान से लेन-देन का मूल्य शीघ्र निश्चित हो जाता है, किंतु संपत्ति का कानूनी स्वामित्व अगले कारोबारी दिन डिपॉजिटरी द्वारा निपटान पूरा होने पर ही स्थानांतरित होता है।
 - **दलाल बनाम एक्सचेंज:** आपका दलाल केवल एक माध्यम और क्लियरिंग सदस्य है; दलाल स्वयं सौदों का मिलान नहीं करता और न ही आंतरिक रूप से मूल्य निश्चित करता है।
 - **बाज़ार भाव के आदेश में मूल्य का अंतर:** बाज़ार भाव पर आदेश देने से स्क्रीन पर दिखे अंतिम मूल्य की कोई निश्चितता नहीं होती, क्योंकि आदेश का मिलान उस समय इंजन में उपलब्ध प्रस्तावों के आधार पर होता है जब आपका आदेश वहाँ पहुँचता है।
@@ -69,34 +81,3 @@ lang: "hi"
 जब मैं स्क्रीन पर कोई सौदा निष्पादित देखता हूँ, तो क्या मुझे ज्ञात है कि शेयर की सुपुर्दगी की गारंटी कौन-सी संस्था देती है और कानूनी स्वामित्व वास्तव में कब स्थानांतरित होता है?
 
 ऑर्डर मिलान और निपटान की कार्यप्रणाली को समझने से यह तो स्पष्ट हो जाता है कि सौदे सुरक्षित रूप से कैसे पूरे होते हैं, किंतु यह आपको काम पूरा करने और दीर्घकालिक स्वामित्व के बीच बाज़ार मूल्य में आने वाले उतार-चढ़ाव से नहीं बचा सकता।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">भारत में शेयर सौदे का पूरा चक्र</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">ऑर्डर मिलान</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">दलाल ख़रीद/बिक्री के आदेशों को</tspan><tspan x="148.5" dy="17.6">मूल्य-समय प्राथमिकता के आधार</tspan><tspan x="148.5" dy="17.6">पर निष्पादित करने के लिए</tspan><tspan x="148.5" dy="17.6">NSE/BSE मिलान इंजन को भेजता</tspan><tspan x="148.5" dy="17.6">है।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">नोवेशन</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">क्लियरिंग निगम केंद्रीय</tspan><tspan x="369.5" dy="17.6">प्रतिपक्ष बनकर दोनों पक्षों के</tspan><tspan x="369.5" dy="17.6">लिए सौदे की गारंटी लेता है।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">नेटिंग</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">सभी सदस्यों के ख़रीद और बिक्री</tspan><tspan x="590.5" dy="17.6">के दायित्वों का समायोजन करके</tspan><tspan x="590.5" dy="17.6">एक शुद्ध नकद और शेयर शेष</tspan><tspan x="590.5" dy="17.6">निकाला जाता है।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">T+1 निपटान</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">क्लियरिंग बैंकों के माध्यम से</tspan><tspan x="811.5" dy="17.6">नकदी का हस्तांतरण होता है और</tspan><tspan x="811.5" dy="17.6">NSDL या CDSL द्वारा</tspan><tspan x="811.5" dy="17.6">इलेक्ट्रॉनिक शेयर आपके डीमैट</tspan><tspan x="811.5" dy="17.6">खाते में जमा कर दिए जाते हैं।</tspan></text>
-</svg>
-
-*आदेश देने से लेकर अंतिम स्वामित्व मिलने तक एक शेयर सौदे के चार मुख्य चरण।*

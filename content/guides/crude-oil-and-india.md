@@ -3,6 +3,13 @@ title: "Crude Oil and India: Import Bill, Inflation and the Rupee"
 slug: "crude-oil-and-india"
 description: "How global crude oil prices flow through India's import bill, sway the rupee's exchange rate, and ripple into domestic inflation."
 lang: "en"
+track: "Rupee and External Sector"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Currency"
+also_covers: ["Brent Crude Impact on India", "Oil Import Bill & Current Account", "Crude Prices, Inflation and the Rupee"]
 ---
 
 # Crude Oil and India: Import Bill, Inflation and the Rupee
@@ -60,6 +67,11 @@ At a steady exchange rate of ₹80 per dollar, a $10 jump per barrel increases t
 
 Taxes frequently act as a shock absorber. When global crude prices collapse, central or state authorities may raise taxes to collect revenue rather than passing on the full drop. Conversely, during extreme price spikes, governments may cut duties or state-owned oil marketing companies may absorb temporary marketing losses to shield consumers. That is why a 10% jump in Brent crude rarely means a 10% jump at the dispenser.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/crude-oil-and-india.en.svg" alt="Three stages of crude transmission: Trade deficit and currency, direct fuel costs, and second-order ripple across goods." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How global oil shocks transmit into the Indian economy</figcaption>
+</figure>
+
 - **Capital flows can override oil.** A rising oil import bill weakens the rupee only if other flows do not compensate. Strong foreign portfolio inflows, remittances, or external commercial borrowings can keep the rupee steady even when crude spikes.
 - **India also exports petroleum products.** While India imports raw crude, its large refining sector exports significant quantities of refined fuels like diesel and jet fuel. Higher global refining margins can partially offset the raw crude import bill.
 - **Frozen pump prices do not mean zero impact.** If retail prices are frozen while crude surges, the financial strain simply shifts from household budgets to refinery balance sheets or government subsidies.
@@ -72,34 +84,3 @@ Meera nods. "Exactly. The price of oil is never just about petrol. It is an econ
 When global crude jumps, is the cost being absorbed by retail pump prices, government tax revenues, or the rupee's exchange rate?
 
 Tracking the Indian Crude Basket explains external trade pressure and currency demand, but it cannot predict how fiscal authorities, central bank reserves, or fuel retailers will choose to split the bill between subsidies, taxes, and household prices.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Crude Price Transmission Channels</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">Global Crude Surge</tspan></text>
-  
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">Dollar Demand</tspan><tspan x="369.5" dy="20.5">Expands</tspan></text>
-  
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">Currency &amp; Deficit</tspan><tspan x="590.5" dy="20.5">Pressure</tspan></text>
-  
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">Second-Order</tspan><tspan x="811.5" dy="20.5">Inflation</tspan></text>
-  
-</svg>
-
-*How an international crude oil price surge ripples through India's economy.*

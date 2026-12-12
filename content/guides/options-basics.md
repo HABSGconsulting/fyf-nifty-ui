@@ -3,6 +3,11 @@ title: "Options Basics: Calls, Puts, Premium and Strike"
 slug: "options-basics"
 description: "Understand rights without obligations, how strike prices and premiums interact, and the fundamental mechanics of call and put options."
 lang: "en"
+track: "Derivatives Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Call and Put Options Explained", "Option Premium and Strike Price", "Right Without Obligation"]
 ---
 
 # Options Basics: Calls, Puts, Premium and Strike
@@ -57,6 +62,11 @@ Conversely, a ₹500 put option when the stock falls to ₹420 gives an ₹80 gr
 - **Time Value:** The additional amount buyers pay for the possibility that the stock price moves favorably before expiry. More remaining calendar days mean greater potential for movement, leading to higher time value.
 - **Expected Volatility:** When market participants anticipate wider price swings, options become pricier across the board. Wide swings expand the upside potential for option holders while keeping their downside capped at the premium. This forward-looking volatility priced into options is what creates implied volatility.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/options-basics.en.svg" alt="Comparison of Call and Put options showing rights, market view, payoff conditions, and downside risk." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Key mechanics of call and put contracts from the buyer&#x27;s perspective</figcaption>
+</figure>
+
 - **A strictly zero-sum payoff.** Every rupee gained by an option holder comes directly from the pocket of an option writer, minus exchange fees and transaction friction.
 - **Rapid time decay.** Unlike owning equity where holding patiently can work, an option's time value erodes every day. This daily erosion, known as theta decay, accelerates as expiry approaches.
 - **The lottery trap.** Capped downside does not make buying options safe. Most out-of-the-money options expire completely worthless, quietly draining capital over repeated trades.
@@ -71,8 +81,3 @@ Vikram nods. "The ₹20 premium is gone, but nobody can force me to buy at ₹50
 Am I paying for an asymmetric right with a ticking clock, or accepting an open liability for a fixed fee?
 
 Option contracts exchange upfront certainty for asymmetric future payoff profiles, but their value decays relentlessly as time runs out.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/options-basics.en.svg" alt="Comparison of Call and Put options showing rights, market view, payoff conditions, and downside risk." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Key mechanics of call and put contracts from the buyer&#x27;s perspective</figcaption>
-</figure>

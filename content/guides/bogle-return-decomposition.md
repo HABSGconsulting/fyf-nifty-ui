@@ -2,13 +2,14 @@
 title: "Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts"
 slug: "bogle-return-decomposition"
 description: "How an index's return splits into earnings growth, dividends and changes in the P/E multiple, and how to read which one drove a past gain."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/bogle-return-decomposition/"
 track: "Returns & Compounding"
-terminal_section: "Trailing returns"
-terminal_anchor: "/#returnsGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#returnsGrid"
+terminal_section: "Trailing returns"
 prerequisites: ["arithmetic-vs-geometric-returns"]
 also_covers: ["Earnings, EPS and the P/E Ratio"]
 ---
@@ -31,12 +32,10 @@ So the price can rise for two reasons. Earnings can grow, or the multiple can gr
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How a 15.3% total return decomposes into earnings growth, multiple change, and dividend yield (illustration only).</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bogle-return-decomposition.en.svg" alt="Formula showing Total Return as the sum of Dividend Yield, Earnings Growth, and P/E Multiple Change." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How total equity returns break into three fundamental drivers</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## The Three Engines
 
@@ -112,8 +111,3 @@ Sneha looks at the table. "So earnings grew about 8%, and the multiple added abo
 
 - **Related Guides:** [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/) · [What Nifty P/E Actually Measures](/guides/nifty-pe-march-2021-shift/) · [The Denominator Trap](/guides/pe-denominator-trap/)
 - **Glossary Terms:** [P/E Ratio](/glossary/#pe-ratio) · [Dividend Yield](/glossary/#dividend-yield) · [Total Return](/glossary/#total-return)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/bogle-return-decomposition.en.svg" alt="Formula showing Total Return as the sum of Dividend Yield, Earnings Growth, and P/E Multiple Change." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How total equity returns break into three fundamental drivers</figcaption>
-</figure>

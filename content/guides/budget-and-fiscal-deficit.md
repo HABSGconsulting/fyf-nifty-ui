@@ -3,6 +3,11 @@ title: "Government Budget Basics: Revenue, Spending and the Fiscal Deficit"
 slug: "budget-and-fiscal-deficit"
 description: "How the government earns, spends and borrows, and why bond yields and markets react to the fiscal deficit number."
 lang: "en"
+track: "Economy and Regulation Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Union Budget Revenue & Capex", "Fiscal Deficit as % of GDP", "Government Borrowing & Bond Markets"]
 ---
 
 # Government Budget Basics: Revenue, Spending and the Fiscal Deficit
@@ -58,6 +63,11 @@ To compare across years as the economy expands, economists divide this gap by no
 
 To entice investors to buy a larger volume of bonds, bond yields must often rise. Higher government bond yields lift benchmark borrowing costs across the entire financial system. Home loans, car loans, and corporate debentures become more expensive. Conversely, a disciplined fiscal target reassures lenders, cools borrowing costs, and gives the central bank room to support economic growth without triggering inflation.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/budget-and-fiscal-deficit.en.svg" alt="Formula illustrating fiscal deficit: total expenditure minus non-debt receipts equals gross borrowing required." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Fresh borrowing needed to fund total budget expenditure</figcaption>
+</figure>
+
 - **Quality over size.** Two countries can have the identical 5.0% deficit, but one spends 80% of its borrowing on long-term highways while the other spends it on interest and administrative overhead. The productive potential is completely different.
 - **Off-budget liabilities.** Governments sometimes shift borrowing to state-owned corporations or statutory bodies. An apparently lower headline deficit can hide obligations handled by public entities outside the core ledger.
 - **Inflation flattering the ratio.** Because the headline ratio divides the deficit by nominal GDP, high inflation expands nominal GDP rapidly, making the borrowing percentage look smaller without any real fiscal belt-tightening.
@@ -70,8 +80,3 @@ Meera nods. "And if that borrowing is too large, our own loan rates can tick up 
 Is the government borrowing to fund long-term infrastructure assets, or simply to pay interest on past bills?
 
 A budget deficit measures how much fresh debt a sovereign issues this year, not whether that spending will produce sustainable economic growth.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/budget-and-fiscal-deficit.en.svg" alt="Fiscal deficit calculated as total expenditure minus total non-debt receipts, showing net borrowing required." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How government spending and non-debt receipts determine borrowing need</figcaption>
-</figure>

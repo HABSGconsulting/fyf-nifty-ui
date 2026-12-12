@@ -2,13 +2,14 @@
 title: "Why Rolling Returns and SIP XIRR Give a Fuller Picture"
 slug: "rolling-returns-and-sip-xirr"
 description: "How one start date can mislead, how rolling returns show the full range of outcomes, and how lump sums and monthly investing respond differently to the same market path."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/rolling-returns-and-sip-xirr/"
 track: "Returns & Compounding"
-terminal_section: "Rolling returns"
-terminal_anchor: "/#rollingSection"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#rollingSection"
+terminal_section: "Rolling returns"
 prerequisites: ["time-value-of-money", "percentiles-quartiles-ranges", "samples-windows-overlap", "sip-mechanics"]
 also_covers: ["Start-Date Luck in Investing", "Consistency of Returns Over Time", "Rolling SIP Performance"]
 ---
@@ -31,12 +32,10 @@ That outcome can look better or worse than typical, simply because of where the 
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How market path changes outcomes: a dip with recovery rewards monthly SIP via rupee-cost averaging, while a steady rise slightly favours a lump sum.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rolling-returns-and-sip-xirr.en.svg" alt="Comparison of Lump Sum vs Monthly SIP across market trends and start-date sensitivity." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How market path and timing fundamentally shape investment outcomes</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Rolling Returns
 
@@ -124,8 +123,3 @@ Pooja looks at the table. "So 13% and 4% are both inside the range." Nikhil nods
 
 - **Related Guides:** [How to Read a Return: Absolute, CAGR and XIRR](/guides/absolute-cagr-xirr/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/) · [Real Returns: What Inflation Does to ₹1 Lakh](/guides/real-returns-inflation/)
 - **Glossary Terms:** [Rolling Returns](/glossary/#rolling-returns) · [XIRR](/glossary/#xirr) · [SIP](/glossary/#sip)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/rolling-returns-and-sip-xirr.en.svg" alt="Comparison of Lump Sum vs Monthly SIP across market trends and start-date sensitivity." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How market path and timing fundamentally shape investment outcomes</figcaption>
-</figure>

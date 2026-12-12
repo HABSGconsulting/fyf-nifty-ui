@@ -2,13 +2,14 @@
 title: "Price Index vs Total Return (TRI) and Dividend Yield Traps"
 slug: "price-index-vs-tri-dividend-yield"
 description: "Why two charts of the same index can show different results, how reinvested dividends compound, and why a rising dividend yield can simply mean the price fell."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/price-index-vs-tri-dividend-yield/"
 track: "Returns & Compounding"
-terminal_section: "Trailing returns"
-terminal_anchor: "/#returnsGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "core"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#returnsGrid"
+terminal_section: "Trailing returns"
 prerequisites: ["simple-vs-compound-interest", "what-is-nifty-50"]
 also_covers: ["Dividends: Yield, Payout and Ex-Date"]
 ---
@@ -31,12 +32,10 @@ The standard headline number, the one most people quote, is the price version. I
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How reinvesting dividends widens the gap over a decade starting from ₹10,000 (illustrative numbers).</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/price-index-vs-tri-dividend-yield.en.svg" alt="Comparison showing that Price Index only tracks share prices while Total Return Index reinvests dividends back into the index." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the two versions of the same index treat dividends</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Why the Price Index Dips
 
@@ -112,8 +111,3 @@ Armaan looks again. "So the higher chart counts the dividends." Meher nods. "And
 
 - **Related Guides:** [Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts](/guides/bogle-return-decomposition/) · [How to Read a Return: Absolute, CAGR and XIRR](/guides/absolute-cagr-xirr/) · [What the NIFTY 50 Actually Is](/guides/what-is-nifty-50/)
 - **Glossary Terms:** [Total Return Index (TRI)](/glossary/#tri) · [Dividend Yield](/glossary/#dividend-yield) · [Compounding](/glossary/#compounding)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/price-index-vs-tri-dividend-yield.en.svg" alt="Comparison showing that Price Index only tracks share prices while Total Return Index reinvests dividends back into the index." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How the two versions of the same index treat dividends</figcaption>
-</figure>

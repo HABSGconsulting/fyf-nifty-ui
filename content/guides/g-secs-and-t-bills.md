@@ -3,6 +3,11 @@ title: "Government Securities and Treasury Bills"
 slug: "g-secs-and-t-bills"
 description: "How the sovereign borrows, how Treasury Bills differ from dated G-Secs, and why government yields set the benchmark for all borrowing costs."
 lang: "en"
+track: "Banking, Rates and Bonds"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Government Securities (G-Secs)", "91-Day to 364-Day Treasury Bills", "Sovereign Benchmark Rates"]
 ---
 
 # Government Securities and Treasury Bills
@@ -54,6 +59,11 @@ When government bond yields rise, banks find that holding sovereign paper offers
 
 Conversely, if market rates fall, existing bonds paying older, higher coupons rise in price. Holding a long-term G-Sec to maturity guarantees your original principal and coupons, but selling it early exposes you to market price swings.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/g-secs-and-t-bills.en.svg" alt="Comparison table contrasting Treasury Bills and Dated G-Secs across tenure, coupon payout, and return mechanism." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Key differences in tenure, coupon, and returns</figcaption>
+</figure>
+
 - **Interest rate volatility.** Sovereign credit backing eliminates default uncertainty, but it does not protect the secondary market price of a 10-year or 30-year bond from falling sharply when economy-wide interest rates climb.
 - **Inflation erosion.** A fixed 7% coupon provides dependable cash flow, but if consumer prices rise faster than expected over a decade, the purchasing power of those payouts steadily declines.
 - **Liquidity differences.** The most recently auctioned 10-year benchmark bond trades actively every day, but older, off-the-run government bonds often trade with wider bid-ask spreads, making immediate exits costlier for retail investors.
@@ -63,8 +73,3 @@ Meera finishes her tea and points at the screen. "So when tax collections fall s
 When you hear that government bond yields moved, how will that ripple into your fixed deposits and loan EMIs?
 
 Sovereign debt yields establish the baseline borrowing cost across the financial system, but sovereign credit backing cannot protect market-traded bonds from interest rate fluctuations or inflation erosion.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/g-secs-and-t-bills.en.svg" alt="Comparison table contrasting Treasury Bills and Dated G-Secs across tenure, coupon payout, and return mechanism." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Key differences in tenure, coupon, and returns</figcaption>
-</figure>

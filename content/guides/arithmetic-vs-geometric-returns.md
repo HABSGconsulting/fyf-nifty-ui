@@ -3,6 +3,11 @@ title: "Arithmetic vs Geometric Returns: Why −50% Needs +100%"
 slug: "arithmetic-vs-geometric-returns"
 description: "Why simple average returns mislead, why a 50% loss requires a 100% gain to break even, and how volatility drag drains your compounded wealth."
 lang: "en"
+track: "Numbers and the Maths of Money"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Drawdown Recovery Maths", "Average Return vs Actual Compounded Return", "Volatility Drag"]
 ---
 
 # Arithmetic vs Geometric Returns: Why −50% Needs +100%
@@ -59,6 +64,11 @@ Both paths have the exact same 10% average, but the smooth path leaves you with 
 
 *For the curious: a common rule of thumb approximates the geometric return as the arithmetic average minus half the variance (the square of standard deviation). Greater volatility directly depresses the compounded outcome.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/arithmetic-vs-geometric-returns.en.svg" alt="Comparison of portfolio loss percentages against the gain required on remaining capital to recover to the starting value." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Asymmetry of losses shrinks the capital base</figcaption>
+</figure>
+
 - **Pitch decks and averages.** Marketers frequently quote simple arithmetic averages across multiple years or asset classes because the number is mathematically higher than what an investor compounding money actually earned.
 - **Small drops feel deceptively easy.** A 20% drawdown requires a 25% gain to recover, which feels manageable; but once a drop crosses 50%, the required gain passes 100%, turning recovery into a monumental task.
 - **Ignoring capital preservation.** Because losses hurt future compounding far more than equal gains help, avoiding massive drawdowns is mathematically more powerful than chasing occasional speculative spikes.
@@ -72,8 +82,3 @@ Divya stares at the paper. "So a 50% drop needed a 100% gain to repair, not a 50
 When reviewing past performance, am I looking at a simple average or the true compounded annual growth rate?
 
 Knowing the recovery arithmetic reveals why protecting capital from deep drawdowns matters far more to your final wealth than chasing volatile peaks.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/arithmetic-vs-geometric-returns.en.svg" alt="Comparison of portfolio loss percentages against the gain required on remaining capital to recover to the starting value." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Asymmetry of losses shrinks the capital base</figcaption>
-</figure>

@@ -3,6 +3,13 @@ title: "Forecasts vs Data: How to Read an Outlook Report or Investor Presentatio
 slug: "reading-outlooks-and-forecasts"
 description: "How to separate audited facts, management assumptions, and target forecasts in research outlooks and investor presentations."
 lang: "en"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Library"
+also_covers: ["Facts vs Assumptions in Market Outlooks", "Reading AMC & Research Presentations", "Questioning Consensus Forecasts"]
 ---
 
 # Forecasts vs Data: How to Read an Outlook Report or Investor Presentation
@@ -61,6 +68,11 @@ Brokerage outlooks and asset management reports, by contrast, are synthesized re
 
 When a presentation forecasts an aggressive outcome, check how often that outcome happens across the broader market. If an industry typically grows at 8% per year, a presentation claiming 25% annual expansion requires exceptional structural advantages, not merely optimistic prose.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-outlooks-and-forecasts.en.svg" alt="A pyramid showing the three layers of an outlook report: Audited Facts at the base, Assumptions in the middle, and Forecasts at top." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Distinguishing verified facts from models and assumptions</figcaption>
+</figure>
+
 - **Precision masquerading as accuracy.** Printing a target number down to two decimal places creates an illusion of certainty where only broad ranges exist.
 - **Hiding assumptions in fine print.** Aggressive projections often rely on extreme background conditions—such as record low commodity prices—buried in tiny footnote disclaimers.
 - **Survivorship in case studies.** Presentations routinely showcase past successful projections while quietly archiving older forecasts that proved entirely inaccurate.
@@ -71,28 +83,3 @@ Dev points to the footnote on Karan's screen. "See that? The entire 18% growth m
 What specific assumption has to hold true for this projection to actually happen?
 
 An outlook report is an analytical scenario built on chosen assumptions, not a reliable preview of an uncertain financial future.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">The Three Layers of a Presentation</tspan></text>
-  <text x="480.0" y="92.0" fill="#64748B" font-size="14" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="subtitle"><tspan x="480.0" dy="0.0">Separating what happened from what is merely projected</tspan></text>
-<rect x="52.0" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="185.3" cy="192.1" r="18" fill="#0F766E"/>
-  <text x="185.3" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="185.3" dy="0.0">1</tspan></text>
-  <text x="185.3" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="185.3" dy="0.0">Audited Facts</tspan></text>
-  <text x="185.3" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="185.3" dy="0.0">Historical data verified by statutory</tspan><tspan x="185.3" dy="17.6">filings and official economic</tspan><tspan x="185.3" dy="17.6">releases.</tspan></text>
-  <line x1="322.7" y1="309.1" x2="332.7" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 332.7,303.1 L 342.7,309.1 L 332.7,315.1 Z" fill="#64748B"/>
-  <rect x="346.7" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="480.0" cy="192.1" r="18" fill="#C2410C"/>
-  <text x="480.0" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="480.0" dy="0.0">2</tspan></text>
-  <text x="480.0" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="480.0" dy="0.0">Assumptions</tspan></text>
-  <text x="480.0" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="480.0" dy="0.0">Unproven baseline conditions</tspan><tspan x="480.0" dy="17.6">regarding costs, policy, and market</tspan><tspan x="480.0" dy="17.6">growth.</tspan></text>
-  <line x1="617.3" y1="309.1" x2="627.3" y2="309.1" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 627.3,303.1 L 637.3,309.1 L 627.3,315.1 Z" fill="#64748B"/>
-  <rect x="641.3" y="154.1" width="266.7" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="774.7" cy="192.1" r="18" fill="#3730A3"/>
-  <text x="774.7" y="193.1" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="774.7" dy="0.0">3</tspan></text>
-  <text x="774.7" y="236.1" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="774.7" dy="0.0">Output Forecasts</tspan></text>
-  <text x="774.7" y="270.1" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="774.7" dy="0.0">Calculated end numbers that collapse</tspan><tspan x="774.7" dy="17.6">if underlying assumptions change.</tspan></text>
-</svg>
-
-*The three distinct layers found in any forward-looking market report.*

@@ -3,9 +3,18 @@ title: "वर्ष-दर-वर्ष बनाम माह-दर-माह
 slug: "yoy-vs-mom"
 description: "एक ही आर्थिक आँकड़ा दो अलग-अलग वृद्धि दरें क्यों दर्शाता है, और यह कैसे समझें कि कोई आँकड़ा दीर्घकालिक झुकाव दिखा रहा है या अल्पकालिक गति।"
 lang: "hi"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "मुद्रास्फीति, आर्थिक वृद्धि"
+also_covers: ["Year-on-Year Growth Rate", "Month-on-Month Sequential Change", "Comparing Annual vs Monthly Prints"]
 ---
 
 # वर्ष-दर-वर्ष बनाम माह-दर-माह: तुलना करने के दो दृष्टिकोण
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि एक ही आर्थिक विवरण एक ही समय पर सकारात्मक और नकारात्मक दोनों प्रकार की वृद्धि क्यों दिखा सकता है, और किस पैमाने को कब देखना चाहिए।*
 
 कार्यालय की रसोई में, मीरा सुबह के एक समाचार की ओर संकेत करती है: "नवंबर में कारों की बिक्री 14% उछली।" उसके पास की मेज पर बैठा विक्रम अपने फोन को देखकर भौंहें सिकोड़ता है: "एक अन्य विवरण कह रहा है कि नवंबर में वाहनों की बिक्री 5% गिरी है।" दोनों शीर्षक उसी महीने में उसी विनिर्माता के बारे में बात कर रहे हैं।
 
@@ -56,6 +65,11 @@ YoY पूरे व्यावसायिक चक्र के व्या
 
 इसके विपरीत, केवल क्रमिक माह-दर-माह आँकड़ों पर निर्भर रहने से आप सामान्य सांख्यिकीय शोर, कैलेंडर की विसंगतियों और अस्थायी ऋतु की घटनाओं के भ्रम में फँस सकते हैं। जब विश्लेषक यह जानना चाहते हैं कि क्या अर्थव्यवस्था इसी समय गति पकड़ रही है, तो वे ऐसे माह-दर-माह आँकड़ों को देखते हैं जिनसे मौसमी प्रभावों को हटा दिया गया हो। जब वे यह समझना चाहते हैं कि क्या दीर्घकालिक पथ सुदृढ़ है, तो वे वर्ष-दर-वर्ष रुझानों की जाँच करते हैं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/yoy-vs-mom.hi.svg" alt="वर्ष-दर-वर्ष बनाम माह-दर-माह: तुलना करने के दो दृष्टिकोण" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>एक ही मासिक आँकड़ा इस बात पर निर्भर करते हुए कैसे विपरीत वृद्धि दरें दिखाता है कि वह एक महीने पीछे देख रहा है या बारह महीने।</figcaption>
+</figure>
+
 - **आधार प्रभाव (बेस इफेक्ट)।** YoY में दिखने वाला भारी उछाल प्रायः वर्तमान की असाधारण शक्ति के बजाय बारह महीने पहले के असामान्य रूप से गिरे हुए आधार को दर्शाता है। एक कारखाना जो पिछले वर्ष अस्थायी रख-रखाव के कारण बंद था और जिसमें लगभग कोई उत्पादन नहीं हुआ, वह इस वर्ष सामान्य परिचालन पर भी तीन अंकों की YoY वृद्धि दिखाएगा।
 - **कैलेंडर का खिसकना।** दिवाली या नवरात्रि जैसे बड़े त्यौहार हर वर्ष अक्टूबर और नवंबर के बीच खिसकते रहते हैं। यदि पिछले वर्ष त्यौहार नवंबर में था और इस वर्ष अक्टूबर में आ गया, तो नवंबर की YoY तुलना अस्वाभाविक रूप से दुर्बल दिखाई देगी।
 - **मासिक उतार-चढ़ाव को वार्षिक मान लेना।** किसी एक महीने की +1.0% की MoM वृद्धि को 12 से गुणा करके "12% वार्षिक दर" का दावा करना अल्पकालिक हलचल, अस्थायी माल निकासी और भावों के तुरंत वाले उछाल को भ्रामक दीर्घकालिक अनुमान बना देता है।
@@ -67,17 +81,3 @@ YoY पूरे व्यावसायिक चक्र के व्या
 जब कोई आर्थिक शीर्षक किसी बड़े उछाल की सूचना देता है, तो क्या वह पिछले महीने से तुलना कर रहा है या पिछले वर्ष से?
 
 वर्ष-दर-वर्ष और माह-दर-माह तुलनाएँ यह स्पष्ट करती हैं कि दो अलग-अलग समयावधियों में कोई आँकड़ा कैसे बदला, किंतु इनमें से कोई भी पैमाना यह अनुमान नहीं लगा सकता कि यह दिशा अगली तिमाही में भी बनी रहेगी या नहीं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Same Month, Two Different Rulers</tspan></text>
-  
-<text x="332.0" y="191.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Year-on-Year (vs Nov Year</tspan><tspan x="332.0" dy="17.9">1)</tspan></text>
-  <rect x="348.0" y="181.5" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="200.5" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">14</tspan></text>
-  <text x="332.0" y="388.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Month-on-Month (vs Oct</tspan><tspan x="332.0" dy="17.9">Year 2)</tspan></text>
-  <rect x="348.0" y="378.5" width="171.4" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="529.4" y="397.5" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="529.4" dy="0.0">-5</tspan></text>
-</svg>
-
-*एक ही मासिक आँकड़ा इस बात पर निर्भर करते हुए कैसे विपरीत वृद्धि दरें दिखाता है कि वह एक महीने पीछे देख रहा है या बारह महीने।*

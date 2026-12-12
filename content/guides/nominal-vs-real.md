@@ -3,6 +3,13 @@ title: "Nominal vs Real: Taking Inflation Out of the Number"
 slug: "nominal-vs-real"
 description: "Why rupee figures from different years cannot be compared until prices are adjusted, using GDP, interest rates, and asset growth as examples."
 lang: "en"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "Growth, Rates, SIP and AUM"
+also_covers: ["Constant Prices vs Current Prices", "Inflation-Adjusted GDP & Rates", "Deflating Rupee Figures"]
 ---
 
 # Nominal vs Real: Taking Inflation Out of the Number
@@ -48,6 +55,11 @@ To fix this, statisticians calculate GDP at constant prices. They pick a fixed b
 
 Without this adjustment, long-term comparisons confuse monetary expansion with economic progress.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/nominal-vs-real.en.svg" alt="Comparison table showing nominal reading, inflation rate, and real reading for GDP growth and bank deposit scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How inflation alters headline growth rates into real purchasing power</figcaption>
+</figure>
+
 - **The base year reshapes the story.** Real series depend on which base year statisticians select. When an economy updates its base year, past real growth rates can shift because older product weights no longer apply.
 - **One deflator does not fit every wallet.** The broad GDP deflator reflects prices across capital goods, exports, and government spending. Consumer inflation indices track household baskets. Your personal inflation rate—driven by rent, healthcare, and education—can differ substantially.
 - **Taxes ignore inflation entirely.** In India, taxes apply to nominal interest and nominal capital gains, not real gains. If you earn 7.0% nominal interest and pay taxes on that full gain, your after-tax real return can turn negative even in modest inflation.
@@ -60,8 +72,3 @@ Dev nods, finishing his chai. "The scoreboard counts rupees, but financial freed
 When a headline celebrates a new rupee record, how much of that gain is more volume, and how much is higher price tags?
 
 Converting nominal figures into real values reveals whether actual purchasing power grew, but it cannot forecast future inflation, eliminate tax drags, or guarantee that future real returns will stay positive.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/nominal-vs-real.en.svg" alt="Comparison table showing nominal reading, inflation rate, and real reading for GDP growth and bank deposit scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How inflation alters headline growth rates into real purchasing power</figcaption>
-</figure>

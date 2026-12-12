@@ -2,13 +2,14 @@
 title: "RSI, Tail Days, Streaks and Weekday Claims"
 slug: "rsi-tail-days-streaks-weekdays"
 description: "How to test a claim like 'Mondays are bad for the market,' and what RSI, streaks and 2% days do and do not tell you, with the sample size shown each time."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/rsi-tail-days-streaks-weekdays/"
 track: "Charts"
-terminal_section: "Streaks & Dispersion"
-terminal_anchor: "/#streaksGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#streaksGrid"
+terminal_section: "Streaks & Dispersion"
 prerequisites: ["probability-plain-words", "fat-tails-and-skew", "samples-windows-overlap"]
 also_covers: ["Relative Strength Index (RSI)", "2% Tail Days & Winning Streaks", "Day-of-Week Market Myths"]
 ---
@@ -43,12 +44,10 @@ Randomly shuffling the weekday labels across the same 229 days gives a best-to-w
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">Comparing percentage of positive closing days across weekdays in the 2026 sample: variation sits within normal statistical noise.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rsi-tail-days-streaks-weekdays.en.svg" alt="Bar chart comparing percentage of positive closing days across weekdays for Nifty 50 in 2026, ranging from 42% to 57%." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Percentage of positive sessions across weekdays shows noise, not pattern</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Streaks Happen by Chance
 
@@ -114,8 +113,3 @@ Kunal nods. "So one year doesn't support the claim, and one year can't settle it
 
 - **Related Guides:** [How to Read the Waterfall Calendar, Bridges and Moving Averages](/guides/waterfall-calendar-bridges-moving-averages/) · [Why the Best and Worst Market Days Often Cluster Together](/guides/cost-of-missing-best-days/)
 - **Glossary Terms:** [RSI](/glossary/#rsi) · [Tail Day](/glossary/#tail-day) · [Sample Size](/glossary/#sample-size)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/rsi-tail-days-streaks-weekdays.en.svg" alt="Bar chart comparing percentage of positive closing days across weekdays for Nifty 50 in 2026, ranging from 42% to 57%." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Percentage of positive sessions across weekdays shows noise, not pattern</figcaption>
-</figure>

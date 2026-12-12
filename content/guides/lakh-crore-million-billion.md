@@ -3,6 +3,11 @@ title: "Lakh, Crore, Million and Billion: Reading Big Numbers"
 slug: "lakh-crore-million-billion"
 description: "How to convert between Indian and international numerical systems, translate lakh crore into trillions, and avoid common currency scale traps."
 lang: "en"
+track: "Numbers and the Maths of Money"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Indian vs International Numbering", "Lakh Crore to Trillion Conversion", "Reading Economic Big Numbers"]
 ---
 
 # Lakh, Crore, Million and Billion: Reading Big Numbers
@@ -75,6 +80,11 @@ When India’s national economic output or union budget is quoted in "lakh crore
 
 *For the curious: When moving from millions to lakhs, move the decimal one place to the right (multiply by 10). 8 million units equals 80 lakh units.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/lakh-crore-million-billion.en.svg" alt="Comparison table matching Indian terms, zero counts, and international equivalents." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Key anchor points to convert across counting systems</figcaption>
+</figure>
+
 - **The currency mix-up.** People frequently equate 1 lakh crore to 1 trillion and assume ₹1 lakh crore equals $1 trillion. The mathematical scale matches, but the currency does not. Because 1 US dollar equals multiple tens of rupees, $1 trillion represents vastly more economic purchasing power than ₹1 trillion.
 - **Scale blindness between millions and billions.** Because "million" and "billion" sound similar, human intuition treats them as close neighbours. They are separated by a factor of 1,000. One million seconds is about 11.5 days; one billion seconds is nearly 32 years.
 - **Abstract aggregates without per-capita scale.** A headline announcing a ₹14,000 crore government scheme sounds immense. Divided evenly across 140 crore citizens, it equals exactly ₹100 per person (*illustration only*). Large totals conceal small individual amounts.
@@ -84,8 +94,3 @@ Dev smiles at his phone. "So ₹2 lakh crore is ₹2 trillion, which is ₹2,000
 When I see a big headline number, did I check the currency symbol before reacting to the wordillion or crore?
 
 Converting between number formats brings clarity to news headlines and budget reports by revealing the exact size of figures, but it cannot tell you whether a public expenditure, corporate valuation, or deficit is prudent or sustainable.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/lakh-crore-million-billion.en.svg" alt="Comparison table matching Indian terms, zero counts, and international equivalents." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Key anchor points to convert across counting systems</figcaption>
-</figure>

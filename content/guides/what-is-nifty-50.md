@@ -2,13 +2,14 @@
 title: "What the NIFTY 50 Actually Is"
 slug: "what-is-nifty-50"
 description: "How companies enter the NIFTY 50, how free-float weighting works, and why a few large stocks can drive much of its movement."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/what-is-nifty-50/"
 track: "Foundations"
-terminal_section: "Closing level"
-terminal_anchor: "/#hero-quote"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "core"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#hero-quote"
+terminal_section: "Closing level"
 prerequisites: ["how-a-stock-exchange-works"]
 also_covers: ["What a Stock Index Is", "Market Cap and Free-Float Weighting"]
 ---
@@ -31,12 +32,10 @@ The number itself is just a scoreboard. NSE set it to 1,000 on 3 November 1995 a
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">Two companies with the same market value have very different index weights because only publicly tradeable shares count.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-is-nifty-50.en.svg" alt="Comparison showing that total market cap includes locked promoter shares while free float counts only publicly tradeable shares." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How index weighting measures company size for the NIFTY 50</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Bigger Companies Get a Bigger Say
 
@@ -105,8 +104,3 @@ His uncle tops up his plate. "So 'everyone got richer' was a bit too much."
 
 - **Related Guides:** [Why a Flat Index Is Rarely a Flat Market](/guides/flat-index-active-market/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/)
 - **Glossary Terms:** [Free-Float Market Cap](/glossary/#free-float) · [Index Rebalancing](/glossary/#index-rebalancing)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/what-is-nifty-50.en.svg" alt="Comparison showing that total market cap includes locked promoter shares while free float counts only publicly tradeable shares." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How index weighting measures company size for the NIFTY 50</figcaption>
-</figure>

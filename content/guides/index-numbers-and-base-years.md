@@ -3,6 +3,13 @@ title: "Index Numbers and Base Years: What Changed When India Reset Its Data in 
 slug: "index-numbers-and-base-years"
 description: "How CPI, WPI and IIP are built, what a base year does, why new series change weights, and how to read old and new data together."
 lang: "en"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "Inflation, Growth"
+also_covers: ["India 2026 CPI & GDP Base Reset", "How Economic Indices Are Weighted", "Handling Series Breaks in History"]
 ---
 
 # Index Numbers and Base Years: What Changed When India Reset Its Data in 2026
@@ -57,6 +64,11 @@ Suppose an old index stood at 200 at the moment of the transition, while the new
 
 *For the curious: growth rates measured across the boundary of two different base years can vary depending on whether you link forward from the old series or backcast the new series using historical price observations.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/index-numbers-and-base-years.en.svg" alt="Comparison showing index score dropping from 115 under old weights to 114 under new weights despite identical prices." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Identical item price changes yield a lower index reading with modern weights</figcaption>
+</figure>
+
 - **Growth rate distortions.** Splicing past index levels using a fixed linking factor does not automatically preserve historical annual growth rates across individual sub-sectors.
 - **The frozen snapshot.** A new base year captures household spending accurately on the day the survey closes, but consumption habits continue drifting while the series remains fixed for the next decade.
 - **National average vs your wallet.** Official index weights represent an aggregate national average across rural and urban households; your personal monthly spending basket will always differ from the official formula.
@@ -68,8 +80,3 @@ Meera nods. "The index just gave less weight to fast-rising staples and more wei
 When an official economic indicator shows a sudden shift after a methodology update, did economic reality change or did the yardstick just get recalibrated?
 
 While a base year reset improves how accurately economic data reflects modern spending patterns, it cannot alter the past prices you paid or predict how future spending shifts will reshape inflation.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/index-numbers-and-base-years.en.svg" alt="Comparison showing index score dropping from 115 under old weights to 114 under new weights despite identical prices." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Identical item price changes yield a lower index reading with modern weights</figcaption>
-</figure>

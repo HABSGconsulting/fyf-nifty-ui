@@ -1,0 +1,36 @@
+<svg data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:e3c504aa6ec72e4bddd912ac205228604a08659d9301f423a965f58437ef374e" data-template="tradeoff_matrix" data-variant="matrix.columns" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>नाममात्र GDP बनाम वास्तविक GDP</title>
+  <desc>वर्तमान मूल्यों पर आधारित नाममात्र GDP और आधार वर्ष के मूल्यों पर समायोजित वास्तविक GDP की तुलना।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">नाममात्र GDP बनाम वास्तविक GDP</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">महँगाई कैसे आर्थिक वृद्धि के आँकड़ों को प्रभावित करती है</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">शैक्षिक दृश्य • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="left" data-role="matrix-col" fill="none" height="318.0" rx="0.0" stroke="none" width="538.0" x="48.0" y="192.0"/>
+  <line data-ref="left.rule" data-role="matrix-rule" stroke="#0F766E" stroke-width="4.0" x1="48.0" x2="586.0" y1="238.0" y2="238.0"/>
+  <text data-ref="left.heading" data-role="col-heading" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="hi" text-anchor="start" x="48.0" y="224.0">नाममात्र GDP</text>
+  <circle cx="58.0" cy="289.5" data-ref="l1.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l1" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="280.6"><tspan x="74.0" y="280.6">उत्पादन का मूल्यांकन आज के प्रचलित बाज़ार भाव</tspan><tspan x="74.0" y="310.4">पर करता है</tspan></text>
+  <circle cx="58.0" cy="348.5" data-ref="l2.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l2" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="339.6"><tspan x="74.0" y="339.6">इसमें वास्तविक उत्पादन और महँगाई दोनों शामिल</tspan><tspan x="74.0" y="369.4">होते हैं</tspan></text>
+  <circle cx="58.0" cy="407.5" data-ref="l3.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l3" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="398.6"><tspan x="74.0" y="398.6">उत्पादन स्थिर रहने पर भी केवल मूल्यवृद्धि से</tspan><tspan x="74.0" y="428.4">बढ़ सकता है</tspan></text>
+  <circle cx="58.0" cy="466.5" data-ref="l4.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l4" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="457.6"><tspan x="74.0" y="457.6">अधिक बड़ा दिखने वाला आँकड़ा जो मूल्यवृद्धि दर्शाता</tspan><tspan x="74.0" y="487.4">है</tspan></text>
+  <rect data-ref="right" data-role="matrix-col" fill="none" height="318.0" rx="0.0" stroke="none" width="538.0" x="614.0" y="192.0"/>
+  <line data-ref="right.rule" data-role="matrix-rule" stroke="#0B4F4A" stroke-width="4.0" x1="614.0" x2="1152.0" y1="238.0" y2="238.0"/>
+  <text data-ref="right.heading" data-role="col-heading" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="hi" text-anchor="start" x="614.0" y="224.0">वास्तविक GDP</text>
+  <circle cx="624.0" cy="289.5" data-ref="r1.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r1" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="280.6"><tspan x="640.0" y="280.6">उत्पादन का मूल्यांकन स्थिर आधार-वर्ष के मूल्यों</tspan><tspan x="640.0" y="310.4">पर करता है</tspan></text>
+  <circle cx="624.0" cy="348.5" data-ref="r2.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r2" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="339.6"><tspan x="640.0" y="339.6">वास्तविक मात्रा जानने के लिए मूल्यवृद्धि का</tspan><tspan x="640.0" y="369.4">प्रभाव हटाता है</tspan></text>
+  <circle cx="624.0" cy="407.5" data-ref="r3.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r3" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="398.6"><tspan x="640.0" y="398.6">वस्तुओं और सेवाओं के वास्तविक उत्पादन में वृद्धि</tspan><tspan x="640.0" y="428.4">दर्शाता है</tspan></text>
+  <circle cx="624.0" cy="466.5" data-ref="r4.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r4" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="457.6"><tspan x="640.0" y="457.6">आर्थिक समाचारों में उपयोग किया जाने वाला मानक</tspan><tspan x="640.0" y="487.4">आँकड़ा</tspan></text>
+  <line data-role="matrix-divider" stroke="#E4DDD0" stroke-width="2.0" x1="600.0" x2="600.0" y1="202.0" y2="500.0"/>
+</svg>

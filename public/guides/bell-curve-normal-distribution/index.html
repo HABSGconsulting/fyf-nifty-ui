@@ -79,9 +79,9 @@
   </header>
   <main>
     <article class="duck-prose">
-          <span class="duck-kicker">Economy · Foundations</span>
+          <span class="duck-kicker">Concepts · Statistics for Market Data</span>
           <h1>The Bell Curve (Normal Distribution): Why It Matters for Market Data</h1>
-          
+          <p class="gd-also-covers"><strong>Also covers:</strong> 68-95-99.7 Empirical Rule · Normal Distribution in Finance · Standard Deviation Bands</p>
           <div class="duck-meta">
             <span>View live: <a href="/">Live View</a></span>
             <span>·</span>
@@ -109,6 +109,10 @@
 <h2>Why Averages Form a Curve</h2>
 <p><strong>When you sum or average many independent, random forces together, their combined total naturally tends to shape itself into a bell curve.</strong> If a city measures heights or coin tosses, hundreds of tiny independent factors nudge each outcome up or down. Because opposing forces cancel out most of the time, middle outcomes become common while extreme outliers become rare.</p>
 <p>This mathematical property makes the bell curve a convenient shorthand in statistics. It allows researchers to describe a massive pile of random observations with just two simple numbers: the average and the standard deviation. Market tools use it to construct quick volatility bands and risk summaries.</p>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bell-curve-normal-distribution.en.svg" alt="Bell curve diagram showing 68% of data within 1 standard deviation, 95% within 2, and 99.7% within 3." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How outcomes cluster around the mean in a textbook bell curve</figcaption>
+</figure>
 <ul>
 <li><strong>Fat tails.</strong> Real market returns produce extreme spikes and crashes far more often than a textbook curve predicts. Under a true normal distribution, a move of 5 standard deviations should happen once in thousands of years, yet stock markets experience such shocks far more frequently.</li>
 <li><strong>Asymmetry.</strong> The theoretical curve is perfectly mirror-impaired, but investor psychology is not. Market drops often happen faster and sharper than rallies, causing negative returns to stretch out further on the left side than gains do on the right.</li>
@@ -118,10 +122,6 @@
 <p>Dev sketches three bands across his notepad. "So the exam scores sit neatly in the 68% and 95% zones," Meera says. Dev nods. "Yes, but on a trading floor, the wild outlier days show up far more often than the curve promises."</p>
 <p>When a model relies on standard deviation, does it assume real market shocks follow a tidy bell curve?</p>
 <p>A bell curve provides an orderly benchmark for random noise, but it cannot predict when real-world panics will blow past its tidy statistical boundaries.</p>
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/bell-curve-normal-distribution.en.svg" alt="Bell curve diagram showing 68% of data within 1 standard deviation, 95% within 2, and 99.7% within 3." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How outcomes cluster around the mean in a textbook bell curve</figcaption>
-</figure>
           <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">Where this is used</div><div class="gd-pill-row"><a class="gd-pill" href="/guides/daily-standard-deviation-sigma/">Routine Noise vs Real Moves: Reading Daily Standard Deviation</a><a class="gd-pill" href="/guides/implied-vs-realised-volatility-india-vix/">Implied vs Realised Volatility: What India VIX Actually Measures</a></div></div>
           
         </article>

@@ -3,6 +3,13 @@ title: "Rate Cycles and Stance: Hikes, Cuts, Pauses and What ‘Neutral’ Means
 slug: "rate-cycles-and-stance"
 description: "How to read a central bank rate decision, understand stance vocabulary like neutral or accommodative, and interpret vote splits without guessing."
 lang: "en"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Rates and liquidity"
+also_covers: ["MPC Neutral, Accommodative & Withdrawal Stance", "Rate Hike and Cut Cycles", "Reading MPC Vote Splits"]
 ---
 
 # Rate Cycles and Stance: Hikes, Cuts, Pauses and What ‘Neutral’ Means
@@ -56,6 +63,11 @@ Meetings occur bi-monthly (six times a year), though extraordinary meetings can 
 
 When external members begin voting for a cut while internal members vote for a pause, it indicates a debate between growth concerns and inflation vigilance. The headline rate may stay unchanged at 6.50% (*illustration only*), but a shift from 6–0 to 4–2 shows that internal resistance is softening.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rate-cycles-and-stance.en.svg" alt="Anatomy of a central bank rate decision showing the policy rate, the policy stance, and the voting split." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>A policy announcement carries three distinct signals at once</figcaption>
+</figure>
+
 - **A neutral stance is not a promise to cut.** "Neutral" simply means two-sided flexibility; it leaves the door open to hikes if inflation surges unexpectedly.
 - **Dissents do not guarantee future turns.** A minority member can cast dissenting votes across several consecutive meetings without the majority ever joining them.
 - **External shocks override stated posture.** A sudden currency swing, geopolitical event, or commodity spike can force an emergency pivot regardless of what the previous stance suggested.
@@ -66,8 +78,3 @@ Priya shows Vikram the vote breakdown on the notification. "Four members voted t
 When a central bank pauses, what does the vote split reveal about how long that pause will hold?
 
 Policy stances and vote splits describe what the committee debated today based on recent data, but they cannot predict future inflation prints or guarantee which way the committee will vote next.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/rate-cycles-and-stance.en.svg" alt="Anatomy of a central bank rate decision showing the policy rate, the policy stance, and the voting split." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>A policy announcement carries three distinct signals at once</figcaption>
-</figure>

@@ -1,0 +1,32 @@
+<svg data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:baae8c68db0d4e30934051e6652e3c76698142ea26d73db4f42c5bc6cabda88c" data-template="tradeoff_matrix" data-variant="matrix.columns" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>म्यूचुअल फंड AUM बनाम वार्षिक GDP: मुख्य अंतर</title>
+  <desc>म्यूचुअल फंड AUM (एक तिथि पर संचित स्टॉक) और GDP (वार्षिक आर्थिक प्रवाह) के बीच तुलना।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">म्यूचुअल फंड AUM बनाम वार्षिक GDP: मुख्य अंतर</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">संचित स्टॉक की तुलना वार्षिक आर्थिक प्रवाह (फ्लो) से</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">शैक्षिक दृश्य • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="left" data-role="matrix-col" fill="none" height="318.0" rx="0.0" stroke="none" width="538.0" x="48.0" y="192.0"/>
+  <line data-ref="left.rule" data-role="matrix-rule" stroke="#0F766E" stroke-width="4.0" x1="48.0" x2="586.0" y1="238.0" y2="238.0"/>
+  <text data-ref="left.heading" data-role="col-heading" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="hi" text-anchor="start" x="48.0" y="224.0">म्यूचुअल फंड AUM (स्टॉक)</text>
+  <circle cx="58.0" cy="299.3" data-ref="l1.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l1" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="290.5"><tspan x="74.0" y="290.5">किसी निश्चित अंतिम तिथि पर कुल संपत्तियों का</tspan><tspan x="74.0" y="320.2">स्नैपशॉट</tspan></text>
+  <circle cx="58.0" cy="378.0" data-ref="l2.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l2" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="369.1"><tspan x="74.0" y="369.1">सभी निवेशक फोलियो में संचित कुल संपत्ति को दर्शाता</tspan><tspan x="74.0" y="398.9">है</tspan></text>
+  <circle cx="58.0" cy="456.7" data-ref="l3.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l3" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="447.8"><tspan x="74.0" y="447.8">SEBI के नियमों के तहत AMFI द्वारा मासिक रूप से</tspan><tspan x="74.0" y="477.5">प्रकाशित</tspan></text>
+  <rect data-ref="right" data-role="matrix-col" fill="none" height="318.0" rx="0.0" stroke="none" width="538.0" x="614.0" y="192.0"/>
+  <line data-ref="right.rule" data-role="matrix-rule" stroke="#0B4F4A" stroke-width="4.0" x1="614.0" x2="1152.0" y1="238.0" y2="238.0"/>
+  <text data-ref="right.heading" data-role="col-heading" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="hi" text-anchor="start" x="614.0" y="224.0">सांकेतिक GDP (फ्लो)</text>
+  <circle cx="624.0" cy="299.3" data-ref="r1.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r1" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="290.5"><tspan x="640.0" y="290.5">12 महीनों में उत्पादित कुल वस्तुओं और सेवाओं का</tspan><tspan x="640.0" y="320.2">मूल्य</tspan></text>
+  <circle cx="624.0" cy="378.0" data-ref="r2.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r2" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="369.1"><tspan x="640.0" y="369.1">वार्षिक आर्थिक गतिविधि और राष्ट्रीय आय सृजन को</tspan><tspan x="640.0" y="398.9">मापता है</tspan></text>
+  <circle cx="624.0" cy="456.7" data-ref="r3.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r3" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="447.8"><tspan x="640.0" y="447.8">NSO द्वारा समय-समय पर अनुमानित और जारी किया</tspan><tspan x="640.0" y="477.5">जाता है</tspan></text>
+  <line data-role="matrix-divider" stroke="#E4DDD0" stroke-width="2.0" x1="600.0" x2="600.0" y1="202.0" y2="500.0"/>
+</svg>

@@ -3,6 +3,11 @@ title: "Short Selling and Going Short"
 slug: "short-selling-basics"
 description: "How selling before buying works, the mechanics of borrowing shares or using derivatives, and why short selling carries asymmetric risk."
 lang: "en"
+track: "Derivatives Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Profiting From a Falling Price", "Going Short in Equities & Futures", "Short Squeeze Risk"]
 ---
 
 # Short Selling and Going Short
@@ -52,6 +57,11 @@ When you short a share at ₹1,000, the best outcome is that the company drops t
 
 *Table values are for illustration only.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/short-selling-basics.en.svg" alt="Comparison of risk and return limits between long positions and short positions." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Comparing payoff asymmetry between buying and short selling shares</figcaption>
+</figure>
+
 - **Short squeeze danger.** If a heavily shorted stock begins to rise, short sellers rush to buy shares to cut their losses. That wave of panic buying drives the price even higher, trapping remaining short sellers in a cascading price spike.
 - **Borrowing costs and recalls.** Borrowing shares is not free; lenders charge interest that accrues daily, eroding potential gains. Furthermore, the lender can demand their shares back at inconvenient times.
 - **Dividend liability.** A short seller does not own the stock; they borrowed it. If the company pays a dividend while the position is open, the short seller must pay the dividend value back to the original lender.
@@ -64,8 +74,3 @@ Dev nods slowly. "And if the book gets rare and expensive next week, returning i
 If this position moves against me, what is the maximum amount I could lose?
 
 Short selling allows markets to reflect negative news and price discovery, but borrowing costs, dividend obligations, and uncapped upside risk make it fundamentally more fragile than holding assets.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/short-selling-basics.en.svg" alt="Comparison of risk and return limits between long positions and short positions." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Comparing payoff asymmetry between buying and short selling shares</figcaption>
-</figure>

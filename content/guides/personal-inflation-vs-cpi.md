@@ -3,6 +3,13 @@ title: "Your Inflation vs the CPI: Why the Headline Never Matches Your Household
 slug: "personal-inflation-vs-cpi"
 description: "Why official CPI rarely reflects your monthly bills, how personal budget weights differ from national averages, and how to measure your own household inflation."
 lang: "en"
+track: "Inflation"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Inflation"
+also_covers: ["Household Lifestyle Inflation", "Education & Healthcare Cost Rise", "Why Your Inflation Beats Headline CPI"]
 ---
 
 # Your Inflation vs the CPI: Why the Headline Never Matches Your Household
@@ -54,6 +61,11 @@ Yet the household experiences 7.6% inflation. Because services occupy 60% of the
 
 Classrooms, hospital procedures, and housing cannot be easily mass-produced or automated. They rely heavily on skilled local labour and urban land, both of which face intense competition. If your life stage involves school-going children or elderly parents requiring regular care, your personal basket is naturally tilted toward the categories that rise the quickest.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/personal-inflation-vs-cpi.en.svg" alt="Comparison bar chart showing 5.8% headline inflation in national basket versus 7.6% personal inflation in urban household budget." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How different budget weights change experienced inflation</figcaption>
+</figure>
+
 - **National averages flatten personal reality.** A national CPI is designed for macroeconomic policymakers setting policy rates, not for benchmarking an individual family's annual savings rate.
 - **Lifestyle creep mimics inflation.** Buying a larger vehicle, moving to an apartment with higher maintenance, or switching brands increases your spending, but that is lifestyle upgrading, not pure price inflation.
 - **Substitution bias.** When tomatoes or pulses spike, shoppers often switch to cheaper seasonal alternatives. An index that tracks fixed quantities can temporarily overstate what flexible shoppers actually spend.
@@ -66,8 +78,3 @@ Arjun nods. "The news is reporting the country's average basket. We have to plan
 Which three categories consume the largest share of my take-home pay, and at what rate are those specific bills increasing each year?
 
 While personal inflation describes the changing cost of maintaining your unique standard of living, it cannot predict future municipal or school fee hikes, meaning you must track your actual household outflows rather than relying on a national headline.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/personal-inflation-vs-cpi.en.svg" alt="Comparison bar chart showing 5.8% headline inflation in national basket versus 7.6% personal inflation in urban household budget." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How different budget weights change experienced inflation</figcaption>
-</figure>

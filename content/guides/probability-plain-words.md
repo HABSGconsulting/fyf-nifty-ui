@@ -3,6 +3,11 @@ title: "Probability in Plain Words: Odds, Frequency and ‘One in Twenty’"
 slug: "probability-plain-words"
 description: "What phrases like 'two days in three' or 'one in twenty' really describe, how frequency turns into probability, and why odds never promise a schedule."
 lang: "en"
+track: "Statistics for Market Data"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Odds and Relative Frequency", "Base Rates in Market Data", "Probability vs Certainty"]
 ---
 
 # Probability in Plain Words: Odds, Frequency and ‘One in Twenty’
@@ -65,6 +70,11 @@ If the odds of a market index closing green are 3 to 2:
 
 When you see "10 to 1 against", the chance is not 10%. It is 1 ÷ (10 + 1) = 1 ÷ 11, which is about 9.1%. Converting every quoted odd into a simple percentage prevents mental miscalculations.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/probability-plain-words.en.svg" alt="Comparison of probability phrases showing their equivalent percentage, frequency in 100 sessions, and typical market context." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How common expressions translate into percentages and frequency</figcaption>
+</figure>
+
 - **Clustering.** Random processes naturally produce streaks. Seeing three rare days in a row does not prove the underlying odds permanently shifted.
 - **Fat tails.** Textbook probability models assume smooth bell curves. Real-world financial moves suffer far more extreme outlier sessions than coin-toss math predicts.
 - **Sample size.** Measuring a 1-in-20 event over just 10 sessions is meaningless noise. You need hundreds of observations before observed frequencies match theoretical probabilities.
@@ -75,8 +85,3 @@ Divya checks the arithmetic on her phone. "If something happens one day in twent
 When someone quotes a probability, are they describing a measured long-term base rate, or assuming an orderly schedule that never exists in reality?
 
 Probability measures the weight of possibilities across many repetitions, but it cannot tell you what will happen on any individual day or guarantee that rare events will wait their turn.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/probability-plain-words.en.svg" alt="Comparison of probability phrases showing their equivalent percentage, frequency in 100 sessions, and typical market context." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How common expressions translate into percentages and frequency</figcaption>
-</figure>

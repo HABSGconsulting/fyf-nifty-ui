@@ -3,9 +3,16 @@ title: "महँगाई क्या है: क्रय शक्ति क
 slug: "what-is-inflation"
 description: "मूल्य क्यों बढ़ते हैं, एक प्रतिनिधि टोकरी क्रय शक्ति को कैसे मापती है, और आपके रहन-सहन का व्यक्तिगत व्यय सरकारी आँकड़ों से मेल क्यों नहीं खाता।"
 lang: "hi"
+track: "Banking, Rates and Bonds"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Cost of Living & Purchasing Power", "Inflation Basket Basics", "Why Prices Rise Over Time"]
 ---
 
 # महँगाई क्या है: क्रय शक्ति को सरल शब्दों में समझें
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि महँगाई वास्तव में किस बात पर दृष्टि रखती है, एक प्रतिनिधि टोकरी क्रय शक्ति को कैसे मापती है, और आपका व्यक्तिगत व्यय आधिकारिक संख्या से अलग क्यों बैठता है।*
 
 तरुण मासिक किराने की पर्ची देखकर सिर हिलाता है। "समाचारों में कह रहे हैं कि महँगाई 5% है, पर हमारी दालों और पकाने के तेल के भाव लगभग 15% बढ़ गए हैं।" उसकी बहन प्रिया वस्तुओं पर दृष्टि डालती है। "यह सूचकांक देश भर की सैकड़ों वस्तुओं को देखता है, केवल हमारी रसोई की अलमारी को नहीं।"
 
@@ -55,6 +62,11 @@ lang: "hi"
 
 एक सरल मानसिक नियम 72 का नियम है। मूल्यों को दोगुना होने में लगभग कितने वर्ष लगेंगे, यह जानने के लिए 72 को वार्षिक महँगाई दर से भाग दीजिए। स्थिर 6% वार्षिक दर पर, मूल्य लगभग 12 वर्षों (72 ÷ 6) में दोगुने हो जाते हैं। इसका अर्थ यह है कि बिना कोई प्रतिफल कमाए नकद रखी गई ₹1,00,000 की राशि बारह वर्षों के बाद आधी ही वस्तुएँ ख़रीद पाएगी।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-is-inflation.hi.svg" alt="महँगाई क्या है: क्रय शक्ति को सरल शब्दों में समझें" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>व्यक्तिगत महँगाई आधिकारिक आँकड़ों से अलग क्यों होती है: एक व्यक्तिगत परिवार प्रायः राष्ट्रीय टोकरी के अनुमान की तुलना में अपनी आय का एक बड़ा हिस्सा दैनिक भोजन पर व्यय करता है (केवल समझाने के लिए)।</figcaption>
+</figure>
+
 - **आपकी व्यक्तिगत टोकरी अलग होती है।** आधिकारिक सूचकांक लाखों परिवारों के व्यय का औसत निकालता है। यदि आपके व्यक्तिगत बजट का 60% भाग भोजन पर जाता है जबकि सूचकांक में इसे 45% भार मिला है, तो खाद्य पदार्थों के मूल्यों में उछाल आपको मुख्य आँकड़े की तुलना में कहीं अधिक चोट पहुँचाएगा।
 - **गुणवत्ता में सुधार मूल्यों के बदलाव को छिपा देता है।** यदि कोई उपकरण इस वर्ष 10% महँगा मिलता है पर उसमें दोगुनी मेमोरी और टिकाऊपन है, तो सांख्यिकीविद् उस अतिरिक्त गुणवत्ता के अनुसार गणना को समायोजित करते हैं। आपके हाथ से आज भी 10% अधिक रुपये व्यय होते हैं, भले ही वस्तु उत्तम हुई हो।
 - **औसत स्थानीय उतार-चढ़ाव को समतल कर देता है।** राष्ट्रीय महँगाई दर ग्रामीण कृषि केंद्रों, तटीय बंदरगाहों और घने महानगरों के आँकड़ों को मिला देती है। किसी बड़े नगर में किराए की तीव्र वृद्धि देश के अन्य भागों में शांत आवास लागत के कारण दब जाती है।
@@ -64,24 +76,3 @@ lang: "hi"
 मेरे घरेलू बजट में ऐसी कौन सी वस्तुएँ हैं जो आधिकारिक राष्ट्रीय आँकड़े से अधिक उछाल से बढ़ रही हैं?
 
 राष्ट्रीय महँगाई दर एक मानक उपभोक्ता टोकरी के औसत मूल्य-बहाव को मापती है, पर यह आपकी व्यक्तिगत व्यय की आदतों को नहीं दर्शा सकती और न ही यह अनुमान लगा सकती है कि आपके विशिष्ट बिल आगे कैसे बदलेंगे।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">National Index Basket vs Illustrative Family Budget</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="109.8" y="138.0" width="98.4" height="294.0" rx="10" fill="#0F766E"/>
-  <text x="159.0" y="126.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="159.0" dy="0.0">45</tspan></text>
-  <text x="159.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="159.0" dy="0.0">Food &amp; Staples</tspan></text>
-  <rect x="323.8" y="334.0" width="98.4" height="98.0" rx="10" fill="#C2410C"/>
-  <text x="373.0" y="322.0" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="373.0" dy="0.0">15</tspan></text>
-  <text x="373.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="373.0" dy="0.0">Housing &amp; Fuel</tspan></text>
-  <rect x="537.8" y="366.7" width="98.4" height="65.3" rx="10" fill="#3730A3"/>
-  <text x="587.0" y="354.7" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="587.0" dy="0.0">10</tspan></text>
-  <text x="587.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="587.0" dy="0.0">Transport</tspan></text>
-  <rect x="751.8" y="236.0" width="98.4" height="196.0" rx="10" fill="#DC2626"/>
-  <text x="801.0" y="224.0" fill="#DC2626" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="801.0" dy="0.0">30</tspan></text>
-  <text x="801.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="801.0" dy="0.0">Miscellaneous</tspan></text>
-</svg>
-
-*व्यक्तिगत महँगाई आधिकारिक आँकड़ों से अलग क्यों होती है: एक व्यक्तिगत परिवार प्रायः राष्ट्रीय टोकरी के अनुमान की तुलना में अपनी आय का एक बड़ा हिस्सा दैनिक भोजन पर व्यय करता है (केवल समझाने के लिए)।*

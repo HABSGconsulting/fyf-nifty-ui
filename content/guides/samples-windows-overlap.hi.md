@@ -3,9 +3,16 @@ title: "नमूने, अवधियाँ और ओवरलैप: कि
 slug: "samples-windows-overlap"
 description: "आरंभ और अंत की तिथियाँ निष्कर्षों को कैसे झुका देती हैं, रोलिंग अवधियों में साझा इतिहास कैसे जुड़ता है, और बाज़ार के आँकड़े आपको कितने पूरी तरह स्वतंत्र नमूने देते हैं।"
 lang: "hi"
+track: "Statistics for Market Data"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Sample Size & Start-Date Bias", "Overlapping Data Windows", "How Much Market History Is Enough"]
 ---
 
 # नमूने, अवधियाँ और ओवरलैप: कितना इतिहास पर्याप्त है?
+
+*इस गाइड के अंत तक, आप समझ जाएँगे कि आरंभ तिथियाँ बाज़ार के अध्ययनों को क्यों झुका देती हैं, रोलिंग अवधियाँ बड़े नमूने का भ्रम कैसे पैदा करती हैं, और पूरी तरह स्वतंत्र अवधियों की गणना कैसे की जाती है।*
 
 सुबह की चाय पर, देवांश अपना लैपटॉप मीरा की ओर घुमाता है। "इस पुराने आँकड़ों की जाँच को देखो। मैंने 121 पाँच-वर्षीय रोलिंग परीक्षण किए, और प्रत्येक लाभ पर समाप्त हुआ। यह 121 स्वतंत्र परीक्षण हैं।"
 
@@ -60,6 +67,11 @@ lang: "hi"
 
 आरंभ तिथि को केवल चार महीने पीछे पिछले शिखर पर खिसका दें, और परिकलित प्रतिफल कई प्रतिशत अंक गिर सकता है। यही आरंभ-तिथि पूर्वाग्रह है। जब भी कोई एक सुंदर तालिका प्रस्तुत करके दिखाए कि किसी संपत्ति ने पाँच या दस वर्षों में एक विशिष्ट प्रतिफल दिया, तो पूछें कि यदि आप आरंभ तिथि को छह महीने आगे या पीछे खिसका दें तो क्या होगा। यदि निष्कर्ष में भारी बदलाव आता है, तो वह परिणाम कैलेंडर का एक संयोग था, संपत्ति का कोई स्थायी गुण नहीं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/samples-windows-overlap.hi.svg" alt="नमूने, अवधियाँ और ओवरलैप: कितना इतिहास पर्याप्त है?" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>15 वर्षों के दौरान ओवरलैपिंग रोलिंग अवधियों से दिखने वाली नमूनों की संख्या बनाम पूरी तरह स्वतंत्र बाज़ार अवधियाँ।</figcaption>
+</figure>
+
 - **झूठी सांख्यिकीय सार्थकता।** 500 ओवरलैपिंग अवधियाँ बनाने से 500 स्वतंत्र परीक्षणों जैसा सांख्यिकीय भरोसा नहीं मिलता; इसमें मानक त्रुटियों को बहुत कम करके आँका जाता है।
 - **काल की अनदेखी।** यदि 20 वर्षों का नमूना पूरी तरह से घटती ब्याज दरों के वैश्विक माहौल में था, तो उसके भीतर की सभी 180 रोलिंग पाँच-वर्षीय अवधियाँ उस अकेले संरचनात्मक सहारे को साझा करती हैं।
 - **अंतिम बिंदु का प्रभाव।** अंतिम महीने में अचानक 20% की बाज़ार गिरावट हर उस रोलिंग खिड़की को नीचे खींच देगी जो संयोग से उसी महीने समाप्त होती है।
@@ -74,17 +86,3 @@ lang: "hi"
 जब कोई चार्ट सैकड़ों रोलिंग अवधियों का दावा करता है, तो डेटा ने वास्तव में कितनी पूरी तरह अलग, बिना ओवरलैप वाली अवधियों को देखा है?
 
 रोलिंग अवधियाँ यह उजागर करती हैं कि आपके परिणाम आपके प्रवेश के महीने के भाग्य पर कितने निर्भर हैं, किंतु वे बाज़ार का नया इतिहास नहीं बना सकतीं और न ही एक 15-वर्षीय आर्थिक चक्र को दर्जनों स्वतंत्र परीक्षणों में बदल सकती हैं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">दिखने वाले नमूने बनाम स्वतंत्र इतिहास (15-वर्षीय डेटा)</tspan></text>
-  
-<text x="332.0" y="191.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">ओवरलैपिंग 5-वर्षीय अवधियाँ</tspan><tspan x="332.0" dy="17.9">(मासिक)</tspan></text>
-  <rect x="348.0" y="181.5" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="200.5" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">121</tspan></text>
-  <text x="332.0" y="397.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">गैर-ओवरलैपिंग 5-वर्षीय खंड</tspan></text>
-  <rect x="348.0" y="378.5" width="11.9" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="369.9" y="397.5" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="369.9" dy="0.0">3</tspan></text>
-</svg>
-
-*15 वर्षों के दौरान ओवरलैपिंग रोलिंग अवधियों से दिखने वाली नमूनों की संख्या बनाम पूरी तरह स्वतंत्र बाज़ार अवधियाँ।*

@@ -3,6 +3,13 @@ title: "Year-on-Year vs Month-on-Month: Two Ways to Compare"
 slug: "yoy-vs-mom"
 description: "Why the same economic data gives two very different growth numbers, and how to tell whether a print is showing long-term trend or short-term momentum."
 lang: "en"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "Inflation, Growth"
+also_covers: ["Year-on-Year Growth Rate", "Month-on-Month Sequential Change", "Comparing Annual vs Monthly Prints"]
 ---
 
 # Year-on-Year vs Month-on-Month: Two Ways to Compare
@@ -58,6 +65,11 @@ Yet compared to the ₹100 crore sold in November of Year 1, the business expand
 
 Conversely, relying solely on sequential month-on-month figures exposes you to routine statistical noise, calendar quirks, and temporary weather events. When analysts want to know whether an economy is accelerating right now, they examine month-on-month numbers that have been statistically stripped of seasonal swings. When they want to know whether the long-term trajectory is sound, they examine year-on-year trends.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/yoy-vs-mom.en.svg" alt="Comparison of Year-on-Year and Month-on-Month growth metrics showing timeline comparison and best use cases." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the same monthly data reveals trend versus momentum</figcaption>
+</figure>
+
 - **The Base Effect.** A sensational YoY spike often reflects an unusually depressed base twelve months earlier rather than extraordinary present strength. A factory that produced almost nothing during a temporary maintenance shutdown last year will show triple-digit YoY growth this year on ordinary operational volumes.
 - **Calendar Shifts.** Major festivals, such as Diwali or Navratri, shift between October and November from year to year. A November YoY comparison will look artificially depressed if the festival fell in November last year but in October this year.
 - **Annualising Monthly Noise.** Taking a single +1.0% MoM increase and multiplying it by 12 to claim a "12% annual run-rate" magnifies short-term blips, temporary stock clearances, and price spikes into false long-term projections.
@@ -69,8 +81,3 @@ Vikram nods. "One measured the yearly health, the other measured the post-Diwali
 When an economic headline reports a jump, is it comparing against last month or last year?
 
 Year-on-year and month-on-month comparisons explain how a metric moved across two distinct timeframes, but neither ruler can forecast whether that trajectory will continue into the next quarter.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/yoy-vs-mom.en.svg" alt="Comparison of Year-on-Year and Month-on-Month growth metrics showing timeline comparison and best use cases." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How the same monthly data reveals trend versus momentum</figcaption>
-</figure>

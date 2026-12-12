@@ -3,9 +3,16 @@ title: "पैसिव फंड और ईटीएफ: सूचकांक 
 slug: "passive-funds-and-etfs"
 description: "इंडेक्स फंड और ईटीएफ किसी मानक सूचकांक का अनुकरण कैसे करते हैं, उनके व्यापार और संरचना में क्या अंतर है, और ट्रैकिंग एरर प्रतिकृति की गुणवत्ता के बारे में क्या बताता है।"
 lang: "hi"
+track: "Mutual Fund Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Index Funds vs ETFs in India", "Tracking Error and Tracking Difference", "Low-Cost Passive Investing"]
 ---
 
 # पैसिव फंड और ईटीएफ: सूचकांक का अनुकरण
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि इंडेक्स फंड और ईटीएफ बाज़ार का अनुकरण कैसे करते हैं, उनके दैनिक संचालन में क्या भिन्नता है, और ट्रैकिंग एरर क्यों महत्त्वपूर्ण है।*
 
 देव अपनी स्क्रीन पर दो उत्पादों को देखता है। वह प्रिया से कहता है, "दोनों एक ही पचास शेयरों वाले सूचकांक का अनुसरण करते हैं, फिर भी एक दिन भर बदलते मूल्यों के साथ शेयर की तरह बिकता है, जबकि दूसरे का मूल्य केवल बाज़ार बंद होने पर एक बार निश्चित होता है।" प्रिया प्रतिफल वाले स्तंभ की जाँच करती है। "और किसी ने भी स्वयं सूचकांक के बराबर का सटीक प्रतिफल नहीं दिया।"
 
@@ -46,6 +53,11 @@ lang: "hi"
 
 तीन संरचनात्मक कारण इन अंतरालों को जन्म देते हैं। पहला, फंड हाउस द्वारा दैनिक रूप से काटा जाने वाला कुल व्यय अनुपात एक निरंतर खिंचाव पैदा करता है। दूसरा, निवेशकों की अचानक निकासी को संभालने के लिए फंडों को नकद का एक छोटा सुरक्षा घेरा रखना पड़ता है, जिससे बाज़ार के उछाल के समय एक छोटा अंश बिना निवेश के रह जाता है। तीसरा, जब अंतर्निहित सूचकांक पुनर्संतुलित होता है, तो घटक शेयरों को खरीदने और बेचने में अपरिहार्य लेन-देन लागत और मूल्य घर्षण होता है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/passive-funds-and-etfs.hi.svg" alt="पैसिव फंड और ईटीएफ: सूचकांक का अनुकरण" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>इंडेक्स फंड और ईटीएफ के बीच संरचनात्मक कार्यप्रणाली की तुलना।</figcaption>
+</figure>
+
 - **शून्य ट्रैकिंग एरर असंभव है।** न्यूनतम वार्षिक प्रबंधन शुल्क काटने पर भी यह निश्चित हो जाता है कि एक पैसिव फंड समय के साथ अपने मूल सूचकांक से कम प्रतिफल देगा।
 - **ईटीएफ का स्क्रीन मूल्य एनएवी से अलग हो सकता है।** कम व्यापार वाले ईटीएफ में, बाज़ार पर वास्तविक समय का खरीद-बिक्री भाव अंतर्निहित शेयरों के वास्तविक मूल्य से ऊपर या नीचे हो सकता है, जिससे अप्रत्याशित प्रवेश या निकास लागत उत्पन्न हो सकती है।
 - **कम लागत का अर्थ कम अस्थिरता नहीं है।** एक कम लागत वाला पैसिव माध्यम केवल प्रबंधक के जोखिम को दूर करता है; यह बिना किसी सुरक्षा कवच के व्यापक शेयर बाज़ार की प्रत्येक गिरावट और उछाल को पूरी तरह झेलता है।
@@ -55,33 +67,3 @@ lang: "hi"
 पैसिव माध्यम चुनते समय, क्या वास्तविक खिंचाव घोषित व्यय अनुपात से आ रहा है या ट्रैकिंग डिफरेंस और व्यापारिक फैलाव के अदृश्य घर्षण से?
 
 पैसिव फंड व्यापक बाज़ार का सस्ते और पारदर्शी ढंग से अनुकरण करते हैं, किंतु वे आपकी पूँजी को प्रणालीगत मंदी के सामने पूरी तरह खुला छोड़ देते हैं और फंड चलाने की लागत के कारण मानक से लगातार थोड़ा पीछे रहते हैं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">इंडेक्स फंड बनाम ईटीएफ तुलना</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Side A</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">व्यापार तंत्र: फंड हाउस से दिन के अंत में एकल</tspan><tspan x="90.0" dy="18.9">एनएवी</tspan></text>
-  <circle cx="76.0" cy="237.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">खाते की आवश्यकता: सामान्य म्यूचुअल फंड फोलियो</tspan><tspan x="90.0" dy="18.9">(डीमैट की आवश्यकता नहीं)</tspan></text>
-  <circle cx="76.0" cy="295.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="300.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">अदृश्य घर्षण: नकद बफर का खिंचाव और मानक निकास</tspan><tspan x="90.0" dy="18.9">भार</tspan></text>
-  <circle cx="76.0" cy="353.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="358.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">व्यवस्थित निवेश योजना (SIP): रुपये पर आधारित</tspan><tspan x="90.0" dy="18.9">निर्बाध आवर्ती डेबिट</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Side B</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">व्यापार तंत्र: बाज़ार मूल्य पर दिन के भीतर</tspan><tspan x="530.0" dy="18.9">एक्सचेंज पर व्यापार</tspan></text>
-  <circle cx="516.0" cy="237.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="242.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">खाते की आवश्यकता: डीमैट और ट्रेडिंग खाता आवश्यक</tspan></text>
-  <circle cx="516.0" cy="275.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="280.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">अदृश्य घर्षण: खरीद-बिक्री भाव का अंतर और दलाली</tspan><tspan x="530.0" dy="18.9">शुल्क</tspan></text>
-  <circle cx="516.0" cy="333.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="338.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">व्यवस्थित निवेश योजना (SIP): पूर्ण इकाइयों में</tspan><tspan x="530.0" dy="18.9">दलाल-विशिष्ट स्टॉक एसआईपी की आवश्यकता</tspan></text>
-</svg>
-
-*इंडेक्स फंड और ईटीएफ के बीच संरचनात्मक कार्यप्रणाली की तुलना।*

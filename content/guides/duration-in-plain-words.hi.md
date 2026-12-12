@@ -3,9 +3,18 @@ title: "सरल शब्दों में ड्यूरेशन: लं�
 slug: "duration-in-plain-words"
 description: "यह समझने का एक सरल उपाय कि प्रतिफल में किसी बदलाव से बॉन्ड के मूल्य में कितना बदलाव आता है, और लंबी परिपक्वता अवधि वाले बॉन्ड अधिक क्यों झूलते हैं।"
 lang: "hi"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "यील्ड कर्व"
+also_covers: ["Macaulay & Modified Duration", "Why Long-Term Bonds Move More", "Yield Change Price Impact"]
 ---
 
 # सरल शब्दों में ड्यूरेशन: लंबी अवधि के बॉन्ड में अधिक उतार-चढ़ाव क्यों होता है
+
+*इस गाइड के अंत तक, आप समझ जाएँगे कि बॉन्ड ड्यूरेशन किस बात को मापता है, इसे मूल्य के अनुमानित बदलाव में कैसे बदला जाता है, और ब्याज़ दरों में बदलाव होने पर लंबी अवधि वाले पत्र अधिक क्यों झूलते हैं।*
 
 दोपहर की चाय पर, विक्रम अपने टैबलेट पर बाज़ार का सारांश देख रहा है। "मानक प्रतिफल आज 1 प्रतिशत अंक गिर गया," वह कहता है। "तो क्या सभी बॉन्ड को एक समान लाभ नहीं मिलना चाहिए?" मीरा सिर हिलाती है। "दस वर्ष का पत्र लगभग 7% चढ़ गया, जबकि दो वर्ष का पत्र कठिनता से 2% हिला।"
 
@@ -64,17 +73,3 @@ FBIL सरकारी प्रतिभूतियों और कॉरप
 जब ब्याज़ दरें एक प्रतिशत अंक बदलती हैं, तो इस बॉन्ड का ड्यूरेशन इसके मूल्य को कितना झूलने देता है?
 
 ड्यूरेशन ब्याज़ दरों में छोटे बदलावों के प्रति मूल्य संवेदनशीलता का अनुमान लगाता है, किंतु यह नहीं बता सकता कि प्रतिफल आगे किस दिशा में जाएगा।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">प्रतिफल में 1% गिरावट का मूल्य पर प्रभाव</tspan></text>
-  
-<text x="332.0" y="200.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">अल्पावधि पत्र (ड्यूरेशन 2.0)</tspan></text>
-  <rect x="348.0" y="181.5" width="137.1" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="495.1" y="200.5" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="495.1" dy="0.0">2.0</tspan></text>
-  <text x="332.0" y="397.5" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">दीर्घावधि पत्र (ड्यूरेशन 7.0)</tspan></text>
-  <rect x="348.0" y="378.5" width="480.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="838.0" y="397.5" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">7.0</tspan></text>
-</svg>
-
-*मूल्य संवेदनशीलता तुलना: प्रतिफल में 1% की गिरावट पर अल्पावधि बनाम दीर्घावधि पत्र।*

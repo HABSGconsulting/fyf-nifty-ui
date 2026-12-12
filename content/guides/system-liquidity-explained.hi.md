@@ -3,9 +3,18 @@ title: "व्यवस्थागत तरलता: आधिक्य औ�
 slug: "system-liquidity-explained"
 description: "बैंकिंग व्यवस्था में नकद शेष अल्पकालिक उधार लागत को कैसे बदलता है, और नीतिगत दर अपरिवर्तित रहने पर भी तरलता की स्थिति दरों को क्यों हिला सकती है।"
 lang: "hi"
+track: "Interest Rates and Bonds"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "दरें और तरलता"
+also_covers: ["Banking System Surplus vs Deficit", "LAF & Call Money Rate", "Liquidity Impact on Short-Term Yields"]
 ---
 
 # व्यवस्थागत तरलता: आधिक्य और कमी क्यों महत्वपूर्ण हैं
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि बैंकिंग व्यवस्था की तरलता क्या मापती है, आधिक्य और कमी किस प्रकार रातभर की ब्याज दरों को बदलते हैं, और प्रमुख रेपो दर जितना ही नकद शेष क्यों मायने रखता है।*
 
 वरुण व्यापार डेस्क के मॉनिटर की ओर संकेत करता है। "आरबीआई ने रेपो दर 6.50% पर अपरिवर्तित रखी है, इसलिए अल्पकालिक उधारी लागत में कोई हलचल नहीं होनी चाहिए।"
 
@@ -70,29 +79,3 @@ lang: "hi"
 क्या बैंकिंग व्यवस्था इस समय शुद्ध आधिक्य में है या कमी में, और रातभर की कॉल दर रेपो दर की तुलना में कहाँ व्यापार कर रही है?
 
 व्यवस्थागत तरलता यह स्पष्ट करती है कि अल्पकालिक उधारी लागत केंद्रीय बैंक के परिचालन दायरे के भीतर क्यों बदलती है, किंतु यह नहीं बता सकती कि दीर्घकालिक ऋणपत्रों का प्रतिफल या खुदरा ऋण दरें आगे किस दिशा में जाएँगी।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">व्यवस्थागत तरलता की स्थितियाँ और बाज़ार दर की गतिशीलता</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">Name</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">कमी</tspan></text>
-  <circle cx="76.0" cy="217.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">संतुलित</tspan></text>
-  <circle cx="76.0" cy="255.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="260.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">आधिक्य</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">Values</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">[&#x27;नकदी की कमी, बैंकों के पास आरक्षिति लक्ष्यों की</tspan><tspan x="530.0" dy="18.9">कमी&#x27;, &#x27;रातभर के लिए उधार लेने को बैंकों के बीच तीव्र</tspan><tspan x="530.0" dy="18.9">प्रतिस…</tspan></text>
-  <circle cx="516.0" cy="257.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="262.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">[&#x27;आपूर्ति आरक्षिति रखरखाव की आवश्यकताओं से मेल</tspan><tspan x="530.0" dy="18.9">खाती है&#x27;, &#x27;व्यवस्थित दोतरफ़ा अंतर-बैंक ऋण</tspan><tspan x="530.0" dy="18.9">लेन-देन&#x27;, &#x27;प्रमुख रे…</tspan></text>
-  <circle cx="516.0" cy="335.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="340.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">[&#x27;केंद्रीय बैंक के पास अतिरिक्त नकदी जमा&#x27;,</tspan><tspan x="530.0" dy="18.9">&#x27;अतिरिक्त नकदी लगाने के लिए आधिक्य ऋणदाताओं में</tspan><tspan x="530.0" dy="18.9">प्रतिस्पर्धा&#x27;, &#x27;रे…</tspan></text>
-</svg>
-
-*बैंकिंग व्यवस्था की तरलता स्थितियाँ किस प्रकार केंद्रीय बैंक के परिचालन गलियारे में रातभर की अंतर-बैंक कॉल दर को तय करती हैं।*

@@ -3,9 +3,18 @@ title: "डीमैट खाते निवेशक नहीं होत�
 slug: "demat-accounts-vs-investors"
 description: "डीमैट खातों की संख्या व्यक्तिगत निवेशकों की तुलना में अधिक तीव्र गति से क्यों बढ़ती है, दोहरे और निष्क्रिय खाते मुख्य समाचारों को कैसे भटकाते हैं, और बाज़ार में वास्तविक भागीदारी को कैसे मापें।"
 lang: "hi"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "निवेशक भागीदारी"
+also_covers: ["NSDL & CDSL Demat Account Counts", "Duplicate & Dormant Demat Accounts", "Active vs Total Demat Users"]
 ---
 
 # डीमैट खाते निवेशक नहीं होते: दोहरे खाते, निष्क्रिय खाते और सक्रिय उपयोगकर्ता
+
+*इस गाइड के अंत तक, आप समझ जाएँगे कि डीमैट खातों की कुल संख्या वास्तविक व्यक्तिगत निवेशकों की संख्या क्यों नहीं होती, दोहरे और निष्क्रिय खाते कैसे बनते हैं, और कौन से आँकड़े वास्तविक भागीदारी दर्शाते हैं।*
 
 देव ने सुबह के वित्तीय समाचार पत्र पर दृष्टि डाली। "एक और बड़ा कीर्तिमान: इस महीने डीमैट खातों ने एक बहुत बड़ा आँकड़ा पार कर लिया है।" उसकी सहकर्मी मीरा ने अपनी चाय की चुस्की ली। "यह सुनने में तो बहुत प्रभावशाली लगता है, देव, पर वास्तव में कितने अलग-अलग व्यक्तियों ने ये खाते खोले हैं?"
 
@@ -51,6 +60,11 @@ lang: "hi"
 
 ये मासिक विवरण नए खुले कुल खातों और संचयी योग को दर्शाते हैं। बंद किए गए खातों को घटाया तो जाता है, किंतु निष्क्रिय या शून्य-शेष वाले खाते बही-खाते में अनिश्चित काल तक बने रहते हैं, जब तक कि कोई निवेशक औपचारिक रूप से शुल्क देकर खाता बंद करने का आवेदन न करे। इसके विपरीत, शेयर बाज़ार पिछले बारह महीनों में कम से कम एक बार सौदा करने वाले यूनिक क्लाइंट कोड (UCC) के आधार पर सक्रिय ग्राहकों की संख्या बताते हैं, जो खुदरा निवेशकों की वास्तविक भागीदारी का अधिक सटीक चित्र प्रस्तुत करता है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/demat-accounts-vs-investors.hi.svg" alt="डीमैट खाते निवेशक नहीं होते: दोहरे खाते, निष्क्रिय खाते और सक्रिय उपयोगकर्ता" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>कुल डीमैट खाते किस प्रकार घटकर वास्तविक सक्रिय बाज़ार प्रतिभागियों तक सीमित रह जाते हैं।</figcaption>
+</figure>
+
 - **संचयी निष्क्रियता।** डीमैट खातों की संख्या कभी तीव्रता से घटती नहीं दिखती, क्योंकि किसी ऐप पर खाता खोलना पाँच मिनट का काम है, किंतु उसे औपचारिक रूप से बंद करने के लिए शेष राशि का निपटान और हस्ताक्षरित आवेदन देना पड़ता है।
 - **ऐप बदलने से होने वाली कृत्रिम वृद्धि।** पुराने फुल-सर्विस ब्रोकर से कम लागत वाले डिस्काउंट ब्रोकर पर जाने वाला सक्रिय निवेशक एक नया खाता तो जोड़ देता है, पर देश में कोई नया निवेशक नहीं जुड़ता।
 - **शून्य-शेष वाली निष्क्रियता।** केवल किसी आरंभिक सार्वजनिक निर्गम (IPO) के लिए खोले गए लाखों खाते शेयर बिक जाने या आवंटन न मिलने के बाद पूरी तरह खाली पड़े रहते हैं।
@@ -61,34 +75,3 @@ lang: "hi"
 जब कोई शीर्षक रिकॉर्ड डीमैट वृद्धि का उत्सव मनाता है, तो क्या आप केवल खातों को देख रहे हैं, वास्तविक नागरिकों को, या सक्रिय कारोबारियों को?
 
 यद्यपि डीमैट खातों की संख्या यह दिखाती है कि मंच कितनी सरलता से नए उपयोगकर्ताओं को जोड़ सकते हैं, किंतु वे यह नहीं बता सकते कि कितने परिवारों की बाज़ार में सार्थक पूँजी लगी है या क्या नए उपयोगकर्ता पहली मंदी के बाद भी टिके रहेंगे।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">The Investor Participation Funnel</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">कुल डीमैट खाते</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">सभी ब्रोकरों के माध्यम से</tspan><tspan x="148.5" dy="17.6">NSDL या CDSL में पंजीकृत</tspan><tspan x="148.5" dy="17.6">प्रत्येक खाता।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">अलग-अलग PAN</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">जब एक ही व्यक्ति के कई</tspan><tspan x="369.5" dy="17.6">ब्रोकरों के पास खाते होते हैं, तो</tspan><tspan x="369.5" dy="17.6">दोहरे खाते हटा दिए जाते हैं।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">पूँजी युक्त खाते</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">ऐसे खाते जिनमें शेयर, ETF या</tspan><tspan x="590.5" dy="17.6">ऋणपत्रों की गैर-शून्य शेष राशि</tspan><tspan x="590.5" dy="17.6">मौजूद है।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">सक्रिय कारोबारी खाते</tspan><tspan x="811.5" dy="20.5">(NSE/BSE UCC)</tspan></text>
-  <text x="811.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">ऐसे खाते जिनमें पिछले 12 महीनों</tspan><tspan x="811.5" dy="17.6">में कम से कम एक लेन-देन</tspan><tspan x="811.5" dy="17.6">निष्पादित किया गया हो।</tspan></text>
-</svg>
-
-*कुल डीमैट खाते किस प्रकार घटकर वास्तविक सक्रिय बाज़ार प्रतिभागियों तक सीमित रह जाते हैं।*

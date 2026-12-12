@@ -3,9 +3,16 @@ title: "विनिमय दर 101: मुद्रा जोड़े को
 slug: "exchange-rates-101"
 description: "USD/INR का क्या अर्थ है, बढ़ता भाव रुपये की दुर्बलता क्यों दर्शाता है, और अंतर-बैंक बाजार में माँग और आपूर्ति मिलकर यह दर कैसे निश्चित करते हैं।"
 lang: "hi"
+track: "Economy and Regulation Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Reading USD/INR Quotes", "Rupee Appreciation vs Depreciation", "How Currency Exchange Rates Move"]
 ---
 
 # विनिमय दर 101: मुद्रा जोड़े को कैसे समझें
+
+*इस मार्गदर्शिका के अंत तक, आप समझ सकेंगे कि USD/INR जैसे मुद्रा जोड़े को कैसे पढ़ा जाए, बढ़ता हुआ भाव रुपये की कमजोरी क्यों दर्शाता है, और बाज़ार इस विनिमय दर को किस प्रकार निर्धारित करता है।*
 
 देव विदेश से आए एक सॉफ्टवेयर बिल का भुगतान करते हुए सिर उठाता है। "USD/INR 82 से बढ़कर 84 हो गया (*केवल उदाहरण के लिए*)," वह मीरा से कहता है। "संख्या बढ़ गई है, तो इसका अर्थ है कि रुपया दृढ़ हुआ है, ठीक है ना?"
 
@@ -64,6 +71,11 @@ lang: "hi"
 
 इस अंतर को समझना विदेशी बैंक खातों के विवरण में अप्रत्याशित झटकों से बचाता है। जब आप बाज़ार में कोई बदलाव न होने पर भी मुद्रा को एक रूप से दूसरे रूप में और फिर वापस बदलते हैं, तो केवल इस खरीद-बिक्री के अंतर की लागत के कारण ही आपके पास कम रुपये बचते हैं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/exchange-rates-101.hi.svg" alt="विनिमय दर 101: मुद्रा जोड़े को कैसे समझें" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>USD/INR के भाव में, दर बढ़ने का अर्थ है प्रत्येक डॉलर के लिए अधिक रुपये चुकाना, जबकि दर घटने का अर्थ है कम रुपये चुकाना (*केवल उदाहरण के लिए*)।</figcaption>
+</figure>
+
 - **मुद्रा के मूल्यह्रास को आर्थिक कमजोरी मान लेना।** कमजोर मुद्रा आयात और विदेश यात्रा को महँगा बना देती है, किंतु यह घरेलू निर्यात को विदेशों में सस्ता और प्रतिस्पर्धी बना देती है। दृढ़ मुद्रा इसके विपरीत प्रभाव डालती है।
 - **थोक स्क्रीन दरों को खुदरा विनिमय मूल्यों के साथ मिला देना।** स्क्रीन पर दिखने वाली दर अंतर-बैंक औसत होती है। खुदरा ग्राहक अतिरिक्त अंतर, कार्ड शुल्क या प्रेषण कमीशन के रूप में अधिक लागत चुकाते हैं।
 - **मुद्रा जोड़े के केवल एक पहलू पर ध्यान देना।** जब USD/INR में उतार-चढ़ाव आता है, तो यह बदलाव घरेलू मुद्रास्फीति, अमेरिकी ब्याज दरों में बदलाव या डॉलर की व्यापक वैश्विक माँग के कारण हो सकता है।
@@ -78,21 +90,3 @@ lang: "hi"
 जब किसी मुद्रा का भाव बदलता है, तो आधार स्थान पर कौन सी मुद्रा है, और इसके लिए अधिक भुगतान किसे करना पड़ रहा है?
 
 विनिमय दर राष्ट्रीय समृद्धि का कोई सीधा अंक-पत्र होने के बजाय सीमा-पार व्यापार और पूँजी प्रवाह के संतुलन को दर्शाती है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">USD/INR के 82 से 84 होने पर $100 की खरीद पर प्रभाव</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="145.0" width="110.0" height="287.0" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="133.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">8200</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">USD/INR = 82 पर</tspan></text>
-  <rect x="425.0" y="138.0" width="110.0" height="294.0" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="126.0" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">8400</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">USD/INR = 84 पर</tspan></text>
-  <rect x="710.3" y="152.0" width="110.0" height="280.0" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="140.0" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">8000</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">USD/INR = 80 पर</tspan></text>
-</svg>
-
-*USD/INR के भाव में, दर बढ़ने का अर्थ है प्रत्येक डॉलर के लिए अधिक रुपये चुकाना, जबकि दर घटने का अर्थ है कम रुपये चुकाना (*केवल उदाहरण के लिए*)।*

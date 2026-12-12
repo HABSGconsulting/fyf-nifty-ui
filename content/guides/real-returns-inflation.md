@@ -2,13 +2,14 @@
 title: "Real Returns: What Inflation Does to ₹1 Lakh"
 slug: "real-returns-inflation"
 description: "The difference between money growing and money buying more, how Indian CPI inflation compounds over a decade, and how to work out a real return."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/real-returns-inflation/"
 track: "Returns & Compounding"
-terminal_section: "Trailing Returns"
-terminal_anchor: "/#returnsGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "core"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#returnsGrid"
+terminal_section: "Trailing Returns"
 prerequisites: ["percent-percentage-points-basis-points", "time-value-of-money", "what-is-inflation"]
 also_covers: ["Inflation-Adjusted Returns", "Purchasing Power Erosion", "Nominal vs Real Wealth"]
 ---
@@ -35,12 +36,10 @@ If prices rise 5% in a year, ₹1 lakh needs to become ₹1.05 lakh just to buy 
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How 10 years of compounding inflation reshapes ₹1 lakh at different growth rates (illustrative).</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/real-returns-inflation.en.svg" alt="Formula showing real return equals nominal return of 6% minus inflation of 5% resulting in 1% real return." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Real return approximates nominal return minus inflation</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## What Ten Years of CPI Did to ₹1 Lakh
 
@@ -111,8 +110,3 @@ Her father pauses. "So what is it safe from?" Anaya smiles. "From the rupee amou
 
 - **Related Guides:** [How to Read a Return: Absolute, CAGR and XIRR](/guides/absolute-cagr-xirr/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/)
 - **Glossary Terms:** [Inflation](/glossary/#inflation) · [CPI](/glossary/#cpi) · [Real Return](/glossary/#real-return)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/real-returns-inflation.en.svg" alt="Formula showing real return equals nominal return of 6% minus inflation of 5% resulting in 1% real return." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Real return approximates nominal return minus inflation</figcaption>
-</figure>

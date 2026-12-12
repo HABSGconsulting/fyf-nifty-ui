@@ -3,6 +3,11 @@ title: "Simple vs Compound Interest"
 slug: "simple-vs-compound-interest"
 description: "Why interest on interest reshapes long horizons, how compound growth separates from a flat line, and how to spot which arithmetic governs your money."
 lang: "en"
+track: "Numbers and the Maths of Money"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Power of Compounding", "Interest on Interest", "FD vs Compounded Growth"]
 ---
 
 # Simple vs Compound Interest
@@ -55,6 +60,11 @@ Over long horizons, however, the slope steepens dramatically. By Year 20, our si
 
 *For the curious: the simple interest formula is linear: Principal × (1 + rate × time). The compound formula is exponential: Principal × (1 + rate)^time. A straight line can never keep up with an exponent once time expands.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/simple-vs-compound-interest.en.svg" alt="Comparison of wealth accumulation between 8% simple interest and 8% compound interest over 30 years starting with 1 lakh rupees." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Growth of ₹1 Lakh invested at 8% annual return</figcaption>
+</figure>
+
 - **Withdrawn payouts kill the curve.** If you set up an automated monthly or yearly dividend payout from an investment to spend, your money drops back down to simple interest mechanics.
 - **Compounding frequency is secondary to horizon.** While quarterly or daily compounding gives a slightly higher effective yield than annual compounding, time spent invested matters far more than whether interest is credited monthly or quarterly.
 - **Inflation compounds in reverse.** Just as interest compounds on your assets, everyday price increases compound against your purchasing power, quietly raising the cost of living by multiplying previous peaks.
@@ -65,8 +75,3 @@ Dev stares at the figures on Meera's tablet. "So 8% wasn't the whole sentence. T
 When evaluating an interest rate, are past earnings being pulled out or left inside to earn again?
 
 Compounding creates dramatic mathematical divergence over long periods, but it requires patience and uninterrupted reinvestment that daily life frequently tempts people to disrupt.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/simple-vs-compound-interest.en.svg" alt="Comparison of wealth accumulation between 8% simple interest and 8% compound interest over 30 years starting with 1 lakh rupees." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Growth of ₹1 Lakh invested at 8% annual return</figcaption>
-</figure>

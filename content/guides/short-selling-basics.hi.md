@@ -3,9 +3,16 @@ title: "शॉर्ट सेलिंग और शॉर्ट स्थि�
 slug: "short-selling-basics"
 description: "खरीदने से पहले बेचने की प्रक्रिया कैसे काम करती है, शेयर उधार लेने या डेरिवेटिव्स के उपयोग का तंत्र, और शॉर्ट सेलिंग में असंतुलित जोखिम क्यों होता है।"
 lang: "hi"
+track: "Derivatives Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Profiting From a Falling Price", "Going Short in Equities & Futures", "Short Squeeze Risk"]
 ---
 
 # शॉर्ट सेलिंग और शॉर्ट स्थिति बनाना
+
+*इस गाइड के अंत तक, आप समझ जाएँगे कि किसी शेयर का भाव गिरने पर कोई ट्रेडर लाभ कैसे कमाता है, व्यवहार में शॉर्ट स्थितियाँ कैसे काम करती हैं, और इसमें हानि की संभावना सामान्य निवेश से अलग क्यों होती है।*
 
 शाम की चाय पर एक टेक पार्क के कैफेटेरिया में देव अपने फोन की स्क्रीन देख रहा है। "इस कंपनी के शेयर आज 10% गिर गए," वह लंबी सांस लेकर कहता है, "सबको हानि हुई होगी।"
 मीरा अपनी चाय का घूंट लेती है। "सबको नहीं। कुछ लोगों ने इसके गिरने पर ही मुनाफा कमाया है।"
@@ -50,6 +57,11 @@ lang: "hi"
 
 *तालिका के आँकड़े केवल उदाहरण के लिए हैं।*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/short-selling-basics.hi.svg" alt="शॉर्ट सेलिंग और शॉर्ट स्थिति बनाना" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>शेयर उधार लेने से लेकर वापस लौटाने तक नकद शॉर्ट स्थिति का चक्र।</figcaption>
+</figure>
+
 - **शॉर्ट स्क्वीज़ का संकट।** यदि भारी मात्रा में शॉर्ट किया गया कोई शेयर बढ़ने लगता है, तो अपनी हानि सीमित करने के लिए शॉर्ट सेलर शेयर खरीदने के लिए दौड़ पड़ते हैं। घबराहट में की गई इस खरीद से भाव और ऊपर चढ़ जाता है, जिससे शेष शॉर्ट सेलर लगातार बढ़ती कीमतों के चक्रव्यूह में फँस जाते हैं।
 - **उधार की लागत और समय पूर्व वापसी।** शेयर उधार लेना निःशुल्क नहीं होता; ऋणदाता ब्याज वसूलते हैं जो प्रतिदिन जुड़ता रहता है, जिससे संभावित लाभ घटता जाता है। इसके अतिरिक्त, ऋणदाता असुविधाजनक समय पर भी अपने शेयर वापस माँग सकता है।
 - **लाभांश की देनदारी।** शॉर्ट सेलर शेयर का वास्तविक स्वामी नहीं होता; उसने इसे उधार लिया होता है। यदि स्थिति खुली रहने के दौरान कंपनी लाभांश घोषित करती है, तो शॉर्ट सेलर को वह लाभांश मूल ऋणदाता को चुकाना पड़ता है।
@@ -62,34 +74,3 @@ lang: "hi"
 यदि यह स्थिति मेरे अनुमान के विपरीत जाती है, तो मुझे अधिकतम कितनी हानि हो सकती है?
 
 शॉर्ट सेलिंग बाज़ार में नकारात्मक समाचारों और उचित मूल्य निर्धारण को दर्शाने की सुविधा देती है, किंतु उधार की लागत, लाभांश के दायित्व, और असीमित हानि का जोखिम इसे सामान्य संपत्ति रखने की तुलना में अत्यधिक दुर्बल बना देते हैं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">शॉर्ट सेलिंग की कार्यप्रणाली</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">एक्सचेंज के ऋण मंच के माध्यम</tspan><tspan x="148.5" dy="17.6">से ऋणदाता से शेयर उधार लें।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">उधार लिए गए शेयरों को खुले</tspan><tspan x="369.5" dy="17.6">बाज़ार में वर्तमान भाव पर</tspan><tspan x="369.5" dy="17.6">बेचें।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">बाज़ार से नए भाव पर शेयरों को</tspan><tspan x="590.5" dy="17.6">वापस खरीदें।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">उधार शुल्क के साथ शेयर ऋणदाता</tspan><tspan x="811.5" dy="17.6">को वापस सौंपें।</tspan></text>
-</svg>
-
-*शेयर उधार लेने से लेकर वापस लौटाने तक नकद शॉर्ट स्थिति का चक्र।*

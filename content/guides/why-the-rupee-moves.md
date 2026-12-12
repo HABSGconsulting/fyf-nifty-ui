@@ -3,6 +3,13 @@ title: "Why the Rupee Moves: Dollar Demand, Oil, Flows and the RBI"
 slug: "why-the-rupee-moves"
 description: "How dollar demand, crude oil bills, foreign capital flows, and RBI interventions shape the USD/INR exchange rate, and why stable does not mean fixed."
 lang: "en"
+track: "Rupee and External Sector"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Currency"
+also_covers: ["USD/INR Exchange Rate Drivers", "RBI Forex Intervention", "Capital Flows and Rupee Volatility"]
 ---
 
 # Why the Rupee Moves: Dollar Demand, Oil, Flows and the RBI
@@ -59,6 +66,11 @@ When sudden panics cause dollar shortages and threaten sharp rupee falls, the RB
 
 This benchmark is not an opinion survey. It is derived from actual foreign exchange transactions recorded over an observation window across electronic trading platforms used by authorized dealer banks. The calculation trims extreme outliers and weights trades by volume to prevent single erratic orders from distorting the rate.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/why-the-rupee-moves.en.svg" alt="Comparison table showing how crude oil import bills, foreign capital inflows, and global risk-off sentiment impact USD/INR exchange rate." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How market actions shift demand and impact rupee strength</figcaption>
+</figure>
+
 - **A weaker rupee is not automatically bad.** While importers and travelers face higher costs, domestic exporters and workers receiving foreign remittances earn more rupees for every dollar received.
 - **Dollar strength vs rupee weakness.** The rupee may fall against the dollar simply because the US dollar strengthened against all global currencies, even while the rupee appreciated against the euro or yen.
 - **Stable daily prices hide building pressure.** When reserves are deployed to cushion volatility, market participants may mistake calm on the screen for an absence of external imbalances.
@@ -71,8 +83,3 @@ Priya looks at the calculator. "A higher number means a cheaper rupee, not a bro
 When USD/INR moves, did the rupee change on domestic fundamentals, or did the dollar move against every major currency in the world?
 
 An exchange rate is an open auction clearing trade between two economies, yet it cannot predict international commodity shifts, nor can central bank reserves defy structural trade realities indefinitely.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/why-the-rupee-moves.en.svg" alt="Comparison table showing how crude oil import bills, foreign capital inflows, and global risk-off sentiment impact USD/INR exchange rate." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How market actions shift demand and impact rupee strength</figcaption>
-</figure>

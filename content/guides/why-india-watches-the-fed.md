@@ -3,6 +3,13 @@ title: "Why India Watches the US Fed"
 slug: "why-india-watches-the-fed"
 description: "How US Federal Reserve interest rate decisions travel through global capital flows, foreign exchange rates, and domestic bond yields to reach Indian markets."
 lang: "en"
+track: "Global Context"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Global context"
+also_covers: ["US Federal Reserve Rate Decisions", "FOMC Impact on Indian Flows & Rupee", "Global Liquidity Spillovers"]
 ---
 
 # Why India Watches the US Fed
@@ -51,6 +58,11 @@ The net buffer drops from 2.7 to 0.7 percentage points (2.7 − 2.0). If an over
 
 **The target rate is set by the twelve-member Federal Open Market Committee (FOMC) inside the US Federal Reserve System.** It meets eight times a year, roughly every six weeks, issuing a policy statement and interest rate target corridor, with quarterly economic projections.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/why-india-watches-the-fed.en.svg" alt="Flowchart showing three channels: currency pressure, yield spread compression, and RBI monetary policy leeway." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Three main transmission channels from Washington to Mumbai</figcaption>
+</figure>
+
 - **Mechanical lockstep.** The RBI does not automatically mirror the Fed. India's large foreign exchange reserves, domestic retail savings, and internal inflation dynamics give domestic policymakers room to pause even if the Fed hikes.
 - **Directional equity traps.** A US rate hike does not guarantee an immediate fall in Indian equities. If the Fed raises rates because the global economy is expanding rapidly, Indian export revenues and broad corporate earnings may benefit enough to offset higher discount rates.
 - **Ignoring currency hedging costs.** Quoting raw yield spreads alone misleads because large foreign funds routinely hedge currency fluctuations through forward contracts. When hedging costs surge, a wide nominal yield gap can vanish completely.
@@ -61,34 +73,3 @@ Divya clears her tray. "So when the Fed tightens, the dollar gets heavier, the s
 When US rates change, is the domestic market reacting to capital flight, currency depreciation, or imported domestic inflation?
 
 Tracking the US Federal Reserve explains global liquidity currents, but it cannot predict how domestic growth, internal savings, and local corporate earnings will ultimately balance those foreign pressures.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Fed Rate Transmission to India</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">Fed Alters Target</tspan><tspan x="148.5" dy="20.5">Rate</tspan></text>
-  <text x="148.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">The FOMC adjusts its</tspan><tspan x="148.5" dy="17.6">benchmark corridor,</tspan><tspan x="148.5" dy="17.6">changing returns on</tspan><tspan x="148.5" dy="17.6">dollar-denominated asse…</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">Global Yield Spreads</tspan><tspan x="369.5" dy="20.5">Shift</tspan></text>
-  <text x="369.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">The yield cushion between</tspan><tspan x="369.5" dy="17.6">Indian and US sovereign</tspan><tspan x="369.5" dy="17.6">debt widens or narrows</tspan><tspan x="369.5" dy="17.6">accordingly.</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">Portfolio Flows</tspan><tspan x="590.5" dy="20.5">Rebalance</tspan></text>
-  <text x="590.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">Foreign institutional</tspan><tspan x="590.5" dy="17.6">capital reallocates</tspan><tspan x="590.5" dy="17.6">between emerging market</tspan><tspan x="590.5" dy="17.6">debt and US paper.</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">Currency &amp; Domestic</tspan><tspan x="811.5" dy="20.5">Policy Move</tspan></text>
-  <text x="811.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">Exchange rate pressure</tspan><tspan x="811.5" dy="17.6">and imported price</tspan><tspan x="811.5" dy="17.6">changes alter the RBI&#x27;s</tspan><tspan x="811.5" dy="17.6">domestic policy le…</tspan></text>
-</svg>
-
-*How a US Federal Reserve rate adjustment transmits through global capital markets to domestic Indian yields and exchange rates.*

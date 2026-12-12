@@ -79,9 +79,9 @@
   </header>
   <main>
     <article class="duck-prose">
-          <span class="duck-kicker">Economy · Foundations</span>
+          <span class="duck-kicker">Concepts · Statistics for Market Data</span>
           <h1>Samples, Windows and Overlap: How Much History Is Enough?</h1>
-          
+          <p class="gd-also-covers"><strong>Also covers:</strong> Sample Size &amp; Start-Date Bias · Overlapping Data Windows · How Much Market History Is Enough</p>
           <div class="duck-meta">
             <span>View live: <a href="/">Live View</a></span>
             <span>·</span>
@@ -113,6 +113,10 @@
 <h2>Start-Date and End-Date Bias</h2>
 <p><strong>A point-to-point comparison is held hostage by the mood of its two boundary days.</strong> If a researcher measures a 10-year equity return starting on the exact trough of a major market panic and ending at the euphoric peak of an economic expansion, the annualized return looks stellar.</p>
 <p>Shift the start date backward by just four months into the prior peak, and the calculated return can collapse by several percentage points. This is start-date bias. Whenever someone presents a neat table showing that an asset delivered a specific return over five or ten years, ask what happens if you move the start date six months forward or back. If the conclusion changes drastically, the finding was an accident of the calendar, not a reliable property of the asset.</p>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/samples-windows-overlap.en.svg" alt="Comparison of 3 truly independent periods versus 121 overlapping rolling windows from 15 years of data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>15 years of monthly data for a 5-year investment period</figcaption>
+</figure>
 <ul>
 <li><strong>False statistical significance.</strong> Generating 500 overlapping windows does not provide the statistical confidence of 500 independent trials; the standard errors are heavily underestimated.</li>
 <li><strong>Regime blindness.</strong> If a 20-year sample took place entirely within a global falling-interest-rate environment, all 180 rolling five-year windows inside it share that single structural tailwind.</li>
@@ -124,10 +128,6 @@
 <p>Devansh closes the backtest tab. "So 121 rolling passes test my entry timing, but only more decades can test the strategy."</p>
 <p>When a chart boasts hundreds of rolling windows, how many completely separate, non-overlapping periods did the data actually live through?</p>
 <p>Rolling windows reveal how much your results depend on the luck of your start month, but they cannot manufacture new market history or turn a single fifteen-year economic cycle into dozens of independent trials.</p>
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/samples-windows-overlap.en.svg" alt="Comparison of 3 truly independent periods versus 121 overlapping rolling windows from 15 years of data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>15 years of monthly data for a 5-year investment period</figcaption>
-</figure>
           <div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">Where this is used</div><div class="gd-pill-row"><a class="gd-pill" href="/guides/rolling-returns-and-sip-xirr/">Why Rolling Returns and SIP XIRR Give a Fuller Picture</a><a class="gd-pill" href="/guides/cost-of-missing-best-days/">Why the Best and Worst Market Days Often Cluster Together</a><a class="gd-pill" href="/guides/reading-historical-ranges/">Reading Historical Ranges Without Turning Them Into Forecasts</a><a class="gd-pill" href="/guides/rsi-tail-days-streaks-weekdays/">RSI, Tail Days, Streaks and Weekday Claims</a></div></div>
           
         </article>

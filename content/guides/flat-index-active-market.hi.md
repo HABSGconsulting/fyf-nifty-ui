@@ -2,14 +2,14 @@
 title: "समतल सूचकांक, सक्रिय बाज़ार"
 slug: "flat-index-active-market"
 description: "एक समतल निफ्टी के नीचे विपरीत क्षेत्रीय चालें कैसे छिप सकती हैं, और बाज़ार का सार पढ़ते समय 'व्यापकता' (Breadth) का क्या अर्थ होता है।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/flat-index-active-market/"
 lang: "hi"
+canonical: "https://markets.fundyourfreedom.in/hi/guides/flat-index-active-market/"
 track: "Market Structure"
-terminal_section: "सेक्टर पल्स"
-terminal_anchor: "/#sectorPanel"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#sectorPanel"
+terminal_section: "सेक्टर पल्स"
 prerequisites: ["what-is-nifty-50"]
 also_covers: ["Sector Rotation Inside NIFTY 50", "Market Breadth vs Index Level", "Index Divergence"]
 ---
@@ -36,12 +36,9 @@ also_covers: ["Sector Rotation Inside NIFTY 50", "Market Breadth vs Index Level"
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">कैसे विपरीत क्षेत्रीय योगदान एक-दूसरे को संतुलित कर मुख्य सूचकांक को 0.00% पर समतल छोड़ देते हैं।</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/flat-index-active-market.hi.svg" alt="समतल सूचकांक, सक्रिय बाज़ार" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## विपरीत चालें कैसे एक-दूसरे को काटती हैं
 
@@ -115,8 +112,3 @@ also_covers: ["Sector Rotation Inside NIFTY 50", "Market Breadth vs Index Level"
 
 - **संबंधित मार्गदर्शिकाएँ:** [निफ्टी 50 वास्तव में क्या है](/hi/guides/what-is-nifty-50/) · [बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं](/hi/guides/cost-of-missing-best-days/)
 - **शब्दकोश पद:** [सूचकांक भार](/hi/glossary/#index-weight) · [बाजार व्यापकता](/hi/glossary/#market-breadth) · [मुक्त-प्रवाह](/hi/glossary/#free-float)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/flat-index-active-market.hi.svg" alt="बार चार्ट जो दिखाता है कि समतल निफ्टी 50 के 0.11 प्रतिशत के मुकाबले IT 1.5 प्रतिशत चढ़ा और FMCG 0.9 प्रतिशत गिरा।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>9 दिसंबर 2026 को विपरीत क्षेत्रीय चालों ने निफ्टी को लगभग अपरिवर्तित रखा</figcaption>
-</figure>

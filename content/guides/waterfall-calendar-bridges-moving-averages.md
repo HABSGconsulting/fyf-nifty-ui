@@ -2,13 +2,14 @@
 title: "How to Read the Waterfall Calendar, Bridges and Moving Averages"
 slug: "waterfall-calendar-bridges-moving-averages"
 description: "How to read a waterfall calendar and its bridges, why the step after a weekend can look big, and why a 200-day moving average looks almost flat inside a 30-day window."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/waterfall-calendar-bridges-moving-averages/"
 track: "Charts"
-terminal_section: "Waterfall Calendar"
-terminal_anchor: "/#waterfallWrap"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#waterfallWrap"
+terminal_section: "Waterfall Calendar"
 prerequisites: ["average-median-mode", "reading-charts-axes-scales"]
 also_covers: ["200-Day Moving Average (SMA 200)", "Weekend Price Gaps", "Monthly Return Waterfall Charts"]
 ---
@@ -35,12 +36,10 @@ A bridge is a reminder that adjacent bars are not equal lengths of calendar time
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How a waterfall calendar bridges non-trading days, and why a 200-day average moves slowly: each new session replaces just 1/200th of the calculation.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/waterfall-calendar-bridges-moving-averages.en.svg" alt="Anatomy of waterfall steps showing daily returns, weekend bridges across non-trading days, and the slow-moving 200-day average line." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How non-trading bridges and long moving averages work together</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Steps Add Up
 
@@ -127,8 +126,3 @@ Neel looks again. The Monday bar is one step across a weekend bridge. The flat l
 
 - **Related Guides:** [A Flat Index, an Active Market](/guides/flat-index-active-market/) · [Reading Historical Ranges Without Turning Them Into Forecasts](/guides/reading-historical-ranges/)
 - **Glossary Terms:** [Close-to-Close Step](/glossary/#close-to-close) · [Simple Moving Average](/glossary/#sma) · [Weekend Bridge](/glossary/#bridge)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/waterfall-calendar-bridges-moving-averages.en.svg" alt="Anatomy of waterfall steps showing daily returns, weekend bridges across non-trading days, and the slow-moving 200-day average line." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How non-trading bridges and long moving averages work together</figcaption>
-</figure>

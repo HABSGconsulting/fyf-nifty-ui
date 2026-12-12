@@ -3,6 +3,13 @@ title: "SIP Registrations and Stoppages: Reading the Churn Behind the Headline"
 slug: "sip-registrations-and-stoppages"
 description: "How new registrations, closures and active accounts fit together, what the SIP stoppage ratio measures, and how to read churn behind monthly headlines."
 lang: "en"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "SIP and AUM"
+also_covers: ["SIP Stoppage Ratio Explained", "New SIP Registrations vs Discontinuations", "SIP Churn in Mutual Funds"]
 ---
 
 # SIP Registrations and Stoppages: Reading the Churn Behind the Headline
@@ -60,6 +67,11 @@ These monthly releases separate gross contributions (total rupee amount collecte
 
 Conversely, when existing long-term investors run periodic step-up SIPs that raise contributions by 10% each year, total rupee inflows can climb even while the stoppage ratio remains elevated. Checking both account churn and gross monthly contribution prevents one metric from distorting your view of overall industry momentum.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sip-registrations-and-stoppages.en.svg" alt="Comparison of SIP stoppage ratio across calm, volatile, and slump market conditions." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Discontinuations as a percentage of new monthly registrations</figcaption>
+</figure>
+
 - **Folio counts are not unique investors.** An individual investor often runs five separate monthly SIPs across different schemes or fund houses. If they cancel three and start two, the data logs three discontinuations and two registrations, even though zero new people entered or left the market.
 - **Maturities are mixed with panic exits.** AMFI categorises scheduled mandate expirations together with voluntary early cancellations. A ten-year disciplined SIP reaching its planned finish date looks identical on the ledger to an anxious saver pulling the plug after two months.
 - **Pause features distort the cycle.** Many fund platforms offer temporary pause facilities lasting two to three months. A paused SIP does not show up as a formal discontinuation immediately, postponing the true reflection of investor hesitance until automatic cancellation rules bite.
@@ -71,8 +83,3 @@ Priya smiles. "The faucet looks impressive, but you always have to check the dra
 When a headline highlights record new SIP registrations, what proportion of those additions merely replaced closed or expired mandates?
 
 While tracking the stoppage ratio reveals whether mutual fund momentum stems from sticky habits or constant marketing turnover, these aggregate account flows cannot tell you whether individual investors stopped to book profits, rebalance portfolios, or cut losses in panic.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/sip-registrations-and-stoppages.en.svg" alt="Comparison of SIP stoppage ratio in calm, volatile, and prolonged slump market scenarios" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Discontinuations as a percentage of new registrations</figcaption>
-</figure>

@@ -3,6 +3,11 @@ title: "Exchange Rates 101: Reading a Currency Pair"
 slug: "exchange-rates-101"
 description: "What USD/INR means, why a rising quote reflects a weaker rupee, and how supply and demand in the interbank market set the rate."
 lang: "en"
+track: "Economy and Regulation Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Reading USD/INR Quotes", "Rupee Appreciation vs Depreciation", "How Currency Exchange Rates Move"]
 ---
 
 # Exchange Rates 101: Reading a Currency Pair
@@ -66,6 +71,11 @@ The *bid* is what the dealer pays you when you sell foreign currency. The *ask* 
 
 Knowing this spread prevents surprises on foreign bank statements. When you convert money back and forth without any market move, the round-trip cost from the spread alone leaves you with fewer rupees.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/exchange-rates-101.en.svg" alt="Anatomy diagram explaining base currency USD, quote currency INR, and the quoted price showing rupees needed for one dollar." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How to interpret the base and quote currency in an exchange rate</figcaption>
+</figure>
+
 - **Equating currency depreciation with economic weakness.** A weaker currency makes imports and foreign travel pricier, but it makes domestic exports cheaper and more competitive overseas. A stronger currency does the reverse.
 - **Confusing wholesale ticker rates with retail exchange prices.** The screen rate is the interbank average. Retail customers pay an additional margin through markups, card fees, or remittance commissions.
 - **Focusing on only one side of the pair.** When USD/INR moves, the shift can stem from domestic inflation, changes in US interest rates, or broad global dollar demand.
@@ -80,10 +90,3 @@ Dev smiles. "A bigger number on the screen, but less purchasing power in my acco
 When a currency quote moves, which currency sits in the base position, and who pays more for it?
 
 An exchange rate reflects the balance of cross-border trade and capital flows rather than a single scorecard of national prosperity.
-
-illustration only*).*
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/exchange-rates-101.en.svg" alt="Anatomy diagram explaining base currency USD, quote currency INR, and the quoted price showing rupees needed for one dollar." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How to interpret the base and quote currency in an exchange rate</figcaption>
-</figure>

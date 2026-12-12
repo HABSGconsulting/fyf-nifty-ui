@@ -2,14 +2,14 @@
 title: "वास्तविक प्रतिफल: महँगाई ₹1 लाख के साथ क्या करती है"
 slug: "real-returns-inflation"
 description: "पैसा बढ़ने और अधिक वस्तुएँ खरीद पाने में अंतर, एक दशक में भारतीय CPI महँगाई का चक्रवृद्धि प्रभाव, और वास्तविक प्रतिफल कैसे निकालें।"
-canonical: "https://markets.fundyourfreedom.in/hi/guides/real-returns-inflation/"
 lang: "hi"
+canonical: "https://markets.fundyourfreedom.in/hi/guides/real-returns-inflation/"
 track: "Returns & Compounding"
-terminal_section: "पिछले प्रतिफल"
-terminal_anchor: "/#returnsGrid"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "core"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#returnsGrid"
+terminal_section: "पिछले प्रतिफल"
 prerequisites: ["percent-percentage-points-basis-points", "time-value-of-money", "what-is-inflation"]
 also_covers: ["Inflation-Adjusted Returns", "Purchasing Power Erosion", "Nominal vs Real Wealth"]
 ---
@@ -36,12 +36,9 @@ also_covers: ["Inflation-Adjusted Returns", "Purchasing Power Erosion", "Nominal
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">10 वर्षों की चक्रवृद्धि महँगाई विभिन्न वृद्धि दरों पर ₹1 लाख के मूल्य को कैसे बदलती है (चित्रांकन मात्र)।</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/real-returns-inflation.hi.svg" alt="वास्तविक प्रतिफल: महँगाई ₹1 लाख के साथ क्या करती है" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## दस वर्षों के CPI ने ₹1 लाख के साथ क्या किया
 
@@ -113,8 +110,3 @@ also_covers: ["Inflation-Adjusted Returns", "Purchasing Power Erosion", "Nominal
 
 - **संबंधित मार्गदर्शिकाएँ:** [प्रतिफल कैसे पढ़ें: पूर्ण प्रतिफल, CAGR और XIRR](/hi/guides/absolute-cagr-xirr/) · [प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल](/hi/guides/price-index-vs-tri-dividend-yield/)
 - **शब्दकोश पद:** [महँगाई](/hi/glossary/#inflation) · [CPI](/hi/glossary/#cpi) · [वास्तविक प्रतिफल](/hi/glossary/#real-return)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/real-returns-inflation.hi.svg" alt="सूत्र दर्शाता है कि 6% सामान्य प्रतिफल में से 5% महँगाई घटाने पर वास्तविक प्रतिफल लगभग 1% आता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>वास्तविक प्रतिफल ≈ सामान्य प्रतिफल − महँगाई दर</figcaption>
-</figure>

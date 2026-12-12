@@ -3,9 +3,18 @@ title: "खाद्य मूल्य और मानसून: सब्ज�
 slug: "food-inflation-and-monsoon"
 description: "मानसून की वर्षा और फ़सल आपूर्ति के झटके जल्द खराब होने वाले खाद्य पदार्थों के मूल्यों को कैसे प्रभावित करते हैं, और सीपीआई में भोजन का बड़ा भार मुख्य मुद्रास्फीति को क्यों संचालित करता है।"
 lang: "hi"
+track: "Inflation"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "मुद्रास्फीति और खाद्य भार"
+also_covers: ["Vegetable & Crop Price Shocks", "Food Weight in India CPI Basket", "Monsoon Impact on Inflation"]
 ---
 
 # खाद्य मूल्य और मानसून: सब्ज़ियाँ मुख्य मुद्रास्फीति को क्यों हिला देती हैं
+
+*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि विलंबित मानसून राष्ट्रीय मुद्रास्फीति को कैसे प्रभावित कर सकता है, भोजन का भार मुख्य सूचकांक को कैसे रूप देता है, और फ़सलों के अस्थायी उछाल को अंतर्निहित मूल्य प्रवृत्तियों से कैसे अलग किया जाता है।*
 
 प्रिया रसोई के पटल पर टमाटर और हरी मिर्च निकाल रही है। उसका भाई देव अपने टैबलेट से आँखें उठाकर देखता है। "इस महीने मुख्य मुद्रास्फीति फिर से उछल गई," वह कहता है। प्रिया सब्ज़ियों के बिल को देखकर माथा सिकोड़ती है। "थैले की हर चीज़ तीन सप्ताह में दोगुनी हो गई, जबकि हमारा किराया और फ़ोन का बिल जस का तस स्थिर रहा।"
 
@@ -56,6 +65,11 @@ MoSPI पिछले महीने के लिए प्रत्येक 
 
 *जिज्ञासु पाठकों के लिए: केंद्रीय बैंक प्रायः "कोर मुद्रास्फीति" पर दृष्टि रखते हैं—जिसमें से अत्यधिक उतार-चढ़ाव वाले भोजन और ईंधन घटकों को हटा दिया जाता है—ताकि यह देखा जा सके कि क्या अंतर्निहित औद्योगिक माँग और पारिश्रमिक बढ़ रहे हैं।*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/food-inflation-and-monsoon.hi.svg" alt="खाद्य मूल्य और मानसून: सब्ज़ियाँ मुख्य मुद्रास्फीति को क्यों हिला देती हैं" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>टोकरी का भार खाद्य मूल्य के झटकों को मुख्य मुद्रास्फीति के बदलावों में कैसे बड़ा बना देता है (केवल समझने के उद्देश्य से)।</figcaption>
+</figure>
+
 - **अस्थिरता को क्रय शक्ति का स्थायी ह्रास मान लेना।** सब्ज़ियों के मूल्यों में तीव्र उछाल एक अस्थायी आपूर्ति झटके को दर्शाता है, न कि मुद्रा की क्रय शक्ति में कोई स्थायी गिरावट।
 - **राष्ट्रीय औसत का क्षेत्रीय मानसून को छिपा देना।** वर्षा सभी राज्यों में समान रूप से नहीं होती। मुख्य खाद्य सूचकांक अधिशेष उत्पादन वाले क्षेत्रों और बाढ़-प्रभावित कमी वाले क्षेत्रों का औसत निकालता है, जिससे स्थानीय विषमताएँ छिप जाती हैं।
 - **आधार प्रभाव का कृत्रिम राहत दिखाना।** जब एक वर्ष में खाद्य मूल्य बहुत बढ़ जाते हैं और अगले वर्ष भी उच्च बने रहते हैं, तो वार्षिक मुद्रास्फीति शून्य हो जाती है, भले ही पूर्ण रुपयों में किराने का सामान महँगा ही बना रहे।
@@ -66,20 +80,3 @@ MoSPI पिछले महीने के लिए प्रत्येक 
 जब वर्षा वाले महीने के बाद मुख्य मुद्रास्फीति उछलती है, तो क्या दीर्घकालिक जीवन-यापन की लागत बढ़ गई है, या मानसून ने केवल सब्ज़ियों के ट्रकों को रोक दिया था?
 
 भोजन का भार यह तो स्पष्ट करता है कि अनियमित ऋतु के कारण मुख्य मुद्रास्फीति में अचानक उछाल क्यों आता है, किंतु यह अनुमान नहीं लगा सकता कि आपूर्ति का झटका अगली फ़सल के साथ समाप्त हो जाएगा या व्यापक पारिश्रमिक और परिवहन लागत में फैल जाएगा।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Contribution to Headline Inflation by Component</tspan></text>
-  
-<text x="332.0" y="158.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Food Contribution (45%</tspan><tspan x="332.0" dy="17.9">weight @ +10%)</tspan></text>
-  <rect x="348.0" y="148.7" width="385.7" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="743.7" y="167.7" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="743.7" dy="0.0">4.5</tspan></text>
-  <text x="332.0" y="290.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Non-Food Contribution (55%</tspan><tspan x="332.0" dy="17.9">weight @ +2%)</tspan></text>
-  <rect x="348.0" y="280.0" width="94.3" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="452.3" y="299.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="452.3" dy="0.0">1.1</tspan></text>
-  <text x="332.0" y="430.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">Total Headline Inflation</tspan></text>
-  <rect x="348.0" y="411.3" width="480.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="838.0" y="430.3" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">5.6</tspan></text>
-</svg>
-
-*टोकरी का भार खाद्य मूल्य के झटकों को मुख्य मुद्रास्फीति के बदलावों में कैसे बड़ा बना देता है (केवल समझने के उद्देश्य से)।*

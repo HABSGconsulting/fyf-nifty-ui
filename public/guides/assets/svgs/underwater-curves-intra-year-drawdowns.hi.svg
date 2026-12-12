@@ -1,0 +1,36 @@
+<svg data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:59958344f7a8a13092250971f5258838871442aa0020f8224439496a7bf8c83a" data-template="tradeoff_matrix" data-variant="matrix.columns" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>कैलेंडर वर्ष का रिटर्न बनाम अधिकतम गिरावट</title>
+  <desc>कैलेंडर-वर्ष रिटर्न और शिखर से गिरावट के बीच तुलना जो आरंभ-अंत और बीच के उतार-चढ़ाव का अंतर समझाती है।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">कैलेंडर वर्ष का रिटर्न बनाम अधिकतम गिरावट</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">एक ही निवेश यात्रा को दर्शाने वाले दो अलग-अलग मापदंड</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">शैक्षिक दृश्य • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="left" data-role="matrix-col" fill="none" height="318.0" rx="0.0" stroke="none" width="538.0" x="48.0" y="192.0"/>
+  <line data-ref="left.rule" data-role="matrix-rule" stroke="#0F766E" stroke-width="4.0" x1="48.0" x2="586.0" y1="238.0" y2="238.0"/>
+  <text data-ref="left.heading" data-role="col-heading" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="hi" text-anchor="start" x="48.0" y="224.0">कैलेंडर-वर्ष रिटर्न</text>
+  <circle cx="58.0" cy="289.5" data-ref="l1.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l1" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="295.5">पहले दिन के स्तर की तुलना अंतिम दिन से करता है</text>
+  <circle cx="58.0" cy="348.5" data-ref="l2.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l2" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="354.5">केवल शुरुआत से अंत तक का शुद्ध परिणाम दिखाता है</text>
+  <circle cx="58.0" cy="407.5" data-ref="l3.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l3" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="413.5">उदाहरण: 2020 में Nifty 50 14.9% ऊपर बंद हुआ</text>
+  <circle cx="58.0" cy="466.5" data-ref="l4.dot" data-role="bullet-dot" fill="#0F766E" r="5.0"/>
+  <text data-ref="left.l4" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="74.0" y="472.5">वर्ष के दौरान आई गंभीर गिरावटों को छुपा देता है</text>
+  <rect data-ref="right" data-role="matrix-col" fill="none" height="318.0" rx="0.0" stroke="none" width="538.0" x="614.0" y="192.0"/>
+  <line data-ref="right.rule" data-role="matrix-rule" stroke="#0B4F4A" stroke-width="4.0" x1="614.0" x2="1152.0" y1="238.0" y2="238.0"/>
+  <text data-ref="right.heading" data-role="col-heading" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="hi" text-anchor="start" x="614.0" y="224.0">शिखर से गिरावट (Drawdown)</text>
+  <circle cx="624.0" cy="289.5" data-ref="r1.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r1" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="295.5">शिखर से सबसे निचले बिंदु तक की कमी मापता है</text>
+  <circle cx="624.0" cy="348.5" data-ref="r2.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r2" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="339.6"><tspan x="640.0" y="339.6">बाजार के वास्तविक समय के नुकसान की गहराई</tspan><tspan x="640.0" y="369.4">दिखाता है</tspan></text>
+  <circle cx="624.0" cy="407.5" data-ref="r3.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r3" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="398.6"><tspan x="640.0" y="398.6">उदाहरण: मार्च 2020 में Nifty 50 में 38.4% की</tspan><tspan x="640.0" y="428.4">गिरावट आई</tspan></text>
+  <circle cx="624.0" cy="466.5" data-ref="r4.dot" data-role="bullet-dot" fill="#0B4F4A" r="5.0"/>
+  <text data-ref="right.r4" data-role="col-point" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="640.0" y="457.6"><tspan x="640.0" y="457.6">इक्विटी में निवेश बने रहने के प्रवेश मूल्य को</tspan><tspan x="640.0" y="487.4">दर्शाता है</tspan></text>
+  <line data-role="matrix-divider" stroke="#E4DDD0" stroke-width="2.0" x1="600.0" x2="600.0" y1="202.0" y2="500.0"/>
+</svg>

@@ -3,6 +3,13 @@ title: "How to Read a Data Tile: Latest, Trend and Percentile"
 slug: "how-to-read-a-data-tile"
 description: "What the value, change, percentile rank and interpretation line on an economic dashboard card tell you, and what none of them can predict alone."
 lang: "en"
+track: "Reading Economic Data"
+domain: "data"
+level: "foundation"
+last_reviewed: "2026-12-10"
+terminal_anchor: "/economy/"
+terminal_section: "All tiles"
+also_covers: ["Latest Value, Trend & Percentile", "Reading Economic Dashboard Cards", "Indicator Context vs Signal"]
 ---
 
 # How to Read a Data Tile: Latest, Trend and Percentile
@@ -52,6 +59,11 @@ Without a percentile, raw figures mislead. A reading of 16 in a volatility gauge
 
 This note is an interpretive aid, not a forecasting formula. It synthesises the current state to save you mental arithmetic, helping you see at a glance whether the indicator sits in an extreme zone or near its historical middle.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-to-read-a-data-tile.en.svg" alt="Anatomy diagram showing the four core components of an economic data tile: latest value, delta change, percentile rank, and summary tag." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Four distinct layers packed into a single dashboard card</figcaption>
+</figure>
+
 - **Lags masquerading as present reality.** Economic data arrives on a delay of weeks or months, meaning a tile reflects conditions that were already developing well before the data was published.
 - **Lookback window distortion.** A 90th-percentile reading calculated over an unusually depressed three-year period will look historically extreme even if it represents an ordinary level across a full economic cycle.
 - **Conflating deceleration with decline.** A negative change on a growth or inflation tile shows a smaller upward step, not a reversal into contraction or falling price levels.
@@ -62,34 +74,3 @@ Meera taps the 60th-percentile marker on Dev's screen. "So 5.2% is slightly abov
 When I look at this data tile, am I reading where an indicator was last month, or assuming it tells me what happens next?
 
 A data tile gives you clean historical coordinates—level, direction, and relative standing—but it cannot predict turning points, policy shifts, or unexpected supply shocks.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">The Anatomy of a Data Tile</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">Step 1</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">The snapshot: Where the</tspan><tspan x="148.5" dy="17.6">metric stood at the end of</tspan><tspan x="148.5" dy="17.6">the last recorded period.</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">Step 2</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">The trend: The change and</tspan><tspan x="369.5" dy="17.6">momentum compared to the</tspan><tspan x="369.5" dy="17.6">immediately preceding</tspan><tspan x="369.5" dy="17.6">release.</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">Step 3</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">The benchmark: How high</tspan><tspan x="590.5" dy="17.6">or low this level sits</tspan><tspan x="590.5" dy="17.6">relative to historical</tspan><tspan x="590.5" dy="17.6">history.</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">Step 4</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">The regime: Plain-English</tspan><tspan x="811.5" dy="17.6">synthesis of whether the</tspan><tspan x="811.5" dy="17.6">condition is elevated,</tspan><tspan x="811.5" dy="17.6">neutral, o…</tspan></text>
-</svg>
-
-*How the four components of a standard data tile layer context on top of a single raw number.*

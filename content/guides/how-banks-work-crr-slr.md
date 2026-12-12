@@ -3,6 +3,11 @@ title: "How Banks Work: Deposits, Loans, CRR and SLR"
 slug: "how-banks-work-crr-slr"
 description: "How banks turn deposits into loans, why reserve requirements like CRR and SLR exist, and how liquidity keeps the banking system moving."
 lang: "en"
+track: "Banking, Rates and Bonds"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Cash Reserve Ratio (CRR)", "Statutory Liquidity Ratio (SLR)", "Bank Deposits, Credit and Liquidity"]
 ---
 
 # How Banks Work: Deposits, Loans, CRR and SLR
@@ -50,6 +55,11 @@ From that single ₹100 deposit, the bank can lend out exactly ₹78. The remain
 
 *For the curious: the deposit base used for these calculations is known as Net Demand and Time Liabilities (NDTL), which covers both instant-access demand deposits and fixed-term deposits.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-banks-work-crr-slr.en.svg" alt="Breakdown of a 100 rupee deposit showing 4 rupees to CRR, 18 rupees to SLR, and 78 rupees available for loans." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Mandatory reserves split deposits before any private lending occurs</figcaption>
+</figure>
+
 - **Solvency versus liquidity.** A bank can have valuable long-term assets that exceed all its liabilities, making it completely solvent on paper. Yet if too many depositors demand immediate cash on the same afternoon and the bank runs out of liquid reserves before it can sell those assets, it faces a liquidity crisis.
 - **The fixed multiplier assumption.** Textbooks often claim that reserves mechanically multiply money through a rigid formula. In reality, modern commercial banks create credit based on creditworthy borrower demand and capital adequacy requirements, not merely by multiplying excess reserve cash.
 - **Zero risk in SLR.** While government bonds in the SLR bucket have virtually zero credit default risk, their market prices rise and fall as prevailing interest rates change. Holding long-duration bonds still exposes a bank to bond price fluctuations.
@@ -61,8 +71,3 @@ Dev nods slowly. "So my balance is safe not because the cash is locked in a box,
 When assessing a banking system, is the danger that borrowers cannot repay over years, or that depositors want their cash within minutes?
 
 CRR and SLR provide vital everyday liquidity buffers, but no reserve ratio can protect a bank if depositors lose confidence entirely and demand all their money at once.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/how-banks-work-crr-slr.en.svg" alt="Breakdown of a 100 rupee deposit showing 4 rupees to CRR, 18 rupees to SLR, and 78 rupees available for loans." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Mandatory reserves split deposits before any private lending occurs</figcaption>
-</figure>

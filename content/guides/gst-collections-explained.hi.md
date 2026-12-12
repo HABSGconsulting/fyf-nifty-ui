@@ -3,9 +3,18 @@ title: "जीएसटी संग्रह: मुख्य आँकड़�
 slug: "gst-collections-explained"
 description: "मासिक जीएसटी संग्रह के मुख्य आँकड़ों को कैसे समझें, सकल और शुद्ध राजस्व के बीच क्या अंतर है, और कर संग्रह में वृद्धि आर्थिक वृद्धि के समान क्यों नहीं है।"
 lang: "hi"
+track: "Growth and Activity"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "वृद्धि और विकास"
+also_covers: ["Gross vs Net GST Collections", "GST Refunds & Formalisation", "Monthly Tax Revenue as Activity Proxy"]
 ---
 
 # जीएसटी संग्रह: मुख्य आँकड़ों में वास्तव में क्या शामिल होता है
+
+*इस मार्गदर्शिका के अंत तक, आप जान जाएँगे कि मासिक जीएसटी के प्रमुख आँकड़े वास्तव में क्या मापते हैं, वापसी (रिफंड) कुल आँकड़ों को कैसे बदलती है, और बढ़ते संग्रह का अर्थ सदा यह क्यों नहीं होता कि उपभोक्ता माँग में भारी उछाल आया है।*
 
 वरुण कैफे काउंटर पर अपने फोन की स्क्रीन से सिर उठाकर कहता है, "पिछले महीने जीएसटी संग्रह ₹1.80 लाख करोड़ तक पहुँच गया—हर स्थान खर्च में भारी उछाल दिख रहा है।" मीरा अपने बिल की जाँच रोकते हुए कहती है, "या फिर सरकार ने कम नकदी लौटाई है और बिना बिल वाले पुराने सौदों को पकड़कर बहीखाते में दर्ज किया है।"
 
@@ -46,6 +55,11 @@ lang: "hi"
 
 क्योंकि कंपनियाँ महीने के अंतिम दिनों तक कर विवरणी दाखिल करती हैं, इसलिए पहले दिन का आँकड़ा एक प्रारंभिक गणना होती है जो अंतिम दिन की मध्यरात्रि तक जमा हुए भुगतानों को जोड़ती है। विस्तृत समाधान और वापसी घटाकर शुद्ध प्राप्तियों के आँकड़े बाद में मासिक आर्थिक समीक्षाओं में प्रकाशित किए जाते हैं, जहाँ लेखापरीक्षा और देर से हुए समायोजन प्रायः तुलनात्मक आधार को संशोधित कर देते हैं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/gst-collections-explained.hi.svg" alt="जीएसटी संग्रह: मुख्य आँकड़ों में वास्तव में क्या शामिल होता है" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>सकल संग्रह में वह वापसी (रिफंड) भी शामिल होती है जिसे लौटाया जाना है; मुख्य आँकड़े की वृद्धि वास्तविक माँग और प्रशासनिक या मूल्य कारकों दोनों को दर्शाती है।</figcaption>
+</figure>
+
 - **महँगाई को वास्तविक वृद्धि मान लेना:** क्योंकि जीएसटी मूल्य पर आधारित प्रतिशत कर है, इसलिए वस्तुओं के बढ़ते मूल्य कर संग्रह को बढ़ा देते हैं, भले ही बेची गई वस्तुओं की कुल संख्या घट गई हो।
 - **कर अनुपालन के सुधारों को अनदेखा करना:** ई-वे बिल और डिजिटल मिलान उन आपूर्ति शृंखलाओं को पकड़ते हैं जहाँ पहले कर नहीं दिया जा रहा था। इससे कर का आधार तो बढ़ता है, किंतु प्रशासनिक कुशलता को अचानक आई आर्थिक संपन्नता मान लेना उपभोक्ता की वास्तविक स्थिति को गलत ढंग से पेश करता है।
 - **कर दाखिल करने के मौसमी बदलावों को भूल जाना:** वित्त वर्ष के अंत में बहीखाते के संतुलन के कारण मार्च की गतिविधियों से अप्रैल में भारी संग्रह होता है, जबकि अक्टूबर और नवंबर के बीच त्योहारों के समय में बदलाव से विभिन्न तिमाहियों के कर संग्रह में अंतर आ जाता है।
@@ -56,21 +70,3 @@ lang: "hi"
 जब मासिक कर संग्रह में उछाल आता है, तो क्या नागरिकों ने वास्तव में अधिक भौतिक वस्तुएँ खरीदी हैं, या फिर महँगाई, कठोर जाँच और कर वापसी में देरी ने इस आँकड़े को बड़ा कर दिया है?
 
 यद्यपि मासिक जीएसटी आँकड़े यह दिखाते हैं कि सरकार के डिजिटल तंत्र से कितना अप्रत्यक्ष कर आया, वे यह नहीं बताते कि परिवारों की बचत दर कैसी है, अनौपचारिक क्षेत्र किस दबाव में है, या क्या उसी अवधि में आम लोगों की क्रय शक्ति वास्तव में बढ़ी है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">सकल बनाम शुद्ध मासिक जीएसटी आवक</tspan></text>
-  
-<line x1="52.0" y1="432.0" x2="908.0" y2="432.0" stroke="#D6CBB8" stroke-width="1.5"/>
-  <rect x="139.7" y="138.0" width="110.0" height="294.0" rx="10" fill="#0F766E"/>
-  <text x="194.7" y="126.0" fill="#0F766E" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="194.7" dy="0.0">180</tspan></text>
-  <text x="194.7" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="194.7" dy="0.0">सकल मुख्य प्राप्तियाँ</tspan></text>
-  <rect x="425.0" y="399.3" width="110.0" height="32.7" rx="10" fill="#C2410C"/>
-  <text x="480.0" y="387.3" fill="#C2410C" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="480.0" dy="0.0">20</tspan></text>
-  <text x="480.0" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="480.0" dy="0.0">संसाधित वापसी (रिफंड)</tspan></text>
-  <rect x="710.3" y="170.7" width="110.0" height="261.3" rx="10" fill="#3730A3"/>
-  <text x="765.3" y="158.7" fill="#3730A3" font-size="18" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="765.3" dy="0.0">160</tspan></text>
-  <text x="765.3" y="454.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="765.3" dy="0.0">शुद्ध बची आय</tspan></text>
-</svg>
-
-*सकल संग्रह में वह वापसी (रिफंड) भी शामिल होती है जिसे लौटाया जाना है; मुख्य आँकड़े की वृद्धि वास्तविक माँग और प्रशासनिक या मूल्य कारकों दोनों को दर्शाती है।*

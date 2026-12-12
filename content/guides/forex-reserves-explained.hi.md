@@ -3,9 +3,18 @@ title: "विदेशी मुद्रा भंडार: यह वास�
 slug: "forex-reserves-explained"
 description: "विदेशी मुद्रा भंडार में क्या रखा जाता है, केंद्रीय बैंक के सक्रिय सौदों के बिना भी इसके कुल आँकड़े क्यों बदल जाते हैं, और आयात सुरक्षा अवधि बाहरी वित्तीय सुदृढ़ता को कैसे मापती है।"
 lang: "hi"
+track: "Rupee and External Sector"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "मुद्रा एवं विदेशी विनिमय"
+also_covers: ["RBI Foreign Exchange Reserves", "Import Cover in Months", "Valuation Changes in Reserves"]
 ---
 
 # विदेशी मुद्रा भंडार: यह वास्तव में किस काम आता है
+
+*इस मार्गदर्शिका को पूरा पढ़कर आप समझ जाएँगे कि विदेशी मुद्रा भंडार में क्या शामिल होता है, केंद्रीय बैंक द्वारा एक भी डॉलर खरीदे या बेचे बिना यह आँकड़ा क्यों बदल सकता है, और आयात सुरक्षा अवधि क्या दर्शाती है।*
 
 कार्यालय की चाय की मेज़ पर देव अपने फोन की स्क्रीन दिखाते हुए कहता है, "इस सप्ताह मुद्रा भंडार 3 अरब डॉलर बढ़ गया है, निश्चित रूप से केंद्रीय बैंक ने रुपये को संभालने के लिए भारी खरीदारी की होगी।" मीरा चाय की चुस्की लेते हुए पूछती है, "या फिर तिजोरी को हाथ लगाए बिना केवल यूरो और सोने के भाव चढ़ गए?"
 
@@ -56,6 +65,11 @@ $$\text{आयात सुरक्षा अवधि (महीनों म�
 
 **भारतीय रिज़र्व बैंक अपने 'साप्ताहिक सांख्यिकीय पूरक' में हर सप्ताह आधिकारिक भंडार के आँकड़े जारी करता है।** यह जानकारी पिछले शुक्रवार की स्थिति दर्शाती है, जिसे एक सप्ताह के अंतराल के बाद शुक्रवार शाम को सार्वजनिक किया जाता है। विदेशी अभिरक्षक संस्थानों से अंतिम विवरण आने पर इनमें नियमित संशोधन भी होते हैं। वार्षिक वित्तीय विवरणों में वास्तविक मुद्रा खरीद और मूल्यांकन परिवर्तनों का पूरा लेखा-जोखा अलग से दिया जाता है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/forex-reserves-explained.hi.svg" alt="विदेशी मुद्रा भंडार: यह वास्तव में किस काम आता है" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>विदेशी मुद्रा भंडार के आँकड़ों में बदलाव के कारण: केंद्रीय बैंक के सौदे बनाम बहीखाते का पुनर्मूल्यांकन।</figcaption>
+</figure>
+
 - **बाज़ार हस्तक्षेप बनाम मूल्यांकन:** कुल आँकड़े में उछाल यह सिद्ध नहीं करता कि केंद्रीय बैंक ने मुद्रा को संभालने के लिए डॉलर खरीदे, और न ही गिरावट यह दर्शाती है कि उसने विनिमय दर बचाने के लिए डॉलर बेचे।
 - **सकल बनाम शुद्ध भंडार:** मुख्य आँकड़ा केवल सकल संपत्तियों को दिखाता है; इसमें वायदा बाज़ार की देनदारियाँ शामिल नहीं होतीं, जहाँ केंद्रीय बैंक ने भविष्य में विदेशी मुद्रा देने का वचन दिया हो।
 - **अवसर लागत:** कम प्रतिफल वाले विदेशी सॉवरेन बिलों में रखी पूँजी से साधारण आय होती है, जबकि उस नकदी प्रवाह को संतुलित करने के लिए जारी बॉन्डों पर केंद्रीय बैंक को घरेलू ब्याज़ चुकाना पड़ता है।
@@ -66,20 +80,3 @@ $$\text{आयात सुरक्षा अवधि (महीनों म�
 जब विदेशी मुद्रा भंडार घटे या बढ़े, तो क्या केंद्रीय बैंक ने वास्तव में बाज़ार में हस्तक्षेप किया था, या केवल विनिमय दरों और सोने के भावों ने बहीखाता बदल दिया?
 
 विदेशी मुद्रा भंडार के आँकड़े वर्तमान बाज़ार दरों पर बाहरी नकदी सुरक्षा के आकार को दर्शाते हैं, किंतु वे भविष्य में मुद्रा की दिशा निश्चित नहीं कर सकते और न ही स्थायी व्यापारिक प्रतिस्पर्धा का विकल्प बन सकते हैं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">साप्ताहिक विदेशी मुद्रा भंडार में बदलाव के मुख्य कारक</tspan></text>
-  
-<text x="332.0" y="167.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">केंद्रीय बैंक का हस्तक्षेप</tspan></text>
-  <rect x="348.0" y="148.7" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="167.7" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">50</tspan></text>
-  <text x="332.0" y="299.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">मुद्रा मूल्यांकन में परिवर्तन</tspan></text>
-  <rect x="348.0" y="280.0" width="336.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="694.0" y="299.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="694.0" dy="0.0">35</tspan></text>
-  <text x="332.0" y="430.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">सोने के भाव में उतार-चढ़ाव</tspan></text>
-  <rect x="348.0" y="411.3" width="144.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="502.0" y="430.3" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="502.0" dy="0.0">15</tspan></text>
-</svg>
-
-*विदेशी मुद्रा भंडार के आँकड़ों में बदलाव के कारण: केंद्रीय बैंक के सौदे बनाम बहीखाते का पुनर्मूल्यांकन।*

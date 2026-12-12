@@ -3,6 +3,13 @@ title: "How to Read an RBI Policy Statement"
 slug: "how-to-read-rbi-policy-statement"
 description: "How to break down the Monetary Policy Committee resolution, from repo rate and policy stance to voting splits and growth-inflation projections."
 lang: "en"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Library, Rates"
+also_covers: ["MPC Resolution & Governor Statement", "RBI Inflation & GDP Projections", "What Matters in Bi-Monthly Policy"]
 ---
 
 # How to Read an RBI Policy Statement
@@ -60,6 +67,11 @@ In this illustrative scenario, the headline rate remains 6.50%, but the underlyi
 
 *For the curious: If the two dissenting members had pushed through a standard 25 basis point reduction, the repo rate would have dropped from 6.50% to 6.25% (6.50 − 0.25 = 6.25%).*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-to-read-rbi-policy-statement.en.svg" alt="Pyramid showing the four structural layers of an RBI policy statement from macro forecasts up to the policy repo rate." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Unpacking the MPC announcement beyond the headline repo rate</figcaption>
+</figure>
+
 - **Treating the Governor's speech as the legal resolution.** The Governor's spoken remarks provide colour and developmental announcements, but the binding legal policy decision is the formal MPC resolution.
 - **Ignoring the time horizon.** RBI's target for headline CPI inflation is 4.0% within a tolerance band of ±2 percentage points (2.0% to 6.0%). Projections look 3 to 4 quarters ahead because monetary policy takes several quarters to transmit through the banking system.
 - **Confusing external liquidity actions with rate policy.** The RBI often manages banking system cash via open market operations (OMO) or forex operations independently of the MPC repo decision.
@@ -70,34 +82,3 @@ Meera finishes her tea and sketches out the four layers on a notebook. "So when 
 When reading the latest monetary policy summary, did you check the voting split and stance, or only the headline rate?
 
 A monetary policy statement reveals the central bank's current trajectory and consensus, but it cannot guarantee future rate decisions or protect market participants from unexpected global economic shocks.
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Hierarchy of an RBI Policy Statement</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">Headline Repo Rate</tspan></text>
-  
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">Policy Stance</tspan></text>
-  
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">Voting Split</tspan></text>
-  
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">Quarterly Forecasts</tspan></text>
-  
-</svg>
-
-*The four sequential layers to evaluate in every RBI policy release.*

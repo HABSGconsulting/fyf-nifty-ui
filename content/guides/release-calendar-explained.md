@@ -3,6 +3,13 @@ title: "Why Data Arrives When It Does: Reading the Release Calendar"
 slug: "release-calendar-explained"
 description: "How release lags work, which numbers are first estimates, and how to use the calendar without chasing every release."
 lang: "en"
+track: "Calendar, Sources and Reading Reports"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Release calendar"
+also_covers: ["MoSPI, RBI & AMFI Release Schedule", "Data Reporting Lags", "Using Macro Calendars Calmly"]
 ---
 
 # Why Data Arrives When It Does: Reading the Release Calendar
@@ -58,6 +65,11 @@ Here, the agency receives data from 850 of 1,000 surveyed shops by day 12, an 85
 
 **Read the calendar to understand the economic trend, not to predict immediate price twitches.** Markets price expectations in advance, so an instant reaction reflects surprise against consensus rather than absolute health. Look across several consecutive readings rather than obsessing over a single provisional print.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/release-calendar-explained.en.svg" alt="Comparison of typical reporting lags showing retail inflation at 12 days, industrial output at 42 days, and national GDP at 60 days." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Typical days after period-end before data publication</figcaption>
+</figure>
+
 - **Backward-Looking Mirrors.** A GDP release tells you how the economy performed months ago, not where it is heading tomorrow.
 - **The Provisional Illusion.** Treating a first estimate as permanent fact ignores regular upward or downward revisions in subsequent quarters.
 - **Calendar Bunching.** Multiple releases clustered in the same week can produce conflicting headlines, where factory output slows while headline consumer confidence rises.
@@ -68,8 +80,3 @@ Meera points back to Vikram's screen. "So by the time we read today's GDP report
 When a headline announces a sudden economic shift, was that a fresh trend or just a revision of last month's estimate?
 
 A scheduled release calendar reveals how an economy performed under past conditions, but it cannot tell you how upcoming policy shifts or unforeseen shocks will alter tomorrow's trajectory.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/release-calendar-explained.en.svg" alt="Bar chart showing economic reporting lags: Retail Inflation at 12 days, Industrial Output at 42 days, and National GDP at 60 days." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Days elapsed after period ends before initial data release</figcaption>
-</figure>

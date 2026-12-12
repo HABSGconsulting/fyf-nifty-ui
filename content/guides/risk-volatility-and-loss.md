@@ -3,6 +3,11 @@ title: "Risk, Volatility and Loss Are Different Things"
 slug: "risk-volatility-and-loss"
 description: "Why market swings, permanent capital loss and falling short of a life goal are three distinct concepts, and why treating them as identical leads investors astray."
 lang: "en"
+track: "Market Structure and Valuation"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Volatility vs Permanent Capital Loss", "Goal Shortfall Risk", "Price Swings Are Not Always Risk"]
 ---
 
 # Risk, Volatility and Loss Are Different Things
@@ -47,6 +52,11 @@ Here is a simple side-by-side comparison (*illustration only*):
 
 Risk depends entirely on your holding horizon. For money you need tomorrow morning, a 10% market swing is a catastrophic risk because you cannot wait for a recovery. For money you need in twenty years, day-to-day volatility is the routine price of admission for long-term compounding, while the true danger is holding an asset whose returns fail to outpace inflation.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/risk-volatility-and-loss.en.svg" alt="Comparison table showing initial, trough, and end values across market correction, business failure, and panic redemption." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How market swings differ from actual capital destruction</figcaption>
+</figure>
+
 - **Zero volatility does not mean zero risk.** An asset with a perfectly flat price line, such as bank notes in a drawer, carries 100% risk of purchasing power erosion over decades.
 - **Volatility turns into permanent loss when time runs out.** If you are forced to sell assets during a market trough to pay emergency medical bills, what was supposed to be a temporary swing becomes a permanent loss.
 - **High volatility can mask bad businesses.** An investor may brush aside a continuous 70% decline in a speculative stock as "routine volatility," failing to recognise that the company's business model has broken permanently.
@@ -57,8 +67,3 @@ Dev finishes his tea and glances back at his portfolio. "So the 8% drop this mon
 When an asset price falls, am I observing a temporary quote swing, an irreversible loss of capital, or a threat to my specific goal?
 
 While distinguishing volatility from permanent loss does not make drawdowns painless, it provides the logical framework needed to prevent turning temporary market noise into an irreversible financial wound.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/risk-volatility-and-loss.en.svg" alt="Comparison table showing initial, trough, and end values across market correction, business failure, and panic redemption." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How market swings differ from actual capital destruction</figcaption>
-</figure>

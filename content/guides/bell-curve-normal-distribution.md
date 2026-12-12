@@ -3,6 +3,11 @@ title: "The Bell Curve (Normal Distribution): Why It Matters for Market Data"
 slug: "bell-curve-normal-distribution"
 description: "What the bell curve shows, how the 68-95-99.7 rule works, why analysts use it to summarize data, and where market swings break the pattern."
 lang: "en"
+track: "Statistics for Market Data"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["68-95-99.7 Empirical Rule", "Normal Distribution in Finance", "Standard Deviation Bands"]
 ---
 
 # The Bell Curve (Normal Distribution): Why It Matters for Market Data
@@ -47,6 +52,11 @@ Consider an invented daily market move centered at an average of 0.0% with a sta
 
 This mathematical property makes the bell curve a convenient shorthand in statistics. It allows researchers to describe a massive pile of random observations with just two simple numbers: the average and the standard deviation. Market tools use it to construct quick volatility bands and risk summaries.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bell-curve-normal-distribution.en.svg" alt="Bell curve diagram showing 68% of data within 1 standard deviation, 95% within 2, and 99.7% within 3." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How outcomes cluster around the mean in a textbook bell curve</figcaption>
+</figure>
+
 - **Fat tails.** Real market returns produce extreme spikes and crashes far more often than a textbook curve predicts. Under a true normal distribution, a move of 5 standard deviations should happen once in thousands of years, yet stock markets experience such shocks far more frequently.
 - **Asymmetry.** The theoretical curve is perfectly mirror-impaired, but investor psychology is not. Market drops often happen faster and sharper than rallies, causing negative returns to stretch out further on the left side than gains do on the right.
 - **Volatility clustering.** The bell curve assumes every day is an independent draw from the same urn. In reality, calm days cluster together in tranquil periods, and violent swings cluster together during panics.
@@ -57,8 +67,3 @@ Dev sketches three bands across his notepad. "So the exam scores sit neatly in t
 When a model relies on standard deviation, does it assume real market shocks follow a tidy bell curve?
 
 A bell curve provides an orderly benchmark for random noise, but it cannot predict when real-world panics will blow past its tidy statistical boundaries.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/bell-curve-normal-distribution.en.svg" alt="Bell curve diagram showing 68% of data within 1 standard deviation, 95% within 2, and 99.7% within 3." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How outcomes cluster around the mean in a textbook bell curve</figcaption>
-</figure>

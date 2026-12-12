@@ -2,13 +2,14 @@
 title: "Implied vs Realised Volatility: What India VIX Actually Measures"
 slug: "implied-vs-realised-volatility-india-vix"
 description: "What India VIX prices, how to turn it into plain daily and monthly numbers, and how implied volatility differs from the volatility that actually happens."
+lang: "en"
 canonical: "https://markets.fundyourfreedom.in/guides/implied-vs-realised-volatility-india-vix/"
 track: "Volatility & Risk"
-terminal_section: "Volatility and risk"
-terminal_anchor: "/#volRiskSection"
-last_reviewed: "2026-12-09"
 domain: "markets"
 level: "applied"
+last_reviewed: "2026-12-09"
+terminal_anchor: "/#volRiskSection"
+terminal_section: "Volatility and risk"
 prerequisites: ["annualising-returns-and-volatility", "bell-curve-normal-distribution", "options-basics", "risk-volatility-and-loss"]
 also_covers: ["India VIX Explained", "Fear Gauge vs Historical Volatility", "30-Day Expected Market Swing"]
 ---
@@ -29,12 +30,10 @@ An [option](/glossary/#options) gives the buyer the right, not the obligation, t
 
 ---
 
-<!-- FYF_KEY_VISUAL_START -->
-<figure class="fyf-key-visual" style="margin:1.5rem 0;">
-
-<figcaption style="text-align:center;font-size:0.9rem;color:#64748B;margin-top:8px;">How forward-looking implied volatility (VIX) contrasts with backward-looking realised volatility.</figcaption>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/implied-vs-realised-volatility-india-vix.en.svg" alt="Comparison between implied volatility looking forward 30 days and realised volatility measuring past swings." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How expected market swing differs from actual historical movement</figcaption>
 </figure>
-<!-- FYF_KEY_VISUAL_END -->
 
 ## Turning VIX Into Plain Numbers
 
@@ -101,8 +100,3 @@ His father smiles. "So it's a premium, not a prediction."
 
 - **Related Guides:** [Routine Noise vs Real Moves: Reading Daily Standard Deviation](/guides/daily-standard-deviation-sigma/) · [Futures and the Cost of Carry](/guides/futures-hedgers-speculators-arbitrageurs/)
 - **Glossary Terms:** [Options](/glossary/#options) · [Implied Volatility](/glossary/#implied-volatility) · [Realised Volatility](/glossary/#realised-volatility) · [India VIX](/glossary/#india-vix) · [Fat Tails](/glossary/#fat-tails)
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/implied-vs-realised-volatility-india-vix.en.svg" alt="Comparison between implied volatility looking forward 30 days and realised volatility measuring past swings." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How expected market swing differs from actual historical movement</figcaption>
-</figure>

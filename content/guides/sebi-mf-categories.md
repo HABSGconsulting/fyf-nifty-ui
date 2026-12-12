@@ -3,6 +3,11 @@ title: "SEBI’s Mutual Fund Categories"
 slug: "sebi-mf-categories"
 description: "How SEBI classifies mutual funds into equity, debt, hybrid, solution-oriented, and other schemes, and what each category mandate requires."
 lang: "en"
+track: "Mutual Fund Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Equity, Debt and Hybrid Fund Categories", "SEBI Scheme Categorisation Rules", "Large, Mid and Small Cap Definitions"]
 ---
 
 # SEBI’s Mutual Fund Categories
@@ -52,6 +57,11 @@ In an Aggressive Hybrid fund, the manager must maintain between 65% and 80% in e
 
 Debt fund categories are defined strictly by lending duration and credit quality. A Liquid fund can invest only in debt and money market securities with maturities up to 91 days, whereas a Gilt fund must invest at least 80% in government securities across maturities.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sebi-mf-categories.en.svg" alt="SEBI categorises mutual funds into five broad groups: Equity, Debt, Hybrid, Solution-Oriented, and Other schemes." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Five core scheme classifications defined by SEBI</figcaption>
+</figure>
+
 - **Category boundaries do not eliminate risk.** A Large Cap fund remains fully exposed to equity market drawdowns, and a Gilt fund remains exposed to interest rate swings even with zero default risk.
 - **Two funds in the same category can look very different.** Two Flexi Cap schemes might hold completely different sector weightings or cash levels while both honoring the broad regulatory mandate.
 - **Mandates can force selling at market extremes.** Strict allocation rules mean a multi-cap manager may have to rebalance into or out of smaller tiers regardless of prevailing market liquidity.
@@ -64,10 +74,3 @@ Arjun nods. "The category name tells you the portfolio's boundaries before you e
 Does this fund's regulated category mandate match the timeline and volatility tolerance of the goal I am funding?
 
 Regulatory categories define where a fund is allowed to invest, but they cannot guarantee the returns or safety of those permitted assets.
-
-illustration only*).*
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/sebi-mf-categories.en.svg" alt="SEBI categorises mutual funds into five broad groups: Equity, Debt, Hybrid, Solution-Oriented, and Other schemes." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Five core scheme classifications defined by SEBI</figcaption>
-</figure>

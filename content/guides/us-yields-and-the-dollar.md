@@ -3,6 +3,13 @@ title: "US Yields and the Dollar: Two Global Dials"
 slug: "us-yields-and-the-dollar"
 description: "Understand how the US 10-year Treasury yield and the US dollar index shape global liquidity, capital flows, and emerging market borrowing costs."
 lang: "en"
+track: "Global Context"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "Global context"
+also_covers: ["US 10-Year Treasury Yield", "US Dollar Index (DXY) Explained", "Emerging Market Financial Conditions"]
 ---
 
 # US Yields and the Dollar: Two Global Dials
@@ -59,6 +66,11 @@ First, foreign debt refinancing becomes more expensive. Emerging economies and c
 
 Second, domestic central banks face a policy constraint. If an emerging market cuts interest rates while US yields are climbing, the currency can weaken rapidly. To prevent excessive currency depreciation and capital outflows, domestic central banks may keep interest rates higher than strictly required by local economic conditions.
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/us-yields-and-the-dollar.en.svg" alt="Comparison of US baseline yields, emerging market yields, yield spreads, and resulting capital flow direction across scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How changing US yields shift foreign investment direction</figcaption>
+</figure>
+
 - **Mechanical correlation trap.** A rising US yield does not trigger automatic equity declines; robust global growth can support corporate earnings despite higher discount rates.
 - **DXY composition bias.** The dollar index tracks developed currencies like the euro and yen, which can distort perceptions of dollar strength against emerging market currencies.
 - **Domestic cushion divergence.** Countries with large foreign exchange reserves, low foreign-currency sovereign debt, and strong internal growth absorb global tightening far better than vulnerable external debtors.
@@ -69,8 +81,3 @@ Karan looks back at the terminal monitor with a fresh perspective. "So when the 
 Is the market movement you are analyzing driven by domestic company fundamentals or by shifts in the global cost of dollars?
 
 Tracking US yields and the dollar index explains global capital tides, but it cannot predict short-term domestic market directions or substitute for bottom-up asset analysis.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/us-yields-and-the-dollar.en.svg" alt="Comparison of US baseline yields, emerging market yields, yield spreads, and resulting capital flow direction across scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>How changing US yields shift foreign investment direction</figcaption>
-</figure>

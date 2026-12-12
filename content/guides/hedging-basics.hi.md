@@ -3,9 +3,16 @@ title: "हेजिंग: निवेश संग्रह का सुर�
 slug: "hedging-basics"
 description: "किसी निवेश को हेज करने का क्या अर्थ है, विपरीत सौदे किस प्रकार एक लागत चुकाकर गिरावट के प्रभाव को घटाते हैं, और हेजिंग सट्टेबाजी से कैसे भिन्न है।"
 lang: "hi"
+track: "Market Structure and Valuation"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Portfolio Downside Protection", "Offsetting Market Risk", "Hedging vs Speculation"]
 ---
 
 # हेजिंग: निवेश संग्रह का सुरक्षा कवच
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि हेजिंग क्या है, विपरीत स्थितियाँ बाज़ार के झटकों को कैसे संभालती हैं, और पोर्टफोलियो बीमा की सदा एक कीमत क्यों चुकानी पड़ती है।*
 
 रविवार की एक सुबह, देव अपनी बहन मीरा को वर्षा से जुड़ा समाचार देखते हुए पाता है। देव कहता है, "यदि इस सप्ताह वर्षा हुई, तो हमारी छत पर होने वाला खान-पान का काम निरस्त हो जाएगा।" मीरा मुस्कुराती है और एक रसीद दिखाती है। "मैंने कल ही भीतर शामियाना लगाने की व्यवस्था कर दी है। इसमें ₹5,000 की लागत आई, पर यदि आंधी-तूफान आया भी, तो हमारा काम बचा रहेगा।"
 
@@ -54,6 +61,11 @@ lang: "hi"
 
 यदि आप हर महीने गिरावट से बचने के लिए पोर्टफोलियो का लगातार बीमा कराते रहेंगे, तो इन सुरक्षा अनुबंधों की संचित लागत धीरे-धीरे आपकी चक्रवृद्धि वृद्धि को खा जाएगी। कई वर्षों की अवधि में, लगातार पूर्ण सुरक्षा की लागत कई बार बाज़ार की कभी-कभार होने वाली सामान्य गिरावट को चुपचाप सहन कर लेने से भी अधिक बैठती है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/hedging-basics.hi.svg" alt="हेजिंग: निवेश संग्रह का सुरक्षा कवच" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>बाज़ार की भिन्न परिस्थितियों में हेज किस प्रकार निवेश परिणामों को आकार देता है।</figcaption>
+</figure>
+
 - **लागत का बोझ।** शांत वर्षों में लगातार बीमा खरीदते रहने से नकदी व्यर्थ बहती है। यदि बाज़ार शांत रहता है या धीरे-धीरे ऊपर चढ़ता है, तो सुरक्षा अनुबंध हर महीने बिना किसी मूल्य के समाप्त हो जाते हैं।
 - **आधार का बेमेल होना (बेसिस मिसमैच)।** हेज ठीक उसी जोखिम के अनुरूप होना चाहिए जो आपके पास है। यदि आप मझोली सॉफ्टवेयर कंपनियों के समूह की रक्षा के लिए एक व्यापक राष्ट्रीय सूचकांक अनुबंध खरीदते हैं, तो यह व्यवस्था विफल हो सकती है यदि सॉफ्टवेयर क्षेत्र गिर जाए और व्यापक बाज़ार दृढ़ता से टिका रहे।
 - **अति-हेजिंग (ओवर-हेजिंग)।** अपनी वास्तविक संपत्ति से कहीं बड़ा विपरीत सौदा लेना पूरे समीकरण को उलट देता है। जो कार्य बीमा के रूप में आरंभ हुआ था, वह शांत रूप से विपरीत दिशा का खुला सट्टा बन जाता है।
@@ -66,29 +78,3 @@ lang: "hi"
 क्या मैं यह विपरीत सौदा अपनी पहले से उपस्थित संपत्ति की रक्षा के लिए ले रहा हूँ, या बाज़ार की दिशा पर कोई नया दांव लगा रहा हूँ?
 
 हेजिंग आपके वर्तमान पोर्टफोलियो को किसी भीषण गिरावट से बचाती है, किंतु यह सुरक्षा कभी निःशुल्क नहीं होती क्योंकि यह एक अनिश्चित जोखिम को एक निश्चित, ज्ञात लागत में बदल देती है।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">हेजिंग बनाम असुरक्षित स्थिति</tspan></text>
-  
-<rect x="52.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <rect x="52.0" y="102.0" width="416.0" height="52" rx="14" fill="#0F766E" fill-opacity="0.13"/>
-  <text x="260.0" y="130.0" fill="#0F766E" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="260.0" dy="0.0">असुरक्षित पोर्टफोलियो</tspan></text>
-  <circle cx="76.0" cy="179.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">गंभीर बाज़ार गिरावट (−10%): −₹10,000 की हानि</tspan></text>
-  <circle cx="76.0" cy="217.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">समतल बाज़ार (0%): ₹0 परिवर्तन</tspan></text>
-  <circle cx="76.0" cy="255.0" r="4" fill="#0F766E"/>
-  <text x="90.0" y="260.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="90.0" dy="0.0">मजबूत बाज़ार तेज़ी (+10%): +₹10,000 का लाभ</tspan></text>
-  <rect x="492.0" y="102.0" width="416.0" height="394.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <rect x="492.0" y="102.0" width="416.0" height="52" rx="14" fill="#C2410C" fill-opacity="0.13"/>
-  <text x="700.0" y="130.0" fill="#C2410C" font-size="17" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="700.0" dy="0.0">सुरक्षित पोर्टफोलियो (लागत घटाकर)</tspan></text>
-  <circle cx="516.0" cy="179.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="184.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">गंभीर बाज़ार गिरावट (−10%): −₹2,000 की सीमित हानि</tspan></text>
-  <circle cx="516.0" cy="217.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="222.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">समतल बाज़ार (0%): −₹2,000 लागत का बोझ</tspan></text>
-  <circle cx="516.0" cy="255.0" r="4" fill="#C2410C"/>
-  <text x="530.0" y="260.0" fill="#1E293B" font-size="14" font-weight="600" text-anchor="start" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-bullet"><tspan x="530.0" dy="0.0">मजबूत बाज़ार तेज़ी (+10%): +₹8,000 का सीमित लाभ</tspan></text>
-</svg>
-
-*बाज़ार की भिन्न परिस्थितियों में हेज किस प्रकार निवेश परिणामों को आकार देता है।*

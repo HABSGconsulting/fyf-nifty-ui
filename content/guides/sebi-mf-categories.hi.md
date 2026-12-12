@@ -3,9 +3,16 @@ title: "SEBI के म्यूचुअल फंड वर्गीकरण 
 slug: "sebi-mf-categories"
 description: "SEBI म्यूचुअल फंडों को इक्विटी, डेट, हाइब्रिड, समाधान-उन्मुख और अन्य योजनाओं में कैसे वर्गीकृत करता है, और प्रत्येक श्रेणी का क्या नियम है।"
 lang: "hi"
+track: "Mutual Fund Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Equity, Debt and Hybrid Fund Categories", "SEBI Scheme Categorisation Rules", "Large, Mid and Small Cap Definitions"]
 ---
 
 # SEBI के म्यूचुअल फंड वर्गीकरण नियम
+
+*इस पाठ के अंत तक, आप SEBI द्वारा निर्धारित पाँच व्यापक म्यूचुअल फंड श्रेणियों, उनके पीछे संपत्ति आवंटन के कड़े नियमों और बाज़ार पूँजीकरण के स्तरों को समझ जाएँगे।*
 
 तन्वी अपने लैपटॉप पर म्यूचुअल फंड प्लेटफ़ॉर्म देख रही है। वह अपने भाई अर्जुन से कहती है, "यहाँ एक हज़ार से अधिक योजनाएँ हैं। एक मित्र ने डायवर्सिफाइड फंड लेने को कहा था, किंतु पोर्टल पर लार्ज कैप, फ्लेक्सी कैप, बैलेंस्ड एडवांटेज और शॉर्ट ड्यूरेशन जैसे विकल्प दिख रहे हैं। क्या ये सभी शेयरों के ही समूह नहीं हैं?"
 
@@ -50,6 +57,11 @@ SEBI ने म्यूचुअल फंड के पाँच व्या�
 
 डेट फंड श्रेणियाँ ऋण की अवधि और साख गुणवत्ता द्वारा कड़ाई से परिभाषित होती हैं। एक लिक्विड फंड केवल 91 दिनों तक की परिपक्वता वाली डेट और मुद्रा बाज़ार प्रतिभूतियों में ही निवेश कर सकता है, जबकि एक गिल्ट फंड को विभिन्न परिपक्वता वाली सरकारी प्रतिभूतियों में कम से कम 80% निवेश करना होता है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sebi-mf-categories.hi.svg" alt="SEBI के म्यूचुअल फंड वर्गीकरण नियम" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>चुनिंदा SEBI म्यूचुअल फंड श्रेणियों में न्यूनतम अनिवार्य इक्विटी निवेश (*केवल उदाहरण के लिए*)।</figcaption>
+</figure>
+
 - **श्रेणी की सीमाओं से जोखिम समाप्त नहीं होता।** एक लार्ज कैप फंड इक्विटी बाज़ार की गिरावट के प्रति पूरी तरह खुला रहता है, और एक गिल्ट फंड बिना किसी चूक जोखिम के भी ब्याज दर के उतार-चढ़ाव से प्रभावित होता है।
 - **एक ही श्रेणी के दो फंड बहुत भिन्न दिख सकते हैं।** नियामक नियमों का पालन करते हुए भी दो फ्लेक्सी कैप योजनाएँ पूरी तरह से भिन्न क्षेत्रीय भार या नकद स्तर रख सकती हैं।
 - **नियम बाज़ार के कठिन समय में बिकवाली के लिए बाध्य कर सकते हैं।** कठोर आवंटन नियमों का अर्थ है कि एक मल्टी-कैप प्रबंधक को बाज़ार की तरलता की स्थिति की चिंता किए बिना छोटी कंपनियों के स्तरों में पुनर्संतुलन करना पड़ सकता है।
@@ -62,29 +74,3 @@ SEBI ने म्यूचुअल फंड के पाँच व्या�
 क्या इस फंड का नियामक श्रेणी नियम मेरे वित्तीय लक्ष्य की समय-सीमा और उतार-चढ़ाव सहने की क्षमता के अनुकूल है?
 
 नियामक श्रेणियाँ यह निश्चित करती हैं कि किसी फंड को कहाँ निवेश करने की अनुमति है, किंतु वे उन स्वीकृत संपत्तियों के प्रतिफल या सुरक्षा की गारंटी नहीं दे सकतीं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 598" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="566" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">Minimum Equity Mandate by Category (%)</tspan></text>
-  
-<text x="332.0" y="139.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">लार्ज कैप</tspan></text>
-  <rect x="348.0" y="120.7" width="480.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="838.0" y="139.7" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="838.0" dy="0.0">80</tspan></text>
-  <text x="332.0" y="215.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">मिड / स्मॉल कैप</tspan></text>
-  <rect x="348.0" y="196.0" width="390.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="748.0" y="215.0" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="748.0" dy="0.0">65</tspan></text>
-  <text x="332.0" y="290.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">एग्रेसिव हाइब्रिड</tspan></text>
-  <rect x="348.0" y="271.3" width="390.0" height="38.0" rx="8" fill="#3730A3"/>
-  <text x="748.0" y="290.3" fill="#3730A3" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="748.0" dy="0.0">65</tspan></text>
-  <text x="332.0" y="365.7" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">मल्टी कैप (प्रति स्तर)</tspan></text>
-  <rect x="348.0" y="346.7" width="150.0" height="38.0" rx="8" fill="#DC2626"/>
-  <text x="508.0" y="365.7" fill="#DC2626" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="508.0" dy="0.0">25</tspan></text>
-  <text x="332.0" y="441.0" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">कंजर्वेटिव हाइब्रिड</tspan></text>
-  <rect x="348.0" y="422.0" width="60.0" height="38.0" rx="8" fill="#0F766E"/>
-  <text x="418.0" y="441.0" fill="#0F766E" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="418.0" dy="0.0">10</tspan></text>
-  <text x="332.0" y="516.3" fill="#1E293B" font-size="14" font-weight="700" text-anchor="end" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="axis-label"><tspan x="332.0" dy="0.0">प्योर डेट</tspan></text>
-  <rect x="348.0" y="497.3" width="10.0" height="38.0" rx="8" fill="#C2410C"/>
-  <text x="368.0" y="516.3" fill="#C2410C" font-size="15" font-weight="800" text-anchor="start" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif" data-role="value-label"><tspan x="368.0" dy="0.0">0</tspan></text>
-</svg>
-
-*चुनिंदा SEBI म्यूचुअल फंड श्रेणियों में न्यूनतम अनिवार्य इक्विटी निवेश (*केवल उदाहरण के लिए*)।*

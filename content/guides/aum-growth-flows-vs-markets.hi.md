@@ -3,9 +3,18 @@ title: "AUM में वृद्धि: नया धन बनाम बा�
 slug: "aum-growth-flows-vs-markets"
 description: "म्यूचुअल फंड का AUM बिना किसी नए निवेशक के भी क्यों बढ़ सकता है, और शुद्ध निवेश प्रवाह को बाज़ार के लाभ से कैसे अलग करें।"
 lang: "hi"
+track: "Mutual Fund Industry Data"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "सिप और प्रबंधनाधीन संपत्ति"
+also_covers: ["Net Inflows vs Mark-to-Market Gains", "Decomposing Mutual Fund AUM Growth", "Organic vs Market-Driven AUM"]
 ---
 
 # AUM में वृद्धि: नया धन बनाम बाज़ार की चाल
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि बिना कोई नया धन आए भी म्यूचुअल फंड की परिसंपत्तियाँ कैसे बढ़ सकती हैं, और निवेशकों के वास्तविक प्रवाह को बाज़ार के मूल्य परिवर्तनों से कैसे अलग देखा जाता है।*
 
 सुबह की चाय पर, विक्रम व्यापारिक दैनिक समाचार-पत्र की ओर संकेत करता है। "इस तिमाही उद्योग की संपत्ति ₹2 लाख करोड़ बढ़ गई। भारतीय बचतकर्ता रिकॉर्ड गति से फंडों में धन लगा रहे हैं।"
 
@@ -67,6 +76,11 @@ AMFI प्रत्येक कैलेंडर माह की लगभ�
 
 क्योंकि AMFI सभी पंजीकृत AMC से सीधे प्राथमिक लेन-देन की विवरणी एकत्र करता है, इसलिए मुख्य आँकड़ों में बाद में बड़े संशोधनों की आवश्यकता कम ही पड़ती है, यद्यपि योजनाओं के विलय के समय कभी-कभार पुनर्वर्गीकरण होता है।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/aum-growth-flows-vs-markets.hi.svg" alt="AUM में वृद्धि: नया धन बनाम बाज़ार की चाल" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>प्रारंभिक संपत्ति, बाज़ार की चाल और निवेशकों के निर्णयों के मेल से अंतिम AUM कैसे बनता है।</figcaption>
+</figure>
+
 - **ऋण और लिक्विड फंडों को इक्विटी के साथ मिलाना।** कंपनियाँ शुक्रवार को लिक्विड फंडों में सैकड़ों करोड़ रुपये रखती हैं और सोमवार को निकाल लेती हैं। अल्पकालिक प्रवाह के ये भारी उतार-चढ़ाव खुदरा निवेश के झुकाव को दर्शाए बिना ही कुल उद्योग AUM को विकृत कर देते हैं।
 - **प्रतिशत लाभ पर आधार प्रभाव।** ₹50,000 करोड़ के परिपक्व फंड में 10% की बाज़ार वृद्धि बिना किसी प्रयास के ₹5,000 करोड़ जोड़ देती है, जबकि एक नया ₹500 करोड़ का फंड जो ₹250 करोड़ का शुद्ध प्रवाह जुटाने के लिए भारी परिश्रम करता है, उसका AUM लाभ इससे आधा ही दिखाई देता है।
 - **पुनर्निवेशित लाभांश द्वारा निकासी का छिप जाना।** पुनर्निवेश विकल्प वाली योजनाओं में, आंतरिक भुगतान योजना में अपने आप पुनः जुड़ जाते हैं, जिन्हें कभी-कभी सकल खरीद में दर्ज कर लिया जाता है, भले ही वे कोई नई बाहरी बचत न हों।
@@ -79,34 +93,3 @@ AMFI प्रत्येक कैलेंडर माह की लगभ�
 जब कोई फंड कंपनी संपत्ति में भारी उछाल दिखाए, तो उसमें से कितना नए ग्राहकों के चेकों से आया और कितना केवल बाज़ार के चढ़ाव का प्रभाव था?
 
 मुख्य AUM प्रबंधित संपत्तियों का वर्तमान बाज़ार मूल्य दिखाता है, किंतु केवल शुद्ध नया नकदी प्रवाह ही यह प्रकट करता है कि क्या निवेशक फंड पर नया विश्वास जता रहे हैं।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">AUM वृद्धि का विभाजन</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">प्रारंभिक AUM</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">अवधि के आरंभ में मूल संपत्ति</tspan><tspan x="148.5" dy="17.6">आधार (उदा. ₹10,000 करोड़)</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">मार्क-टू-मार्केट बदलाव</tspan></text>
-  <text x="369.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">संपत्ति के मूल्यों के साथ निवेश</tspan><tspan x="369.5" dy="17.6">मूल्य का बढ़ना या घटना</tspan><tspan x="369.5" dy="17.6">(+₹1,000 करोड़)</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">निवेशकों का शुद्ध प्रवाह</tspan></text>
-  <text x="590.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">सकल निवेश में से सकल निकासी</tspan><tspan x="590.5" dy="17.6">घटाकर (−₹500 करोड़)</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">अंतिम AUM</tspan></text>
-  <text x="811.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">बाज़ार और प्रवाह दोनों को</tspan><tspan x="811.5" dy="17.6">दर्शाने वाला अंतिम संपत्ति योग</tspan><tspan x="811.5" dy="17.6">(₹10,500 करोड़)</tspan></text>
-</svg>
-
-*प्रारंभिक संपत्ति, बाज़ार की चाल और निवेशकों के निर्णयों के मेल से अंतिम AUM कैसे बनता है।*

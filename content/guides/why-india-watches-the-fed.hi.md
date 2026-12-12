@@ -3,9 +3,18 @@ title: "भारत अमेरिकी फेडरल रिज़र्व
 slug: "why-india-watches-the-fed"
 description: "अमेरिकी फेडरल रिज़र्व के ब्याज दर निर्णय वैश्विक पूँजी प्रवाह, विदेशी मुद्रा विनिमय दरों और घरेलू ऋणपत्र प्रतिफल से होते हुए भारतीय बाज़ारों तक कैसे पहुँचते हैं।"
 lang: "hi"
+track: "Global Context"
+domain: "data"
+level: "applied"
+last_reviewed: "2026-12-11"
+terminal_anchor: "/economy/"
+terminal_section: "वैश्विक परिदृश्य"
+also_covers: ["US Federal Reserve Rate Decisions", "FOMC Impact on Indian Flows & Rupee", "Global Liquidity Spillovers"]
 ---
 
 # भारत अमेरिकी फेडरल रिज़र्व पर दृष्टि क्यों रखता है
+
+*इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि वाशिंगटन में लिया गया ब्याज दर का एक निर्णय किस प्रकार भारतीय ऋणपत्र प्रतिफल, विदेशी पोर्टफोलियो प्रवाह और रुपये के मूल्य को प्रभावित करता है।*
 
 दोपहर के भोजन के बाद चाय के पटल पर करन अपना प्याला रखता है और दीवार पर चल रहे व्यापारिक समाचार चैनल की ओर संकेत करता है। "अमेरिकी फेडरल रिज़र्व आज रात ब्याज दरें बढ़ा सकता है," वह कहता है। "दस हज़ार किलोमीटर दूर स्थित एक केंद्रीय बैंक अपनी ब्याज दरों के साथ क्या करता है, इससे मुंबई को क्या लेना-देना?"
 
@@ -49,6 +58,11 @@ lang: "hi"
 
 **लक्षित दर अमेरिकी फेडरल रिज़र्व प्रणाली के भीतर बारह सदस्यीय फेडरल ओपन मार्केट कमेटी (FOMC) द्वारा निर्धारित की जाती है।** इसकी वर्ष में आठ बार, लगभग प्रत्येक छह सप्ताह में बैठक होती है, जिसमें एक नीतिगत वक्तव्य और ब्याज दर का लक्षित गलियारा जारी किया जाता है, साथ ही त्रैमासिक आर्थिक अनुमान भी प्रस्तुत किए जाते हैं।
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/why-india-watches-the-fed.hi.svg" alt="भारत अमेरिकी फेडरल रिज़र्व पर दृष्टि क्यों रखता है" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>अमेरिकी फेडरल रिज़र्व का ब्याज दर समायोजन वैश्विक पूँजी बाज़ारों से होते हुए घरेलू भारतीय प्रतिफल और विनिमय दरों तक कैसे पहुँचता है।</figcaption>
+</figure>
+
 - **यांत्रिक रूप से पीछे चलना।** रिज़र्व बैंक स्वतः ही फेडरल रिज़र्व के कदमों की अनुकरण नहीं करता। भारत का विशाल विदेशी मुद्रा भंडार, घरेलू खुदरा बचत और आंतरिक मुद्रास्फीति की परिस्थितियाँ घरेलू नीति-निर्माताओं को फेड के दर बढ़ाने पर भी रुकने का अवसर देती हैं।
 - **इक्विटी की दिशा को लेकर भ्रम।** अमेरिकी दर वृद्धि का अर्थ यह नहीं है कि भारतीय शेयरों में शीघ्र गिरावट आएगी ही। यदि फेड इसलिए दरें बढ़ा रहा है क्योंकि वैश्विक अर्थव्यवस्था में तीव्र विस्तार हो रहा है, तो भारतीय निर्यात आय और व्यापक कॉर्पोरेट आय में इतनी वृद्धि हो सकती है जो बढ़ती बट्टा दरों के प्रभाव को संतुलित कर दे।
 - **मुद्रा हेजिंग लागत की अनदेखी करना।** केवल सकल प्रतिफल अंतर को देखना भ्रामक होता है क्योंकि बड़ी विदेशी निधियाँ वायदा अनुबंधों के माध्यम से मुद्रा के उतार-चढ़ाव को नियमित रूप से सुरक्षित करती हैं। जब हेजिंग की लागत बढ़ जाती है, तो एक बड़ा प्रत्यक्ष प्रतिफल अंतर भी पूरी तरह समाप्त हो सकता है।
@@ -59,34 +73,3 @@ lang: "hi"
 जब अमेरिकी ब्याज दरें बदलती हैं, तो घरेलू बाज़ार पूँजी पलायन, मुद्रा अवमूल्यन या आयातित घरेलू मुद्रास्फीति में से किस पर प्रतिक्रिया दे रहा है?
 
 अमेरिकी फेडरल रिज़र्व पर दृष्टि रखने से वैश्विक तरलता के प्रवाह को समझा जा सकता है, किंतु यह पहले से नहीं बताया जा सकता कि घरेलू विकास, आंतरिक बचत और स्थानीय कंपनियों की आय इन विदेशी प्रभावों को अंततः कैसे संतुलित करेंगी।
-
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" style="width:100%;height:auto;display:block;border-radius:14px;">
-<rect x="16" y="16" width="928" height="508" rx="18" fill="#FFFFFF" stroke="#D6CBB8" stroke-width="1.5"/>
-  <text x="480.0" y="58.0" fill="#1E293B" font-size="24" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="title"><tspan x="480.0" dy="0.0">भारत में फेड दर का संचरण</tspan></text>
-  
-<rect x="52.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#0F766E" stroke-width="2"/>
-  <circle cx="148.5" cy="182.0" r="18" fill="#0F766E"/>
-  <text x="148.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="148.5" dy="0.0">1</tspan></text>
-  <text x="148.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="148.5" dy="0.0">फेड ने लक्षित दर बदली</tspan></text>
-  <text x="148.5" y="260.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="148.5" dy="0.0">FOMC अपने मानक गलियारे को</tspan><tspan x="148.5" dy="17.6">समायोजित करता है, जिससे</tspan><tspan x="148.5" dy="17.6">डॉलर-मूल्यवर्ग की</tspan><tspan x="148.5" dy="17.6">परिसंपत्तियों पर मिलने वाले</tspan><tspan x="148.5" dy="17.6">प्रतिफल बदलते हैं।</tspan></text>
-  <line x1="249.0" y1="299.0" x2="259.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 259.0,293.0 L 269.0,299.0 L 259.0,305.0 Z" fill="#64748B"/>
-  <rect x="273.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#C2410C" stroke-width="2"/>
-  <circle cx="369.5" cy="182.0" r="18" fill="#C2410C"/>
-  <text x="369.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="369.5" dy="0.0">2</tspan></text>
-  <text x="369.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="369.5" dy="0.0">वैश्विक प्रतिफल अंतर में</tspan><tspan x="369.5" dy="20.5">बदलाव</tspan></text>
-  <text x="369.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="369.5" dy="0.0">भारतीय और अमेरिकी सरकारी</tspan><tspan x="369.5" dy="17.6">ऋणपत्रों के बीच का प्रतिफल</tspan><tspan x="369.5" dy="17.6">अंतर तदनुसार बढ़ता या घटता</tspan><tspan x="369.5" dy="17.6">है।</tspan></text>
-  <line x1="470.0" y1="299.0" x2="480.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 480.0,293.0 L 490.0,299.0 L 480.0,305.0 Z" fill="#64748B"/>
-  <rect x="494.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#3730A3" stroke-width="2"/>
-  <circle cx="590.5" cy="182.0" r="18" fill="#3730A3"/>
-  <text x="590.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="590.5" dy="0.0">3</tspan></text>
-  <text x="590.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="590.5" dy="0.0">पोर्टफोलियो प्रवाह का</tspan><tspan x="590.5" dy="20.5">पुनर्संतुलन</tspan></text>
-  <text x="590.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="590.5" dy="0.0">विदेशी संस्थागत पूँजी उभरते</tspan><tspan x="590.5" dy="17.6">बाज़ारों के ऋणपत्रों और अमेरिकी</tspan><tspan x="590.5" dy="17.6">ऋणपत्रों के बीच पुनः आवंटित</tspan><tspan x="590.5" dy="17.6">होती है।</tspan></text>
-  <line x1="691.0" y1="299.0" x2="701.0" y2="299.0" stroke="#64748B" stroke-width="2.2" stroke-linecap="round"/><path d="M 701.0,293.0 L 711.0,299.0 L 701.0,305.0 Z" fill="#64748B"/>
-  <rect x="715.0" y="144.0" width="193.0" height="310.0" rx="14" fill="#FBF8F3" stroke="#DC2626" stroke-width="2"/>
-  <circle cx="811.5" cy="182.0" r="18" fill="#DC2626"/>
-  <text x="811.5" y="183.0" fill="#FFFFFF" font-size="16" font-weight="800" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', 'Nirmala UI', system-ui, sans-serif"><tspan x="811.5" dy="0.0">4</tspan></text>
-  <text x="811.5" y="226.0" fill="#1E293B" font-size="16" font-weight="800" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-heading"><tspan x="811.5" dy="0.0">मुद्रा और घरेलू नीति में</tspan><tspan x="811.5" dy="20.5">हलचल</tspan></text>
-  <text x="811.5" y="284.0" fill="#64748B" font-size="13" font-weight="500" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Inter, system-ui, -apple-system, sans-serif" data-role="card-detail"><tspan x="811.5" dy="0.0">विनिमय दर पर दबाव और</tspan><tspan x="811.5" dy="17.6">आयातित मूल्यों में बदलाव</tspan><tspan x="811.5" dy="17.6">आरबीआई की घरेलू नीतिगत</tspan><tspan x="811.5" dy="17.6">स्वायत्तता को प्रभावित करते</tspan><tspan x="811.5" dy="17.6">हैं।</tspan></text>
-</svg>
-
-*अमेरिकी फेडरल रिज़र्व का ब्याज दर समायोजन वैश्विक पूँजी बाज़ारों से होते हुए घरेलू भारतीय प्रतिफल और विनिमय दरों तक कैसे पहुँचता है।*

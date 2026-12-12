@@ -3,6 +3,11 @@ title: "Trade Basics: Exports, Imports and Deficits"
 slug: "trade-basics"
 description: "What a trade deficit is, how goods and services shape it, and why it is completely different from the government's fiscal deficit."
 lang: "en"
+track: "Economy and Regulation Basics"
+domain: "concepts"
+level: "foundation"
+last_reviewed: "2026-12-10"
+also_covers: ["Exports, Imports and Trade Balance", "Trade Deficit vs Fiscal Deficit", "Merchandise vs Services Trade"]
 ---
 
 # Trade Basics: Exports, Imports and Deficits
@@ -56,6 +61,11 @@ A nation can have private households buying imported laptops, creating a trade d
 
 *For the curious: When economists speak of the "twin deficits," they describe periods when both the national government borrows heavily from investors and the broader nation imports substantially more than it sells abroad simultaneously.*
 
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/trade-basics.en.svg" alt="Comparison table contrasting trade deficit covering cross-border trade vs fiscal deficit covering government budget and taxes." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Two distinct economic ledgers often confused in financial news</figcaption>
+</figure>
+
 - **A deficit is not a business loss.** When you buy groceries, you run a personal "trade deficit" with the local grocer because you buy food and sell them nothing back. Yet you received valuable nourishment in return. A country importing capital machinery or raw fuels is building productive domestic capacity, not going bankrupt.
 - **Merchandise headlines leave out services.** Media reports often highlight the monthly merchandise trade gap because port customs data is compiled very quickly. Because services data takes longer to gather, the initial headlines usually make the nation's trading gap look much wider than the final combined tally.
 - **Currency shifts alter the balance without trade moving.** If the domestic currency weakens against the dollar, the rupee cost of buying the same barrels of foreign oil rises immediately. The trade deficit expands on paper even if the physical volume of imported oil did not change at all.
@@ -68,8 +78,3 @@ Vikram nods slowly. "One is about what our entire country buys from the globe, a
 When a headline mentions a widening deficit, is it tracking the goods our economy imports or the taxes our government failed to collect?
 
 A trade deficit merely reflects the net balance of global commerce across an entire nation, not the financial health or fiscal discipline of its governing authorities.
-
-<figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/trade-basics.en.svg" alt="Comparison table contrasting trade deficit covering cross-border trade vs fiscal deficit covering government budget and taxes." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>Two distinct economic ledgers often confused in financial news</figcaption>
-</figure>
