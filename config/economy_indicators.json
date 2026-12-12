@@ -1,0 +1,615 @@
+{
+ "_readme": "Single source of truth for the Economy page. Each indicator lists its guides, its official source and how its value is fed. feed.kind: macro_csv (data/macro/<file>.csv), repo_rate (config/repo_rate_history.csv) or pending (no automatic feed yet; the tile shows the guide and the official release link instead of a number). priority: must = the page is incomplete without it, can = useful addition.",
+ "sections": [
+  {
+   "id": "snapshot",
+   "title": "Snapshot strip",
+   "blurb": "Headline dials in one line. Each one appears here once its feed is live.",
+   "strip": [
+    "cpi_headline",
+    "repo",
+    "real_repo",
+    "gdp",
+    "usdinr",
+    "gsec10"
+   ],
+   "guides": [
+    "inflation-rates-growth-dials",
+    "macro-data-and-long-term-plans"
+   ]
+  },
+  {
+   "id": "inflation",
+   "title": "Inflation",
+   "blurb": "Retail and wholesale price changes, with the food and core parts shown apart.",
+   "indicators": [
+    "cpi_headline",
+    "cpi_core",
+    "cpi_food",
+    "wpi"
+   ]
+  },
+  {
+   "id": "growth",
+   "title": "Growth & activity",
+   "blurb": "Output, factory activity and tax collections, read in nominal and real terms.",
+   "indicators": [
+    "gdp",
+    "iip",
+    "gst"
+   ]
+  },
+  {
+   "id": "rates",
+   "title": "Policy rate & liquidity",
+   "blurb": "What the RBI sets, what that means after inflation, and how much cash is in the banking system.",
+   "indicators": [
+    "repo",
+    "real_repo",
+    "liquidity"
+   ]
+  },
+  {
+   "id": "bonds",
+   "title": "Government bond yields",
+   "blurb": "The 10-year yield, the slope of the curve, and the gap between company and government borrowing.",
+   "indicators": [
+    "gsec10",
+    "curve",
+    "credit"
+   ]
+  },
+  {
+   "id": "currency",
+   "title": "Rupee & external sector",
+   "blurb": "The rupee, the reserves behind it, the current account, and crude oil.",
+   "indicators": [
+    "usdinr",
+    "forex",
+    "ca",
+    "brent"
+   ]
+  },
+  {
+   "id": "global",
+   "title": "Global context",
+   "blurb": "US yields and the dollar, which tend to travel into Indian markets.",
+   "indicators": [
+    "us10y",
+    "dxy"
+   ],
+   "guides": [
+    "why-india-watches-the-fed",
+    "comparing-countries"
+   ]
+  },
+  {
+   "id": "mf",
+   "title": "Mutual fund industry",
+   "blurb": "Monthly AMFI figures: SIP inflows, assets, category flows and investor participation.",
+   "indicators": [
+    "sip",
+    "aum",
+    "category",
+    "folios",
+    "demat"
+   ]
+  },
+  {
+   "id": "library",
+   "title": "Calendar, sources & reading reports",
+   "blurb": "When data arrives, where it comes from, and how to read the documents behind the numbers.",
+   "guides": [
+    "release-calendar-explained",
+    "how-to-read-rbi-policy-statement",
+    "how-to-read-amfi-monthly-release",
+    "how-to-read-a-sebi-circular",
+    "reading-outlooks-and-forecasts",
+    "primary-vs-secondary-sources",
+    "data-revisions",
+    "how-to-read-a-data-tile",
+    "correlation-is-not-cause",
+    "financial-year-and-quarters"
+   ]
+  }
+ ],
+ "indicators": {
+  "cpi_headline": {
+   "priority": "must",
+   "title": "CPI inflation (headline)",
+   "unit": "% year on year",
+   "freq": "Monthly",
+   "lag": "about the 12th of the next month",
+   "what": "How much the average retail basket costs compared with a year ago.",
+   "caution": "A year-on-year figure also carries last year's base. The same price move reads differently on a low or a high base.",
+   "source": {
+    "name": "MoSPI",
+    "url": "https://www.mospi.gov.in/"
+   },
+   "guides": [
+    "cpi-vs-wpi",
+    "headline-vs-core-inflation",
+    "base-effects",
+    "index-numbers-and-base-years",
+    "rbi-inflation-target",
+    "yoy-vs-mom"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "cpi_core": {
+   "priority": "must",
+   "title": "Core inflation",
+   "unit": "% year on year",
+   "freq": "Monthly",
+   "lag": "with CPI",
+   "what": "CPI with food and fuel taken out, a steadier view of underlying price pressure.",
+   "caution": "Core is not an official MoSPI headline series. Its definition depends on which items are excluded, so state the definition beside the number.",
+   "source": {
+    "name": "MoSPI (derived)",
+    "url": "https://www.mospi.gov.in/"
+   },
+   "guides": [
+    "headline-vs-core-inflation"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "cpi_food": {
+   "priority": "can",
+   "title": "Food inflation",
+   "unit": "% year on year",
+   "freq": "Monthly",
+   "lag": "with CPI",
+   "what": "Price change in the food and beverages group, the largest block of the CPI basket.",
+   "caution": "Vegetable and monsoon swings move this group sharply from month to month.",
+   "source": {
+    "name": "MoSPI",
+    "url": "https://www.mospi.gov.in/"
+   },
+   "guides": [
+    "food-inflation-and-monsoon",
+    "personal-inflation-vs-cpi"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "wpi": {
+   "priority": "must",
+   "title": "WPI inflation",
+   "unit": "% year on year",
+   "freq": "Monthly",
+   "lag": "about the 14th of the next month",
+   "what": "Price change at the wholesale gate: raw materials, fuel and manufactured goods.",
+   "caution": "WPI tracks businesses' costs, not what households pay. It can move opposite to CPI.",
+   "source": {
+    "name": "DPIIT, Office of the Economic Adviser",
+    "url": "https://eaindustry.nic.in/"
+   },
+   "guides": [
+    "cpi-vs-wpi"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "gdp": {
+   "priority": "must",
+   "title": "GDP growth",
+   "unit": "% year on year, real",
+   "freq": "Quarterly",
+   "lag": "about 60 days after the quarter ends",
+   "what": "Growth in the value of goods and services produced, after removing price change.",
+   "caution": "Early estimates are revised. Compare with the quarter a year earlier, not the previous quarter.",
+   "source": {
+    "name": "MoSPI (National Statistics Office)",
+    "url": "https://www.mospi.gov.in/"
+   },
+   "guides": [
+    "reading-gdp-growth",
+    "growth-vs-stock-returns",
+    "nominal-vs-real",
+    "data-revisions"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "iip": {
+   "priority": "must",
+   "title": "Industrial output (IIP)",
+   "unit": "% year on year",
+   "freq": "Monthly",
+   "lag": "about the 28th of the next month",
+   "what": "Change in factory, mining and power output.",
+   "caution": "Festival timing and the number of working days shift single months. Read the multi-month pattern.",
+   "source": {
+    "name": "MoSPI",
+    "url": "https://www.mospi.gov.in/"
+   },
+   "guides": [
+    "iip-and-core-sector",
+    "seasonality-in-data"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "gst": {
+   "priority": "must",
+   "title": "GST collections",
+   "unit": "₹ lakh crore, gross",
+   "freq": "Monthly",
+   "lag": "1st of the next month",
+   "what": "Gross tax collected under GST in the month, reflecting activity in the month before.",
+   "caution": "Gross and net figures differ by refunds. Say which one is shown.",
+   "source": {
+    "name": "Ministry of Finance, via PIB",
+    "url": "https://pib.gov.in/"
+   },
+   "guides": [
+    "gst-collections-explained",
+    "lakh-crore-million-billion"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "repo": {
+   "priority": "must",
+   "title": "RBI repo rate",
+   "unit": "%",
+   "freq": "At each MPC meeting",
+   "lag": "same day",
+   "what": "The rate at which the RBI lends to banks, the anchor for other interest rates.",
+   "caution": "The rate and the stance are separate decisions. Read both in the policy statement.",
+   "source": {
+    "name": "RBI MPC press release",
+    "url": "https://www.rbi.org.in/"
+   },
+   "guides": [
+    "repo-rate-explained",
+    "rate-cycles-and-stance",
+    "how-to-read-rbi-policy-statement",
+    "what-the-rbi-does"
+   ],
+   "feed": {
+    "kind": "repo_rate"
+   }
+  },
+  "real_repo": {
+   "priority": "must",
+   "title": "Real repo rate",
+   "unit": "percentage points",
+   "freq": "Monthly (derived)",
+   "lag": "with CPI",
+   "what": "Repo rate minus the latest year-on-year CPI inflation.",
+   "caution": "A simple subtraction using trailing inflation. Other definitions use expected inflation.",
+   "source": {
+    "name": "Derived from RBI and MoSPI",
+    "url": "https://www.rbi.org.in/"
+   },
+   "guides": [
+    "real-interest-rates",
+    "nominal-vs-real"
+   ],
+   "feed": {
+    "kind": "pending",
+    "needs": [
+     "repo",
+     "cpi_headline"
+    ]
+   }
+  },
+  "liquidity": {
+   "priority": "can",
+   "title": "Banking system liquidity",
+   "unit": "₹ lakh crore, surplus (+) or deficit (−)",
+   "freq": "Daily",
+   "lag": "next day",
+   "what": "Net cash the banking system has placed with, or borrowed from, the RBI.",
+   "caution": "Daily figures swing around tax dates and month ends.",
+   "source": {
+    "name": "RBI daily operations",
+    "url": "https://www.rbi.org.in/"
+   },
+   "guides": [
+    "system-liquidity-explained",
+    "how-banks-work-crr-slr"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "gsec10": {
+   "priority": "must",
+   "title": "10-year G-sec yield",
+   "unit": "%",
+   "freq": "Daily",
+   "lag": "same day",
+   "what": "The return implied by the price of the benchmark 10-year government bond.",
+   "caution": "Yield and price move in opposite directions. The benchmark bond changes from time to time.",
+   "source": {
+    "name": "CCIL / FBIL",
+    "url": "https://www.ccilindia.com/"
+   },
+   "guides": [
+    "bond-prices-and-yields",
+    "g-secs-and-t-bills",
+    "rates-and-debt-funds",
+    "bond-basics"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "curve": {
+   "priority": "can",
+   "title": "Yield curve slope (10Y − 1Y)",
+   "unit": "percentage points",
+   "freq": "Daily",
+   "lag": "same day",
+   "what": "How much more the 10-year yield is than the 1-year yield.",
+   "caution": "Slope describes the shape of today's yields. It is not a schedule for future rates.",
+   "source": {
+    "name": "CCIL / FBIL",
+    "url": "https://www.fbil.org.in/"
+   },
+   "guides": [
+    "yield-curve-explained",
+    "duration-in-plain-words"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "credit": {
+   "priority": "can",
+   "title": "Credit spread (AAA − G-sec)",
+   "unit": "percentage points",
+   "freq": "Daily",
+   "lag": "same day",
+   "what": "The extra yield top-rated company bonds pay over government bonds of similar maturity.",
+   "caution": "Needs a consistent pair of bonds with matching maturity, or the gap is distorted.",
+   "source": {
+    "name": "FBIL",
+    "url": "https://www.fbil.org.in/"
+   },
+   "guides": [
+    "credit-spreads-explained"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "usdinr": {
+   "priority": "must",
+   "title": "USD/INR",
+   "unit": "₹ per US dollar",
+   "freq": "Daily",
+   "lag": "same day",
+   "what": "How many rupees one US dollar buys. A higher number means a weaker rupee.",
+   "caution": "Market quote from a data provider, not the FBIL reference rate.",
+   "source": {
+    "name": "Market quote (Yahoo Finance)",
+    "url": "https://www.fbil.org.in/"
+   },
+   "guides": [
+    "why-the-rupee-moves",
+    "exchange-rates-101"
+   ],
+   "feed": {
+    "kind": "macro_csv",
+    "file": "usdinr.csv",
+    "change": "pct",
+    "decimals": 2
+   }
+  },
+  "forex": {
+   "priority": "must",
+   "title": "Forex reserves",
+   "unit": "US$ billion",
+   "freq": "Weekly (Friday)",
+   "lag": "about 7 days",
+   "what": "Foreign currency, gold and other reserve assets held by the RBI.",
+   "caution": "Valuation changes in gold and currencies move the total even when the RBI buys or sells nothing.",
+   "source": {
+    "name": "RBI weekly statistical supplement",
+    "url": "https://www.rbi.org.in/"
+   },
+   "guides": [
+    "forex-reserves-explained"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "ca": {
+   "priority": "can",
+   "title": "Current account balance",
+   "unit": "% of GDP",
+   "freq": "Quarterly",
+   "lag": "about 3 months",
+   "what": "Trade in goods and services plus income and transfers with the rest of the world.",
+   "caution": "Quarterly figures swing with oil prices and seasonal trade. Read several quarters.",
+   "source": {
+    "name": "RBI balance of payments",
+    "url": "https://www.rbi.org.in/"
+   },
+   "guides": [
+    "current-account-explained"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "brent": {
+   "priority": "can",
+   "title": "Brent crude",
+   "unit": "US$ per barrel",
+   "freq": "Daily",
+   "lag": "same day",
+   "what": "The global benchmark price for crude oil, a large import for India.",
+   "caution": "Front-month futures price. The contract rolls to the next month on expiry.",
+   "source": {
+    "name": "Market quote (Yahoo Finance)",
+    "url": null
+   },
+   "guides": [
+    "crude-oil-and-india"
+   ],
+   "feed": {
+    "kind": "macro_csv",
+    "file": "brent.csv",
+    "change": "pct",
+    "decimals": 2
+   }
+  },
+  "us10y": {
+   "priority": "can",
+   "title": "US 10-year Treasury yield",
+   "unit": "%",
+   "freq": "Daily",
+   "lag": "same day",
+   "what": "The benchmark yield on US government borrowing.",
+   "caution": "Compare changes, not levels, when linking to India. The relationship varies by period.",
+   "source": {
+    "name": "Market quote (Yahoo Finance)",
+    "url": null
+   },
+   "guides": [
+    "us-yields-and-the-dollar",
+    "why-india-watches-the-fed"
+   ],
+   "feed": {
+    "kind": "macro_csv",
+    "file": "us10y.csv",
+    "change": "pp",
+    "decimals": 2
+   }
+  },
+  "dxy": {
+   "priority": "can",
+   "title": "US Dollar Index (DXY)",
+   "unit": "index",
+   "freq": "Daily",
+   "lag": "same day",
+   "what": "The dollar against a basket of six major currencies. The rupee is not in the basket.",
+   "caution": "Shows dollar strength against other currencies, not directly against the rupee.",
+   "source": {
+    "name": "Market quote (Yahoo Finance)",
+    "url": null
+   },
+   "guides": [
+    "us-yields-and-the-dollar"
+   ],
+   "feed": {
+    "kind": "macro_csv",
+    "file": "dxy.csv",
+    "change": "pct",
+    "decimals": 2
+   }
+  },
+  "sip": {
+   "priority": "must",
+   "title": "Monthly SIP inflow",
+   "unit": "₹ crore",
+   "freq": "Monthly",
+   "lag": "about the 10th of the next month",
+   "what": "Money invested through systematic investment plans in the month.",
+   "caution": "Inflow is not the number of investors. One investor can run several SIPs.",
+   "source": {
+    "name": "AMFI monthly data",
+    "url": "https://www.amfiindia.com/"
+   },
+   "guides": [
+    "sip-numbers-explained",
+    "sip-registrations-and-stoppages",
+    "how-to-read-amfi-monthly-release"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "aum": {
+   "priority": "must",
+   "title": "Industry assets (AUM)",
+   "unit": "₹ lakh crore",
+   "freq": "Monthly",
+   "lag": "with SIP data",
+   "what": "Total mutual fund assets, which rise with both new money and market movement.",
+   "caution": "Assets can rise with no new investment at all, when prices rise.",
+   "source": {
+    "name": "AMFI monthly data",
+    "url": "https://www.amfiindia.com/"
+   },
+   "guides": [
+    "aum-growth-flows-vs-markets",
+    "mf-aum-to-gdp"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "category": {
+   "priority": "can",
+   "title": "Net flows by category",
+   "unit": "₹ crore",
+   "freq": "Monthly",
+   "lag": "with SIP data",
+   "what": "Money in minus money out for equity, debt, hybrid and other fund groups.",
+   "caution": "Net flow nets redemptions against purchases. A small net figure can hide large two-way flows.",
+   "source": {
+    "name": "AMFI monthly data",
+    "url": "https://www.amfiindia.com/"
+   },
+   "guides": [
+    "reading-category-flows"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "folios": {
+   "priority": "can",
+   "title": "Folios",
+   "unit": "crore",
+   "freq": "Monthly",
+   "lag": "with SIP data",
+   "what": "Count of investment accounts with fund houses.",
+   "caution": "One investor can hold many folios, so folios are not investors.",
+   "source": {
+    "name": "AMFI monthly data",
+    "url": "https://www.amfiindia.com/"
+   },
+   "guides": [
+    "folios-vs-investors"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  },
+  "demat": {
+   "priority": "can",
+   "title": "Demat accounts",
+   "unit": "crore",
+   "freq": "Monthly",
+   "lag": "about the 10th of the next month",
+   "what": "Accounts held at the two depositories, NSDL and CDSL.",
+   "caution": "Accounts, not people. One person can hold several demat accounts.",
+   "source": {
+    "name": "NSDL and CDSL",
+    "url": "https://www.cdslindia.com/"
+   },
+   "guides": [
+    "demat-accounts-vs-investors"
+   ],
+   "feed": {
+    "kind": "pending"
+   }
+  }
+ }
+}
