@@ -599,3 +599,29 @@ html, body {
 .fp-toolbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: -4px; }
 .fp-toolbar[hidden] { display: none; }
 .fp-span-note { font-size: 11.5px; color: var(--muted); }
+
+/* ---- Deep read panel ---- */
+.dp-wide { grid-column: 1 / -1; }
+.dp-kpis { grid-template-columns: repeat(3, 1fr); margin-bottom: 10px; }
+.dp-note { margin: 8px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--body); }
+.dp-warn { margin: 8px 0 0; font-size: 12.5px; line-height: 1.5; background: var(--amber-soft); border: 1px solid var(--amber); border-radius: 8px; padding: 7px 10px; color: var(--ink); }
+.dp-split { display: flex; height: 12px; border-radius: 999px; overflow: hidden; background: var(--surface-2); margin-top: 4px; }
+.dp-gap { background: var(--amber); } .dp-intra { background: var(--teal); }
+.dp-band { position: relative; height: 10px; border-radius: 999px; margin-top: 6px; background: linear-gradient(90deg, var(--amber-soft), var(--gain-soft)); border: 1px solid var(--border); }
+.dp-band i { position: absolute; top: -4px; width: 3px; height: 16px; background: var(--ink); transform: translateX(-50%); border-radius: 2px; }
+.dp-band-l { display: flex; justify-content: space-between; gap: 8px; font-size: 11px; color: var(--muted); margin-top: 4px; }
+.dp-regime { margin-top: 10px; font-size: 13px; color: var(--body); } .dp-regime strong { color: var(--ink); }
+.dp-table { width: 100%; margin-top: 8px; font-size: 12px; border-collapse: collapse; }
+.dp-table th, .dp-table td { text-align: left; padding: 5px 6px; border-bottom: 1px solid var(--border); }
+.dp-table th { color: var(--muted); font-weight: 700; font-size: 10.5px; letter-spacing: .04em; }
+.dp-bar { fill: var(--teal); opacity: .55; } .dp-bar-tail { fill: var(--amber); opacity: .8; }
+.dp-normal { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-dasharray: 4 3; }
+.dp-uw { fill: var(--loss-soft); } .dp-uw-line { stroke: var(--loss); stroke-width: 1.4; }
+.dp-seg { margin-bottom: 8px; display: flex; gap: 6px; }
+.dp-maths { margin-top: 10px; font-size: 12.5px; color: var(--body); border-top: 1px dashed var(--border); padding-top: 8px; }
+.dp-maths summary { cursor: pointer; font-weight: 700; color: var(--teal); }
+.dp-maths div { margin-top: 6px; line-height: 1.55; }
+@media (max-width: 780px) { .dp-kpis { grid-template-columns: 1fr; } .dp-wide { grid-column: auto; } }
+.dp-wide .fp-svg { max-width: 640px; margin: 0 auto; }
+.dp-panel .fp-card { overflow-x: auto; }
+.dp-table th, .dp-table td { white-space: normal; vertical-align: top; }
