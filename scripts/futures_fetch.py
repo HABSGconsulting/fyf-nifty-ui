@@ -360,21 +360,108 @@ def ingest_single_date(
         raise
 
 
+def trading_days_between(start_excl: date, end_incl: date, holidays: set[date]) -> list[date]:
+    out, cur = [], start_excl + timedelta(days=1)
+    while cur <= end_incl:
+        if is_trading_day(cur, holidays):
+            out.append(cur)
+        cur += timedelta(days=1)
+    return out
+
+
+def _load_ledger(fp: Path) -> dict:
+    if fp.is_file():
+        try:
+            return json.loads(fp.read_text(encoding="utf-8")).get("dates", {})
+        except Exception:
+            return {}
+    return {}
+
+
+def ingest_missing(
+    until: date,
+    root: Path,
+    spot_map: dict[str, float] | None = None,
+    final_attempt: bool = False,
+    max_days: int | None = None,
+) -> dict:
+    """Self-healing catch-up: fetch every trading day after the last stored date, up to `until`.
+
+    - State is read from the data itself (last stored trade_date), so a skipped run needs no special handling.
+    - A past day whose file returns 404 is recorded in data/futures/missing_dates.json (probable unlisted holiday)
+      and is not retried; it is surfaced by data_health.py. Today's 404 is quiet unless `final_attempt`.
+    - At most `max_days` days are fetched per run (oldest first); a bigger gap is left for the backfill workflow.
+    """
+    spot_map = spot_map or {}
+    settings = json.loads((root / "config/futures_settings.json").read_text(encoding="utf-8"))
+    holidays = load_holidays(root / "config/nse_holidays.csv")
+    out_dir = root / "data/futures"
+    ledger_fp = out_dir / "missing_dates.json"
+    cap = int(max_days if max_days is not None else settings.get("max_catchup_days", 30))
+
+    existing = load_raw_csv(out_dir / "raw_nifty_futures.csv")
+    summary = {"ingested": [], "missing": [], "not_yet": [], "deferred": 0, "from": None}
+    if existing:
+        last = max(date.fromisoformat(r["trade_date"]) for r in existing)
+        todo = trading_days_between(last, until, holidays)
+        summary["from"] = last.isoformat()
+    else:
+        print("[NOTE] No stored history: ingesting today only. Run the backfill workflow for history.", flush=True)
+        todo = [until] if is_trading_day(until, holidays) else []
+
+    ledger = _load_ledger(ledger_fp)
+    todo = [d for d in todo if d.isoformat() not in ledger]
+    if len(todo) > cap:
+        summary["deferred"] = len(todo) - cap
+        print(f"[GAP TOO LARGE] {len(todo)} missing trading days; fetching the oldest {cap} now. "
+              "Run the backfill workflow for the rest.", flush=True)
+        todo = todo[:cap]
+
+    min_interval = 1.0 / max(0.5, float(settings.get("rate_limit_rps", 3.0)))
+    for td in todo:
+        t0 = time.monotonic()
+        is_today = td == until
+        ok = ingest_single_date(td, root, spot_map, final_attempt=(final_attempt and is_today))
+        if ok:
+            summary["ingested"].append(td.isoformat())
+        elif is_today:
+            summary["not_yet"].append(td.isoformat())
+        else:
+            ledger[td.isoformat()] = f"no NSE file when checked on {until.isoformat()} (unlisted holiday?)"
+            summary["missing"].append(td.isoformat())
+            print(f"[MISSING] {td}: no NSE file; recorded in missing_dates.json and not retried.", flush=True)
+        if len(todo) > 1:
+            el = time.monotonic() - t0
+            if el < min_interval:
+                time.sleep(min_interval - el)
+
+    if summary["missing"]:
+        out_dir.mkdir(parents=True, exist_ok=True)
+        ledger_fp.write_text(json.dumps({"dates": ledger}, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
+    print(f"[CATCH-UP] ingested={len(summary['ingested'])} missing={len(summary['missing'])} "
+          f"not_yet={len(summary['not_yet'])} deferred={summary['deferred']}", flush=True)
+    return summary
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Daily NSE F&O Bhavcopy fetcher for NIFTY Futures Term Structure")
-    ap.add_argument("--date", default="", help="Trade date YYYY-MM-DD (defaults to today IST)")
+    ap.add_argument("--date", default="", help="Fetch just this trade date. Without --date the script catches up every missing trading day since the last stored one.")
     ap.add_argument("--spot-csv", default="", help="Optional path to existing Nifty spot CSV archive")
     ap.add_argument("--local-zip", default="", help="Optional local NSE bhavcopy zip for offline testing")
     ap.add_argument("--force", action="store_true", help="Re-ingest even if date already present")
+    ap.add_argument("--max-days", type=int, default=None, help="Cap on missing days fetched per run (default: settings max_catchup_days)")
     ap.add_argument("--final-attempt", action="store_true",
                     help="Treat a 404 as a failure (stale banner + non-zero exit). Without it a 404 only logs and exits 0, "
                          "so early scheduled runs do not raise alarms before NSE publishes the file.")
     args = ap.parse_args()
 
-    td = date.fromisoformat(args.date) if args.date else datetime.now(IST).date()
     spot_map = load_spot_archive(Path(args.spot_csv)) if args.spot_csv else {}
     local_zip = Path(args.local_zip) if args.local_zip else None
-    ingest_single_date(td, ROOT_DIR, spot_map, local_zip=local_zip, force=args.force, final_attempt=args.final_attempt)
+    if args.date or local_zip or args.force:
+        td = date.fromisoformat(args.date) if args.date else datetime.now(IST).date()
+        ingest_single_date(td, ROOT_DIR, spot_map, local_zip=local_zip, force=args.force, final_attempt=True)
+    else:
+        ingest_missing(datetime.now(IST).date(), ROOT_DIR, spot_map, final_attempt=args.final_attempt, max_days=args.max_days)
 
 
 if __name__ == "__main__":

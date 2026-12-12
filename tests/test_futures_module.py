@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import futures_fetch
-from futures_fetch import ingest_single_date, parse_legacy_csv, parse_udiff_csv, upsert_raw_rows
+from futures_fetch import ingest_missing, ingest_single_date, parse_legacy_csv, parse_udiff_csv, upsert_raw_rows
 from futures_metrics import compute_all_series
 from futures_validate import (
     SchemaDriftError,
@@ -238,6 +238,55 @@ class TestFuturesModule(unittest.TestCase):
             write_outputs(Path(tmp), der, latest, hist, life)
             self.assertTrue((Path(tmp) / "history_long.json").exists())
             self.assertNotIn("long_series", json.loads((Path(tmp) / "history.json").read_text(encoding="utf-8")))
+
+    def test_catch_up_fills_gap_records_missing_day_and_is_idempotent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._temp_root(tmp)
+            z = Path(tmp) / "seed.zip"
+            z.write_bytes(self._udiff_zip())
+            self.assertTrue(ingest_single_date(date(2026, 12, 7), root, {}, local_zip=z))  # last stored day
+            ok_zip = self._udiff_zip()
+
+            def fake_download(url, *a, **k):
+                if "20261209" in url:
+                    raise urllib.error.HTTPError(url, 404, "Not Found", None, None)  # unlisted holiday
+                return ok_zip
+
+            with mock.patch.object(futures_fetch, "download_zip_bytes", side_effect=fake_download):
+                s = ingest_missing(date(2026, 12, 11), root, {}, final_attempt=False)
+            self.assertEqual(s["ingested"], ["2026-12-08", "2026-12-10", "2026-12-11"])
+            self.assertEqual(s["missing"], ["2026-12-09"])
+            ledger = json.loads((root / "data/futures/missing_dates.json").read_text(encoding="utf-8"))
+            self.assertIn("2026-12-09", ledger["dates"])
+            # second run: nothing to do, the missing day is not retried
+            with mock.patch.object(futures_fetch, "download_zip_bytes", side_effect=AssertionError("must not download")):
+                s2 = ingest_missing(date(2026, 12, 11), root, {})
+            self.assertEqual((s2["ingested"], s2["missing"]), ([], []))
+
+    def test_catch_up_cap_leaves_rest_for_backfill(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._temp_root(tmp)
+            z = Path(tmp) / "seed.zip"
+            z.write_bytes(self._udiff_zip())
+            ingest_single_date(date(2026, 12, 1), root, {}, local_zip=z)
+            ok_zip = self._udiff_zip()
+            with mock.patch.object(futures_fetch, "download_zip_bytes", return_value=ok_zip):
+                s = ingest_missing(date(2026, 12, 11), root, {}, max_days=3)
+            self.assertEqual(len(s["ingested"]), 3)
+            self.assertEqual(s["deferred"], 5)  # 8 trading days missing, 3 fetched
+
+    def test_todays_404_is_quiet_until_final_attempt(self):
+        err = urllib.error.HTTPError("u", 404, "Not Found", None, None)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = self._temp_root(tmp)
+            z = Path(tmp) / "seed.zip"
+            z.write_bytes(self._udiff_zip())
+            ingest_single_date(date(2026, 12, 10), root, {}, local_zip=z)
+            with mock.patch.object(futures_fetch, "download_zip_bytes", side_effect=err):
+                s = ingest_missing(date(2026, 12, 11), root, {}, final_attempt=False)
+                self.assertEqual(s["not_yet"], ["2026-12-11"])
+                with self.assertRaises(urllib.error.HTTPError):
+                    ingest_missing(date(2026, 12, 11), root, {}, final_attempt=True)
 
     # ---- helpers
     def _temp_root(self, tmp: str) -> Path:
