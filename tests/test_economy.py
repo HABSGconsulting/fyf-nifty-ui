@@ -41,6 +41,37 @@ class Registry(unittest.TestCase):
         self.assertIn("Education, not advice", body)
 
 
+class Hindi(unittest.TestCase):
+    def setUp(self):
+        self.reg = json.load(open(os.path.join(ROOT, "config", "economy_indicators.json"), encoding="utf-8"))
+        self.hi = json.load(open(os.path.join(ROOT, "config", "economy_indicators.hi.json"), encoding="utf-8"))
+
+    def test_hindi_text_is_complete(self):
+        be.check_complete(self.reg, self.hi)                       # raises if anything is missing
+
+    def test_incomplete_hindi_is_refused(self):
+        broken = json.loads(json.dumps(self.hi))
+        del broken["indicators"]["gdp"]["caution"]
+        with self.assertRaises(SystemExit):
+            be.check_complete(self.reg, broken)
+
+    def test_hindi_page_links_hindi_guides_and_has_no_english_prose(self):
+        body = be.render(self.reg, be.guide_titles("hi"), self.hi, "hi")
+        self.assertEqual(body.count('class="econ-tile"'), len(self.reg["indicators"]))
+        self.assertIn('href="/hi/guides/', body)
+        self.assertNotIn('href="/guides/', body)
+        for phrase in ("Education, not advice", "Read the guide", "How to read this tile", "Watch for"):
+            self.assertNotIn(phrase, body)
+
+    def test_overrides_only_for_guides_that_exist(self):
+        for slug in self.hi.get("title_overrides", {}):
+            self.assertIn(slug, be.guide_titles("hi"))
+
+    def test_units_travel_with_the_tile_for_the_script(self):
+        body = be.render(self.reg, be.guide_titles("hi"), self.hi, "hi")
+        self.assertIn('data-unit="₹ प्रति अमेरिकी डॉलर"', body)
+
+
 class Data(unittest.TestCase):
     def test_changes_and_weekend_skip(self):
         with tempfile.TemporaryDirectory() as d:

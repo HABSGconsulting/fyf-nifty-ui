@@ -88,6 +88,7 @@ def repo_entry(ind, today):
            "chg_kind": "pp", "stale": False}
     if "verify" in last[2].lower():
         out["note"] = "Awaiting verification against the RBI press release"
+        out["note_key"] = "verify"
     return out
 
 
