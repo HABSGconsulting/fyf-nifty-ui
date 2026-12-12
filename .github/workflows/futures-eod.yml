@@ -65,7 +65,9 @@ jobs:
         run: |
           git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          git add data/futures public/futures
+          for p in data/futures public/futures; do
+            [ -e "$p" ] && git add "$p"
+          done
           if git diff --cached --quiet; then echo "No futures changes."; exit 0; fi
           git commit -m "data: NIFTY futures term structure ($(date -u +'%Y-%m-%d'))"
           for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 5; done

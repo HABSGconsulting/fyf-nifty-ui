@@ -110,7 +110,9 @@ jobs:
         run: |
           git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          git add data/snapshots data/history_archive.json data/valuation_archive.json public/chart-data.json
+          for p in data/snapshots data/history_archive.json data/valuation_archive.json public/chart-data.json; do
+            [ -e "$p" ] && git add "$p"
+          done
           if git diff --cached --quiet; then echo "No data changes to commit."; exit 0; fi
           git commit -m "data: update NIFTY 50 snapshots, history archive & chart-data.json ($(date -u +'%Y-%m-%d'))"
           for i in 1 2 3; do
