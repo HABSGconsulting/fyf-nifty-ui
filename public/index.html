@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=7">
+  <link rel="stylesheet" href="./style.css?v=8">
   <style id="tm-ui-polish-v14">
     /* Single-row header */
     .tm-header-bar { display: flex !important; align-items: center !important; justify-content: space-between !important; flex-wrap: nowrap !important; gap: 12px !important; }
@@ -284,6 +284,32 @@
         <span class="tm-card-cue">Read insight →</span>
       </div>
       <div class="tm-sector-grid" id="sectorGrid"></div>
+    </section>
+
+    <!-- DERIVATIVES: NIFTY FUTURES TERM STRUCTURE (filled by futures-panel.js; hidden if futures data is unavailable) -->
+    <section class="tm-panel fp-panel" id="futuresPanel" aria-labelledby="futTitle" hidden>
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker" id="futKicker">DERIVATIVES · NSE END-OF-DAY</span>
+          <h2 id="futTitle">Futures Term Structure — Premium, Repo &amp; Carry</h2>
+        </div>
+        <div class="tm-top-right-badges">
+          <span class="tm-val-zone-badge mono fp-state" id="futState">—</span>
+          <button type="button" class="tm-link-cue" id="futOpen">Read insight →</button>
+        </div>
+      </div>
+      <div class="fp-stale" id="futStale" role="status" hidden></div>
+      <p class="fp-lead" id="futLead" tabindex="0" role="button" title="Open the insight briefing"></p>
+      <div class="fp-kpis" id="futKpis"></div>
+      <div class="fp-grid" id="futGrid"></div>
+      <div class="fp-table-wrap"><table class="fp-table mono" id="futTable"></table></div>
+      <div class="fp-notes">
+        <h3>How to read this page</h3>
+        <ul id="futNotes"></ul>
+      </div>
+      <div class="tm-inline-disclaimer" id="futDisclaimer">
+        <strong>Education, not advice:</strong> The premium describes how futures are priced today and is not a forecast of where the index will go. Index futures are leveraged derivatives and losses can exceed the margin deposited. Nothing here is a recommendation to trade. <span id="futSource"></span>
+      </div>
     </section>
 
     <!-- MULTI-PERIOD PERSPECTIVE WITH MINI SPARKLINES & WORST DIP -->
@@ -657,5 +683,6 @@
   </footer>
 
   <script src="./app.js?v=7" defer></script>
+  <script src="./futures-panel.js?v=1" defer></script>
 </body>
 </html>

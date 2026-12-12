@@ -1,0 +1,72 @@
+name: Futures Backfill
+
+# One-off / repair: load NSE F&O bhavcopies for NIFTY futures over a date range, rebuild all
+# derived JSON, publish to public/futures/. Throttled (<=3 req/s) and resumable: dates already in
+# data/futures/raw_nifty_futures.csv are skipped, so re-running after a timeout continues where it stopped.
+# UDiFF files (from 8 Jul 2024) carry the index close, so no spot CSV is needed from that date.
+on:
+  workflow_dispatch:
+    inputs:
+      start_date:
+        description: 'Start date (YYYY-MM-DD). UDiFF format starts 2024-07-08.'
+        required: true
+        default: '2024-07-08'
+      end_date:
+        description: 'End date (YYYY-MM-DD)'
+        required: true
+        default: '2026-12-10'
+      force:
+        description: 'Re-download dates already stored'
+        required: false
+        default: 'false'
+        type: choice
+        options: ['false', 'true']
+
+concurrency:
+  group: nifty-data
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+
+      - name: Run unit tests
+        run: python -m unittest tests.test_futures_module
+
+      - name: Backfill
+        run: |
+          ARGS=""
+          [ "${{ github.event.inputs.force }}" = "true" ] && ARGS="--force"
+          python scripts/futures_backfill.py --start "${{ github.event.inputs.start_date }}" --end "${{ github.event.inputs.end_date }}" $ARGS
+
+      - name: Publish JSON for Pages
+        if: always()
+        run: |
+          mkdir -p public/futures
+          for f in latest history lifecycle; do
+            [ -f data/futures/$f.json ] && cp -f data/futures/$f.json public/futures/$f.json
+          done
+          true
+
+      - name: Commit & push (rebase-safe; also saves partial progress after a timeout)
+        if: always()
+        run: |
+          git config user.name  "fyf-nifty-bot"
+          git config user.email "bot@fundyourfreedom.in"
+          for p in data/futures public/futures; do
+            [ -e "$p" ] && git add "$p"
+          done
+          if git diff --cached --quiet; then echo "No futures changes."; exit 0; fi
+          git commit -m "data: futures backfill ${{ github.event.inputs.start_date }} to ${{ github.event.inputs.end_date }}"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 5; done
+          exit 1
