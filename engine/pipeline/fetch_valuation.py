@@ -54,8 +54,14 @@ def _fetch_nse_indices_chunk(index_name: str, start_dt: date, end_dt: date) -> l
             "endDate": end_dt.strftime("%d-%b-%Y"),
         })
     }
-    resp = requests.post(url, json=payload, headers=HEADERS, timeout=20)
-    resp.raise_for_status()
+    sess = requests.Session()
+    try:                                   # warm-up visit: the site sets cookies it expects on the data call
+        sess.get("https://www.niftyindices.com/reports/historical-data", headers={"User-Agent": HEADERS["User-Agent"]}, timeout=20)
+    except Exception:
+        pass
+    resp = sess.post(url, json=payload, headers=HEADERS, timeout=30)
+    if resp.status_code != 200 or not resp.text.lstrip().startswith("{"):
+        raise RuntimeError(f"HTTP {resp.status_code}, body starts: {resp.text[:120]!r}")
     raw = resp.json()
     d_str = raw.get("d")
     if not d_str:
