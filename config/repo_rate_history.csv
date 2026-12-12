@@ -1,0 +1,8 @@
+effective_date,repo_rate_pct,source,status
+2023-02-08,6.50,RBI MPC Press Release,verify_before_prod
+2025-02-07,6.25,RBI MPC Press Release,verify_before_prod
+2025-04-09,6.00,RBI MPC Press Release,verify_before_prod
+2025-06-06,5.50,RBI MPC Press Release,verify_before_prod
+2025-12-05,5.25,RBI MPC Press Release,verify_before_prod
+2026-10-09,5.50,RBI MPC Press Release (Oct 2026),confirmed
+2026-12-04,6.00,RBI MPC Press Release (4 Dec 2026),confirmed

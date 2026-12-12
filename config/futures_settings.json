@@ -1,0 +1,20 @@
+{
+  "headline_min_dte": 7,
+  "rollover_max_dte": 7,
+  "close_to_index_pts": 10.0,
+  "window_1y_trading_days": 250,
+  "window_3y_trading_days": 750,
+  "min_observations_percentile": 120,
+  "lifecycle_contracts_count": 12,
+  "default_dividend_yield_pct": 1.0,
+  "dividend_yield_source": "Configured assumption (replace with NSE index valuation feed when live)",
+  "dividend_yield_as_of": "2026-12-10",
+  "rate_limit_rps": 3.0,
+  "repo_staleness_days": 100,
+  "spot_crosscheck_warn_pts": 2.0,
+  "max_abs_basis_pct": 5.0,
+  "max_spot_day_move_pct": 12.0,
+  "consecutive_failures_alert_threshold": 2,
+  "user_agent": "FundYourFreedom-Markets-EOD/1.0 (+https://markets.fundyourfreedom.in)",
+  "repo_verified_as_of": "2026-12-12"
+}
