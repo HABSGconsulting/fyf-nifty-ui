@@ -1,3 +1,4 @@
+import snapshot_rules
 import os
 import io
 import json
@@ -162,7 +163,8 @@ def write_snapshot(
         "rsi_14": None,
         "significant_move": abs(pct_change) > 1.0,
         "_source": source_tag,
-        "_fetched_at": datetime.now().strftime("%Y-%m-%dT%H:%M:%S+05:30"),
+        "_final": True,
+        "_fetched_at": snapshot_rules.stamp(),
     }
 
     path = os.path.join(SNAPSHOT_DIR, f"{date_str}.json")
@@ -209,19 +211,30 @@ def main():
         except Exception:
             prev_close = None
 
+    refreshed = 0
     for target_date, row in df.iterrows():
+        d = target_date.date() if hasattr(target_date, "date") else target_date
         snap_path = os.path.join(SNAPSHOT_DIR, f"{target_date.strftime('%Y-%m-%d')}.json")
+        existing = None
         if os.path.exists(snap_path):
             with open(snap_path, encoding="utf-8") as f:
-                prev_close = json.load(f).get("close")
-            skipped += 1
+                existing = json.load(f)
+        if not snapshot_rules.needs_write(existing, d):
+            if existing:
+                prev_close = existing.get("close")
+                skipped += 1
+            else:
+                log.info("Not storing %s: the session is not finished yet (partial bar).", d)
             continue
-
         write_snapshot(target_date, row, prev_close, source_tag=source_tag, dry_run=args.dry_run)
+        if existing:
+            refreshed += 1
+            if abs(float(existing.get("close") or 0) - float(row["Close"])) > 0.01:
+                log.warning("Corrected %s: close %.2f -> %.2f", d, existing.get("close"), float(row["Close"]))
         prev_close = round(float(row["Close"]), 2)
         written += 1
 
-    log.info("Done. Written: %d  Skipped: %d", written, skipped)
+    log.info("Done. Written: %d (of which refreshed: %d)  Skipped: %d", written, refreshed, skipped)
 
 
 if __name__ == "__main__":
