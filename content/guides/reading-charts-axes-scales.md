@@ -92,3 +92,8 @@ Because a chart's visual slope is merely an artifact of axis boundaries, aspect 
 </svg>
 
 *Comparing common chart construction choices, what they emphasize, and how they can mislead.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-charts-axes-scales.en.svg" alt="Visual drop of a 2 percent index change on a full 0 to 100 axis versus a truncated 97 to 100 axis." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>A 2% index drop takes over 2/3 of the frame when truncated</figcaption>
+</figure>

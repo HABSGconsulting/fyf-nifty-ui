@@ -95,3 +95,8 @@ Probability measures the weight of possibilities across many repetitions, but it
 </svg>
 
 *Translating common probability phrases into plain percentages and expected occurrences over a 250-day trading year (illustration only).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/probability-plain-words.en.svg" alt="Comparison of probability phrases showing their equivalent percentage, frequency in 100 sessions, and typical market context." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How common expressions translate into percentages and frequency</figcaption>
+</figure>

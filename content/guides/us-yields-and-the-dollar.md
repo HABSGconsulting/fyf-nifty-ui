@@ -86,3 +86,8 @@ Tracking US yields and the dollar index explains global capital tides, but it ca
 </svg>
 
 *The Yield Spread Gap: How US rate shifts alter the risk premium buffer for emerging market assets.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/us-yields-and-the-dollar.en.svg" alt="Comparison of US baseline yields, emerging market yields, yield spreads, and resulting capital flow direction across scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How changing US yields shift foreign investment direction</figcaption>
+</figure>

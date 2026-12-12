@@ -92,3 +92,8 @@ FBIL प्रत्येक कारोबारी दिन बाज़ा
 </svg>
 
 *क्रेडिट स्प्रेड साख की श्रेणी के आधार पर संप्रभु आधार रेखा के ऊपर जुड़ते हैं (*केवल उदाहरण के लिए*)।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/credit-spreads-explained.hi.svg" alt="10-वर्षीय बॉन्ड प्रतिफल की तुलना: सरकारी G-Sec 7 प्रतिशत, AAA कॉर्पोरेट बॉन्ड 8.5 प्रतिशत, और AA कॉर्पोरेट बॉन्ड 9.3 प्रतिशत।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>10-वर्षीय G-Sec पर कॉर्पोरेट क्रेडिट जोखिम के लिए अतिरिक्त प्रतिफल</figcaption>
+</figure>

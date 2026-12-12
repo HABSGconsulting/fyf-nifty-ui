@@ -101,3 +101,8 @@ A budget deficit measures how much fresh debt a sovereign issues this year, not 
 </svg>
 
 *How a national budget deficit translates into market borrowing and economy-wide interest rates.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/budget-and-fiscal-deficit.en.svg" alt="Fiscal deficit calculated as total expenditure minus total non-debt receipts, showing net borrowing required." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How government spending and non-debt receipts determine borrowing need</figcaption>
+</figure>

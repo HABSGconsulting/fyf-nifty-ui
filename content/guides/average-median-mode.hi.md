@@ -93,3 +93,8 @@ lang: "hi"
 </svg>
 
 *कैसे एक अकेला बड़ा असाधारण आँकड़ा अंकगणितीय औसत को मध्यिका और बहुलक से बहुत ऊपर खींच लेता है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/average-median-mode.hi.svg" alt="मासिक आय का तुलनात्मक चार्ट जो दर्शाता है कि औसत ₹120000 हो जाता है जबकि मध्यिका और बहुलक ₹40000 पर रहते हैं।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>एक असाधारण आँकड़ा मध्यिका की तुलना में औसत को कैसे खींचता है</figcaption>
+</figure>

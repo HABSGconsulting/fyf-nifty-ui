@@ -160,3 +160,8 @@ SD वार्षिक अस्थिरता और इंडिया VIX 
 
 - **संबंधित मार्गदर्शिकाएँ:** [इंप्लाइड बनाम रियलाइज़्ड वोलैटिलिटी: इंडिया VIX वास्तव में क्या मापता है](/hi/guides/implied-vs-realised-volatility-india-vix/)
 - **शब्दकोश पद:** [मानक विचलन](/hi/glossary/#standard-deviation) · [भारी पूँछ](/hi/glossary/#fat-tails) · [रियलाइज़्ड वोलैटिलिटी](/hi/glossary/#realised-volatility)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/daily-standard-deviation-sigma.hi.svg" alt="घंटी का वक्र जो दैनिक बाज़ार चाल दर्शाता है जहाँ 68% दिन ±1 सिग्मा में रहते हैं और 1.8% की चाल 1 सिग्मा से बाहर होती है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>1% मानक विचलन आधार के विरुद्ध दैनिक उतार-चढ़ाव को समझना</figcaption>
+</figure>

@@ -95,3 +95,8 @@ Short selling allows markets to reflect negative news and price discovery, but b
 </svg>
 
 *The lifecycle of a cash short position from borrowing to return.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/short-selling-basics.en.svg" alt="Comparison of risk and return limits between long positions and short positions." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Comparing payoff asymmetry between buying and short selling shares</figcaption>
+</figure>

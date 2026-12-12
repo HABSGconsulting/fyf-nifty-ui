@@ -147,3 +147,8 @@ also_covers: ["Volatility Clustering in Equities", "Market Timing Risk", "Best a
 
 - **संबंधित मार्गदर्शिकाएँ:** [सामान्य शोर बनाम वास्तविक चाल: दैनिक मानक विचलन पढ़ना](/hi/guides/daily-standard-deviation-sigma/) · [शिखर से नीचे के वक्र और वर्ष के भीतर गिरावट: इक्विटी का प्रवेश मूल्य](/hi/guides/underwater-curves-intra-year-drawdowns/) · [रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं](/hi/guides/rolling-returns-and-sip-xirr/)
 - **शब्दकोश पद:** [अस्थिरता का गुच्छा](/hi/glossary/#volatility-clustering) · [टोटल रिटर्न इंडेक्स (TRI)](/hi/glossary/#tri)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/cost-of-missing-best-days.hi.svg" alt="मार्च और अप्रैल 2020 के दौरान निफ्टी 50 की चार सबसे बड़ी गिरावटों और चार सबसे बड़ी बढ़तों की तुलना करने वाली तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>निफ्टी 50 की सबसे बड़ी दैनिक चालें छह सप्ताह की उथल-पुथल में ही आईं</figcaption>
+</figure>

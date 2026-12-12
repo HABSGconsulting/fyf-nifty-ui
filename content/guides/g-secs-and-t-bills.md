@@ -85,3 +85,8 @@ Sovereign debt yields establish the baseline borrowing cost across the financial
 </svg>
 
 *How short-term Treasury Bills and long-term dated G-Secs split sovereign borrowing needs.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/g-secs-and-t-bills.en.svg" alt="Comparison table contrasting Treasury Bills and Dated G-Secs across tenure, coupon payout, and return mechanism." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Key differences in tenure, coupon, and returns</figcaption>
+</figure>

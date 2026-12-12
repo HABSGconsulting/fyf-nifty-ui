@@ -84,3 +84,8 @@ lang: "hi"
 </svg>
 
 *यील्ड स्प्रेड अंतर: अमेरिकी दरों में बदलाव कैसे उभरते बाज़ार की संपत्तियों के लिए जोखिम प्रीमियम सुरक्षा को बदल देता है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/us-yields-and-the-dollar.hi.svg" alt="विभिन्न परिदृश्यों में अमेरिकी यील्ड, उभरते बाज़ारों की यील्ड, स्प्रेड और पूँजी प्रवाह की दिशा की तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>अमेरिकी यील्ड में बदलाव से विदेशी निवेश की दिशा कैसे बदलती है</figcaption>
+</figure>

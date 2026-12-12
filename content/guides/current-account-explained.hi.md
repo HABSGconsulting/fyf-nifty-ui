@@ -96,3 +96,8 @@ lang: "hi"
 </svg>
 
 *अंतिम विदेशी मुद्रा शेष को तय करने के लिए सीमा-पार मुद्रा प्रवाह भुगतान संतुलन के ढाँचे से कैसे गुजरता है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/current-account-explained.hi.svg" alt="वॉटरफॉल चार्ट जो 60 अरब डॉलर के व्यापार घाटे से शुरू होकर, 35 अरब डॉलर की सेवाओं और 15 अरब डॉलर के प्रेषित धन को जोड़कर 10 अरब डॉलर के अंतिम घाटे तक पहुँचता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>वस्तु व्यापार घाटे को सेवाओं और प्रेषित धन से सहारा मिलता है</figcaption>
+</figure>

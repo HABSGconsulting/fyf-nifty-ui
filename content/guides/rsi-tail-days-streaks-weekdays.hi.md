@@ -156,3 +156,8 @@ also_covers: ["Relative Strength Index (RSI)", "2% Tail Days & Winning Streaks",
 
 - **संबंधित मार्गदर्शिकाएँ:** [वॉटरफॉल कैलेंडर, सेतु (ब्रिज) और चलते औसत कैसे पढ़ें](/hi/guides/waterfall-calendar-bridges-moving-averages/) · [बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं](/hi/guides/cost-of-missing-best-days/)
 - **शब्दकोश पद:** [RSI](/hi/glossary/#rsi) · [बड़े चाल वाला दिन](/hi/glossary/#tail-day) · [नमूने का आकार](/hi/glossary/#sample-size)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rsi-tail-days-streaks-weekdays.hi.svg" alt="2026 में Nifty 50 के वार-वार बढ़त वाले दिनों का प्रतिशत तुलना बार चार्ट, जो 42% से 57% के बीच है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>विभिन्न वारों में बढ़त वाले सत्रों का प्रतिशत केवल सांख्यिकीय शोर दर्शाता है</figcaption>
+</figure>

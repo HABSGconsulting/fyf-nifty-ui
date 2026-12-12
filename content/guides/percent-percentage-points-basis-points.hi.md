@@ -93,3 +93,8 @@ lang: "hi"
 </svg>
 
 *8% से 6% की गिरावट को व्यक्त करने के तीन तरीके: इकाइयाँ और उनके अर्थ कैसे भिन्न हैं।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/percent-percentage-points-basis-points.hi.svg" alt="तालिका जिसमें प्रारंभिक दर, 2 प्रतिशत कटौती और 2 प्रतिशत अंक कटौती पर वार्षिक ब्याज और बचत की तुलना है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>प्रारंभिक दर, वास्तविक 2% कटौती और 2 प्रतिशत अंक कटौती की तुलना</figcaption>
+</figure>

@@ -84,3 +84,8 @@ lang: "hi"
 </svg>
 
 *उतार-चढ़ाव सीधे गुणे (252×) के बजाय समय के वर्गमूल (√252) के अनुपात में क्यों बढ़ता है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/annualising-returns-and-volatility.hi.svg" alt="तुलना तालिका जो दर्शाती है कि दैनिक, साप्ताहिक और मासिक उतार-चढ़ाव वर्गमूल गुणक के साथ कैसे वार्षिक बनता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>उतार-चढ़ाव सीधे गुणे के बजाय समय के वर्गमूल के अनुपात में क्यों बढ़ता है</figcaption>
+</figure>

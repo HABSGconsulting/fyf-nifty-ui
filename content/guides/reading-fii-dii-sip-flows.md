@@ -162,3 +162,8 @@ Net flow = gross purchases − gross sales. Across all participants, net flows s
 
 - **Related Guides:** [A Flat Index, an Active Market](/guides/flat-index-active-market/) · [Reading Historical Ranges Without Turning Them Into Forecasts](/guides/reading-historical-ranges/)
 - **Glossary Terms:** [FII / FPI](/glossary/#fii) · [DII](/glossary/#dii) · [SIP](/glossary/#sip)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-fii-dii-sip-flows.en.svg" alt="Illustrative net institutional flows showing FIIs selling 5000 crore while DIIs buy 4000 crore and others buy 1000 crore." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Every rupee sold by one group is bought by another</figcaption>
+</figure>

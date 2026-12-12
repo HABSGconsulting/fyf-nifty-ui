@@ -103,3 +103,8 @@ Standard deviation measures how widely historical numbers spread around their av
 </svg>
 
 *Comparison of spread across two commute routes sharing an identical 30-minute average.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/spread-and-standard-deviation.en.svg" alt="Four sequential steps to compute standard deviation: find deviations, square them, calculate variance, and take the square root." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>From raw deviations to the final measure in original units</figcaption>
+</figure>

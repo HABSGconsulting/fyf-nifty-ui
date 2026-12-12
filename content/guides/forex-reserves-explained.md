@@ -85,3 +85,8 @@ Forex reserve totals show the size of an external liquidity shield at prevailing
 </svg>
 
 *Why headline reserves move: central bank operations versus accounting revaluations.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/forex-reserves-explained.en.svg" alt="Hub and spoke diagram showing the four components of foreign exchange reserves: FCA, Gold, SDR, and RTP." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Components comprising a nation&#x27;s external emergency buffer</figcaption>
+</figure>

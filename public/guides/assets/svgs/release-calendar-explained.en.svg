@@ -1,0 +1,26 @@
+<svg data-highlight="b3" data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:bd8b15c50f2766f7e62943436cfc6db57fded117e54235b02028f83760a999f9" data-template="comparison_bars" data-variant="bars.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Macro Data Reporting Lags</title>
+  <desc>Bar chart showing economic reporting lags: Retail Inflation at 12 days, Industrial Output at 42 days, and National GDP at 60 days.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Macro Data Reporting Lags</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Days elapsed after period ends before initial data release</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#E4DDD0" stroke-width="1.0" x1="318.0" x2="318.0" y1="192.0" y2="510.0"/>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="685.6" x="318.0" y="217.0"/>
+  <rect data-ref="b1" data-role="bar" data-value="12.0000" fill="#5B6E68" height="56.0" rx="8.0" width="137.1" x="318.0" y="217.0"/>
+  <text data-decimals="0" data-ref="bars.b1.value" data-role="value-label" data-unit="days" data-value="12.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="471.1" y="255.0">12 days</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="254.0">Retail Inflation</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="685.6" x="318.0" y="323.0"/>
+  <rect data-ref="b2" data-role="bar" data-value="42.0000" fill="#5B6E68" height="56.0" rx="8.0" width="479.9" x="318.0" y="323.0"/>
+  <text data-decimals="0" data-ref="bars.b2.value" data-role="value-label" data-unit="days" data-value="42.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="813.9" y="361.0">42 days</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="360.0">Industrial Output</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="685.6" x="318.0" y="429.0"/>
+  <rect data-highlight="true" data-ref="b3" data-role="bar" data-value="60.0000" fill="#0B4F4A" height="56.0" rx="8.0" width="685.6" x="318.0" y="429.0"/>
+  <text data-decimals="0" data-ref="bars.b3.value" data-role="value-label" data-unit="days" data-value="60.0000" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="en" text-anchor="start" x="1019.6" y="467.0">60 days</text>
+  <text data-ref="bars.b3.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="end" x="300.0" y="466.0">National GDP</text>
+</svg>

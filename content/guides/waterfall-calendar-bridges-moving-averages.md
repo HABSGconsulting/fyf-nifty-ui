@@ -166,3 +166,8 @@ Neel looks again. The Monday bar is one step across a weekend bridge. The flat l
 
 - **Related Guides:** [A Flat Index, an Active Market](/guides/flat-index-active-market/) · [Reading Historical Ranges Without Turning Them Into Forecasts](/guides/reading-historical-ranges/)
 - **Glossary Terms:** [Close-to-Close Step](/glossary/#close-to-close) · [Simple Moving Average](/glossary/#sma) · [Weekend Bridge](/glossary/#bridge)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/waterfall-calendar-bridges-moving-averages.en.svg" alt="Anatomy of waterfall steps showing daily returns, weekend bridges across non-trading days, and the slow-moving 200-day average line." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How non-trading bridges and long moving averages work together</figcaption>
+</figure>

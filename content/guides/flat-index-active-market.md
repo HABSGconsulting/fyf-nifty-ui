@@ -155,3 +155,8 @@ The headline summarised the whole market in one number. It left out how widely t
 
 - **Related Guides:** [What the NIFTY 50 Actually Is](/guides/what-is-nifty-50/) · [Why the Best and Worst Market Days Often Cluster Together](/guides/cost-of-missing-best-days/)
 - **Glossary Terms:** [Index Weight](/glossary/#index-weight) · [Market Breadth](/glossary/#market-breadth) · [Free Float](/glossary/#free-float)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/flat-index-active-market.en.svg" alt="Comparison bar chart showing Nifty IT up 1.5 percent, FMCG down 0.9 percent, and Bank up 0.2 percent against a flat Nifty 50 at 0.11 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Opposing sector moves on 9 Dec 2026 left NIFTY nearly unchanged</figcaption>
+</figure>

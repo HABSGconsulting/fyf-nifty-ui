@@ -95,3 +95,8 @@ While summary numbers conveniently compress disparate lives or market data into 
 </svg>
 
 *How a single large outlier pulls the arithmetic mean far above the median and mode.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/average-median-mode.en.svg" alt="Comparison of monthly income metrics showing how the mean reaches 120000 rupees while the median and mode remain at 40000 rupees." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How one extreme outlier skews the arithmetic mean vs median</figcaption>
+</figure>

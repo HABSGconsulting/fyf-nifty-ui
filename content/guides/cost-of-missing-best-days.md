@@ -143,3 +143,8 @@ Kavya shows Imran the March 2020 table. "The worst day and the best days were th
 
 - **Related Guides:** [Routine Noise vs Real Moves: Reading Daily Standard Deviation](/guides/daily-standard-deviation-sigma/) · [Underwater Curves and Intra-Year Dips: The Admission Price of Equity](/guides/underwater-curves-intra-year-drawdowns/) · [Why Rolling Returns and SIP XIRR Give a Fuller Picture](/guides/rolling-returns-and-sip-xirr/)
 - **Glossary Terms:** [Volatility Clustering](/glossary/#volatility-clustering) · [Total Return Index (TRI)](/glossary/#tri)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/cost-of-missing-best-days.en.svg" alt="Comparison table showing the four largest falls alongside the four largest rises in Nifty 50 between March and April 2020." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Largest daily moves in Nifty 50 arrived within the same 6-week storm</figcaption>
+</figure>

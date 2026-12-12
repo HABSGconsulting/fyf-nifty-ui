@@ -89,3 +89,8 @@ While the ratio of mutual fund assets to gross domestic product offers a helpful
 </svg>
 
 *Comparing the two sides of the MF AUM to GDP ratio.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/mf-aum-to-gdp.en.svg" alt="Comparison between Mutual Fund AUM as a point-in-time stock and GDP as an annual flow of economic output." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Comparing an accumulated stock against an annual economic flow</figcaption>
+</figure>

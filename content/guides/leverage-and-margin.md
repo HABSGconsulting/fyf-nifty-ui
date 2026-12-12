@@ -85,3 +85,8 @@ Leverage magnifies percentage outcomes symmetrically, meaning it cannot improve 
 </svg>
 
 *How a 10% move in the underlying asset impacts cash buyers versus 5× leveraged margin buyers.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/leverage-and-margin.en.svg" alt="Comparison table illustrating returns and losses on 100000 cash versus 20000 margin with 5x leverage under a 10 percent move." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Impact of a 10% move on cash capital versus 5x margin</figcaption>
+</figure>

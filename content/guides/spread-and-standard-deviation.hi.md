@@ -101,3 +101,8 @@ lang: "hi"
 </svg>
 
 *एक समान 30 मिनट का औसत रखने वाले दो यात्रा मार्गों के फैलाव की तुलना।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/spread-and-standard-deviation.hi.svg" alt="मानक विचलन की गणना के चार चरण: औसत से दूरी, वर्ग करना, प्रसरण निकालना और वर्गमूल लेना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>मूल अंतरालों से वास्तविक इकाई में अंतिम माप तक</figcaption>
+</figure>

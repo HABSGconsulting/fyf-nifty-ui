@@ -99,3 +99,8 @@ A scheduled release calendar reveals how an economy performed under past conditi
 </svg>
 
 *The journey of an economic data point from survey collection to final revision.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/release-calendar-explained.en.svg" alt="Bar chart showing economic reporting lags: Retail Inflation at 12 days, Industrial Output at 42 days, and National GDP at 60 days." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Days elapsed after period ends before initial data release</figcaption>
+</figure>

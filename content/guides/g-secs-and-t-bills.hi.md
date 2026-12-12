@@ -83,3 +83,8 @@ lang: "hi"
 </svg>
 
 *अल्पकालिक ट्रेजरी बिल और दीर्घावधि जी-सेक सरकार की ऋण आवश्यकताओं को कैसे विभाजित करते हैं।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/g-secs-and-t-bills.hi.svg" alt="ट्रेजरी बिल और दीर्घावधि जी-सेक के बीच समय-सीमा, कूपन भुगतान और प्रतिफल स्वरूप की तुलना करने वाली तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>समय-सीमा, कूपन और प्रतिफल में मुख्य अंतर</figcaption>
+</figure>

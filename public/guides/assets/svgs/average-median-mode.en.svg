@@ -1,0 +1,26 @@
+<svg data-highlight="b3" data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:7b29d03d8b0b71fd2b530a58e06b3ff3b314596cb5f199fb46132a7ae646faee" data-template="comparison_bars" data-variant="bars.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>The Penthouse Effect on Income</title>
+  <desc>Comparison of monthly income metrics showing how the mean reaches 120000 rupees while the median and mode remain at 40000 rupees.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">The Penthouse Effect on Income</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">How one extreme outlier skews the arithmetic mean vs median</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#E4DDD0" stroke-width="1.0" x1="318.0" x2="318.0" y1="192.0" y2="510.0"/>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="655.8" x="318.0" y="217.0"/>
+  <rect data-ref="b1" data-role="bar" data-value="40000.0000" fill="#0F766E" height="56.0" rx="8.0" width="218.6" x="318.0" y="217.0"/>
+  <text data-decimals="0" data-ref="bars.b1.value" data-role="value-label" data-unit="inr" data-value="40000.0000" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="552.6" y="255.0">₹40,000</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="254.0">Median Income</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="655.8" x="318.0" y="323.0"/>
+  <rect data-ref="b2" data-role="bar" data-value="40000.0000" fill="#5B6E68" height="56.0" rx="8.0" width="218.6" x="318.0" y="323.0"/>
+  <text data-decimals="0" data-ref="bars.b2.value" data-role="value-label" data-unit="inr" data-value="40000.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="552.6" y="361.0">₹40,000</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="360.0">Mode Income</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="655.8" x="318.0" y="429.0"/>
+  <rect data-highlight="true" data-ref="b3" data-role="bar" data-value="120000.0000" fill="#0B4F4A" height="56.0" rx="8.0" width="655.8" x="318.0" y="429.0"/>
+  <text data-decimals="0" data-ref="bars.b3.value" data-role="value-label" data-unit="inr" data-value="120000.0000" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="en" text-anchor="start" x="989.8" y="467.0">₹1,20,000</text>
+  <text data-ref="bars.b3.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="end" x="300.0" y="466.0">Arithmetic Mean</text>
+</svg>

@@ -90,3 +90,8 @@ lang: "hi"
 </svg>
 
 *चार्ट निर्माण के सामान्य विकल्पों, वे क्या उजागर करते हैं और वे किस प्रकार भ्रमित कर सकते हैं, की तुलना।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-charts-axes-scales.hi.svg" alt="पूर्ण 0 से 100 अक्ष बनाम कटे हुए 97 से 100 अक्ष पर 2 प्रतिशत की दृश्य गिरावट की तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>अक्ष काटने पर 2% की गिरावट दृश्य फ्रेम के 67% हिस्से को घेर लेती है</figcaption>
+</figure>

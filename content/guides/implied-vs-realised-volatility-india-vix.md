@@ -141,3 +141,8 @@ His father smiles. "So it's a premium, not a prediction."
 
 - **Related Guides:** [Routine Noise vs Real Moves: Reading Daily Standard Deviation](/guides/daily-standard-deviation-sigma/) · [Futures and the Cost of Carry](/guides/futures-hedgers-speculators-arbitrageurs/)
 - **Glossary Terms:** [Options](/glossary/#options) · [Implied Volatility](/glossary/#implied-volatility) · [Realised Volatility](/glossary/#realised-volatility) · [India VIX](/glossary/#india-vix) · [Fat Tails](/glossary/#fat-tails)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/implied-vs-realised-volatility-india-vix.en.svg" alt="Comparison between implied volatility looking forward 30 days and realised volatility measuring past swings." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How expected market swing differs from actual historical movement</figcaption>
+</figure>

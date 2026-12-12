@@ -1,0 +1,22 @@
+<svg data-highlight="b2" data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:dbcead69ed0c23843c9d4051fcc81f8419bdd3b6bf3a6885f65a7d191e93fb9b" data-template="comparison_bars" data-variant="bars.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>National CPI vs Household Inflation</title>
+  <desc>Comparison bar chart showing 5.8% headline inflation in national basket versus 7.6% personal inflation in urban household budget.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">National CPI vs Household Inflation</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">How different budget weights change experienced inflation</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#E4DDD0" stroke-width="1.0" x1="318.0" x2="318.0" y1="192.0" y2="510.0"/>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="698.0" x="318.0" y="243.5"/>
+  <rect data-ref="b1" data-role="bar" data-value="5.8000" fill="#5B6E68" height="56.0" rx="8.0" width="532.7" x="318.0" y="243.5"/>
+  <text data-decimals="1" data-ref="bars.b1.value" data-role="value-label" data-unit="percent" data-value="5.8000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="866.7" y="281.5">5.8%</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="264.0"><tspan x="300.0" y="264.0">National Basket</tspan><tspan x="300.0" y="297.0">CPI</tspan></text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="698.0" x="318.0" y="402.5"/>
+  <rect data-highlight="true" data-ref="b2" data-role="bar" data-value="7.6000" fill="#0B4F4A" height="56.0" rx="8.0" width="698.0" x="318.0" y="402.5"/>
+  <text data-decimals="1" data-ref="bars.b2.value" data-role="value-label" data-unit="percent" data-value="7.6000" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="en" text-anchor="start" x="1032.0" y="440.5">7.6%</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="end" x="300.0" y="423.0"><tspan x="300.0" y="423.0">Urban</tspan><tspan x="300.0" y="456.0">Household</tspan></text>
+</svg>

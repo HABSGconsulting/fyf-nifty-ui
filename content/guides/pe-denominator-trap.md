@@ -145,3 +145,8 @@ Ira nods. "The headline told us the ratio rose. It didn't say which side of the 
 
 - **Related Guides:** [The March 2021 Shift: Why Apples-to-Apples NIFTY P/E Starts Here (Part 1 of 2)](/guides/nifty-pe-march-2021-shift/) · [Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts](/guides/bogle-return-decomposition/)
 - **Glossary Terms:** [P/E Ratio](/glossary/#pe-ratio) · [P/B Ratio](/glossary/#pb-ratio) · [Dividend Yield](/glossary/#dividend-yield)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/pe-denominator-trap.en.svg" alt="FTSE 100 in 2020: index price fell 14% while earnings crashed 90%, causing trailing P/E to artificially spike." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Prices fell slightly while earnings collapsed, blowing up the trailing P/E</figcaption>
+</figure>

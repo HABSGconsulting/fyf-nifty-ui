@@ -80,3 +80,8 @@ lang: "hi"
 </svg>
 
 *बिना घबराए किसी नियामक अद्यतन को परखने और जाँचने का तरीका।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-to-read-a-sebi-circular.hi.svg" alt="SEBI परिपत्र की जाँच के तीन मुख्य बिंदु: लक्षित संस्था, प्रभावी तिथि और संशोधित प्रावधान।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>नियामक शोर को छाँटने और वास्तविक प्रभाव जानने का तरीका</figcaption>
+</figure>

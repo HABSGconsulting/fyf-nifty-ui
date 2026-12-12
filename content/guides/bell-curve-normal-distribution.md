@@ -73,3 +73,8 @@ A bell curve provides an orderly benchmark for random noise, but it cannot predi
 </svg>
 
 *The standard normal distribution showing the 68-95-99.7 empirical rule across standard deviation bands.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bell-curve-normal-distribution.en.svg" alt="Bell curve diagram showing 68% of data within 1 standard deviation, 95% within 2, and 99.7% within 3." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How outcomes cluster around the mean in a textbook bell curve</figcaption>
+</figure>

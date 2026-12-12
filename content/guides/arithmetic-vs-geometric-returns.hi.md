@@ -91,3 +91,8 @@ lang: "hi"
 </svg>
 
 *गिरावट बनाम आवश्यक पुनर्प्राप्ति लाभ, जो धन की बहाली के गैर-रेखीय गणित को दर्शाते हैं।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/arithmetic-vs-geometric-returns.hi.svg" alt="पोर्टफोलियो में गिरावट के प्रतिशत और आरंभिक स्तर पाने के लिए शेष पूँजी पर आवश्यक लाभ की तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>हानि का प्रतिशत पूँजी के आधार को छोटा कर देता है</figcaption>
+</figure>

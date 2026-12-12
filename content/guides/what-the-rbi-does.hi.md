@@ -100,3 +100,8 @@ lang: "hi"
 </svg>
 
 *केंद्रीय बैंक की नीतिगत दर वाणिज्यिक ऋणदाताओं के माध्यम से वास्तविक अर्थव्यवस्था तक कैसे पहुँचती है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-the-rbi-does.hi.svg" alt="चार चरणों वाला प्रवाह जो दर्शाता है कि RBI द्वारा रेपो दर बदलने से बैंकों की लागत और खुदरा ऋण ब्याज दरें कैसे बदलती हैं।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>RBI की नीतिगत दर से दैनिक ऋण EMI तक का प्रभाव</figcaption>
+</figure>

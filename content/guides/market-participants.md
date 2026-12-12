@@ -94,3 +94,8 @@ Participant flow numbers show who settled trades on a past session, but they can
 </svg>
 
 *How the primary market participant categories compare across capital base, typical holding horizon, and operational constraints.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/market-participants.en.svg" alt="Comparison of gross buying, gross selling, and net flow for FPIs, DIIs, and Retail investors in a single market session." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Gross buying, gross selling, and net flow across participants</figcaption>
+</figure>

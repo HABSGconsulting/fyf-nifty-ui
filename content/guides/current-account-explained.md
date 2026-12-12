@@ -98,3 +98,8 @@ While the current account records past cross-border economic flows, it cannot pr
 </svg>
 
 *How cross-border currency flows move through the Balance of Payments framework to settle the final foreign exchange balance.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/current-account-explained.en.svg" alt="Waterfall chart starting with a 60 billion dollar trade deficit, adding 35 billion in services and 15 billion in remittances to reach a 10 billion deficit." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Merchandise deficit is cushioned by services and remittances</figcaption>
+</figure>

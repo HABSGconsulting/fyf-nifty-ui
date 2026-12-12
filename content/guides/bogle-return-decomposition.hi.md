@@ -154,3 +154,8 @@ also_covers: ["Earnings, EPS and the P/E Ratio"]
 
 - **संबंधित मार्गदर्शिकाएँ:** [प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल](/hi/guides/price-index-vs-tri-dividend-yield/) · [मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है](/hi/guides/nifty-pe-march-2021-shift/) · [हर का जाल: FTSE 100 पिछले P/E के बारे में क्या सिखाता है](/hi/guides/pe-denominator-trap/)
 - **शब्दकोश पद:** [P/E अनुपात](/hi/glossary/#pe-ratio) · [डिविडेंड यील्ड](/hi/glossary/#dividend-yield) · [कुल प्रतिफल](/hi/glossary/#total-return)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bogle-return-decomposition.hi.svg" alt="सूत्र जो दर्शाता है कि कुल प्रतिफल लाभांश आय, आय वृद्धि और P/E गुणांक बदलाव का योग है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>कुल इक्विटी प्रतिफल तीन बुनियादी चालकों में कैसे बँटता है</figcaption>
+</figure>

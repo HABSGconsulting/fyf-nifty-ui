@@ -78,3 +78,8 @@ Year-on-year comparisons wash away predictable calendar swings, but they cannot 
 </svg>
 
 *Sequential comparison highlights normal seasonal swings, while year-on-year comparison reveals true trend growth (illustration only).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/seasonality-in-data.en.svg" alt="Comparison of sequential month-on-month analysis versus year-on-year analysis for seasonal economic data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Why comparing adjacent months misleads during seasonal swings</figcaption>
+</figure>

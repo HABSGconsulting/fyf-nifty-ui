@@ -152,3 +152,8 @@ Her father pauses. "So what is it safe from?" Anaya smiles. "From the rupee amou
 
 - **Related Guides:** [How to Read a Return: Absolute, CAGR and XIRR](/guides/absolute-cagr-xirr/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/)
 - **Glossary Terms:** [Inflation](/glossary/#inflation) · [CPI](/glossary/#cpi) · [Real Return](/glossary/#real-return)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/real-returns-inflation.en.svg" alt="Formula showing real return equals nominal return of 6% minus inflation of 5% resulting in 1% real return." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Real return approximates nominal return minus inflation</figcaption>
+</figure>

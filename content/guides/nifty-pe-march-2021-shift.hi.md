@@ -153,3 +153,8 @@ also_covers: ["Standalone vs Consolidated NIFTY P/E", "NSE P/E Methodology Chang
 
 - **संबंधित मार्गदर्शिकाएँ:** [बोगल का प्रतिफल विभाजन: आय, लाभांश और गुणांक में बदलाव](/hi/guides/bogle-return-decomposition/) · [प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल](/hi/guides/price-index-vs-tri-dividend-yield/)
 - **शब्दकोश पद:** [P/E अनुपात](/hi/glossary/#pe-ratio) · [पृथक बनाम समेकित](/hi/glossary/#standalone-consolidated) · [मध्यिका](/hi/glossary/#median)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/nifty-pe-march-2021-shift.hi.svg" alt="31 मार्च 2021 को कीमतों में बिना बदलाव के एकल से समेकित आय अपनाने पर NIFTY 50 P/E 40 से घटकर 33 हो गया।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>एकल से समेकित आय पर जाने से P/E अनुपात रातोंरात कम हो गया</figcaption>
+</figure>

@@ -1,0 +1,35 @@
+<svg data-highlight="b3" data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:7d97e0f317f7ca3b9d6a7804d08d73773f1c06e9419df4c668487501b8a226e4" data-template="comparison_bars" data-variant="bars.lollipop" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Loss vs Required Gain to Break Even</title>
+  <desc>Comparison of portfolio loss percentages against the gain required on remaining capital to recover to the starting value.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Loss vs Required Gain to Break Even</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Asymmetry of losses shrinks the capital base</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Educational visual • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#E4DDD0" stroke-width="1.0" x1="318.0" x2="318.0" y1="192.0" y2="510.0"/>
+  <circle cx="318.0" cy="231.8" data-ref="b1.anchor" data-role="lollipop-anchor" fill="#CBD5E1" r="4.5"/>
+  <line data-ref="b1" data-role="bar" data-value="11.1000" stroke="#5B6E68" stroke-width="4.0" x1="318.0" x2="337.3" y1="231.8" y2="231.8"/>
+  <circle cx="337.3" cy="231.8" data-ref="b1.dot" data-role="lollipop-dot" fill="#5B6E68" r="11.0"/>
+  <text data-decimals="1" data-ref="bars.b1.value" data-role="value-label" data-unit="percent" data-value="11.1000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="361.3" y="241.8">11.1%</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="240.8">-10% Loss</text>
+  <circle cx="318.0" cy="311.2" data-ref="b2.anchor" data-role="lollipop-anchor" fill="#CBD5E1" r="4.5"/>
+  <line data-ref="b2" data-role="bar" data-value="25.0000" stroke="#5B6E68" stroke-width="4.0" x1="318.0" x2="361.4" y1="311.2" y2="311.2"/>
+  <circle cx="361.4" cy="311.2" data-ref="b2.dot" data-role="lollipop-dot" fill="#5B6E68" r="11.0"/>
+  <text data-decimals="1" data-ref="bars.b2.value" data-role="value-label" data-unit="percent" data-value="25.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="385.4" y="321.2">25.0%</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="320.2">-20% Loss</text>
+  <circle cx="318.0" cy="390.8" data-ref="b3.anchor" data-role="lollipop-anchor" fill="#CBD5E1" r="4.5"/>
+  <line data-highlight="true" data-ref="b3" data-role="bar" data-value="100.0000" stroke="#0B4F4A" stroke-width="5.0" x1="318.0" x2="491.6" y1="390.8" y2="390.8"/>
+  <circle cx="491.6" cy="390.8" data-ref="b3.ring" data-role="lollipop-ring" fill="none" r="18.0" stroke="#0B4F4A" stroke-opacity="0.28" stroke-width="6.0"/>
+  <circle cx="491.6" cy="390.8" data-ref="b3.dot" data-role="lollipop-dot" fill="#0B4F4A" r="13.0"/>
+  <text data-decimals="1" data-ref="bars.b3.value" data-role="value-label" data-unit="percent" data-value="100.0000" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="en" text-anchor="start" x="515.5" y="400.8">100.0%</text>
+  <text data-ref="bars.b3.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="end" x="300.0" y="399.8">-50% Loss</text>
+  <circle cx="318.0" cy="470.2" data-ref="b4.anchor" data-role="lollipop-anchor" fill="#CBD5E1" r="4.5"/>
+  <line data-ref="b4" data-role="bar" data-value="400.0000" stroke="#5B6E68" stroke-width="4.0" x1="318.0" x2="1012.2" y1="470.2" y2="470.2"/>
+  <circle cx="1012.2" cy="470.2" data-ref="b4.dot" data-role="lollipop-dot" fill="#5B6E68" r="11.0"/>
+  <text data-decimals="1" data-ref="bars.b4.value" data-role="value-label" data-unit="percent" data-value="400.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="1036.2" y="480.2">400.0%</text>
+  <text data-ref="bars.b4.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="479.2">-80% Loss</text>
+</svg>

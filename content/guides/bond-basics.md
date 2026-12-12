@@ -97,3 +97,8 @@ While these four numbers describe the mechanics of a debt contract and its curre
 </svg>
 
 *How bond market price movements alter current yield relative to a fixed coupon.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bond-basics.en.svg" alt="Anatomy diagram breaking down the 4 core components of a bond contract: face value, coupon rate, maturity date, and market price." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>The four core numbers that govern bond returns</figcaption>
+</figure>

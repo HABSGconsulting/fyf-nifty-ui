@@ -80,3 +80,8 @@ Compounding creates dramatic mathematical divergence over long periods, but it r
 </svg>
 
 *Comparison of ₹1 Lakh invested at 8% annual simple vs compound interest across 10, 20, and 30 years (illustration only).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/simple-vs-compound-interest.en.svg" alt="Comparison of wealth accumulation between 8% simple interest and 8% compound interest over 30 years starting with 1 lakh rupees." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Growth of ₹1 Lakh invested at 8% annual return</figcaption>
+</figure>

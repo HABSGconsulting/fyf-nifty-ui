@@ -153,3 +153,8 @@ Sneha looks at the table. "So earnings grew about 8%, and the multiple added abo
 
 - **Related Guides:** [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/) · [What Nifty P/E Actually Measures](/guides/nifty-pe-march-2021-shift/) · [The Denominator Trap](/guides/pe-denominator-trap/)
 - **Glossary Terms:** [P/E Ratio](/glossary/#pe-ratio) · [Dividend Yield](/glossary/#dividend-yield) · [Total Return](/glossary/#total-return)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bogle-return-decomposition.en.svg" alt="Formula showing Total Return as the sum of Dividend Yield, Earnings Growth, and P/E Multiple Change." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How total equity returns break into three fundamental drivers</figcaption>
+</figure>

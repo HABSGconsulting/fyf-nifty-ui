@@ -1,0 +1,35 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:0bb1da307ea7e4eaaa4f4ddf75d0040c9a3cb8488073a2d8d1372729fea23764" data-template="waterfall" data-variant="waterfall.vertical" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>AUM Growth Breakdown</title>
+  <desc>Waterfall chart decomposing starting AUM of 10,000 crore to ending AUM of 10,500 crore via market gains and net outflows.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">AUM Growth Breakdown</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Market gains vs net investor flows over a year</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="net_badge.bg" data-role="net-badge-bg" fill="#E6F4F1" height="32.0" rx="16.0" width="205.3" x="941.3" y="192.0"/>
+  <text data-ref="net_badge" data-role="net-badge" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="700" lang="en" text-anchor="middle" x="1044.0" y="215.7">Net: +₹500 Cr</text>
+  <line data-role="baseline" stroke="#CBD5E1" stroke-width="2.0" x1="48.0" x2="1152.0" y1="458.0" y2="458.0"/>
+  <rect data-ref="s0" data-role="waterfall-bar" fill="#334155" height="176.7" rx="8.0" width="123.6" x="96.6" y="281.3"/>
+  <text data-ref="s0.value" data-role="waterfall-value" fill="#334155" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="158.4" y="271.3">₹10,000 Cr</text>
+  <text data-ref="s0.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="en" text-anchor="middle" x="158.4" y="500.0">Starting AUM</text>
+  <line data-role="waterfall-connector" stroke="#E4DDD0" stroke-dasharray="4 3" stroke-width="1.5" x1="220.2" x2="317.4" y1="281.3" y2="281.3"/>
+  <rect data-ref="s1" data-role="waterfall-bar" fill="#0F766E" height="17.7" rx="8.0" width="123.6" x="317.4" y="263.7"/>
+  <text data-ref="s1.value" data-role="waterfall-value" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="379.2" y="253.7">+₹1,000 Cr</text>
+  <text data-ref="s1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="600" lang="en" text-anchor="middle" x="379.2" y="500.0">Market Gain</text>
+  <line data-role="waterfall-connector" stroke="#E4DDD0" stroke-dasharray="4 3" stroke-width="1.5" x1="441.0" x2="538.2" y1="263.7" y2="263.7"/>
+  <rect data-ref="s2" data-role="waterfall-bar" fill="#0F766E" height="17.7" rx="8.0" width="123.6" x="538.2" y="246.0"/>
+  <text data-ref="s2.value" data-role="waterfall-value" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="600.0" y="236.0">+₹1,000 Cr</text>
+  <text data-ref="s2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="600" lang="en" text-anchor="middle" x="600.0" y="500.0">Gross Inflows</text>
+  <line data-role="waterfall-connector" stroke="#E4DDD0" stroke-dasharray="4 3" stroke-width="1.5" x1="661.8" x2="759.0" y1="246.0" y2="246.0"/>
+  <rect data-ref="s3" data-role="waterfall-bar" fill="#B91C1C" height="26.5" rx="8.0" width="123.6" x="759.0" y="246.0"/>
+  <text data-ref="s3.value" data-role="waterfall-value" fill="#B91C1C" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="820.8" y="236.0">-₹1,500 Cr</text>
+  <text data-ref="s3.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="600" lang="en" text-anchor="middle" x="820.8" y="500.0">Redemptions</text>
+  <line data-role="waterfall-connector" stroke="#E4DDD0" stroke-dasharray="4 3" stroke-width="1.5" x1="882.6" x2="979.8" y1="272.5" y2="272.5"/>
+  <rect data-ref="end" data-role="waterfall-bar" fill="#0F766E" height="185.5" rx="8.0" width="123.6" x="979.8" y="272.5"/>
+  <text data-ref="end.value" data-role="waterfall-value" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="1041.6" y="262.5">₹10,500 Cr</text>
+  <text data-ref="end.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="en" text-anchor="middle" x="1041.6" y="500.0">Ending AUM</text>
+</svg>

@@ -94,3 +94,8 @@ While demat account counts show how easily platforms can onboard users, they can
 </svg>
 
 *How gross demat accounts narrow down to genuine active market participants.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/demat-accounts-vs-investors.en.svg" alt="Comparison bar chart illustrating drop-off from 100 total accounts to 60 unique PANs, 40 funded, 25 yearly active, and 12 monthly active." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Illustrative drop-off per 100 opened accounts</figcaption>
+</figure>

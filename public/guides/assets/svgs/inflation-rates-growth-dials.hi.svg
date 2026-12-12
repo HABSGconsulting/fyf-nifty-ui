@@ -1,0 +1,26 @@
+<svg data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:90cf974efbe5a160cf76590911d1e213195525ace4c555a4ae00bec73baf7a9a" data-template="comparison_bars" data-variant="bars.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>₹10 लाख के व्यावसायिक ऋण पर वार्षिक ब्याज</title>
+  <desc>सुलभ, तटस्थ और कड़े नीतिगत परिवेश में 10 लाख के ऋण पर वार्षिक ब्याज की तुलना।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">₹10 लाख के व्यावसायिक ऋण पर वार्षिक ब्याज</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">आर्थिक चक्रों में नीतिगत बदलाव ऋण लागत को कैसे बदलते हैं</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">उदाहरण हेतु अनुमानित आंकड़े</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#E4DDD0" stroke-width="1.0" x1="318.0" x2="318.0" y1="192.0" y2="510.0"/>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="664.4" x="318.0" y="217.0"/>
+  <rect data-ref="b1" data-role="bar" data-value="70000.0000" fill="#0F766E" height="56.0" rx="8.0" width="422.8" x="318.0" y="217.0"/>
+  <text data-decimals="0" data-ref="bars.b1.value" data-role="value-label" data-unit="inr" data-value="70000.0000" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="756.8" y="255.0">₹70,000</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="hi" text-anchor="end" x="300.0" y="254.0">सुलभ रुख (7%)</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="664.4" x="318.0" y="323.0"/>
+  <rect data-ref="b2" data-role="bar" data-value="90000.0000" fill="#5B6E68" height="56.0" rx="8.0" width="543.6" x="318.0" y="323.0"/>
+  <text data-decimals="0" data-ref="bars.b2.value" data-role="value-label" data-unit="inr" data-value="90000.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="877.6" y="361.0">₹90,000</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="hi" text-anchor="end" x="300.0" y="360.0">तटस्थ रुख (9%)</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="56.0" rx="8.0" width="664.4" x="318.0" y="429.0"/>
+  <rect data-ref="b3" data-role="bar" data-value="110000.0000" fill="#B91C1C" height="56.0" rx="8.0" width="664.4" x="318.0" y="429.0"/>
+  <text data-decimals="0" data-ref="bars.b3.value" data-role="value-label" data-unit="inr" data-value="110000.0000" fill="#B91C1C" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="998.4" y="467.0">₹1,10,000</text>
+  <text data-ref="bars.b3.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="hi" text-anchor="end" x="300.0" y="466.0">कड़ा रुख (11%)</text>
+</svg>

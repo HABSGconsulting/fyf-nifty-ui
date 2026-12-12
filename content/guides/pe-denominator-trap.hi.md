@@ -149,3 +149,8 @@ also_covers: ["P/B and Other Valuation Ratios"]
 
 - **संबंधित मार्गदर्शिकाएँ:** [मार्च 2021 का बदलाव: निफ्टी P/E की समान तुलना यहाँ से क्यों आरंभ होती है (भाग 1 / 2)](/hi/guides/nifty-pe-march-2021-shift/) · [बोगल का प्रतिफल विभाजन: आय, लाभांश और गुणांक में बदलाव](/hi/guides/bogle-return-decomposition/)
 - **शब्दकोश पद:** [P/E अनुपात](/hi/glossary/#pe-ratio) · [P/B अनुपात](/hi/glossary/#pb-ratio) · [डिविडेंड यील्ड](/hi/glossary/#dividend-yield)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/pe-denominator-trap.hi.svg" alt="2020 में FTSE 100: सूचकांक मूल्य 14% गिरा जबकि आय 90% टूट गई, जिससे पिछला P/E कृत्रिम रूप से उछल गया।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>मूल्य मामूली गिरे जबकि आय ध्वस्त हो गई, जिससे पिछला P/E उछल गया</figcaption>
+</figure>

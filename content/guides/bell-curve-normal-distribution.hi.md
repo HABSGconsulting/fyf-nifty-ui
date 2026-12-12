@@ -71,3 +71,8 @@ lang: "hi"
 </svg>
 
 *मानक विचलन पट्टियों के आर-पार 68-95-99.7 अनुभवजन्य नियम को दर्शाता मानक सामान्य वितरण।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bell-curve-normal-distribution.hi.svg" alt="घंटीनुमा वक्र जो 1 मानक विचलन के भीतर 68%, 2 के भीतर 95% और 3 के भीतर 99.7% मान दर्शाता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>सामान्य घंटीनुमा वक्र में परिणाम औसत के इर्द-गिर्द कैसे सिमटते हैं</figcaption>
+</figure>

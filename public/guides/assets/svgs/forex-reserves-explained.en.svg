@@ -1,0 +1,28 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:9ef479d7ca1113c00e809bd34e0c23fc758b53792dc56a2dcd6982c82d0a9284" data-template="hub_spoke" data-variant="hub.spokes" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Four Pillars of Forex Reserves</title>
+  <desc>Hub and spoke diagram showing the four components of foreign exchange reserves: FCA, Gold, SDR, and RTP.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Four Pillars of Forex Reserves</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Components comprising a nation&#x27;s external emergency buffer</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Educational visual • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="ground-line" stroke="#CBD5E1" stroke-width="1.5" x1="48.0" x2="1152.0" y1="506.0" y2="506.0"/>
+  <line data-ref="hub-&gt;sk1" data-role="spoke-line" stroke="#CBD5E1" stroke-width="3.0" x1="600.0" x2="600.0" y1="351.0" y2="235.0"/>
+  <line data-ref="hub-&gt;sk2" data-role="spoke-line" stroke="#CBD5E1" stroke-width="3.0" x1="600.0" x2="970.0" y1="351.0" y2="351.0"/>
+  <line data-ref="hub-&gt;sk3" data-role="spoke-line" stroke="#CBD5E1" stroke-width="3.0" x1="600.0" x2="600.0" y1="351.0" y2="467.0"/>
+  <line data-ref="hub-&gt;sk4" data-role="spoke-line" stroke="#CBD5E1" stroke-width="3.0" x1="600.0" x2="230.0" y1="351.0" y2="351.0"/>
+  <circle cx="600.0" cy="351.0" data-ref="hub" data-role="hub-node" fill="#0F766E" r="87.9"/>
+  <text data-ref="hub" data-role="hub-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="600.0" y="343.7"><tspan x="600.0" y="343.7">Forex</tspan><tspan x="600.0" y="374.3">Reserves</tspan></text>
+  <rect data-ref="sk1" data-role="spoke-node" fill="#FFFFFF" height="62.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="250.0" x="475.0" y="204.0"/>
+  <text data-ref="spokes.sk1" data-role="spoke-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="middle" x="600.0" y="228.2"><tspan x="600.0" y="228.2">Foreign</tspan><tspan x="600.0" y="257.8">Currency Assets</tspan></text>
+  <rect data-ref="sk2" data-role="spoke-node" fill="#FFFFFF" height="62.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="250.0" x="845.0" y="320.0"/>
+  <text data-ref="spokes.sk2" data-role="spoke-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="middle" x="970.0" y="359.0">Gold Bullion</text>
+  <rect data-ref="sk3" data-role="spoke-node" fill="#FFFFFF" height="62.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="250.0" x="475.0" y="436.0"/>
+  <text data-ref="spokes.sk3" data-role="spoke-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="middle" x="600.0" y="460.2"><tspan x="600.0" y="460.2">Special Drawing</tspan><tspan x="600.0" y="489.8">Rights</tspan></text>
+  <rect data-ref="sk4" data-role="spoke-node" fill="#FFFFFF" height="62.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="250.0" x="105.0" y="320.0"/>
+  <text data-ref="spokes.sk4" data-role="spoke-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="middle" x="230.0" y="344.2"><tspan x="230.0" y="344.2">Reserve</tspan><tspan x="230.0" y="373.8">Tranche Position</tspan></text>
+</svg>

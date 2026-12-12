@@ -98,3 +98,8 @@ A trade deficit merely reflects the net balance of global commerce across an ent
 </svg>
 
 *Comparing the two national ledgers: Trade Deficit vs Fiscal Deficit.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/trade-basics.en.svg" alt="Comparison table contrasting trade deficit covering cross-border trade vs fiscal deficit covering government budget and taxes." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Two distinct economic ledgers often confused in financial news</figcaption>
+</figure>

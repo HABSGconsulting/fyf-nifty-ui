@@ -154,3 +154,8 @@ Then Meera asks her uncle: "Did it all go in at once?" "Over four years," he say
 
 - **Related Guides:** [Rolling Returns and SIP XIRR](/guides/rolling-returns-and-sip-xirr/) · [Real Returns: What Inflation Does to ₹1 Lakh](/guides/real-returns-inflation/)
 - **Glossary Terms:** [Absolute Return](/glossary/#absolute-return) · [CAGR](/glossary/#cagr) · [XIRR](/glossary/#xirr)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/absolute-cagr-xirr.en.svg" alt="Comparison of when to use Absolute Return, CAGR, and XIRR based on holding period and cash flow timing." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Match your return metric to cash flows and time horizon</figcaption>
+</figure>

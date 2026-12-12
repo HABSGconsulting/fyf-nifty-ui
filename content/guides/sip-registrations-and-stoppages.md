@@ -102,3 +102,8 @@ While tracking the stoppage ratio reveals whether mutual fund momentum stems fro
 </svg>
 
 *The monthly lifecycle of active SIP accounts across the mutual fund industry.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sip-registrations-and-stoppages.en.svg" alt="Comparison of SIP stoppage ratio in calm, volatile, and prolonged slump market scenarios" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Discontinuations as a percentage of new registrations</figcaption>
+</figure>

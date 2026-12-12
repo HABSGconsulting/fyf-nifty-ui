@@ -79,3 +79,8 @@ While a Systematic Investment Plan is a practical mechanism for matching investm
 </svg>
 
 *How fixed rupee instalments acquire unequal units when prices fluctuate (Month 1: ₹200 NAV, Month 2: ₹100 NAV, Month 3: ₹200 NAV).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sip-mechanics.en.svg" alt="Comparison table illustrating 3 monthly instalments of 10000 rupees buying units at varying NAV prices, lowering the average cost." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How fixed monthly instalments accumulate units across NAV fluctuations</figcaption>
+</figure>

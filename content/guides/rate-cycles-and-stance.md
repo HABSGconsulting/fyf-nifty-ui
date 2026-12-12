@@ -92,3 +92,8 @@ Policy stances and vote splits describe what the committee debated today based o
 </svg>
 
 *The three components of an MPC rate announcement and what each signals.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rate-cycles-and-stance.en.svg" alt="Anatomy of a central bank rate decision showing the policy rate, the policy stance, and the voting split." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>A policy announcement carries three distinct signals at once</figcaption>
+</figure>

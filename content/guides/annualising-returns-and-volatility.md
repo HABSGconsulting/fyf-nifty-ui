@@ -86,3 +86,8 @@ Annualising turns different holding periods into a common language, but it refle
 </svg>
 
 *Why volatility scales with the square root of time (√252) rather than straight multiplication (252×).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/annualising-returns-and-volatility.en.svg" alt="Comparison table showing how daily, weekly, and monthly volatility scales to annual numbers using square root multipliers." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Why volatility scales with square root of time instead of multiplication</figcaption>
+</figure>

@@ -1,0 +1,32 @@
+<svg data-highlight="b4" data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:811cc7b83630320a9f578ef86afa0330d904ad44e69461b7c7595df136deec6b" data-template="comparison_bars" data-variant="bars.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Market Moves: Scheduled Events vs Ordinary Days</title>
+  <desc>Comparison of Nifty 50 average absolute daily moves on ordinary days versus RBI policy, Union Budget, and Election result days.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="40" font-weight="800" lang="en" text-anchor="start" x="48.0" y="82.0"><tspan x="48.0" y="82.0">Market Moves: Scheduled Events vs Ordinary</tspan><tspan x="48.0" y="129.2">Days</tspan></text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="162.0">Average absolute closing move on Nifty 50 across key events</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Educational visual • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#E4DDD0" stroke-width="1.0" x1="318.0" x2="318.0" y1="250.0" y2="510.0"/>
+  <rect data-role="bar-track" fill="#F4EFE6" height="40.3" rx="8.0" width="698.0" x="318.0" y="262.4"/>
+  <rect data-ref="b1" data-role="bar" data-value="0.6000" fill="#5B6E68" height="40.3" rx="8.0" width="135.1" x="318.0" y="262.4"/>
+  <text data-decimals="2" data-ref="bars.b1.value" data-role="value-label" data-unit="percent" data-value="0.6000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="469.1" y="292.5">0.60%</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="291.5">Ordinary Day</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="40.3" rx="8.0" width="698.0" x="318.0" y="327.4"/>
+  <rect data-ref="b2" data-role="bar" data-value="0.7500" fill="#5B6E68" height="40.3" rx="8.0" width="168.9" x="318.0" y="327.4"/>
+  <text data-decimals="2" data-ref="bars.b2.value" data-role="value-label" data-unit="percent" data-value="0.7500" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="502.9" y="357.5">0.75%</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="356.5">RBI Policy Day</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="40.3" rx="8.0" width="698.0" x="318.0" y="392.4"/>
+  <rect data-ref="b3" data-role="bar" data-value="1.4000" fill="#5B6E68" height="40.3" rx="8.0" width="315.2" x="318.0" y="392.4"/>
+  <text data-decimals="2" data-ref="bars.b3.value" data-role="value-label" data-unit="percent" data-value="1.4000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="649.2" y="422.5">1.40%</text>
+  <text data-ref="bars.b3.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="421.5">Budget Day</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="40.3" rx="8.0" width="698.0" x="318.0" y="457.4"/>
+  <rect data-highlight="true" data-ref="b4" data-role="bar" data-value="3.1000" fill="#0B4F4A" height="40.3" rx="8.0" width="698.0" x="318.0" y="457.4"/>
+  <text data-decimals="2" data-ref="bars.b4.value" data-role="value-label" data-unit="percent" data-value="3.1000" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="en" text-anchor="start" x="1032.0" y="487.5">3.10%</text>
+  <text data-ref="bars.b4.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="end" x="300.0" y="486.5">Election Day</text>
+  <line data-ref="r1" data-role="reference-line" data-value="0.6000" stroke="#B91C1C" stroke-dasharray="8 6" stroke-width="2.5" x1="453.1" x2="453.1" y1="246.0" y2="510.0"/>
+  <text data-ref="r1.label" data-role="reference-label" fill="#B91C1C" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="en" text-anchor="middle" x="453.1" y="236.0">Ordinary Baseline (0.60%)</text>
+</svg>

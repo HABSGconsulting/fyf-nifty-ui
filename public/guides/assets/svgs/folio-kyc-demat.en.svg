@@ -1,0 +1,31 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:1066b81956b0af54a141ba786e212ef1b73259066216755703e9eaa5d9d5de65" data-template="hub_spoke" data-variant="hub.spokes" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Three Investor Identities Under One PAN</title>
+  <desc>Hub and spoke diagram showing PAN and KYC at the center connecting to AMC folios, broker demat, and bank records.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Three Investor Identities Under One PAN</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">How one PAN connects to KYC, multiple folios, and demat accounts</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Educational visual • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="ground-line" stroke="#CBD5E1" stroke-width="1.5" x1="48.0" x2="1152.0" y1="506.0" y2="506.0"/>
+  <line data-ref="hub-&gt;sk1" data-role="spoke-line" stroke="#CBD5E1" stroke-width="3.0" x1="600.0" x2="600.0" y1="351.0" y2="235.0"/>
+  <line data-ref="hub-&gt;sk2" data-role="spoke-line" stroke="#CBD5E1" stroke-width="3.0" x1="600.0" x2="951.9" y1="351.0" y2="315.2"/>
+  <line data-ref="hub-&gt;sk3" data-role="spoke-line" stroke="#CBD5E1" stroke-width="3.0" x1="600.0" x2="817.5" y1="351.0" y2="444.8"/>
+  <line data-ref="hub-&gt;sk4" data-role="spoke-line" stroke="#CBD5E1" stroke-width="3.0" x1="600.0" x2="382.5" y1="351.0" y2="444.8"/>
+  <line data-ref="hub-&gt;sk5" data-role="spoke-line" stroke="#CBD5E1" stroke-width="3.0" x1="600.0" x2="248.1" y1="351.0" y2="315.2"/>
+  <circle cx="600.0" cy="351.0" data-ref="hub" data-role="hub-node" fill="#0F766E" r="96.0"/>
+  <text data-ref="hub" data-role="hub-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="600.0" y="343.7"><tspan x="600.0" y="343.7">PAN &amp;</tspan><tspan x="600.0" y="374.3">Central KYC</tspan></text>
+  <rect data-ref="sk1" data-role="spoke-node" fill="#FFFFFF" height="62.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="250.0" x="475.0" y="204.0"/>
+  <text data-ref="spokes.sk1" data-role="spoke-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="middle" x="600.0" y="228.2"><tspan x="600.0" y="228.2">AMC A Folios</tspan><tspan x="600.0" y="257.8">(SoA)</tspan></text>
+  <rect data-ref="sk2" data-role="spoke-node" fill="#FFFFFF" height="62.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="250.0" x="826.9" y="284.2"/>
+  <text data-ref="spokes.sk2" data-role="spoke-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="middle" x="951.9" y="308.3"><tspan x="951.9" y="308.3">AMC B Folios</tspan><tspan x="951.9" y="338.0">(SoA)</tspan></text>
+  <rect data-ref="sk3" data-role="spoke-node" fill="#FFFFFF" height="62.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="250.0" x="692.5" y="413.8"/>
+  <text data-ref="spokes.sk3" data-role="spoke-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="middle" x="817.5" y="438.0"><tspan x="817.5" y="438.0">Depository</tspan><tspan x="817.5" y="467.7">Demat</tspan></text>
+  <rect data-ref="sk4" data-role="spoke-node" fill="#FFFFFF" height="62.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="250.0" x="257.5" y="413.8"/>
+  <text data-ref="spokes.sk4" data-role="spoke-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="middle" x="382.5" y="438.0"><tspan x="382.5" y="438.0">Stockbroker</tspan><tspan x="382.5" y="467.7">Account</tspan></text>
+  <rect data-ref="sk5" data-role="spoke-node" fill="#FFFFFF" height="62.0" rx="8.0" stroke="#0B4F4A" stroke-width="2.5" width="250.0" x="123.1" y="284.2"/>
+  <text data-ref="spokes.sk5" data-role="spoke-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="middle" x="248.1" y="323.2">Bank Account</text>
+</svg>

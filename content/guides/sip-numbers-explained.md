@@ -107,3 +107,8 @@ While SIP figures describe industry-wide volumes, registrations, and aggregate a
 </svg>
 
 *How the four published monthly SIP metrics capture different aspects of mutual fund activity.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sip-numbers-explained.en.svg" alt="Hub and spoke diagram showing the four core SIP metrics: Monthly Contributions, Outstanding Accounts, Registrations, and SIP AUM." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Flow, count, churn, and stock measure different facets of SIP data</figcaption>
+</figure>

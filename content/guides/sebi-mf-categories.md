@@ -87,3 +87,8 @@ Regulatory categories define where a fund is allowed to invest, but they cannot 
 </svg>
 
 *Minimum required equity exposure across selected SEBI mutual fund categories (*illustration only*).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sebi-mf-categories.en.svg" alt="SEBI categorises mutual funds into five broad groups: Equity, Debt, Hybrid, Solution-Oriented, and Other schemes." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Five core scheme classifications defined by SEBI</figcaption>
+</figure>

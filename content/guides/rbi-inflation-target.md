@@ -87,3 +87,8 @@ Knowing the central bank's 4% target and tolerance band clarifies policy actions
 </svg>
 
 *The RBI inflation targeting corridor: 4.0% center with a ±2% tolerance band.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rbi-inflation-target.en.svg" alt="Spectrum showing India&#x27;s CPI inflation band: 2 percent lower limit, 4 percent central target, and 6 percent upper limit." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>A precise 4% anchor inside a ±2% tolerance corridor</figcaption>
+</figure>

@@ -67,3 +67,8 @@ These two inflation indexes describe different parts of the economic chain and c
 </svg>
 
 *Comparing CPI and WPI composition across major economic sectors (*illustration only*).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/cpi-vs-wpi.en.svg" alt="Comparison between CPI retail inflation and WPI wholesale inflation baskets and coverage." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Comparing wholesale and retail inflation measurements</figcaption>
+</figure>

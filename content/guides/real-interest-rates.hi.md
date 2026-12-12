@@ -96,3 +96,8 @@ lang: "hi"
 </svg>
 
 *तीन परिदृश्यों में महँगाई की तुलना में अंकित ब्याज दर, जो दर्शाती है कि अंकित प्रतिफल ऊँचा होने पर भी शुद्ध वास्तविक दर कैसे ऋणात्मक हो सकती है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/real-interest-rates.hi.svg" alt="तीन ब्याज दर व्यवस्थाओं की तुलना जो दर्शाती है कि अंकित दर में से महँगाई घटाने पर वास्तविक लाभ और क्रय शक्ति कैसे तय होती है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>महँगाई कैसे तय करती है कि अंकित ब्याज दर से वास्तव में क्या मिला</figcaption>
+</figure>

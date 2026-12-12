@@ -105,3 +105,8 @@ lang: "hi"
 </svg>
 
 *चक्रवृद्धि कैसे वर्तमान मूल्य को भविष्य के मूल्य में आगे बढ़ाती है, जबकि बट्टाकरण भविष्य के नकदी प्रवाह को खींचकर आज के मूल्य पर ले आता है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/time-value-of-money.hi.svg" alt="चरणबद्ध गणना दर्शाती है कि ₹1,00,000 दो वर्षों में चक्रवृद्धि से ₹1,21,000 बनता है और बट्टाकरण से पुनः ₹1,00,000 पर आ जाता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>10% वार्षिक दर पर समय के साथ धन का प्रवाह</figcaption>
+</figure>

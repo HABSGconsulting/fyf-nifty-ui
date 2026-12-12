@@ -81,3 +81,8 @@ While personal inflation describes the changing cost of maintaining your unique 
 </svg>
 
 *Why headline CPI diverges from an urban household's lived inflation: the impact of category spending weights.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/personal-inflation-vs-cpi.en.svg" alt="Comparison bar chart showing 5.8% headline inflation in national basket versus 7.6% personal inflation in urban household budget." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How different budget weights change experienced inflation</figcaption>
+</figure>

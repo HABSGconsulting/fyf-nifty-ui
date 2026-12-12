@@ -94,3 +94,8 @@ Option contracts exchange upfront certainty for asymmetric future payoff profile
 </svg>
 
 *Net payoff profile of a ₹500 strike call option purchased for a ₹20 premium across various expiry prices.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/options-basics.en.svg" alt="Comparison of Call and Put options showing rights, market view, payoff conditions, and downside risk." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Key mechanics of call and put contracts from the buyer&#x27;s perspective</figcaption>
+</figure>

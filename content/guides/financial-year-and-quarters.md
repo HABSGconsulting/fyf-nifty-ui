@@ -96,3 +96,8 @@ Knowing the quarterly cycle clarifies corporate reporting schedules, but it cann
 </svg>
 
 *How India's financial year breaks down into four sequential quarters starting 1 April.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/financial-year-and-quarters.en.svg" alt="Four financial quarters in India: Q1 from Apr-Jun, Q2 from Jul-Sep, Q3 from Oct-Dec, and Q4 from Jan-Mar." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the April to March fiscal cycle divides into four reporting periods</figcaption>
+</figure>

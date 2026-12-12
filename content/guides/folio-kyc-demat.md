@@ -93,3 +93,8 @@ Knowing the difference between folios, KYC, and demat accounts clarifies who hol
 </svg>
 
 *Comparison of KYC, mutual fund folios, and demat accounts across scope, issuer, and holding mechanism.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/folio-kyc-demat.en.svg" alt="Hub and spoke diagram showing PAN and KYC at the center connecting to AMC folios, broker demat, and bank records." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How one PAN connects to KYC, multiple folios, and demat accounts</figcaption>
+</figure>

@@ -1,0 +1,36 @@
+<svg data-highlight="b1" data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:58939c93a7546e9aa19e3c0a5015280a5b27a397c26d37590d47a51b8a5732a7" data-template="comparison_bars" data-variant="bars.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Nifty 50: वार के अनुसार बढ़त वाले दिन (2026)</title>
+  <desc>2026 में Nifty 50 के वार-वार बढ़त वाले दिनों का प्रतिशत तुलना बार चार्ट, जो 42% से 57% के बीच है।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">Nifty 50: वार के अनुसार बढ़त वाले दिन (2026)</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">विभिन्न वारों में बढ़त वाले सत्रों का प्रतिशत केवल सांख्यिकीय शोर दर्शाता है</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">शैक्षिक दृश्य • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#E4DDD0" stroke-width="1.0" x1="318.0" x2="318.0" y1="226.0" y2="510.0"/>
+  <rect data-role="bar-track" fill="#F4EFE6" height="35.2" rx="8.0" width="698.0" x="318.0" y="236.8"/>
+  <rect data-highlight="true" data-ref="b1" data-role="bar" data-value="57.0000" fill="#0B4F4A" height="35.2" rx="8.0" width="698.0" x="318.0" y="236.8"/>
+  <text data-decimals="0" data-ref="bars.b1.value" data-role="value-label" data-unit="percent" data-value="57.0000" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="hi" text-anchor="start" x="1032.0" y="264.4">57%</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="end" x="300.0" y="263.4">सोमवार</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="35.2" rx="8.0" width="698.0" x="318.0" y="293.6"/>
+  <rect data-ref="b2" data-role="bar" data-value="42.0000" fill="#5B6E68" height="35.2" rx="8.0" width="514.3" x="318.0" y="293.6"/>
+  <text data-decimals="0" data-ref="bars.b2.value" data-role="value-label" data-unit="percent" data-value="42.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="848.3" y="321.2">42%</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="hi" text-anchor="end" x="300.0" y="320.2">मंगलवार</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="35.2" rx="8.0" width="698.0" x="318.0" y="350.4"/>
+  <rect data-ref="b3" data-role="bar" data-value="53.0000" fill="#5B6E68" height="35.2" rx="8.0" width="649.0" x="318.0" y="350.4"/>
+  <text data-decimals="0" data-ref="bars.b3.value" data-role="value-label" data-unit="percent" data-value="53.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="983.0" y="378.0">53%</text>
+  <text data-ref="bars.b3.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="hi" text-anchor="end" x="300.0" y="377.0">बुधवार</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="35.2" rx="8.0" width="698.0" x="318.0" y="407.2"/>
+  <rect data-ref="b4" data-role="bar" data-value="49.0000" fill="#5B6E68" height="35.2" rx="8.0" width="600.0" x="318.0" y="407.2"/>
+  <text data-decimals="0" data-ref="bars.b4.value" data-role="value-label" data-unit="percent" data-value="49.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="934.0" y="434.8">49%</text>
+  <text data-ref="bars.b4.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="hi" text-anchor="end" x="300.0" y="433.8">गुरुवार</text>
+  <rect data-role="bar-track" fill="#F4EFE6" height="35.2" rx="8.0" width="698.0" x="318.0" y="464.0"/>
+  <rect data-ref="b5" data-role="bar" data-value="53.0000" fill="#5B6E68" height="35.2" rx="8.0" width="649.0" x="318.0" y="464.0"/>
+  <text data-decimals="0" data-ref="bars.b5.value" data-role="value-label" data-unit="percent" data-value="53.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="983.0" y="491.6">53%</text>
+  <text data-ref="bars.b5.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="hi" text-anchor="end" x="300.0" y="490.6">शुक्रवार</text>
+  <line data-ref="r1" data-role="reference-line" data-value="50.0000" stroke="#B91C1C" stroke-dasharray="8 6" stroke-width="2.5" x1="930.3" x2="930.3" y1="222.0" y2="510.0"/>
+  <text data-ref="r1.label" data-role="reference-label" fill="#B91C1C" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="hi" text-anchor="middle" x="930.3" y="212.0">Equal Odds (50%)</text>
+</svg>

@@ -88,3 +88,8 @@ lang: "hi"
 </svg>
 
 *म्यूचुअल फंड ट्रस्ट संरचना के माध्यम से निवेशकों की पूँजी कैसे आगे बढ़ती है और यूनिट तथा NAV बनाती है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-is-a-mutual-fund-nav.hi.svg" alt="तीन चरणों की गणना: कुल परिसंपत्तियों में से देनदारियाँ घटाकर शुद्ध परिसंपत्ति निकालना और कुल यूनिटों से भाग देकर NAV तय करना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>कुल पोर्टफोलियो मूल्य से प्रति यूनिट NAV तक की प्रक्रिया</figcaption>
+</figure>

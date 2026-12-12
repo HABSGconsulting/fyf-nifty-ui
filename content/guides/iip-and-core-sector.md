@@ -95,3 +95,8 @@ Industrial production measures the physical pulse of factories and mines, but it
 </svg>
 
 *How physical production flows from raw inputs to official index releases.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/iip-and-core-sector.en.svg" alt="Pie breakdown of IIP showing Manufacturing at 75 percent, Mining at 15 percent, and Electricity at 10 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Manufacturing drives the bulk of industrial production</figcaption>
+</figure>

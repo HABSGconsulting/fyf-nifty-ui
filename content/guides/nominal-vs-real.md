@@ -75,3 +75,8 @@ Converting nominal figures into real values reveals whether actual purchasing po
 </svg>
 
 *Nominal headline numbers versus their real inflation-adjusted values across three common financial metrics.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/nominal-vs-real.en.svg" alt="Comparison table showing nominal reading, inflation rate, and real reading for GDP growth and bank deposit scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How inflation alters headline growth rates into real purchasing power</figcaption>
+</figure>

@@ -87,3 +87,8 @@ lang: "hi"
 </svg>
 
 *अलग-अलग बाज़ार प्रतिफल परिवेश में ₹8 का निश्चित वार्षिक कूपन कैसे पुनर्मूल्यांकित होता है (केवल उदाहरण के लिए)।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bond-prices-and-yields.hi.svg" alt="5%, 8% और 10% बाज़ार प्रतिफल पर ₹8 कूपन वाले बॉन्ड की कीमतों की तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>प्रचलित दरों के अनुसार ₹8 वार्षिक कूपन का पुनर्मूल्यांकन</figcaption>
+</figure>

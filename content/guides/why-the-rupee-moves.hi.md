@@ -89,3 +89,8 @@ lang: "hi"
 </svg>
 
 *अल्पकालिक USD/INR चाल के मुख्य संचालक और मुद्रा के दबाव पर उनका दिशात्मक प्रभाव।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/why-the-rupee-moves.hi.svg" alt="तुलना तालिका जो दर्शाती है कि कच्चे तेल के बिल, विदेशी पूँजी और जोखिम से बचने की भावना USD/INR विनिमय दर को कैसे बदलती हैं।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>बाज़ार की गतिविधियाँ कैसे डॉलर माँग और रुपये को प्रभावित करती हैं</figcaption>
+</figure>

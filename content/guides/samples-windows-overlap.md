@@ -90,3 +90,8 @@ Rolling windows reveal how much your results depend on the luck of your start mo
 </svg>
 
 *Apparent sample count from overlapping rolling windows versus truly independent market periods across 15 years.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/samples-windows-overlap.en.svg" alt="Comparison of 3 truly independent periods versus 121 overlapping rolling windows from 15 years of data." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>15 years of monthly data for a 5-year investment period</figcaption>
+</figure>

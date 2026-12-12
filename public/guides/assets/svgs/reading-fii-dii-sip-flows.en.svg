@@ -1,0 +1,23 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:6f7a823ebdf5b24207d4649307639a58d84b8015668448e47fabb5cdf2f49822" data-template="comparison_bars" data-variant="bars.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Two Sides of Every Trade: Net Daily Flow</title>
+  <desc>Illustrative net institutional flows showing FIIs selling 5000 crore while DIIs buy 4000 crore and others buy 1000 crore.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Two Sides of Every Trade: Net Daily Flow</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Every rupee sold by one group is bought by another</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#CBD5E1" stroke-width="2.5" x1="665.4" x2="665.4" y1="192.0" y2="510.0"/>
+  <rect data-ref="b1" data-role="bar" data-value="-5000.0000" fill="#B91C1C" height="56.0" rx="8.0" width="347.4" x="318.0" y="217.0"/>
+  <text data-decimals="0" data-ref="bars.b1.value" data-role="value-label" data-unit="inr_crore" data-value="-5000.0000" fill="#B91C1C" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="end" x="302.0" y="255.0">-₹5,000 Cr</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="254.0">FIIs</text>
+  <rect data-ref="b2" data-role="bar" data-value="4000.0000" fill="#0F766E" height="56.0" rx="8.0" width="278.0" x="665.4" y="323.0"/>
+  <text data-decimals="0" data-ref="bars.b2.value" data-role="value-label" data-unit="inr_crore" data-value="4000.0000" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="959.4" y="361.0">₹4,000 Cr</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="360.0">DIIs</text>
+  <rect data-ref="b3" data-role="bar" data-value="1000.0000" fill="#5B6E68" height="56.0" rx="8.0" width="69.5" x="665.4" y="429.0"/>
+  <text data-decimals="0" data-ref="bars.b3.value" data-role="value-label" data-unit="inr_crore" data-value="1000.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="750.9" y="467.0">₹1,000 Cr</text>
+  <text data-ref="bars.b3.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="466.0">Everyone Else</text>
+</svg>

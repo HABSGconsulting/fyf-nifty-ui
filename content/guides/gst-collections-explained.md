@@ -73,3 +73,8 @@ While monthly GST numbers show how much indirect tax flowed through the governme
 </svg>
 
 *Gross collections include refunds that must be returned; headline growth reflects both real demand and administrative/price factors.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/gst-collections-explained.en.svg" alt="Waterfall chart showing Gross GST of 180000 crore minus 20000 crore in refunds leaving 160000 crore in Net GST" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How refunds impact what the treasury actually retains</figcaption>
+</figure>

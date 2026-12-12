@@ -1,0 +1,24 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:8162d20e2c5e9dfc3516b38ebd344bb2014c5a90f2baac2b7ec2f8c9240bf738" data-template="formula_map" data-variant="formula.inline" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Bogle&#x27;s Return Decomposition</title>
+  <desc>Formula showing Total Return as the sum of Dividend Yield, Earnings Growth, and P/E Multiple Change.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Bogle&#x27;s Return Decomposition</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">How total equity returns break into three fundamental drivers</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="t1" data-role="formula-term" fill="#FFFFFF" height="210.0" rx="8.0" stroke="#E4DDD0" stroke-width="2.5" width="234.0" x="48.0" y="246.0"/>
+  <text data-ref="terms.t1.label" data-role="term-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="middle" x="165.0" y="351.0">Dividend Yield</text>
+  <text data-ref="t2.op" data-role="formula-op" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="44" font-weight="800" text-anchor="middle" x="310.0" y="365.0">+</text>
+  <rect data-ref="t2" data-role="formula-term" fill="#FFFFFF" height="210.0" rx="8.0" stroke="#E4DDD0" stroke-width="2.5" width="234.0" x="338.0" y="246.0"/>
+  <text data-ref="terms.t2.label" data-role="term-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="middle" x="455.0" y="334.5"><tspan x="455.0" y="334.5">Earnings</tspan><tspan x="455.0" y="367.5">Growth</tspan></text>
+  <text data-ref="t3.op" data-role="formula-op" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="44" font-weight="800" text-anchor="middle" x="600.0" y="365.0">+</text>
+  <rect data-ref="t3" data-role="formula-term" fill="#FFFFFF" height="210.0" rx="8.0" stroke="#E4DDD0" stroke-width="2.5" width="234.0" x="628.0" y="246.0"/>
+  <text data-ref="terms.t3.label" data-role="term-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="middle" x="745.0" y="334.5"><tspan x="745.0" y="334.5">Multiple</tspan><tspan x="745.0" y="367.5">Change</tspan></text>
+  <text data-ref="eq" data-role="formula-eq" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="44" font-weight="800" text-anchor="middle" x="890.0" y="365.0">=</text>
+  <rect data-ref="result" data-role="formula-result" fill="#FFFFFF" height="210.0" rx="8.0" stroke="#0B4F4A" stroke-width="3.5" width="234.0" x="918.0" y="246.0"/>
+  <text data-ref="result_label" data-role="result-label" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" lang="en" text-anchor="middle" x="1035.0" y="351.0">Total Return</text>
+</svg>

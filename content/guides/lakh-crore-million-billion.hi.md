@@ -105,3 +105,8 @@ lang: "hi"
 </svg>
 
 *मानक भारतीय और अंतर्राष्ट्रीय संख्यात्मक इकाइयों में शून्यों की संख्या की तुलना।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/lakh-crore-million-billion.hi.svg" alt="भारतीय पद, शून्य संख्या और अंतर्राष्ट्रीय समकक्षों की तुलनात्मक तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>संख्या प्रणालियों के बीच रूपांतरण के मुख्य आधार</figcaption>
+</figure>

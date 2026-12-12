@@ -102,3 +102,8 @@ While the central bank sets the broad cost of credit and guards the financial sy
 </svg>
 
 *How the central bank's policy rate ripples through commercial lenders to the real economy.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-the-rbi-does.en.svg" alt="Four-step transmission flow showing how RBI repo rate adjustments change commercial bank borrowing costs and retail loan interest rates." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>From RBI&#x27;s policy rate to everyday loan EMIs</figcaption>
+</figure>

@@ -81,3 +81,8 @@ lang: "hi"
 </svg>
 
 *मुख्य CPI एक शहरी परिवार की वास्तविक महँगाई से अलग क्यों दिखता है: श्रेणीवार व्यय भार का प्रभाव।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/personal-inflation-vs-cpi.hi.svg" alt="राष्ट्रीय टोकरी में 5.8% मुख्य महँगाई बनाम शहरी घरेलू बजट में 7.6% व्यक्तिगत महँगाई दर्शाने वाला तुलनात्मक बार चार्ट।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>अलग-अलग बजट भार कैसे वास्तविक महँगाई को बदल देते हैं</figcaption>
+</figure>

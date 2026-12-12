@@ -92,3 +92,8 @@ A debt fund's duration reveals how sharply its NAV will react to yield shifts to
 </svg>
 
 *Higher modified duration magnifies price sensitivity to interest rate shifts, while low-duration categories rely almost purely on accrual.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rates-and-debt-funds.en.svg" alt="Comparison of coupon accrual and duration price changes as the two return drivers in debt mutual funds." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How accrual and duration shape fund NAVs</figcaption>
+</figure>

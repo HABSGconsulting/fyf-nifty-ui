@@ -1,0 +1,28 @@
+<svg data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:67a1abe7b927a096bce32ca91662c2eb4cf07f77f76eeaa8fbd1edf33ff35d6a" data-template="formula_map" data-variant="formula.labelled" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>वास्तविक प्रतिफल की गणना</title>
+  <desc>सूत्र दर्शाता है कि 6% सामान्य प्रतिफल में से 5% महँगाई घटाने पर वास्तविक प्रतिफल लगभग 1% आता है।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">वास्तविक प्रतिफल की गणना</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">वास्तविक प्रतिफल ≈ सामान्य प्रतिफल − महँगाई दर</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">शैक्षिक दृश्य • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="t1" data-role="formula-term" fill="#FFFFFF" height="98.0" rx="8.0" stroke="#E4DDD0" stroke-width="2.0" width="1104.0" x="48.0" y="192.0"/>
+  <circle cx="84.0" cy="241.0" data-role="formula-op-bg" fill="#FAF7F2" r="20.0" stroke="#0F766E" stroke-width="2.0"/>
+  <text data-ref="t1.op" data-role="formula-op" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" text-anchor="middle" x="84.0" y="251.0">•</text>
+  <text data-ref="terms.t1.label" data-role="term-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="124.0" y="251.0">सामान्य प्रतिफल</text>
+  <text data-ref="terms.t1.value" data-role="term-value" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" text-anchor="end" x="1124.0" y="251.0">6%</text>
+  <rect data-ref="t2" data-role="formula-term" fill="#FFFFFF" height="98.0" rx="8.0" stroke="#E4DDD0" stroke-width="2.0" width="1104.0" x="48.0" y="302.0"/>
+  <circle cx="84.0" cy="351.0" data-role="formula-op-bg" fill="#FAF7F2" r="20.0" stroke="#0F766E" stroke-width="2.0"/>
+  <text data-ref="t2.op" data-role="formula-op" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" text-anchor="middle" x="84.0" y="361.0">−</text>
+  <text data-ref="terms.t2.label" data-role="term-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="124.0" y="361.0">महँगाई दर</text>
+  <text data-ref="terms.t2.value" data-role="term-value" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" text-anchor="end" x="1124.0" y="361.0">5%</text>
+  <rect data-ref="result" data-role="formula-result" fill="#FCEFD9" height="98.0" rx="8.0" stroke="#0B4F4A" stroke-width="3.0" width="1104.0" x="48.0" y="412.0"/>
+  <circle cx="84.0" cy="461.0" data-role="formula-eq-bg" fill="#0B4F4A" r="20.0"/>
+  <text data-ref="eq" data-role="formula-eq" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" text-anchor="middle" x="84.0" y="471.0">=</text>
+  <text data-ref="result_label" data-role="result-label" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" lang="hi" text-anchor="start" x="124.0" y="471.0">वास्तविक प्रतिफल</text>
+  <text data-ref="result.value" data-role="result-value" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="32" font-weight="800" text-anchor="end" x="1124.0" y="471.0">1%</text>
+</svg>

@@ -146,3 +146,8 @@ His uncle tops up his plate. "So 'everyone got richer' was a bit too much."
 
 - **Related Guides:** [Why a Flat Index Is Rarely a Flat Market](/guides/flat-index-active-market/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/)
 - **Glossary Terms:** [Free-Float Market Cap](/glossary/#free-float) · [Index Rebalancing](/glossary/#index-rebalancing)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-is-nifty-50.en.svg" alt="Comparison showing that total market cap includes locked promoter shares while free float counts only publicly tradeable shares." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How index weighting measures company size for the NIFTY 50</figcaption>
+</figure>

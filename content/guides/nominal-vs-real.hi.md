@@ -76,3 +76,8 @@ lang: "hi"
 </svg>
 
 *तीन सामान्य वित्तीय पैमानों पर सांकेतिक मुख्य आँकड़े बनाम उनके वास्तविक महँगाई-समायोजित मूल्य।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/nominal-vs-real.hi.svg" alt="तालिका जिसमें GDP वृद्धि और बैंक जमा के लिए सांकेतिक आँकड़ा, महँगाई और वास्तविक प्रतिफल दिखाया गया है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>महँगाई कैसे मुख्य आँकड़ों को वास्तविक क्रय शक्ति में बदल देती है</figcaption>
+</figure>

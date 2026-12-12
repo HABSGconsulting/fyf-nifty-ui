@@ -1,0 +1,31 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:bc8b55abe7639a177b745ea70f1962dec37d280a7799e891a408613c8726ed5f" data-template="waterfall" data-variant="waterfall.vertical" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>How Current Account Deficit Is Calculated</title>
+  <desc>Waterfall chart starting with a 60 billion dollar trade deficit, adding 35 billion in services and 15 billion in remittances to reach a 10 billion deficit.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">How Current Account Deficit Is Calculated</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Merchandise deficit is cushioned by services and remittances</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="net_badge.bg" data-role="net-badge-bg" fill="#E6F4F1" height="32.0" rx="16.0" width="137.1" x="975.4" y="192.0"/>
+  <text data-ref="net_badge" data-role="net-badge" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="700" lang="en" text-anchor="middle" x="1044.0" y="215.7">Net: +50</text>
+  <line data-role="baseline" stroke="#CBD5E1" stroke-width="2.0" x1="48.0" x2="1152.0" y1="246.0" y2="246.0"/>
+  <rect data-ref="s0" data-role="waterfall-bar" fill="#334155" height="212.0" rx="8.0" width="136.0" x="118.0" y="246.0"/>
+  <text data-ref="s0.value" data-role="waterfall-value" fill="#334155" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="186.0" y="236.0">-60</text>
+  <text data-ref="s0.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="en" text-anchor="middle" x="186.0" y="500.0">Trade Deficit</text>
+  <line data-role="waterfall-connector" stroke="#E4DDD0" stroke-dasharray="4 3" stroke-width="1.5" x1="254.0" x2="394.0" y1="458.0" y2="458.0"/>
+  <rect data-ref="s1" data-role="waterfall-bar" fill="#0F766E" height="123.7" rx="8.0" width="136.0" x="394.0" y="334.3"/>
+  <text data-ref="s1.value" data-role="waterfall-value" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="462.0" y="324.3">+35</text>
+  <text data-ref="s1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="600" lang="en" text-anchor="middle" x="462.0" y="500.0">Services Surplus</text>
+  <line data-role="waterfall-connector" stroke="#E4DDD0" stroke-dasharray="4 3" stroke-width="1.5" x1="530.0" x2="670.0" y1="334.3" y2="334.3"/>
+  <rect data-ref="s2" data-role="waterfall-bar" fill="#0F766E" height="53.0" rx="8.0" width="136.0" x="670.0" y="281.3"/>
+  <text data-ref="s2.value" data-role="waterfall-value" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="738.0" y="271.3">+15</text>
+  <text data-ref="s2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="600" lang="en" text-anchor="middle" x="738.0" y="500.0">Remittances</text>
+  <line data-role="waterfall-connector" stroke="#E4DDD0" stroke-dasharray="4 3" stroke-width="1.5" x1="806.0" x2="946.0" y1="281.3" y2="281.3"/>
+  <rect data-ref="end" data-role="waterfall-bar" fill="#0F766E" height="35.3" rx="8.0" width="136.0" x="946.0" y="246.0"/>
+  <text data-ref="end.value" data-role="waterfall-value" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" lang="en" text-anchor="middle" x="1014.0" y="236.0">-10</text>
+  <text data-ref="end.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="en" text-anchor="middle" x="1014.0" y="500.0">Current Account</text>
+</svg>

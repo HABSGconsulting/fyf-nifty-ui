@@ -1,0 +1,33 @@
+<svg data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:0d1fca7d12c11795c6cf7b705c62afdb28662b142a39d1fd272c48d743688904" data-template="flow_steps" data-variant="flow.vertical" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>प्रतिफल के सही पैमाने का चयन</title>
+  <desc>निवेश अवधि और नकदी प्रवाह के समय के आधार पर पूर्ण प्रतिफल, CAGR और XIRR का चयन।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">प्रतिफल के सही पैमाने का चयन</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">नकदी प्रवाह और समय अवधि के आधार पर सही पैमाना चुनें</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">शैक्षिक दृश्य • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="flow-spine" stroke="#E4DDD0" stroke-width="4.0" x1="86.0" x2="86.0" y1="245.0" y2="457.0"/>
+  <line data-ref="s1-&gt;s2" data-role="step-arrow" stroke="#0F766E" stroke-width="3.0" x1="86.0" x2="86.0" y1="275.0" y2="315.0"/>
+  <polygon data-ref="s1-&gt;s2.head" data-role="arrowhead" fill="#0F766E" points="86.0,321.0 80.8,311.0 91.2,311.0"/>
+  <rect data-ref="s1" data-role="step-box" fill="#F4EFE6" height="92.0" rx="8.0" stroke="#E4DDD0" stroke-width="1.8" width="1016.0" x="136.0" y="199.0"/>
+  <circle cx="86.0" cy="245.0" data-ref="s1.badge" data-role="step-badge" fill="#0F766E" r="26.0"/>
+  <text data-ref="s1.num" data-role="step-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="800" text-anchor="middle" x="86.0" y="253.0">1</text>
+  <text data-ref="steps.s1.title" data-role="step-title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="164.0" y="239.0">पूर्ण प्रतिफल</text>
+  <text data-ref="steps.s1.detail" data-role="step-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="164.0" y="269.0">आरंभ से अंत तक की कुल वृद्धि, समय अवधि को ध्यान में नहीं रखता</text>
+  <line data-ref="s2-&gt;s3" data-role="step-arrow" stroke="#0F766E" stroke-width="3.0" x1="86.0" x2="86.0" y1="381.0" y2="421.0"/>
+  <polygon data-ref="s2-&gt;s3.head" data-role="arrowhead" fill="#0F766E" points="86.0,427.0 80.8,417.0 91.2,417.0"/>
+  <rect data-ref="s2" data-role="step-box" fill="#F4EFE6" height="92.0" rx="8.0" stroke="#E4DDD0" stroke-width="1.8" width="1016.0" x="136.0" y="305.0"/>
+  <circle cx="86.0" cy="351.0" data-ref="s2.badge" data-role="step-badge" fill="#0F766E" r="26.0"/>
+  <text data-ref="s2.num" data-role="step-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="800" text-anchor="middle" x="86.0" y="359.0">2</text>
+  <text data-ref="steps.s2.title" data-role="step-title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="164.0" y="345.0">CAGR</text>
+  <text data-ref="steps.s2.detail" data-role="step-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="164.0" y="375.0">एकमुश्त निवेश के लिए वार्षिक चक्रवृद्धि वृद्धि दर</text>
+  <rect data-ref="s3" data-role="step-box" fill="#F4EFE6" height="92.0" rx="8.0" stroke="#E4DDD0" stroke-width="1.8" width="1016.0" x="136.0" y="411.0"/>
+  <circle cx="86.0" cy="457.0" data-ref="s3.badge" data-role="step-badge" fill="#0B4F4A" r="26.0"/>
+  <text data-ref="s3.num" data-role="step-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="800" text-anchor="middle" x="86.0" y="465.0">3</text>
+  <text data-ref="steps.s3.title" data-role="step-title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="hi" text-anchor="start" x="164.0" y="451.0">XIRR</text>
+  <text data-ref="steps.s3.detail" data-role="step-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="500" lang="hi" text-anchor="start" x="164.0" y="481.0">SIP जैसी कई किस्तों और अनियमित नकदी प्रवाह के लिए वार्षिक प्रतिफल</text>
+</svg>

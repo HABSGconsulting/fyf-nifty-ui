@@ -99,3 +99,8 @@ Converting between number formats brings clarity to news headlines and budget re
 </svg>
 
 *Zero count comparison across standard Indian and International numerical units.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/lakh-crore-million-billion.en.svg" alt="Comparison table matching Indian terms, zero counts, and international equivalents." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Key anchor points to convert across counting systems</figcaption>
+</figure>

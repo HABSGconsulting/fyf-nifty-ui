@@ -98,3 +98,8 @@ An exchange rate reflects the balance of cross-border trade and capital flows ra
 </svg>
 
 *In a USD/INR quote, a higher rate means paying more rupees for each dollar, while a lower rate means paying fewer rupees (*illustration only*).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/exchange-rates-101.en.svg" alt="Anatomy diagram explaining base currency USD, quote currency INR, and the quoted price showing rupees needed for one dollar." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How to interpret the base and quote currency in an exchange rate</figcaption>
+</figure>

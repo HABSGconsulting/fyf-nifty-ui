@@ -1,0 +1,23 @@
+<svg data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:db17d376a060ce9198432bbc54617066367ccbbb516ef52f15020df4538dde63" data-template="spectrum" data-variant="spectrum.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>आरबीआई का महँगाई सहनशीलता ढाँचा</title>
+  <desc>भारत के CPI महँगाई ढाँचे का स्पेक्ट्रम: 2% निचली सीमा, 4% केंद्रीय लक्ष्य और 6% ऊपरी सीमा।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">आरबीआई का महँगाई सहनशीलता ढाँचा</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">±2% सहनशीलता पट्टी के भीतर निश्चित 4% का केंद्रीय लक्ष्य</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">शैक्षिक दृश्य • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="ground-line" stroke="#CBD5E1" stroke-width="1.5" x1="48.0" x2="1152.0" y1="506.0" y2="506.0"/>
+  <line data-role="spectrum-track" stroke="#CBD5E1" stroke-width="10.0" x1="138.0" x2="1062.0" y1="351.0" y2="351.0"/>
+  <text data-ref="low_label" data-role="low-label" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" lang="hi" text-anchor="start" x="118.0" y="309.0">2% निचली सीमा</text>
+  <text data-ref="high_label" data-role="high-label" fill="#B91C1C" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" lang="hi" text-anchor="end" x="1082.0" y="309.0">6% ऊपरी सीमा</text>
+  <circle cx="138.0" cy="351.0" data-ref="sp1" data-role="spectrum-stop" fill="#0F766E" r="14.0"/>
+  <text data-ref="stops.sp1" data-role="stop-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="600" lang="hi" text-anchor="middle" x="138.0" y="403.0">अपस्फीति जोखिम</text>
+  <circle cx="600.0" cy="351.0" data-ref="sp2" data-role="spectrum-stop" fill="#0B4F4A" r="14.0"/>
+  <text data-ref="stops.sp2" data-role="stop-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="600" lang="hi" text-anchor="middle" x="600.0" y="403.0">निश्चित 4% लक्ष्य</text>
+  <circle cx="1062.0" cy="351.0" data-ref="sp3" data-role="spectrum-stop" fill="#B91C1C" r="14.0"/>
+  <text data-ref="stops.sp3" data-role="stop-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="600" lang="hi" text-anchor="middle" x="1062.0" y="403.0">आपूर्ति झटका बफ़र</text>
+</svg>

@@ -85,3 +85,8 @@ Food weight explains why erratic weather drives sudden headline inflation surges
 </svg>
 
 *How basket weights magnify food price shocks into headline inflation moves (illustration only).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/food-inflation-and-monsoon.en.svg" alt="Pie breakdown of India&#x27;s CPI basket showing food and beverages at 45 percent and non-food items at 55 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Food and beverages command nearly half of India&#x27;s inflation index</figcaption>
+</figure>

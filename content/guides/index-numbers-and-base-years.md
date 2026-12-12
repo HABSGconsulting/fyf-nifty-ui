@@ -83,3 +83,8 @@ While a base year reset improves how accurately economic data reflects modern sp
 </svg>
 
 *How shifting weights change the overall index without any price change (illustrative)*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/index-numbers-and-base-years.en.svg" alt="Comparison showing index score dropping from 115 under old weights to 114 under new weights despite identical prices." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Identical item price changes yield a lower index reading with modern weights</figcaption>
+</figure>

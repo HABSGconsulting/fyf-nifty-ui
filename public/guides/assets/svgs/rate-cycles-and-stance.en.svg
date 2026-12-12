@@ -1,0 +1,40 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:5ef73fec2db56528cb1d2d5356123ac40b0e8ad4af1e73dd8614a051d45c1ac3" data-template="anatomy" data-variant="anatomy.callouts" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Three Parts of a Rate Decision</title>
+  <desc>Anatomy of a central bank rate decision showing the policy rate, the policy stance, and the voting split.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Three Parts of a Rate Decision</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">A policy announcement carries three distinct signals at once</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Educational visual • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="subject" data-role="anatomy-subject" fill="#FFFFFF" height="318.0" rx="8.0" stroke="#0F766E" stroke-width="3.0" width="320.0" x="48.0" y="192.0"/>
+  <rect data-role="doc-header" fill="#0F766E" height="50.0" rx="8.0" width="320.0" x="48.0" y="192.0"/>
+  <text data-ref="subject_label" data-role="subject-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="800" lang="en" text-anchor="middle" x="208.0" y="226.0">Policy Decision</text>
+  <rect data-ref="an1.docrow" data-role="doc-mock-row" fill="#FAF7F2" height="67.3" rx="6.0" stroke="#E4DDD0" stroke-width="1.5" width="284.0" x="66.0" y="261.0"/>
+  <rect data-role="doc-mock-bar" fill="#CBD5E1" height="8.0" rx="4.0" width="168.0" x="80.0" y="290.7"/>
+  <circle cx="336.0" cy="294.7" data-ref="an1.pin" data-role="doc-pin" fill="#0B4F4A" r="7.0"/>
+  <line data-ref="an1.leader" data-role="pointer-line" stroke="#0B4F4A" stroke-dasharray="5 4" stroke-width="2.5" x1="343.0" x2="432.0" y1="294.7" y2="294.7"/>
+  <circle cx="454.0" cy="294.7" data-ref="an1" data-role="callout-badge" fill="#0F766E" r="20.0"/>
+  <text data-ref="an1.num" data-role="callout-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="454.0" y="302.7">1</text>
+  <text data-ref="callouts.an1.label" data-role="callout-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="488.0" y="292.7">The Policy Rate</text>
+  <text data-ref="callouts.an1.detail" data-role="callout-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="488.0" y="320.7">Actual repo rate; whether it is a hike, cut, or pause</text>
+  <rect data-ref="an2.docrow" data-role="doc-mock-row" fill="#FAF7F2" height="67.3" rx="6.0" stroke="#E4DDD0" stroke-width="1.5" width="284.0" x="66.0" y="342.3"/>
+  <rect data-role="doc-mock-bar" fill="#CBD5E1" height="8.0" rx="4.0" width="129.9" x="80.0" y="372.0"/>
+  <circle cx="336.0" cy="376.0" data-ref="an2.pin" data-role="doc-pin" fill="#0B4F4A" r="7.0"/>
+  <line data-ref="an2.leader" data-role="pointer-line" stroke="#0B4F4A" stroke-dasharray="5 4" stroke-width="2.5" x1="343.0" x2="432.0" y1="376.0" y2="376.0"/>
+  <circle cx="454.0" cy="376.0" data-ref="an2" data-role="callout-badge" fill="#0F766E" r="20.0"/>
+  <text data-ref="an2.num" data-role="callout-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="454.0" y="384.0">2</text>
+  <text data-ref="callouts.an2.label" data-role="callout-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="488.0" y="374.0">The Policy Stance</text>
+  <text data-ref="callouts.an2.detail" data-role="callout-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="488.0" y="402.0">Committee posture signalling where it leans to move next</text>
+  <rect data-ref="an3.docrow" data-role="doc-mock-row" fill="#FAF7F2" height="67.3" rx="6.0" stroke="#E4DDD0" stroke-width="1.5" width="284.0" x="66.0" y="423.7"/>
+  <rect data-role="doc-mock-bar" fill="#CBD5E1" height="8.0" rx="4.0" width="168.0" x="80.0" y="453.3"/>
+  <circle cx="336.0" cy="457.3" data-ref="an3.pin" data-role="doc-pin" fill="#0B4F4A" r="7.0"/>
+  <line data-ref="an3.leader" data-role="pointer-line" stroke="#0B4F4A" stroke-dasharray="5 4" stroke-width="2.5" x1="343.0" x2="432.0" y1="457.3" y2="457.3"/>
+  <circle cx="454.0" cy="457.3" data-ref="an3" data-role="callout-badge" fill="#0F766E" r="20.0"/>
+  <text data-ref="an3.num" data-role="callout-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="454.0" y="465.3">3</text>
+  <text data-ref="callouts.an3.label" data-role="callout-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="488.0" y="455.3">The Voting Split</text>
+  <text data-ref="callouts.an3.detail" data-role="callout-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="488.0" y="483.3">Individual votes of all 6 members on both rate and stance</text>
+</svg>

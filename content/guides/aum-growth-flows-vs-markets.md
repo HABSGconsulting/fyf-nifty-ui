@@ -112,3 +112,8 @@ Headline AUM reflects the current market worth of managed assets, but only net n
 </svg>
 
 *How starting assets combine with market moves and investor decisions to produce ending AUM.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/aum-growth-flows-vs-markets.en.svg" alt="Waterfall chart decomposing starting AUM of 10,000 crore to ending AUM of 10,500 crore via market gains and net outflows." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Market gains vs net investor flows over a year</figcaption>
+</figure>

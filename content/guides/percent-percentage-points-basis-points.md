@@ -95,3 +95,8 @@ Knowing the arithmetic difference between percentage points and basis points cla
 </svg>
 
 *Three ways to describe a drop from 8% to 6%: how the units and meanings differ.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/percent-percentage-points-basis-points.en.svg" alt="Comparison table showing loan rate, annual interest, and interest savings between starting point, 2 percent cut, and 2 percentage point cut." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Comparing starting rate, true 2% cut, and 2 percentage point cut</figcaption>
+</figure>

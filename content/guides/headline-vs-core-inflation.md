@@ -96,3 +96,8 @@ Core inflation reveals the underlying momentum of broad prices for monetary poli
 </svg>
 
 *Comparison of headline vs core inflation characteristics across components, volatility, and audience.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/headline-vs-core-inflation.en.svg" alt="Comparison between Headline inflation covering all consumer items and Core inflation stripping volatile food and fuel." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How overall living costs differ from persistent price trends</figcaption>
+</figure>

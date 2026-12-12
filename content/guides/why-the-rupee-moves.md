@@ -86,3 +86,8 @@ An exchange rate is an open auction clearing trade between two economies, yet it
 </svg>
 
 *Primary drivers of short-term USD/INR movement and their directional impact on currency pressure.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/why-the-rupee-moves.en.svg" alt="Comparison table showing how crude oil import bills, foreign capital inflows, and global risk-off sentiment impact USD/INR exchange rate." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How market actions shift demand and impact rupee strength</figcaption>
+</figure>

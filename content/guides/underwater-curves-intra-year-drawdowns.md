@@ -152,3 +152,8 @@ Farhan looks at the underwater curve for 2020. It dropped to −38% by late Marc
 
 - **Related Guides:** [Direction vs Width: Why "Elevated Swings" Doesn't Mean a Falling Market](/guides/direction-vs-width-market-temperament/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/) · [Why Rolling Returns and SIP XIRR Give a Fuller Picture](/guides/rolling-returns-and-sip-xirr/)
 - **Glossary Terms:** [Drawdown](/glossary/#drawdown) · [Underwater Curve](/glossary/#underwater-curve)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/underwater-curves-intra-year-drawdowns.en.svg" alt="Comparison between calendar-year returns that measure end-to-end performance and drawdowns that measure peak-to-trough falls." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Two distinct metrics describing the same investment journey</figcaption>
+</figure>

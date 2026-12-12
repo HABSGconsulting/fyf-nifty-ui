@@ -81,3 +81,8 @@ A national inflation rate measures the average price drift of a standard consume
 </svg>
 
 *Why individual inflation diverges from official reports: an individual household often spends a larger proportion of income on daily food staples than the national basket assumes (illustration only).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-is-inflation.en.svg" alt="Pie chart breakdown of illustrative inflation basket weights: Food 45%, Miscellaneous 30%, Housing 15%, Transport 10%." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Illustrative weights of household expenditure categories</figcaption>
+</figure>

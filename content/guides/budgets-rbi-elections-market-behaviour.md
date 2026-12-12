@@ -148,3 +148,8 @@ Zoya shows her father the table. "Budget days have been bigger on average," she 
 
 - **Related Guides:** [Reading Historical Ranges Without Turning Them Into Forecasts](/guides/reading-historical-ranges/) · [Reading FII, DII and SIP Flows Without Guessing Why](/guides/reading-fii-dii-sip-flows/)
 - **Glossary Terms:** [Realised Volatility](/glossary/#realised-volatility) · [Median](/glossary/#median) · [Sample Size](/glossary/#sample-size)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/budgets-rbi-elections-market-behaviour.en.svg" alt="Comparison of Nifty 50 average absolute daily moves on ordinary days versus RBI policy, Union Budget, and Election result days." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Average absolute closing move on Nifty 50 across key events</figcaption>
+</figure>

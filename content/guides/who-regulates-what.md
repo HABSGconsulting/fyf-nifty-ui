@@ -96,3 +96,8 @@ Knowing which authority regulates each financial asset helps you find the right 
 </svg>
 
 *How Indian financial oversight divides across sectors, legal authority, and primary functions.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/who-regulates-what.en.svg" alt="Comparison table showing financial products, their supervisory regulators, and regulatory status in India." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How supervisory boundaries divide across typical assets</figcaption>
+</figure>

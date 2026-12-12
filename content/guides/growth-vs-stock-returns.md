@@ -84,3 +84,8 @@ While national GDP statistics reflect the historical scale and aggregate output 
 </svg>
 
 *How national economic growth diverges from per-share equity returns across three common friction points.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/growth-vs-stock-returns.en.svg" alt="Comparison table showing actual GDP growth versus expected growth and resulting market reactions across three scenarios." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How market expectations shape equity price moves</figcaption>
+</figure>

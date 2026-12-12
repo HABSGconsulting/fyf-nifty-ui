@@ -81,3 +81,8 @@ lang: "hi"
 </svg>
 
 *बिना किसी मूल्य परिवर्तन के केवल भार बदलने से कुल सूचकांक कैसे बदल जाता है (उदाहरणात्मक)*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/index-numbers-and-base-years.hi.svg" alt="समान कीमतों के बावजूद पुराने भार के तहत 115 से नए भार के तहत 114 तक सूचकांक स्कोर में गिरावट दर्शाती तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>समान वस्तु भाव होने पर भी नए भार से सूचकांक अंक 115 से घटकर 114 हुआ</figcaption>
+</figure>

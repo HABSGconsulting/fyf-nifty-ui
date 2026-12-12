@@ -94,3 +94,8 @@ Credit spreads show how much extra compensation investors demand for business ri
 </svg>
 
 *Credit spreads stack on top of the sovereign baseline according to credit tier (*illustration only*).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/credit-spreads-explained.en.svg" alt="Comparison of 10-year bond yields across Government G-Sec at 7 percent, AAA corporate bond at 8.5 percent, and AA corporate bond at 9.3 percent." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Additional yield demanded for corporate credit risk over 10-year G-Sec</figcaption>
+</figure>

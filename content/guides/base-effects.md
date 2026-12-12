@@ -88,3 +88,8 @@ Year-on-year percentages describe the distance between two fixed points on a cal
 </svg>
 
 *How the exact same 100 units of monthly production produce opposite headlines depending entirely on the prior year's base.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/base-effects.en.svg" alt="Comparison of low base effect flattering recovery versus high base effect punishing solid growth." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the denominator twists annual growth headlines</figcaption>
+</figure>

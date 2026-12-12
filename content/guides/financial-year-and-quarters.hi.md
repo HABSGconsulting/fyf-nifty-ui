@@ -94,3 +94,8 @@ lang: "hi"
 </svg>
 
 *भारत का वित्तीय वर्ष 1 अप्रैल से शुरू होकर चार क्रमिक तिमाहियों में कैसे विभाजित होता है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/financial-year-and-quarters.hi.svg" alt="भारत की चार वित्तीय तिमाहियाँ: Q1 अप्रैल-जून, Q2 जुलाई-सितंबर, Q3 अक्टूबर-दिसंबर और Q4 जनवरी-मार्च।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>अप्रैल से मार्च का वित्तीय चक्र चार प्रमुख तिमाहियों में कैसे बँटता है</figcaption>
+</figure>

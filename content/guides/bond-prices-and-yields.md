@@ -89,3 +89,8 @@ While the bond seesaw explains daily fluctuations in debt portfolio values, it c
 </svg>
 
 *How a fixed ₹8 annual coupon reprices across different market yield environments (illustration only).*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/bond-prices-and-yields.en.svg" alt="Comparison showing bond price at 5%, 8%, and 10% market yields for a fixed 8 rupee coupon." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Fixed ₹8 annual coupon repricing to match prevailing rates</figcaption>
+</figure>

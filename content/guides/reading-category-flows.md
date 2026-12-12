@@ -91,3 +91,8 @@ Monthly category flows document where investors put their money last month and d
 </svg>
 
 *How gross sales and redemptions combine to create reported net category flow.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/reading-category-flows.en.svg" alt="Waterfall chart starting at 80,000 crore gross sales minus 55,000 crore redemptions to reach 25,000 crore net flow." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How monthly redemptions reduce total gross investments</figcaption>
+</figure>

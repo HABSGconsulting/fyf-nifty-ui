@@ -1,0 +1,41 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:a4e8364b661c7fe279ea6733fa865728301e004886b3e2692866d5829a0e3184" data-template="line_curve" data-variant="line.standard" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Simple vs Compound Interest Over Time</title>
+  <desc>Comparison of wealth accumulation between 8% simple interest and 8% compound interest over 30 years starting with 1 lakh rupees.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Simple vs Compound Interest Over Time</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Growth of ₹1 Lakh invested at 8% annual return</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="grid-line" stroke="#E4DDD0" stroke-dasharray="4 4" stroke-width="1.0" x1="160.0" x2="1128.0" y1="460.0" y2="460.0"/>
+  <text data-ref="ytick.0" data-role="y-tick" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="600" text-anchor="end" x="146.0" y="468.0">₹0.00L</text>
+  <line data-role="grid-line" stroke="#E4DDD0" stroke-dasharray="4 4" stroke-width="1.0" x1="160.0" x2="1128.0" y1="384.7" y2="384.7"/>
+  <text data-ref="ytick.1" data-role="y-tick" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="600" text-anchor="end" x="146.0" y="392.7">₹3.80L</text>
+  <line data-role="grid-line" stroke="#E4DDD0" stroke-dasharray="4 4" stroke-width="1.0" x1="160.0" x2="1128.0" y1="309.3" y2="309.3"/>
+  <text data-ref="ytick.2" data-role="y-tick" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="600" text-anchor="end" x="146.0" y="317.3">₹7.60L</text>
+  <line data-role="grid-line" stroke="#E4DDD0" stroke-dasharray="4 4" stroke-width="1.0" x1="160.0" x2="1128.0" y1="234.0" y2="234.0"/>
+  <text data-ref="ytick.3" data-role="y-tick" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="600" text-anchor="end" x="146.0" y="242.0">₹11.41L</text>
+  <line data-role="baseline" stroke="#CBD5E1" stroke-width="2.5" x1="160.0" x2="1128.0" y1="460.0" y2="460.0"/>
+  <text data-ref="x_labels.x1" data-role="x-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="middle" x="160.0" y="498.0">Year 1</text>
+  <text data-ref="x_labels.x2" data-role="x-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="middle" x="402.0" y="498.0">Year 5</text>
+  <text data-ref="x_labels.x3" data-role="x-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="middle" x="644.0" y="498.0">Year 10</text>
+  <text data-ref="x_labels.x4" data-role="x-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="middle" x="886.0" y="498.0">Year 20</text>
+  <text data-ref="x_labels.x5" data-role="x-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="middle" x="1128.0" y="498.0">Year 30</text>
+  <polyline data-ref="ser1" data-role="series-line" fill="none" points="160.0,438.6 402.0,432.3 644.0,424.3 886.0,408.5 1128.0,392.6" stroke="#0F766E" stroke-width="4.0"/>
+  <circle cx="160.0" cy="438.6" data-ref="ser1.p1" data-role="series-point" fill="#0F766E" r="6.5"/>
+  <circle cx="402.0" cy="432.3" data-ref="ser1.p2" data-role="series-point" fill="#0F766E" r="6.5"/>
+  <circle cx="644.0" cy="424.3" data-ref="ser1.p3" data-role="series-point" fill="#0F766E" r="6.5"/>
+  <circle cx="886.0" cy="408.5" data-ref="ser1.p4" data-role="series-point" fill="#0F766E" r="6.5"/>
+  <circle cx="1128.0" cy="392.6" data-ref="ser1.p5" data-role="series-point" fill="#0F766E" r="6.5"/>
+  <text data-ref="series.ser1.name" data-role="series-name" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="end" x="1128.0" y="214.0">Simple Interest (8%)</text>
+  <polyline data-ref="ser2" data-role="series-line" fill="none" points="160.0,438.6 402.0,430.9 644.0,417.2 886.0,367.7 1128.0,260.7" stroke="#0B4F4A" stroke-width="4.0"/>
+  <circle cx="160.0" cy="438.6" data-ref="ser2.p1" data-role="series-point" fill="#0B4F4A" r="6.5"/>
+  <circle cx="402.0" cy="430.9" data-ref="ser2.p2" data-role="series-point" fill="#0B4F4A" r="6.5"/>
+  <circle cx="644.0" cy="417.2" data-ref="ser2.p3" data-role="series-point" fill="#0B4F4A" r="6.5"/>
+  <circle cx="886.0" cy="367.7" data-ref="ser2.p4" data-role="series-point" fill="#0B4F4A" r="6.5"/>
+  <circle cx="1128.0" cy="260.7" data-ref="ser2.p5" data-role="series-point" fill="#0B4F4A" r="6.5"/>
+  <text data-ref="series.ser2.name" data-role="series-name" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="en" text-anchor="end" x="772.0" y="214.0">Compound Interest (8%)</text>
+</svg>

@@ -106,3 +106,8 @@ lang: "hi"
 </svg>
 
 *पैन सत्यापन के माध्यम से कई खाते कैसे सिमटकर एक विशिष्ट निवेशक बन जाते हैं।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/folios-vs-investors.hi.svg" alt="पिरामिड आरेख जो शीर्ष पर वास्तविक निवेशकों के विशिष्ट पैन, मध्य में डीमैट खाते और आधार में भारी संख्या में फ़ोलियो दर्शाता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>वास्तविक लोगों की तुलना में प्रशासनिक खाते कैसे कई गुना बढ़ते हैं</figcaption>
+</figure>

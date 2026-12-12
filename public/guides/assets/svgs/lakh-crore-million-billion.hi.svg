@@ -1,0 +1,36 @@
+<svg data-lang="hi" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:9b8a570994fdd2693e0580fab046eb86c08a180ffceb6ed1c8bbf86ea8725d32" data-template="comparison_table" data-variant="table.plain" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>भारतीय बनाम अंतर्राष्ट्रीय संख्या रूपांतरण</title>
+  <desc>भारतीय पद, शून्य संख्या और अंतर्राष्ट्रीय समकक्षों की तुलनात्मक तालिका।</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="700" lang="hi" text-anchor="start" x="48.0" y="92.0">भारतीय बनाम अंतर्राष्ट्रीय संख्या रूपांतरण</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="134.0">संख्या प्रणालियों के बीच रूपांतरण के मुख्य आधार</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="500" lang="hi" text-anchor="start" x="48.0" y="566.0">शैक्षिक दृश्य • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-role="table-box" fill="#FFFFFF" height="318.0" rx="8.0" stroke="#E4DDD0" stroke-width="1.5" width="1104.0" x="48.0" y="192.0"/>
+  <rect data-role="table-header" fill="#0F766E" height="48.0" rx="8.0" width="1104.0" x="48.0" y="192.0"/>
+  <text data-ref="columns.c1" data-role="col-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="hi" text-anchor="start" x="64.0" y="224.0">भारतीय पद</text>
+  <text data-ref="columns.c2" data-role="col-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="hi" text-anchor="end" x="613.3" y="224.0">शून्य</text>
+  <text data-ref="columns.c3" data-role="col-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" lang="hi" text-anchor="start" x="645.3" y="224.0">अंतर्राष्ट्रीय पद</text>
+  <line data-role="table-row-line" stroke="#E4DDD0" stroke-width="1.0" x1="48.0" x2="1152.0" y1="240.0" y2="240.0"/>
+  <text data-ref="rows.r1.c1" data-role="table-cell" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="hi" text-anchor="start" x="64.0" y="281.8">10 लाख</text>
+  <text data-ref="rows.r1.c2" data-role="table-cell" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="end" x="613.3" y="281.8">6</text>
+  <text data-ref="rows.r1.c3" data-role="table-cell" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="645.3" y="281.8">1 मिलियन</text>
+  <rect data-role="table-zebra" fill="#F4EFE6" height="67.5" width="1102.0" x="49.0" y="307.5"/>
+  <line data-role="table-row-line" stroke="#E4DDD0" stroke-width="1.0" x1="48.0" x2="1152.0" y1="307.5" y2="307.5"/>
+  <text data-ref="rows.r2.c1" data-role="table-cell" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="hi" text-anchor="start" x="64.0" y="349.2">1 करोड़</text>
+  <text data-ref="rows.r2.c2" data-role="table-cell" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="end" x="613.3" y="349.2">7</text>
+  <text data-ref="rows.r2.c3" data-role="table-cell" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="645.3" y="349.2">10 मिलियन</text>
+  <line data-role="table-row-line" stroke="#E4DDD0" stroke-width="1.0" x1="48.0" x2="1152.0" y1="375.0" y2="375.0"/>
+  <text data-ref="rows.r3.c1" data-role="table-cell" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="hi" text-anchor="start" x="64.0" y="416.8">100 करोड़</text>
+  <text data-ref="rows.r3.c2" data-role="table-cell" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="end" x="613.3" y="416.8">9</text>
+  <text data-ref="rows.r3.c3" data-role="table-cell" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="645.3" y="416.8">1 बिलियन</text>
+  <rect data-role="table-zebra" fill="#F4EFE6" height="67.5" width="1102.0" x="49.0" y="442.5"/>
+  <line data-role="table-row-line" stroke="#E4DDD0" stroke-width="1.0" x1="48.0" x2="1152.0" y1="442.5" y2="442.5"/>
+  <text data-ref="rows.r4.c1" data-role="table-cell" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="700" lang="hi" text-anchor="start" x="64.0" y="484.2">1 लाख करोड़</text>
+  <text data-ref="rows.r4.c2" data-role="table-cell" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="end" x="613.3" y="484.2">12</text>
+  <text data-ref="rows.r4.c3" data-role="table-cell" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="500" lang="hi" text-anchor="start" x="645.3" y="484.2">1 ट्रिलियन</text>
+</svg>

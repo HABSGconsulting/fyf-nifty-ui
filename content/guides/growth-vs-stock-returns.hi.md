@@ -82,3 +82,8 @@ GDP के आँकड़े तिमाही समाप्त होने
 </svg>
 
 *तीन सामान्य बाधाओं के कारण राष्ट्रीय आर्थिक वृद्धि किस प्रकार प्रति-शेयर इक्विटी प्रतिफल से भिन्न हो जाती है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/growth-vs-stock-returns.hi.svg" alt="तीन परिदृश्यों में वास्तविक GDP वृद्धि, अपेक्षित वृद्धि और बाज़ार की प्रतिक्रिया दर्शाने वाली तुलना तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>बाज़ार की अपेक्षाएँ शेयरों के भाव में उतार-चढ़ाव कैसे तय करती हैं</figcaption>
+</figure>

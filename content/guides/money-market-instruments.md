@@ -94,3 +94,8 @@ While money market instruments excel at providing liquidity and preserving princ
 </svg>
 
 *Comparing the four major Indian money market instruments by issuer credit type, security backing, and typical horizon.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/money-market-instruments.en.svg" alt="Comparison table of T-Bills, CP, CD, and Repo showing issuer, nature, and typical tenor." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Short-term wholesale borrowing instruments compared</figcaption>
+</figure>

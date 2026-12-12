@@ -1,0 +1,48 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:fd1e0913fd60d264ab19443d8a5575fc583249aa3f5c56d21c7fdd40f18bd171" data-template="anatomy" data-variant="anatomy.callouts" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Anatomy of Waterfall Calendar &amp; 200-Day Average</title>
+  <desc>Anatomy of waterfall steps showing daily returns, weekend bridges across non-trading days, and the slow-moving 200-day average line.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="40" font-weight="800" lang="en" text-anchor="start" x="48.0" y="82.0"><tspan x="48.0" y="82.0">Anatomy of Waterfall Calendar &amp; 200-Day</tspan><tspan x="48.0" y="129.2">Average</tspan></text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="162.0">How non-trading bridges and long moving averages work together</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Educational visual • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="subject" data-role="anatomy-subject" fill="#FFFFFF" height="294.0" rx="8.0" stroke="#0F766E" stroke-width="3.0" width="320.0" x="48.0" y="216.0"/>
+  <rect data-role="doc-header" fill="#0F766E" height="50.0" rx="8.0" width="320.0" x="48.0" y="216.0"/>
+  <text data-ref="subject_label" data-role="subject-label" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="800" lang="en" text-anchor="middle" x="208.0" y="250.0">Waterfall Calendar Chart</text>
+  <rect data-ref="an1.docrow" data-role="doc-mock-row" fill="#FAF7F2" height="41.0" rx="6.0" stroke="#E4DDD0" stroke-width="1.5" width="284.0" x="66.0" y="285.0"/>
+  <rect data-role="doc-mock-bar" fill="#CBD5E1" height="8.0" rx="4.0" width="168.0" x="80.0" y="301.5"/>
+  <circle cx="336.0" cy="305.5" data-ref="an1.pin" data-role="doc-pin" fill="#0B4F4A" r="7.0"/>
+  <line data-ref="an1.leader" data-role="pointer-line" stroke="#0B4F4A" stroke-dasharray="5 4" stroke-width="2.5" x1="343.0" x2="432.0" y1="305.5" y2="305.5"/>
+  <circle cx="454.0" cy="305.5" data-ref="an1" data-role="callout-badge" fill="#0F766E" r="20.0"/>
+  <text data-ref="an1.num" data-role="callout-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="454.0" y="313.5">1</text>
+  <text data-ref="callouts.an1.label" data-role="callout-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="488.0" y="303.5">Daily Step Bar</text>
+  <text data-ref="callouts.an1.detail" data-role="callout-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="488.0" y="331.5">Shows close-to-close change with directional colors</text>
+  <rect data-ref="an2.docrow" data-role="doc-mock-row" fill="#FAF7F2" height="41.0" rx="6.0" stroke="#E4DDD0" stroke-width="1.5" width="284.0" x="66.0" y="340.0"/>
+  <rect data-role="doc-mock-bar" fill="#CBD5E1" height="8.0" rx="4.0" width="129.9" x="80.0" y="356.5"/>
+  <circle cx="336.0" cy="360.5" data-ref="an2.pin" data-role="doc-pin" fill="#0B4F4A" r="7.0"/>
+  <line data-ref="an2.leader" data-role="pointer-line" stroke="#0B4F4A" stroke-dasharray="5 4" stroke-width="2.5" x1="343.0" x2="432.0" y1="360.5" y2="360.5"/>
+  <circle cx="454.0" cy="360.5" data-ref="an2" data-role="callout-badge" fill="#0F766E" r="20.0"/>
+  <text data-ref="an2.num" data-role="callout-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="454.0" y="368.5">2</text>
+  <text data-ref="callouts.an2.label" data-role="callout-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="488.0" y="358.5">Weekend Bridge</text>
+  <text data-ref="callouts.an2.detail" data-role="callout-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="488.0" y="386.5">Marks non-trading days like Saturday and Sunday</text>
+  <rect data-ref="an3.docrow" data-role="doc-mock-row" fill="#FAF7F2" height="41.0" rx="6.0" stroke="#E4DDD0" stroke-width="1.5" width="284.0" x="66.0" y="395.0"/>
+  <rect data-role="doc-mock-bar" fill="#CBD5E1" height="8.0" rx="4.0" width="168.0" x="80.0" y="411.5"/>
+  <circle cx="336.0" cy="415.5" data-ref="an3.pin" data-role="doc-pin" fill="#0B4F4A" r="7.0"/>
+  <line data-ref="an3.leader" data-role="pointer-line" stroke="#0B4F4A" stroke-dasharray="5 4" stroke-width="2.5" x1="343.0" x2="432.0" y1="415.5" y2="415.5"/>
+  <circle cx="454.0" cy="415.5" data-ref="an3" data-role="callout-badge" fill="#0F766E" r="20.0"/>
+  <text data-ref="an3.num" data-role="callout-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="454.0" y="423.5">3</text>
+  <text data-ref="callouts.an3.label" data-role="callout-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="488.0" y="413.5">Holiday Bridge</text>
+  <text data-ref="callouts.an3.detail" data-role="callout-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="488.0" y="441.5">Connects trading days across market holidays</text>
+  <rect data-ref="an4.docrow" data-role="doc-mock-row" fill="#FAF7F2" height="41.0" rx="6.0" stroke="#E4DDD0" stroke-width="1.5" width="284.0" x="66.0" y="450.0"/>
+  <rect data-role="doc-mock-bar" fill="#CBD5E1" height="8.0" rx="4.0" width="129.9" x="80.0" y="466.5"/>
+  <circle cx="336.0" cy="470.5" data-ref="an4.pin" data-role="doc-pin" fill="#0B4F4A" r="7.0"/>
+  <line data-ref="an4.leader" data-role="pointer-line" stroke="#0B4F4A" stroke-dasharray="5 4" stroke-width="2.5" x1="343.0" x2="432.0" y1="470.5" y2="470.5"/>
+  <circle cx="454.0" cy="470.5" data-ref="an4" data-role="callout-badge" fill="#0F766E" r="20.0"/>
+  <text data-ref="an4.num" data-role="callout-num" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="454.0" y="478.5">4</text>
+  <text data-ref="callouts.an4.label" data-role="callout-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="488.0" y="468.5">200-Day Moving Average</text>
+  <text data-ref="callouts.an4.detail" data-role="callout-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="488.0" y="496.5">Appears nearly flat as each day alters only 1/200th</text>
+</svg>

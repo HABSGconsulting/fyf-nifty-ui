@@ -93,3 +93,8 @@ lang: "hi"
 </svg>
 
 *सामान्य संभावना कथनों को स्पष्ट प्रतिशत और 250 दिनों के कारोबारी वर्ष में अपेक्षित घटनाओं में बदलना (केवल उदाहरणार्थ)।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/probability-plain-words.hi.svg" alt="संभावना के विभिन्न कथनों, उनके प्रतिशत, 100 सत्रों में आवृत्ति और बाज़ार संदर्भ की तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>आम बोलचाल के कथनों का प्रतिशत और आवृत्ति में अनुवाद</figcaption>
+</figure>

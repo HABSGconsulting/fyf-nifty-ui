@@ -90,3 +90,8 @@ A mutual fund NAV simply measures the per-unit accounting worth of a shared port
 </svg>
 
 *How investor capital moves through the mutual fund trust structure to generate units and NAV.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/what-is-a-mutual-fund-nav.en.svg" alt="Three-step calculation showing total assets minus liabilities to get net assets, divided by total units to determine NAV per unit." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>From total portfolio value to per-unit price</figcaption>
+</figure>

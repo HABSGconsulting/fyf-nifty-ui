@@ -83,3 +83,8 @@ lang: "hi"
 </svg>
 
 *विभिन्न आर्थिक परिस्थितियों में व्यापक आर्थिक पहियों का आपसी प्रभाव*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/inflation-rates-growth-dials.hi.svg" alt="सुलभ, तटस्थ और कड़े नीतिगत परिवेश में 10 लाख के ऋण पर वार्षिक ब्याज की तुलना।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>आर्थिक चक्रों में नीतिगत बदलाव ऋण लागत को कैसे बदलते हैं</figcaption>
+</figure>

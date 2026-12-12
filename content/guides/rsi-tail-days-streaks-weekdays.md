@@ -155,3 +155,8 @@ Kunal nods. "So one year doesn't support the claim, and one year can't settle it
 
 - **Related Guides:** [How to Read the Waterfall Calendar, Bridges and Moving Averages](/guides/waterfall-calendar-bridges-moving-averages/) · [Why the Best and Worst Market Days Often Cluster Together](/guides/cost-of-missing-best-days/)
 - **Glossary Terms:** [RSI](/glossary/#rsi) · [Tail Day](/glossary/#tail-day) · [Sample Size](/glossary/#sample-size)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rsi-tail-days-streaks-weekdays.en.svg" alt="Bar chart comparing percentage of positive closing days across weekdays for Nifty 50 in 2026, ranging from 42% to 57%." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Percentage of positive sessions across weekdays shows noise, not pattern</figcaption>
+</figure>

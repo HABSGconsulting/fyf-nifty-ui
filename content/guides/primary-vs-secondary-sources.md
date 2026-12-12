@@ -87,3 +87,8 @@ Verifying primary sources requires extra minutes of reading dry tables, but it p
 </svg>
 
 *How financial data transforms from raw primary filing to public summary.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/primary-vs-secondary-sources.en.svg" alt="Comparison of primary, secondary, and tertiary financial data sources showing entity examples, typical formats, and information risks." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How financial data transforms from origin to social feeds</figcaption>
+</figure>

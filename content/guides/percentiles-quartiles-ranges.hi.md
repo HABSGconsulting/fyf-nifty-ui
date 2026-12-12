@@ -92,3 +92,8 @@ lang: "hi"
 </svg>
 
 *एक उदाहरण विस्तार में ऐतिहासिक अवलोकनों का चतुर्थक और पर्सेंटाइल में विभाजन।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/percentiles-quartiles-ranges.hi.svg" alt="चतुर्थक स्तर, काल्पनिक P/E मान और उनकी व्याख्या दर्शाने वाली तुलना तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>ऐतिहासिक आँकड़े किस प्रकार मुख्य संदर्भ स्तरों में बँटते हैं</figcaption>
+</figure>

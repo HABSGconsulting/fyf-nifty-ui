@@ -87,3 +87,8 @@ While distinguishing volatility from permanent loss does not make drawdowns pain
 </svg>
 
 *How volatility, permanent loss, and goal shortfall differ in origin, visibility, and consequence.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/risk-volatility-and-loss.en.svg" alt="Comparison table showing initial, trough, and end values across market correction, business failure, and panic redemption." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How market swings differ from actual capital destruction</figcaption>
+</figure>

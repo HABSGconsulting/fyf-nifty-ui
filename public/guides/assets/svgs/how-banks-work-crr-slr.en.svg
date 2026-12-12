@@ -1,0 +1,27 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:52bd5ce4725bedfecf6a80a996f8e1b2b304cc84181d1c5fa99d54de7b401b84" data-template="part_whole" data-variant="parts.stacked_bar" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>How a ₹100 Bank Deposit Is Allocated</title>
+  <desc>Breakdown of a 100 rupee deposit showing 4 rupees to CRR, 18 rupees to SLR, and 78 rupees available for loans.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">How a ₹100 Bank Deposit Is Allocated</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Mandatory reserves split deposits before any private lending occurs</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="pt1" data-role="part-segment" data-share="0.0400" fill="#0F766E" height="92.0" rx="4.0" width="41.2" x="48.0" y="220.0"/>
+  <rect data-ref="pt2" data-role="part-segment" data-share="0.1800" fill="#1D4ED8" height="92.0" rx="4.0" width="195.7" x="92.2" y="220.0"/>
+  <text data-ref="pt2.inbar" data-role="inbar-value" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" text-anchor="middle" x="191.5" y="275.0">₹18</text>
+  <rect data-ref="pt3" data-role="part-segment" data-share="0.7800" fill="#0B4F4A" height="92.0" rx="4.0" width="858.1" x="290.9" y="220.0"/>
+  <text data-ref="pt3.inbar" data-role="inbar-value" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="800" text-anchor="middle" x="721.4" y="275.0">₹78</text>
+  <rect data-ref="pt1.swatch" data-role="part-swatch" fill="#0F766E" height="22.0" rx="4.0" width="22.0" x="48.0" y="346.0"/>
+  <text data-ref="parts.pt1.label" data-role="part-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="80.0" y="366.0">Cash Reserve Ratio</text>
+  <text data-ref="parts.pt1.value" data-role="part-value" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" text-anchor="start" x="80.0" y="398.0">₹4</text>
+  <rect data-ref="pt2.swatch" data-role="part-swatch" fill="#1D4ED8" height="22.0" rx="4.0" width="22.0" x="416.0" y="346.0"/>
+  <text data-ref="parts.pt2.label" data-role="part-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="448.0" y="366.0">Statutory Liquidity</text>
+  <text data-ref="parts.pt2.value" data-role="part-value" fill="#1D4ED8" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" text-anchor="start" x="448.0" y="398.0">₹18</text>
+  <rect data-ref="pt3.swatch" data-role="part-swatch" fill="#0B4F4A" height="22.0" rx="4.0" width="22.0" x="784.0" y="346.0"/>
+  <text data-ref="parts.pt3.label" data-role="part-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="816.0" y="366.0">Available for Lending</text>
+  <text data-ref="parts.pt3.value" data-role="part-value" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="800" text-anchor="start" x="816.0" y="398.0">₹78</text>
+</svg>

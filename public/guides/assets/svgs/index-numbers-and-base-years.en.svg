@@ -1,0 +1,20 @@
+<svg data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:dcbe702920039fe33250a5ad31032d17b3af0470b1b0075f27f6f942a4d08eaa" data-template="before_after" data-variant="ba.side_by_side" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Impact of Weight Reset on Index Reading</title>
+  <desc>Comparison showing index score dropping from 115 under old weights to 114 under new weights despite identical prices.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Impact of Weight Reset on Index Reading</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Identical item price changes yield a lower index reading with modern weights</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Illustrative numbers</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="before" data-role="state-box" fill="#FFFFFF" height="268.0" rx="8.0" stroke="#E4DDD0" stroke-width="3.0" width="534.0" x="48.0" y="217.0"/>
+  <text data-ref="before.label" data-role="state-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="middle" x="315.0" y="285.0">Old Basket Weights</text>
+  <text data-ref="before.value" data-role="state-value" data-value="115.0000" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="60" font-weight="800" text-anchor="middle" x="315.0" y="391.0">115</text>
+  <rect data-ref="after" data-role="state-box" fill="#FFFFFF" height="268.0" rx="8.0" stroke="#0F766E" stroke-width="3.0" width="534.0" x="618.0" y="217.0"/>
+  <text data-ref="after.label" data-role="state-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="middle" x="885.0" y="285.0">New Basket Weights</text>
+  <text data-ref="after.value" data-role="state-value" data-value="114.0000" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="60" font-weight="800" text-anchor="middle" x="885.0" y="391.0">114</text>
+  <text data-ref="delta.value" data-role="delta-value" data-value="-1.0000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="700" text-anchor="middle" x="600.0" y="511.0">-1</text>
+</svg>

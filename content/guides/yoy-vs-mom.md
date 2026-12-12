@@ -84,3 +84,8 @@ Year-on-year and month-on-month comparisons explain how a metric moved across tw
 </svg>
 
 *How the same monthly data point produces opposite growth rates depending on whether it looks back one month or twelve months.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/yoy-vs-mom.en.svg" alt="Comparison of Year-on-Year and Month-on-Month growth metrics showing timeline comparison and best use cases." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the same monthly data reveals trend versus momentum</figcaption>
+</figure>

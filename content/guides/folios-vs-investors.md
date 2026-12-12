@@ -108,3 +108,8 @@ While folio counts reflect the administrative breadth and transaction activity o
 </svg>
 
 *How multiple accounts compress down to a single unique investor via PAN verification.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/folios-vs-investors.en.svg" alt="Hierarchy showing unique PANs at the top base of real humans, demat accounts in the middle, and numerous mutual fund folios at the base." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How administrative accounts multiply over unique humans</figcaption>
+</figure>

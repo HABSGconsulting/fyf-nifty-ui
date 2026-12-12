@@ -90,3 +90,8 @@ lang: "hi"
 </svg>
 
 *नीतिगत रेपो दर में बदलाव बैंकिंग प्रणाली से होते हुए खुदरा उधारकर्ताओं और जमाकर्ताओं तक कैसे पहुँचते हैं।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/repo-rate-explained.hi.svg" alt="चरणबद्ध प्रवाह जो दर्शाता है कि आरबीआई रेपो दर में कटौती वाणिज्यिक बैंकों से खुदरा ऋण और सावधि जमा तक कैसे पहुँचती है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>आरबीआई से खुदरा ऋण और जमा तक मौद्रिक संचरण की प्रक्रिया</figcaption>
+</figure>

@@ -77,3 +77,8 @@ lang: "hi"
 </svg>
 
 *मूल्यों में उतार-चढ़ाव होने पर निश्चित रुपया किस्तों से कैसे असमान इकाइयाँ प्राप्त होती हैं (माह 1: ₹200 एनएवी, माह 2: ₹100 एनएवी, माह 3: ₹200 एनएवी)।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/sip-mechanics.hi.svg" alt="तालिका जिसमें ₹10,000 की 3 मासिक किस्तों द्वारा अलग-अलग NAV पर इकाइयाँ ख़रीदने और औसत लागत घटने का विवरण है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>निश्चित मासिक किस्तें NAV के उतार-चढ़ाव में कैसे इकाइयाँ संचित करती हैं</figcaption>
+</figure>

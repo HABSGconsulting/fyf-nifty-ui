@@ -85,3 +85,8 @@ Historical interactions between inflation, interest rates, and growth explain ho
 </svg>
 
 *How the macro dials interact under different economic conditions*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/inflation-rates-growth-dials.en.svg" alt="Comparison of annual interest on a 10 lakh loan across easy, neutral, and tight monetary policy environments." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How policy shifts alter borrowing costs across economic cycles</figcaption>
+</figure>

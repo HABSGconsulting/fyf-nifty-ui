@@ -78,3 +78,8 @@ Fat tails and skew explain why financial surprises hit more frequently and sever
 </svg>
 
 *Comparison of a theoretical bell curve against a real-world fat-tailed, negatively skewed market distribution.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/fat-tails-and-skew.en.svg" alt="Comparison showing how textbook normal distribution assumes symmetrical thin tails while real markets exhibit fat tails and negative skew." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Why normal distribution models fail to capture financial market risk</figcaption>
+</figure>

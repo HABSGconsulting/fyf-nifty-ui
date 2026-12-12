@@ -155,3 +155,8 @@ also_covers: ["Point-to-Point Return vs Annualised Return", "SIP Return Calculat
 
 - **संबंधित मार्गदर्शिकाएँ:** [रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं](/hi/guides/rolling-returns-and-sip-xirr/) · [वास्तविक प्रतिफल: महँगाई ₹1 लाख के साथ क्या करती है](/hi/guides/real-returns-inflation/)
 - **शब्दकोश पद:** [पूर्ण प्रतिफल](/hi/glossary/#absolute-return) · [CAGR](/hi/glossary/#cagr) · [XIRR](/hi/glossary/#xirr)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/absolute-cagr-xirr.hi.svg" alt="निवेश अवधि और नकदी प्रवाह के समय के आधार पर पूर्ण प्रतिफल, CAGR और XIRR का चयन।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>नकदी प्रवाह और समय अवधि के आधार पर सही पैमाना चुनें</figcaption>
+</figure>

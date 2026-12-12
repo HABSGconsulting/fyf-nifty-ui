@@ -107,3 +107,8 @@ Understanding the time value of money clarifies why timing matters as much as am
 </svg>
 
 *How compounding moves present value forward into future value, while discounting pulls future cash flows back to today.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/time-value-of-money.en.svg" alt="Step-by-step calculation showing ₹1,00,000 growing to ₹1,21,000 over two years through compounding, then discounting back to ₹1,00,000." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How money moves across time at a 10% annual rate</figcaption>
+</figure>

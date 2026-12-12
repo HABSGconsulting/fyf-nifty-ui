@@ -99,3 +99,8 @@ lang: "hi"
 </svg>
 
 *राष्ट्रीय बजट घाटा कैसे बाज़ार की उधारी और पूरी अर्थव्यवस्था की ब्याज दरों में परिवर्तित होता है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/budget-and-fiscal-deficit.hi.svg" alt="कुल व्यय में से कुल ऋण-मुक्त प्राप्तियाँ घटाकर आवश्यक राजकोषीय घाटा दर्शाया गया है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>कुल व्यय और ऋण-मुक्त प्राप्तियों से तय होती है आवश्यक उधारी</figcaption>
+</figure>

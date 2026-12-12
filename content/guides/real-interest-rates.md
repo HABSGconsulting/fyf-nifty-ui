@@ -96,3 +96,8 @@ While real interest rates show how purchasing power shifted historically, they c
 </svg>
 
 *Nominal interest rate compared to inflation across three scenarios, showing how the net real rate can turn negative even when nominal yields are high.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/real-interest-rates.en.svg" alt="Comparison of three interest rate regimes showing how nominal rates minus inflation determine real returns and purchasing power." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How inflation changes what nominal interest rates actually deliver</figcaption>
+</figure>

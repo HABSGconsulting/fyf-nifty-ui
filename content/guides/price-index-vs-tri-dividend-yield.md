@@ -153,3 +153,8 @@ Armaan looks again. "So the higher chart counts the dividends." Meher nods. "And
 
 - **Related Guides:** [Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts](/guides/bogle-return-decomposition/) · [How to Read a Return: Absolute, CAGR and XIRR](/guides/absolute-cagr-xirr/) · [What the NIFTY 50 Actually Is](/guides/what-is-nifty-50/)
 - **Glossary Terms:** [Total Return Index (TRI)](/glossary/#tri) · [Dividend Yield](/glossary/#dividend-yield) · [Compounding](/glossary/#compounding)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/price-index-vs-tri-dividend-yield.en.svg" alt="Comparison showing that Price Index only tracks share prices while Total Return Index reinvests dividends back into the index." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the two versions of the same index treat dividends</figcaption>
+</figure>

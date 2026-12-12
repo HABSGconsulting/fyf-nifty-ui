@@ -156,3 +156,8 @@ also_covers: ["Sector Rotation Inside NIFTY 50", "Market Breadth vs Index Level"
 
 - **संबंधित मार्गदर्शिकाएँ:** [निफ्टी 50 वास्तव में क्या है](/hi/guides/what-is-nifty-50/) · [बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं](/hi/guides/cost-of-missing-best-days/)
 - **शब्दकोश पद:** [सूचकांक भार](/hi/glossary/#index-weight) · [बाजार व्यापकता](/hi/glossary/#market-breadth) · [मुक्त-प्रवाह](/hi/glossary/#free-float)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/flat-index-active-market.hi.svg" alt="बार चार्ट जो दिखाता है कि समतल निफ्टी 50 के 0.11 प्रतिशत के मुकाबले IT 1.5 प्रतिशत चढ़ा और FMCG 0.9 प्रतिशत गिरा।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>9 दिसंबर 2026 को विपरीत क्षेत्रीय चालों ने निफ्टी को लगभग अपरिवर्तित रखा</figcaption>
+</figure>

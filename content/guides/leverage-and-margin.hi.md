@@ -83,3 +83,8 @@ lang: "hi"
 </svg>
 
 *मूल संपत्ति में 10% का बदलाव नकद खरीदारों बनाम 5× लेवरेज वाले मार्जिन खरीदारों को कैसे प्रभावित करता है।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/leverage-and-margin.hi.svg" alt="तालिका जो 10 प्रतिशत बदलाव पर नकद पूँजी और 5x लेवरेज मार्जिन पर लाभ-हानि की तुलना दर्शाती है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>10% बदलाव का नकद पूँजी बनाम 5x मार्जिन पर प्रभाव</figcaption>
+</figure>

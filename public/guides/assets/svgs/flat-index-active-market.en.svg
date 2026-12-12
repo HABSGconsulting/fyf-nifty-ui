@@ -1,0 +1,26 @@
+<svg data-highlight="b3" data-lang="en" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:40f9b5869d9ac4b1bdc9907f29d15d9fda4bf583c724d646dd3c065d04d1d359" data-template="comparison_bars" data-variant="bars.horizontal" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Sector Divergence Under a Flat Index</title>
+  <desc>Comparison bar chart showing Nifty IT up 1.5 percent, FMCG down 0.9 percent, and Bank up 0.2 percent against a flat Nifty 50 at 0.11 percent.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="46" font-weight="800" lang="en" text-anchor="start" x="48.0" y="92.0">Sector Divergence Under a Flat Index</text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="134.0">Opposing sector moves on 9 Dec 2026 left NIFTY nearly unchanged</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Educational visual • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <line data-role="baseline" stroke="#CBD5E1" stroke-width="2.5" x1="578.3" x2="578.3" y1="192.0" y2="510.0"/>
+  <rect data-ref="b1" data-role="bar" data-value="1.5000" fill="#0F766E" height="49.3" rx="8.0" width="433.9" x="578.3" y="207.1"/>
+  <text data-decimals="2" data-ref="bars.b1.value" data-role="value-label" data-unit="percent" data-value="1.5000" fill="#0F766E" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="1028.2" y="241.8">1.50%</text>
+  <text data-ref="bars.b1.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="240.8">Nifty IT ETF</text>
+  <rect data-ref="b2" data-role="bar" data-value="0.2000" fill="#5B6E68" height="49.3" rx="8.0" width="57.9" x="578.3" y="286.6"/>
+  <text data-decimals="2" data-ref="bars.b2.value" data-role="value-label" data-unit="percent" data-value="0.2000" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="652.2" y="321.2">0.20%</text>
+  <text data-ref="bars.b2.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="320.2">Nifty Bank</text>
+  <rect data-highlight="true" data-ref="b3" data-role="bar" data-value="0.1100" fill="#0B4F4A" height="49.3" rx="8.0" width="31.8" x="578.3" y="366.1"/>
+  <text data-decimals="2" data-ref="bars.b3.value" data-role="value-label" data-unit="percent" data-value="0.1100" fill="#0B4F4A" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="30" font-weight="800" lang="en" text-anchor="start" x="626.1" y="400.8">0.11%</text>
+  <text data-ref="bars.b3.label" data-role="axis-label" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="end" x="300.0" y="399.8">Nifty 50</text>
+  <rect data-ref="b4" data-role="bar" data-value="-0.9000" fill="#B91C1C" height="49.3" rx="8.0" width="260.3" x="318.0" y="445.6"/>
+  <text data-decimals="2" data-ref="bars.b4.value" data-role="value-label" data-unit="percent" data-value="-0.9000" fill="#B91C1C" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="end" x="302.0" y="480.2">-0.90%</text>
+  <text data-ref="bars.b4.label" data-role="axis-label" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="600" lang="en" text-anchor="end" x="300.0" y="479.2">Nifty FMCG ETF</text>
+</svg>

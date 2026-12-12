@@ -92,3 +92,8 @@ Tracking the repo rate clarifies why the price of credit changes across the econ
 </svg>
 
 *How policy repo rate adjustments travel through the banking system to retail borrowers and depositors.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/repo-rate-explained.en.svg" alt="Step-by-step transmission flow showing how RBI repo rate cuts move through commercial banks to retail loans and fixed deposits." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>The monetary transmission path from RBI to retail loans and deposits</figcaption>
+</figure>

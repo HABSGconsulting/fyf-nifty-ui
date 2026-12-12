@@ -1,0 +1,28 @@
+<svg data-lang="en" data-mode="checks" data-profile="web_card" data-schema-version="2.1" data-spec-hash="sha256:8837231fdedd83e0af885a238b6f4c1ca71aaca42487310148d29863ab8eb755" data-template="checklist" data-variant="checklist.cards" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>Three-Point SEBI Circular Inspection Checklist</title>
+  <desc>Checklist detailing the three core elements to inspect in a SEBI circular: addressee scope, effective date, and modified provisions.</desc>
+  <defs><linearGradient id="fyf-accent-grad" x1="0%" x2="100%" y1="0%" y2="0%"><stop offset="0%" stop-color="#0F766E"/><stop offset="100%" stop-color="#0B4F4A"/></linearGradient></defs>
+  <rect data-role="card-bg" fill="#FFFFFF" height="630.0" rx="24.0" stroke="#E4DDD0" stroke-width="1" width="1200.0" x="0.0" y="0.0"/>
+  <rect data-role="top-accent" fill="url(#fyf-accent-grad)" height="6.0" rx="3.0" width="1104.0" x="48.0" y="16.0"/>
+  <text data-ref="title" data-role="title" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="40" font-weight="800" lang="en" text-anchor="start" x="48.0" y="82.0"><tspan x="48.0" y="82.0">Three-Point SEBI Circular Inspection</tspan><tspan x="48.0" y="129.2">Checklist</tspan></text>
+  <text data-ref="subtitle" data-role="subtitle" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="26" font-weight="400" lang="en" text-anchor="start" x="48.0" y="162.0">How to filter regulatory noise and verify actual impact</text>
+  <line data-role="footer-divider" stroke="#E4DDD0" stroke-width="1.2" x1="48.0" x2="1152.0" y1="538.0" y2="538.0"/>
+  <text data-ref="basis" data-role="footer-badge" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="400" lang="en" text-anchor="start" x="48.0" y="566.0">Educational visual • markets.fundyourfreedom.in</text>
+  <rect data-role="brand-logo" fill="#0F766E" height="14.0" rx="3.0" width="14.0" x="937.5" y="552.5"/>
+  <text data-role="brand-mark" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="18" font-weight="700" text-anchor="end" x="1152.0" y="566.0">Fund Your Freedom</text>
+  <rect data-ref="ck1.card" data-role="check-card" fill="#FFFFFF" height="86.0" rx="8.0" stroke="#0F766E" stroke-width="2.5" width="1104.0" x="48.0" y="222.0"/>
+  <circle cx="82.0" cy="265.0" data-kind="check" data-ref="ck1" data-role="check-icon" fill="#0F766E" r="18.0"/>
+  <text data-ref="ck1.sym" data-role="check-sym" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="82.0" y="273.0">✓</text>
+  <text data-ref="items.ck1" data-role="check-text" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="118.0" y="264.0">Target Scope and Addressees</text>
+  <text data-ref="items.ck1.detail" data-role="check-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="118.0" y="293.0">Check top line to see whether it binds brokers, AMCs, or investo</text>
+  <rect data-ref="ck2.card" data-role="check-card" fill="#FFFFFF" height="86.0" rx="8.0" stroke="#0F766E" stroke-width="2.5" width="1104.0" x="48.0" y="320.0"/>
+  <circle cx="82.0" cy="363.0" data-kind="check" data-ref="ck2" data-role="check-icon" fill="#0F766E" r="18.0"/>
+  <text data-ref="ck2.sym" data-role="check-sym" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="82.0" y="371.0">✓</text>
+  <text data-ref="items.ck2" data-role="check-text" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="118.0" y="362.0">Effective Date vs Issue Date</text>
+  <text data-ref="items.ck2.detail" data-role="check-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="118.0" y="391.0">Identify implementation glide paths like 90 days or next quarter</text>
+  <rect data-ref="ck3.card" data-role="check-card" fill="#FFFFFF" height="86.0" rx="8.0" stroke="#0F766E" stroke-width="2.5" width="1104.0" x="48.0" y="418.0"/>
+  <circle cx="82.0" cy="461.0" data-kind="check" data-ref="ck3" data-role="check-icon" fill="#0F766E" r="18.0"/>
+  <text data-ref="ck3.sym" data-role="check-sym" fill="#FFFFFF" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="22" font-weight="800" text-anchor="middle" x="82.0" y="469.0">✓</text>
+  <text data-ref="items.ck3" data-role="check-text" fill="#122B25" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="28" font-weight="700" lang="en" text-anchor="start" x="118.0" y="460.0">Existing Provisions Modified</text>
+  <text data-ref="items.ck3.detail" data-role="check-detail" fill="#5B6E68" font-family="Inter, &#x27;Noto Sans&#x27;, &#x27;Noto Sans Devanagari&#x27;, sans-serif" font-size="24" font-weight="400" lang="en" text-anchor="start" x="118.0" y="489.0">Verify cited prior circulars to see which clauses actually chang</text>
+</svg>

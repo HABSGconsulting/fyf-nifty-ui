@@ -92,3 +92,8 @@ lang: "hi"
 </svg>
 
 *जारीकर्ता के साख प्रकार, सुरक्षा समर्थन और सामान्य समय-सीमा के आधार पर भारत के चार प्रमुख मुद्रा बाज़ार साधनों की तुलना।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/money-market-instruments.hi.svg" alt="ट्रेजरी बिल, CP, CD और रेपो के जारीकर्ता, प्रकृति और सामान्य अवधि की तुलना तालिका।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>अल्पकालिक थोक उधार साधनों की तुलना</figcaption>
+</figure>

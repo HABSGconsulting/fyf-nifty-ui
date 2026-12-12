@@ -85,3 +85,8 @@ lang: "hi"
 </svg>
 
 *अस्थिरता, स्थायी हानि और लक्ष्य से चूकने का जोखिम अपने उद्भव, दृश्यता और परिणाम में कैसे भिन्न हैं।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/risk-volatility-and-loss.hi.svg" alt="तुलना तालिका जो बाज़ार सुधार, व्यवसाय विफलता और घबराहट में बिकवाली के आरंभिक, न्यूनतम और अंतिम मूल्यों को दर्शाती है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>बाज़ार के उतार-चढ़ाव और स्थायी पूँजी क्षति में अंतर</figcaption>
+</figure>

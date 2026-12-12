@@ -93,3 +93,8 @@ Knowing the recovery arithmetic reveals why protecting capital from deep drawdow
 </svg>
 
 *Drawdowns vs required recovery gains illustrating the non-linear math of wealth restoration.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/arithmetic-vs-geometric-returns.en.svg" alt="Comparison of portfolio loss percentages against the gain required on remaining capital to recover to the starting value." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Asymmetry of losses shrinks the capital base</figcaption>
+</figure>

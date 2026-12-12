@@ -85,3 +85,8 @@ lang: "hi"
 </svg>
 
 *आरबीआई मुद्रास्फीति लक्ष्यीकरण गलियारा: ±2% सहनशीलता पट्टी के साथ 4.0% का केंद्रीय आधार।*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rbi-inflation-target.hi.svg" alt="भारत के CPI महँगाई ढाँचे का स्पेक्ट्रम: 2% निचली सीमा, 4% केंद्रीय लक्ष्य और 6% ऊपरी सीमा।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>±2% सहनशीलता पट्टी के भीतर निश्चित 4% का केंद्रीय लक्ष्य</figcaption>
+</figure>

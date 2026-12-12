@@ -165,3 +165,8 @@ Pooja looks at the table. "So 13% and 4% are both inside the range." Nikhil nods
 
 - **Related Guides:** [How to Read a Return: Absolute, CAGR and XIRR](/guides/absolute-cagr-xirr/) · [Price Index vs Total Return (TRI) and Dividend Yield Traps](/guides/price-index-vs-tri-dividend-yield/) · [Real Returns: What Inflation Does to ₹1 Lakh](/guides/real-returns-inflation/)
 - **Glossary Terms:** [Rolling Returns](/glossary/#rolling-returns) · [XIRR](/glossary/#xirr) · [SIP](/glossary/#sip)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/rolling-returns-and-sip-xirr.en.svg" alt="Comparison of Lump Sum vs Monthly SIP across market trends and start-date sensitivity." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How market path and timing fundamentally shape investment outcomes</figcaption>
+</figure>

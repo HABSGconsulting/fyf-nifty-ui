@@ -94,3 +94,8 @@ Percentile ranks provide valuable historical perspective on where today sits rel
 </svg>
 
 *How historical observations split into quartiles and percentiles across an illustrative range.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/percentiles-quartiles-ranges.en.svg" alt="Comparison table displaying quartile levels, illustrative P/E values, and their ranking interpretations." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How historical observations split into key benchmark levels</figcaption>
+</figure>

@@ -82,3 +82,8 @@ Reading primary circulars protects you from alarmist secondary commentary, thoug
 </svg>
 
 *How to filter and verify a regulatory update without panic.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-to-read-a-sebi-circular.en.svg" alt="Checklist detailing the three core elements to inspect in a SEBI circular: addressee scope, effective date, and modified provisions." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How to filter regulatory noise and verify actual impact</figcaption>
+</figure>

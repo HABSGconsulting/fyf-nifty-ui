@@ -159,3 +159,8 @@ Her friend replies with a thumbs up. The same -1.8% would be a jolt in a calm mo
 
 - **Related Guides:** [Implied vs Realised Volatility: What India VIX Actually Measures](/guides/implied-vs-realised-volatility-india-vix/)
 - **Glossary Terms:** [Standard Deviation](/glossary/#standard-deviation) · [Fat Tails](/glossary/#fat-tails) · [Realised Volatility](/glossary/#realised-volatility)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/daily-standard-deviation-sigma.en.svg" alt="Bell curve showing daily market moves where 68% fall within plus or minus 1 sigma and an observed move of 1.8% falls beyond 1 sigma." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Interpreting daily swings against a 1% standard deviation baseline</figcaption>
+</figure>

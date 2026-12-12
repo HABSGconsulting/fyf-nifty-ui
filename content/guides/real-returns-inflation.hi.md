@@ -154,3 +154,8 @@ also_covers: ["Inflation-Adjusted Returns", "Purchasing Power Erosion", "Nominal
 
 - **संबंधित मार्गदर्शिकाएँ:** [प्रतिफल कैसे पढ़ें: पूर्ण प्रतिफल, CAGR और XIRR](/hi/guides/absolute-cagr-xirr/) · [प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल](/hi/guides/price-index-vs-tri-dividend-yield/)
 - **शब्दकोश पद:** [महँगाई](/hi/glossary/#inflation) · [CPI](/hi/glossary/#cpi) · [वास्तविक प्रतिफल](/hi/glossary/#real-return)
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/real-returns-inflation.hi.svg" alt="सूत्र दर्शाता है कि 6% सामान्य प्रतिफल में से 5% महँगाई घटाने पर वास्तविक प्रतिफल लगभग 1% आता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>वास्तविक प्रतिफल ≈ सामान्य प्रतिफल − महँगाई दर</figcaption>
+</figure>

@@ -92,3 +92,8 @@ CRR and SLR provide vital everyday liquidity buffers, but no reserve ratio can p
 </svg>
 
 *How a ₹100 deposit splits into central bank reserves, liquid government bonds, and commercial credit.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/how-banks-work-crr-slr.en.svg" alt="Breakdown of a 100 rupee deposit showing 4 rupees to CRR, 18 rupees to SLR, and 78 rupees available for loans." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>Mandatory reserves split deposits before any private lending occurs</figcaption>
+</figure>

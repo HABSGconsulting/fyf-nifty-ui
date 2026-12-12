@@ -106,3 +106,8 @@ The yield curve cleanly measures the price of time across maturities right now, 
 </svg>
 
 *Three classic yield curve postures: Normal (upward), Flat, and Inverted.*
+
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/yield-curve-explained.en.svg" alt="Comparison table illustrating 1-year and 10-year yields and the resulting term spread across four yield curve postures." loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>How the 10-year minus 1-year yield gap shapes the curve</figcaption>
+</figure>
