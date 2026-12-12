@@ -1,7 +1,7 @@
 name: Hindi Vetting
 
 # Uses the shared checker in HABSGconsulting/fyf-hindi-vetting.
-# Pinned to a commit; switch both lines to a release tag (for example v1.6.0) once it exists.
+# Pinned to a release tag; upgrade by changing both lines.
 # Repo-specific exceptions go in hindi_register.local.json at the repo root.
 on:
   pull_request:
@@ -10,8 +10,8 @@ on:
 
 jobs:
   hindi:
-    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@2312f0801d6ece9677902d7a39757f85720ddcba
+    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.6.1
     with:
       paths: 'content/**/*.hi.md'
-      version: '2312f0801d6ece9677902d7a39757f85720ddcba'
+      version: 'v1.6.1'
       all_files: ${{ github.event_name == 'workflow_dispatch' }}
