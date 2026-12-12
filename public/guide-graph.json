@@ -1,5 +1,5 @@
 {
-  "count": 107,
+  "count": 108,
   "guides": {
     "what-is-nifty-50": {
       "title": "What the NIFTY 50 Actually Is",
@@ -745,9 +745,28 @@
         "Futures Margin Basics"
       ],
       "leads_to": [
-        "futures-hedgers-speculators-arbitrageurs"
+        "futures-hedgers-speculators-arbitrageurs",
+        "futures-premium-repo-and-carry"
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/futures-basics/"
+    },
+    "futures-premium-repo-and-carry": {
+      "title": "Why a Future Trades Above the Index: Repo, Dividends and Carry",
+      "domain": "markets",
+      "track": "Derivatives Basics",
+      "level": "applied",
+      "prerequisites": [
+        "futures-basics",
+        "repo-rate-explained",
+        "percent-percentage-points-basis-points"
+      ],
+      "also_covers": [
+        "Futures Premium and Basis",
+        "Cost of Carry and Fair Value",
+        "Annualised Premium vs the Repo Rate"
+      ],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/futures-premium-repo-and-carry/"
     },
     "g-secs-and-t-bills": {
       "title": "Government Securities and Treasury Bills",
@@ -1097,7 +1116,8 @@
       "leads_to": [
         "absolute-cagr-xirr",
         "direction-vs-width-market-temperament",
-        "real-returns-inflation"
+        "real-returns-inflation",
+        "futures-premium-repo-and-carry"
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/percent-percentage-points-basis-points/"
     },
@@ -1305,7 +1325,9 @@
         "Monetary Transmission to Home Loans & FDs",
         "External Benchmark Linked Rates (EBLR)"
       ],
-      "leads_to": [],
+      "leads_to": [
+        "futures-premium-repo-and-carry"
+      ],
       "url_en": "https://markets.fundyourfreedom.in/guides/repo-rate-explained/"
     },
     "risk-volatility-and-loss": {

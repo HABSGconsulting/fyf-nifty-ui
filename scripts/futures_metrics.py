@@ -261,8 +261,8 @@ def build_wording(daily: dict, headline: dict, near_c: dict, next_c: dict, sprea
                 "Arbitrageurs trade away gaps that grow too large, and the premium shrinks to zero on expiry day."
             ),
             "question_to_keep": "If the future must meet the index on expiry day, what is the premium paying for in between?",
-            "guide_label": "Read the full guide: Investors, Hedgers, Speculators and Arbitrageurs",
-            "guide_url": "/guides/futures-hedgers-speculators-arbitrageurs/",
+            "guide_label": "Read the full guide: Why a Future Trades Above the Index",
+            "guide_url": "/guides/futures-premium-repo-and-carry/",
             "personal_context_note": (
                 "An index reading can explain how futures are priced, but it cannot know your goals, time horizon or risk tolerance. "
                 "Futures use leverage and losses can exceed the margin deposited. This page is for education and does not encourage trading."

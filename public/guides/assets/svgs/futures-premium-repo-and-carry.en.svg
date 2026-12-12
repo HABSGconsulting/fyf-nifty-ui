@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Bridge from index to future">
+<rect width="1200" height="630" fill="#FAF7F2"/>
+<text x="60" y="70" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#122B25">What the gap is made of</text>
+<text x="60" y="108" font-family="Inter,Arial,sans-serif" font-size="22" fill="#4B5B57">Index points, invented example: 25,000 index, 6% repo, 1% dividend yield, 30 days (illustration only)</text>
+<line x1="100" x2="1120" y1="520.0" y2="520.0" stroke="#E2DACB"/><text x="90" y="526.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="18" fill="#4B5B57">0</text>
+<line x1="100" x2="1120" y1="396.66666666666663" y2="396.66666666666663" stroke="#E2DACB"/><text x="90" y="402.66666666666663" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="18" fill="#4B5B57">50</text>
+<line x1="100" x2="1120" y1="273.3333333333333" y2="273.3333333333333" stroke="#E2DACB"/><text x="90" y="279.3333333333333" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="18" fill="#4B5B57">100</text>
+<line x1="100" x2="1120" y1="150.0" y2="150.0" stroke="#E2DACB"/><text x="90" y="156.0" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="18" fill="#4B5B57">150</text>
+<rect x="120.0" y="215.86" width="120" height="304.14" rx="4" fill="#0B7A6F"/>
+<text x="180.0" y="205.86" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="24" font-weight="700" fill="#122B25">+123.3</text>
+<text x="180.0" y="556" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" fill="#122B25">Interest at repo</text>
+<rect x="340.0" y="215.86" width="120" height="50.56666666666667" rx="4" fill="#D97706"/>
+<text x="400.0" y="205.86" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="24" font-weight="700" fill="#122B25">−20.5</text>
+<text x="400.0" y="556" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" fill="#122B25">Dividends missed</text>
+<rect x="560.0" y="266.4266666666666" width="120" height="253.57333333333335" rx="4" fill="#9AA8A4"/>
+<text x="620.0" y="256.4266666666666" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="24" font-weight="700" fill="#122B25">102.7</text>
+<text x="620.0" y="556" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" fill="#122B25">Model gap</text>
+<rect x="780.0" y="174.66666666666663" width="120" height="91.76" rx="4" fill="#0B7A6F"/>
+<text x="840.0" y="164.66666666666663" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="24" font-weight="700" fill="#122B25">+37.3</text>
+<text x="840.0" y="556" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" fill="#122B25">Not explained</text>
+<rect x="1000.0" y="174.66666666666663" width="120" height="345.33333333333337" rx="4" fill="#2F4A45"/>
+<text x="1060.0" y="164.66666666666663" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="24" font-weight="700" fill="#122B25">140.0</text>
+<text x="1060.0" y="556" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="21" fill="#122B25">Actual gap</text>
+</svg>
