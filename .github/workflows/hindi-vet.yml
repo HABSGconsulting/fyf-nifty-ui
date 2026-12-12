@@ -1,0 +1,40 @@
+name: Hindi Vetting
+
+# Checks Hindi guides against tools/hindi_vetting_module/hindi_register.json.
+# Only files changed in the pull request are checked, so older guides do not block new work.
+on:
+  pull_request:
+    paths:
+      - 'content/**/*.hi.md'
+      - 'tools/hindi_vetting_module/**'
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: 'all = vet every Hindi guide (report only)'
+        default: 'all'
+        type: choice
+        options: ['all']
+
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Module self-tests
+        run: python tools/hindi_vetting_module/test_hindi_vetting.py
+      - name: Vet changed Hindi guides
+        if: github.event_name == 'pull_request'
+        run: |
+          FILES=$(git diff --name-only --diff-filter=AM origin/${{ github.base_ref }}...HEAD -- 'content/**/*.hi.md')
+          if [ -z "$FILES" ]; then echo "No Hindi guides changed."; exit 0; fi
+          python tools/hindi_vetting_module/hindi_vetting.py $FILES
+      - name: Report on all Hindi guides (does not fail the run)
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          python tools/hindi_vetting_module/hindi_vetting.py content/guides | tee report.txt || true
+          tail -1 report.txt >> "$GITHUB_STEP_SUMMARY"
