@@ -10,7 +10,7 @@ on:
         required: true
         default: 'futures'
         type: choice
-        options: ['futures', 'prices']
+        options: ['futures', 'prices', 'valuation']
       start_date:
         description: 'Start date (YYYY-MM-DD). Futures: 2010-01-04 loads the whole record.'
         required: true
@@ -71,6 +71,14 @@ jobs:
           rm -f data/futures/_spot_from_archive.csv
           true
 
+      # ---------- valuation (P/E, P/B, dividend yield from NSE's daily index file) ----------
+      - name: Valuation - backfill from NSE daily index file
+        if: ${{ github.event.inputs.dataset == 'valuation' }}
+        run: |
+          python scripts/valuation_nse_daily.py --start "${{ github.event.inputs.start_date }}" --end "${{ github.event.inputs.end_date }}" --max-days 1500
+          python scripts/valuation_ingest.py
+          python scripts/valuation_analytics.py
+
       # ---------- prices ----------
       - name: Prices - stage workspace
         if: ${{ github.event.inputs.dataset == 'prices' }}
@@ -104,7 +112,7 @@ jobs:
         run: |
           git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          for p in data/snapshots public/chart-data.json data/futures public/futures; do
+          for p in data/snapshots public/chart-data.json data/futures public/futures data/valuation data/valuation_archive.json public/deep; do
             [ -e "$p" ] && git add "$p"
           done
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi

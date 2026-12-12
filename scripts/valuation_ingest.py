@@ -82,7 +82,12 @@ def load_history():
 def main():
     hist = load_history()
     before = len(hist)
-    files = sorted(glob.glob(os.path.join(RAW, "*.csv")))
+    daily = os.path.join(ROOT, "data", "valuation", "nse_daily.csv")
+    if os.path.isfile(daily):                      # automatic source: NSE daily index-close file
+        got = read_export(daily)
+        print(f"nse_daily.csv: {len(got)} rows")
+        hist.update(got)
+    files = sorted(glob.glob(os.path.join(RAW, "*.csv")))   # manual exports win over the automatic file
     for p in files:
         got = read_export(p)
         print(f"{os.path.basename(p)}: {len(got)} rows")
@@ -95,7 +100,7 @@ def main():
         except Exception as e:
             print("could not read valuation_archive.json:", e, file=sys.stderr)
     if not hist:
-        print("no valuation data yet (drop niftyindices CSV exports into data/valuation/raw/)")
+        print("no valuation data yet (the automatic NSE fetch has produced nothing yet; optional: drop niftyindices CSV exports into data/valuation/raw/)")
         return 0
     rows = [hist[k] for k in sorted(hist)]
     os.makedirs(os.path.dirname(HIST), exist_ok=True)

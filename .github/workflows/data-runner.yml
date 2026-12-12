@@ -56,7 +56,7 @@ jobs:
       - name: Unit tests
         id: tests
         continue-on-error: true
-        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_valuation
+        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_valuation tests.test_valuation_nse_daily
 
       # ---------------- Prices, VIX, valuation (engine/) ----------------
       - name: Stage snapshots & archives
@@ -169,6 +169,7 @@ jobs:
       - name: Valuation history (non-critical)
         continue-on-error: true
         run: |
+          python scripts/valuation_nse_daily.py
           python scripts/valuation_ingest.py
           python scripts/valuation_analytics.py
 
