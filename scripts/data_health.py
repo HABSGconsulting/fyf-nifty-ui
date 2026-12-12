@@ -73,6 +73,12 @@ def check(root: Path, now_ist: datetime) -> dict:
             reminders.append(f"Verify the RBI repo rate in config/repo_rate_history.csv and update repo_verified_as_of (last verified {ver}).")
     except Exception:
         reminders.append("config/futures_settings.json has no valid repo_verified_as_of date.")
+    try:
+        dy = date.fromisoformat(st.get("dividend_yield_as_of", ""))
+        if (today - dy).days > int(rcfg.get("dividend_yield_max_age_days", 90)):
+            reminders.append(f"Refresh the Nifty 50 dividend yield from NSE Indices (P/E, P/B, Div Yield report) in config/futures_settings.json (last set {dy}).")
+    except Exception:
+        reminders.append("config/futures_settings.json has no valid dividend_yield_as_of date.")
     years = {d.year for d in holidays}
     need = today.year + 1 if today.month >= int(rcfg.get("holiday_list_min_year_from_month", 12)) else today.year
     if need not in years:

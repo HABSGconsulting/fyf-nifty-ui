@@ -405,7 +405,7 @@
     var notes = [];
     if (walk && walk._walk) {
       var w = walk._walk;
-      notes.push("Of the " + num(Math.abs(hc.basis_pts), 1) + "-point gap on the " + hc.month_full + " contract, about " + num(w.carry, 1) + " points is simple interest at the repo rate over " + hc.dte + " days and " + num(Math.abs(w.div), 1) + " points is the dividends the futures buyer does not receive (assumed " + num(L.div_yield_used, 2) + "% yield). That leaves " + sgn(w.resid, 1) + " points that this simple model does not explain.");
+      notes.push("Of the " + num(Math.abs(hc.basis_pts), 1) + "-point gap on the " + hc.month_full + " contract, about " + num(w.carry, 1) + " points is simple interest at the repo rate over " + hc.dte + " days and " + num(Math.abs(w.div), 1) + " points is the dividends the futures buyer does not receive (at a " + num(L.div_yield_used, 2) + "% dividend yield). That leaves " + sgn(w.resid, 1) + " points that this simple model does not explain.");
     }
     var anns = L.contracts.filter(function (c) { return c.ann_basis_pct != null; });
     if (anns.length >= 2) {
@@ -418,7 +418,7 @@
     notes.push("The repo rate moved to " + num(L.repo_rate, 2) + "% on " + (L.repo_effective_human || "its last change") + ". When the repo rate changes, the same premium means a different gap over repo, which is why this page measures the gap rather than the premium alone.");
     $("futNotes").innerHTML = notes.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("");
 
-    $("futSource").textContent = "Source: NSE F&O end-of-day file and NSE index close; RBI repo rate. Dividend yield " + num(L.div_yield_used, 2) + "% is a " + (L.div_yield_source ? "configured assumption" : "placeholder") + " (as of " + (L.div_yield_as_of || "—") + "). Settlement prices are used for futures; annualised figures use actual days over a 365-day year and are hidden inside 7 days of expiry.";
+    $("futSource").textContent = "Source: NSE F&O end-of-day file and NSE index close; RBI repo rate. Dividend yield " + num(L.div_yield_used, 2) + "% is the " + (L.div_yield_source || "assumed figure") + " as of " + (L.div_yield_as_of || "—") + ", held fixed between manual updates. Settlement prices are used for futures; annualised figures use actual days over a 365-day year and are hidden inside 7 days of expiry.";
 
     var tb = $("futToolbar");
     if (tb && D.long && D.long.series && D.long.series.length > 50) {

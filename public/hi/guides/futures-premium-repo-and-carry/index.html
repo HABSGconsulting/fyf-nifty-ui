@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>वायदा सूचकांक से ऊपर क्यों बिकता है: रेपो दर, लाभांश और कैरी | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="निफ्टी वायदा और सूचकांक के बीच का अंतर रेपो दर पर ब्याज और घटाए गए लाभांश से कैसे बनता है, और समाप्ति के पास उस अंतर का वार्षिक आँकड़ा भ्रामक क्यों हो सकता है।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/futures-premium-repo-and-carry/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/futures-premium-repo-and-carry/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/futures-premium-repo-and-carry/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">बाज़ार · Derivatives Basics</span>
+              <h1>वायदा सूचकांक से ऊपर क्यों बिकता है: रेपो दर, लाभांश और कैरी</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> Futures Premium and Basis · Cost of Carry and Fair Value · Annualised Premium vs the Repo Rate</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/#futuresPanel">वायदा अवधि-संरचना</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-12</span>
+              </div>
+              <div class="gd-prereq-box"><div class="gd-prereq-title">इसे पढ़ने से पहले</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/futures-basics/">वायदा अनुबंध (फ्यूचर्स): लॉट, समाप्ति, मार्जिन और मार्क-टू-मार्केट</a><a class="gd-pill" href="/hi/guides/repo-rate-explained/">रेपो दर: इसका अर्थ और ऋणों व जमा योजनाओं तक इसका प्रभाव</a><a class="gd-pill" href="/hi/guides/percent-percentage-points-basis-points/">प्रतिशत, प्रतिशत अंक और बेसिस पॉइंट्स</a></div></div>
+              <p><em>इस मार्गदर्शिका के अंत तक, आप समझ जाएँगे कि निफ्टी वायदा और सूचकांक के बीच का अंतर किससे बनता है, उसे वार्षिक आँकड़े में कैसे बदला जाता है, और वह आँकड़ा कभी-कभी बड़ा दिखकर भी कुछ बड़ा क्यों नहीं बताता।</em></p>
+<p>चाय पर देव अपना लैपटॉप घुमाकर दिखाता है। "दिसंबर का निफ्टी वायदा सूचकांक से 95 अंक ऊपर बंद हुआ। क्या बाज़ार हमें कुछ बता रहा है?" मीरा झुककर देखती है। "छब्बीस हज़ार पर पचानवे अंक। अगर वायदा बिल्कुल सूचकांक के बराबर होता, तो क्या होता?"</p>
+<p>जो अंतर संदेश जैसा लगता है, वह अक्सर एक कीमत की पर्ची होता है। सवाल यह है कि वह पर्ची किस चीज़ का भुगतान दिखाती है।</p>
+<h2>एक ही जोखिम, दो तरीके</h2>
+<p><strong>सूचकांक के शेयर खरीदकर रखना और उन पर वायदा रखना, दोनों से एक जैसा जोखिम मिलता है, पर भुगतान अलग-अलग समय पर होता है।</strong> शेयरों में आप पूरी रकम आज देते हैं और कंपनियाँ जो लाभांश घोषित करती हैं, वह आपको मिलता है। वायदा में भुगतान समाप्ति पर होता है; तब तक पैसा आपके पास रहता है, पर आपको लाभांश नहीं मिलता।</p>
+<p>समय का यही अंतर पूरी कहानी है। एक महीने तक रखा हुआ पैसा ब्याज कमा सकता है। न मिला हुआ लाभांश छोड़ी गई आय है। वायदा के भाव में दोनों झलकने चाहिए, नहीं तो दोनों में से एक विकल्प साफ़ तौर पर बेहतर हो जाएगा।</p>
+<hr />
+<h2>अंतर को टुकड़ों में बनाना</h2>
+<p><strong>वायदा और सूचकांक के बीच का अंतर मोटे तौर पर निधि-लागत पर ब्याज में से वह लाभांश घटाने के बराबर है जो वायदा-धारक को नहीं मिलता।</strong> निधि-लागत को आमतौर पर RBI की रेपो दर के आसपास माना जाता है, जो बैंकिंग प्रणाली में अल्पकालिक पैसे की मानक लागत है।</p>
+<p>यहाँ एक काल्पनिक उदाहरण है (<em>केवल उदाहरण</em>): सूचकांक 25,000, रेपो दर 6%, मान लिया गया लाभांश प्रतिफल 1%, और समाप्ति में 30 दिन।</p>
+<div class="gd-table-wrap"><table><thead><tr><th>चरण</th><th>गणना</th><th>सूचकांक अंक</th></tr></thead><tbody><tr><td>रोके गए पैसे पर ब्याज</td><td>25,000 × 6% × 30 ÷ 365</td><td>+123.3</td></tr><tr><td>जो लाभांश वायदा नहीं देता</td><td>25,000 × 1% × 30 ÷ 365</td><td>−20.5</td></tr><tr><td>मोटा उचित मूल्य</td><td>25,000 + 123.3 − 20.5</td><td>25,102.7</td></tr></tbody></table></div>
+<p>मान लीजिए वायदा वास्तव में 25,140 पर बंद होता है। सूचकांक से अंतर 140 अंक है। यह सरल मॉडल लगभग 103 अंक समझा देता है। शेष 37 अंक इस मॉडल से स्पष्ट नहीं होते।</p>
+<p><strong>यह बचा हुआ हिस्सा सामान्य है, कोई संदेश नहीं।</strong> असली निधि-लागत रेपो दर से अलग होती है। लाभांश साल भर समान रूप से नहीं आते, इसलिए लाभांश-भारी महीना अंतर को घटाता है और शांत महीना नहीं घटाता। लेन-देन लागत, मार्जिन की शर्तें और लीवरेज वाले जोखिम की माँग भी थोड़ा असर डालती हैं। मॉडल एक संदर्भ-रेखा है, कोई निर्णय नहीं।</p>
+<hr />
+<h2>अंतर को वार्षिक आँकड़े में बदलना</h2>
+<p><strong>अंतर की तुलना रेपो दर से करने के लिए उसे प्रति वर्ष की दर में बताना पड़ता है।</strong> अंतर को सूचकांक से भाग देकर प्रतिशत निकालें, फिर बचे हुए दिनों से 365 दिन के वर्ष तक उसे बढ़ाएँ।</p>
+<p>उदाहरण में 140 ÷ 25,000 यानी 0.56% है। उसे 365 ÷ 30 से गुणा करने पर लगभग 6.8% प्रति वर्ष आता है, जबकि रेपो दर 6.0% है। अंतर 0.8 प्रतिशत अंक है। देखने लायक संख्या यही है, कच्चा 6.8% नहीं, क्योंकि रेपो दर बदलने पर हर प्रीमियम उसी के साथ खिसकता है। (प्रतिशत अंक की इकाई उलझाए तो पूर्व-आवश्यक मार्गदर्शिका देखें।)</p>
+<p>इस गुणा में एक पेच है। वही छोटा अंतर, बचे हुए दिनों के हिसाब से, बिल्कुल अलग वार्षिक आँकड़ा बन जाता है:</p>
+<div class="gd-table-wrap"><table><thead><tr><th>समाप्ति में दिन</th><th>25,000 के सूचकांक पर वही 100 अंक का अंतर</th><th>वार्षिक</th></tr></thead><tbody><tr><td>30</td><td>0.40%</td><td>4.9% प्रति वर्ष</td></tr><tr><td>15</td><td>0.40%</td><td>9.7% प्रति वर्ष</td></tr><tr><td>7</td><td>0.40%</td><td>20.9% प्रति वर्ष</td></tr><tr><td>3</td><td>0.40%</td><td>48.7% प्रति वर्ष</td></tr></tbody></table></div>
+<p>अंतर में कुछ नहीं बदला। केवल गुणक बदला। <strong>इसीलिए समाप्ति के पास वार्षिक आँकड़े बहुत उछलते हैं और उन्हें किसी वास्तविक बदलाव का संकेत नहीं मानना चाहिए।</strong> Markets टर्मिनल किसी अनुबंध के सात दिन के भीतर आते ही वार्षिक आँकड़ा छिपा देता है और मुख्य अनुबंध अगले महीने पर ले जाता है।</p>
+<figure class="fyf-guide-visual">
+  <img src="/guides/assets/svgs/futures-premium-repo-and-carry.hi.svg" alt="सूचकांक से वायदा तक का सेतु: रेपो दर पर ब्याज अंक जोड़ता है, छूटा लाभांश अंक घटाता है, और एक छोटा अव्याख्यायित अंतर बचता है।" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <figcaption>ब्याज अंतर बढ़ाता है, लाभांश घटाता है, और जो बचता है उसे यह सरल मॉडल नहीं समझाता</figcaption>
+</figure>
+<hr />
+<h2>अंतर बहुत दूर क्यों नहीं भटक सकता</h2>
+<p><strong>अगर वायदा अपने उचित मूल्य से काफ़ी ऊपर चला जाए, तो आर्बिट्रेजर सक्रिय हो जाते हैं और उनके सौदे उसे वापस खींच लाते हैं।</strong> आर्बिट्रेजर सूचकांक के शेयर खरीद सकता है और वायदा बेच सकता है, और दोनों को समाप्ति तक रख सकता है। समाप्ति पर वायदा को सूचकांक पर ही निपटना है, इसलिए अंतर बंद हो जाता है, और जो बचता है वह कमाए गए ब्याज और पोजीशन रखने की लागत का अंतर है। इतनी गतिविधि अंतर को ब्याज-घटा-लाभांश की संदर्भ-रेखा के पास रखती है।</p>
+<p>यही कारण है कि समाप्ति के दिन प्रीमियम शून्य हो जाता है। उस दिन वायदा सूचकांक पर निपटता है, इसलिए ब्याज जमा होने का समय नहीं बचता। आर्बिट्रेज रणनीति अपनाने वाली कुछ म्यूचुअल फंड योजनाएँ इसी तरह के अंतर से अपना प्रतिफल कमाती हैं। उनके परिणाम परिस्थितियों, लागतों और कर-व्यवहार पर निर्भर करते हैं, और कुछ भी सुनिश्चित नहीं है।</p>
+<hr />
+<h2>यह पृष्ठ क्या बताता है और क्या नहीं</h2>
+<ul>
+<li><strong>यह भाव-निर्धारण बताता है, दिशा नहीं।</strong> बड़ा प्रीमियम यह नहीं कहता कि सूचकांक बढ़ेगा, और छोटा प्रीमियम यह नहीं कहता कि गिरेगा।</li>
+<li><strong>रेपो बदलने पर रेपो के ऊपर का अंतर नया अर्थ लेता है।</strong> जब RBI रेपो दर बदलता है, तो वही प्रीमियम उसके सामने अलग जगह पर बैठता है, इसलिए तुलना वर्तमान रेपो से करें, पिछले साल वाले से नहीं।</li>
+<li><strong>लाभांश के महीने इसे घटाते हैं।</strong> लाभांश-भारी महीने प्रीमियम को कम कर सकते हैं, यहाँ तक कि शून्य से नीचे भी, बिना इसके कि बाज़ार वायदा को लेकर कुछ अलग सोच रहा हो।</li>
+<li><strong>महीनों के बीच का स्प्रेड भी यही विचार है।</strong> अगले दो अनुबंधों के भाव का अंतर मोटे तौर पर अतिरिक्त सप्ताहों के ब्याज के बराबर होता है, फिर से वार्षिक दर में बदलकर।</li>
+<li><strong>वायदा में लीवरेज होता है।</strong> हानि जमा किए गए मार्जिन से अधिक हो सकती है। इसमें कुछ भी व्यापार करने की सलाह नहीं है।</li>
+</ul>
+<p>देव लैपटॉप बंद करता है। "तो पचानवे अंक अधिकतर उस पैसे का ब्याज है जो मेरा बँधा रहता, घटा वह लाभांश जो मुझे नहीं मिलता।" मीरा सिर हिलाती है। "और जो हिस्सा मॉडल छोड़ देता है, वह बस असली दुनिया की बेतरतीबी है।"</p>
+<p>अगर वायदा को समाप्ति के दिन सूचकांक से मिलना ही है, तो बीच के समय में प्रीमियम किस चीज़ का भुगतान कर रहा है?</p>
+<p>वायदा और सूचकांक का अंतर मुख्यतः प्रतीक्षा की कीमत है, यानी कमाया गया ब्याज घटा छोड़ा गया लाभांश, और वह वार्षिक प्रतिशत तभी बनता है जब उसे बचे हुए दिनों से बढ़ाया जाए।</p>
+              
+              
+            </article>
+  </main>
+  <footer class="fyf-footer" style="background:#122B25;color:#C8DBD5">
+    <div class="fyf-wrap">
+      <div class="fyf-footer-top">
+        <a class="fyf-brand" href="https://fundyourfreedom.in/hi/" style="color:#FFFFFF">
+          <img src="/fyf-ui/assets/logo-light.webp" alt="Fund Your Freedom logo" style="height:48px;width:auto">
+          <span>
+            Fund Your Freedom
+            <span class="fyf-brand-sub" style="color:#9EE6DA">Win Back Your Tomorrows.</span>
+          </span>
+        </a>
+        <div class="fyf-footer-nav">
+          <a href="https://fundyourfreedom.in/hi/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a>
+          <a href="https://fundyourfreedom.in/hi/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a>
+          <a href="https://fundyourfreedom.in/hi/legal/privacy/" target="_blank" rel="noopener">Privacy</a>
+          <a href="https://fundyourfreedom.in/hi/legal/terms/" target="_blank" rel="noopener">Terms</a>
+          <a href="https://fundyourfreedom.in/hi/legal/grievance/" target="_blank" rel="noopener">Grievance Redressal</a>
+          <a href="https://fundyourfreedom.in/hi/contact/" target="_blank" rel="noopener">Contact</a>
+        </div>
+      </div>
+      <div class="fyf-footer-legal">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी एक AMFI-पंजीकृत म्यूचुअल फंड वितरक हैं, ARN-76668 (14 जनवरी 2028 तक वैध), EUIN E-136766। इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।</p>
+        <p>निवेशक शिकायत निवारण: <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> · <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> · <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">AMFI पर ARN सत्यापित करें ↗</a> · <a href="https://www.linkedin.com/in/akhilesh-gururani-a955ba367/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/@MutualFundsGuide" target="_blank" rel="noopener">YouTube</a> · <a href="https://x.com/_Mutual_Funds_" target="_blank" rel="noopener">X</a></p>
+        <p>© 2026 फंड योर फ्रीडम। सर्वाधिकार सुरक्षित।</p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

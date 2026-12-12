@@ -5,6 +5,7 @@
   ],
   "reminders": {
     "repo_verified_max_age_days": 60,
+    "dividend_yield_max_age_days": 90,
     "holiday_list_min_year_from_month": 12
   }
 }
