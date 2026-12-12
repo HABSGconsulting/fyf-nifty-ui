@@ -323,7 +323,8 @@ def _write_snapshot(target_date: date, ohlcv: dict, prev_close: Optional[float],
 
         # Source metadata
         "_source": ohlcv["source"],
-        "_fetched_at": datetime.now().strftime("%Y-%m-%dT%H:%M:%S+05:30"),
+        "_final": True,
+        "_fetched_at": datetime.now(IST).strftime("%Y-%m-%dT%H:%M:%S+05:30"),
     }
 
     path = os.path.join(SNAPSHOT_DIR, f"{date_str}.json")
