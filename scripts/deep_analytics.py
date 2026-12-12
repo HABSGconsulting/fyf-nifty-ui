@@ -142,7 +142,7 @@ def hill(losses, frac=0.05):
 
 # ---------------------------------------------------------------- blocks
 
-def block_today(dates, closes, ohlc, rets):
+def block_today(dates, closes, ohlc, rets, chart=None):
     last = dates[-1]
     c, pc = closes[-1], closes[-2]
     r = rets[-1]
@@ -161,6 +161,11 @@ def block_today(dates, closes, ohlc, rets):
         "n_1y": int(len(last252)), "n_all": int(len(rets)),
         "ewma_next_sigma_pct": r2(nxt * 100, 3),
     }
+    # headline yardstick = the one the hero card uses (simple returns, 1-year sample std), so both show the same number
+    sg = ((chart or {}).get("analytics") or {}).get("sigma") or {}
+    if sg.get("today_sigma") is not None and sg.get("std_1y_pct"):
+        out["fixed_z"] = r2(sg["today_sigma"], 2)
+        out["fixed_sigma_pct"] = r2(sg["std_1y_pct"], 3)
     o = ohlc.get(last)
     if o and o.get("open") and o.get("prev_close") and o.get("high") and o.get("low"):
         gap = math.log(o["open"] / o["prev_close"])
@@ -179,6 +184,8 @@ def block_today(dates, closes, ohlc, rets):
     # overnight vs intraday over the OHLC window we hold
     gaps, intras, rngs = [], [], []
     ds = sorted(d for d in ohlc if ohlc[d].get("open") and ohlc[d].get("prev_close") and ohlc[d].get("high"))
+    if flags and ds and ds[-1] == last:
+        ds = ds[:-1]                            # leave out the unconfirmed bar
     for d in ds[-TD:]:
         o = ohlc[d]
         gaps.append(math.log(o["open"] / o["prev_close"]))
@@ -198,6 +205,10 @@ def block_today(dates, closes, ohlc, rets):
             if out["range_pct"] <= min(rngs[:-1]):
                 flags.append("today's range is the narrowest in the past year")
     out["ohlc_flags"] = flags
+    if flags:                                   # do not show readings built on a bar that may be unfinished
+        for k in ("open", "high", "low", "gap_pct", "intraday_pct", "gap_share_pct", "close_location", "range_pct", "range_pctile_1y"):
+            out.pop(k, None)
+        out["bar_unconfirmed"] = True
     return out
 
 
@@ -436,7 +447,7 @@ def build(dates, closes, ohlc, chart=None):
                  "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                  "ewma_lambda": EWMA_LAMBDA,
                  "wording": "Descriptive statistics of past data with sample sizes. Not a forecast or a recommendation."},
-        "today": block_today(dates, closes, ohlc, rets),
+        "today": block_today(dates, closes, ohlc, rets, chart),
         "temperament": block_temperament(dates, closes, rets, chart),
         "range": block_range(dates, closes, rets),
         "distribution": block_distribution(rets),
