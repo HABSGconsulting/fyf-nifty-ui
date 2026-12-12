@@ -1,23 +1,29 @@
-name: Daily NIFTY Engine (Option A · Self-Contained)
+name: Daily NIFTY Engine
 
+# One engine, no KV: build chart-data.json, commit it to this repo, Cloudflare Pages serves it.
+# 17:00 IST = 11:30 UTC. A backup run at 17:50 IST covers GitHub's late/skipped schedules;
+# if the first run already committed, the backup finds nothing new and exits quietly.
 on:
   schedule:
-    - cron: '35 10 * * 1-5'
+    - cron: '30 11 * * 1-5'
+    - cron: '20 12 * * 1-5'
   workflow_dispatch:
 
 concurrency:
-  group: daily-nifty-engine
-  cancel-in-progress: true
+  group: nifty-data
+  cancel-in-progress: false
 
 jobs:
   update-nifty-data:
-    name: Archive -> Backfill -> Context & Today -> Build Chart Data
+    name: Archive -> Backfill -> Fetch -> Build chart-data.json
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write
+      issues: write
 
     steps:
-      - name: Checkout fyf-nifty-ui
+      - name: Checkout
         uses: actions/checkout@v4
 
       - name: Set up Python 3.12
@@ -30,101 +36,97 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r engine/requirements.txt
 
-      - name: Stage snapshots & long-history archive into engine workspace
+      - name: Stage snapshots & archives into engine workspace
         run: |
           mkdir -p engine/data/snapshots
           cp -r data/snapshots/. engine/data/snapshots/ 2>/dev/null || true
-          if [ -f data/history_archive.json ]; then
-            cp data/history_archive.json engine/data/history_archive.json
-          fi
-          if [ -f data/valuation_archive.json ]; then
-            cp data/valuation_archive.json engine/data/valuation_archive.json
-          fi
+          [ -f data/history_archive.json ]   && cp data/history_archive.json   engine/data/history_archive.json
+          [ -f data/valuation_archive.json ] && cp data/valuation_archive.json engine/data/valuation_archive.json
+          true
 
       - name: Ensure 2007-present compact history archive exists
         env:
-          FYF_HISTORY_ARCHIVE: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/history_archive.json
+          FYF_HISTORY_ARCHIVE: ${{ github.workspace }}/engine/data/history_archive.json
         run: python engine/pipeline/fetch_history_archive.py
 
       - name: Backfill any missing dates since last snapshot
         run: |
-          python - <<'EOF'
+          python - <<'PY'
           import glob, os, subprocess, sys
           from datetime import date, timedelta
-
-          snap_dir = "engine/data/snapshots"
-          snaps = sorted(glob.glob(os.path.join(snap_dir, "????-??-??.json")))
+          snaps = sorted(glob.glob("engine/data/snapshots/????-??-??.json"))
           if not snaps:
               start = (date.today() - timedelta(days=400)).isoformat()
           else:
-              last_dt = date.fromisoformat(os.path.basename(snaps[-1]).replace(".json", ""))
-              start = (last_dt + timedelta(days=1)).isoformat()
-
+              last = date.fromisoformat(os.path.basename(snaps[-1]).replace(".json", ""))
+              start = (last + timedelta(days=1)).isoformat()
           end = date.today().isoformat()
-          print(f"Last snapshot: {snaps[-1] if snaps else 'none'} | Backfill range: {start} -> {end}")
+          print(f"Last snapshot: {snaps[-1] if snaps else 'none'} | range {start} -> {end}")
           if start <= end:
-              subprocess.run(
-                  [sys.executable, "engine/pipeline/backfill_bulk.py", "--start", start, "--end", end],
-                  check=True,
-              )
+              subprocess.run([sys.executable, "engine/pipeline/backfill_bulk.py", "--start", start, "--end", end], check=True)
           else:
               print("Snapshots already up to date.")
-          EOF
+          PY
 
+      # Core step: a failure here must fail the run (and raise an issue), not stay green.
       - name: Fetch today's NIFTY 50 close (if trading day)
-        continue-on-error: true
         run: python engine/pipeline/fetch_nifty.py
 
-      - name: Fetch India VIX & NSE Sectoral Context
+      - name: Fetch India VIX & sectoral context (non-critical)
         continue-on-error: true
         run: python engine/pipeline/fetch_context.py
 
-      - name: Fetch Post-Mar 2021 Consolidated Valuation Archive (P/E, P/B, Div Yield)
+      - name: Fetch valuation archive (non-critical)
         continue-on-error: true
         env:
-          FYF_VALUATION_ARCHIVE: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/valuation_archive.json
+          FYF_VALUATION_ARCHIVE: ${{ github.workspace }}/engine/data/valuation_archive.json
         run: python engine/pipeline/fetch_valuation.py
 
-      - name: Build chart-data.json (including 15Y+ Phase 1 analytics)
+      - name: Build chart-data.json
         env:
-          FYF_SNAPSHOT_DIR: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/snapshots
-          FYF_HISTORY_ARCHIVE: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/history_archive.json
-          FYF_VALUATION_ARCHIVE: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/valuation_archive.json
-          FYF_CONTEXT_PATH: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/market_context.json
-          FYF_OUTPUT_PATH: /home/runner/work/fyf-nifty-ui/fyf-nifty-ui/engine/data/chart-data.json
+          FYF_SNAPSHOT_DIR: ${{ github.workspace }}/engine/data/snapshots
+          FYF_HISTORY_ARCHIVE: ${{ github.workspace }}/engine/data/history_archive.json
+          FYF_VALUATION_ARCHIVE: ${{ github.workspace }}/engine/data/valuation_archive.json
+          FYF_CONTEXT_PATH: ${{ github.workspace }}/engine/data/market_context.json
+          FYF_OUTPUT_PATH: ${{ github.workspace }}/engine/data/chart-data.json
         run: |
           python engine/pipeline/build_chart_data.py
-          python - <<'EOF'
+          python - <<'PY'
           import json
-          with open("engine/data/chart-data.json", encoding="utf-8") as f:
-              d = json.load(f)
-          lh = d.get("long_history") or {}
-          print("Built chart-data.json -> window_end:", d["meta"].get("window_end"),
-                "| long_history:", lh.get("available"),
-                "| years:", (lh.get("meta") or {}).get("years_covered"))
-          EOF
+          d = json.load(open("engine/data/chart-data.json", encoding="utf-8"))
+          print("window_end:", d["meta"].get("window_end"))
+          PY
 
-      - name: Sync snapshots, history archive & public/chart-data.json
+      - name: Copy outputs into the repo tree
         run: |
           mkdir -p data/snapshots public
           cp -f engine/data/snapshots/*.json data/snapshots/
-          if [ -f engine/data/history_archive.json ]; then
-            cp -f engine/data/history_archive.json data/history_archive.json
-          fi
-          if [ -f engine/data/valuation_archive.json ]; then
-            cp -f engine/data/valuation_archive.json data/valuation_archive.json
-          fi
+          [ -f engine/data/history_archive.json ]   && cp -f engine/data/history_archive.json   data/history_archive.json
+          [ -f engine/data/valuation_archive.json ] && cp -f engine/data/valuation_archive.json data/valuation_archive.json
           cp -f engine/data/chart-data.json public/chart-data.json
-          rm -rf engine
+          true
 
-      - name: Commit & push updates
+      - name: Commit & push (rebase-safe)
         run: |
-          git config user.name "fyf-nifty-bot"
+          git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          git add data/snapshots data/history_archive.json data/valuation_archive.json public/chart-data.json 2>/dev/null || git add data/snapshots data/history_archive.json public/chart-data.json
-          if git diff --cached --quiet; then
-            echo "No data changes to commit."
-            exit 0
-          fi
+          git add data/snapshots data/history_archive.json data/valuation_archive.json public/chart-data.json
+          if git diff --cached --quiet; then echo "No data changes to commit."; exit 0; fi
           git commit -m "data: update NIFTY 50 snapshots, history archive & chart-data.json ($(date -u +'%Y-%m-%d'))"
-          git push origin main
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && exit 0
+            echo "push attempt $i failed; retrying"; sleep 5
+          done
+          echo "Could not push after 3 attempts"; exit 1
+
+      - name: Raise an issue on failure
+        if: failure()
+        continue-on-error: true
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.create({
+              owner: context.repo.owner, repo: context.repo.repo,
+              title: `[Daily engine] Failed - ${new Date().toISOString().slice(0,10)}`,
+              body: `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`
+            })
