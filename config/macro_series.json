@@ -1,0 +1,13 @@
+{
+  "start": "2007-09-17",
+  "series": [
+    {"id": "nifty",   "ticker": "^NSEI",     "label": "NIFTY 50",          "kind": "ret",  "ohlc": true},
+    {"id": "vix",     "ticker": "^INDIAVIX", "label": "India VIX",         "kind": "level"},
+    {"id": "usdinr",  "ticker": "USDINR=X",  "label": "USD/INR",           "kind": "ret",  "us_close": false},
+    {"id": "sp500",   "ticker": "^GSPC",     "label": "S&P 500",           "kind": "ret",  "us_close": true},
+    {"id": "us10y",   "ticker": "^TNX",      "label": "US 10-year yield",  "kind": "diff", "us_close": true},
+    {"id": "gold",    "ticker": "GC=F",      "label": "Gold (USD)",        "kind": "ret",  "us_close": true},
+    {"id": "brent",   "ticker": "BZ=F",      "label": "Brent crude (USD)", "kind": "ret",  "us_close": true},
+    {"id": "dxy",     "ticker": "DX-Y.NYB",  "label": "US dollar index",   "kind": "ret",  "us_close": true}
+  ]
+}
