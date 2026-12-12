@@ -6,7 +6,8 @@
 
   var V = "?v=" + Math.floor(Date.now() / 300000);
   var BASE = "./futures/";
-  var D = { latest: null, history: null, life: null };
+  var D = { latest: null, history: null, life: null, long: null };
+  var SPAN = "1y";
   var NS = "http://www.w3.org/2000/svg";
 
   function $(id) { return document.getElementById(id); }
@@ -150,17 +151,17 @@
   }
 
   // ---------- chart 3 & 4: history (annualised vs repo; gap over repo with band) ----------
-  function timeAxis(svg, ser, xs, y, h) {
+  function timeAxis(svg, ser, xs, y, h, long) {
     var n = ser.length, last = "";
-    var every = Math.max(1, Math.round(n / 6));
+    var every = Math.max(1, Math.round(n / (long ? 8 : 6)));
     for (var i = 0; i < n; i += every) {
-      var lab = dMonYr(ser[i].date);
+      var lab = long ? String(ser[i].date).slice(0, 4) : dMonYr(ser[i].date);
       if (lab === last) continue;
       last = lab;
       svg.appendChild(el("text", { x: xs(i), y: h - 8, "text-anchor": "middle", "class": "fp-axis" }, lab));
     }
   }
-  function chartHistory(ser, mode, band) {
+  function chartHistory(ser, mode, band, long) {
     var w = 520, h = 230, m = { l: 44, r: 14, t: 16, b: 30 };
     var svg = frame(w, h, mode === "ann" ? "Annualised futures premium and repo rate over time" : "Annualised premium minus repo rate over time");
     var pts = ser.filter(function (p) { return p.headline_ann_basis != null; });
@@ -177,10 +178,11 @@
     if (mode === "gap" && band && band.p25 != null) {
       svg.appendChild(el("rect", { x: m.l, y: ys(band.p75), width: w - m.l - m.r, height: Math.max(1, ys(band.p25) - ys(band.p75)), "class": "fp-band" }));
     }
+    var repoD = "";
     if (mode === "ann") {
       var d = "";
       pts.forEach(function (p, i) { var y = ys(p.repo_rate); d += (i ? "L" : "M") + xs(i).toFixed(1) + " " + y.toFixed(1); });
-      svg.appendChild(el("path", { d: d, "class": "fp-repo-path" }));
+      repoD = d;
       var area = "";
       pts.forEach(function (p, i) { area += (i ? "L" : "M") + xs(i).toFixed(1) + " " + ys(p[key]).toFixed(1); });
       for (var j = pts.length - 1; j >= 0; j--) area += "L" + xs(j).toFixed(1) + " " + ys(pts[j].repo_rate).toFixed(1);
@@ -189,16 +191,17 @@
     var line = "";
     pts.forEach(function (p, i) { line += (i ? "L" : "M") + xs(i).toFixed(1) + " " + ys(p[key]).toFixed(1); });
     svg.appendChild(el("path", { d: line, "class": "fp-line" }));
+    if (mode === "ann") svg.appendChild(el("path", { d: repoD, "class": "fp-repo-path" }));
     var lastP = pts[pts.length - 1];
     svg.appendChild(el("circle", { cx: xs(pts.length - 1), cy: ys(lastP[key]), r: 4, "class": "fp-dot" }));
-    timeAxis(svg, pts, xs, 0, h);
+    timeAxis(svg, pts, xs, 0, h, long);
     // hover read-out
     var cap = el("g", { "class": "fp-hover", style: "display:none" });
     var vl = el("line", { y1: m.t, y2: h - m.b, "class": "fp-vline" });
     var hd = el("circle", { r: 3.5, "class": "fp-dot" });
     cap.appendChild(vl); cap.appendChild(hd);
     svg.appendChild(cap);
-    svg._pts = pts; svg._xs = xs; svg._ys = ys; svg._key = key; svg._w = w; svg._m = m; svg._cap = cap; svg._vl = vl; svg._hd = hd;
+    svg._long = !!long; svg._pts = pts; svg._xs = xs; svg._ys = ys; svg._key = key; svg._w = w; svg._m = m; svg._cap = cap; svg._vl = vl; svg._hd = hd;
     return svg;
   }
   function attachHover(svg, readout, mode) {
@@ -212,7 +215,7 @@
       svg._cap.style.display = "";
       svg._vl.setAttribute("x1", x); svg._vl.setAttribute("x2", x);
       svg._hd.setAttribute("cx", x); svg._hd.setAttribute("cy", y);
-      readout.textContent = dShort(p.date) + " · " + (mode === "ann"
+      readout.textContent = (svg._long ? "week ending " + p.date : dShort(p.date)) + " · " + (mode === "ann"
         ? "premium " + num(p.headline_ann_basis, 2) + "% a year vs repo " + num(p.repo_rate, 2) + "%"
         : "gap over repo " + sgn(p.excess_over_repo_pp, 2, " pp"));
     }
@@ -269,6 +272,46 @@
     return '<div class="fp-kpi ' + (cls || "") + '"><span>' + esc(label) + '</span><strong class="mono">' + value + '</strong><small>' + sub + '</small></div>';
   }
 
+
+  function quart(vals) {
+    var v = vals.slice().sort(function (a, b) { return a - b; });
+    function q(p) { var i = (v.length - 1) * p, lo = Math.floor(i), hi = Math.ceil(i); return v[lo] + (v[hi] - v[lo]) * (i - lo); }
+    return v.length >= 20 ? { p25: q(0.25), p75: q(0.75) } : { p25: null, p75: null };
+  }
+  function drawHistory(c3, c4, L, ser) {
+    var useLong = SPAN === "max" && D.long && D.long.series && D.long.series.length > 50;
+    var data, band, s3, s4, note;
+    if (useLong) {
+      data = D.long.series.filter(function (p) { return p.ann != null; }).map(function (p) {
+        return { date: p.date, headline_ann_basis: p.ann, repo_rate: p.repo, excess_over_repo_pp: p.gap };
+      });
+      band = quart(data.map(function (p) { return p.excess_over_repo_pp; }).filter(function (v) { return v != null; }));
+      note = "one point per week since " + D.long.start.slice(0, 4);
+    } else {
+      data = ser; band = { p25: L.p25_excess_1y, p75: L.p75_excess_1y }; note = "daily, past year";
+    }
+    var enough = data.filter(function (p) { return p.headline_ann_basis != null; }).length >= 20;
+    function setCard(c, title, sub, inner, readout) {
+      c.innerHTML = '<div class="fp-card-h"><h3>' + esc(title) + '</h3><p>' + esc(sub) + '</p></div>';
+      c.appendChild(inner);
+      if (readout) c.appendChild(readout);
+    }
+    if (!enough) {
+      var msg = "History is still building (" + ser.length + " session" + (ser.length === 1 ? "" : "s") + " stored). These charts appear once the backfill has run.";
+      setCard(c3, "Premium vs repo", "Annualised premium and the RBI repo rate over time", placeholder(msg));
+      setCard(c4, "Gap over repo, in context", "Where today's gap sits in the past year", placeholder(msg));
+      return;
+    }
+    s3 = chartHistory(data, "ann", null, useLong); s4 = chartHistory(data, "gap", band, useLong);
+    function ro() { var r = document.createElement("div"); r.className = "fp-readout mono"; r.setAttribute("data-default", "Hover or touch the chart for values"); r.textContent = r.getAttribute("data-default"); return r; }
+    var r3 = ro(), r4 = ro();
+    setCard(c3, useLong ? "Premium vs repo, since " + D.long.start.slice(0, 4) : "Premium vs repo, past year",
+      "Shaded area is the premium above the policy rate (" + note + "). The headline contract rolls to the next month in the last week.", s3, r3);
+    setCard(c4, useLong ? "Gap over repo, whole record" : "Gap over repo, in context",
+      "Annualised premium minus repo; the band covers the middle half of the days shown (" + note + ")", s4, r4);
+    attachHover(s3, r3, "ann"); attachHover(s4, r4, "gap");
+  }
+
   function render() {
     var L = D.latest, ser = (D.history && D.history.series) || [];
     var root = $("futuresPanel"); if (!root) return;
@@ -290,7 +333,7 @@
     var pctTxt, pctSub;
     if (L.pct_1y != null) {
       pctTxt = num(L.pct_1y, 0) + "th";
-      pctSub = "of the past " + n1 + " sessions were at or below today's gap";
+      pctSub = "of the past " + n1 + " sessions were at or below today's gap" + (L.pct_all != null ? " · " + num(L.pct_all, 0) + "th across the whole record" : "");
     } else {
       pctTxt = "Building";
       pctSub = n1 + " of " + minObs + " sessions needed for a percentile";
@@ -311,26 +354,10 @@
       esc0(hc.month_abbr) + " contract, in index points: simple interest and dividend model vs the actual gap",
       walk || placeholder("Fair-value walk needs a dividend-yield assumption.")));
 
-    var enough = ser.filter(function (p) { return p.headline_ann_basis != null; }).length >= 20;
-    var band = { p25: L.p25_excess_1y, p75: L.p75_excess_1y };
-    var c3, c4;
-    if (enough) {
-      var s3 = chartHistory(ser, "ann", null), s4 = chartHistory(ser, "gap", band);
-      var r3 = document.createElement("div"); r3.className = "fp-readout mono";
-      var r4 = document.createElement("div"); r4.className = "fp-readout mono";
-      var last = ser[ser.length - 1];
-      r3.setAttribute("data-default", "Hover or touch the chart for daily values"); r3.textContent = r3.getAttribute("data-default");
-      r4.setAttribute("data-default", "Hover or touch the chart for daily values"); r4.textContent = r4.getAttribute("data-default");
-      c3 = card("Premium vs repo, past year", "Shaded area is the premium earned above the policy rate; the headline contract rolls to the next month in the last week", s3);
-      c3.appendChild(r3); attachHover(s3, r3, "ann");
-      c4 = card("Gap over repo, in context", "Annualised premium minus repo; band covers the middle half of the past year", s4);
-      c4.appendChild(r4); attachHover(s4, r4, "gap");
-    } else {
-      var msg = "History is still building (" + ser.length + " session" + (ser.length === 1 ? "" : "s") + " stored). The one-year charts appear once the backfill has run.";
-      c3 = card("Premium vs repo, past year", "Annualised premium and the RBI repo rate over time", placeholder(msg));
-      c4 = card("Gap over repo, in context", "Where today's gap sits in the past year", placeholder(msg));
-    }
+    var c3 = card("", "", null), c4 = card("", "", null);
+    c3.classList.add("fp-hist"); c4.classList.add("fp-hist");
     grid.appendChild(c3); grid.appendChild(c4);
+    drawHistory(c3, c4, L, ser);
 
     var life = chartLife(D.life, L);
     grid.appendChild(card("Life of a contract",
@@ -382,6 +409,11 @@
 
     $("futSource").textContent = "Source: NSE F&O end-of-day file and NSE index close; RBI repo rate. Dividend yield " + num(L.div_yield_used, 2) + "% is a " + (L.div_yield_source ? "configured assumption" : "placeholder") + " (as of " + (L.div_yield_as_of || "—") + "). Settlement prices are used for futures; annualised figures use actual days over a 365-day year and are hidden inside 7 days of expiry.";
 
+    var tb = $("futToolbar");
+    if (tb && D.long && D.long.series && D.long.series.length > 50) {
+      tb.hidden = false;
+      var meta = $("futSpanNote"); if (meta) meta.textContent = num(D.long.sessions, 0) + " sessions since " + D.long.start;
+    }
     root.hidden = false;
   }
   function esc0(s) { return String(s); }
@@ -420,6 +452,14 @@
     ["futCue", "futLead"].forEach(function (id) {
       var n = $(id); if (n) n.addEventListener("click", openDrawer);
     });
+    document.querySelectorAll("[data-fp-span]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        SPAN = btn.getAttribute("data-fp-span");
+        document.querySelectorAll("[data-fp-span]").forEach(function (x) { x.classList.toggle("is-active", x === btn); });
+        var cards = document.querySelectorAll(".fp-hist");
+        if (cards.length === 2) drawHistory(cards[0], cards[1], D.latest, (D.history && D.history.series) || []);
+      });
+    });
     var b = $("futOpen"); if (b) b.addEventListener("click", function (e) { e.stopPropagation(); openDrawer(); });
   }
 
@@ -429,10 +469,11 @@
     D.latest = l;
     return Promise.all([
       get(BASE + "history.json").catch(function () { return null; }),
-      get(BASE + "lifecycle.json").catch(function () { return null; })
+      get(BASE + "lifecycle.json").catch(function () { return null; }),
+      get(BASE + "history_long.json").catch(function () { return null; })
     ]);
   }).then(function (r) {
-    D.history = r[0]; D.life = r[1];
+    D.history = r[0]; D.life = r[1]; D.long = r[2];
     render(); wire();
   }).catch(function () { /* panel stays hidden */ });
 })();

@@ -139,9 +139,9 @@ def validate_daily_rows(
         lot = int(r["lot_size"])
         if f_settle <= 0:
             errors.append(f"{trade_date}: rank {idx} non-positive settle_price ({f_settle})")
-        if lot <= 0:
-            errors.append(f"{trade_date}: rank {idx} non-positive lot_size ({lot})")
-        elif prev_lot_size and lot != prev_lot_size:
+        if lot < 0:
+            errors.append(f"{trade_date}: rank {idx} negative lot_size ({lot})")
+        elif lot > 0 and prev_lot_size and lot != prev_lot_size:  # lot 0 = unknown (legacy files have no lot column)
             warnings.append(f"{trade_date}: lot_size changed from {prev_lot_size} to {lot}")
         if spot > 0 and f_settle > 0:
             bpct = abs((f_settle - spot) / spot) * 100.0

@@ -380,6 +380,8 @@ def compute_all_series(
         n_1y, n_3y = len(win_1y), len(win_3y)
         pct_1y = round((sum(1 for v in win_1y if v <= cur_excess) / n_1y) * 100.0, 1) if (cur_excess is not None and n_1y >= min_obs) else None
         pct_3y = round((sum(1 for v in win_3y if v <= cur_excess) / n_3y) * 100.0, 1) if (cur_excess is not None and n_3y >= min_obs) else None
+        n_all = len(excess_history)
+        pct_all = round((sum(1 for v in excess_history if v <= cur_excess) / n_all) * 100.0, 1) if (cur_excess is not None and n_all >= min_obs) else None
         p25_1y = round(statistics.quantiles(win_1y, n=4)[0], 2) if n_1y >= 20 else None
         p75_1y = round(statistics.quantiles(win_1y, n=4)[2], 2) if n_1y >= 20 else None
 
@@ -424,6 +426,8 @@ def compute_all_series(
             "state_label": state_label,
             "pct_1y": pct_1y,
             "pct_3y": pct_3y,
+            "pct_all": pct_all,
+            "n_all": n_all,
             "n_1y": n_1y,
             "n_3y": n_3y,
             "p25_excess_1y": p25_1y,
@@ -481,6 +485,22 @@ def compute_all_series(
         ],
     }
 
+    # history_long.json: one point per ISO week (last session of the week) for the whole record
+    weekly: dict[tuple, dict] = {}
+    for d in daily_summaries:
+        iso = date.fromisoformat(d["trade_date"]).isocalendar()
+        weekly[(iso[0], iso[1])] = d
+    history_json["long_series"] = {
+        "as_of": latest["trade_date"],
+        "start": daily_summaries[0]["trade_date"],
+        "sessions": len(daily_summaries),
+        "series": [
+            {"date": d["trade_date"], "ann": d["headline_ann_basis"], "repo": d["repo_rate"],
+             "gap": d["headline_excess_over_repo_pp"]}
+            for d in weekly.values()
+        ],
+    }
+
     # lifecycle.json: last 12 contracts + median path by DTE
     n_life = int(settings.get("lifecycle_contracts_count", 12))
     sorted_exps = sorted(lifecycle_by_expiry.keys())[-n_life:]
@@ -515,5 +535,9 @@ def write_outputs(out_dir: Path, derived_rows: list[dict], latest: dict, history
             w.writeheader()
             w.writerows(derived_rows)
     (out_dir / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    history = dict(history)
+    long_series = history.pop("long_series", None)
     (out_dir / "history.json").write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+    if long_series:
+        (out_dir / "history_long.json").write_text(json.dumps(long_series, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     (out_dir / "lifecycle.json").write_text(json.dumps(lifecycle, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")

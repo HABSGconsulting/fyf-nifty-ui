@@ -55,7 +55,7 @@ jobs:
         if: always()  # also publishes the stale flag when the fetch failed
         run: |
           mkdir -p public/futures
-          for f in latest history lifecycle; do
+          for f in latest history history_long lifecycle; do
             [ -f data/futures/$f.json ] && cp -f data/futures/$f.json public/futures/$f.json
           done
           true

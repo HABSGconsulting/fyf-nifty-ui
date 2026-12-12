@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=8">
+  <link rel="stylesheet" href="./style.css?v=9">
   <style id="tm-ui-polish-v14">
     /* Single-row header */
     .tm-header-bar { display: flex !important; align-items: center !important; justify-content: space-between !important; flex-wrap: nowrap !important; gap: 12px !important; }
@@ -301,6 +301,13 @@
       <div class="fp-stale" id="futStale" role="status" hidden></div>
       <p class="fp-lead" id="futLead" tabindex="0" role="button" title="Open the insight briefing"></p>
       <div class="fp-kpis" id="futKpis"></div>
+      <div class="fp-toolbar" id="futToolbar" hidden>
+        <div class="tm-seg-switch" role="group" aria-label="History span for the two history charts">
+          <button type="button" class="tm-seg-btn is-active" data-fp-span="1y">Past year</button>
+          <button type="button" class="tm-seg-btn" data-fp-span="max">Whole record</button>
+        </div>
+        <span class="fp-span-note mono" id="futSpanNote"></span>
+      </div>
       <div class="fp-grid" id="futGrid"></div>
       <div class="fp-table-wrap"><table class="fp-table mono" id="futTable"></table></div>
       <div class="fp-notes">
@@ -683,6 +690,6 @@
   </footer>
 
   <script src="./app.js?v=7" defer></script>
-  <script src="./futures-panel.js?v=1" defer></script>
+  <script src="./futures-panel.js?v=2" defer></script>
 </body>
 </html>

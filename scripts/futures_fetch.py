@@ -42,6 +42,7 @@ RAW_FIELDNAMES = [
 
 UDIFF_URL_TPL = "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{ymd}_F_0000.csv.zip"
 LEGACY_URL_TPL = "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/{yyyy}/{MON}/fo{dd}{MON}{yyyy}bhav.csv.zip"
+LEGACY_URL_ALT_TPL = "https://archives.nseindia.com/content/historical/DERIVATIVES/{yyyy}/{MON}/fo{dd}{MON}{yyyy}bhav.csv.zip"
 MONTH_UPPER = ("", "JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 
 
@@ -97,7 +98,7 @@ def parse_udiff_csv(csv_text: str, trade_date: date, source_file: str, sha1: str
     return rows, underlying_seen
 
 
-def parse_legacy_csv(csv_text: str, trade_date: date, source_file: str, sha1: str, spot_override: float, spot_source: str = "Existing Nifty Archive", default_lot_size: int = 50) -> tuple[list[dict], None]:
+def parse_legacy_csv(csv_text: str, trade_date: date, source_file: str, sha1: str, spot_override: float, spot_source: str = "Existing Nifty Archive", default_lot_size: int = 0) -> tuple[list[dict], None]:  # lot 0 = unknown (legacy files have no lot column)
     reader = csv.DictReader(io.StringIO(csv_text))
     if not reader.fieldnames:
         raise SchemaDriftError("Empty legacy CSV file")

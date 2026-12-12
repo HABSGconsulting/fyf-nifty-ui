@@ -596,3 +596,6 @@ html, body {
   .fp-axis { font-size: 15px; } .fp-cat { font-size: 16px; } .fp-cat-sub { font-size: 13px; }
   .fp-val { font-size: 16px; } .fp-repo-label { font-size: 14px; } .fp-na, .fp-na-sub { font-size: 14px; }
 }
+.fp-toolbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: -4px; }
+.fp-toolbar[hidden] { display: none; }
+.fp-span-note { font-size: 11.5px; color: var(--muted); }
