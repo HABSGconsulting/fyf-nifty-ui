@@ -299,6 +299,18 @@
       <div class="tm-inline-disclaimer"><strong>Education, not advice:</strong> These are descriptive statistics of past data, each with its sample size. They are not a forecast, a signal or a recommendation. <span id="dpQuality"></span></div>
     </section>
 
+    <!-- DEEP READ II: linked markets, volatility model, event study (filled by deep-panel2.js; hidden if deep/phase2.json is unavailable) -->
+    <section class="tm-panel fp-panel dp-panel" id="deepPanel2" aria-labelledby="dp2Title" hidden>
+      <div class="tm-section-head">
+        <div>
+          <span class="tm-panel-kicker">DEEP READ II · CROSS-MARKET</span>
+          <h2 id="dp2Title">Linked Markets, Volatility &amp; Scheduled Events</h2>
+        </div>
+      </div>
+      <div class="fp-grid dp-grid" id="dp2Grid"></div>
+      <div class="tm-inline-disclaimer"><strong>Education, not advice:</strong> Descriptive statistics of past data, each with its sample size. They are not a forecast, a signal or a recommendation. <span id="dp2Foot"></span></div>
+    </section>
+
     <!-- DERIVATIVES: NIFTY FUTURES TERM STRUCTURE (filled by futures-panel.js; hidden if futures data is unavailable) -->
     <section class="tm-panel fp-panel" id="futuresPanel" aria-labelledby="futTitle" hidden>
       <div class="tm-section-head">
@@ -705,5 +717,6 @@
   <script src="./app.js?v=7" defer></script>
   <script src="./futures-panel.js?v=2" defer></script>
   <script src="./deep-panel.js?v=1" defer></script>
+  <script src="./deep-panel2.js?v=1" defer></script>
 </body>
 </html>

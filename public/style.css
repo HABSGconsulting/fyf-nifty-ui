@@ -625,3 +625,5 @@ html, body {
 .dp-wide .fp-svg { max-width: 640px; margin: 0 auto; }
 .dp-panel .fp-card { overflow-x: auto; }
 .dp-table th, .dp-table td { white-space: normal; vertical-align: top; }
+.dp-sub { margin: 12px 0 2px; font-size: 12px; font-weight: 700; color: var(--ink); }
+.dp-click tbody tr { cursor: pointer; } .dp-click tbody tr:hover, .dp-click tbody tr.is-active { background: var(--surface-2); }
