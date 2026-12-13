@@ -29,22 +29,24 @@ body > *:not(#booklet) { display: none !important; }
 .pg-h b { font-size: 12pt; letter-spacing: .01em; } .pg-h small { color: #9EE6DA; font-size: 8.5pt; display: block; }
 .pg-h .t { font-weight: 700; font-size: 12pt; text-align: center; flex: 1; }
 .pg-h .d { text-align: right; font-size: 8.5pt; color: #D7E6E1; line-height: 1.35; }
-.pg-f { flex: 0 0 11mm; background: #122B25; color: #D7E6E1; display: flex; align-items: center; justify-content: space-between; padding: 0 12mm; font-size: 7.6pt; gap: 6mm; }
+.pg-f { flex: 0 0 11mm; flex-shrink: 0; background: #122B25; color: #D7E6E1; display: flex; align-items: center; justify-content: space-between; padding: 0 12mm; font-size: 7.6pt; gap: 6mm; }
 .pg-f strong { color: #fff; } .pg-f .n { color: #9EE6DA; font-weight: 700; white-space: nowrap; }
 .pg-b { flex: 1; position: relative; overflow: hidden; padding: 6mm 12mm 4mm; box-sizing: border-box; }
-.pg-in { transform-origin: 0 0; position: absolute; left: 12mm; top: 6mm; }
+.pg-in { transform-origin: 0 0; position: absolute; left: 12mm; top: 6mm; --surface: #FAF7F2; }
+.pg-in .tm-panel, .pg-in .fp-card, .pg-in .tm-quote-panel, .pg-in .tm-chart-panel, .pg-in [class*="panel"] { background: #FAF7F2 !important; box-shadow: none !important; }
+.pg-in .fp-svg, .pg-in svg { background: transparent !important; }
 .pg-in > * { margin: 0 !important; }
 .pg-in .tm-card-cue, .pg-in .tm-link-cue, .pg-in button.tm-seg-btn:not(.is-active), .pg-in .tm-scroller-bar, .pg-in .tm-drawer-btn { display: none !important; }
 .pg-in .tm-clickable { box-shadow: none !important; }
 .pg-in [hidden] { display: none !important; }
 .cover { background: linear-gradient(135deg, #122B25 0%, #0F766E 120%); color: #fff; }
-.cover .cv { flex: 1; display: grid; grid-template-columns: .9fr 1.3fr; gap: 16mm; padding: 24mm 18mm 10mm; }
-.cover h1 { font-size: 34pt; line-height: 1.08; margin: 0 0 6mm; letter-spacing: -.01em; }
+.cover .cv { position: absolute; left: 0; right: 0; top: 0; bottom: 11mm; align-items: center; display: grid; grid-template-columns: .75fr 1.6fr; gap: 16mm; padding: 8mm 16mm; gap: 12mm; }
+.cover h1 { font-size: 26pt; line-height: 1.08; margin: 0 0 6mm; letter-spacing: -.01em; }
 .cover .k { color: #9EE6DA; font-size: 10pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 5mm; }
-.cover p { font-size: 11.5pt; line-height: 1.55; color: #D7E6E1; margin: 0 0 4mm; max-width: 120mm; }
+.cover p { font-size: 10.5pt; line-height: 1.55; color: #D7E6E1; margin: 0 0 4mm; max-width: 120mm; }
 .cover .dt { margin-top: 10mm; font-size: 11pt; } .cover .dt b { color: #fff; }
-.cover ol { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 8mm; font-size: 8.6pt; }
-.cover li { break-inside: avoid; display: flex; gap: 6px; padding: 1.4mm 0; border-bottom: 1px solid rgba(255,255,255,.16); color: #EAF3F0; }
+.cover .tc { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; } .cover ol { margin: 0; padding: 0; list-style: none; font-size: 8.4pt; }
+.cover li { break-inside: avoid; display: flex; gap: 6px; padding: 1mm 0; line-height: 1.25; border-bottom: 1px solid rgba(255,255,255,.16); color: #EAF3F0; }
 .cover li i { flex: 1; border-bottom: 1px dotted rgba(255,255,255,.3); margin: 0 4px 5px; } .cover li span:last-child { color: #9EE6DA; font-weight: 700; }
 .cover .cvh { font-size: 10pt; color: #9EE6DA; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4mm; }
 .cover .pg-f { background: rgba(0,0,0,.28); }
@@ -117,18 +119,30 @@ body > *:not(#booklet) { display: none !important; }
       const pg = mk("", u.title.replace(/</g, "&lt;")); const body = $(".pg-b", pg); const inn = document.createElement("div"); inn.className = "pg-in"; inn.appendChild(u.el); body.appendChild(inn);
       wrap.appendChild(pg); pages.push({ pg, inn, body, title: u.title });
     });
-    pages.forEach((p) => {                      // fit each topic to its page: lay out at a fixed width, then scale uniformly
+    pages.forEach((p) => {                      // fit each topic: lay out, measure the real content box, scale uniformly, centre
       const AW = p.body.clientWidth - 2 * 45.35, H = p.body.clientHeight - 14; let best = null;
       const clipped = () => [...p.inn.querySelectorAll("*")].some((e) => { const o = getComputedStyle(e).overflowX; return (o === "auto" || o === "scroll" || o === "hidden") && e.scrollWidth > e.clientWidth + 2; });
-      [1320, 1200, 1100, 1040, 940, 860, 780, 700, 620, 560, 500].forEach((Wl) => {
-        p.inn.style.transform = "none"; p.inn.style.width = Wl + "px"; const h = p.inn.scrollHeight;
-        if (clipped() || p.inn.scrollWidth > Wl + 2) return;
-        const sc = Math.min(AW / Wl, H / h, 1.5); if (!best || sc > best.sc + 0.005) best = { Wl, h, sc };
+      [1320, 1200, 1100, 1040, 940, 860, 780, 700, 620, 560, 500, 440].forEach((Wl) => {
+        p.inn.style.transform = "none"; p.inn.style.width = Wl + "px";
+        const r = p.inn.firstElementChild.getBoundingClientRect(), h = p.inn.scrollHeight, cw = Math.min(r.width, Wl);
+        if (clipped() || p.inn.scrollWidth > Wl + 2 || cw < 200) return;
+        const sc = Math.min(AW / cw, H / h, 1.9); if (!best || sc > best.sc + 0.005) best = { Wl, h, cw, sc };
       });
-      if (!best) { p.inn.style.width = "1320px"; best = { Wl: 1320, h: p.inn.scrollHeight, sc: AW / 1320 }; }
+      if (!best) { p.inn.style.width = "1320px"; const h = p.inn.scrollHeight; best = { Wl: 1320, h, cw: 1320, sc: Math.min(AW / 1320, H / h) }; }
+      if (best.sc < 1.0) {                      // tall, narrow topics: try two columns (chart beside table) and keep it if it fills the page better
+        const card = p.inn.firstElementChild; let alt = null;
+        card.style.columnCount = 2; card.style.columnGap = "36px"; card.style.columnFill = "balance";
+        [...card.children].forEach((c) => { c.style.breakInside = "avoid"; });
+        [1320, 1200, 1100, 1040, 940, 860, 780].forEach((Wl) => {
+          p.inn.style.transform = "none"; p.inn.style.width = Wl + "px"; const h = p.inn.scrollHeight, cw = Math.min(card.getBoundingClientRect().width, Wl);
+          if (clipped() || p.inn.scrollWidth > Wl + 2 || card.scrollWidth > card.clientWidth + 2) return;
+          const sc = Math.min(AW / cw, H / h, 1.9); if (!alt || sc > alt.sc + 0.005) alt = { Wl, h, cw, sc };
+        });
+        if (alt && alt.sc > best.sc * 1.15) { best = alt; } else { card.style.columnCount = ""; [...card.children].forEach((c) => { c.style.breakInside = ""; }); }
+      }
       p.inn.style.width = best.Wl + "px"; p.inn.style.transform = `scale(${best.sc})`; p.s = best.sc;
-      const left = (p.body.clientWidth - best.Wl * best.sc) / 2, spare = H - best.h * best.sc;
-      p.inn.style.left = left + "px"; p.inn.style.top = 22.7 + Math.max(0, spare / 3) + "px";
+      const left = (p.body.clientWidth - best.cw * best.sc) / 2, top = 22.7 + Math.max(0, (H - best.h * best.sc) / 2);
+      p.inn.style.left = left + "px"; p.inn.style.top = top + "px";
     });
     // ---- cover and closing page ----
     const cover = mk("cover", "");
@@ -147,7 +161,7 @@ body > *:not(#booklet) { display: none !important; }
       <p>One topic to a page: price, valuation, sectors, volatility, linked markets, futures and the calendar record, drawn from the live terminal.</p>
       <p>Descriptive statistics of past data. Education, not advice.</p>
       <div class="dt">Data as of <b>${asofNice}</b><br>Generated <b>${gen}</b></div></div>
-      <div><div class="cvh">Contents</div><ol>${pages.map((p, i) => `<li><span>${p.title.replace(/</g, "&lt;")}</span><i></i><span>${i + 2}</span></li>`).join("")}</ol></div>`;
+      <div><div class="cvh">Contents</div><div class="tc">${[pages.slice(0, Math.ceil(pages.length / 2)), pages.slice(Math.ceil(pages.length / 2))].map((grp, g) => `<ol>${grp.map((p, i) => `<li><span>${p.title.replace(/</g, "&lt;")}</span><i></i><span>${i + 2 + g * Math.ceil(pages.length / 2)}</span></li>`).join("")}</ol>`).join("")}</div></div>`;
     return { pages: pages.length, scales: pages.map((p) => [p.title, +p.s.toFixed(2)]) };
   }, PAGE_CSS);
 
