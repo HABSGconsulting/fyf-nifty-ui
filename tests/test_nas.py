@@ -46,3 +46,11 @@ class GrowthPage(unittest.TestCase):
         n.load = lambda: rows
         page = er.growth_history_page(g)
         self.assertEqual(page[0], "Growth and the policy rate")
+
+
+class MacroTrim(unittest.TestCase):
+    def test_trim_drops_bars_before_floor(self):
+        import sys, os
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
+        import fetch_macro_history as f
+        self.assertEqual(sorted(f.trim({"2007-09-24": 1, "2007-09-26": 2}, "2007-09-26")), ["2007-09-26"])
