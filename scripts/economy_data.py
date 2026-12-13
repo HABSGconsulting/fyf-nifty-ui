@@ -65,7 +65,8 @@ def macro_entry(ind, today):
     age = (today - date.fromisoformat(last[0])).days
     return {"value": round(last[1], f.get("decimals", 2)), "asof": last[0], "unit": ind["unit"],
             "chg_1m": change(rows, last, 30, kind), "chg_1y": change(rows, last, 365, kind),
-            "chg_kind": kind, "stale": age > STALE_DAYS["Daily"]}
+            "chg_kind": kind, "stale": age > STALE_DAYS["Daily"], "decimals": f.get("decimals", 2),
+            "spark": [round(v, 4) for _, v in rows[-63:]]}
 
 
 def repo_entry(ind, today):
@@ -85,10 +86,84 @@ def repo_entry(ind, today):
     last = rows[-1]
     prev = rows[-2][1] if len(rows) > 1 else None
     out = {"value": last[1], "asof": last[0], "unit": ind["unit"], "last_move_pp": round(last[1] - prev, 2) if prev is not None else None,
-           "chg_kind": "pp", "stale": False}
+           "chg_kind": "pp", "stale": False, "decimals": 2}
     if "verify" in last[2].lower():
         out["note"] = "Awaiting verification against the RBI press release"
         out["note_key"] = "verify"
+    return out
+
+
+def month_end(key):
+    y, m = int(key[:4]), int(key[5:7])
+    nxt = date(y + (m == 12), m % 12 + 1, 1)
+    return date.fromordinal(nxt.toordinal() - 1).isoformat()
+
+
+def amfi_field(rec, field):
+    t, g = rec["total"], rec["groups"]
+    if field == "aum":
+        return t["aum_cr"] / 1e5
+    if field == "folios":
+        return t["folios"] / 1e7
+    if field == "equity_net":
+        return g["equity"]["net_cr"] if "equity" in g else None
+    return None
+
+
+def amfi_entry(ind, today):
+    path = os.path.join(ROOT, "data", "economy", "amfi_monthly.json")
+    if not os.path.isfile(path):
+        return None
+    store = json.load(open(path, encoding="utf-8"))
+    f = ind["feed"]
+    series = [(k, amfi_field(v, f["field"])) for k, v in sorted(store.items())]
+    series = [(k, v) for k, v in series if v is not None]
+    if not series:
+        return None
+    key, val = series[-1]
+    prev = series[-2][1] if len(series) > 1 else None
+    yago_key = f"{int(key[:4]) - 1}-{key[5:]}"
+    yago = dict(series).get(yago_key)
+    kind = f.get("change", "pct")
+
+    def delta(a, b):
+        if a is None or b is None or (kind == "pct" and not b):
+            return None
+        return round(a - b, 2) if kind == "abs" else round((a / b - 1) * 100, 2)
+    out = {"value": round(val, f.get("decimals", 2)), "asof": month_end(key), "chg_1m": delta(val, prev), "chg_1y": delta(val, yago),
+           "chg_kind": kind, "decimals": f.get("decimals", 2), "spark": [round(v, 4) for _, v in series[-24:]],
+           "stale": (today - date.fromisoformat(month_end(key))).days > STALE_DAYS["Monthly"] + 20}
+    if f["field"] == "equity_net":
+        g = store[key]["groups"]
+        out["breakdown"] = {"equity": g.get("equity", {}).get("net_cr"), "debt": g.get("debt", {}).get("net_cr"),
+                            "hybrid": g.get("hybrid", {}).get("net_cr"),
+                            "other": sum((g.get(x, {}).get("net_cr") or 0) for x in ("solution", "other"))}
+        out["breakdown"] = {k: v for k, v in out["breakdown"].items() if v is not None}
+    return out
+
+
+def liquidity_entry(ind, today):
+    path = os.path.join(ROOT, "data", "economy", "liquidity.csv")
+    if not os.path.isfile(path):
+        return None
+    rows = []
+    with open(path, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            try:
+                rows.append((r["date"], -float(r["net_injection_cr"]) / 1e5))      # surplus (+) = cash absorbed by the RBI
+            except (KeyError, ValueError):
+                pass
+    rows.sort()
+    if not rows:
+        return None
+    last = rows[-1]
+    out = {"value": round(last[1], 2), "asof": last[0], "decimals": 2, "chg_kind": "abs", "chg_1m": None, "chg_1y": None,
+           "stale": (today - date.fromisoformat(last[0])).days > STALE_DAYS["Daily"]}
+    ref = nearest_on_or_before(rows, shift_days(last[0], 30))
+    if ref and ref[0] != last[0]:
+        out["chg_1m"] = round(last[1] - ref[1], 2)
+    if len(rows) >= 3:
+        out["spark"] = [round(v, 3) for _, v in rows[-63:]]
     return out
 
 
@@ -99,7 +174,8 @@ def build(today=None):
     for k, ind in reg["indicators"].items():
         kind = ind["feed"]["kind"]
         try:
-            e = macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate" else None
+            e = (macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate"
+                 else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
         except Exception as ex:                      # one bad file must not block the rest
             print(f"{k}: skipped ({type(ex).__name__}: {ex})", file=sys.stderr)
             e = None

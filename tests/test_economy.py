@@ -37,8 +37,26 @@ class Registry(unittest.TestCase):
 
     def test_page_renders_a_tile_per_indicator(self):
         body = be.render(self.reg, self.titles)
-        self.assertEqual(body.count('class="econ-tile"'), len(self.reg["indicators"]))
+        self.assertEqual(body.count('class="econ-card"'), len(self.reg["indicators"]))
         self.assertIn("Education, not advice", body)
+
+    def test_face_of_the_page_has_no_guide_links_or_outbound_links(self):
+        body = be.render(self.reg, self.titles)
+        face = body.split('<script type="application/json"')[0]
+        face = face.split('<aside class="econ-drawer"')[0]
+        self.assertNotIn('href="/guides/', face)           # guides are reached only through the drawer
+        self.assertNotIn("http", face.replace("</", ""))     # and no card sends the reader off the site
+        self.assertIn('class="econ-cue"', face)
+
+    def test_drawer_content_carries_every_guide_and_text(self):
+        body = be.render(self.reg, self.titles)
+        import re
+        c = json.loads(re.search(r'id="econContent">(.*?)</script>', body, re.S).group(1).replace("<\\/", "</"))
+        for k, i in self.reg["indicators"].items():
+            self.assertEqual(len(c["inds"][k]["guides"]), len(i["guides"]))
+            for f in ("mechanism", "prompt", "caution", "what"):
+                self.assertTrue(c["inds"][k][f], (k, f))
+        self.assertTrue(c["method"]["guides"])
 
 
 class Hindi(unittest.TestCase):
@@ -57,8 +75,8 @@ class Hindi(unittest.TestCase):
 
     def test_hindi_page_links_hindi_guides_and_has_no_english_prose(self):
         body = be.render(self.reg, be.guide_titles("hi"), self.hi, "hi")
-        self.assertEqual(body.count('class="econ-tile"'), len(self.reg["indicators"]))
-        self.assertIn('href="/hi/guides/', body)
+        self.assertEqual(body.count('class="econ-card"'), len(self.reg["indicators"]))
+        self.assertIn('/hi/guides/', body)
         self.assertNotIn('href="/guides/', body)
         for phrase in ("Education, not advice", "Read the guide", "How to read this tile", "Watch for"):
             self.assertNotIn(phrase, body)
@@ -67,9 +85,9 @@ class Hindi(unittest.TestCase):
         for slug in self.hi.get("title_overrides", {}):
             self.assertIn(slug, be.guide_titles("hi"))
 
-    def test_units_travel_with_the_tile_for_the_script(self):
+    def test_units_travel_in_the_content_json_for_the_script(self):
         body = be.render(self.reg, be.guide_titles("hi"), self.hi, "hi")
-        self.assertIn('data-unit="₹ प्रति अमेरिकी डॉलर"', body)
+        self.assertIn("₹ प्रति अमेरिकी डॉलर", body)
 
 
 class Data(unittest.TestCase):
@@ -87,7 +105,7 @@ class Data(unittest.TestCase):
         out = ed.build(date(2026, 12, 12))
         for k, v in out["indicators"].items():
             self.assertIsInstance(v["value"], float)
-            self.assertIn(self.reg_kind(k), ("macro_csv", "repo_rate"))
+            self.assertIn(self.reg_kind(k), ("macro_csv", "repo_rate", "amfi", "rbi_mmo"))
 
     def reg_kind(self, k):
         return json.load(open(ed.REG, encoding="utf-8"))["indicators"][k]["feed"]["kind"]

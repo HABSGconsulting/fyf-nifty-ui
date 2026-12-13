@@ -8,7 +8,7 @@ on:
         description: 'probe = reachability table; explore = page structure of candidate sources'
         default: 'explore'
         type: choice
-        options: ['probe', 'explore', 'explore2']
+        options: ['probe', 'explore', 'explore2', 'feeds']
 
 permissions:
   contents: read
@@ -23,4 +23,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests pypdf
-      - run: python scripts/economy_${{ github.event.inputs.mode || 'probe' }}.py
+      - name: Run
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "feeds" ]; then
+            python scripts/economy_feeds.py amfi --months 2 --dry
+            python scripts/economy_feeds.py rbi --dry
+          else
+            python scripts/economy_${{ github.event.inputs.mode || 'probe' }}.py
+          fi
