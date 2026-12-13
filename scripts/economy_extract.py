@@ -194,14 +194,14 @@ def verify(item, target, page, held_period=None, today=None, requested=None):
     return True, checks
 
 
-def ask(models, key, prompt):
+def ask(models, key, prompt, search=True):
     last = ""
     for model in models:
         for attempt in range(2):
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                                   headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                                  json={"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
+                                  json={"contents": [{"parts": [{"text": prompt}]}], **({"tools": [{"google_search": {}}]} if search else {}),
                                         "generationConfig": {"temperature": 0}}, timeout=120)
             except Exception as e:
                 last = type(e).__name__; time.sleep(3); continue
@@ -283,6 +283,135 @@ def run_backfill(ids, key, models, session, dry):
     return 0
 
 
+SOURCES = os.path.join(os.path.dirname(OUT), "sources.json")
+
+DISCOVER = """Today is {today}. Use Google Search to find where {what} is published as a MONTH-BY-MONTH series.
+Give up to 3 official URLs (pages, tables or PDFs) that show several months at once, or the monthly release page. Use ONLY these official sites: pib.gov.in, mospi.gov.in, rbi.org.in, gst.gov.in, amfiindia.com, nsdl.co.in, cdslindia.com.
+Reply with ONE JSON object and nothing else: {{"urls": ["<url>", "<url>"]}}. If you cannot find any, reply {{"urls": []}}."""
+
+READ = """Below is the text of an official page. For each period listed, find the figure for: {what}.
+Periods wanted (YYYY-MM): {periods}
+Use ONLY numbers that appear in the text. Skip a period if it is not in the text.
+Reply with ONE JSON array and nothing else: [{{"period": "YYYY-MM", "value": <number in {unit}>, "quote": "<the line or sentence copied word for word from the text that holds the number>"}}]
+TEXT:
+{text}"""
+
+
+def parse_model_list(text):
+    m = re.search(r"\[.*\]", text or "", re.S)
+    if not m:
+        return []
+    try:
+        v = json.loads(m.group(0))
+    except ValueError:
+        return []
+    return [x for x in v if isinstance(x, dict)]
+
+
+def load_sources():
+    try:
+        return json.load(open(SOURCES, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def run_discover(ids, key, models, session, dry):
+    """Stage 1 (paid, Search): find where each series is published. Done once per indicator; the URLs are saved."""
+    found = load_sources()
+    for i in ids:
+        if found.get(i):
+            print(f"  {i}: sources already saved"); continue
+        model, text, raw = ask(models, key, DISCOVER.format(today=date.today().isoformat(), what=TARGETS[i]["what"]))
+        item = parse_model_json(text) if model else None
+        urls = []
+        for u in (item or {}).get("urls", []):
+            u = pib_url(u)
+            try:
+                ok = domain_ok(u) and len(page_text(session, u) or "") > 500
+            except Exception:
+                ok = False
+            print(f"  {i}: {u} {'kept' if ok else 'dropped (not official or not fetchable)'}")
+            if ok:
+                urls.append(u)
+        if urls:
+            found[i] = urls
+    if not dry:
+        os.makedirs(os.path.dirname(SOURCES), exist_ok=True)
+        json.dump(found, open(SOURCES, "w", encoding="utf-8"), indent=1)
+    print(f"discover: sources for {len([k for k in found if found[k]])} indicator(s)")
+    return 0
+
+
+def free_keys():
+    """Free-tier keys, in order. The reader never uses the paid key."""
+    return [k for k in (os.environ.get("GEMINI_API_KEY_FREE_1", ""), os.environ.get("GEMINI_API_KEY_FREE_2", "")) if k]
+
+
+def ask_free(models, keys, prompt):
+    """Try each free key in turn; move to the next when one is out of quota or refused. Never prints a key."""
+    last = "no free key set"
+    for n, k in enumerate(keys, 1):
+        model, text, raw = ask(models, k, prompt, search=False)
+        if model:
+            return model, text, raw
+        last = f"free key {n}: {text[:80]}"
+    return None, last, None
+
+
+def run_direct(ids, key, session, dry):
+    """Stage 2 (free model, no Search): fetch each saved page ourselves and have the model read the wanted months from it.
+    Every figure still passes verify(): official domain, quote on the fetched page, number in the quote, exact period."""
+    from gemini_models import models_for
+    readers = models_for("reader")
+    keys = free_keys()
+    if not keys:
+        print("direct read: no free key set (GEMINI_API_KEY_FREE_1 / _2); nothing read. The paid key is not used for this step.")
+        return 0
+    src = load_sources()
+    rows, left = [], 0
+    for i in ids:
+        t = TARGETS[i]
+        want = [p for p in backfill_periods(i, date.today()) if p not in held_periods(i)]
+        if not want:
+            continue
+        got = set()
+        for url in src.get(i, []):
+            try:
+                page = page_text(session, url)
+            except Exception:
+                page = None
+            if not page:
+                print(f"  {i}: could not fetch {url}"); continue
+            need = [p for p in want if p not in got]
+            if not need:
+                break
+            model, text, raw = ask_free(readers, keys, READ.format(what=t["what"], unit=t["unit"], periods=", ".join(need), text=page[:200000]))
+            if not model:
+                print(f"  {i}: reader gave no answer ({text[:80]})"); continue
+            for item in parse_model_list(text):
+                p = str(item.get("period", ""))
+                if p not in need or p in got:
+                    continue
+                item = {**item, "source_url": url}
+                ok, checks = verify(item, t, page, None, None, requested=p)
+                print(f"  {i} {p}: {item.get('value')}  {'OK' if ok else 'not stored (' + checks[-1] + ')'}")
+                if ok:
+                    got.add(p)
+                    rows.append({"indicator": i, "period": p, "value": item["value"], "unit": t["unit"], "source_url": url, "quote": str(item["quote"])[:400],
+                                 "checks": "; ".join(checks), "model": model, "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "parser": PARSER})
+        left += len([p for p in want if p not in got])
+    if rows and not dry:
+        os.makedirs(os.path.dirname(OUT), exist_ok=True)
+        new = not os.path.isfile(OUT)
+        with open(OUT, "a", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=FIELDS)
+            if new:
+                w.writeheader()
+            w.writerows(rows)
+    print(f"direct read: stored {len(rows)}, still missing {left} (the search fallback is run with --backfill --search)")
+    return 0
+
+
 def main(argv=None):
     a = argv if argv is not None else sys.argv[1:]
     dry = "--dry" in a
@@ -300,6 +429,10 @@ def main(argv=None):
         print("model check skipped:", type(e).__name__)
     s = requests.Session(); s.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"})
     rows = []
+    if "--discover" in a:
+        return run_discover(ids, key, models, s, dry)
+    if backfill and "--search" not in a:                       # default: saved URLs + free reader, no Search
+        return run_direct(ids, key, s, dry)
     if backfill:
         return run_backfill(ids, key, models, s, dry)
     for i in ids:
