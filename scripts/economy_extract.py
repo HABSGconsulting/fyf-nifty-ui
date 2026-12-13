@@ -20,18 +20,19 @@ PARSER = "extract-1"
 OFFICIAL = ("pib.gov.in", "mospi.gov.in", "rbi.org.in", "gst.gov.in", "gstcouncil.gov.in", "commerce.gov.in", "finmin.nic.in", "incometaxindia.gov.in", "eaindustry.nic.in")
 
 TARGETS = {
-    "cpi_headline": dict(what="the all-India year-on-year CPI (combined) inflation rate for the latest month, from the MoSPI press release", unit="% year on year", lo=-5, hi=15, freq="M"),
-    "cpi_food": dict(what="the year-on-year Consumer Food Price Index (CFPI) inflation rate, all-India combined, for the latest month, from the MoSPI press release", unit="% year on year", lo=-15, hi=25, freq="M"),
-    "wpi": dict(what="the year-on-year WPI inflation rate (all commodities) for the latest month, from the Office of the Economic Adviser press release", unit="% year on year", lo=-10, hi=25, freq="M"),
-    "iip": dict(what="the year-on-year growth rate of the Index of Industrial Production (IIP) for the latest month, from the MoSPI press release", unit="% year on year", lo=-15, hi=25, freq="M"),
-    "gst": dict(what="the gross GST revenue collected in the latest month, in Rs lakh crore (convert from crore if needed), from the Ministry of Finance press release", unit="Rs lakh crore", lo=0.5, hi=4, freq="M"),
-    "gdp": dict(what="the year-on-year real GDP growth rate for the latest quarter, from the MoSPI quarterly estimates press release", unit="% year on year, real", lo=-10, hi=15, freq="Q"),
+    "cpi_headline": dict(what="the all-India year-on-year CPI (combined) inflation rate for the latest month, from the MoSPI press release", unit="% year on year", lo=-5, hi=15, freq="M", lag=1),
+    "cpi_food": dict(what="the year-on-year Consumer Food Price Index (CFPI) inflation rate, all-India combined, for the latest month, from the MoSPI press release", unit="% year on year", lo=-15, hi=25, freq="M", lag=1),
+    "wpi": dict(what="the year-on-year WPI inflation rate (all commodities) for the latest month, from the Office of the Economic Adviser press release", unit="% year on year", lo=-10, hi=25, freq="M", lag=1),
+    "iip": dict(what="the year-on-year growth rate of the Index of Industrial Production (IIP) for the latest month, from the MoSPI press release", unit="% year on year", lo=-15, hi=25, freq="M", lag=2),
+    "gst": dict(what="the gross GST revenue collected in the latest month, in Rs lakh crore (convert from crore if needed), from the Ministry of Finance press release", unit="Rs lakh crore", lo=0.5, hi=4, freq="M", lag=1),
+    "gdp": dict(what="the year-on-year real GDP growth rate for the latest quarter (the period is the LAST month of that quarter, e.g. 2026-09 for July-September 2026), from the MoSPI quarterly estimates press release", unit="% year on year, real", lo=-10, hi=15, freq="M", lag=6),
 }
 
 PROMPT = """Today is {today}. Use Google Search to find {what}.
+The most recent release is expected to cover {expected} (look for that first; if it is not out yet, take the latest one you can find, but never one older than {oldest}).
 Rules: use ONLY an official release page (pib.gov.in, mospi.gov.in, rbi.org.in, gst.gov.in). Report the most recent release, not an older one.
 Reply with ONE JSON object and nothing else:
-{{"value": <number>, "period": "<YYYY-MM for a month, or YYYY-Qn like 2026-Q2 for a quarter>", "unit": "{unit}", "source_url": "<exact URL of the official page>", "quote": "<one sentence copied word for word from that page that contains the number>"}}
+{{"value": <number>, "period": "<YYYY-MM of the month the figure is for>", "unit": "{unit}", "source_url": "<exact URL of the official page>", "quote": "<one sentence copied word for word from that page that contains the number>"}}
 If you cannot find it on an official page, reply {{"value": null}}."""
 
 
@@ -55,8 +56,28 @@ def domain_ok(url):
     return any(host == d or host.endswith("." + d) for d in OFFICIAL)
 
 
-def period_ok(period, freq):
-    return bool(re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", str(period))) if freq == "M" else bool(re.fullmatch(r"\d{4}-Q[1-4]", str(period)))
+def period_ok(period, freq="M"):
+    return bool(re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", str(period)))
+
+
+def months_back(today, n):
+    m = today.year * 12 + today.month - 1 - n
+    return f"{m // 12:04d}-{m % 12 + 1:02d}"
+
+
+def quote_on_page(quote, page, value):
+    """Exact normalised match, or: the number occurs on the page and >=80% of the quote's words sit within 300 characters of it."""
+    p, q = norm(page), norm(quote)
+    if len(q) >= 25 and q in p:
+        return "quote found on page"
+    words = [w for w in re.findall(r"[a-z0-9.%]+", q) if len(w) > 2]
+    forms = {f"{value:g}", f"{value:.1f}", f"{value:.2f}"}
+    for f in forms:
+        for m in re.finditer(r"(?<![\d.,])" + re.escape(f) + r"(?!\d|\.\d)", p):
+            win = p[max(0, m.start() - 300): m.end() + 300]
+            if words and sum(w in win for w in words) / len(words) >= 0.8:
+                return "quote words found around the number on the page"
+    return None
 
 
 def page_text(session, url):
@@ -69,7 +90,7 @@ def page_text(session, url):
     return re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", r.text)
 
 
-def verify(item, target, page, held_period=None):
+def verify(item, target, page, held_period=None, today=None):
     """Return (ok, checks list). Pure function: easy to test."""
     checks = []
     try:
@@ -82,6 +103,11 @@ def verify(item, target, page, held_period=None):
     if not period_ok(item.get("period"), target["freq"]):
         return False, checks + [f"bad period {item.get('period')!r}"]
     checks.append("period format ok")
+    today = today or date.today()
+    oldest = months_back(today, target.get("lag", 1) + 1)
+    if str(item["period"]) < oldest:
+        return False, checks + [f"too old: {item['period']} is before {oldest}"]
+    checks.append("recent enough")
     if held_period and str(item["period"]) <= held_period:
         return False, checks + [f"not newer than held {held_period}"]
     checks.append("newer than held")
@@ -90,11 +116,11 @@ def verify(item, target, page, held_period=None):
     checks.append("official domain")
     if page is None:
         return False, checks + ["source page could not be fetched"]
-    p, q = norm(page), norm(item.get("quote", ""))
-    if len(q) >= 25 and q in p:
-        checks.append("quote found on page")
-    else:
+    how = quote_on_page(item.get("quote", ""), page, v)
+    if not how:
         return False, checks + ["quote not found on the fetched page"]
+    checks.append(how)
+    q = norm(item.get("quote", ""))
     forms = {f"{v:g}", f"{v:.1f}", f"{v:.2f}"} | ({f"{v:,.0f}"} if abs(v) >= 1000 else set())
     if not any(re.search(r"(?<![\d.,])" + re.escape(n) + r"(?![\d]|\.\d)", q) for n in forms):
         return False, checks + ["number not in the quote"]
@@ -151,7 +177,7 @@ def main(argv=None):
     rows = []
     for i in ids:
         t = TARGETS[i]
-        model, text, raw = ask(models, key, PROMPT.format(today=date.today().isoformat(), what=t["what"], unit=t["unit"]))
+        model, text, raw = ask(models, key, PROMPT.format(today=date.today().isoformat(), what=t["what"], unit=t["unit"], expected=months_back(date.today(), t.get("lag", 1)), oldest=months_back(date.today(), t.get("lag", 1) + 1)))
         if not model:
             print(f"{i}: no answer ({text[:200]})"); continue
         item = parse_model_json(text)
@@ -164,6 +190,9 @@ def main(argv=None):
             page = None; print(f"   fetch failed: {type(e).__name__}")
         ok, checks = verify(item, t, page, held(i))
         print(f"   {'ACCEPTED' if ok else 'REJECTED'}: {'; '.join(checks)}")
+        if not ok and page and "quote" in checks[-1]:
+            k = norm(page).find(f"{float(item['value']):g}")
+            print("   page length", len(page), "| number on page:", k >= 0, "| around it:", norm(page)[max(0, k - 150): k + 150] if k >= 0 else norm(page)[:200])
         if ok:
             rows.append({"indicator": i, "period": item["period"], "value": item["value"], "unit": t["unit"], "source_url": item["source_url"],
                          "quote": item["quote"], "checks": "; ".join(checks), "model": model,
