@@ -19,6 +19,8 @@ def load(path=PATH):
 
 def tier_for(role, cfg):
     r = cfg["roles"][role]
+    if r.get("paid_only_reason"):                       # e.g. Search grounding: only the paid tier has it
+        return "paid"
     return "paid" if cfg.get("use_paid_key") and r.get("key_policy") == "paid" else "free"
 
 
