@@ -79,6 +79,50 @@ EXTRA_CSS = """
 """
 
 
+def growth_history_page(g):
+    """Long history of real GDP growth, investment and consumption beside the repo rate in force at each quarter end.
+    Built from data/economy/nas_quarterly.csv (MoSPI API); returns None until at least eight quarters are stored."""
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import economy_nas_feed as nf
+    import economy_data as ed
+    rows = nf.load()
+    gdp = nf.combined_yoy(rows, "Gross Domestic Product") if rows else []
+    if len(gdp) < 8:
+        return None
+    gf = dict(nf.combined_yoy(rows, "Gross Fixed Capital Formation"))
+    pf = dict(nf.combined_yoy(rows, "Private Final Consumption Expenditure"))
+    repo = []
+    path = os.path.join(ROOT, "config", "repo_rate_history.csv")
+    if os.path.isfile(path):
+        import csv
+        repo = [(r["effective_date"], float(r["repo_rate_pct"])) for r in csv.DictReader(open(path, encoding="utf-8"))]
+    xs = [int(p[:4]) + (int(p[5:]) - 1) / 12 for p, _ in gdp]
+    gv = [v for _, v in gdp]
+    rv = [ed.repo_on(repo, p + "-28") for p, _ in gdp] if repo else []
+    first, last = gdp[0][0], gdp[-1][0]
+    ticks = [(x, p[:4]) for x, (p, _) in zip(xs, gdp) if p[5:] == "03" and int(p[:4]) % 2 == 0]
+    c1 = [{"pts": list(zip(xs, gv)), "color": K.TEAL, "width": 1.8}]
+    if rv and None not in rv:
+        c1.append({"pts": list(zip(xs, rv)), "color": K.AMBER, "width": 1.6, "dash": "4 3"})
+    fig1 = K.fig(K.line_chart(c1, h=150, yfmt=lambda v: f"{v:.0f}%", xticks=ticks, zero=True), "Teal: real GDP growth over the same quarter a year earlier. Amber dashes: repo rate in force at the quarter end.")
+    common = [p for p, _ in gdp if p in gf and p in pf]
+    c2 = [{"pts": [(int(p[:4]) + (int(p[5:]) - 1) / 12, v) for p, v in gdp], "color": K.TEAL, "width": 1.8},
+          {"pts": [(int(p[:4]) + (int(p[5:]) - 1) / 12, gf[p]) for p in common], "color": K.AMBER, "width": 1.5},
+          {"pts": [(int(p[:4]) + (int(p[5:]) - 1) / 12, pf[p]) for p in common], "color": "#6B7F78", "width": 1.5, "dash": "2 2"}]
+    fig2 = K.fig(K.line_chart(c2, h=150, yfmt=lambda v: f"{v:.0f}%", xticks=ticks, zero=True), "Teal: GDP. Amber: investment (gross fixed capital formation). Grey dots: household consumption. All real, year on year.")
+    last4 = [p for p, _ in gdp][-4:]
+    tr = [(K.dstr(p + "-28", "M y"), f"{dict(gdp)[p]:.1f}%", f"{gf[p]:.1f}%" if p in gf else "–", f"{pf[p]:.1f}%" if p in pf else "–",
+           f"{ed.repo_on(repo, p + '-28'):.2f}%" if repo and ed.repo_on(repo, p + "-28") is not None else "–") for p in last4]
+    lo = min(gdp, key=lambda t: t[1]); hi = max(gdp, key=lambda t: t[1])
+    inner = ('<div class="kick">Growth over time</div><h1>Growth and the policy rate</h1>'
+             f'<p class="lead">Real GDP growth for {len(gdp)} quarters, {K.dstr(first + "-28", "M y")} to {K.dstr(last + "-28", "M y")}, beside the repo rate in force at each quarter end.</p>'
+             + fig1 + fig2 + '<h2>The latest four quarters</h2>'
+             + K.table(["Quarter ended", "GDP", "Investment", "Consumption", "Repo rate"], tr, right=(1, 2, 3, 4))
+             + f'<p class="note">Lowest quarter: {K.dstr(lo[0] + "-28", "M y")} at {lo[1]:.1f}%; highest: {K.dstr(hi[0] + "-28", "M y")} at {hi[1]:.1f}%. Growth is computed inside one base year (2011-12 up to 2022-23, then the new 2022-23 base), never across the two, so a break in method can sit at the join. Early estimates are revised.</p>'
+             + K.insight("How fast the economy, investment and household spending grew each quarter, set beside the repo rate at the time.", "Growth and interest rates move together and apart at different times; looking across many years shows how often each has happened.", "Two lines side by side show what occurred, not that one caused the other."))
+    return ("Growth and the policy rate", "Growth and the policy rate", inner, K.more(g["reading-gdp-growth"]["title"], g["reading-gdp-growth"]["url_en"]))
+
+
 def build(now=None):
     ind = J("public", "economy", "data.json")["indicators"]
     cfg = J("config", "economy_indicators.json")["indicators"]
@@ -124,6 +168,10 @@ def build(now=None):
         first_guide = next(s for s in cfg[keys[0]]["guides"] if s in g)
         ins = K.insight(*INSIGHTS[title]) if title in INSIGHTS else ""
         pages.append((title, title, f'<div class="kick">{K.e(kick)}</div><h1>{K.e(title)}</h1><p class="lead">{K.e(lead)}</p>' + body + ins, K.more(g[first_guide]["title"], g[first_guide]["url_en"])))
+
+    gp = growth_history_page(g)
+    if gp:
+        pages.append(gp)
 
     picks = ["inflation-rates-growth-dials", "macro-data-and-long-term-plans", "base-effects"]
     gh = ""

@@ -23,3 +23,25 @@ class Nas(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GrowthPage(unittest.TestCase):
+    def test_page_skipped_without_data_and_built_with_it(self):
+        import sys, os
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts", "report"))
+        import economy_report as er
+        g = {"reading-gdp-growth": {"title": "T", "url_en": "https://x/"}}
+        n.load = lambda: []
+        self.assertIsNone(er.growth_history_page(g))
+        rows = []
+        for ind in ("Gross Domestic Product", "Gross Fixed Capital Formation", "Private Final Consumption Expenditure"):
+            v = 100.0
+            for y in range(2012, 2016):
+                for m in ("06", "09", "12", "03"):
+                    yy = y if m != "03" else y + 1
+                    v *= 1.02
+                    rows.append({"base_year": "2011-12", "period": f"{yy}-{m}", "indicator": ind, "current_price": v, "constant_price": v})
+        n.load = lambda: rows
+        page = er.growth_history_page(g)
+        self.assertEqual(page[0], "Growth and the policy rate")
+        self.assertIn("Education", "Education, not advice") 
