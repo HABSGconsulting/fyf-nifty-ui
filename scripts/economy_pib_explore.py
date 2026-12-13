@@ -42,51 +42,50 @@ def listing(h):
     return out
 
 
-def main():
-    u = "https://pib.gov.in/allRel.aspx?reg=3&lang=1"
-    r = s.get(u, timeout=40); h = r.text
-    d, sel = fields(h)
-    print("hidden/inputs:", sorted(k for k in d)[:20])
-    for k, v in sel.items():
-        print("select", k, len(v), "options; selected:", [x[1] for x in v if x[2]][:2], "| sample:", [x[1][:30] for x in v[:4]])
-    ls = listing(h)
-    print("today's blocks:", [(hd[:40], len(it)) for hd, it in ls])
-    if ls and ls[0][1]:
-        print("sample link:", ls[0][1][0])
-    # ministry options of interest
-    for k, v in sel.items():
-        for val, txt, _ in v:
-            if re.search(r"(?i)statistics|finance|reserve|commerce", txt):
-                print("   option", k, repr(val), txt[:60])
-    # postback: pick 12 Dec 2026, ministry of statistics
-    post = dict(d)
-    for k, v in sel.items():                                  # keep every dropdown at its current value first
-        cur = next((val for val, txt, on in v if on), v[0][0] if v else "")
-        post[k] = cur
-    print("buttons:", re.findall(r'(?is)<input[^>]+type="(?:submit|button|image)"[^>]*name="([^"]+)"', h)[:6])
-    for k, v in sel.items():
-        lk = k.lower()
-        if "ministry" in lk:
-            pick = next((val for val, txt, _ in v if re.search(r"(?i)statistics", txt)), None)
-            if pick is not None: post[k] = pick
-        elif "day" in lk:
-            post[k] = "12"
-        elif "month" in lk:
-            post[k] = "12"
-        elif "year" in lk:
-            post[k] = "2026"
-    print("posting fields:", {k: v[:20] for k, v in post.items() if k in sel})
-    post["__EVENTTARGET"] = "ctl00$ContentPlaceHolder1$ddlday"
-    post["__EVENTARGUMENT"] = ""
+from concurrent.futures import ThreadPoolExecutor
+
+
+def fetch(prid):
     try:
-        r2 = s.post(u, data=post, timeout=60)
-        ls2 = listing(r2.text)
-        print("after postback:", r2.status_code, [(hd[:50], len(it)) for hd, it in ls2])
-        for hd, it in ls2:
-            for l, t in it[:6]:
-                print("   ", hd[:30], "|", t[:110], l[:70])
-    except Exception as e:
-        print("postback failed", type(e).__name__)
+        r = s.get(f"https://pib.gov.in/PressReleasePage.aspx?PRID={prid}", timeout=30)
+    except Exception:
+        return prid, None
+    if r.status_code != 200:
+        return prid, None
+    h = r.text
+    t = re.search(r'(?is)<title>(.*?)</title>', h)
+    ttl = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t.group(1))).strip() if t else ""
+    mn = re.search(r'(?is)<h3[^>]*>(.*?)</h3>', h)
+    ministry = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", mn.group(1))).strip() if mn else ""
+    h1 = re.search(r'(?is)<h2[^>]*>(.*?)</h2>', h)
+    title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", h1.group(1))).strip() if h1 else ttl
+    body = re.sub(r"\s+", " ", re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", h))
+    return prid, (ministry, title, body)
+
+
+def main():
+    top = 2348958
+    ids = list(range(top - 900, top + 1))
+    got = []
+    with ThreadPoolExecutor(8) as ex:
+        for prid, res in ex.map(fetch, ids):
+            if res:
+                got.append((prid, *res))
+    print("fetched", len(got), "of", len(ids), "pages")
+    by = {}
+    for prid, mn, t, b in got:
+        by[mn] = by.get(mn, 0) + 1
+    print("ministries:", sorted(by.items(), key=lambda x: -x[1])[:25])
+    hits = [g for g in got if KEYS.search(g[2]) and re.search(r"(?i)statistics|finance|commerce|reserve", g[1] + " " + g[2][:200])]
+    print("key-word matches:", len(hits))
+    for prid, mn, t, b in hits[:25]:
+        print(f"  {prid} | {mn[:40]} | {t[:120]}")
+    shown = 0
+    for prid, mn, t, b in hits:
+        if re.search(r"(?i)consumer price|GST|goods and services tax|industrial production|merchandise", t) and shown < 4:
+            shown += 1
+            i = b.lower().find("posted on")
+            print(f"\n## {prid} {t[:100]}\n{b[max(i,0):max(i,0)+1500]}")
     return 0
 
 
