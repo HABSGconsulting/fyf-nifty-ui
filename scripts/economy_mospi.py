@@ -38,18 +38,34 @@ def main():
                     params = [x.get("name") for x in op.get("parameters", [])]
                     print("  ", m.upper(), p, "body:", json.dumps(body)[:300], "params:", params)
             break
+    # 1b. the Swagger page the manual points to
+    for path in ("/api", "/api/", "/api/docs", "/api/api-docs", "/api/swagger-ui-init.js", "/api/swagger.json", "/api/docs.json"):
+        try:
+            r = s.get(BASE + path, timeout=30)
+        except Exception as e:
+            print(path, type(e).__name__); continue
+        t = r.text
+        print(path, r.status_code, r.headers.get("content-type", "")[:30], len(t))
+        if "login" in t.lower() or '"paths"' in t:
+            for m in re.finditer(r'(?i)"(/[^"]*login[^"]*|/[^"]*signup[^"]*)"', t):
+                print("   endpoint:", m.group(1))
+        print("   srcs:", re.findall(r'(?i)(?:src|href)="([^"]+)"', t)[:8])
     # 2. login
     token = None
-    for body in ({"username": USER, "password": PW}, {"email": USER, "password": PW}):
+    paths = ["/api/login", "/api/users/login", "/api/user/login", "/api/auth/login", "/api/users/userlogin", "/api/users/signin"]
+    combos = [(pp, body) for pp in paths for body in ({"username": USER, "password": PW}, {"email": USER, "password": PW})]
+    for pp, body in combos:
         try:
-            r = s.post(BASE + "/api/login", json=body, timeout=30)
+            r = s.post(BASE + pp, json=body, timeout=30)
         except Exception as e:
             print("login", type(e).__name__); continue
+        if r.status_code == 404:
+            print(pp, "404"); continue
         try:
             j = r.json()
         except Exception:
             j = {}
-        print("login with", list(body)[0], "→ HTTP", r.status_code, "| msg:", clean(j.get("msg")), "| statusCode:", j.get("statusCode"))
+        print("login", pp, "with", list(body)[0], "→ HTTP", r.status_code, "| msg:", clean(j.get("msg")), "| statusCode:", j.get("statusCode"))
         tok = ((j.get("response") or {}).get("token")) if isinstance(j, dict) else None
         if tok:
             token = tok; print("token received, length", len(tok)); break
