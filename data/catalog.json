@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-13T07:00Z",
+ "generated": "2026-12-13T08:36Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -253,10 +253,10 @@
    "unit": "% or Rs lakh crore",
    "provenance": "per row: source_url, quote, checks, model, fetched_at, parser",
    "present": true,
-   "bytes": 26646,
+   "bytes": 26986,
    "first": "2025-06",
    "last": "2026-11",
-   "rows": 67
+   "rows": 68
   }
  ]
 }
