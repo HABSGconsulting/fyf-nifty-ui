@@ -136,7 +136,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "Each month the statistics office prices a fixed basket of goods and services and compares its cost with the same month a year earlier. Because the comparison is with last year, a price jump or fall twelve months ago changes today's figure even if prices were flat since.",
+   "prompt": "When the headline number changes, do you check whether prices moved this month, or whether last year's base moved?"
   },
   "cpi_core": {
    "priority": "must",
@@ -155,7 +157,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "Food and fuel prices swing with weather and global oil. Removing them leaves items whose prices change more slowly, so the remaining figure moves less from month to month.",
+   "prompt": "If food drove most of this month's change, does the core figure tell the same story or a different one?"
   },
   "cpi_food": {
    "priority": "can",
@@ -175,7 +179,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "Food has a large weight in the Indian CPI basket, so a handful of items such as vegetables can move the headline. Their prices follow harvests and the monsoon, and often reverse within a few months.",
+   "prompt": "Is the change spread across many food items, or driven by one or two that tend to reverse?"
   },
   "wpi": {
    "priority": "must",
@@ -194,7 +200,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "WPI tracks prices charged by producers and wholesalers, including raw materials and fuel. These costs reach retail prices later, partly or not at all, which is why WPI and CPI can differ for months.",
+   "prompt": "When wholesale and retail inflation move apart, which basket does your own spending resemble?"
   },
   "gdp": {
    "priority": "must",
@@ -216,7 +224,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "GDP adds up the value of all final goods and services produced. The real figure removes price change, so growth reflects higher volumes rather than higher prices. Comparing a quarter with the same quarter a year earlier removes seasonal patterns.",
+   "prompt": "Is the figure you are reading real or nominal, and compared with which period?"
   },
   "iip": {
    "priority": "must",
@@ -236,7 +246,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "IIP compares the physical output of a fixed set of factories, mines and power plants with a base year, then reports the change from a year earlier. It measures volumes, not value.",
+   "prompt": "Does the change persist across several months, or is it one month shifted by festival timing?"
   },
   "gst": {
    "priority": "must",
@@ -256,7 +268,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "GST is collected on sales of goods and services, so each month's collection follows the previous month's invoicing. The gross figure counts tax collected before refunds are paid out.",
+   "prompt": "When collections rise, how much comes from higher prices, higher volumes or wider tax coverage?"
   },
   "repo": {
    "priority": "must",
@@ -278,7 +292,9 @@
    ],
    "feed": {
     "kind": "repo_rate"
-   }
+   },
+   "mechanism": "The RBI lends to banks at the repo rate. Banks set loan and deposit rates with reference to it, so a change reaches borrowers and savers over weeks to months, and unevenly across products.",
+   "prompt": "When the policy rate changes, how soon and how fully do the loan or deposit rates you see move with it?"
   },
   "real_repo": {
    "priority": "must",
@@ -302,7 +318,9 @@
      "repo",
      "cpi_headline"
     ]
-   }
+   },
+   "mechanism": "The nominal rate says what a borrower pays; subtracting inflation says what that rate is worth in purchasing power. Because inflation is measured after the fact, the real rate shifts each month even when the policy rate stands still.",
+   "prompt": "Is the real rate you are reading built from past inflation or from expected inflation?"
   },
   "liquidity": {
    "priority": "can",
@@ -310,8 +328,8 @@
    "unit": "₹ lakh crore, surplus (+) or deficit (−)",
    "freq": "Daily",
    "lag": "next day",
-   "what": "Net cash the banking system has placed with, or borrowed from, the RBI.",
-   "caution": "Daily figures swing around tax dates and month ends.",
+   "what": "Net cash banks parked with the RBI (+) or borrowed from it (−) in its daily operations.",
+   "caution": "Daily figures swing around tax dates and month ends. This is the net of the RBI's day-end operations, not the full system balance.",
    "source": {
     "name": "RBI daily operations",
     "url": "https://www.rbi.org.in/"
@@ -321,8 +339,12 @@
     "how-banks-work-crr-slr"
    ],
    "feed": {
-    "kind": "pending"
-   }
+    "kind": "rbi_mmo",
+    "change": "abs",
+    "decimals": 2
+   },
+   "mechanism": "Banks hold cash with the RBI and borrow from it through daily operations. When banks together hold more than they need, the system shows a surplus; when they need more, a deficit. The balance shows up in short-term interest rates.",
+   "prompt": "Is this reading a lasting position, or a swing around month end and tax dates?"
   },
   "gsec10": {
    "priority": "must",
@@ -344,7 +366,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "A bond's price and its yield move in opposite directions. When demand for bonds rises, the price rises and the yield falls. The 10-year yield summarises what lenders currently ask for lending to the government for a decade.",
+   "prompt": "Do you hold bonds or debt funds whose price would move when this yield changes?"
   },
   "curve": {
    "priority": "can",
@@ -364,7 +388,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "The curve joins yields across maturities. A large gap between long and short yields gives a steep curve; a small or negative gap gives a flat or inverted one. The shape describes today's pricing across time, not a path.",
+   "prompt": "Is the slope changing because short yields moved, long yields moved, or both?"
   },
   "credit": {
    "priority": "can",
@@ -383,7 +409,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "Companies pay more than the government to borrow because lenders face repayment risk and lower tradability. The spread is that extra yield. It widens and narrows with how lenders view repayment risk and with cash availability.",
+   "prompt": "Are you comparing bonds of matching maturity, or has the pair of bonds itself changed?"
   },
   "usdinr": {
    "priority": "must",
@@ -406,7 +434,9 @@
     "file": "usdinr.csv",
     "change": "pct",
     "decimals": 2
-   }
+   },
+   "mechanism": "An exchange rate is the price of one currency in another, set by demand and supply: trade, investment flows and RBI operations. A higher USD/INR means each dollar costs more rupees.",
+   "prompt": "Is today's level a new development, or part of a gradual drift over many months?"
   },
   "forex": {
    "priority": "must",
@@ -425,7 +455,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "The RBI holds foreign currency assets, gold and other reserve assets. Their value changes with exchange rates and gold prices, besides the RBI's own purchases and sales.",
+   "prompt": "Did the total change because of actual purchases or sales, or because assets were revalued?"
   },
   "ca": {
    "priority": "can",
@@ -444,7 +476,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "The current account records what the country earns from, and pays for, goods, services, income and transfers with the rest of the world. A deficit means payments exceeded earnings in the period and were financed by capital inflows.",
+   "prompt": "How much of the change comes from oil prices, and how much from underlying trade?"
   },
   "brent": {
    "priority": "can",
@@ -466,7 +500,9 @@
     "file": "brent.csv",
     "change": "pct",
     "decimals": 2
-   }
+   },
+   "mechanism": "Crude oil is priced globally in dollars. India imports most of its oil, so a change in the dollar price, or in USD/INR, changes the rupee cost of those imports.",
+   "prompt": "Is the move in dollar terms, in rupee terms, or both?"
   },
   "us10y": {
    "priority": "can",
@@ -489,7 +525,9 @@
     "file": "us10y.csv",
     "change": "pp",
     "decimals": 2
-   }
+   },
+   "mechanism": "US yields set a global reference for returns on safe lending. When they rise, other markets can face competition for investor funds. The strength of this link changes over time.",
+   "prompt": "Do changes in US yields line up with changes in Indian yields over several months, or only on some days?"
   },
   "dxy": {
    "priority": "can",
@@ -511,7 +549,9 @@
     "file": "dxy.csv",
     "change": "pct",
     "decimals": 2
-   }
+   },
+   "mechanism": "The index measures the dollar against six currencies, mainly the euro, yen and pound. A rising index means the dollar bought more of those currencies. The rupee follows its own forces as well.",
+   "prompt": "Is the rupee moving with the dollar index, or on its own?"
   },
   "sip": {
    "priority": "must",
@@ -532,7 +572,9 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "Each month, SIP instalments are collected from investors' bank accounts and invested in schemes. The inflow figure adds up every instalment collected in the month; it does not count new or stopped SIPs.",
+   "prompt": "Is the number of SIP accounts growing, or is the average instalment growing?"
   },
   "aum": {
    "priority": "must",
@@ -551,16 +593,21 @@
     "mf-aum-to-gdp"
    ],
    "feed": {
-    "kind": "pending"
-   }
+    "kind": "amfi",
+    "field": "aum",
+    "change": "pct",
+    "decimals": 2
+   },
+   "mechanism": "AUM is the market value of what funds hold at month end. It rises when investors add money and when holdings rise in price, and falls with withdrawals and price falls.",
+   "prompt": "How much of the change in assets came from new money, and how much from market prices?"
   },
   "category": {
    "priority": "can",
-   "title": "Net flows by category",
+   "title": "Equity net flows (all categories in the insight)",
    "unit": "₹ crore",
    "freq": "Monthly",
    "lag": "with SIP data",
-   "what": "Money in minus money out for equity, debt, hybrid and other fund groups.",
+   "what": "Money put into equity funds minus money taken out in the month. The insight shows debt, hybrid and other groups too.",
    "caution": "Net flow nets redemptions against purchases. A small net figure can hide large two-way flows.",
    "source": {
     "name": "AMFI monthly data",
@@ -570,8 +617,13 @@
     "reading-category-flows"
    ],
    "feed": {
-    "kind": "pending"
-   }
+    "kind": "amfi",
+    "field": "equity_net",
+    "change": "abs",
+    "decimals": 0
+   },
+   "mechanism": "Fund houses report net flows by category: money invested minus money redeemed. Equity, debt and hybrid categories behave differently across market conditions.",
+   "prompt": "Is the net figure small because few people transacted, or because purchases and redemptions were both large?"
   },
   "folios": {
    "priority": "can",
@@ -589,8 +641,13 @@
     "folios-vs-investors"
    ],
    "feed": {
-    "kind": "pending"
-   }
+    "kind": "amfi",
+    "field": "folios",
+    "change": "pct",
+    "decimals": 2
+   },
+   "mechanism": "A folio is an account with a fund house. An investor with several schemes, or with several fund houses, holds several folios, so folios overstate the number of people.",
+   "prompt": "When folio counts rise, does it mean new investors or more accounts per investor?"
   },
   "demat": {
    "priority": "can",
@@ -609,7 +666,15 @@
    ],
    "feed": {
     "kind": "pending"
-   }
+   },
+   "mechanism": "A demat account holds shares and other securities electronically. Several accounts can belong to one person, and many accounts are not used in a given month.",
+   "prompt": "Is an account count the right measure of the participation you want to understand?"
   }
+ },
+ "breakdown": {
+  "equity": "Equity",
+  "debt": "Debt",
+  "hybrid": "Hybrid",
+  "other": "Other schemes"
  }
 }

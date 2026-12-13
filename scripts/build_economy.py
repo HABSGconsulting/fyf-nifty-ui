@@ -1,105 +1,193 @@
 #!/usr/bin/env python3
-"""Render the Economy page (English) from config/economy_indicators.json and the guides' front matter.
+"""Render the Economy page (English and Hindi) in the terminal's pattern: data cards that open a slide-in insight drawer.
 
-Replaces everything between <!-- ECON:START --> and <!-- ECON:END --> in public/economy/index.html
-(on first run: the old placeholder tiles). Idempotent. Fails loudly if a registry guide slug has no guide file,
-so a typo can never ship a dead link.
+  config/economy_indicators.json      structure, sources, guide links, English text
+  config/economy_indicators.hi.json   Hindi text (must pass the Hindi vetting checker)
+The cards carry numbers and a "Read insight" cue only. Guides are reached from inside the drawer, never from the face.
+Everything the drawer needs is embedded as JSON (#econContent); economy.js fills it with the latest numbers from
+/economy/data.json. Replaces everything between <!-- ECON:START --> and <!-- ECON:END --> in
+public/economy/index.html and public/hi/economy/index.html. Fails loudly on a missing guide or missing Hindi text.
+
+FYF_HI_GUIDES_DIR (optional) points at a folder of *.hi.md to take Hindi guide titles from.
 """
 import html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REG = os.path.join(ROOT, "config", "economy_indicators.json")
-PAGE = os.path.join(ROOT, "public", "economy", "index.html")
+REG_HI = os.path.join(ROOT, "config", "economy_indicators.hi.json")
 GUIDES = os.path.join(ROOT, "content", "guides")
 START, END = "<!-- ECON:START -->", "<!-- ECON:END -->"
 e = html.escape
 
+UI_EN = {
+    "cue": "Read insight →", "h_what": "What you are looking at", "h_mislead": "Why the headline can mislead", "h_mech": "How the mechanism works",
+    "guide_cta": "Read the full guide: {title} →", "related": "Related guides", "kicker_ind": "Indicator", "kicker_sec": "Section",
+    "m_latest": "Latest", "m_asof": "As of", "m_1m": "1-month change", "m_1y": "1-year change", "m_since": "In effect since", "m_lastmove": "Last move",
+    "pending": "Live figure being connected",
+    "pending_drawer": "A live figure for this indicator is being connected. The explanation below applies whatever the latest reading is.",
+    "now": "The latest reading is {v} ({unit}), as of {date}. Over the past month it changed {c1m}, and over the past year {c1y}.",
+    "now_nohist": "The latest reading is {v} ({unit}), as of {date}.",
+    "now_repo": "The policy repo rate is {v}%, in effect since {date}. The last move was {mv} percentage points.",
+    "boundary": "<strong>Where personal context matters:</strong> An economic figure can explain the backdrop, but it cannot know your household cash flow, goal horizon, liquidity needs or tax position. Treat these numbers as background, not as a trigger for action.",
+    "close": "Close", "source_line": "Source: {src}", "method_btn": "How to read this page",
+    "method_title": "How to read this page", "method_kicker": "Method and sources",
+    "method_p1": "Each card shows the latest reading of one official or data-provider series, with its as-of date. Opening \"Read insight\" puts that same reading into a plain-language explanation.",
+    "method_p2": "Cards without a number are waiting for an automatic feed; their explanations and guides work now. Figures can be revised, and every card shows its own as-of date.",
+    "method_guides": "Guides on reading data", "method_sources": "Sources",
+    "sec_cue": "Read insight →", "sec_what": "What this section covers",
+    "asof_prefix": "As of", "c1m": "1M", "c1y": "1Y", "stale": "Older than expected for a daily series",
+    "verify": "Awaiting verification against the RBI press release", "nochg": "No change at the last meeting", "pp": " pp",
+    "built": "Data file built {date}. Each card shows its own as-of date.",
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "cue_aria": "Open insight: {title}",
+    "jump": "Jump to a section",
+    "note": "<strong>Education, not advice.</strong> These figures describe what has been published or quoted. They are not forecasts and not a recommendation to buy, sell or hold anything. Cards without a number are waiting for an automatic feed; their explanations and guides work now.",
+}
+LANGS = {
+    "en": {"page": os.path.join(ROOT, "public", "economy", "index.html"), "gp": "/guides/"},
+    "hi": {"page": os.path.join(ROOT, "public", "hi", "economy", "index.html"), "gp": "/hi/guides/"},
+}
+HI_NEEDED_UI = [k for k in UI_EN if k != "jump"] + ["jump"]
 
-def guide_titles():
+
+def guide_titles(lang="en"):
     out = {}
-    for fn in os.listdir(GUIDES):
-        if fn.endswith(".md") and not fn.endswith(".hi.md"):
-            t = open(os.path.join(GUIDES, fn), encoding="utf-8").read(4000)
+    d = os.environ.get("FYF_HI_GUIDES_DIR") if lang == "hi" else None
+    d = d or GUIDES
+    suffix = ".hi.md" if lang == "hi" else ".md"
+    for fn in os.listdir(d):
+        if fn.endswith(suffix) and (lang == "hi" or not fn.endswith(".hi.md")):
+            t = open(os.path.join(d, fn), encoding="utf-8").read(4000)
             m = re.search(r'^title:\s*"?(.*?)"?\s*$', t, re.M)
-            out[fn[:-3]] = m.group(1) if m else fn[:-3]
+            out[fn[: -len(suffix)]] = m.group(1) if m else fn[: -len(suffix)]
     return out
 
 
-def guide_links(slugs, titles, primary=True):
-    if not slugs:
-        return ""
-    s = []
-    first = slugs[0]
-    if primary:
-        s.append(f'<a class="econ-cta" href="/guides/{first}/">Read the guide: {e(titles[first])} →</a>')
-        rest = slugs[1:]
-    else:
-        rest = slugs
-    if rest:
-        s.append('<div class="gd-pill-row">' + "".join(f'<a class="gd-pill" href="/guides/{g}/">{e(titles[g])}</a>' for g in rest) + "</div>")
-    return '<div class="econ-guides">' + "".join(s) + "</div>"
+class Text:
+    def __init__(self, reg, hi, lang):
+        self.reg, self.hi, self.lang = reg, hi, lang
+        self.ui = UI_EN if lang == "en" else hi["ui"]
+
+    def ind(self, k, f):
+        return self.reg["indicators"][k][f] if self.lang == "en" else self.hi["indicators"][k][f]
+
+    def src_name(self, k):
+        return self.reg["indicators"][k]["source"]["name"] if self.lang == "en" else self.hi["indicators"][k]["source"]
+
+    def sec(self, s, f):
+        return s[f] if self.lang == "en" else self.hi["sections"][s["id"]][f]
+
+    def breakdown(self):
+        return self.reg["breakdown"] if self.lang == "en" else self.hi["breakdown"]
 
 
-def tile(key, ind, titles):
-    src = ind["source"]
-    link = f'<a href="{e(src["url"])}" target="_blank" rel="noopener">{e(src["name"])} ↗</a>' if src.get("url") else e(src["name"])
-    fallback = (f'<a href="{e(src["url"])}" target="_blank" rel="noopener">Latest figure: {e(src["name"])} ↗</a>'
-                if src.get("url") else "Latest figure: see the official release")
+def check_complete(reg, hi):
+    miss = [f"section {s['id']}" for s in reg["sections"] if s["id"] not in hi["sections"]]
+    for k in reg["indicators"]:
+        got = hi["indicators"].get(k, {})
+        miss += [f"{k}.{f}" for f in ("title", "unit", "freq", "lag", "what", "caution", "mechanism", "prompt", "source") if not got.get(f)]
+    miss += [f"ui.{f}" for f in UI_EN if f not in hi["ui"]]
+    if "breakdown" not in hi:
+        miss.append("breakdown")
+    if miss:
+        raise SystemExit(f"Hindi text missing for: {miss}")
+
+
+def card(key, T):
+    title = T.ind(key, "title")
     return (
-        f'<article class="econ-tile" id="ind-{key}" data-ind="{key}">'
-        f'<span class="kicker">{e(ind["freq"])}</span><h3>{e(ind["title"])}</h3>'
-        f'<div class="econ-val" data-val>{fallback}</div>'
-        f'<p>{e(ind["what"])}</p>'
-        f'<details class="econ-more"><summary>How to read this tile</summary>'
-        f'<p><strong>Watch for:</strong> {e(ind["caution"])}</p>'
-        f'<p class="econ-meta">Unit: {e(ind["unit"])} · Released: {e(ind["lag"])} · Source: {link}</p></details>'
-        f'{guide_links(ind["guides"], titles)}</article>')
+        f'<article class="econ-card" id="ind-{key}" data-ind="{key}" tabindex="0" role="button" aria-label="{e(T.ui["cue_aria"].format(title=title))}">'
+        f'<div class="econ-card-top"><span class="econ-kick">{e(T.ind(key, "freq"))}</span><span class="econ-cue">{e(T.ui["cue"])}</span></div>'
+        f'<h3>{e(title)}</h3>'
+        f'<div class="econ-val" data-val><span class="econ-pending">{e(T.ui["pending"])}</span></div>'
+        f'<div class="econ-spark" data-spark></div>'
+        f'<p class="econ-what">{e(T.ind(key, "what"))}</p>'
+        f'<span class="econ-src">{e(T.ui["source_line"].format(src=T.src_name(key)))}</span></article>')
 
 
-def render(reg, titles):
+def content_json(reg, titles, T, gp):
+    def glinks(slugs):
+        return [{"href": f"{gp}{g}/", "title": titles[g]} for g in slugs]
+    inds = {}
+    for k, i in reg["indicators"].items():
+        sec = next(s for s in reg["sections"] if k in s.get("indicators", []))
+        inds[k] = {"title": T.ind(k, "title"), "unit": T.ind(k, "unit"), "freq": T.ind(k, "freq"), "lag": T.ind(k, "lag"),
+                   "what": T.ind(k, "what"), "caution": T.ind(k, "caution"), "mechanism": T.ind(k, "mechanism"), "prompt": T.ind(k, "prompt"),
+                   "source": T.src_name(k), "sourceUrl": i["source"].get("url"), "section": T.sec(sec, "title"),
+                   "guides": glinks(i["guides"])}
+    secs = {s["id"]: {"title": T.sec(s, "title"), "blurb": T.sec(s, "blurb"), "guides": glinks(s.get("guides", []))} for s in reg["sections"]}
+    library = next(s for s in reg["sections"] if s["id"] == "library")
+    srcs, seen = [], set()
+    for k, i in reg["indicators"].items():
+        n = T.src_name(k)
+        if n not in seen:
+            seen.add(n); srcs.append({"name": n, "url": i["source"].get("url")})
+    return {"ui": {k: v for k, v in T.ui.items() if k not in ("note",)}, "inds": inds, "secs": secs, "breakdown": T.breakdown(),
+            "method": {"guides": glinks(library["guides"]), "sources": srcs}}
+
+
+def render(reg, titles, hi=None, lang="en"):
+    gp = LANGS[lang]["gp"]
+    if lang == "hi":
+        titles = {**titles, **hi.get("title_overrides", {})}
     missing = {g for i in reg["indicators"].values() for g in i["guides"]} | {g for s in reg["sections"] for g in s.get("guides", [])}
     missing -= set(titles)
     if missing:
-        raise SystemExit(f"Registry points to guides that do not exist: {sorted(missing)}")
-    out = ['<nav class="econ-jump" aria-label="Jump to a section">' +
-           "".join(f'<a href="#sec-{s["id"]}">{e(s["title"])}</a>' for s in reg["sections"] if s["id"] != "snapshot") + "</nav>"]
-    for s in reg["sections"]:
-        out.append(f'<section class="econ-sec" id="sec-{s["id"]}"><h2>{e(s["title"])}</h2><p class="econ-blurb">{e(s["blurb"])}</p>')
+        raise SystemExit(f"Registry points to guides that do not exist ({lang}): {sorted(missing)}")
+    if lang == "hi":
+        check_complete(reg, hi)
+    T = Text(reg, hi, lang)
+    shown = [s for s in reg["sections"] if s["id"] not in ("library",)]
+    out = ['<div class="econ-bar"><nav class="econ-jump" aria-label="{}">'.format(e(T.ui["jump"])) +
+           "".join(f'<a href="#sec-{s["id"]}">{e(T.sec(s, "title"))}</a>' for s in shown if s["id"] != "snapshot") + "</nav>"
+           f'<button type="button" class="econ-method-btn" id="econMethodBtn">{e(T.ui["method_btn"])}</button></div>']
+    for s in shown:
+        cue = (f'<button type="button" class="econ-sec-cue" data-sec="{s["id"]}">{e(T.ui["sec_cue"])}</button>'
+               if s.get("guides") else "")
+        out.append(f'<section class="econ-sec" id="sec-{s["id"]}"><div class="econ-sec-head"><h2>{e(T.sec(s, "title"))}</h2>{cue}</div>'
+                   f'<p class="econ-blurb">{e(T.sec(s, "blurb"))}</p>')
         if s.get("strip"):
             items = "".join(
-                f'<div class="econ-strip-item" data-strip="{k}" hidden><span>{e(reg["indicators"][k]["title"])}</span><b data-sval></b></div>'
+                f'<button type="button" class="econ-strip-item" data-strip="{k}" hidden><span>{e(T.ind(k, "title"))}</span><b data-sval></b></button>'
                 for k in s["strip"])
             out.append(f'<div class="econ-strip" id="econStrip">{items}</div>')
         if s.get("indicators"):
-            out.append('<div class="econ-grid">' + "".join(tile(k, reg["indicators"][k], titles) for k in s["indicators"]) + "</div>")
-        if s.get("guides"):
-            out.append('<div class="econ-lib"><h4>' + ("Guides for this section" if s.get("indicators") or s.get("strip") else "Reading list") + "</h4>"
-                       + guide_links(s["guides"], titles, primary=False) + "</div>")
+            out.append('<div class="econ-grid">' + "".join(card(k, T) for k in s["indicators"]) + "</div>")
         out.append("</section>")
-    out.append('<p class="econ-note"><strong>Education, not advice.</strong> These figures describe what has been published or quoted. '
-               'They are not forecasts and not a recommendation to buy, sell or hold anything. Official sources are linked on each tile. '
-               'Tiles without a number are waiting for an automatic feed; their guides and official release links work now.</p>'
-               '<p class="econ-asof" id="econAsOf" hidden></p>')
+    out.append(f'<p class="econ-note">{T.ui["note"]}</p><p class="econ-asof" id="econAsOf" hidden></p>')
+    out.append('<div class="econ-backdrop" id="econBackdrop" hidden></div>'
+               '<aside class="econ-drawer" id="econDrawer" aria-hidden="true" aria-labelledby="econDrawerTitle">'
+               '<div class="econ-drawer-head"><div><span class="econ-kick" id="econDrawerKicker"></span><h3 id="econDrawerTitle"></h3></div>'
+               f'<button type="button" class="econ-drawer-close" id="econDrawerClose" aria-label="{e(T.ui["close"])}">✕</button></div>'
+               '<div class="econ-drawer-body" id="econDrawerBody"></div></aside>')
+    payload = json.dumps(content_json(reg, titles, T, gp), ensure_ascii=False).replace("</", "<\\/")
+    out.append(f'<script type="application/json" id="econContent">{payload}</script>')
     return "\n".join(out)
 
 
-def main():
-    reg = json.load(open(REG, encoding="utf-8"))
-    body = render(reg, guide_titles())
-    page = open(PAGE, encoding="utf-8").read()
+def write_page(lang, body):
+    path = LANGS[lang]["page"]
+    page = open(path, encoding="utf-8").read()
     block = f"{START}\n{body}\n{END}"
     if START in page:
         page = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda m: block, page, flags=re.S)
     else:
         a = page.index('<div class="econ-grid">')
-        b = page.index("</p>", page.index("<strong>Automated feeds in progress:</strong>")) + 4
-        page = page[:a] + block + page[b:]
+        b = page.index("</article>", a)
+        page = page[:a] + block + "\n    " + page[b:]
     if "/economy/economy.css" not in page:
         page = page.replace("</head>", '  <link rel="stylesheet" href="/economy/economy.css">\n</head>')
     if "/economy/economy.js" not in page:
         page = page.replace("</body>", '  <script src="/economy/economy.js" defer></script>\n</body>')
-    open(PAGE, "w", encoding="utf-8").write(page)
-    print("economy page rendered:", sum(len(s.get("indicators", [])) for s in reg["sections"]), "tiles")
+    open(path, "w", encoding="utf-8").write(page)
+
+
+def main():
+    reg = json.load(open(REG, encoding="utf-8"))
+    hi = json.load(open(REG_HI, encoding="utf-8"))
+    for lang in ("en", "hi"):
+        write_page(lang, render(reg, guide_titles(lang), hi, lang))
+    print("economy pages rendered (en, hi):", len(reg["indicators"]), "cards each")
     return 0
 
 

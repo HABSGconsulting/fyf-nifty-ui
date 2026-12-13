@@ -3,6 +3,12 @@ name: Economy feed probe
 # Manual, read-only. Reports which official sources this runner can reach, so feeds are built on facts.
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'probe = reachability table; explore = page structure of candidate sources'
+        default: 'explore'
+        type: choice
+        options: ['probe', 'explore', 'explore2', 'feeds']
 
 permissions:
   contents: read
@@ -16,5 +22,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests
-      - run: python scripts/economy_probe.py
+      - run: pip install requests pypdf
+      - name: Run
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "feeds" ]; then
+            python scripts/economy_feeds.py amfi --months 2 --dry
+            python scripts/economy_feeds.py rbi --dry
+          else
+            python scripts/economy_${{ github.event.inputs.mode || 'probe' }}.py
+          fi
