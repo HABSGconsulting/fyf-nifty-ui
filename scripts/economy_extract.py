@@ -342,11 +342,31 @@ def run_discover(ids, key, models, session, dry):
     return 0
 
 
+def free_keys():
+    """Free-tier keys, in order. The reader never uses the paid key."""
+    return [k for k in (os.environ.get("GEMINI_API_KEY_FREE_1", ""), os.environ.get("GEMINI_API_KEY_FREE_2", "")) if k]
+
+
+def ask_free(models, keys, prompt):
+    """Try each free key in turn; move to the next when one is out of quota or refused. Never prints a key."""
+    last = "no free key set"
+    for n, k in enumerate(keys, 1):
+        model, text, raw = ask(models, k, prompt, search=False)
+        if model:
+            return model, text, raw
+        last = f"free key {n}: {text[:80]}"
+    return None, last, None
+
+
 def run_direct(ids, key, session, dry):
     """Stage 2 (free model, no Search): fetch each saved page ourselves and have the model read the wanted months from it.
     Every figure still passes verify(): official domain, quote on the fetched page, number in the quote, exact period."""
     from gemini_models import models_for
     readers = models_for("reader")
+    keys = free_keys()
+    if not keys:
+        print("direct read: no free key set (GEMINI_API_KEY_FREE_1 / _2); nothing read. The paid key is not used for this step.")
+        return 0
     src = load_sources()
     rows, left = [], 0
     for i in ids:
@@ -365,7 +385,7 @@ def run_direct(ids, key, session, dry):
             need = [p for p in want if p not in got]
             if not need:
                 break
-            model, text, raw = ask(readers, key, READ.format(what=t["what"], unit=t["unit"], periods=", ".join(need), text=page[:200000]), search=False)
+            model, text, raw = ask_free(readers, keys, READ.format(what=t["what"], unit=t["unit"], periods=", ".join(need), text=page[:200000]))
             if not model:
                 print(f"  {i}: reader gave no answer ({text[:80]})"); continue
             for item in parse_model_list(text):
