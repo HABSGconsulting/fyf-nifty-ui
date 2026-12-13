@@ -1,22 +1,179 @@
 {
-  "_note": "Registry of every stored dataset. scripts/build_catalog.py adds first/last date and row counts, and writes data/catalog.json. Private use only: sources are third-party; nothing here is for redistribution.",
-  "schema_version": 1,
-  "datasets": [
-    {"id": "market.nifty_snapshots", "title": "NIFTY 50 daily snapshots", "path": "data/snapshots", "format": "json-per-day", "frequency": "daily", "source": "NSE India", "unit": "index points and ratios"},
-    {"id": "market.history_archive", "title": "NIFTY price history archive", "path": "data/history_archive.json", "format": "json", "frequency": "daily", "source": "NSE India", "unit": "index points"},
-    {"id": "market.valuation_daily", "title": "NIFTY 50 P/E, P/B, dividend yield (daily)", "path": "data/valuation/nse_daily.csv", "format": "csv", "frequency": "daily", "source": "NSE India index close file (ind_close_all)", "unit": "x, x, %", "date_col": "date"},
-    {"id": "market.valuation_archive", "title": "Valuation archive (derived)", "path": "data/valuation_archive.json", "format": "json", "frequency": "daily", "source": "derived from market.valuation_daily"},
-    {"id": "market.futures", "title": "NIFTY futures raw and derived", "path": "data/futures", "format": "csv+json", "frequency": "daily", "source": "NSE India"},
-    {"id": "macro.usdinr", "title": "USD/INR", "path": "data/macro/usdinr.csv", "format": "csv", "frequency": "daily", "source": "Yahoo Finance", "unit": "INR per USD", "date_col": "date"},
-    {"id": "macro.brent", "title": "Brent crude", "path": "data/macro/brent.csv", "format": "csv", "frequency": "daily", "source": "Yahoo Finance", "unit": "USD per barrel", "date_col": "date"},
-    {"id": "macro.us10y", "title": "US 10-year Treasury yield", "path": "data/macro/us10y.csv", "format": "csv", "frequency": "daily", "source": "Yahoo Finance", "unit": "%", "date_col": "date"},
-    {"id": "macro.dxy", "title": "US dollar index", "path": "data/macro/dxy.csv", "format": "csv", "frequency": "daily", "source": "Yahoo Finance", "unit": "index", "date_col": "date"},
-    {"id": "macro.gold", "title": "Gold", "path": "data/macro/gold.csv", "format": "csv", "frequency": "daily", "source": "Yahoo Finance", "date_col": "date"},
-    {"id": "macro.sp500", "title": "S&P 500", "path": "data/macro/sp500.csv", "format": "csv", "frequency": "daily", "source": "Yahoo Finance", "date_col": "date"},
-    {"id": "macro.vix", "title": "VIX", "path": "data/macro/vix.csv", "format": "csv", "frequency": "daily", "source": "Yahoo Finance", "date_col": "date"},
-    {"id": "macro.nifty_yahoo", "title": "NIFTY 50 (Yahoo)", "path": "data/macro/nifty.csv", "format": "csv", "frequency": "daily", "source": "Yahoo Finance", "date_col": "date"},
-    {"id": "mf.amfi_monthly", "title": "AMFI monthly: AUM, folios, net flows by category", "path": "data/economy/amfi_monthly.json", "format": "json", "frequency": "monthly", "source": "AMFI monthly report (PDF, not kept)", "unit": "₹ crore, folios", "key_is_month": true, "provenance": "per record, field src (url, sha256, fetched_at, parser)"},
-    {"id": "policy.rbi_liquidity", "title": "RBI net liquidity from daily operations, call rate", "path": "data/economy/liquidity.csv", "format": "csv", "frequency": "daily", "source": "RBI Money Market Operations page", "unit": "₹ crore, %", "date_col": "date", "provenance": "fetched_at column"},
-    {"id": "policy.repo_rate", "title": "RBI repo rate decisions", "path": "config/repo_rate_history.csv", "format": "csv", "frequency": "event", "source": "RBI MPC press releases", "unit": "%", "date_col": "effective_date"}
-  ]
+ "_note": "Registry of every stored dataset. scripts/build_catalog.py adds first/last date and row counts, and writes data/catalog.json. Private use only: sources are third-party; nothing here is for redistribution.",
+ "schema_version": 1,
+ "datasets": [
+  {
+   "id": "market.nifty_snapshots",
+   "title": "NIFTY 50 daily snapshots",
+   "path": "data/snapshots",
+   "format": "json-per-day",
+   "frequency": "daily",
+   "source": "NSE India",
+   "unit": "index points and ratios"
+  },
+  {
+   "id": "market.history_archive",
+   "title": "NIFTY price history archive",
+   "path": "data/history_archive.json",
+   "format": "json",
+   "frequency": "daily",
+   "source": "NSE India",
+   "unit": "index points"
+  },
+  {
+   "id": "market.valuation_daily",
+   "title": "NIFTY 50 P/E, P/B, dividend yield (daily)",
+   "path": "data/valuation/nse_daily.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "NSE India index close file (ind_close_all)",
+   "unit": "x, x, %",
+   "date_col": "date"
+  },
+  {
+   "id": "market.valuation_archive",
+   "title": "Valuation archive (derived)",
+   "path": "data/valuation_archive.json",
+   "format": "json",
+   "frequency": "daily",
+   "source": "derived from market.valuation_daily"
+  },
+  {
+   "id": "market.futures",
+   "title": "NIFTY futures raw and derived",
+   "path": "data/futures",
+   "format": "csv+json",
+   "frequency": "daily",
+   "source": "NSE India"
+  },
+  {
+   "id": "macro.usdinr",
+   "title": "USD/INR",
+   "path": "data/macro/usdinr.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "unit": "INR per USD",
+   "date_col": "date"
+  },
+  {
+   "id": "macro.brent",
+   "title": "Brent crude",
+   "path": "data/macro/brent.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "unit": "USD per barrel",
+   "date_col": "date"
+  },
+  {
+   "id": "macro.us10y",
+   "title": "US 10-year Treasury yield",
+   "path": "data/macro/us10y.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "unit": "%",
+   "date_col": "date"
+  },
+  {
+   "id": "macro.dxy",
+   "title": "US dollar index",
+   "path": "data/macro/dxy.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "unit": "index",
+   "date_col": "date"
+  },
+  {
+   "id": "macro.gold",
+   "title": "Gold",
+   "path": "data/macro/gold.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "date_col": "date"
+  },
+  {
+   "id": "macro.sp500",
+   "title": "S&P 500",
+   "path": "data/macro/sp500.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "date_col": "date"
+  },
+  {
+   "id": "macro.vix",
+   "title": "VIX",
+   "path": "data/macro/vix.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "date_col": "date"
+  },
+  {
+   "id": "macro.nifty_yahoo",
+   "title": "NIFTY 50 (Yahoo)",
+   "path": "data/macro/nifty.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "date_col": "date"
+  },
+  {
+   "id": "mf.amfi_monthly",
+   "title": "AMFI monthly: AUM, folios, net flows by category",
+   "path": "data/economy/amfi_monthly.json",
+   "format": "json",
+   "frequency": "monthly",
+   "source": "AMFI monthly report (PDF, not kept)",
+   "unit": "₹ crore, folios",
+   "key_is_month": true,
+   "provenance": "per record, field src (url, sha256, fetched_at, parser)"
+  },
+  {
+   "id": "policy.rbi_liquidity",
+   "title": "RBI net liquidity from daily operations, call rate",
+   "path": "data/economy/liquidity.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "RBI Money Market Operations page",
+   "unit": "₹ crore, %",
+   "date_col": "date",
+   "provenance": "fetched_at column"
+  },
+  {
+   "id": "policy.repo_rate",
+   "title": "RBI repo rate decisions",
+   "path": "config/repo_rate_history.csv",
+   "format": "csv",
+   "frequency": "event",
+   "source": "RBI MPC press releases",
+   "unit": "%",
+   "date_col": "effective_date"
+  },
+  {
+   "id": "macro.cpi_allindia",
+   "title": "CPI, All India combined: index and year-on-year inflation, by group",
+   "path": "data/economy/cpi_allindia.csv",
+   "format": "csv",
+   "frequency": "monthly",
+   "source": "MoSPI API (base 2012; the API ends Dec 2025)",
+   "unit": "index, %",
+   "date_col": "year",
+   "provenance": "dataset-level; series column"
+  },
+  {
+   "id": "macro.wpi_headline",
+   "title": "WPI headline and major groups (index)",
+   "path": "data/economy/wpi_headline.csv",
+   "format": "csv",
+   "frequency": "monthly",
+   "source": "MoSPI API (base 2011-12; the API ends Apr 2026)",
+   "unit": "index",
+   "date_col": "year"
+  }
+ ]
 }

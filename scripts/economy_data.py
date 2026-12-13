@@ -167,6 +167,59 @@ def liquidity_entry(ind, today):
     return out
 
 
+def monthly_entry(series, ind, today, kind="pp", decimals=1):
+    """series: sorted [(YYYY-MM, value)] of year-on-year % values."""
+    series = [(k, v) for k, v in series if v is not None]
+    if not series:
+        return None
+    key, val = series[-1]
+    d = dict(series)
+    prev = d.get(f"{int(key[:4]) - (key[5:] == '01')}-{(int(key[5:]) - 2) % 12 + 1:02d}")
+    yago = d.get(f"{int(key[:4]) - 1}-{key[5:]}")
+    asof = month_end(key)
+    return {"value": round(val, decimals), "asof": asof, "chg_1m": None if prev is None else round(val - prev, 2),
+            "chg_1y": None if yago is None else round(val - yago, 2), "chg_kind": kind, "decimals": decimals,
+            "spark": [round(v, 2) for _, v in series[-24:]],
+            "stale": (today - date.fromisoformat(asof)).days > STALE_DAYS["Monthly"] + 20}
+
+
+def cpi_entry(ind, today):
+    path = os.path.join(ROOT, "data", "economy", "cpi_allindia.csv")
+    if not os.path.isfile(path):
+        return None
+    f = ind["feed"]
+    series = {}
+    with open(path, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r["group"] != f["group"] or (f.get("subgroup_ends") and not r["subgroup"].endswith(f["subgroup_ends"])):
+                continue
+            try:
+                series[f"{r['year']}-{r['month']}"] = float(r["inflation"])
+            except ValueError:
+                pass
+    return monthly_entry(sorted(series.items()), ind, today)
+
+
+def wpi_entry(ind, today):
+    path = os.path.join(ROOT, "data", "economy", "wpi_headline.csv")
+    if not os.path.isfile(path):
+        return None
+    idx = {}
+    with open(path, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r["majorgroup"] == "Wholesale price index" and not r["group"]:
+                try:
+                    idx[f"{r['year']}-{r['month']}"] = float(r["index"])
+                except ValueError:
+                    pass
+    yoy = []
+    for k, v in sorted(idx.items()):
+        base = idx.get(f"{int(k[:4]) - 1}-{k[5:]}")
+        if base:
+            yoy.append((k, (v / base - 1) * 100))
+    return monthly_entry(yoy, ind, today)
+
+
 def build(today=None):
     today = today or date.today()
     reg = json.load(open(REG, encoding="utf-8"))
@@ -175,7 +228,7 @@ def build(today=None):
         kind = ind["feed"]["kind"]
         try:
             e = (macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate"
-                 else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
+                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
         except Exception as ex:                      # one bad file must not block the rest
             print(f"{k}: skipped ({type(ex).__name__}: {ex})", file=sys.stderr)
             e = None

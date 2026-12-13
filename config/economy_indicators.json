@@ -135,7 +135,8 @@
     "yoy-vs-mom"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "mospi_cpi",
+    "group": "General"
    },
    "mechanism": "Each month the statistics office prices a fixed basket of goods and services and compares its cost with the same month a year earlier. Because the comparison is with last year, a price jump or fall twelve months ago changes today's figure even if prices were flat since.",
    "prompt": "When the headline number changes, do you check whether prices moved this month, or whether last year's base moved?"
@@ -178,7 +179,9 @@
     "personal-inflation-vs-cpi"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "mospi_cpi",
+    "group": "Consumer Food Price",
+    "subgroup_ends": "Overall"
    },
    "mechanism": "Food has a large weight in the Indian CPI basket, so a handful of items such as vegetables can move the headline. Their prices follow harvests and the monsoon, and often reverse within a few months.",
    "prompt": "Is the change spread across many food items, or driven by one or two that tend to reverse?"
@@ -199,7 +202,7 @@
     "cpi-vs-wpi"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "mospi_wpi"
    },
    "mechanism": "WPI tracks prices charged by producers and wholesalers, including raw materials and fuel. These costs reach retail prices later, partly or not at all, which is why WPI and CPI can differ for months.",
    "prompt": "When wholesale and retail inflation move apart, which basket does your own spending resemble?"
