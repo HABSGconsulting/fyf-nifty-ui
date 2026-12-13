@@ -95,8 +95,8 @@ def verify(item, target, page, held_period=None):
         checks.append("quote found on page")
     else:
         return False, checks + ["quote not found on the fetched page"]
-    nums = {f"{v:g}", f"{v:.1f}", f"{v:.2f}", f"{v:,.0f}"}
-    if not any(n in q for n in nums):
+    forms = {f"{v:g}", f"{v:.1f}", f"{v:.2f}"} | ({f"{v:,.0f}"} if abs(v) >= 1000 else set())
+    if not any(re.search(r"(?<![\d.,])" + re.escape(n) + r"(?![\d]|\.\d)", q) for n in forms):
         return False, checks + ["number not in the quote"]
     checks.append("number in quote")
     return True, checks
