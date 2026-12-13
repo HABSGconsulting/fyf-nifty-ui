@@ -1082,6 +1082,9 @@
     var url = "https://github.com/HABSGconsulting/fyf-nifty-ui/releases/download/booklet-latest/fyf-market-booklet.pdf";
     var a = document.createElement("a"); a.href = url; a.rel = "noopener"; a.download = "FYF-NIFTY-Market-Booklet.pdf"; document.body.appendChild(a); a.click(); a.remove();
   });
+  if ($("btnWeeklyPdf")) $("btnWeeklyPdf").addEventListener("click", function () {
+    var a = document.createElement("a"); a.href = "https://github.com/HABSGconsulting/fyf-nifty-ui/releases/download/booklet-latest/fyf-weekly-review.pdf"; a.rel = "noopener"; a.download = "FYF-NIFTY-Weekly-Review.pdf"; document.body.appendChild(a); a.click(); a.remove();
+  });
   $("btnDrawerClose").addEventListener("click", closeDrawer);
   $("drawerBackdrop").addEventListener("click", closeDrawer);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });
