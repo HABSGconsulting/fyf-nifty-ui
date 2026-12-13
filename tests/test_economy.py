@@ -105,7 +105,7 @@ class Data(unittest.TestCase):
         out = ed.build(date(2026, 12, 12))
         for k, v in out["indicators"].items():
             self.assertIsInstance(v["value"], float)
-            self.assertIn(self.reg_kind(k), ("macro_csv", "repo_rate", "amfi", "rbi_mmo"))
+            self.assertIn(self.reg_kind(k), ("macro_csv", "repo_rate", "amfi", "rbi_mmo", "mospi_cpi", "mospi_wpi", "extracted"))
 
     def reg_kind(self, k):
         return json.load(open(ed.REG, encoding="utf-8"))["indicators"][k]["feed"]["kind"]
@@ -140,5 +140,30 @@ class MospiFeeds(unittest.TestCase):
                 self.assertTrue(ed.cpi_entry({"feed": {"group": "General"}}, date(2026, 12, 13))["stale"])
                 w = ed.wpi_entry({}, date(2026, 5, 20))
                 self.assertEqual(w["value"], 5.0); self.assertFalse(w["stale"])
+            finally:
+                ed.ROOT = old
+
+
+class ExtractedMerge(unittest.TestCase):
+    def test_verified_figures_extend_the_series_and_fill_pending_cards(self):
+        import csv, tempfile
+        from datetime import date
+        from scripts import economy_data as ed
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "data", "economy"))
+            with open(os.path.join(d, "data", "economy", "cpi_allindia.csv"), "w", newline="") as f:
+                w = csv.writer(f); w.writerow(["year", "month", "group", "subgroup", "index", "inflation", "status", "series"])
+                w.writerow([2025, "12", "General", "G", 190, 1.33, "F", "Current"])
+            with open(os.path.join(d, "data", "economy", "extracted.csv"), "w", newline="") as f:
+                w = csv.writer(f); w.writerow(["indicator", "period", "value", "unit", "source_url", "quote", "checks", "model", "fetched_at", "parser"])
+                w.writerow(["cpi_headline", "2026-10", 6.09, "%", "https://pib.gov.in/PressReleasePage.aspx?PRID=1", "q", "c", "m", "2026-12-13T00:00Z", "p"])
+                w.writerow(["gst", "2026-11", 2.16548, "L", "https://pib.gov.in/PressReleasePage.aspx?PRID=2", "q", "c", "m", "2026-12-13T00:00Z", "p"])
+            old = ed.ROOT; ed.ROOT = d
+            try:
+                c = ed.cpi_entry({"_id": "cpi_headline", "feed": {"group": "General"}}, date(2026, 12, 13))
+                self.assertEqual(c["value"], 6.1); self.assertEqual(c["asof"], "2026-10-31"); self.assertIn("PRID=1", c["source_url"])
+                g = ed.extracted_entry({"_id": "gst", "feed": {"decimals": 2}}, date(2026, 12, 13))
+                self.assertEqual(g["value"], 2.17); self.assertFalse(g["stale"])
+                self.assertIsNone(ed.extracted_entry({"_id": "iip", "feed": {}}, date(2026, 12, 13)))
             finally:
                 ed.ROOT = old

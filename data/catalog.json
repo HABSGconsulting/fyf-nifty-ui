@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-13T05:15Z",
+ "generated": "2026-12-13T05:17Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 2497421
+   "bytes": 2498140
   },
   {
    "id": "macro.usdinr",
@@ -225,9 +225,9 @@
    "provenance": "dataset-level; series column",
    "present": true,
    "bytes": 333501,
-   "first": null,
-   "last": null,
-   "rows": 0
+   "first": "2011-01",
+   "last": "2025-12",
+   "rows": 5036
   },
   {
    "id": "macro.wpi_headline",
@@ -239,9 +239,20 @@
    "unit": "index",
    "present": true,
    "bytes": 418949,
-   "first": null,
-   "last": null,
-   "rows": 0
+   "first": "2012-04",
+   "last": "2026-04",
+   "rows": 5746
+  },
+  {
+   "id": "macro.extracted_official",
+   "title": "Latest official figures (CPI, WPI, IIP, GST, GDP) found by search and verified against the source page",
+   "path": "data/economy/extracted.csv",
+   "format": "csv",
+   "frequency": "monthly",
+   "source": "PIB, MoSPI, GST portal pages (verified quote, URL kept; page itself not stored)",
+   "unit": "% or Rs lakh crore",
+   "provenance": "per row: source_url, quote, checks, model, fetched_at, parser",
+   "present": false
   }
  ]
 }
