@@ -85,24 +85,22 @@ def main():
               sorted({(str(x.get('baseyear')), str(x.get('year')), str(x.get('month'))[:3]) for x in d})[:5],
               sorted({str(x.get('state')) for x in d})[:2], sorted({str(x.get('sector')) for x in d}))
         return d, md
-    probe("none", {})
-    probe("Series only", {"Series": "Current_series_2012"})
-    probe("base_year=2012 series=Current", {"base_year": "2012", "series": "Current"})
-    probe("2012 Current 2025", {"base_year": "2012", "series": "Current", "year": "2025"})
-    probe("2012 Current 2025 12", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12"})
-    probe("2012 Current 2025 12 state 99?", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12", "state_code": "99"})
-    probe("2012 Current 2025 12 sector 3", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12", "sector_code": "3"})
-    probe("2012 Current 2025 12 sector 3 (Sector)", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12", "Sector": "3"})
-    probe("2024 Current", {"base_year": "2024", "series": "Current"})
-    probe("2024 Back", {"base_year": "2024", "series": "Back"})
-    probe("2024 Current 2026", {"base_year": "2024", "series": "Current", "year": "2026"})
-    probe("2024 current lowercase", {"base_year": "2024", "series": "current", "year": "2026", "month": "1"})
-    probe("2012 Back", {"base_year": "2012", "series": "Back"})
-    probe("2010 Back", {"base_year": "2010", "series": "Back"})
-    probe("2012 Current 2026", {"base_year": "2012", "series": "Current", "year": "2026"})
-    for pth in ("/api/cpi/getItemIndex",):
-        probe("items 2012 Current 2025 12", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12"}, pth)
-        probe("items 2024 Current", {"base_year": "2024", "series": "Current"}, pth)
+    base = {"base_year": "2012", "series": "Current", "year": "2025"}
+    probe("month_code=12", {**base, "month_code": "12"})
+    probe("Month_code=12", {**base, "Month_code": "12"})
+    probe("month_code=12 state 99 sector 3", {**base, "month_code": "12", "state_code": "99", "sector_code": "3"})
+    probe("month=December", {**base, "month": "December"})
+    d, _ = probe("state 99 sector 3 group 0? (whole year)", {**base, "state_code": "99", "sector_code": "3"})
+    print("   groups/subgroups seen:", sorted({(str(x.get("group")), str(x.get("subgroup"))) for x in d})[:14])
+    for by in ("2024", "24", "2025", "2026"):
+        for se in ("Current", "New", "Current_series_2024", ""):
+            prm = {"base_year": by, "series": se} if se else {"base_year": by}
+            d, md = probe(f"base_year={by} series={se or '-'}", prm)
+    probe("year=2026 only", {"year": "2026"})
+    probe("year=2026 series=Current", {"year": "2026", "series": "Current"})
+    for pth in ("/api/wpi/getWpiRecords", "/api/wpi/getWPIIndex", "/api/iip/getIIPRecords", "/api/iip/getIIPIndex", "/api/nas/getNASIndicatorRecords", "/api/cpi/getMetadata"):
+        r = s.get(BASE + pth, params={"page": "1", "limit": "5"}, headers=H, timeout=60)
+        print("PATH", pth, r.status_code, r.headers.get("content-type", "")[:20], clean(r.text)[:120].replace("\n", " "))
     # 4. metadata link on the home page
     try:
         h = s.get(BASE, timeout=30).text
