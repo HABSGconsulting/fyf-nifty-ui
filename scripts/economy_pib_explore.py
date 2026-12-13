@@ -60,6 +60,10 @@ def main():
                 print("   option", k, repr(val), txt[:60])
     # postback: pick 12 Dec 2026, ministry of statistics
     post = dict(d)
+    for k, v in sel.items():                                  # keep every dropdown at its current value first
+        cur = next((val for val, txt, on in v if on), v[0][0] if v else "")
+        post[k] = cur
+    print("buttons:", re.findall(r'(?is)<input[^>]+type="(?:submit|button|image)"[^>]*name="([^"]+)"', h)[:6])
     for k, v in sel.items():
         lk = k.lower()
         if "ministry" in lk:
@@ -72,6 +76,8 @@ def main():
         elif "year" in lk:
             post[k] = "2026"
     print("posting fields:", {k: v[:20] for k, v in post.items() if k in sel})
+    post["__EVENTTARGET"] = "ctl00$ContentPlaceHolder1$ddlday"
+    post["__EVENTARGUMENT"] = ""
     try:
         r2 = s.post(u, data=post, timeout=60)
         ls2 = listing(r2.text)
