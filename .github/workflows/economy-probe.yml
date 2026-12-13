@@ -8,7 +8,7 @@ on:
         description: 'probe = reachability table; explore = page structure of candidate sources'
         default: 'explore'
         type: choice
-        options: ['probe', 'explore']
+        options: ['probe', 'explore', 'explore2']
 
 permissions:
   contents: read
@@ -22,5 +22,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests
+      - run: pip install requests pypdf
       - run: python scripts/economy_${{ github.event.inputs.mode || 'probe' }}.py
