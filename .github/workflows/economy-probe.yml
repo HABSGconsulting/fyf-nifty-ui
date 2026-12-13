@@ -8,7 +8,7 @@ on:
         description: 'probe = reachability table; explore = page structure of candidate sources'
         default: 'explore'
         type: choice
-        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi', 'mospi-feed']
+        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi', 'mospi-feed', 'pib']
 
 permissions:
   contents: read
@@ -28,7 +28,9 @@ jobs:
           MOSPI_USERNAME: ${{ secrets.MOSPI_USERNAME }}
           MOSPI_PASS: ${{ secrets.MOSPI_PASS }}
         run: |
-          if [ "${{ github.event.inputs.mode }}" = "mospi-feed" ]; then
+          if [ "${{ github.event.inputs.mode }}" = "pib" ]; then
+            python scripts/economy_pib_explore.py
+          elif [ "${{ github.event.inputs.mode }}" = "mospi-feed" ]; then
             python scripts/economy_mospi_feed.py cpi
             python scripts/economy_mospi_feed.py wpi
             python scripts/economy_data.py
