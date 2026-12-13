@@ -35,6 +35,8 @@
    "blurb": "Output, factory activity and tax collections, read in nominal and real terms.",
    "indicators": [
     "gdp",
+    "gfcf",
+    "pfce",
     "iip",
     "gst"
    ]
@@ -56,6 +58,7 @@
    "indicators": [
     "gsec10",
     "curve",
+    "yield_gap",
     "credit"
    ]
   },
@@ -685,6 +688,81 @@
    },
    "mechanism": "A demat account holds shares and other securities electronically. Several accounts can belong to one person, and many accounts are not used in a given month.",
    "prompt": "Is an account count the right measure of the participation you want to understand?"
+  },
+  "yield_gap": {
+   "priority": "can",
+   "title": "India 10-year yield minus US 10-year yield",
+   "unit": "percentage points",
+   "freq": "Weekly (Friday)",
+   "lag": "same day",
+   "what": "How far the Indian 10-year government bond yield sits above the US 10-year Treasury yield, on each Friday.",
+   "caution": "A gap between two yields is a description of where they stand, not a measure of returns or currency risk. Each country's yield also reflects its own inflation and borrowing. The US reading is the last close on or before the Friday.",
+   "source": {
+    "name": "RBI weekly statistical supplement (FBIL par yield) and Yahoo Finance (US 10-year)",
+    "url": "https://www.rbi.org.in/Scripts/BS_NSDPDisplay.aspx?param=4"
+   },
+   "guides": [
+    "us-yields-and-the-dollar",
+    "yield-curve-explained"
+   ],
+   "feed": {
+    "kind": "rbi_weekly_minus_macro",
+    "item": "10-Year G-Sec Par Yield (FBIL)",
+    "file": "us10y.csv",
+    "decimals": 2
+   },
+   "mechanism": "Investors compare yields across countries. The gap is one of several things that change how attractive one country's bonds look next to another's; the rupee, inflation and policy also matter.",
+   "prompt": "Has the gap widened because Indian yields rose, US yields fell, or both?"
+  },
+  "gfcf": {
+   "priority": "can",
+   "unit": "% year on year, real",
+   "freq": "Quarterly",
+   "lag": "about 60 days after the quarter ends",
+   "source": {
+    "name": "MoSPI national accounts (e-Sankhyiki API)",
+    "url": "https://www.mospi.gov.in/"
+   },
+   "guides": [
+    "reading-gdp-growth",
+    "nominal-vs-real",
+    "data-revisions"
+   ],
+   "feed": {
+    "kind": "mospi_nas",
+    "indicator": "Gross Fixed Capital Formation",
+    "decimals": 1
+   },
+   "title": "Investment growth (gross fixed capital formation)",
+   "what": "How much the economy's spending on buildings, machinery and equipment grew, after removing price changes.",
+   "caution": "Early estimates are revised, and the series moves from the 2011-12 base to the 2022-23 base from 2023-24 on; growth is always computed inside one base. Compare with the same quarter a year earlier.",
+   "mechanism": "Investment adds to the economy's future capacity. This is the real change in fixed investment against the same quarter a year earlier, not a forecast of what comes next.",
+   "prompt": "Is investment growing faster or slower than GDP over several quarters?"
+  },
+  "pfce": {
+   "priority": "can",
+   "unit": "% year on year, real",
+   "freq": "Quarterly",
+   "lag": "about 60 days after the quarter ends",
+   "source": {
+    "name": "MoSPI national accounts (e-Sankhyiki API)",
+    "url": "https://www.mospi.gov.in/"
+   },
+   "guides": [
+    "reading-gdp-growth",
+    "nominal-vs-real",
+    "data-revisions"
+   ],
+   "feed": {
+    "kind": "mospi_nas",
+    "indicator": "Private Final Consumption Expenditure",
+    "decimals": 1
+   },
+   "title": "Household consumption growth (private final consumption)",
+   "what": "How much households' real spending on goods and services grew over the same quarter a year earlier.",
+   "caution": "Early estimates are revised, and growth is computed inside one base year (2011-12 or 2022-23), never across the two.",
+   "mechanism": "Household spending is the largest part of GDP. This is the real change against the same quarter a year earlier; it describes the past, not the next quarter.",
+   "prompt": "Does household spending growth track GDP growth, or does it differ for several quarters?"
   }
  },
  "breakdown": {

@@ -55,7 +55,7 @@ def build(now=None):
 
     # linked markets and rates
     rows = []
-    for name, lab, kind in [("sp500", "S&P 500", "pct"), ("gold", "Gold (USD)", "pct"), ("brent", "Brent crude (USD)", "pct"), ("dxy", "US dollar index", "pct"), ("usdinr", "USD/INR", "pct"), ("us10y", "US 10-year yield", "pp"), ("vix", "India VIX", "lvl")]:
+    for name, lab, kind in [("midcap50", "NIFTY Midcap 50", "pct"), ("smallcap250", "NIFTY Smallcap 250", "pct"), ("sp500", "S&P 500", "pct"), ("gold", "Gold (USD)", "pct"), ("brent", "Brent crude (USD)", "pct"), ("dxy", "US dollar index", "pct"), ("usdinr", "USD/INR", "pct"), ("us10y", "US 10-year yield", "pp"), ("vix", "India VIX", "lvl")]:
         try:
             (d1, v1), (d0, v0) = week_change(series(name), asof)
         except Exception:
@@ -69,7 +69,7 @@ def build(now=None):
             prev = None if d.get("chg_1m") is None else d["value"] - d["chg_1m"]
             rates.append((lab, K.dstr(d["asof"]), f"{d['value']:.2f}%" if k != "curve" else f"{d['value']:.2f} pp", "–" if prev is None else (f"{prev:.2f}" + ("%" if k != "curve" else " pp")), "–" if d.get("chg_1m") is None else K.num(d["chg_1m"], 2, True) + " pp (4 weeks)"))
     rel = []
-    for k in ["cpi_headline", "cpi_food", "wpi", "iip", "gdp", "gst", "liquidity", "forex", "aum"]:
+    for k in ["cpi_headline", "cpi_food", "wpi", "iip", "gdp", "gst", "forex"]:
         d = eco.get(k)
         if d:
             rel.append((k, d))

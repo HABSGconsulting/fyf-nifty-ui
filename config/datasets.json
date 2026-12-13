@@ -185,6 +185,24 @@
    "unit": "% or Rs lakh crore",
    "date_col": "period",
    "provenance": "per row: source_url, quote, checks, model, fetched_at, parser"
+  },
+  {
+   "id": "macro.midcap50",
+   "title": "NIFTY Midcap 50",
+   "path": "data/macro/midcap50.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "date_col": "date"
+  },
+  {
+   "id": "macro.smallcap250",
+   "title": "NIFTY Smallcap 250",
+   "path": "data/macro/smallcap250.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "date_col": "date"
   }
  ]
 }

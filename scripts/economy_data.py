@@ -236,10 +236,52 @@ def weekly_entry(series, decimals=2):
             "chg_kind": "pp", "decimals": decimals, "spark": [round(v, 2) for _, v in series[-24:]], "stale": (date.today() - date.fromisoformat(d0)).days > 14}
 
 
+def macro_closes(fname):
+    path = os.path.join(ROOT, "data", "macro", fname)
+    if not os.path.exists(path):
+        return []
+    out = []
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        try:
+            out.append((r["date"], float(r["close"])))
+        except (KeyError, ValueError):
+            pass
+    return sorted(out)
+
+
+def us_on(series, day, within=4):
+    """Last close on or before `day`, no more than `within` days earlier; None otherwise (never filled from further back)."""
+    best = None
+    for d, v in series:
+        if d <= day:
+            best = (d, v)
+        else:
+            break
+    if best and (date.fromisoformat(day) - date.fromisoformat(best[0])).days <= within:
+        return best[1]
+    return None
+
+
+def nas_entry(ind, today):
+    """Quarterly national-accounts growth from data/economy/nas_quarterly.csv (MoSPI API). Growth is computed inside one base year."""
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import economy_nas_feed as nf
+    rows = nf.load()
+    if not rows:
+        return None
+    e = monthly_entry(nf.combined_yoy(rows, ind["feed"]["indicator"]), ind, today, "pp", ind["feed"].get("decimals", 1))
+    if e:
+        e["source_url"] = "https://www.mospi.gov.in/"
+    return e
+
+
 def rbi_weekly_entry(ind, today):
     f = ind["feed"]
     if f["kind"] == "rbi_weekly":
         e = weekly_entry(weekly_series(f["item"]), f.get("decimals", 2))
+    elif f["kind"] == "rbi_weekly_minus_macro":
+        us = macro_closes(f["file"])
+        e = weekly_entry(sorted((d, round(v - us_on(us, d), 6)) for d, v in weekly_series(f["item"]) if us_on(us, d) is not None), f.get("decimals", 2))
     else:
         a, b = dict(weekly_series(f["a"])), dict(weekly_series(f["b"]))
         e = weekly_entry(sorted((d, a[d] - b[d]) for d in a if d in b), f.get("decimals", 2))
@@ -372,7 +414,7 @@ def build(today=None):
                     data[k] = e
                 continue
             e = (macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate"
-                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else rbi_weekly_entry(ind, today) if kind in ("rbi_weekly", "rbi_weekly_spread") else core_entry(ind, today) if kind == "cpi2024_core" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
+                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else rbi_weekly_entry(ind, today) if kind in ("rbi_weekly", "rbi_weekly_spread", "rbi_weekly_minus_macro") else core_entry(ind, today) if kind == "cpi2024_core" else nas_entry(ind, today) if kind == "mospi_nas" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
         except Exception as ex:                      # one bad file must not block the rest
             print(f"{k}: skipped ({type(ex).__name__}: {ex})", file=sys.stderr)
             e = None
