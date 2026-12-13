@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-13T09:00Z",
+ "generated": "2026-12-13T09:43Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -257,6 +257,32 @@
    "first": "2025-06",
    "last": "2026-11",
    "rows": 68
+  },
+  {
+   "id": "macro.midcap50",
+   "title": "NIFTY Midcap 50",
+   "path": "data/macro/midcap50.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "present": true,
+   "bytes": 243263,
+   "first": "2007-09-24",
+   "last": "2026-12-11",
+   "rows": 4687
+  },
+  {
+   "id": "macro.smallcap250",
+   "title": "NIFTY Smallcap 250",
+   "path": "data/macro/smallcap250.csv",
+   "format": "csv",
+   "frequency": "daily",
+   "source": "Yahoo Finance",
+   "present": true,
+   "bytes": 245753,
+   "first": "2007-09-17",
+   "last": "2026-12-11",
+   "rows": 4734
   }
  ]
 }
