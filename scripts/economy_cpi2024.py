@@ -24,6 +24,18 @@ def main():
         print("  weight-like keys:", [k for k in rows[0] if "weight" in k.lower() or k.lower() in ("wt", "w")])
         gen = [x for x in rows if "general" in json.dumps(x).lower()][:6]
         print("  general rows:", json.dumps(gen, ensure_ascii=False)[:700])
+    combos = [{"base_year": "2024"}, {"base_year": "2024", "year": "2026"}, {"base_year": "2024", "series": "Current"}, {"base_year": "2024", "series": "Back"},
+              {"base_year": "2024", "year": "2026", "month_code": "1"}, {"base_year": "2024", "year": "2026", "month_code": "10"}, {"base_year": "2024", "year": "2025"},
+              {"base_year": "2012", "series": "Current", "year": "2026", "state_code": "99", "sector_code": "3"}, {"base_year": "2012", "series": "Current", "year": "2025", "month_code": "12", "state_code": "99", "sector_code": "3"}]
+    for prm in combos:
+        j = api.get(P, {**prm, "page": "1"})
+        d = j.get("data") or []
+        print("combo", prm, "->", len(d), "| total", (j.get("meta_data") or {}).get("totalRecords"), "| msg", str(j.get("msg") or j.get("message"))[:80], "| keys", sorted(d[0])[:14] if d else "-",
+              "| months", sorted({(str(x.get("year")), str(x.get("month"))[:3]) for x in d})[:4])
+    try:
+        print("filters:", json.dumps(api.get("/api/cpi/getCPIFilterByBaseYear", {"base_year": "2024"}) if False else {})[:10])
+    except Exception:
+        pass
     for yr in ("2025",):
         rows = api.pages(P, {"base_year": "2024", "series": "Current", "year": yr, "state_code": "99", "sector_code": "3"})
         print(f"== 2024-base for {yr}: {len(rows)} rows; months:", sorted({str(x.get('month')) for x in rows}))
