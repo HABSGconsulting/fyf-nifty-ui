@@ -19,5 +19,19 @@ class ReportTest(unittest.TestCase):
             self.assertNotIn(w, html.lower())
 
 
+
+class EconomyReportTest(unittest.TestCase):
+    def test_builds(self):
+        import economy_report as E
+        out = os.path.join(ROOT, "public", "booklet", "_e.html")
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        n = E.render(out)
+        html = open(out, encoding="utf-8").read()
+        os.remove(out)
+        self.assertGreaterEqual(n, 8)
+        self.assertIn("markets.fundyourfreedom.in/economy/", html)
+        self.assertIn("ARN-76668", html)
+
+
 if __name__ == "__main__":
     unittest.main()

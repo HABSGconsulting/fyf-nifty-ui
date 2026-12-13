@@ -1,0 +1,147 @@
+"""Indian economy report from public/economy/data.json + config/economy_indicators.json (same kit as the market report).
+Descriptive only: levels, changes, and where the latest reading sits among the readings shown. No forecasts."""
+import json, os, sys
+from datetime import datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kit as K  # noqa: E402
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+J = lambda *p: json.load(open(os.path.join(ROOT, *p), encoding="utf-8"))
+SITE = "https://markets.fundyourfreedom.in/economy/"
+GROUPS = [  # (kicker, title, lead, [keys], columns)
+    ("Prices", "Inflation: what the basket costs", "Retail and wholesale price changes compared with the same month a year earlier.", ["cpi_headline", "cpi_food", "wpi"], 1),
+    ("Output and tax", "Growth and activity", "Output, factory activity and tax collections.", ["gdp", "iip", "gst"], 1),
+    ("Interest rates", "Policy rate and liquidity", "What the RBI sets, what it means after inflation, and cash in the banking system.", ["repo", "real_repo", "liquidity"], 1),
+    ("Rupee and the world", "Currency, crude oil and global rates", "Daily series over about three months.", ["usdinr", "brent", "us10y", "dxy"], 2),
+    ("Investors", "The mutual fund industry", "Monthly AMFI figures.", ["aum", "category", "folios"], 1),
+]
+
+
+def fmt_chg(v, kind, dec=2):
+    if v is None:
+        return "–"
+    return {"pp": K.num(v, 2, True) + " pp", "pct": K.pct(v, 2)}.get(kind) or K.num(v, 0 if abs(v) >= 100 else 2, True)
+
+
+def labels(asof, n, step_days):
+    y, m = int(asof[:4]), int(asof[5:7])
+    out = []
+    for i in range(n):
+        back = (n - 1 - i) * step_days
+        mm = m - round(back / 30.4)
+        yy = y + (mm - 1) // 12
+        mm = (mm - 1) % 12 + 1
+        out.append(K.dstr(f"{yy}-{mm:02d}-01", "M y"))
+    return out
+
+
+def block(key, ind, cfg, h):
+    d = ind[key]
+    c = cfg[key]
+    dec = d.get("decimals", 2)
+    val = f"{d['value']:,.{dec}f}"
+    sp = d.get("spark") or []
+    n = len(sp)
+    chart = ""
+    rank = ""
+    if n >= 6:
+        daily = n > 30
+        lab = labels(d["asof"], n, 1.45 if daily else 91.3 if c["freq"].lower().startswith("quarter") else 30.4)
+        step = max(1, n // (4 if h < 130 else 6))
+        xt = [(i, lab[i]) for i in range(0, n, step)]
+        chart = K.fig(K.line_chart([{"pts": list(enumerate(sp)), "color": K.TEAL, "width": 1.8}], h=h, yfmt=lambda v: f"{v:,.{0 if abs(sp[-1]) >= 100 else 1}f}", xticks=xt, zero=min(sp) < 0 < max(sp),
+                                   marks=[(n - 1, sp[-1], val, K.AMBER)]))
+        below = sum(1 for x in sp if x < sp[-1])
+        rank = f" Among the {n} {'daily' if daily else 'monthly'} readings shown, {below} were lower; the range is {min(sp):,.{dec}f} to {max(sp):,.{dec}f}."
+    chips = f"1 month: <b>{fmt_chg(d.get('chg_1m'), d.get('chg_kind'))}</b> &nbsp;·&nbsp; 1 year: <b>{fmt_chg(d.get('chg_1y'), d.get('chg_kind'))}</b>"
+    head = (f'<div class="eh"><div><div class="en">{K.e(c["title"])}</div><div class="eu">{K.e(c["unit"])} · {K.e(c["freq"])} · as of {K.dstr(d["asof"])}</div></div>'
+            f'<div class="ev">{val}</div></div>')
+    txt = f'<p class="et"><b>What it is.</b> {K.e(c["what"])}{rank}</p><p class="et warn"><b>Read with care.</b> {K.e(c["caution"])}</p>'
+    src = f'<div class="es">{chips} &nbsp;·&nbsp; Source: {K.e(c["source"]["name"])}</div>'
+    return f'<div class="eb">{head}{chart}{txt}{src}</div>'
+
+
+EXTRA_CSS = """
+.eb{border-top:.4mm solid #DDD5C6;padding:3mm 0 2.6mm}.eb:first-of-type{border-top:0;padding-top:0}
+.eh{display:flex;justify-content:space-between;align-items:flex-end}.en{font:600 12.5pt Fraunces,serif;color:#122B25}.eu{font-size:7.8pt;color:#5B6E68;margin-top:.6mm}
+.ev{font:600 22pt Fraunces,serif;color:#0B4F4A}.et{margin:1mm 0 0;font-size:8.6pt;line-height:1.42;color:#3D524C}.et.warn{color:#6b5a3a}
+.es{font-size:7.8pt;color:#5B6E68;margin-top:1.2mm}.g2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}.g2 .eb{border-top:0}.g2 .ev{font-size:17pt}
+"""
+
+
+def build(now=None):
+    ind = J("public", "economy", "data.json")["indicators"]
+    cfg = J("config", "economy_indicators.json")["indicators"]
+    g = J("public", "guide-graph.json")["guides"]
+    now = now or datetime.now(timezone(timedelta(hours=5, minutes=30)))
+    asof = max(v["asof"] for v in ind.values())
+    ctx = dict(doc="Indian Economy Report", asof=K.dstr(asof), generated=K.dstr(now.strftime("%Y-%m-%d")))
+    pages = []
+
+    # at a glance: one table of everything live
+    rows = []
+    for k, c in cfg.items():
+        if k in ind:
+            d = ind[k]
+            dec = d.get("decimals", 2)
+            rows.append((K.e(c["title"]), K.e(c["unit"]), f"<b>{d['value']:,.{dec}f}</b>", fmt_chg(d.get("chg_1m"), d.get("chg_kind")), fmt_chg(d.get("chg_1y"), d.get("chg_kind")), K.dstr(d["asof"], "M y")))
+    cp, rp = ind["cpi_headline"], ind["real_repo"]
+    pts = [f"<b>Prices.</b> Retail inflation was {cp['value']}% in {K.dstr(cp['asof'], 'M y')}; food inflation {ind['cpi_food']['value']}% and wholesale inflation {ind['wpi']['value']}%.",
+           f"<b>Rates.</b> The repo rate is {ind['repo']['value']}%. Subtracting the latest retail inflation gives {K.num(rp['value'], 2, True)} percentage points after inflation.",
+           f"<b>Output.</b> GDP grew {ind['gdp']['value']}% year on year in the latest quarter; factory output rose {ind['iip']['value']}%.",
+           f"<b>Rupee.</b> USD/INR is {ind['usdinr']['value']}, {fmt_chg(ind['usdinr']['chg_1y'], 'pct')} over a year; Brent crude is US${ind['brent']['value']} a barrel.",
+           f"<b>Investors.</b> Mutual fund assets stand at ₹{ind['aum']['value']} lakh crore across {ind['folios']['value']} crore folios."]
+    inner = ('<div class="kick">Snapshot</div><h1>The economy at a glance</h1>'
+             '<p class="lead">Sixteen official and market series, each shown with its latest reading and its change over one month and one year.</p>'
+             + K.table(["Indicator", "Unit", "Latest", "1 month", "1 year", "As of"], rows, right=(2, 3, 4)) + '<h2>In brief</h2>' + K.points(pts)
+             + '<p class="note">Changes are in percentage points (pp) for rates and growth figures, and per cent for levels. Where a monthly release is the latest, “as of” is the month it covers.</p>')
+    pages.append(("At a glance", "The economy at a glance", inner, K.more(g["inflation-rates-growth-dials"]["title"], g["inflation-rates-growth-dials"]["url_en"])))
+
+    for kick, title, lead, keys, cols in GROUPS:
+        keys = [k for k in keys if k in ind]
+        if not keys:
+            continue
+        if cols == 2:
+            body = '<div class="g2">' + "".join(block(k, ind, cfg, 120) for k in keys) + "</div>"
+        else:
+            body = "".join(block(k, ind, cfg, 118 if len(keys) == 3 else 140) for k in keys)
+        first_guide = next(s for s in cfg[keys[0]]["guides"] if s in g)
+        pages.append((title, title, f'<div class="kick">{K.e(kick)}</div><h1>{K.e(title)}</h1><p class="lead">{K.e(lead)}</p>' + body, K.more(g[first_guide]["title"], g[first_guide]["url_en"])))
+
+    picks = ["inflation-rates-growth-dials", "macro-data-and-long-term-plans", "base-effects"]
+    gh = ""
+    for s in picks:
+        gi = g[s]
+        gh += f'<div class="guide"><div class="gq">{K.qr_svg(gi["url_en"])}</div><div><div class="tag">{K.e(gi.get("track", "Guide"))}</div><h3>{K.e(gi["title"])}</h3><a href="{K.e(gi["url_en"])}">{K.e(gi["url_en"])}</a></div></div>'
+    pages.append(("Read more", "Read more", '<div class="kick">Read more</div><h1>Go deeper on the website</h1><p class="lead">Each indicator has a plain-English explanation on the website: what it measures, where it comes from and how to read it. Scan a code or tap a link.</p>' + gh
+                  + f'<div class="box" style="margin-top:6mm"><p><b>The live economy page</b> is updated as each release arrives: <a href="{SITE}" style="color:{K.TEAL_D};font-weight:700">{SITE.replace("https://", "")}</a></p></div>', ""))
+    legal = ('<div class="kick">Important information</div><h1>Disclosures</h1><div class="legal">'
+             '<p><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b></p>'
+             '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. This report is strictly for education and historical perspective. It describes published data and is not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future.</p>'
+             '<p>Every figure is a published statistic with the date it covers. Nothing here is a forecast. Official figures are revised by their publishers; the latest release prevails. Real repo rate is the repo rate in force at month end minus that month’s headline retail inflation, calculated by Fund Your Freedom.</p>'
+             '<p>Sources: Ministry of Statistics and Programme Implementation (CPI, IIP, GDP), Office of the Economic Adviser (WPI), GST Council and PIB (GST), Reserve Bank of India (repo rate, liquidity), AMFI (mutual fund data), and public market data (USD/INR, Brent crude, US 10-year yield, US dollar index). Each indicator names its source on its page.</p>'
+             '<p>Disclosures and disclaimer: fundyourfreedom.in/legal/disclosures/ and fundyourfreedom.in/legal/disclaimer/. Verify the ARN at amfiindia.com/locate-distributor. Investor grievances: SEBI SCORES (scores.sebi.gov.in) and SMART ODR (smartodr.in).</p></div>')
+    pages.append(("Disclosures", "Disclosures", legal, ""))
+    return ctx, pages
+
+
+def render(out_html, now=None):
+    ctx, pages = build(now)
+    total = len(pages) + 1
+    toc = "".join(f'<div><span>{K.e(p[1])}</span><span>{i + 2}</span></div>' for i, p in enumerate(pages))
+    cover = ('<div class="cv"><div class="kick">Fund Your Freedom · Markets</div><h1>Indian Economy<br>Report</h1>'
+             '<p class="lead">Inflation, growth, interest rates, the rupee and the mutual fund industry, explained in plain words from the latest published data.</p>'
+             f'<div class="meta">Latest data <b>{K.e(ctx["asof"])}</b> &nbsp;·&nbsp; Generated <b>{K.e(ctx["generated"])}</b></div>'
+             f'<div class="qr"><div class="q">{K.qr_svg(SITE)}</div><div><a href="{SITE}">{SITE.replace("https://", "")}</a><p>Scan or tap for the live economy page.</p></div></div>'
+             f'<div class="toch">Contents</div><div class="toc">{toc}</div></div>')
+    hp = [K.page(cover, 1, total, "Cover", ctx, "cover")] + [K.page(inner, i + 2, total, t, ctx, "", more) for i, (t, _, inner, more) in enumerate(pages)]
+    doc = K.document(hp, "FYF Indian Economy Report").replace("</style>", EXTRA_CSS + "</style>", 1)
+    open(out_html, "w", encoding="utf-8").write(doc)
+    return len(hp)
+
+
+if __name__ == "__main__":
+    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "public", "booklet", "economy-report.html")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    print("pages:", render(out))

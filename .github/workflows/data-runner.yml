@@ -225,8 +225,10 @@ jobs:
           pip install segno
           python scripts/report/market_report.py public/booklet/report.html
           node scripts/report/render_pdf.js public/booklet/report.html public/booklet/fyf-market-booklet.pdf
+          python scripts/report/economy_report.py public/booklet/economy-report.html
+          node scripts/report/render_pdf.js public/booklet/economy-report.html public/booklet/fyf-economy-report.pdf
           gh release view booklet-latest >/dev/null 2>&1 || gh release create booklet-latest --title "Latest market booklet" --notes "Rebuilt after each trading day. The asset is replaced, not added to, so the repository does not grow."
-          gh release upload booklet-latest public/booklet/fyf-market-booklet.pdf --clobber
+          gh release upload booklet-latest public/booklet/fyf-market-booklet.pdf public/booklet/fyf-economy-report.pdf --clobber
 
       - name: Verdict (fail the run if a critical step failed)
         if: always()
