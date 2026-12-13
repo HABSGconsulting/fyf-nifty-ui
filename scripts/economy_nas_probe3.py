@@ -6,7 +6,7 @@ from economy_mospi_feed import Api
 api = Api(); api.login()
 for by in ("2022-23", "2011-12"):
     for code in range(1, 21):
-        rows = api.pages("/api/nas/getNASData", {"base_year": by, "series": "Constant", "frequency_code": "2", "indicator_code": str(code), "limit": "100"})
+        rows = api.pages("/api/nas/getNASData", {"base_year": by, "series": "Current", "frequency_code": "2", "indicator_code": str(code), "limit": "100"})
         if not rows:
             continue
         ind = sorted({r.get("indicator") for r in rows}); ys = sorted({r.get("year") for r in rows}); ind2 = sorted({str(r.get("industry")) for r in rows})[:6]
