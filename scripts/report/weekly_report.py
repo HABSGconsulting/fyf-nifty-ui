@@ -24,6 +24,16 @@ def week_change(rows, asof, days=7):
     return last, ref
 
 
+def sector_week():
+    """Weekly sector changes from stored closes; empty until six sessions are saved."""
+    try:
+        import sector_history as sh
+    except ImportError:
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import sector_history as sh
+    return sh.weekly_changes(sh.load())
+
+
 def build(now=None):
     now = now or datetime.now(timezone(timedelta(hours=5, minutes=30)))
     c, arch, g = J("public", "chart-data.json"), J("data", "history_archive.json"), J("public", "guide-graph.json")["guides"]
@@ -41,7 +51,7 @@ def build(now=None):
     pctile = sum(1 for x in r5 if x < wpct) / len(r5) * 100
     up = sum(1 for h in wk if h["pct_change"] > 0)
     hi, lo = max(h["high"] for h in wk), min(h["low"] for h in wk)
-    ch = K.bars([h["pct_change"] for h in wk], [K.dstr(h["date"], "d M") for h in wk], h=150, label_fmt=lambda x: f"{x:+.2f}%", yfmt=lambda x: f"{x:.1f}%")
+    ch = K.bars([h["pct_change"] for h in wk], [K.dstr(h["date"], "d M") for h in wk], h=(95 if sector_week() else 150), label_fmt=lambda x: f"{x:+.2f}%", yfmt=lambda x: f"{x:.1f}%")
 
     # linked markets and rates
     rows = []
@@ -66,11 +76,18 @@ def build(now=None):
     cfg = J("config", "economy_indicators.json")["indicators"]
     rrows = [(K.e(cfg[k]["title"]), K.dstr(d["asof"], "M Y") if d["asof"][-2:] != "04" or True else "", f"<b>{d['value']:,.{d.get('decimals', 2)}f}</b>", K.e(cfg[k]["unit"]), "–" if d.get("chg_1m") is None else (K.num(d["chg_1m"], 2, True) + (" pp" if d.get("chg_kind") == "pp" else "%" if d.get("chg_kind") == "pct" else ""))) for k, d in rel]
 
+    sec = sector_week()
+    sec_html = ""
+    if sec:
+        sec_html = ('<h2>Sectors over the week <small>five sessions, per cent</small></h2>'
+                    + K.table(["Sector", "Change"], [(K.e(x["sector"]), K.pct(x["pct"])) for x in sec], right=(1,))
+                    + f'<p class="note">Closes from {K.dstr(sec[0]["from"], "d M")} to {K.dstr(sec[0]["to"], "d M")}, stored by this site since it began saving them.</p>')
     p1 = (f'<div class="kick">Week ended {K.dstr(asof)}</div><h1>NIFTY 50 weekly review</h1>'
           f'<div style="display:flex;gap:6mm;align-items:center;margin:0 0 3mm"><div style="width:20mm;flex:none">{K.qr_svg(SITE)}</div><div class="lead" style="margin:0">The index closed at <b>{close:,.2f}</b>, {"up" if wpct >= 0 else "down"} {abs(wpct):.2f}% on the week. <a href="{SITE}" style="color:{K.TEAL_D};font-weight:700">{SITE.replace("https://", "")}</a> has the live terminal; scan the code or tap the link.</div></div>'
           + K.kpis([("Week", K.pct(wpct), f"From {base['close']:,.2f} on {K.dstr(base['date'], 'd M')}"), ("Year to date", K.pct(ytd), "Since the last close of 2025"), ("Sessions rising", f"{up} of 5", f"Range {lo:,.0f} to {hi:,.0f}")], 3)
           + '<h2>The five sessions <small>daily change, per cent</small></h2>' + K.fig(ch, "Each bar is one session’s change from the previous close.")
           + f'<p>A five-session change of {K.pct(wpct)} sits at the {int(round(pctile))}th percentile of all {len(r5):,} five-session windows since 2007: {pctile:.0f}% of them were lower.</p>'
+          + sec_html
           + K.insight("The index’s last five sessions, and how unusual a week of this size has been over the record.", "A weekly view is quieter than a daily one but still moves a lot by chance.", "Five sessions is a short window; it tells you what happened, not what comes next."))
     p2 = ('<div class="kick">Markets and rates</div><h1>Against a week earlier</h1>'
           '<p class="lead">Linked markets are compared with the close one week before their latest reading. Rates come from the RBI weekly statistical supplement.</p>'
