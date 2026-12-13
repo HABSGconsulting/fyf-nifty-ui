@@ -360,9 +360,30 @@ def build(now=None):
     rch2 = K.bars([x["return_pct"] for x in iy], [str(x["year"])[2:] if i % 2 == 0 else "" for i, x in enumerate(iy)], h=160, yfmt=lambda x: f"{x:.0f}%")
     ra_ = LH["risk_adjusted"]
     m15 = LH["missing_best_days"]["15y"]
+    # episodes where the 2-year price return was -10% or worse at a month end, and the 3 years that followed
+    mend = {}
+    for d_, c_ in arch:
+        mend[d_[:7]] = (d_, c_)
+    mk = sorted(mend)
+    hits = [(i, k, mend[k][1] / mend[mk[i - 24]][1] - 1) for i, k in enumerate(mk) if i >= 24 and mend[k][1] / mend[mk[i - 24]][1] - 1 <= -0.10]
+    eps = []
+    for h in hits:
+        if eps and h[0] - eps[-1][-1][0] <= 3:
+            eps[-1].append(h)
+        else:
+            eps.append([h])
+    frows = []
+    for e_ in eps:
+        i, k, r2y = min(e_, key=lambda x: x[2])
+        j = i + 36
+        nxt = (mend[mk[j]][1] / mend[k][1] - 1) * 100 if j < len(mk) else None
+        frows.append((f"{K.dstr(k + '-01', 'M Y')}", K.pct(r2y * 100, 1), (K.pct(nxt, 1) + f" ({K.num(((1 + nxt / 100) ** (1 / 3) - 1) * 100, 1)}% a year)") if nxt is not None else "Three years not yet elapsed"))
+    fall2 = ('<h2>After a two-year fall <small>month-ends where the 2-year price return was −10% or worse</small></h2>'
+             + K.table(["Deepest month of the episode", "2-year return then", "Price return over the next 3 years"], frows, right=(1, 2))
+             + f'<p class="note">{len(eps)} separate episodes since 2007, so this is a very small sample; each is one market cycle, not many independent trials. Price index only; dividends are not included. The latest episode shows the condition in {K.dstr(eps[-1][0][1] + "-01", "M Y") if False else K.dstr(min(eps[-1], key=lambda x: x[2])[1] + "-01", "M Y")}; its three years have not yet passed.</p>')
     inner = (f'<div class="kick">Regimes and calendar years</div><h1>From similar starting points, and year by year</h1>'
              f'<p class="lead">Today’s state is “{ch_["state_label"]}”. The table shows the annual return that followed days in the same state; the charts show every calendar year’s deepest dip and final return.</p>'
-             + K.table(["Horizon", "Windows", "Worst", "25th pct", "Median", "75th pct", "Best", "Positive"], hr, right=(1, 2, 3, 4, 5, 6, 7))
+             + K.table(["Horizon", "Windows", "Worst", "25th pct", "Median", "75th pct", "Best", "Positive"], hr, right=(1, 2, 3, 4, 5, 6, 7)) + fall2
              + '<div class="cols"><div><h2>Deepest dip inside each year</h2>' + K.fig(ich) + '</div><div><h2>Return for each year</h2>' + K.fig(rch2) + '</div></div>'
              + f'<p>The best calendar month was {ra_["best_month"]["month"]} ({K.pct(ra_["best_month"]["pct"], 1)}) and the worst {ra_["worst_month"]["month"]} ({K.pct(ra_["worst_month"]["pct"], 1)}). Over 15 years a ₹1 lakh investment grew to ₹{m15["stayed_invested"]["lakh_value"] / 100000:.2f} lakh; missing the 10 best days gives ₹{m15["missed_10"]["lakh_value"] / 100000:.2f} lakh and the 20 best ₹{m15["missed_20"]["lakh_value"] / 100000:.2f} lakh.</p>'
              + K.insight("What happened over 1, 3 and 5 years from days that resembled today in distance from the peak and in volatility, plus each year’s dip and return.", "Every year has a dip inside it, even the strong ones, so a dip is an ordinary part of a year.", "Overlapping windows mean far fewer independent cases than the counts suggest; this is history, not a range for the future."))
