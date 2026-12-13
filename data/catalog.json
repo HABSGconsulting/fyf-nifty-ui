@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-13T06:03Z",
+ "generated": "2026-12-13T06:29Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -180,10 +180,10 @@
    "unit": "₹ crore, folios",
    "provenance": "per record, field src (url, sha256, fetched_at, parser)",
    "present": true,
-   "bytes": 4786,
-   "first": "2026-09",
+   "bytes": 22041,
+   "first": "2025-09",
    "last": "2026-11",
-   "rows": 3
+   "rows": 15
   },
   {
    "id": "policy.rbi_liquidity",
@@ -253,10 +253,10 @@
    "unit": "% or Rs lakh crore",
    "provenance": "per row: source_url, quote, checks, model, fetched_at, parser",
    "present": true,
-   "bytes": 22883,
+   "bytes": 26646,
    "first": "2025-06",
    "last": "2026-11",
-   "rows": 57
+   "rows": 67
   }
  ]
 }
