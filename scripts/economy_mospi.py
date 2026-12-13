@@ -74,22 +74,27 @@ def main():
             token = tok; print("token received, length", len(tok)); break
     if not token:
         print("NO TOKEN: login did not work with either field name"); return 0
-    # 2b. what the live front end calls
+    # 2b. every script chunk of the front end: where does it call?
     try:
-        js = s.get(BASE + "/static/js/main.addddd18.js", timeout=60).text
-        found = sorted(set(re.findall(r'["\'`]([A-Za-z0-9_/\-]*(?:getCPI|getItem|getWPI|getIIP|getNAS|getGDP|getPLFS|getASI|getEnergy|usersignup|login)[A-Za-z0-9_/\-]*)', js)))
-        print("api-ish strings:", found[:40])
-        for kw in ("getCPIIndex", "base_year", "Current_series", "wpi", "iip"):
-            ms = list(re.finditer(kw, js))
-            print(f"[{kw}] {len(ms)} hits")
-            for m in ms[:2]:
-                print("   ", js[max(0, m.start() - 150): m.start() + 250].replace("\n", " "))
-    except Exception as e:
-        print("main.js", type(e).__name__)
-    for path, prm in (("/api/getCPIIndex", {"Series": "Current_series_2012", "Year": "2024", "Month": "1", "Format": "JSON"}),
+        man = s.get(BASE + "/asset-manifest.json", timeout=30)
+        files = sorted({v for v in (man.json().get("files") or {}).values() if v.endswith(".js")}) if man.status_code == 200 else []
+    except Exception:
+        files = []
+    files = files or ["/static/js/main.addddd18.js"]
+    print("js files:", len(files))
+    for f in files:
+        try:
+            js = s.get(BASE + f, timeout=60).text
+        except Exception as e:
+            print(f, type(e).__name__); continue
+        hits = sorted(set(re.findall(r'["\'`]((?:https?://[^"\'`\s]*|/)?(?:api|cpi|wpi|iip|nas|swagger)[A-Za-z0-9_/\-\.\?=&]*(?:json|Index|index|login|signup|metadata|Metadata|docs)[A-Za-z0-9_/\-\.\?=&]*)', js)))
+        print(f, len(js), hits[:25])
+        for m in list(re.finditer(r'(?:Series|base_year|getCPI|getItem|getWPI|getIIP|swagger\.json|openapi)', js))[:4]:
+            print("    ctx:", js[max(0, m.start() - 120): m.start() + 200].replace("\n", " "))
+    for path, prm in (("/api/cpi", {}), ("/api/wpi", {}), ("/api/iip", {}), ("/cpi", {}), ("/api/cpi/swagger.json", {}), ("/api/cpi/docs", {}), ("/api/cpi/getCPIIndex", {"Series": "Current_series_2012", "Year": "2024", "Month": "1", "Format": "JSON"}),
                       ("/api/cpi/getCPIIndex", {"base_year": "2024", "series": "Current", "year": "2026", "month_code": "10"})):
         r = s.get(BASE + path, params=prm, headers={"Authorization": token}, timeout=60)
-        print("RAW", path, prm, "→", r.status_code, clean(r.text)[:300])
+        print("RAW", path, prm, "→", r.status_code, r.headers.get("content-type", "")[:25], clean(r.text)[:200].replace("\n", " "))
     # 3. CPI rows
     def get(path, params):
         for auth in (token, "Bearer " + token):
