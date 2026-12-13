@@ -185,10 +185,14 @@ def extracted_entry(ind, today):
     rows = extracted_rows(ind.get("_id", ""))
     if not rows:
         return None
-    e = monthly_entry(sorted((k, v[0]) for k, v in rows.items()), ind, today, decimals=ind["feed"].get("decimals", 1))
+    e = monthly_entry(sorted((k, v[0]) for k, v in rows.items()), ind, today, decimals=ind["feed"].get("decimals", 1), kind=ind["feed"].get("change", "pp"))
     if e:
         e["source_url"] = rows[max(rows)][1]
     return e
+
+
+def _chg(a, b, kind):
+    return round((a / b - 1) * 100, 2) if kind == "pct" and b else round(a - b, 2)
 
 
 def monthly_entry(series, ind, today, kind="pp", decimals=1):
@@ -201,8 +205,8 @@ def monthly_entry(series, ind, today, kind="pp", decimals=1):
     prev = d.get(f"{int(key[:4]) - (key[5:] == '01')}-{(int(key[5:]) - 2) % 12 + 1:02d}")
     yago = d.get(f"{int(key[:4]) - 1}-{key[5:]}")
     asof = month_end(key)
-    return {"value": round(val, decimals), "asof": asof, "chg_1m": None if prev is None else round(val - prev, 2),
-            "chg_1y": None if yago is None else round(val - yago, 2), "chg_kind": kind, "decimals": decimals,
+    return {"value": round(val, decimals), "asof": asof, "chg_1m": None if prev is None else _chg(val, prev, kind),
+            "chg_1y": None if yago is None else _chg(val, yago, kind), "chg_kind": kind, "decimals": decimals,
             "spark": [round(v, 2) for _, v in series[-24:]],
             "stale": (today - date.fromisoformat(asof)).days > STALE_DAYS["Quarterly" if str(ind.get("freq", "")).startswith("Quarter") else "Monthly"] + 20}
 

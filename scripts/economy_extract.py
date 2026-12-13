@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "economy", "extracted.csv")
 FIELDS = ["indicator", "period", "value", "unit", "source_url", "quote", "checks", "model", "fetched_at", "parser"]
 PARSER = "extract-1"
-OFFICIAL = ("pib.gov.in", "mospi.gov.in", "rbi.org.in", "gst.gov.in", "gstcouncil.gov.in", "commerce.gov.in", "finmin.nic.in", "incometaxindia.gov.in", "eaindustry.nic.in")
+OFFICIAL = ("pib.gov.in", "mospi.gov.in", "rbi.org.in", "gst.gov.in", "gstcouncil.gov.in", "commerce.gov.in", "finmin.nic.in", "incometaxindia.gov.in", "eaindustry.nic.in", "amfiindia.com", "nsdl.co.in", "cdslindia.com")
 
 TARGETS = {
     "cpi_headline": dict(what="the all-India year-on-year CPI (combined) inflation rate for the latest month, from the MoSPI press release", unit="% year on year", lo=-5, hi=15, freq="M", lag=1),
@@ -26,6 +26,10 @@ TARGETS = {
     "iip": dict(what="the year-on-year growth rate of the Index of Industrial Production (IIP) for the latest month, from the MoSPI press release", unit="% year on year", lo=-15, hi=25, freq="M", lag=2),
     "gst": dict(what="the gross GST revenue collected in the latest month, in Rs lakh crore (convert from crore if needed), from the Ministry of Finance press release", unit="Rs lakh crore", lo=0.5, hi=4, freq="M", lag=1, source_scale=100000),
     "gdp": dict(what="the year-on-year real GDP growth rate for the latest quarter (the period is the LAST month of that quarter, e.g. 2026-09 for July-September 2026), from the MoSPI quarterly estimates press release", unit="% year on year, real", lo=-10, hi=15, freq="M", lag=6),
+    "sip": dict(what="the total monthly SIP contribution (SIP inflow) of the Indian mutual fund industry in Rs crore for the latest month, from AMFI's monthly data release", unit="Rs crore", lo=5000, hi=60000, freq="M", lag=1),
+    "forex": dict(what="India's total foreign exchange reserves in US$ billion as on the last Friday of the latest month, from the RBI weekly statistical supplement or RBI press release", unit="US$ billion", lo=300, hi=1000, freq="M", lag=1),
+    "demat": dict(what="the total number of demat accounts in India in crore at the end of the latest month, from NSDL and CDSL data (give the combined total if both are reported)", unit="crore", lo=5, hi=60, freq="M", lag=1),
+    "ca": dict(what="India's current account balance as a percentage of GDP for the latest quarter (negative means deficit; the period is the LAST month of that quarter, e.g. 2026-09 for July-September 2026), from the RBI balance of payments press release", unit="% of GDP", lo=-8, hi=5, freq="M", lag=6, quarterly=True),
 }
 
 PROMPT = """Today is {today}. Use Google Search to find {what}.
@@ -53,7 +57,7 @@ def period_label(period, quarterly=False):
 def backfill_periods(i, today, months=12):
     t = TARGETS[i]
     latest = months_back(today, t.get("lag", 1))
-    if i == "gdp":                                             # quarter-end months, going back
+    if t.get("quarterly") or i == "gdp":                       # quarter-end months, going back
         y, m = int(latest[:4]), int(latest[5:])
         out = []
         for _ in range(5):
@@ -239,7 +243,7 @@ def run_backfill(ids, key, models, session, dry):
     def work(job):
         i, p = job
         t = TARGETS[i]
-        label = period_label(p, quarterly=(i == "gdp"))
+        label = period_label(p, quarterly=bool(TARGETS[i].get("quarterly") or i == "gdp"))
         prompt = PROMPT_PERIOD.format(today=date.today().isoformat(), what=t["what"], label=label, period=p, unit=t["unit"])
         item = None
         for attempt in range(2):                              # second try nudges the search toward the monthly press release / table

@@ -456,7 +456,9 @@
     "forex-reserves-explained"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "extracted",
+    "decimals": 1,
+    "change": "pct"
    },
    "mechanism": "The RBI holds foreign currency assets, gold and other reserve assets. Their value changes with exchange rates and gold prices, besides the RBI's own purchases and sales.",
    "prompt": "Did the total change because of actual purchases or sales, or because assets were revalued?"
@@ -477,7 +479,9 @@
     "current-account-explained"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "extracted",
+    "decimals": 1,
+    "change": "pp"
    },
    "mechanism": "The current account records what the country earns from, and pays for, goods, services, income and transfers with the rest of the world. A deficit means payments exceeded earnings in the period and were financed by capital inflows.",
    "prompt": "How much of the change comes from oil prices, and how much from underlying trade?"
@@ -573,7 +577,9 @@
     "how-to-read-amfi-monthly-release"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "extracted",
+    "decimals": 0,
+    "change": "pct"
    },
    "mechanism": "Each month, SIP instalments are collected from investors' bank accounts and invested in schemes. The inflow figure adds up every instalment collected in the month; it does not count new or stopped SIPs.",
    "prompt": "Is the number of SIP accounts growing, or is the average instalment growing?"
@@ -667,7 +673,9 @@
     "demat-accounts-vs-investors"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "extracted",
+    "decimals": 2,
+    "change": "pct"
    },
    "mechanism": "A demat account holds shares and other securities electronically. Several accounts can belong to one person, and many accounts are not used in a given month.",
    "prompt": "Is an account count the right measure of the participation you want to understand?"
