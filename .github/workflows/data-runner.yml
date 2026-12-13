@@ -56,7 +56,7 @@ jobs:
       - name: Unit tests
         id: tests
         continue-on-error: true
-        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_valuation tests.test_valuation_nse_daily tests.test_economy tests.test_economy_feeds
+        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_valuation tests.test_valuation_nse_daily tests.test_economy tests.test_economy_feeds tests.test_catalog
 
       # ---------------- Prices, VIX, valuation (engine/) ----------------
       - name: Stage snapshots & archives
@@ -175,10 +175,19 @@ jobs:
 
       - name: Economy tiles (non-critical)
         continue-on-error: true
+        env:
+          MOSPI_USERNAME: ${{ secrets.MOSPI_USERNAME }}
+          MOSPI_PASS: ${{ secrets.MOSPI_PASS }}
         run: |
+          # MoSPI history changes monthly: refresh on Mondays, or whenever the files are missing
+          if [ "$(date -u +%u)" = "1" ] || [ ! -f data/economy/cpi_allindia.csv ]; then
+            python scripts/economy_mospi_feed.py cpi || true
+            python scripts/economy_mospi_feed.py wpi || true
+          fi
           python scripts/economy_feeds.py amfi --months 3 || true
           python scripts/economy_feeds.py rbi || true
           python scripts/economy_data.py
+          python scripts/build_catalog.py
 
       - name: Data health (writes public/status.json)
         id: health
@@ -191,7 +200,7 @@ jobs:
           git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
           for p in data/snapshots data/history_archive.json data/valuation_archive.json public/chart-data.json \
-                   data/futures public/futures public/deep data/macro data/valuation data/valuation_archive.json data/economy public/economy/data.json public/status.json; do
+                   data/futures public/futures public/deep data/macro data/valuation data/valuation_archive.json data/economy data/catalog.json public/economy/data.json public/status.json; do
             [ -e "$p" ] && git add "$p"
           done
           if git diff --cached --quiet; then echo "No data changes to commit."; exit 0; fi

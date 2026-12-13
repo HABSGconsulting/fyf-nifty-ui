@@ -113,3 +113,32 @@ class Data(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MospiFeeds(unittest.TestCase):
+    def test_cpi_and_wpi_entries(self):
+        import csv, tempfile
+        from datetime import date
+        from scripts import economy_data as ed
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "data", "economy"))
+            with open(os.path.join(d, "data", "economy", "cpi_allindia.csv"), "w", newline="") as f:
+                w = csv.writer(f); w.writerow(["year", "month", "group", "subgroup", "index", "inflation", "status", "series"])
+                for i, (y, m) in enumerate([(2025, 10), (2025, 11), (2025, 12)]):
+                    w.writerow([y, f"{m:02d}", "General", "General Index (All Groups)", 190 + i, 0.25 + i * 0.1, "F", "Current"])
+                    w.writerow([y, f"{m:02d}", "Consumer Food Price", "Consumer Food Price-Overall", 200, -2.0 - i, "F", "Current"])
+            with open(os.path.join(d, "data", "economy", "wpi_headline.csv"), "w", newline="") as f:
+                w = csv.writer(f); w.writerow(["year", "month", "majorgroup", "group", "index", "base_year"])
+                w.writerow([2025, "04", "Wholesale price index", "", 160, "2011-12"]); w.writerow([2026, "04", "Wholesale price index", "", 168, "2011-12"])
+                w.writerow([2026, "04", "Primary articles", "", 999, "2011-12"])
+            old = ed.ROOT; ed.ROOT = d
+            try:
+                h = ed.cpi_entry({"feed": {"group": "General"}}, date(2026, 1, 5))
+                self.assertEqual(h["value"], 0.5); self.assertEqual(h["asof"], "2025-12-31"); self.assertEqual(h["chg_1m"], 0.1)
+                fd = ed.cpi_entry({"feed": {"group": "Consumer Food Price", "subgroup_ends": "Overall"}}, date(2026, 1, 5))
+                self.assertEqual(fd["value"], -4.0)
+                self.assertTrue(ed.cpi_entry({"feed": {"group": "General"}}, date(2026, 12, 13))["stale"])
+                w = ed.wpi_entry({}, date(2026, 5, 20))
+                self.assertEqual(w["value"], 5.0); self.assertFalse(w["stale"])
+            finally:
+                ed.ROOT = old

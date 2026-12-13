@@ -8,7 +8,7 @@ on:
         description: 'probe = reachability table; explore = page structure of candidate sources'
         default: 'explore'
         type: choice
-        options: ['probe', 'explore', 'explore2', 'feeds']
+        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi', 'mospi-feed', 'pib']
 
 permissions:
   contents: read
@@ -24,8 +24,23 @@ jobs:
           python-version: '3.12'
       - run: pip install requests pypdf
       - name: Run
+        env:
+          MOSPI_USERNAME: ${{ secrets.MOSPI_USERNAME }}
+          MOSPI_PASS: ${{ secrets.MOSPI_PASS }}
         run: |
-          if [ "${{ github.event.inputs.mode }}" = "feeds" ]; then
+          if [ "${{ github.event.inputs.mode }}" = "pib" ]; then
+            python scripts/economy_pib_explore.py
+          elif [ "${{ github.event.inputs.mode }}" = "mospi-feed" ]; then
+            python scripts/economy_mospi_feed.py cpi
+            python scripts/economy_mospi_feed.py wpi
+            python scripts/economy_data.py
+            python - <<'PY'
+          import json
+          d = json.load(open("public/economy/data.json"))["indicators"]
+          for k in ("cpi_headline", "cpi_food", "wpi"):
+              print(k, {a: b for a, b in d.get(k, {}).items() if a != "spark"})
+          PY
+          elif [ "${{ github.event.inputs.mode }}" = "feeds" ]; then
             python scripts/economy_feeds.py amfi --months 2 --dry
             python scripts/economy_feeds.py rbi --dry
           else
