@@ -13,7 +13,7 @@ from datetime import date, datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REG = os.path.join(ROOT, "config", "economy_indicators.json")
 OUT = os.path.join(ROOT, "public", "economy", "data.json")
-STALE_DAYS = {"Daily": 6, "Weekly": 14, "Monthly": 50}
+STALE_DAYS = {"Daily": 6, "Weekly": 14, "Monthly": 50, "Quarterly": 120}
 
 
 def read_close(path):
@@ -204,7 +204,7 @@ def monthly_entry(series, ind, today, kind="pp", decimals=1):
     return {"value": round(val, decimals), "asof": asof, "chg_1m": None if prev is None else round(val - prev, 2),
             "chg_1y": None if yago is None else round(val - yago, 2), "chg_kind": kind, "decimals": decimals,
             "spark": [round(v, 2) for _, v in series[-24:]],
-            "stale": (today - date.fromisoformat(asof)).days > STALE_DAYS["Monthly"] + 20}
+            "stale": (today - date.fromisoformat(asof)).days > STALE_DAYS["Quarterly" if str(ind.get("freq", "")).startswith("Quarter") else "Monthly"] + 20}
 
 
 def cpi_entry(ind, today):
