@@ -195,6 +195,24 @@ def _chg(a, b, kind):
     return round((a / b - 1) * 100, 2) if kind == "pct" and b else round(a - b, 2)
 
 
+def core_entry(ind, today):
+    import csv
+    path = os.path.join(ROOT, "data", "economy", "cpi2024_allindia.csv")
+    if not os.path.exists(path):
+        return None
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import cpi_core
+    rows = [dict(r, ym=f"{r['year']}-{r['month']}") for r in csv.DictReader(open(path, encoding="utf-8"))]
+    series, info = cpi_core.core_series(rows)
+    if not series:
+        print(f"cpi_core: not published ({info})", file=sys.stderr)
+        return None
+    e = monthly_entry(series, ind, today, decimals=ind["feed"].get("decimals", 1))
+    if e:
+        e["source_url"] = "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi"
+    return e
+
+
 def monthly_entry(series, ind, today, kind="pp", decimals=1):
     """series: sorted [(YYYY-MM, value)] of year-on-year % values."""
     series = [(k, v) for k, v in series if v is not None]
@@ -319,7 +337,7 @@ def build(today=None):
                     data[k] = e
                 continue
             e = (macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate"
-                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
+                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else core_entry(ind, today) if kind == "cpi2024_core" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
         except Exception as ex:                      # one bad file must not block the rest
             print(f"{k}: skipped ({type(ex).__name__}: {ex})", file=sys.stderr)
             e = None

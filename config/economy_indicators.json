@@ -148,7 +148,7 @@
    "freq": "Monthly",
    "lag": "with CPI",
    "what": "CPI with food and fuel taken out, a steadier view of underlying price pressure.",
-   "caution": "Core is not an official MoSPI headline series. Its definition depends on which items are excluded, so state the definition beside the number.",
+   "caution": "Core is not an official MoSPI series. Here it excludes Food and beverages and Electricity, gas and other fuels from the base-2024 CPI, with weights recovered from MoSPI's own division indices. Other definitions give different numbers, and the base-2024 series gives a year-on-year figure only from January 2026.",
    "source": {
     "name": "MoSPI (derived)",
     "url": "https://www.mospi.gov.in/"
@@ -157,7 +157,8 @@
     "headline-vs-core-inflation"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "cpi2024_core",
+    "decimals": 1
    },
    "mechanism": "Food and fuel prices swing with weather and global oil. Removing them leaves items whose prices change more slowly, so the remaining figure moves less from month to month.",
    "prompt": "If food drove most of this month's change, does the core figure tell the same story or a different one?"

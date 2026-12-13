@@ -7,6 +7,7 @@ Needs MOSPI_USERNAME / MOSPI_PASS. Usage: python scripts/economy_cpi2024_feed.py
 import csv, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from economy_mospi_feed import Api, mnum, OUT
+import cpi_core
 
 PATH = os.path.join(OUT, "cpi2024_allindia.csv")
 FIELDS = ["year", "month", "division", "group", "code", "index", "inflation"]
@@ -29,42 +30,6 @@ def fetch(api):
     return rows
 
 
-def solve(A, b):                                                                   # normal equations, Gaussian elimination
-    n = len(A)
-    M = [row[:] + [b[i]] for i, row in enumerate(A)]
-    for c in range(n):
-        p = max(range(c, n), key=lambda r: abs(M[r][c]))
-        M[c], M[p] = M[p], M[c]
-        if abs(M[c][c]) < 1e-12:
-            return None
-        for r in range(n):
-            if r != c:
-                f = M[r][c] / M[c][c]
-                M[r] = [a - f * bb for a, bb in zip(M[r], M[c])]
-    return [M[i][n] / M[i][i] for i in range(n)]
-
-
-def division_weights(rows):
-    """returns (weights{division: w}, max_abs_residual, months) or None"""
-    by = {}
-    for r in rows:
-        if r["group"] == "" and r["division"]:
-            by.setdefault((r["year"], r["month"]), {})[r["division"]] = float(r["index"])
-    names = sorted({d for v in by.values() for d in v if d != "CPI (General)"})
-    months = [k for k, v in sorted(by.items()) if "CPI (General)" in v and all(n in v for n in names)]
-    if len(months) < len(names) + 3:
-        return None
-    X = [[by[m][n] for n in names] for m in months]
-    y = [by[m]["CPI (General)"] for m in months]
-    AtA = [[sum(X[k][i] * X[k][j] for k in range(len(X))) for j in range(len(names))] for i in range(len(names))]
-    Aty = [sum(X[k][i] * y[k] for k in range(len(X))) for i in range(len(names))]
-    w = solve(AtA, Aty)
-    if not w:
-        return None
-    res = max(abs(sum(wi * xi for wi, xi in zip(w, X[k])) - y[k]) for k in range(len(X)))
-    return dict(zip(names, w)), res, months
-
-
 def main():
     dry = "--dry" in sys.argv
     api = Api()
@@ -72,14 +37,8 @@ def main():
     months = sorted({(k[0], k[1]) for k in rows})
     print(f"CPI 2024 base: {len(rows)} rows, {len(months)} months {months[:1]}..{months[-1:]}; calls {api.calls}")
     L = sorted(rows.values(), key=lambda r: (r["year"], r["month"], r["division"], r["group"]))
-    r = division_weights(L)
-    if r:
-        w, res, ms = r
-        print(f"weights fit over {len(ms)} months: max residual {res:.4f} index points, sum {sum(w.values()):.2f}")
-        for n, v in sorted(w.items(), key=lambda kv: -kv[1]):
-            print(f"   {v:7.2f}  {n}")
-    else:
-        print("weights: not enough complete months")
+    core, info = cpi_core.core_series([dict(r, ym=f"{r['year']}-{r['month']}") for r in L])
+    print("core CPI:", info if core is None else info, "| points:", None if core is None else core[-12:])
     grp = sorted({(x["division"], x["group"]) for x in L if x["group"]})
     print("groups under housing/fuel:", [g for d, g in grp if d.startswith("Housing")])
     if not dry and L:
