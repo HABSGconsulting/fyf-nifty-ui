@@ -8,7 +8,7 @@ on:
         description: 'probe = reachability table; explore = page structure of candidate sources'
         default: 'explore'
         type: choice
-        options: ['probe', 'explore', 'explore2', 'feeds']
+        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi']
 
 permissions:
   contents: read
@@ -24,6 +24,9 @@ jobs:
           python-version: '3.12'
       - run: pip install requests pypdf
       - name: Run
+        env:
+          MOSPI_USERNAME: ${{ secrets.MOSPI_USERNAME }}
+          MOSPI_PASS: ${{ secrets.MOSPI_PASS }}
         run: |
           if [ "${{ github.event.inputs.mode }}" = "feeds" ]; then
             python scripts/economy_feeds.py amfi --months 2 --dry

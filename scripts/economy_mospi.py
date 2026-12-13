@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Read-only MoSPI API check. Logs in with secrets MOSPI_USERNAME / MOSPI_PASS, never prints the token or password,
+then prints the shape of a few CPI rows so the real feed can be written against facts."""
+import json, os, re, sys
+import requests
+
+BASE = "https://api.mospi.gov.in"
+UA = {"User-Agent": "Mozilla/5.0 FYF-data-check"}
+USER, PW = os.environ.get("MOSPI_USERNAME", ""), os.environ.get("MOSPI_PASS", "")
+
+
+def clean(t):
+    t = str(t)
+    for s in (USER, PW):
+        if s:
+            t = t.replace(s, "***")
+    return t[:300]
+
+
+def main():
+    if not USER or not PW:
+        print("secrets missing"); return 1
+    print("secret lengths: username", len(USER), "password", len(PW), "| username has @:", "@" in USER, "has dot:", "." in USER)
+    s = requests.Session(); s.headers.update(UA)
+    # 1. what does the live API say about login and the CPI parameters?
+    for path in ("/api-docs", "/api-docs.json", "/swagger.json", "/openapi.json", "/api/swagger.json", "/v3/api-docs"):
+        try:
+            r = s.get(BASE + path, timeout=30)
+        except Exception as e:
+            print(path, type(e).__name__); continue
+        ct = r.headers.get("content-type", "")
+        print(path, r.status_code, ct[:30], len(r.content))
+        if r.status_code == 200 and "json" in ct:
+            d = r.json()
+            for p, ops in (d.get("paths") or {}).items():
+                for m, op in ops.items():
+                    body = (((op.get("requestBody") or {}).get("content") or {}).get("application/json") or {}).get("schema") or {}
+                    params = [x.get("name") for x in op.get("parameters", [])]
+                    print("  ", m.upper(), p, "body:", json.dumps(body)[:300], "params:", params)
+            break
+    # 2. login
+    token = None
+    for body in ({"username": USER, "password": PW}, {"email": USER, "password": PW}):
+        try:
+            r = s.post(BASE + "/api/login", json=body, timeout=30)
+        except Exception as e:
+            print("login", type(e).__name__); continue
+        try:
+            j = r.json()
+        except Exception:
+            j = {}
+        print("login with", list(body)[0], "→ HTTP", r.status_code, "| msg:", clean(j.get("msg")), "| statusCode:", j.get("statusCode"))
+        tok = ((j.get("response") or {}).get("token")) if isinstance(j, dict) else None
+        if tok:
+            token = tok; print("token received, length", len(tok)); break
+    if not token:
+        print("NO TOKEN: login did not work with either field name"); return 0
+    # 3. CPI rows
+    def get(path, params):
+        for auth in (token, "Bearer " + token):
+            r = s.get(BASE + path, params=params, headers={"Authorization": auth}, timeout=90)
+            try:
+                d = r.json().get("data", [])
+            except Exception:
+                d = []
+            if len(d) > 10:
+                return r.status_code, d, "raw" if auth == token else "Bearer"
+        return r.status_code, d, "none"
+    code, rows, how = get("/api/getCPIIndex", {"Series": "Current_series_2012", "Year": "2026", "Month": "10", "Format": "JSON"})
+    print("getCPIIndex 2026-10:", code, len(rows), "rows; auth style:", how)
+    if rows:
+        print("keys:", sorted(rows[0]))
+        for k in ("state", "sector", "group", "status"):
+            print(" ", k, sorted({str(r.get(k)) for r in rows})[:12])
+        print("  sample:", json.dumps([r for r in rows if r.get("state") == "ALL India" and r.get("sector") == "Combined"][:6], ensure_ascii=False)[:900])
+    code, rows, how = get("/api/getCPIIndex", {"Series": "Current_series_2012", "Year": "2026", "Format": "JSON"})
+    print("getCPIIndex all of 2026:", code, len(rows), "rows;", sorted({str(r.get("month")) for r in rows}))
+    code, rows, how = get("/api/getItemIndex", {"Year": "2026", "Month": "10", "Format": "JSON"})
+    print("getItemIndex 2026-10:", code, len(rows), "rows; sample:", json.dumps(rows[:2], ensure_ascii=False)[:300])
+    # 4. metadata link on the home page
+    try:
+        h = s.get(BASE, timeout=30).text
+        print("home links:", sorted(set(re.findall(r'(?i)["\'(]([^"\'()\s]*(?:meta|\.xls)[^"\'()\s]*)', h)))[:10])
+    except Exception as e:
+        print("home", type(e).__name__)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
