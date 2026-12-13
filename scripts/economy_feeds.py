@@ -34,9 +34,12 @@ def num(s):
 def parse_amfi_text(text):
     """Return {'rows': [(name, folios, net, aum)], 'groups': {...}, 'total': {...}} or None."""
     rows = []
+    evidence = []
     for line in text.splitlines():
         m = ROW.match(line.strip())
         if m:
+            if re.match(r"(?i)\s*(sub|grand)\s*total", m["name"].strip()):
+                evidence.append(re.sub(r"\s+", " ", line.strip()))     # the few source lines the numbers came from
             rows.append((re.sub(r"^[ivxlc]+\s+", "", m["name"].strip(), flags=re.I), num(m["folios"]), num(m["net"]), num(m["aum"])))
     if not rows:
         return None
@@ -48,7 +51,7 @@ def parse_amfi_text(text):
     names = ["debt", "equity", "hybrid", "solution", "other"]            # AMFI's order inside open-ended schemes
     for nm, r in zip(names, subs):
         groups[nm] = {"net_cr": r[2], "aum_cr": r[3], "folios": r[1]}
-    return {"groups": groups, "total": {"net_cr": total[2], "aum_cr": total[3], "folios": total[1]}, "rows": len(rows)}
+    return {"groups": groups, "total": {"net_cr": total[2], "aum_cr": total[3], "folios": total[1]}, "rows": len(rows), "evidence": evidence}
 
 
 def fetch_amfi_month(year, month, session=None):
