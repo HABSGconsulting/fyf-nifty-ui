@@ -8,7 +8,7 @@ on:
         description: 'probe = reachability table; explore = page structure of candidate sources'
         default: 'explore'
         type: choice
-        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi', 'mospi-feed', 'pib', 'extract']
+        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi', 'mospi-feed', 'pib', 'extract', 'cpi2024', 'cpi2024-feed']
 
 permissions:
   contents: read
@@ -41,6 +41,8 @@ jobs:
           for k in ("cpi_headline", "cpi_food", "wpi", "iip", "gst", "gdp"):
               print("CARD", k, {a: b for a, b in d.get(k, {}).items() if a != "spark"})
           PY
+          elif [ "${{ github.event.inputs.mode }}" = "cpi2024-feed" ]; then
+            python scripts/economy_cpi2024_feed.py --dry
           elif [ "${{ github.event.inputs.mode }}" = "pib" ]; then
             python scripts/economy_pib_explore.py
           elif [ "${{ github.event.inputs.mode }}" = "mospi-feed" ]; then
