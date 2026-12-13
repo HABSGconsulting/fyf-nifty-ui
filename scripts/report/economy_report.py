@@ -98,7 +98,13 @@ def build(now=None):
              + '<p class="note">Changes are in percentage points (pp) for rates and growth figures, and per cent for levels. Where a monthly release is the latest, “as of” is the month it covers.</p>')
     pages.append(("At a glance", "The economy at a glance", inner, K.more(g["inflation-rates-growth-dials"]["title"], g["inflation-rates-growth-dials"]["url_en"])))
 
-    for kick, title, lead, keys, cols in GROUPS:
+    # any live indicator not placed in a group above still reaches the report (new feeds appear automatically)
+    placed = {k for g_ in GROUPS for k in g_[3]}
+    extra = [k for k in cfg if k in ind and k not in placed]
+    groups = list(GROUPS)
+    for i in range(0, len(extra), 3):
+        groups.append(("More indicators", "More indicators", "Additional series now live on the economy page.", extra[i:i + 3], 1))
+    for kick, title, lead, keys, cols in groups:
         keys = [k for k in keys if k in ind]
         if not keys:
             continue

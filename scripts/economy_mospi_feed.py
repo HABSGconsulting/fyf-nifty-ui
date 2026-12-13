@@ -37,7 +37,7 @@ class Api:
         for attempt in range(3):
             self.calls += 1
             try:
-                r = self.s.get(BASE + path, params={**params, "limit": "200"}, headers={"Authorization": self.token}, timeout=120)
+                r = self.s.get(BASE + path, params={"limit": "200", **params}, headers={"Authorization": self.token}, timeout=120)
                 if r.status_code == 401:
                     self.login(); continue
                 return r.json()

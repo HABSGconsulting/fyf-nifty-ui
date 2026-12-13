@@ -19,6 +19,16 @@ class ReportTest(unittest.TestCase):
             self.assertNotIn(w, html.lower())
 
 
+    def test_every_site_panel_is_covered(self):
+        import re, market_report as M
+        site = set(re.findall(r'data-drawer(?:-btn)?="([a-z_0-9]+)"', open(os.path.join(ROOT, "public", "index.html"), encoding="utf-8").read()))
+        for f in ("deep-panel.js", "deep-panel2.js", "deep-panel3.js"):
+            site |= {t.strip(" ·") for t in re.findall(r'card\("([^"]+)"', open(os.path.join(ROOT, "public", f), encoding="utf-8").read())}
+        missing = sorted(k for k in site if k not in M.COVERS)
+        self.assertEqual(missing, [], f"Website panels with no place in the PDF report: {missing}. Add a page in market_report.py and list it in COVERS.")
+        titles = {p[0] for p in M.build()[1]}
+        self.assertEqual(sorted(v for v in M.COVERS.values() if v not in titles), [])
+
 
 class EconomyReportTest(unittest.TestCase):
     def test_builds(self):
