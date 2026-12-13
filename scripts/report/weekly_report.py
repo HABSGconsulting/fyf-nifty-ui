@@ -44,6 +44,9 @@ def dates_block(now=None):
         ev = rc.upcoming(cal, today, 5)
     except Exception:
         return ""
+    left = (date.fromisoformat(rc.covered_until(cal)) - today).days
+    if left < 30:
+        print(f"WARNING: config/release_calendar.json covers only {max(left, 0)} more day(s); refresh it from the MoSPI and RBI calendars.")
     if not ev:
         return ""
     rows = [(date.fromisoformat(e["date"]).strftime("%a") + ", " + K.dstr(e["date"]), K.e(e["what"]), K.e(cal["sources"][e["source"]]["name"].split(" (")[0].split(":")[0])) for e in ev]
