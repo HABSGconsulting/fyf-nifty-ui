@@ -20,7 +20,7 @@ def main():
                 {"base_year": "2024", "level": "Group", "series": "Current", "year": "2026", "state_code": "1", "sector_code": "3", "month_code": "10"},
                 {"base_year": "2024", "level": "Item", "series": "Current", "year": "2026", "state_code": "1", "sector_code": "3"},
                 {"base_year": "2024", "level": "Division", "series": "Current", "year": "2026", "state_code": "1", "sector_code": "3"}):
-        r = api.s.get(BASE_URL + U, params={**prm, "page": "1", "limit": "200"}, headers={"Authorization": api.token}, timeout=120)
+        r = api.s.get(BASE_URL + U, params={**prm, "page": "1", "limit": "100"}, headers={"Authorization": api.token}, timeout=120)
         print("raw", prm.get("level"), {k: v for k, v in prm.items() if k in ("series", "series_code", "month_code")}, "->", r.status_code, r.text[:500].replace(chr(10), " "))
         try:
             d = r.json().get("data") or []
