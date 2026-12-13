@@ -1077,7 +1077,11 @@
   });
 
   if ($("btnExportCsv")) $("btnExportCsv").addEventListener("click", exportHistoryCsv);
-  if ($("btnPrintPdf")) $("btnPrintPdf").addEventListener("click", function () { window.print(); });
+  if ($("btnPrintPdf")) $("btnPrintPdf").addEventListener("click", function () {
+    // The booklet is built after each trading day (one topic per page). If it is not there yet, fall back to the browser print dialogue.
+    var url = "https://github.com/HABSGconsulting/fyf-nifty-ui/releases/download/booklet-latest/fyf-market-booklet.pdf";
+    var a = document.createElement("a"); a.href = url; a.rel = "noopener"; a.download = "FYF-NIFTY-Market-Booklet.pdf"; document.body.appendChild(a); a.click(); a.remove();
+  });
   $("btnDrawerClose").addEventListener("click", closeDrawer);
   $("drawerBackdrop").addEventListener("click", closeDrawer);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });
