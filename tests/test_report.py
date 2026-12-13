@@ -43,5 +43,18 @@ class EconomyReportTest(unittest.TestCase):
         self.assertIn("ARN-76668", html)
 
 
+class WeeklyReportTest(unittest.TestCase):
+    def test_builds(self):
+        import weekly_report as W
+        out = os.path.join(ROOT, "public", "booklet", "_w.html")
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        n = W.render(out)
+        html = open(out, encoding="utf-8").read()
+        os.remove(out)
+        self.assertEqual(n, 3)
+        self.assertIn("markets.fundyourfreedom.in", html)
+        self.assertIn("ARN-76668", html)
+
+
 if __name__ == "__main__":
     unittest.main()
