@@ -181,7 +181,7 @@ jobs:
           GEMINI_API_KEY_DATA: ${{ secrets.GEMINI_API_KEY_DATA }}
         run: |
           # MoSPI history changes monthly: refresh on Mondays, or whenever the files are missing
-          if [ "$(date -u +%u)" = "1" ] || [ ! -f data/economy/cpi_allindia.csv ]; then
+          if [ "$(date -u +%u)" = "1" ] || [ ! -f data/economy/cpi_allindia.csv ] || [ ! -f data/economy/cpi2024_allindia.csv ]; then
             python scripts/economy_mospi_feed.py cpi || true
             python scripts/economy_mospi_feed.py wpi || true
             python scripts/economy_cpi2024_feed.py || true
