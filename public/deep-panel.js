@@ -10,6 +10,7 @@
   function sg(v, d, u) { return (v == null || isNaN(v)) ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + n(Math.abs(v), d) + (u || ""); }
   function ord(v) { v = Math.round(v); var s = ["th", "st", "nd", "rd"], m = v % 100; return v + (s[(m - 20) % 10] || s[m] || s[0]); }
   function el(name, a, t) { var e = document.createElementNS(NS, name); for (var k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; }
+  function fw(){ var c=document.querySelector(".tm-main")||document.body; return Math.max(300, Math.min(1180, c.clientWidth - 70)); }
   function svg(w, h, label) { return el("svg", { viewBox: "0 0 " + w + " " + h, role: "img", "aria-label": label, "class": "fp-svg", preserveAspectRatio: "xMidYMid meet" }); }
   function kpi(label, value, sub, cls) { return '<div class="fp-kpi ' + (cls || "") + '"><span>' + esc(label) + '</span><strong class="mono">' + value + '</strong><small>' + sub + '</small></div>'; }
   function maths(title, html) { return '<details class="dp-maths"><summary>Show the maths · ' + esc(title) + '</summary><div>' + html + '</div></details>'; }
@@ -20,7 +21,7 @@
 
   // ---- charts ----
   function histogram(row) {
-    var h = row.hist, w = 520, ht = 210, x0 = 34, x1 = w - 8, y0 = 12, y1 = ht - 30;
+    var h = row.hist, w = fw(), ht = 210, x0 = 34, x1 = w - 8, y0 = 12, y1 = ht - 30;
     var s = svg(w, ht, "Histogram of daily returns with the bell curve a normal distribution would give");
     var max = 0; h.counts.forEach(function (v, i) { max = Math.max(max, v, h.normal[i]); });
     var bw = (x1 - x0) / h.counts.length, ys = function (v) { return y1 - v / max * (y1 - y0); };
