@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""Latest official figures via one Gemini call with Google Search, then verified against the source page before anything is stored.
+
+For each target the model must return JSON {value, period, unit, source_url, quote}. We then
+  1. accept only official domains,
+  2. fetch the source page ourselves and require the quoted sentence (or the number plus the period) to be on it,
+  3. require the value to be inside a plausible range and the period to be newer than what we already hold.
+If any check fails nothing is stored and the card keeps its last good value. Uses secret GEMINI_API_KEY_DATA (never printed).
+Usage: python scripts/economy_extract.py [--dry] [id ...]      output: data/economy/extracted.csv"""
+import csv, io, json, os, re, sys, time
+from datetime import date, datetime, timezone
+
+import requests
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "data", "economy", "extracted.csv")
+FIELDS = ["indicator", "period", "value", "unit", "source_url", "quote", "checks", "model", "fetched_at", "parser"]
+PARSER = "extract-1"
+OFFICIAL = ("pib.gov.in", "mospi.gov.in", "rbi.org.in", "gst.gov.in", "gstcouncil.gov.in", "commerce.gov.in", "finmin.nic.in", "incometaxindia.gov.in", "eaindustry.nic.in")
+
+TARGETS = {
+    "cpi_headline": dict(what="the all-India year-on-year CPI (combined) inflation rate for the latest month, from the MoSPI press release", unit="% year on year", lo=-5, hi=15, freq="M", lag=1),
+    "cpi_food": dict(what="the year-on-year Consumer Food Price Index (CFPI) inflation rate, all-India combined, for the latest month, from the MoSPI press release", unit="% year on year", lo=-15, hi=25, freq="M", lag=1),
+    "wpi": dict(what="the year-on-year WPI inflation rate (all commodities) for the latest month, from the Office of the Economic Adviser press release", unit="% year on year", lo=-10, hi=25, freq="M", lag=1),
+    "iip": dict(what="the year-on-year growth rate of the Index of Industrial Production (IIP) for the latest month, from the MoSPI press release", unit="% year on year", lo=-15, hi=25, freq="M", lag=2),
+    "gst": dict(what="the gross GST revenue collected in the latest month, in Rs lakh crore (convert from crore if needed), from the Ministry of Finance press release", unit="Rs lakh crore", lo=0.5, hi=4, freq="M", lag=1, source_scale=100000),
+    "gdp": dict(what="the year-on-year real GDP growth rate for the latest quarter (the period is the LAST month of that quarter, e.g. 2026-09 for July-September 2026), from the MoSPI quarterly estimates press release", unit="% year on year, real", lo=-10, hi=15, freq="M", lag=6),
+}
+
+PROMPT = """Today is {today}. Use Google Search to find {what}.
+The most recent release is expected to cover {expected} (look for that first; if it is not out yet, take the latest one you can find, but never one older than {oldest}).
+Rules: use ONLY an official release page (pib.gov.in, mospi.gov.in, rbi.org.in, gst.gov.in). Report the most recent release, not an older one.
+Reply with ONE JSON object and nothing else:
+{{"value": <number>, "period": "<YYYY-MM of the month the figure is for>", "unit": "{unit}", "source_url": "<exact URL of the official page>", "quote": "<one sentence copied word for word from that page that contains the number>"}}
+If you cannot find it on an official page, reply {{"value": null}}."""
+
+
+def norm(t):
+    t = str(t).replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"').replace("–", "-").replace("—", "-").replace(" ", " ")
+    return re.sub(r"\s+", " ", t).strip().lower()
+
+
+def parse_model_json(text):
+    m = re.search(r"\{.*\}", text or "", re.S)
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(0))
+    except ValueError:
+        return None
+
+
+def domain_ok(url):
+    host = re.sub(r"^https?://", "", str(url)).split("/")[0].lower().split(":")[0]
+    return any(host == d or host.endswith("." + d) for d in OFFICIAL)
+
+
+def period_ok(period, freq="M"):
+    return bool(re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", str(period)))
+
+
+def months_back(today, n):
+    m = today.year * 12 + today.month - 1 - n
+    return f"{m // 12:04d}-{m % 12 + 1:02d}"
+
+
+def indian(n):
+    s_ = f"{int(round(n)):d}"
+    if len(s_) <= 3:
+        return s_
+    head, tail = s_[:-3], s_[-3:]
+    parts = []
+    while len(head) > 2:
+        parts.insert(0, head[-2:]); head = head[:-2]
+    if head:
+        parts.insert(0, head)
+    return ",".join(parts + [tail])
+
+
+def number_forms(v, scale=1):
+    f = {f"{v:g}", f"{v:.1f}", f"{v:.2f}"}
+    if abs(v) >= 1000:
+        f.add(f"{v:,.0f}")
+    if scale != 1:                                        # value stored in lakh crore, source printed in crore
+        big = v * scale
+        f |= {indian(big), f"{int(round(big)):,}", f"{int(round(big))}"}
+    return f
+
+
+def pib_url(url):
+    m = re.search(r"(?i)pib\.gov\.in/.*PRID=(\d+)", str(url))
+    return f"https://pib.gov.in/PressReleasePage.aspx?PRID={m.group(1)}" if m else url
+
+
+def quote_on_page(quote, page, value, scale=1):
+    """Exact normalised match, or: the number occurs on the page and >=80% of the quote's words sit within 300 characters of it."""
+    p, q = norm(page), norm(quote)
+    if len(q) >= 25 and q in p:
+        return "quote found on page"
+    words = [w for w in re.findall(r"[a-z0-9%]+(?:[.,][a-z0-9%]+)*", q) if len(w) > 2]
+    for f in number_forms(value, scale):
+        for m in re.finditer(r"(?<![\d.,])" + re.escape(f) + r"(?!\d|\.\d)", p):
+            win = p[max(0, m.start() - 300): m.end() + 300]
+            if words and sum(w in win for w in words) / len(words) >= 0.8:
+                return "quote words found around the number on the page"
+    return None
+
+
+def page_text(session, url):
+    r = session.get(url, timeout=45)
+    if r.status_code != 200:
+        return None
+    if r.content[:4] == b"%PDF":
+        from pypdf import PdfReader
+        return "\n".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(r.content)).pages)
+    return re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", r.text)
+
+
+def verify(item, target, page, held_period=None, today=None):
+    """Return (ok, checks list). Pure function: easy to test."""
+    checks = []
+    try:
+        v = float(item.get("value"))
+    except (TypeError, ValueError):
+        return False, ["value is not a number"]
+    if not (target["lo"] <= v <= target["hi"]):
+        return False, [f"value {v} outside plausible range {target['lo']}..{target['hi']}"]
+    checks.append("range ok")
+    if not period_ok(item.get("period"), target["freq"]):
+        return False, checks + [f"bad period {item.get('period')!r}"]
+    checks.append("period format ok")
+    today = today or date.today()
+    oldest = months_back(today, target.get("lag", 1) + 1)
+    if str(item["period"]) < oldest:
+        return False, checks + [f"too old: {item['period']} is before {oldest}"]
+    checks.append("recent enough")
+    if held_period and str(item["period"]) <= held_period:
+        return False, checks + [f"not newer than held {held_period}"]
+    checks.append("newer than held")
+    if not domain_ok(item.get("source_url", "")):
+        return False, checks + ["source is not an official domain"]
+    checks.append("official domain")
+    if page is None:
+        return False, checks + ["source page could not be fetched"]
+    scale = target.get("source_scale", 1)
+    how = quote_on_page(item.get("quote", ""), page, v, scale)
+    if not how:
+        return False, checks + ["quote not found on the fetched page"]
+    checks.append(how)
+    q = norm(item.get("quote", ""))
+    forms = number_forms(v, scale)
+    if not any(re.search(r"(?<![\d.,])" + re.escape(n) + r"(?![\d]|\.\d)", q) for n in forms):
+        return False, checks + ["number not in the quote"]
+    checks.append("number in quote")
+    return True, checks
+
+
+def ask(models, key, prompt):
+    last = ""
+    for model in models:
+        for attempt in range(2):
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+                                  json={"contents": [{"parts": [{"text": prompt}]}], "tools": [{"google_search": {}}],
+                                        "generationConfig": {"temperature": 0}}, timeout=120)
+            except Exception as e:
+                last = type(e).__name__; time.sleep(3); continue
+            if r.status_code == 200:
+                j = r.json()
+                parts = (((j.get("candidates") or [{}])[0].get("content") or {}).get("parts")) or []
+                return model, "".join(p.get("text", "") for p in parts), j
+            last = f"HTTP {r.status_code} {r.text[:160]}"
+            if r.status_code in (400, 403, 404):
+                break                                    # wrong model or no access: try the next model
+            time.sleep(4)
+    return None, last, None
+
+
+def held(indicator):
+    best = ""
+    if os.path.isfile(OUT):
+        for r in csv.DictReader(open(OUT, encoding="utf-8")):
+            if r["indicator"] == indicator and r["period"] > best:
+                best = r["period"]
+    return best or None
+
+
+def main(argv=None):
+    a = argv if argv is not None else sys.argv[1:]
+    dry = "--dry" in a
+    ids = [x for x in a if x in TARGETS] or list(TARGETS)
+    key = os.environ.get("GEMINI_API_KEY_DATA", "")
+    if not key:
+        print("GEMINI_API_KEY_DATA is not set"); return 0
+    from gemini_models import models_for, check_models
+    models = models_for("extractor")
+    try:
+        missing = check_models(key)
+        print("models missing from the API:", missing if missing is not None else "(could not list)")
+    except Exception as e:
+        print("model check skipped:", type(e).__name__)
+    s = requests.Session(); s.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"})
+    rows = []
+    for i in ids:
+        t = TARGETS[i]
+        h = held(i)
+        if h and h >= months_back(date.today(), t.get("lag", 1)) and "--force" not in a:
+            print(f"{i}: already have {h}, nothing newer expected yet"); continue
+        model, text, raw = ask(models, key, PROMPT.format(today=date.today().isoformat(), what=t["what"], unit=t["unit"], expected=months_back(date.today(), t.get("lag", 1)), oldest=months_back(date.today(), t.get("lag", 1) + 1)))
+        if not model:
+            print(f"{i}: no answer ({text[:200]})"); continue
+        item = parse_model_json(text)
+        print(f"{i}: model={model} answer={json.dumps(item, ensure_ascii=False)[:420] if item else text[:200]!r}")
+        if not item or item.get("value") is None:
+            continue
+        try:
+            page = page_text(s, pib_url(item.get("source_url", ""))) if domain_ok(item.get("source_url", "")) else None
+        except Exception as e:
+            page = None; print(f"   fetch failed: {type(e).__name__}")
+        ok, checks = verify(item, t, page, held(i))
+        print(f"   {'ACCEPTED' if ok else 'REJECTED'}: {'; '.join(checks)}")
+        if not ok and page and "quote" in checks[-1]:
+            k = norm(page).find(f"{float(item['value']):g}")
+            print("   page length", len(page), "| number on page:", k >= 0, "| around it:", norm(page)[max(0, k - 150): k + 150] if k >= 0 else norm(page)[:200])
+        if ok:
+            rows.append({"indicator": i, "period": item["period"], "value": item["value"], "unit": t["unit"], "source_url": item["source_url"],
+                         "quote": item["quote"][:400], "checks": "; ".join(checks), "model": model,
+                         "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "parser": PARSER})
+    if rows and not dry:
+        os.makedirs(os.path.dirname(OUT), exist_ok=True)
+        new = not os.path.isfile(OUT)
+        with open(OUT, "a", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=FIELDS)
+            if new:
+                w.writeheader()
+            w.writerows(rows)
+    print(f"accepted {len(rows)} of {len(ids)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

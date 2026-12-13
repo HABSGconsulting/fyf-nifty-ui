@@ -13,7 +13,7 @@ from datetime import date, datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REG = os.path.join(ROOT, "config", "economy_indicators.json")
 OUT = os.path.join(ROOT, "public", "economy", "data.json")
-STALE_DAYS = {"Daily": 6, "Weekly": 14, "Monthly": 50}
+STALE_DAYS = {"Daily": 6, "Weekly": 14, "Monthly": 50, "Quarterly": 120}
 
 
 def read_close(path):
@@ -167,6 +167,30 @@ def liquidity_entry(ind, today):
     return out
 
 
+def extracted_rows(ind_id):
+    """Verified figures from data/economy/extracted.csv: {YYYY-MM: (value, source_url)}; the latest fetch of a period wins."""
+    path = os.path.join(ROOT, "data", "economy", "extracted.csv")
+    out = {}
+    if os.path.isfile(path):
+        for r in sorted(csv.DictReader(open(path, encoding="utf-8")), key=lambda r: r.get("fetched_at", "")):
+            if r["indicator"] == ind_id:
+                try:
+                    out[r["period"]] = (float(r["value"]), r["source_url"])
+                except ValueError:
+                    pass
+    return out
+
+
+def extracted_entry(ind, today):
+    rows = extracted_rows(ind.get("_id", ""))
+    if not rows:
+        return None
+    e = monthly_entry(sorted((k, v[0]) for k, v in rows.items()), ind, today, decimals=ind["feed"].get("decimals", 1))
+    if e:
+        e["source_url"] = rows[max(rows)][1]
+    return e
+
+
 def monthly_entry(series, ind, today, kind="pp", decimals=1):
     """series: sorted [(YYYY-MM, value)] of year-on-year % values."""
     series = [(k, v) for k, v in series if v is not None]
@@ -180,7 +204,7 @@ def monthly_entry(series, ind, today, kind="pp", decimals=1):
     return {"value": round(val, decimals), "asof": asof, "chg_1m": None if prev is None else round(val - prev, 2),
             "chg_1y": None if yago is None else round(val - yago, 2), "chg_kind": kind, "decimals": decimals,
             "spark": [round(v, 2) for _, v in series[-24:]],
-            "stale": (today - date.fromisoformat(asof)).days > STALE_DAYS["Monthly"] + 20}
+            "stale": (today - date.fromisoformat(asof)).days > STALE_DAYS["Quarterly" if str(ind.get("freq", "")).startswith("Quarter") else "Monthly"] + 20}
 
 
 def cpi_entry(ind, today):
@@ -197,7 +221,12 @@ def cpi_entry(ind, today):
                 series[f"{r['year']}-{r['month']}"] = float(r["inflation"])
             except ValueError:
                 pass
-    return monthly_entry(sorted(series.items()), ind, today)
+    ex = extracted_rows(ind.get("_id", ""))
+    series.update({k: v[0] for k, v in ex.items()})
+    e = monthly_entry(sorted(series.items()), ind, today)
+    if e and ex and max(ex) >= max(series):
+        e["source_url"] = ex[max(ex)][1]
+    return e
 
 
 def wpi_entry(ind, today):
@@ -217,7 +246,13 @@ def wpi_entry(ind, today):
         base = idx.get(f"{int(k[:4]) - 1}-{k[5:]}")
         if base:
             yoy.append((k, (v / base - 1) * 100))
-    return monthly_entry(yoy, ind, today)
+    ex = extracted_rows(ind.get("_id", ""))
+    series = dict(yoy)
+    series.update({k: v[0] for k, v in ex.items()})
+    e = monthly_entry(sorted(series.items()), ind, today)
+    if e and ex and max(ex) >= max(series):
+        e["source_url"] = ex[max(ex)][1]
+    return e
 
 
 def build(today=None):
@@ -225,10 +260,11 @@ def build(today=None):
     reg = json.load(open(REG, encoding="utf-8"))
     data = {}
     for k, ind in reg["indicators"].items():
+        ind["_id"] = k
         kind = ind["feed"]["kind"]
         try:
             e = (macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate"
-                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
+                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
         except Exception as ex:                      # one bad file must not block the rest
             print(f"{k}: skipped ({type(ex).__name__}: {ex})", file=sys.stderr)
             e = None

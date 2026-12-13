@@ -12,7 +12,9 @@ def csv_cover(path, col):
     with open(path, newline="", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
             d = (r.get(col) or "")[:10]
-            if re.match(r"\d{4}-\d{2}-\d{2}$", d):
+            if col == "year" and r.get("month"):
+                d = f"{r['year']}-{r['month']}"
+            if re.match(r"\d{4}(-\d{2}(-\d{2})?)?$", d):
                 n += 1; first = d if first is None or d < first else first; last = d if last is None or d > last else last
     return first, last, n
 
