@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-13T05:17Z",
+ "generated": "2026-12-13T05:38Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 2498140
+   "bytes": 2497421
   },
   {
    "id": "macro.usdinr",
@@ -180,7 +180,7 @@
    "unit": "₹ crore, folios",
    "provenance": "per record, field src (url, sha256, fetched_at, parser)",
    "present": true,
-   "bytes": 4769,
+   "bytes": 4786,
    "first": "2026-09",
    "last": "2026-11",
    "rows": 3
@@ -252,7 +252,11 @@
    "source": "PIB, MoSPI, GST portal pages (verified quote, URL kept; page itself not stored)",
    "unit": "% or Rs lakh crore",
    "provenance": "per row: source_url, quote, checks, model, fetched_at, parser",
-   "present": false
+   "present": true,
+   "bytes": 2429,
+   "first": "2026-09",
+   "last": "2026-11",
+   "rows": 6
   }
  ]
 }
