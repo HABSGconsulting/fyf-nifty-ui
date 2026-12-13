@@ -29,7 +29,9 @@ class GrowthPage(unittest.TestCase):
     def test_page_skipped_without_data_and_built_with_it(self):
         import sys, os
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts", "report"))
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
         import economy_report as er
+        import economy_nas_feed as n
         g = {"reading-gdp-growth": {"title": "T", "url_en": "https://x/"}}
         n.load = lambda: []
         self.assertIsNone(er.growth_history_page(g))
@@ -44,4 +46,3 @@ class GrowthPage(unittest.TestCase):
         n.load = lambda: rows
         page = er.growth_history_page(g)
         self.assertEqual(page[0], "Growth and the policy rate")
-        self.assertIn("Education", "Education, not advice") 
