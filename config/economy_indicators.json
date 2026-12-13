@@ -453,8 +453,8 @@
    "priority": "must",
    "title": "Forex reserves",
    "unit": "US$ billion",
-   "freq": "Weekly (Friday)",
-   "lag": "about 7 days",
+   "freq": "Monthly (as on the last Friday)",
+   "lag": "about 1 month after the month ends",
    "what": "Foreign currency, gold and other reserve assets held by the RBI.",
    "caution": "Valuation changes in gold and currencies move the total even when the RBI buys or sells nothing.",
    "source": {
