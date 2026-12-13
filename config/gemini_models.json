@@ -1,0 +1,24 @@
+{
+  "version": "3.0",
+  "use_paid_key": false,
+  "notes": "Cleaned from v2.17. One default model list per tier plus per-role overrides. use_paid_key=false routes every role to the free list; true uses each role's key_policy. 'architect' had no key policy or thinking level in v2.17: paid/LOW assumed, please confirm. Model names are not verified here; scripts should call check_models() at start.",
+  "default_models": {
+    "paid": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
+    "free": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"]
+  },
+  "capabilities": {},
+  "roles": {
+    "architect":  {"key_policy": "paid", "thinking": "LOW"},
+    "writer":     {"key_policy": "paid", "thinking": "LOW"},
+    "repair":     {"key_policy": "paid", "thinking": "LOW"},
+    "auditor":    {"key_policy": "paid", "thinking": "LOW"},
+    "translator": {"key_policy": "paid", "thinking": "LOW"},
+    "expander":   {"key_policy": "paid", "thinking": "LOW"},
+    "extractor":  {"key_policy": "free", "thinking": "LOW", "needs": ["search_grounding"], "key_env": "GEMINI_API_KEY_DATA"}
+  },
+  "script_role_defaults": {
+    "01_generate_and_audit": {"writer": "writer", "repair": "repair", "auditor": "auditor", "translator": "translator"},
+    "03_expand_topics": {"expander": "expander"},
+    "economy_extract": {"extractor": "extractor"}
+  }
+}
