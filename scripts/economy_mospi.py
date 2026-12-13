@@ -74,14 +74,16 @@ def main():
             token = tok; print("token received, length", len(tok)); break
     if not token:
         print("NO TOKEN: login did not work with either field name"); return 0
-    # 2b. what the live front end calls: endpoints, parameter names and allowed values in its JavaScript
+    # 2b. what the live front end calls
     try:
         js = s.get(BASE + "/static/js/main.addddd18.js", timeout=60).text
-        print("main.js bytes", len(js))
-        print("endpoints:", sorted(set(re.findall(r'["\'`](/api/[A-Za-z0-9_/\-]+)', js)))[:40])
-        for kw in ("Current_series", "Back_series", "base_year", "series"):
-            for m in list(re.finditer(kw, js))[:3]:
-                print(f"  [{kw}]", js[max(0, m.start() - 80): m.start() + 160].replace("\n", " "))
+        found = sorted(set(re.findall(r'["\'`]([A-Za-z0-9_/\-]*(?:getCPI|getItem|getWPI|getIIP|getNAS|getGDP|getPLFS|getASI|getEnergy|usersignup|login)[A-Za-z0-9_/\-]*)', js)))
+        print("api-ish strings:", found[:40])
+        for kw in ("getCPIIndex", "base_year", "Current_series", "wpi", "iip"):
+            ms = list(re.finditer(kw, js))
+            print(f"[{kw}] {len(ms)} hits")
+            for m in ms[:2]:
+                print("   ", js[max(0, m.start() - 150): m.start() + 250].replace("\n", " "))
     except Exception as e:
         print("main.js", type(e).__name__)
     for path, prm in (("/api/getCPIIndex", {"Series": "Current_series_2012", "Year": "2024", "Month": "1", "Format": "JSON"}),
