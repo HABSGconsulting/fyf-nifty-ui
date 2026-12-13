@@ -79,7 +79,9 @@
    "blurb": "US yields and the dollar, which tend to travel into Indian markets.",
    "indicators": [
     "us10y",
-    "dxy"
+    "dxy",
+    "fii_net",
+    "dii_net"
    ],
    "guides": [
     "why-india-watches-the-fed",
@@ -763,6 +765,54 @@
    "caution": "Early estimates are revised, and growth is computed inside one base year (2011-12 or 2022-23), never across the two.",
    "mechanism": "Household spending is the largest part of GDP. This is the real change against the same quarter a year earlier; it describes the past, not the next quarter.",
    "prompt": "Does household spending growth track GDP growth, or does it differ for several quarters?"
+  },
+  "fii_net": {
+   "priority": "can",
+   "title": "Foreign portfolio investors: net buying (cash market)",
+   "unit": "₹ crore",
+   "freq": "Daily",
+   "lag": "same evening (provisional)",
+   "what": "Shares bought minus shares sold by foreign portfolio investors on the NSE cash market on the latest day.",
+   "caution": "These are NSE's provisional cash-market figures for the day and can be revised. Net flow is buying minus selling in rupees; it describes what happened and is not a reading of what comes next. History is saved from the first day this site began storing it.",
+   "source": {
+    "name": "NSE India (FII/DII trading activity, cash market)",
+    "url": "https://www.nseindia.com/reports/fii-dii"
+   },
+   "guides": [
+    "reading-fii-dii-sip-flows",
+    "aum-growth-flows-vs-markets"
+   ],
+   "feed": {
+    "kind": "flows_csv",
+    "category": "FII",
+    "decimals": 0
+   },
+   "mechanism": "Foreign portfolio investors and domestic institutions buy and sell shares every day. Net flow is the difference between the two sides for the day; a negative figure means more was sold than bought.",
+   "prompt": "Over several weeks, did foreign and domestic institutions mostly buy or mostly sell, and did the two sides differ?"
+  },
+  "dii_net": {
+   "priority": "can",
+   "title": "Domestic institutions: net buying (cash market)",
+   "unit": "₹ crore",
+   "freq": "Daily",
+   "lag": "same evening (provisional)",
+   "what": "Shares bought minus shares sold by domestic institutions (mutual funds, insurers and others) on the NSE cash market on the latest day.",
+   "caution": "These are NSE's provisional cash-market figures for the day and can be revised. Net flow is buying minus selling in rupees; it describes what happened and is not a reading of what comes next. History is saved from the first day this site began storing it.",
+   "source": {
+    "name": "NSE India (FII/DII trading activity, cash market)",
+    "url": "https://www.nseindia.com/reports/fii-dii"
+   },
+   "guides": [
+    "reading-fii-dii-sip-flows",
+    "aum-growth-flows-vs-markets"
+   ],
+   "feed": {
+    "kind": "flows_csv",
+    "category": "DII",
+    "decimals": 0
+   },
+   "mechanism": "Foreign portfolio investors and domestic institutions buy and sell shares every day. Net flow is the difference between the two sides for the day; a negative figure means more was sold than bought.",
+   "prompt": "Over several weeks, did foreign and domestic institutions mostly buy or mostly sell, and did the two sides differ?"
   }
  },
  "breakdown": {

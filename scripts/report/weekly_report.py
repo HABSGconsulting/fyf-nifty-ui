@@ -34,6 +34,22 @@ def sector_week():
     return sh.weekly_changes(sh.load())
 
 
+def flows_line():
+    """One sentence on five-session net FII and DII flows, once five sessions are stored; empty before that."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import flows_feed as ff
+        rows = ff.load()
+    except Exception:
+        return ""
+    f, d = ff.window_sum(rows, "FII", 5), ff.window_sum(rows, "DII", 5)
+    if not f or not d:
+        return ""
+    cr = lambda v: ("+" if v >= 0 else "−") + f"₹{abs(v):,.0f} crore"
+    return (f'<p>Over the five sessions to {K.dstr(f[2], "d M")}, foreign portfolio investors’ net cash-market flow was <b>{cr(f[0])}</b> and domestic institutions’ was <b>{cr(d[0])}</b> '
+            '(NSE provisional figures; saved by this site since it began storing them).</p>')
+
+
 def build(now=None):
     now = now or datetime.now(timezone(timedelta(hours=5, minutes=30)))
     c, arch, g = J("public", "chart-data.json"), J("data", "history_archive.json"), J("public", "guide-graph.json")["guides"]
@@ -69,7 +85,7 @@ def build(now=None):
             prev = None if d.get("chg_1m") is None else d["value"] - d["chg_1m"]
             rates.append((lab, K.dstr(d["asof"]), f"{d['value']:.2f}%" if k != "curve" else f"{d['value']:.2f} pp", "–" if prev is None else (f"{prev:.2f}" + ("%" if k != "curve" else " pp")), "–" if d.get("chg_1m") is None else K.num(d["chg_1m"], 2, True) + " pp (4 weeks)"))
     rel = []
-    for k in ["cpi_headline", "cpi_food", "wpi", "iip", "gdp", "gst", "forex"]:
+    for k in ["cpi_headline", "wpi", "iip", "gdp", "gst"]:
         d = eco.get(k)
         if d:
             rel.append((k, d))
@@ -94,6 +110,7 @@ def build(now=None):
           + K.table(["Market", "As of", "Latest", "A week earlier", "Change"], rows, right=(2, 3, 4))
           + '<h2>Interest rates</h2>' + K.table(["Rate", "Week ended", "Latest", "Four weeks earlier", "Change"], rates, right=(2, 3, 4))
           + '<h2>Latest official releases</h2>' + K.table(["Indicator", "For", "Latest", "Unit", "Change on previous"], rrows, right=(2, 4))
+          + flows_line()
           + '<p class="note">US markets close after India, so a US reading is the latest before this report. Releases are the most recent available; some arrive weekly or monthly and may be older than the week.</p>'
           + K.insight("How the markets that move alongside NIFTY, and the key interest rates, stand against a week earlier, plus the latest official data releases.", "India’s market moves with the dollar, oil and US yields as well as with its own news.", "A one-week change is a snapshot; it does not show whether a trend has begun."))
     gh = ""
