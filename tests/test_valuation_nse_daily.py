@@ -59,3 +59,19 @@ class T(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class IngestCompat(unittest.TestCase):
+    def test_own_daily_file_keeps_dividend_yield(self):
+        import valuation_ingest as vi
+        with tempfile.TemporaryDirectory() as d:
+            p = os.path.join(d, "nse_daily.csv")
+            open(p, "w").write("date,pe,pb,dy\n2026-12-11,21.11,3.18,1.32\n")
+            self.assertEqual(vi.read_export(p)["2026-12-11"][1:], (21.11, 3.18, 1.32))
+
+    def test_snapshot_closes_skip_partial_and_old_bars(self):
+        import valuation_analytics as va, json
+        with tempfile.TemporaryDirectory() as d:
+            for day, vol, close in (("2026-12-07", 5, 1.0), ("2026-12-10", 9, 2.0), ("2026-12-11", 0, 3.0)):
+                json.dump({"type": "trading", "close": close, "volume": vol}, open(os.path.join(d, day + ".json"), "w"))
+            self.assertEqual(va.snapshot_closes("2026-12-08", d), {"2026-12-10": 2.0})

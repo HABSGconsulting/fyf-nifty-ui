@@ -53,7 +53,7 @@ def read_export(path, only_index="nifty50"):
     hdr_i = next((i for i, r in enumerate(rows) if any(norm_header(c) == "date" for c in r)), None)
     if hdr_i is None:
         return out
-    cols = [norm_header(c) for c in rows[hdr_i]]
+    cols = ["divyield" if norm_header(c) == "dy" else norm_header(c) for c in rows[hdr_i]]   # "dy" = our own nse_daily.csv
     idx = {k: cols.index(k) for k in ("date", "pe", "pb", "divyield") if k in cols}
     name_i = cols.index("indexname") if "indexname" in cols else None
     if "date" not in idx or "pe" not in idx:
