@@ -65,14 +65,41 @@ def months_back(today, n):
     return f"{m // 12:04d}-{m % 12 + 1:02d}"
 
 
-def quote_on_page(quote, page, value):
+def indian(n):
+    s_ = f"{int(round(n)):d}"
+    if len(s_) <= 3:
+        return s_
+    head, tail = s_[:-3], s_[-3:]
+    parts = []
+    while len(head) > 2:
+        parts.insert(0, head[-2:]); head = head[:-2]
+    if head:
+        parts.insert(0, head)
+    return ",".join(parts + [tail])
+
+
+def number_forms(v, scale=1):
+    f = {f"{v:g}", f"{v:.1f}", f"{v:.2f}"}
+    if abs(v) >= 1000:
+        f.add(f"{v:,.0f}")
+    if scale != 1:                                        # value stored in lakh crore, source printed in crore
+        big = v * scale
+        f |= {indian(big), f"{int(round(big)):,}", f"{int(round(big))}"}
+    return f
+
+
+def pib_url(url):
+    m = re.search(r"(?i)pib\.gov\.in/.*PRID=(\d+)", str(url))
+    return f"https://pib.gov.in/PressReleasePage.aspx?PRID={m.group(1)}" if m else url
+
+
+def quote_on_page(quote, page, value, scale=1):
     """Exact normalised match, or: the number occurs on the page and >=80% of the quote's words sit within 300 characters of it."""
     p, q = norm(page), norm(quote)
     if len(q) >= 25 and q in p:
         return "quote found on page"
-    words = [w for w in re.findall(r"[a-z0-9.%]+", q) if len(w) > 2]
-    forms = {f"{value:g}", f"{value:.1f}", f"{value:.2f}"}
-    for f in forms:
+    words = [w for w in re.findall(r"[a-z0-9%]+(?:[.,][a-z0-9%]+)*", q) if len(w) > 2]
+    for f in number_forms(value, scale):
         for m in re.finditer(r"(?<![\d.,])" + re.escape(f) + r"(?!\d|\.\d)", p):
             win = p[max(0, m.start() - 300): m.end() + 300]
             if words and sum(w in win for w in words) / len(words) >= 0.8:
@@ -116,12 +143,13 @@ def verify(item, target, page, held_period=None, today=None):
     checks.append("official domain")
     if page is None:
         return False, checks + ["source page could not be fetched"]
-    how = quote_on_page(item.get("quote", ""), page, v)
+    scale = target.get("source_scale", 1)
+    how = quote_on_page(item.get("quote", ""), page, v, scale)
     if not how:
         return False, checks + ["quote not found on the fetched page"]
     checks.append(how)
     q = norm(item.get("quote", ""))
-    forms = {f"{v:g}", f"{v:.1f}", f"{v:.2f}"} | ({f"{v:,.0f}"} if abs(v) >= 1000 else set())
+    forms = number_forms(v, scale)
     if not any(re.search(r"(?<![\d.,])" + re.escape(n) + r"(?![\d]|\.\d)", q) for n in forms):
         return False, checks + ["number not in the quote"]
     checks.append("number in quote")
@@ -185,7 +213,7 @@ def main(argv=None):
         if not item or item.get("value") is None:
             continue
         try:
-            page = page_text(s, item.get("source_url", "")) if domain_ok(item.get("source_url", "")) else None
+            page = page_text(s, pib_url(item.get("source_url", ""))) if domain_ok(item.get("source_url", "")) else None
         except Exception as e:
             page = None; print(f"   fetch failed: {type(e).__name__}")
         ok, checks = verify(item, t, page, held(i))
@@ -195,7 +223,7 @@ def main(argv=None):
             print("   page length", len(page), "| number on page:", k >= 0, "| around it:", norm(page)[max(0, k - 150): k + 150] if k >= 0 else norm(page)[:200])
         if ok:
             rows.append({"indicator": i, "period": item["period"], "value": item["value"], "unit": t["unit"], "source_url": item["source_url"],
-                         "quote": item["quote"], "checks": "; ".join(checks), "model": model,
+                         "quote": item["quote"][:400], "checks": "; ".join(checks), "model": model,
                          "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "parser": PARSER})
     if rows and not dry:
         os.makedirs(os.path.dirname(OUT), exist_ok=True)

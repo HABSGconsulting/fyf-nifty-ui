@@ -29,6 +29,15 @@ class Verify(unittest.TestCase):
         self.assertTrue(x.verify(item, T, page, None, TODAY)[0])
         self.assertFalse(x.verify(item, T, "Totally different text, with 0.71 somewhere but nothing else relevant at all here.", None, TODAY)[0])
 
+    def test_gst_crore_table_and_pib_url(self):
+        g = x.TARGETS["gst"]
+        item = {"value": 2.16548, "period": "2026-11", "unit": "Rs lakh crore", "source_url": "https://tutorial.gst.gov.in/a.pdf",
+                "quote": "Total Gross GST Revenue 1,70,276. 2,16,548. 27.2% 14,75,488. 16,94,115. 14.8%."}
+        page = "GST collections nov-25 nov-26 % growth Total Gross GST Revenue 1,70,276 2,16,548 27.2% 14,75,488 16,94,115 14.8%"
+        self.assertTrue(x.verify(item, g, page, None, TODAY)[0])
+        self.assertEqual(x.indian(216548), "2,16,548")
+        self.assertEqual(x.pib_url("https://pib.gov.in/PressReleaseDetail.aspx?PRID=2335416"), "https://pib.gov.in/PressReleasePage.aspx?PRID=2335416")
+
     def test_must_be_newer(self):
         self.assertFalse(x.verify(ITEM, T, PAGE, "2026-11", TODAY)[0])
 
