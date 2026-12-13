@@ -34,6 +34,23 @@ def sector_week():
     return sh.weekly_changes(sh.load())
 
 
+def dates_block(now=None):
+    """Next published release dates, from the agencies' own calendars (config/release_calendar.json). Empty if none are left."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import release_calendar as rc
+        cal = rc.load()
+        today = (now or datetime.now()).date()
+        ev = rc.upcoming(cal, today, 5)
+    except Exception:
+        return ""
+    if not ev:
+        return ""
+    rows = [(date.fromisoformat(e["date"]).strftime("%a") + ", " + K.dstr(e["date"]), K.e(e["what"]), K.e(cal["sources"][e["source"]]["name"].split(" (")[0].split(":")[0])) for e in ev]
+    return ('<h2>Dates the agencies have published</h2>' + K.table(["Date", "Release", "Calendar"], rows)
+            + f'<p class="note">{K.e(cal["note"])}</p>')
+
+
 def flows_line():
     """One sentence on five-session net FII and DII flows, once five sessions are stored; empty before that."""
     try:
@@ -120,7 +137,7 @@ def build(now=None):
     legal = ('<h2>Disclosures</h2><div class="legal"><p><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b></p>'
              '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. This review is for education and historical perspective. It describes past data and is not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future. Nothing in it is a forecast.</p>'
              '<p>Sources: NSE index data, public market data for linked markets, RBI weekly statistical supplement, and official releases named on the economy page. Disclosures: fundyourfreedom.in/legal/disclosures/. Verify the ARN at amfiindia.com/locate-distributor. Grievances: SEBI SCORES (scores.sebi.gov.in) and SMART ODR (smartodr.in).</p></div>')
-    p3 = ('<div class="kick">Read more</div><h1>Go deeper on the website</h1><p class="lead">The guides explain how each number here is measured. Scan a code or tap a link.</p>' + gh + legal)
+    p3 = ('<div class="kick">Read more</div><h1>Go deeper on the website</h1><p class="lead">The guides explain how each number here is measured. Scan a code or tap a link.</p>' + gh + dates_block(now) + legal)
     return ctx, [("The week", "The week", p1, K.more(*[(g["daily-standard-deviation-sigma"]["title"], g["daily-standard-deviation-sigma"]["url_en"])][0])),
                  ("Markets and rates", "Markets and rates", p2, K.more(g["correlation-is-not-cause"]["title"], g["correlation-is-not-cause"]["url_en"])), ("Read more", "Read more", p3, "")]
 

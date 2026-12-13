@@ -1,0 +1,25 @@
+{
+  "note": "Dates are copied from the agencies' own published calendars and can change; check the agency page before relying on a date. Weekend dates are shown exactly as the agency prints them.",
+  "read_on": "2026-12-13",
+  "sources": {
+    "mospi": {"name": "MoSPI Advance Release Calendar 2026-27 (updated till October 2026)", "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf"},
+    "rbi": {"name": "RBI: Meeting Schedule of the Monetary Policy Committee for 2026-2027", "url": "https://www.rbi.org.in/Scripts/Annualpolicy.aspx"}
+  },
+  "events": [
+    {"date": "2026-12-12", "what": "Consumer Price Index (CPI)", "source": "mospi"},
+    {"date": "2026-12-15", "what": "Periodic Labour Force Survey monthly bulletin, November 2026", "source": "mospi"},
+    {"date": "2026-12-28", "what": "Index of Industrial Production (IIP)", "source": "mospi"},
+    {"date": "2027-01-07", "what": "First Advance Estimates of GDP for 2026-27", "source": "mospi"},
+    {"date": "2027-01-12", "what": "Consumer Price Index (CPI)", "source": "mospi"},
+    {"date": "2027-01-15", "what": "Periodic Labour Force Survey monthly bulletin, December 2026", "source": "mospi"},
+    {"date": "2027-01-28", "what": "Index of Industrial Production (IIP)", "source": "mospi"},
+    {"date": "2027-02-05", "what": "RBI Monetary Policy Committee: policy statement (meeting 3 to 5 February)", "source": "rbi", "meeting_start": "2027-02-03"},
+    {"date": "2027-02-12", "what": "Consumer Price Index (CPI)", "source": "mospi"},
+    {"date": "2027-02-15", "what": "Periodic Labour Force Survey monthly bulletin, January 2027", "source": "mospi"},
+    {"date": "2027-02-26", "what": "Quarterly GDP estimates, Q3 of 2026-27", "source": "mospi"},
+    {"date": "2027-02-28", "what": "Index of Industrial Production (IIP)", "source": "mospi"},
+    {"date": "2027-03-12", "what": "Consumer Price Index (CPI)", "source": "mospi"},
+    {"date": "2027-03-15", "what": "Periodic Labour Force Survey monthly bulletin, February 2027", "source": "mospi"},
+    {"date": "2027-03-28", "what": "Index of Industrial Production (IIP)", "source": "mospi"}
+  ]
+}
