@@ -74,43 +74,48 @@ def main():
             token = tok; print("token received, length", len(tok)); break
     if not token:
         print("NO TOKEN: login did not work with either field name"); return 0
-    H = {"Authorization": token}
-
-    def call(path, prm):
-        r = s.get(BASE + path, params=prm, headers=H, timeout=120)
-        try:
-            j = r.json()
-        except Exception:
-            return r.status_code, [], clean(r.text)[:120]
-        return r.status_code, j.get("data") or [], clean(j.get("msg"))
-
     P = "/api/cpi/getCPIIndex"
-    code, rows, msg = call(P, {"Series": "Current_series_2012", "Year": "2025", "Month": "12", "Format": "JSON"})
-    print("2012 series, Dec 2025:", code, len(rows), msg)
-    if rows:
-        print("keys:", sorted(rows[0]))
+    q = {"Series": "Current_series_2012", "Year": "2025", "Month": "12", "Format": "JSON"}
+    styles = {"Authorization raw": {"Authorization": token}, "Authorization Bearer": {"Authorization": "Bearer " + token},
+              "x-access-token": {"x-access-token": token}, "token": {"token": token}, "access-token": {"access-token": token},
+              "x-auth-token": {"x-auth-token": token}, "Authorization Token": {"Authorization": "Token " + token}}
+    good = None
+    for name, h in styles.items():
+        r = s.get(BASE + P, params=q, headers=h, timeout=120)
+        try:
+            j = r.json(); n = len(j.get("data") or []); msg = clean(j.get("msg"))
+        except Exception:
+            n, msg = -1, clean(r.text)[:80]
+        print("header style", name, "→", r.status_code, n, "rows |", msg)
+        if n > 10 and not good:
+            good = (name, h)
+    if not good:
+        r = s.get(BASE + P, params=q, headers={"Authorization": token}, timeout=120)
+        print("response headers:", {k: v[:60] for k, v in r.headers.items() if k.lower() in ("www-authenticate", "x-ratelimit-limit", "content-length", "x-total-count")})
+        # token payload fields (not the signature): what does it claim?
+        import base64
+        try:
+            part = token.split(".")[1] + "=="
+            claims = json.loads(base64.urlsafe_b64decode(part))
+            print("token claims:", {k: ("***" if k in ("email", "username", "userName") else v) for k, v in claims.items()})
+        except Exception as e:
+            print("token not a JWT:", type(e).__name__)
+    else:
+        print("WORKING STYLE:", good[0])
+        H = good[1]
+        r = s.get(BASE + P, params=q, headers=H, timeout=120).json()["data"]
+        print("keys:", sorted(r[0]))
         for k in ("baseyear", "state", "sector", "status"):
-            print(" ", k, sorted({str(r.get(k)) for r in rows})[:10])
-        print("  groups:", sorted({str(r.get("group")) for r in rows})[:30])
-        print("  all-india combined:", json.dumps([r for r in rows if str(r.get("state")).lower() == "all india" and r.get("sector") == "Combined"][:5], ensure_ascii=False)[:700])
-    variants = [
-        {"Series": "Current_series_2024", "Year": "2026", "Format": "JSON"},
-        {"Series": "Current_series_2024", "Year": "2026", "Month": "10", "Format": "JSON"},
-        {"Series": "Current", "Year": "2026", "Format": "JSON"},
-        {"Series": "Current_series_2012", "Year": "2026", "Format": "JSON"},
-        {"base_year": "2024", "series": "Current", "year": "2026", "month": "10"},
-        {"base_year": "2024", "series": "Current", "year": "2026"},
-        {"base_year": "2024", "series": "Current"},
-        {"base_year": "2012", "series": "Current", "year": "2025", "month": "12"},
-        {"Year": "2026", "Month": "10", "Format": "JSON"},
-        {"Series": "Back_series_2012", "Year": "2013", "Month": "1", "Format": "JSON"},
-    ]
-    for v in variants:
-        code, rows, msg = call(P, v)
-        print("VARIANT", v, "→", code, len(rows), msg, "|", sorted({(str(r.get('baseyear')), str(r.get('year')), str(r.get('month'))) for r in rows})[:4])
-    for path in ("/api/cpi/getItemIndex", "/api/cpi/getMetaData", "/api/cpi/metadata", "/api/cpi/getMetadata"):
-        code, rows, msg = call(path, {"Series": "Current_series_2012", "Year": "2025", "Month": "12", "Format": "JSON"})
-        print(path, code, len(rows), msg, json.dumps(rows[:1], ensure_ascii=False)[:250])
+            print(" ", k, sorted({str(x.get(k)) for x in r})[:10])
+        print("  groups:", sorted({str(x.get("group")) for x in r})[:30])
+        print("  all-india combined:", json.dumps([x for x in r if str(x.get("state")).lower() == "all india" and x.get("sector") == "Combined"][:8], ensure_ascii=False)[:1200])
+        for v in ({"Series": "Current_series_2024", "Year": "2026", "Format": "JSON"}, {"Series": "Current_series_2012", "Year": "2026", "Format": "JSON"},
+                  {"base_year": "2024", "series": "Current", "year": "2026"}, {"Year": "2026", "Format": "JSON"}):
+            rr = s.get(BASE + P, params=v, headers=H, timeout=120).json()
+            d = rr.get("data") or []
+            print("VARIANT", v, "→", len(d), clean(rr.get("msg")), sorted({(str(x.get('baseyear')), str(x.get('year')), str(x.get('month'))) for x in d})[:14])
+        rr = s.get(BASE + "/api/cpi/getItemIndex", params={"Year": "2025", "Month": "12", "Format": "JSON"}, headers=H, timeout=120).json()
+        print("items:", len(rr.get("data") or []))
     # 4. metadata link on the home page
     try:
         h = s.get(BASE, timeout=30).text
