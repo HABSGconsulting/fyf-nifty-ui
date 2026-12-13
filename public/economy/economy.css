@@ -5,6 +5,7 @@
 .econ-jump a:hover{background:#0B4F4A;color:#fff}
 .econ-method-btn{appearance:none;border:1px solid #D3C9B7;background:#fff;color:#122B25;font:600 13px inherit;padding:6px 12px;border-radius:8px;cursor:pointer}
 .econ-method-btn:hover{background:#F4EFE6}
+a.econ-method-btn{display:inline-block;text-decoration:none}.econ-pdf{margin:6px 0 2px}
 .econ-sec{margin:34px 0 8px;scroll-margin-top:64px}
 .econ-sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .econ-sec h2{margin:0 0 4px}
