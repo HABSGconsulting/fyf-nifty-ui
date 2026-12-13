@@ -190,6 +190,9 @@ jobs:
             python scripts/economy_mospi_feed.py wpi || true
             python scripts/economy_cpi2024_feed.py || true
           fi
+          if [ "$(date -u +%u)" = "1" ] || [ ! -f data/economy/nas_quarterly.csv ]; then
+            python scripts/economy_nas_feed.py || true
+          fi
           python scripts/economy_feeds.py amfi --months 3 || true
           python scripts/economy_bonds.py || true
           python scripts/economy_feeds.py rbi || true

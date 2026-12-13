@@ -105,7 +105,7 @@ class Data(unittest.TestCase):
         out = ed.build(date(2026, 12, 12))
         for k, v in out["indicators"].items():
             self.assertIsInstance(v["value"], float)
-            self.assertIn(self.reg_kind(k), ("macro_csv", "repo_rate", "amfi", "rbi_mmo", "mospi_cpi", "mospi_wpi", "extracted", "derived_real_repo", "rbi_weekly", "rbi_weekly_spread", "rbi_weekly_minus_macro", "cpi2024_core"))
+            self.assertIn(self.reg_kind(k), ("macro_csv", "repo_rate", "amfi", "rbi_mmo", "mospi_cpi", "mospi_wpi", "extracted", "derived_real_repo", "rbi_weekly", "rbi_weekly_spread", "rbi_weekly_minus_macro", "cpi2024_core", "mospi_nas"))
 
     def reg_kind(self, k):
         return json.load(open(ed.REG, encoding="utf-8"))["indicators"][k]["feed"]["kind"]

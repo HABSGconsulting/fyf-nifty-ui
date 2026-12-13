@@ -262,6 +262,19 @@ def us_on(series, day, within=4):
     return None
 
 
+def nas_entry(ind, today):
+    """Quarterly national-accounts growth from data/economy/nas_quarterly.csv (MoSPI API). Growth is computed inside one base year."""
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import economy_nas_feed as nf
+    rows = nf.load()
+    if not rows:
+        return None
+    e = monthly_entry(nf.combined_yoy(rows, ind["feed"]["indicator"]), ind, today, "pp", ind["feed"].get("decimals", 1))
+    if e:
+        e["source_url"] = "https://www.mospi.gov.in/"
+    return e
+
+
 def rbi_weekly_entry(ind, today):
     f = ind["feed"]
     if f["kind"] == "rbi_weekly":
@@ -401,7 +414,7 @@ def build(today=None):
                     data[k] = e
                 continue
             e = (macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate"
-                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else rbi_weekly_entry(ind, today) if kind in ("rbi_weekly", "rbi_weekly_spread", "rbi_weekly_minus_macro") else core_entry(ind, today) if kind == "cpi2024_core" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
+                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else rbi_weekly_entry(ind, today) if kind in ("rbi_weekly", "rbi_weekly_spread", "rbi_weekly_minus_macro") else core_entry(ind, today) if kind == "cpi2024_core" else nas_entry(ind, today) if kind == "mospi_nas" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
         except Exception as ex:                      # one bad file must not block the rest
             print(f"{k}: skipped ({type(ex).__name__}: {ex})", file=sys.stderr)
             e = None
