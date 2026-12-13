@@ -12,9 +12,12 @@ s = requests.Session(); s.headers.update(UA)
 def feed(mod, reg=3):
     try:
         r = s.get(f"https://pib.gov.in/RssMain.aspx?ModId={mod}&Lang=1&Regid={reg}", timeout=30)
+    except Exception as e:
+        print(f"ModId={mod:<3} FAILED {type(e).__name__}"); return None, []
+    try:
         root = ET.fromstring(r.content)
     except Exception as e:
-        return None, []
+        print(f"ModId={mod:<3} HTTP {r.status_code} {r.headers.get('content-type','')[:25]} not XML: {r.text[:80]!r}"); return None, []
     ch = root.find("channel")
     title = (ch.findtext("title") if ch is not None else "") or ""
     items = [(i.findtext("title") or "", i.findtext("link") or "", i.findtext("pubDate") or "") for i in root.iter("item")]
@@ -23,12 +26,12 @@ def feed(mod, reg=3):
 
 def main():
     hits = []
-    for mod in range(1, 90):
+    for mod in list(range(1, 60)) + [86]:
         title, items = feed(mod)
         if title is None:
             continue
         match = [i for i in items if KEYS.search(i[0])]
-        print(f"ModId={mod:<3} {title[:60]:<60} items={len(items):<3} matching={len(match)}")
+        print(f"ModId={mod:<3} first='{(items[0][0] if items else '')[:70]}' items={len(items):<3} matching={len(match)}")
         for t, l, d in match[:4]:
             print(f"      {d[:22]:<22} {t[:110]}  {l}")
             hits.append((mod, t, l))
