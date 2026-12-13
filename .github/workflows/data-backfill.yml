@@ -78,10 +78,13 @@ jobs:
           MOSPI_USERNAME: ${{ secrets.MOSPI_USERNAME }}
           MOSPI_PASS: ${{ secrets.MOSPI_PASS }}
           GEMINI_API_KEY_DATA: ${{ secrets.GEMINI_API_KEY_DATA }}
+          GEMINI_API_KEY_FREE_1: ${{ secrets.GEMINI_API_KEY_FREE_1 }}
+          GEMINI_API_KEY_FREE_2: ${{ secrets.GEMINI_API_KEY_FREE_2 }}
         run: |
           pip install pypdf
           python scripts/economy_feeds.py amfi --months 15 || true
-          python scripts/economy_extract.py --backfill
+          python scripts/economy_extract.py sip forex demat ca --discover || true   # one Search call per indicator, URLs saved
+          python scripts/economy_extract.py --backfill                               # saved pages + free reader, no Search
           python scripts/economy_data.py
           python scripts/build_catalog.py | tail -3
 
