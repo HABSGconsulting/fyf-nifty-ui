@@ -75,47 +75,25 @@ def main():
     if not token:
         print("NO TOKEN: login did not work with either field name"); return 0
     P = "/api/cpi/getCPIIndex"
+    H = {"Authorization": token}
     q = {"Series": "Current_series_2012", "Year": "2025", "Month": "12", "Format": "JSON"}
-    styles = {"Authorization raw": {"Authorization": token}, "Authorization Bearer": {"Authorization": "Bearer " + token},
-              "x-access-token": {"x-access-token": token}, "token": {"token": token}, "access-token": {"access-token": token},
-              "x-auth-token": {"x-auth-token": token}, "Authorization Token": {"Authorization": "Token " + token}}
-    good = None
-    for name, h in styles.items():
-        r = s.get(BASE + P, params=q, headers=h, timeout=120)
-        try:
-            j = r.json(); n = len(j.get("data") or []); msg = clean(j.get("msg"))
-        except Exception:
-            n, msg = -1, clean(r.text)[:80]
-        print("header style", name, "→", r.status_code, n, "rows |", msg)
-        if n > 10 and not good:
-            good = (name, h)
-    if not good:
-        r = s.get(BASE + P, params=q, headers={"Authorization": token}, timeout=120)
-        print("response headers:", {k: v[:60] for k, v in r.headers.items() if k.lower() in ("www-authenticate", "x-ratelimit-limit", "content-length", "x-total-count")})
-        # token payload fields (not the signature): what does it claim?
-        import base64
-        try:
-            part = token.split(".")[1] + "=="
-            claims = json.loads(base64.urlsafe_b64decode(part))
-            print("token claims:", {k: ("***" if k in ("email", "username", "userName") else v) for k, v in claims.items()})
-        except Exception as e:
-            print("token not a JWT:", type(e).__name__)
-    else:
-        print("WORKING STYLE:", good[0])
-        H = good[1]
-        r = s.get(BASE + P, params=q, headers=H, timeout=120).json()["data"]
-        print("keys:", sorted(r[0]))
-        for k in ("baseyear", "state", "sector", "status"):
-            print(" ", k, sorted({str(x.get(k)) for x in r})[:10])
-        print("  groups:", sorted({str(x.get("group")) for x in r})[:30])
-        print("  all-india combined:", json.dumps([x for x in r if str(x.get("state")).lower() == "all india" and x.get("sector") == "Combined"][:8], ensure_ascii=False)[:1200])
-        for v in ({"Series": "Current_series_2024", "Year": "2026", "Format": "JSON"}, {"Series": "Current_series_2012", "Year": "2026", "Format": "JSON"},
-                  {"base_year": "2024", "series": "Current", "year": "2026"}, {"Year": "2026", "Format": "JSON"}):
-            rr = s.get(BASE + P, params=v, headers=H, timeout=120).json()
-            d = rr.get("data") or []
-            print("VARIANT", v, "→", len(d), clean(rr.get("msg")), sorted({(str(x.get('baseyear')), str(x.get('year')), str(x.get('month'))) for x in d})[:14])
-        rr = s.get(BASE + "/api/cpi/getItemIndex", params={"Year": "2025", "Month": "12", "Format": "JSON"}, headers=H, timeout=120).json()
-        print("items:", len(rr.get("data") or []))
+    j = s.get(BASE + P, params=q, headers=H, timeout=120).json()
+    print("top-level keys:", sorted(j), "| non-data fields:", {k: (v if not isinstance(v, (list, dict)) else type(v).__name__) for k, v in j.items() if k != "data"})
+    first = [(x.get("state"), x.get("sector"), x.get("group"), x.get("subgroup")) for x in j.get("data", [])]
+    print("first rows:", first[:3])
+    for extra in ({"page": "2"}, {"Page": "2"}, {"page": "1", "limit": "5000"}, {"limit": "5000"}, {"Limit": "5000"}, {"pageSize": "5000"},
+                  {"per_page": "5000"}, {"size": "5000"}, {"offset": "10"}):
+        d = {**q, **extra}
+        r = s.get(BASE + P, params=d, headers=H, timeout=120).json()
+        rows = r.get("data") or []
+        print("extra", extra, "→", len(rows), "rows", [k for k in r if k != "data"], "| first row differs:", [(x.get("state"), x.get("sector"), x.get("subgroup")) for x in rows[:1]] != first[:1])
+    # csv format: does it also stop at 10?
+    r = s.get(BASE + P, params={**q, "Format": "CSV"}, headers=H, timeout=120)
+    print("CSV:", r.status_code, r.headers.get("content-type", "")[:30], len(r.text.splitlines()), "lines")
+    # POST variant with token in body
+    for body in ({**q, "token": token}, q):
+        r = s.post(BASE + P, json=body, headers=H, timeout=120)
+        print("POST", r.status_code, clean(r.text)[:100].replace("\n", " "))
     # 4. metadata link on the home page
     try:
         h = s.get(BASE, timeout=30).text
