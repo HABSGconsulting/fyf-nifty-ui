@@ -23,7 +23,7 @@ def main():
     print("secret lengths: username", len(USER), "password", len(PW), "| username has @:", "@" in USER, "has dot:", "." in USER)
     s = requests.Session(); s.headers.update(UA)
     # 1. what does the live API say about login and the CPI parameters?
-    for path in ("/api-docs", "/api-docs.json", "/swagger.json", "/openapi.json", "/api/swagger.json", "/v3/api-docs"):
+    for path in ():
         try:
             r = s.get(BASE + path, timeout=30)
         except Exception as e:
@@ -39,7 +39,7 @@ def main():
                     print("  ", m.upper(), p, "body:", json.dumps(body)[:300], "params:", params)
             break
     # 1b. the Swagger page the manual points to
-    for path in ("/api", "/api/", "/api/docs", "/api/api-docs", "/api/swagger-ui-init.js", "/api/swagger.json", "/api/docs.json"):
+    for path in ():
         try:
             r = s.get(BASE + path, timeout=30)
         except Exception as e:
@@ -52,7 +52,7 @@ def main():
         print("   srcs:", re.findall(r'(?i)(?:src|href)="([^"]+)"', t)[:8])
     # 2. login
     token = None
-    paths = ["/api/login", "/api/users/login", "/api/user/login", "/api/auth/login", "/api/users/userlogin", "/api/users/signin"]
+    paths = ["/api/users/login"]
     combos = [(pp, body) for pp in paths for body in ({"username": USER, "password": PW}, {"email": USER, "password": PW})]
     for pp, body in combos:
         try:
@@ -66,7 +66,10 @@ def main():
         except Exception:
             j = {}
         print("login", pp, "with", list(body)[0], "→ HTTP", r.status_code, "| msg:", clean(j.get("msg")), "| statusCode:", j.get("statusCode"))
-        tok = ((j.get("response") or {}).get("token")) if isinstance(j, dict) else None
+        resp = j.get("response") if isinstance(j, dict) else None
+        tok = resp if isinstance(resp, str) else (resp or {}).get("token") if isinstance(resp, dict) else None
+        if not tok and isinstance(j, dict):
+            print("   reply keys:", sorted(j), "| response type:", type(resp).__name__, "| inner keys:", sorted(resp) if isinstance(resp, dict) else "-")
         if tok:
             token = tok; print("token received, length", len(tok)); break
     if not token:
