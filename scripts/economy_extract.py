@@ -24,7 +24,7 @@ TARGETS = {
     "cpi_food": dict(what="the year-on-year Consumer Food Price Index (CFPI) inflation rate, all-India combined, for the latest month, from the MoSPI press release", unit="% year on year", lo=-15, hi=25, freq="M", lag=1),
     "wpi": dict(what="the year-on-year WPI inflation rate (all commodities) for the latest month, from the Office of the Economic Adviser press release", unit="% year on year", lo=-10, hi=25, freq="M", lag=1),
     "iip": dict(what="the year-on-year growth rate of the Index of Industrial Production (IIP) for the latest month, from the MoSPI press release", unit="% year on year", lo=-15, hi=25, freq="M", lag=2),
-    "gst": dict(what="the gross GST revenue collected in the latest month, in Rs lakh crore (convert from crore if needed), from the Ministry of Finance press release", unit="Rs lakh crore", lo=0.5, hi=4, freq="M", lag=1),
+    "gst": dict(what="the gross GST revenue collected in the latest month, in Rs lakh crore (convert from crore if needed), from the Ministry of Finance press release", unit="Rs lakh crore", lo=0.5, hi=4, freq="M", lag=1, source_scale=100000),
     "gdp": dict(what="the year-on-year real GDP growth rate for the latest quarter (the period is the LAST month of that quarter, e.g. 2026-09 for July-September 2026), from the MoSPI quarterly estimates press release", unit="% year on year, real", lo=-10, hi=15, freq="M", lag=6),
 }
 
@@ -205,6 +205,9 @@ def main(argv=None):
     rows = []
     for i in ids:
         t = TARGETS[i]
+        h = held(i)
+        if h and h >= months_back(date.today(), t.get("lag", 1)) and "--force" not in a:
+            print(f"{i}: already have {h}, nothing newer expected yet"); continue
         model, text, raw = ask(models, key, PROMPT.format(today=date.today().isoformat(), what=t["what"], unit=t["unit"], expected=months_back(date.today(), t.get("lag", 1)), oldest=months_back(date.today(), t.get("lag", 1) + 1)))
         if not model:
             print(f"{i}: no answer ({text[:200]})"); continue

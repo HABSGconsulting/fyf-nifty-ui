@@ -226,7 +226,8 @@
     "data-revisions"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "extracted",
+    "decimals": 1
    },
    "mechanism": "GDP adds up the value of all final goods and services produced. The real figure removes price change, so growth reflects higher volumes rather than higher prices. Comparing a quarter with the same quarter a year earlier removes seasonal patterns.",
    "prompt": "Is the figure you are reading real or nominal, and compared with which period?"
@@ -248,7 +249,8 @@
     "seasonality-in-data"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "extracted",
+    "decimals": 1
    },
    "mechanism": "IIP compares the physical output of a fixed set of factories, mines and power plants with a base year, then reports the change from a year earlier. It measures volumes, not value.",
    "prompt": "Does the change persist across several months, or is it one month shifted by festival timing?"
@@ -270,7 +272,8 @@
     "lakh-crore-million-billion"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "extracted",
+    "decimals": 2
    },
    "mechanism": "GST is collected on sales of goods and services, so each month's collection follows the previous month's invoicing. The gross figure counts tax collected before refunds are paid out.",
    "prompt": "When collections rise, how much comes from higher prices, higher volumes or wider tax coverage?"

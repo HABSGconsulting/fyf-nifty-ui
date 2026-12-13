@@ -56,7 +56,7 @@ jobs:
       - name: Unit tests
         id: tests
         continue-on-error: true
-        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_valuation tests.test_valuation_nse_daily tests.test_economy tests.test_economy_feeds tests.test_catalog tests.test_gemini_models
+        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_valuation tests.test_valuation_nse_daily tests.test_economy tests.test_economy_feeds tests.test_catalog tests.test_gemini_models tests.test_economy_extract
 
       # ---------------- Prices, VIX, valuation (engine/) ----------------
       - name: Stage snapshots & archives
@@ -178,6 +178,7 @@ jobs:
         env:
           MOSPI_USERNAME: ${{ secrets.MOSPI_USERNAME }}
           MOSPI_PASS: ${{ secrets.MOSPI_PASS }}
+          GEMINI_API_KEY_DATA: ${{ secrets.GEMINI_API_KEY_DATA }}
         run: |
           # MoSPI history changes monthly: refresh on Mondays, or whenever the files are missing
           if [ "$(date -u +%u)" = "1" ] || [ ! -f data/economy/cpi_allindia.csv ]; then
@@ -186,6 +187,7 @@ jobs:
           fi
           python scripts/economy_feeds.py amfi --months 3 || true
           python scripts/economy_feeds.py rbi || true
+          python scripts/economy_extract.py || true
           python scripts/economy_data.py
           python scripts/build_catalog.py
 
