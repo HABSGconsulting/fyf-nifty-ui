@@ -17,6 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "data", "economy")
 AMFI_JSON = os.path.join(OUT_DIR, "amfi_monthly.json")
 LIQ_CSV = os.path.join(OUT_DIR, "liquidity.csv")
+PARSER_VERSION = "amfi-1"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 MON = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 
@@ -63,7 +64,15 @@ def fetch_amfi_month(year, month, session=None):
         return None, f"HTTP {r.status_code}"
     from pypdf import PdfReader
     text = "\n".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(r.content)).pages)
-    return parse_amfi_text(text), None
+    res = parse_amfi_text(text)
+    if res:
+        import hashlib
+        from datetime import datetime, timezone
+        res["src"] = {"source": f"AMFI monthly report, {MON[month - 1].capitalize()} {year} edition", "url": url,
+                      "sha256": hashlib.sha256(r.content).hexdigest(), "bytes": len(r.content),
+                      "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "parser": PARSER_VERSION,
+                      "file_kept": False}           # the PDF itself is never stored; this record is the proof
+    return res, None
 
 
 def run_amfi(months=26, dry=False):
@@ -117,12 +126,13 @@ def run_rbi(dry=False):
     if os.path.isfile(LIQ_CSV):
         for x in csv.DictReader(open(LIQ_CSV, encoding="utf-8")):
             rows[x["date"]] = x
-    rows[res["date"]] = {"date": res["date"], "net_injection_cr": res["net_injection_cr"], "call_rate": res["call_rate"] if res["call_rate"] is not None else ""}
+    rows[res["date"]] = {"date": res["date"], "net_injection_cr": res["net_injection_cr"], "call_rate": res["call_rate"] if res["call_rate"] is not None else "",
+                         "fetched_at": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
     print(f"RBI MMO {res['date']}: net injection(+)/absorption(-) {res['net_injection_cr']:,.0f} cr, call rate {res['call_rate']}")
     if not dry:
         os.makedirs(OUT_DIR, exist_ok=True)
         with open(LIQ_CSV, "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=["date", "net_injection_cr", "call_rate"]); w.writeheader()
+            w = csv.DictWriter(f, fieldnames=["date", "net_injection_cr", "call_rate", "fetched_at"], restval=""); w.writeheader()
             for k in sorted(rows):
                 w.writerow(rows[k])
 
