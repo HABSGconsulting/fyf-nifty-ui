@@ -126,7 +126,7 @@ jobs:
         run: |
           git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          for p in data/snapshots public/chart-data.json data/futures public/futures data/valuation data/valuation_archive.json public/deep data/economy data/catalog.json public/economy/data.json; do
+          for p in data/snapshots public/chart-data.json data/futures public/futures data/valuation data/valuation_archive.json public/deep data/economy data/catalog.json; do
             [ -e "$p" ] && git add "$p"
           done
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
