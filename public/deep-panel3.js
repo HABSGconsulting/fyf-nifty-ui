@@ -33,7 +33,7 @@
     return s;
   }
   function scatter(F, pe) {
-    var w = 520, h = 220, x0 = 38, x1 = w - 8, y0 = 10, y1 = h - 26, P = F.scatter;
+    var w = fw(), h = 260, x0 = 38, x1 = w - 8, y0 = 10, y1 = h - 26, P = F.scatter;
     var s = svg(w, h, "Starting P/E against the annual return over the next " + F.years + " years");
     var xv = P.map(function (p) { return p[0]; }), yv = P.map(function (p) { return p[1]; });
     var xlo = Math.min.apply(null, xv) - 1, xhi = Math.max.apply(null, xv.concat([pe])) + 1, ylo = Math.min.apply(null, yv.concat([0])) - 2, yhi = Math.max.apply(null, yv) + 2;
@@ -67,7 +67,7 @@
       grid.appendChild(card("Price = earnings × P/E", "What drove the index's growth per year: earnings or the multiple placed on them",
         '<table class="fp-table mono dp-table"><thead><tr><th>Period</th><th>Index</th><th>Earnings</th><th>P/E change</th></tr></thead><tbody>' + rows + '</tbody></table>' +
         '<p class="dp-note">Implied earnings = index level ÷ P/E. Annual rates compound, so (1 + earnings) × (1 + P/E change) = 1 + index.</p>' +
-        maths("decomposition", "<p>Price = Earnings × P/E, so the index's growth rate splits exactly into the growth of implied earnings and the change in the multiple. Windows that cross March 2021 mix two earnings definitions and are left undivided.</p>")));
+        maths("decomposition", "<p>Price = Earnings × P/E, so the index's growth rate splits exactly into the growth of implied earnings and the change in the multiple. Windows that cross March 2021 mix two earnings definitions and are left undivided.</p>"), "dp-wide"));
     }
 
     ["5y", "3y"].forEach(function (key) {
@@ -77,8 +77,10 @@
         return "<tr" + cur + "><td>" + q.quintile + (cur ? " (today)" : "") + "</td><td>" + n(q.pe_range[0], 0) + "–" + n(q.pe_range[1], 0) + "</td><td>" + sg(q.median_cagr, 1, "%") + "</td><td>" + sg(q.p10_p90[0], 0) + " to " + sg(q.p10_p90[1], 0, "%") + "</td><td>" + n(q.share_positive, 0) + "%</td></tr>";
       }).join("");
       var c = card("What followed from similar P/E levels · " + F.years + " years", "Annual return over the next " + F.years + " years, grouped by the P/E on the starting day (fifths of all days)",
-        '<table class="fp-table mono dp-table"><thead><tr><th>Fifth</th><th>Starting P/E</th><th>Median a year</th><th>Middle 80%</th><th>Gains</th></tr></thead><tbody>' + tr + '</tbody></table>');
-      c.appendChild(scatter(F, C.pe));
+        '', "dp-wide");
+      var tbl = document.createElement("div"); tbl.className = "dp-fwd-t"; tbl.innerHTML = '<table class="fp-table mono dp-table"><thead><tr><th>Fifth</th><th>Starting P/E</th><th>Median a year</th><th>Middle 80%</th><th>Gains</th></tr></thead><tbody>' + tr + '</tbody></table>';
+      var fwd = document.createElement("div"); fwd.className = "dp-fwd"; var ch = document.createElement("div"); ch.className = "dp-fwd-c"; ch.appendChild(scatter(F, C.pe));
+      fwd.appendChild(tbl); fwd.appendChild(ch); c.appendChild(fwd);
       c.insertAdjacentHTML("beforeend", '<p class="dp-note">Slope: ' + sg(F.slope_pp_per_pe_point, 2) + " points of annual return per extra P/E point (95% range " + (F.slope_ci ? sg(F.slope_ci[0], 2) + " to " + sg(F.slope_ci[1], 2) : "—") + "); R² " + n(F.r_squared, 2) + ". Start dates " + esc(F.first_start) + " to " + esc(F.last_start) + ". Because " + F.years + "-year windows overlap, those " + n(F.n_days, 0) + " days hold only about " + n(F.independent_periods, 1) + " independent periods. This is how things went before, from similar starting points; it is not a forecast.</p>" +
         maths("forward outcomes", "<p>For each day, the annual return is (P<sub>t+" + F.years + "y</sub> ÷ P<sub>t</sub>)<sup>1/" + F.years + "</sup> − 1 on the index level (price return, without dividends). Days are grouped into fifths by starting P/E. The line is an ordinary least-squares fit; its interval resamples blocks of " + F.years + " years to respect the overlap.</p>"));
       grid.appendChild(c);
