@@ -76,38 +76,33 @@ def main():
         print("NO TOKEN: login did not work with either field name"); return 0
     P = "/api/cpi/getCPIIndex"
     H = {"Authorization": token}
-    q = {"Series": "Current_series_2012", "Year": "2025", "Month": "12", "Format": "JSON"}
-    j = s.get(BASE + P, params=q, headers=H, timeout=120).json()
-    print("meta_data:", json.dumps(j.get("meta_data"))[:400])
-    for lim in (5000, 1000, 500, 200, 100, 50):
-        r = s.get(BASE + P, params={**q, "page": "1", "limit": str(lim)}, headers=H, timeout=120).json()
-        print("limit", lim, "→", len(r.get("data") or []), "rows |", clean(r.get("message") or r.get("msg")), "|", json.dumps(r.get("meta_data"))[:200])
-    # full pull of one month, all pages, at the largest accepted limit
-    best = None
-    for lim in (1000, 500, 200, 100, 50, 20, 10):
-        r = s.get(BASE + P, params={**q, "page": "1", "limit": str(lim)}, headers=H, timeout=120).json()
-        if r.get("data"):
-            best = lim; break
-    print("largest accepted limit:", best)
-    if best:
-        rows, pg = [], 1
-        while pg < 200:
-            r = s.get(BASE + P, params={**q, "page": str(pg), "limit": str(best)}, headers=H, timeout=120).json()
-            d = r.get("data") or []
-            if not d:
-                break
-            rows += d; pg += 1
-            if len(d) < best:
-                break
-        print("Dec 2025 total rows:", len(rows), "pages:", pg)
-        for k in ("baseyear", "state", "sector", "status", "month"):
-            print(" ", k, sorted({str(x.get(k)) for x in rows})[:12])
-        print("  groups:", sorted({str(x.get("group")) for x in rows}))
-        print("  AI combined:", json.dumps([x for x in rows if str(x.get("state")).lower() == "all india" and x.get("sector") == "Combined" and "overall" in str(x.get("subgroup")).lower() or x.get("subgroup") in ("General Index (All Groups)", "General")][:8], ensure_ascii=False)[:900])
-        for v in ({"Series": "Current_series_2012", "Year": "2026"}, {"Series": "Current_series_2024", "Year": "2026"}, {"Year": "2026", "Month": "10"}, {"Series": "Current_series_2024"}):
-            r = s.get(BASE + P, params={**v, "Format": "JSON", "page": "1", "limit": str(best)}, headers=H, timeout=120).json()
-            d = r.get("data") or []
-            print("VARIANT", v, "→", len(d), clean(r.get("msg") or r.get("message")), sorted({(str(x.get('baseyear')), str(x.get('year')), str(x.get('month'))) for x in d})[:8])
+
+    def probe(label, prm, path=P):
+        r = s.get(BASE + path, params={**prm, "page": "1", "limit": "200"}, headers=H, timeout=120).json()
+        d = r.get("data") or []
+        md = r.get("meta_data") or {}
+        print(f"{label:58} total={md.get('totalRecords')} got={len(d)} msg={clean(r.get('msg') or r.get('message'))[:40]} |",
+              sorted({(str(x.get('baseyear')), str(x.get('year')), str(x.get('month'))[:3]) for x in d})[:5],
+              sorted({str(x.get('state')) for x in d})[:2], sorted({str(x.get('sector')) for x in d}))
+        return d, md
+    probe("none", {})
+    probe("Series only", {"Series": "Current_series_2012"})
+    probe("base_year=2012 series=Current", {"base_year": "2012", "series": "Current"})
+    probe("2012 Current 2025", {"base_year": "2012", "series": "Current", "year": "2025"})
+    probe("2012 Current 2025 12", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12"})
+    probe("2012 Current 2025 12 state 99?", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12", "state_code": "99"})
+    probe("2012 Current 2025 12 sector 3", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12", "sector_code": "3"})
+    probe("2012 Current 2025 12 sector 3 (Sector)", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12", "Sector": "3"})
+    probe("2024 Current", {"base_year": "2024", "series": "Current"})
+    probe("2024 Back", {"base_year": "2024", "series": "Back"})
+    probe("2024 Current 2026", {"base_year": "2024", "series": "Current", "year": "2026"})
+    probe("2024 current lowercase", {"base_year": "2024", "series": "current", "year": "2026", "month": "1"})
+    probe("2012 Back", {"base_year": "2012", "series": "Back"})
+    probe("2010 Back", {"base_year": "2010", "series": "Back"})
+    probe("2012 Current 2026", {"base_year": "2012", "series": "Current", "year": "2026"})
+    for pth in ("/api/cpi/getItemIndex",):
+        probe("items 2012 Current 2025 12", {"base_year": "2012", "series": "Current", "year": "2025", "month": "12"}, pth)
+        probe("items 2024 Current", {"base_year": "2024", "series": "Current"}, pth)
     # 4. metadata link on the home page
     try:
         h = s.get(BASE, timeout=30).text
