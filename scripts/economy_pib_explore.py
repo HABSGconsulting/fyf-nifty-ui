@@ -25,29 +25,34 @@ def feed(mod, reg=3):
 
 
 def main():
-    hits = []
-    for mod in list(range(1, 60)) + [86]:
-        title, items = feed(mod)
-        if title is None:
-            continue
-        match = [i for i in items if KEYS.search(i[0])]
-        print(f"ModId={mod:<3} first='{(items[0][0] if items else '')[:70]}' items={len(items):<3} matching={len(match)}")
-        for t, l, d in match[:4]:
-            print(f"      {d[:22]:<22} {t[:110]}  {l}")
-            hits.append((mod, t, l))
-    print("\n--- bodies of the first few matches ---")
-    seen = set()
-    for mod, t, l in hits:
-        if l in seen or len(seen) >= 6:
-            continue
-        seen.add(l)
+    for u in ("https://pib.gov.in/allRel.aspx?reg=3&lang=1", "https://pib.gov.in/allRel.aspx"):
         try:
-            h = s.get(l, timeout=40).text
+            r = s.get(u, timeout=40)
         except Exception as e:
-            print(l, type(e).__name__); continue
-        txt = re.sub(r"\s+", " ", re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", h))
-        i = max(txt.lower().find("posted on"), 0)
-        print(f"\n## {t[:100]}\n{l}\n{txt[i:i+1400]}")
+            print(u, type(e).__name__); continue
+        h = r.text
+        print("\n##", u, r.status_code, len(h))
+        mins = re.findall(r'(?is)<h3[^>]*class="[^"]*font-center[^"]*"[^>]*>(.*?)</h3>', h) or re.findall(r'(?is)<h3[^>]*>(.*?)</h3>', h)
+        print("headings:", [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m)).strip()[:50] for m in mins][:40])
+        links = re.findall(r'(?is)<a[^>]+href="([^"]*PressReleasePage[^"]*)"[^>]*>(.*?)</a>', h)
+        print("release links:", len(links))
+        for l, t in links[:6]:
+            print("   ", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).strip()[:100], l[:80])
+        key = [(l, re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).strip()) for l, t in links if KEYS.search(t)]
+        print("key matches:", [(t[:80], l[:60]) for l, t in key][:8])
+        print("has date picker / viewstate:", "__VIEWSTATE" in h, "ddlday" in h.lower() or "ddlDay" in h)
+    for u in ("https://mospi.gov.in/press-release", "https://mospi.gov.in/press-releases", "https://www.mospi.gov.in/press-releases", "https://mospi.gov.in/"):
+        try:
+            r = s.get(u, timeout=40)
+        except Exception as e:
+            print("\n##", u, type(e).__name__); continue
+        h = r.text
+        print("\n##", u, r.status_code, len(h), r.headers.get("content-type", "")[:30])
+        ls = re.findall(r'(?is)<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', h)
+        pr = [(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).strip()[:90], l[:110]) for l, t in ls if re.search(r"(?i)press|cpi|wpi|iip|gdp|inflation|price index|\.pdf", l + t)]
+        print("press-ish links:", len(pr))
+        for x in pr[:25]:
+            print("   ", x)
     return 0
 
 
