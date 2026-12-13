@@ -176,3 +176,13 @@ class RealRepo(unittest.TestCase):
         self.assertEqual(d.repo_on(rows, "2025-11-30"), 5.5)
         self.assertEqual(d.repo_on(rows, "2025-12-31"), 5.25)
         self.assertIsNone(d.repo_on(rows, "2025-01-31"))
+
+
+class YieldGap(unittest.TestCase):
+    def test_us_on_uses_last_close_within_four_days_only(self):
+        import economy_data as ed
+        s = [("2026-12-01", 4.0), ("2026-12-03", 4.2)]
+        self.assertEqual(ed.us_on(s, "2026-12-04"), 4.2)
+        self.assertEqual(ed.us_on(s, "2026-12-03"), 4.2)
+        self.assertIsNone(ed.us_on(s, "2026-12-20"))
+        self.assertIsNone(ed.us_on(s, "2026-11-30"))

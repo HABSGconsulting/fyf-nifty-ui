@@ -56,6 +56,7 @@
    "indicators": [
     "gsec10",
     "curve",
+    "yield_gap",
     "credit"
    ]
   },
@@ -685,6 +686,31 @@
    },
    "mechanism": "A demat account holds shares and other securities electronically. Several accounts can belong to one person, and many accounts are not used in a given month.",
    "prompt": "Is an account count the right measure of the participation you want to understand?"
+  },
+  "yield_gap": {
+   "priority": "can",
+   "title": "India 10-year yield minus US 10-year yield",
+   "unit": "percentage points",
+   "freq": "Weekly (Friday)",
+   "lag": "same day",
+   "what": "How far the Indian 10-year government bond yield sits above the US 10-year Treasury yield, on each Friday.",
+   "caution": "A gap between two yields is a description of where they stand, not a measure of returns or currency risk. Each country's yield also reflects its own inflation and borrowing. The US reading is the last close on or before the Friday.",
+   "source": {
+    "name": "RBI weekly statistical supplement (FBIL par yield) and Yahoo Finance (US 10-year)",
+    "url": "https://www.rbi.org.in/Scripts/BS_NSDPDisplay.aspx?param=4"
+   },
+   "guides": [
+    "us-yields-and-the-dollar",
+    "yield-curve-explained"
+   ],
+   "feed": {
+    "kind": "rbi_weekly_minus_macro",
+    "item": "10-Year G-Sec Par Yield (FBIL)",
+    "file": "us10y.csv",
+    "decimals": 2
+   },
+   "mechanism": "Investors compare yields across countries. The gap is one of several things that change how attractive one country's bonds look next to another's; the rupee, inflation and policy also matter.",
+   "prompt": "Has the gap widened because Indian yields rose, US yields fell, or both?"
   }
  },
  "breakdown": {
