@@ -319,11 +319,7 @@
     "nominal-vs-real"
    ],
    "feed": {
-    "kind": "pending",
-    "needs": [
-     "repo",
-     "cpi_headline"
-    ]
+    "kind": "derived_real_repo"
    },
    "mechanism": "The nominal rate says what a borrower pays; subtracting inflation says what that rate is worth in purchasing power. Because inflation is measured after the fact, the real rate shifts each month even when the policy rate stands still.",
    "prompt": "Is the real rate you are reading built from past inflation or from expected inflation?"

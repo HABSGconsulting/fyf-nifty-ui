@@ -207,10 +207,10 @@ def monthly_entry(series, ind, today, kind="pp", decimals=1):
             "stale": (today - date.fromisoformat(asof)).days > STALE_DAYS["Quarterly" if str(ind.get("freq", "")).startswith("Quarter") else "Monthly"] + 20}
 
 
-def cpi_entry(ind, today):
+def cpi_series(ind):
     path = os.path.join(ROOT, "data", "economy", "cpi_allindia.csv")
     if not os.path.isfile(path):
-        return None
+        return {}
     f = ind["feed"]
     series = {}
     with open(path, newline="", encoding="utf-8") as fh:
@@ -223,9 +223,55 @@ def cpi_entry(ind, today):
                 pass
     ex = extracted_rows(ind.get("_id", ""))
     series.update({k: v[0] for k, v in ex.items()})
+    return series
+
+
+def cpi_entry(ind, today):
+    series = cpi_series(ind)
+    if not series:
+        return None
+    ex = extracted_rows(ind.get("_id", ""))
     e = monthly_entry(sorted(series.items()), ind, today)
     if e and ex and max(ex) >= max(series):
         e["source_url"] = ex[max(ex)][1]
+    return e
+
+
+def repo_on(rows, month_end_iso):
+    """Repo rate in force at a date: the last change effective on or before it."""
+    cur = None
+    for d, v in rows:
+        if d <= month_end_iso:
+            cur = v
+    return cur
+
+
+def real_repo_entry(ind, today, reg):
+    """Repo rate in force at the end of each month minus that month's year-on-year headline CPI."""
+    path = os.path.join(ROOT, "config", "repo_rate_history.csv")
+    cpi_ind = dict(reg["indicators"]["cpi_headline"]); cpi_ind["_id"] = "cpi_headline"
+    if not os.path.isfile(path):
+        return None
+    rows = []
+    with open(path, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            try:
+                rows.append((r["effective_date"], float(r["repo_rate_pct"])))
+            except (KeyError, ValueError):
+                pass
+    rows.sort()
+    cpi = cpi_entry(cpi_ind, today)
+    if not rows or not cpi:
+        return None
+    series = cpi_series(cpi_ind)
+    out = []
+    for k, v in sorted(series.items()):
+        r = repo_on(rows, month_end(k))
+        if r is not None:
+            out.append((k, r - v))
+    e = monthly_entry(out, ind, today, decimals=2)
+    if e:
+        e["source_url"] = cpi.get("source_url")
     return e
 
 
@@ -263,6 +309,11 @@ def build(today=None):
         ind["_id"] = k
         kind = ind["feed"]["kind"]
         try:
+            if kind == "derived_real_repo":
+                e = real_repo_entry(ind, today, reg)
+                if e:
+                    data[k] = e
+                continue
             e = (macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate"
                  else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
         except Exception as ex:                      # one bad file must not block the rest
