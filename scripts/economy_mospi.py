@@ -78,22 +78,36 @@ def main():
     H = {"Authorization": token}
     q = {"Series": "Current_series_2012", "Year": "2025", "Month": "12", "Format": "JSON"}
     j = s.get(BASE + P, params=q, headers=H, timeout=120).json()
-    print("top-level keys:", sorted(j), "| non-data fields:", {k: (v if not isinstance(v, (list, dict)) else type(v).__name__) for k, v in j.items() if k != "data"})
-    first = [(x.get("state"), x.get("sector"), x.get("group"), x.get("subgroup")) for x in j.get("data", [])]
-    print("first rows:", first[:3])
-    for extra in ({"page": "2"}, {"Page": "2"}, {"page": "1", "limit": "5000"}, {"limit": "5000"}, {"Limit": "5000"}, {"pageSize": "5000"},
-                  {"per_page": "5000"}, {"size": "5000"}, {"offset": "10"}):
-        d = {**q, **extra}
-        r = s.get(BASE + P, params=d, headers=H, timeout=120).json()
-        rows = r.get("data") or []
-        print("extra", extra, "→", len(rows), "rows", [k for k in r if k != "data"], "| first row differs:", [(x.get("state"), x.get("sector"), x.get("subgroup")) for x in rows[:1]] != first[:1])
-    # csv format: does it also stop at 10?
-    r = s.get(BASE + P, params={**q, "Format": "CSV"}, headers=H, timeout=120)
-    print("CSV:", r.status_code, r.headers.get("content-type", "")[:30], len(r.text.splitlines()), "lines")
-    # POST variant with token in body
-    for body in ({**q, "token": token}, q):
-        r = s.post(BASE + P, json=body, headers=H, timeout=120)
-        print("POST", r.status_code, clean(r.text)[:100].replace("\n", " "))
+    print("meta_data:", json.dumps(j.get("meta_data"))[:400])
+    for lim in (5000, 1000, 500, 200, 100, 50):
+        r = s.get(BASE + P, params={**q, "page": "1", "limit": str(lim)}, headers=H, timeout=120).json()
+        print("limit", lim, "→", len(r.get("data") or []), "rows |", clean(r.get("message") or r.get("msg")), "|", json.dumps(r.get("meta_data"))[:200])
+    # full pull of one month, all pages, at the largest accepted limit
+    best = None
+    for lim in (1000, 500, 200, 100, 50, 20, 10):
+        r = s.get(BASE + P, params={**q, "page": "1", "limit": str(lim)}, headers=H, timeout=120).json()
+        if r.get("data"):
+            best = lim; break
+    print("largest accepted limit:", best)
+    if best:
+        rows, pg = [], 1
+        while pg < 200:
+            r = s.get(BASE + P, params={**q, "page": str(pg), "limit": str(best)}, headers=H, timeout=120).json()
+            d = r.get("data") or []
+            if not d:
+                break
+            rows += d; pg += 1
+            if len(d) < best:
+                break
+        print("Dec 2025 total rows:", len(rows), "pages:", pg)
+        for k in ("baseyear", "state", "sector", "status", "month"):
+            print(" ", k, sorted({str(x.get(k)) for x in rows})[:12])
+        print("  groups:", sorted({str(x.get("group")) for x in rows}))
+        print("  AI combined:", json.dumps([x for x in rows if str(x.get("state")).lower() == "all india" and x.get("sector") == "Combined" and "overall" in str(x.get("subgroup")).lower() or x.get("subgroup") in ("General Index (All Groups)", "General")][:8], ensure_ascii=False)[:900])
+        for v in ({"Series": "Current_series_2012", "Year": "2026"}, {"Series": "Current_series_2024", "Year": "2026"}, {"Year": "2026", "Month": "10"}, {"Series": "Current_series_2024"}):
+            r = s.get(BASE + P, params={**v, "Format": "JSON", "page": "1", "limit": str(best)}, headers=H, timeout=120).json()
+            d = r.get("data") or []
+            print("VARIANT", v, "→", len(d), clean(r.get("msg") or r.get("message")), sorted({(str(x.get('baseyear')), str(x.get('year')), str(x.get('month'))) for x in d})[:8])
     # 4. metadata link on the home page
     try:
         h = s.get(BASE, timeout=30).text
