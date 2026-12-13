@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-13T06:38Z",
+ "generated": "2026-12-13T07:00Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
