@@ -353,12 +353,12 @@
    "priority": "must",
    "title": "10-year G-sec yield",
    "unit": "%",
-   "freq": "Daily",
+   "freq": "Weekly (Friday)",
    "lag": "same day",
    "what": "The return implied by the price of the benchmark 10-year government bond.",
    "caution": "Yield and price move in opposite directions. The benchmark bond changes from time to time.",
    "source": {
-    "name": "CCIL / FBIL",
+    "name": "RBI weekly statistical supplement (FBIL par yield)",
     "url": "https://www.ccilindia.com/"
    },
    "guides": [
@@ -368,7 +368,9 @@
     "bond-basics"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "rbi_weekly",
+    "item": "10-Year G-Sec Par Yield (FBIL)",
+    "decimals": 2
    },
    "mechanism": "A bond's price and its yield move in opposite directions. When demand for bonds rises, the price rises and the yield falls. The 10-year yield summarises what lenders currently ask for lending to the government for a decade.",
    "prompt": "Do you hold bonds or debt funds whose price would move when this yield changes?"
@@ -377,12 +379,12 @@
    "priority": "can",
    "title": "Yield curve slope (10Y − 1Y)",
    "unit": "percentage points",
-   "freq": "Daily",
+   "freq": "Weekly (Friday)",
    "lag": "same day",
    "what": "How much more the 10-year yield is than the 1-year yield.",
-   "caution": "Slope describes the shape of today's yields. It is not a schedule for future rates.",
+   "caution": "Slope describes the shape of today's yields. It is not a schedule for future rates. The short end here is the 364-day Treasury bill yield (primary auction), used as the one-year rate.",
    "source": {
-    "name": "CCIL / FBIL",
+    "name": "RBI weekly statistical supplement (FBIL par yield)",
     "url": "https://www.fbil.org.in/"
    },
    "guides": [
@@ -390,7 +392,10 @@
     "duration-in-plain-words"
    ],
    "feed": {
-    "kind": "pending"
+    "kind": "rbi_weekly_spread",
+    "a": "10-Year G-Sec Par Yield (FBIL)",
+    "b": "364-Day Treasury Bill (Primary) Yield",
+    "decimals": 2
    },
    "mechanism": "The curve joins yields across maturities. A large gap between long and short yields gives a steep curve; a small or negative gap gives a flat or inverted one. The shape describes today's pricing across time, not a path.",
    "prompt": "Is the slope changing because short yields moved, long yields moved, or both?"

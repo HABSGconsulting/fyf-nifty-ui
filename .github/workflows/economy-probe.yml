@@ -8,7 +8,7 @@ on:
         description: 'probe = reachability table; explore = page structure of candidate sources'
         default: 'explore'
         type: choice
-        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi', 'mospi-feed', 'pib', 'extract', 'cpi2024', 'cpi2024-feed', 'bonds_probe', 'bonds_probe2', 'bonds_probe3']
+        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi', 'mospi-feed', 'pib', 'extract', 'cpi2024', 'cpi2024-feed', 'bonds_probe', 'bonds_probe2', 'bonds_probe3', 'bonds']
 
 permissions:
   contents: read
@@ -43,6 +43,8 @@ jobs:
           PY
           elif [ "${{ github.event.inputs.mode }}" = "cpi2024-feed" ]; then
             python scripts/economy_cpi2024_feed.py --dry
+          elif [ "${{ github.event.inputs.mode }}" = "bonds" ]; then
+            python scripts/economy_bonds.py --dry
           elif [ "${{ github.event.inputs.mode }}" = "pib" ]; then
             python scripts/economy_pib_explore.py
           elif [ "${{ github.event.inputs.mode }}" = "mospi-feed" ]; then

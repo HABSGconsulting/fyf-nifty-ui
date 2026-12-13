@@ -213,6 +213,41 @@ def core_entry(ind, today):
     return e
 
 
+def weekly_series(item):
+    path = os.path.join(ROOT, "data", "economy", "rbi_weekly.csv")
+    if not os.path.exists(path):
+        return []
+    return sorted((r["week_end"], float(r["value"])) for r in csv.DictReader(open(path, encoding="utf-8")) if r["item"] == item)
+
+
+def weekly_entry(series, decimals=2):
+    """series: sorted [(YYYY-MM-DD, value)], weekly. 1M = four weeks earlier, 1Y = the same week a year earlier (within 3 days)."""
+    if not series:
+        return None
+    d0, v0 = series[-1]
+    ord_ = lambda s_: date.fromisoformat(s_).toordinal()
+
+    def near(days):
+        c = [(abs(ord_(d) - (ord_(d0) - days)), v) for d, v in series[:-1]]
+        c = [x for x in c if x[0] <= 3]
+        return min(c)[1] if c else None
+    p1, p12 = near(28), near(364)
+    return {"value": round(v0, decimals), "asof": d0, "chg_1m": None if p1 is None else round(v0 - p1, 2), "chg_1y": None if p12 is None else round(v0 - p12, 2),
+            "chg_kind": "pp", "decimals": decimals, "spark": [round(v, 2) for _, v in series[-24:]], "stale": (date.today() - date.fromisoformat(d0)).days > 14}
+
+
+def rbi_weekly_entry(ind, today):
+    f = ind["feed"]
+    if f["kind"] == "rbi_weekly":
+        e = weekly_entry(weekly_series(f["item"]), f.get("decimals", 2))
+    else:
+        a, b = dict(weekly_series(f["a"])), dict(weekly_series(f["b"]))
+        e = weekly_entry(sorted((d, a[d] - b[d]) for d in a if d in b), f.get("decimals", 2))
+    if e:
+        e["source_url"] = "https://www.rbi.org.in/Scripts/BS_NSDPDisplay.aspx?param=4"
+    return e
+
+
 def monthly_entry(series, ind, today, kind="pp", decimals=1):
     """series: sorted [(YYYY-MM, value)] of year-on-year % values."""
     series = [(k, v) for k, v in series if v is not None]
@@ -337,7 +372,7 @@ def build(today=None):
                     data[k] = e
                 continue
             e = (macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate"
-                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else core_entry(ind, today) if kind == "cpi2024_core" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
+                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else rbi_weekly_entry(ind, today) if kind in ("rbi_weekly", "rbi_weekly_spread") else core_entry(ind, today) if kind == "cpi2024_core" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
         except Exception as ex:                      # one bad file must not block the rest
             print(f"{k}: skipped ({type(ex).__name__}: {ex})", file=sys.stderr)
             e = None

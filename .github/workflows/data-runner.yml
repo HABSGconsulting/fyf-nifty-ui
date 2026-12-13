@@ -187,6 +187,7 @@ jobs:
             python scripts/economy_cpi2024_feed.py || true
           fi
           python scripts/economy_feeds.py amfi --months 3 || true
+          python scripts/economy_bonds.py || true
           python scripts/economy_feeds.py rbi || true
           python scripts/economy_extract.py || true
           python scripts/economy_data.py
