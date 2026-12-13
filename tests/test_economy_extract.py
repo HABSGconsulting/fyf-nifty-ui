@@ -58,3 +58,27 @@ class Verify(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DirectReader(unittest.TestCase):
+    def test_parse_list(self):
+        import economy_extract as x
+        self.assertEqual(x.parse_model_list('noise [{"period":"2026-05","value":1}] more')[0]["period"], "2026-05")
+        self.assertEqual(x.parse_model_list("nothing"), [])
+
+    def test_direct_reads_only_what_the_page_holds(self):
+        import economy_extract as x, tempfile, os
+        page = "AMFI monthly note. SIP contribution for May 2026 was 29,500 crore in the month."
+        calls = []
+        x.ask = lambda m, k, p, search=True: (calls.append(search) or ("m", '[{"period":"2026-05","value":29500,"quote":"SIP contribution for May 2026 was 29,500 crore in the month."},{"period":"2026-04","value":99999,"quote":"made up"}]', {}))
+        x.page_text = lambda s, u: page
+        x.load_sources = lambda: {"sip": ["https://www.amfiindia.com/x"]}
+        x.held_periods = lambda i: set()
+        x.backfill_periods = lambda i, t: ["2026-05", "2026-04"]
+        d = tempfile.mkdtemp()
+        x.OUT = os.path.join(d, "extracted.csv")
+        x.run_direct(["sip"], "k", None, False)
+        rows = open(x.OUT).read()
+        self.assertIn("2026-05", rows)
+        self.assertNotIn("2026-04", rows)
+        self.assertEqual(set(calls), {False})
