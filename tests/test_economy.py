@@ -105,7 +105,7 @@ class Data(unittest.TestCase):
         out = ed.build(date(2026, 12, 12))
         for k, v in out["indicators"].items():
             self.assertIsInstance(v["value"], float)
-            self.assertIn(self.reg_kind(k), ("macro_csv", "repo_rate", "amfi", "rbi_mmo", "mospi_cpi", "mospi_wpi", "extracted"))
+            self.assertIn(self.reg_kind(k), ("macro_csv", "repo_rate", "amfi", "rbi_mmo", "mospi_cpi", "mospi_wpi", "extracted", "derived_real_repo"))
 
     def reg_kind(self, k):
         return json.load(open(ed.REG, encoding="utf-8"))["indicators"][k]["feed"]["kind"]
@@ -167,3 +167,12 @@ class ExtractedMerge(unittest.TestCase):
                 self.assertIsNone(ed.extracted_entry({"_id": "iip", "feed": {}}, date(2026, 12, 13)))
             finally:
                 ed.ROOT = old
+
+
+class RealRepo(unittest.TestCase):
+    def test_repo_in_force_at_month_end(self):
+        import scripts.economy_data as d
+        rows = [("2025-06-06", 5.5), ("2025-12-05", 5.25)]
+        self.assertEqual(d.repo_on(rows, "2025-11-30"), 5.5)
+        self.assertEqual(d.repo_on(rows, "2025-12-31"), 5.25)
+        self.assertIsNone(d.repo_on(rows, "2025-01-31"))
