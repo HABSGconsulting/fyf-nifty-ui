@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-13T01:49Z",
+ "generated": "2026-12-13T05:15Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -50,7 +50,7 @@
    "frequency": "daily",
    "source": "derived from market.valuation_daily",
    "present": true,
-   "bytes": 39113
+   "bytes": 43163
   },
   {
    "id": "market.futures",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 2498140
+   "bytes": 2497421
   },
   {
    "id": "macro.usdinr",
@@ -71,10 +71,10 @@
    "source": "Yahoo Finance",
    "unit": "INR per USD",
    "present": true,
-   "bytes": 209351,
+   "bytes": 209389,
    "first": "2007-09-17",
-   "last": "2026-12-12",
-   "rows": 4988
+   "last": "2026-12-13",
+   "rows": 4989
   },
   {
    "id": "macro.brent",
@@ -179,7 +179,11 @@
    "source": "AMFI monthly report (PDF, not kept)",
    "unit": "₹ crore, folios",
    "provenance": "per record, field src (url, sha256, fetched_at, parser)",
-   "present": false
+   "present": true,
+   "bytes": 4769,
+   "first": "2026-09",
+   "last": "2026-11",
+   "rows": 3
   },
   {
    "id": "policy.rbi_liquidity",
@@ -190,7 +194,11 @@
    "source": "RBI Money Market Operations page",
    "unit": "₹ crore, %",
    "provenance": "fetched_at column",
-   "present": false
+   "present": true,
+   "bytes": 89,
+   "first": "2026-12-10",
+   "last": "2026-12-10",
+   "rows": 1
   },
   {
    "id": "policy.repo_rate",
@@ -205,6 +213,35 @@
    "first": "2009-04-21",
    "last": "2026-12-04",
    "rows": 49
+  },
+  {
+   "id": "macro.cpi_allindia",
+   "title": "CPI, All India combined: index and year-on-year inflation, by group",
+   "path": "data/economy/cpi_allindia.csv",
+   "format": "csv",
+   "frequency": "monthly",
+   "source": "MoSPI API (base 2012; the API ends Dec 2025)",
+   "unit": "index, %",
+   "provenance": "dataset-level; series column",
+   "present": true,
+   "bytes": 333501,
+   "first": null,
+   "last": null,
+   "rows": 0
+  },
+  {
+   "id": "macro.wpi_headline",
+   "title": "WPI headline and major groups (index)",
+   "path": "data/economy/wpi_headline.csv",
+   "format": "csv",
+   "frequency": "monthly",
+   "source": "MoSPI API (base 2011-12; the API ends Apr 2026)",
+   "unit": "index",
+   "present": true,
+   "bytes": 418949,
+   "first": null,
+   "last": null,
+   "rows": 0
   }
  ]
 }
