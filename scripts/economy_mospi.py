@@ -74,6 +74,20 @@ def main():
             token = tok; print("token received, length", len(tok)); break
     if not token:
         print("NO TOKEN: login did not work with either field name"); return 0
+    # 2b. what the live front end calls: endpoints, parameter names and allowed values in its JavaScript
+    try:
+        js = s.get(BASE + "/static/js/main.addddd18.js", timeout=60).text
+        print("main.js bytes", len(js))
+        print("endpoints:", sorted(set(re.findall(r'["\'`](/api/[A-Za-z0-9_/\-]+)', js)))[:40])
+        for kw in ("Current_series", "Back_series", "base_year", "series"):
+            for m in list(re.finditer(kw, js))[:3]:
+                print(f"  [{kw}]", js[max(0, m.start() - 80): m.start() + 160].replace("\n", " "))
+    except Exception as e:
+        print("main.js", type(e).__name__)
+    for path, prm in (("/api/getCPIIndex", {"Series": "Current_series_2012", "Year": "2024", "Month": "1", "Format": "JSON"}),
+                      ("/api/cpi/getCPIIndex", {"base_year": "2024", "series": "Current", "year": "2026", "month_code": "10"})):
+        r = s.get(BASE + path, params=prm, headers={"Authorization": token}, timeout=60)
+        print("RAW", path, prm, "→", r.status_code, clean(r.text)[:300])
     # 3. CPI rows
     def get(path, params):
         for auth in (token, "Bearer " + token):
