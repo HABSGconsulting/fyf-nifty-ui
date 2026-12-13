@@ -24,35 +24,63 @@ def feed(mod, reg=3):
     return title.strip(), items
 
 
+def fields(h):
+    d = {m[0]: m[1] for m in re.findall(r'(?is)<input[^>]+name="([^"]+)"[^>]*value="([^"]*)"', h)}
+    sel = {}
+    for name, body in re.findall(r'(?is)<select[^>]+name="([^"]+)"[^>]*>(.*?)</select>', h):
+        opts = re.findall(r'(?is)<option([^>]*)>(.*?)</option>', body)
+        sel[name] = [(re.search(r'value="([^"]*)"', a_).group(1) if re.search(r'value="([^"]*)"', a_) else "", re.sub(r"\s+", " ", t).strip(), "selected" in a_) for a_, t in opts]
+    return d, sel
+
+
+def listing(h):
+    out = []
+    for blk in re.split(r'(?is)<h3[^>]*>', h)[1:]:
+        head = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", blk.split("</h3>")[0])).strip()
+        items = re.findall(r'(?is)<a[^>]+href=[\'"]([^\'"]*PRID=\d+[^\'"]*)[\'"][^>]*>(.*?)</a>', blk)
+        out.append((head, [(l, re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).strip()) for l, t in items]))
+    return out
+
+
 def main():
-    for u in ("https://pib.gov.in/allRel.aspx?reg=3&lang=1", "https://pib.gov.in/allRel.aspx"):
-        try:
-            r = s.get(u, timeout=40)
-        except Exception as e:
-            print(u, type(e).__name__); continue
-        h = r.text
-        print("\n##", u, r.status_code, len(h))
-        mins = re.findall(r'(?is)<h3[^>]*class="[^"]*font-center[^"]*"[^>]*>(.*?)</h3>', h) or re.findall(r'(?is)<h3[^>]*>(.*?)</h3>', h)
-        print("headings:", [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m)).strip()[:50] for m in mins][:40])
-        links = re.findall(r'(?is)<a[^>]+href="([^"]*PressReleasePage[^"]*)"[^>]*>(.*?)</a>', h)
-        print("release links:", len(links))
-        for l, t in links[:6]:
-            print("   ", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).strip()[:100], l[:80])
-        key = [(l, re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).strip()) for l, t in links if KEYS.search(t)]
-        print("key matches:", [(t[:80], l[:60]) for l, t in key][:8])
-        print("has date picker / viewstate:", "__VIEWSTATE" in h, "ddlday" in h.lower() or "ddlDay" in h)
-    for u in ("https://mospi.gov.in/press-release", "https://mospi.gov.in/press-releases", "https://www.mospi.gov.in/press-releases", "https://mospi.gov.in/"):
-        try:
-            r = s.get(u, timeout=40)
-        except Exception as e:
-            print("\n##", u, type(e).__name__); continue
-        h = r.text
-        print("\n##", u, r.status_code, len(h), r.headers.get("content-type", "")[:30])
-        ls = re.findall(r'(?is)<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', h)
-        pr = [(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).strip()[:90], l[:110]) for l, t in ls if re.search(r"(?i)press|cpi|wpi|iip|gdp|inflation|price index|\.pdf", l + t)]
-        print("press-ish links:", len(pr))
-        for x in pr[:25]:
-            print("   ", x)
+    u = "https://pib.gov.in/allRel.aspx?reg=3&lang=1"
+    r = s.get(u, timeout=40); h = r.text
+    d, sel = fields(h)
+    print("hidden/inputs:", sorted(k for k in d)[:20])
+    for k, v in sel.items():
+        print("select", k, len(v), "options; selected:", [x[1] for x in v if x[2]][:2], "| sample:", [x[1][:30] for x in v[:4]])
+    ls = listing(h)
+    print("today's blocks:", [(hd[:40], len(it)) for hd, it in ls])
+    if ls and ls[0][1]:
+        print("sample link:", ls[0][1][0])
+    # ministry options of interest
+    for k, v in sel.items():
+        for val, txt, _ in v:
+            if re.search(r"(?i)statistics|finance|reserve|commerce", txt):
+                print("   option", k, repr(val), txt[:60])
+    # postback: pick 12 Dec 2026, ministry of statistics
+    post = dict(d)
+    for k, v in sel.items():
+        lk = k.lower()
+        if "ministry" in lk:
+            pick = next((val for val, txt, _ in v if re.search(r"(?i)statistics", txt)), None)
+            if pick is not None: post[k] = pick
+        elif "day" in lk:
+            post[k] = "12"
+        elif "month" in lk:
+            post[k] = "12"
+        elif "year" in lk:
+            post[k] = "2026"
+    print("posting fields:", {k: v[:20] for k, v in post.items() if k in sel})
+    try:
+        r2 = s.post(u, data=post, timeout=60)
+        ls2 = listing(r2.text)
+        print("after postback:", r2.status_code, [(hd[:50], len(it)) for hd, it in ls2])
+        for hd, it in ls2:
+            for l, t in it[:6]:
+                print("   ", hd[:30], "|", t[:110], l[:70])
+    except Exception as e:
+        print("postback failed", type(e).__name__)
     return 0
 
 
