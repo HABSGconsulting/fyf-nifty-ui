@@ -65,6 +65,9 @@ td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; } tr.hl td {
 .box { background: %(SOFT)s; border-radius: 2.2mm; padding: 3.2mm 4mm; margin: 0 0 3mm; } .box p:last-child { margin: 0; }
 .box.am { background: %(AMBER_S)s; }
 ul.pts { margin: 0 0 2mm; padding: 0; list-style: none; } ul.pts li { padding: 0 0 1.8mm 5mm; position: relative; } ul.pts li:before { content: ''; position: absolute; left: 0; top: 2.1mm; width: 2mm; height: 2mm; border-radius: 50%%; background: %(TEAL)s; }
+.ins { border-left: 1.1mm solid %(TEAL)s; background: %(SOFT)s; padding: 2.4mm 3.4mm; margin: 3.2mm 0 0; border-radius: 0 1.6mm 1.6mm 0; font-size: 8.3pt; line-height: 1.42; color: %(BODY)s; }
+.ins b { color: %(TEAL_D)s; }
+.ins .t { font: 700 6.9pt "Noto Sans"; letter-spacing: .12em; text-transform: uppercase; color: %(AMBER)s; margin-bottom: .8mm; }
 .more { position: absolute; left: 14mm; right: 14mm; bottom: 4mm; border-top: .25mm solid %(LINE)s; padding-top: 2mm; font-size: 7.6pt; color: %(MUTED)s; display: flex; justify-content: space-between; gap: 6mm; }
 .more a { color: %(TEAL_D)s; font-weight: 600; text-decoration: none; }
 .cover { background: linear-gradient(160deg, #0B2B26 0%%, #0F5F58 100%%); color: #fff; }
@@ -302,3 +305,7 @@ def page(inner, n, total, title, ctx, cls_="", more_html=""):
 
 def document(pages_html, title="Report"):
     return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title><style>{font_css()}{CSS}</style></head><body>{"".join(pages_html)}</body></html>'
+
+
+def insight(shows, matters, limit):
+    return (f'<div class="ins"><div class="t">In plain words</div><b>What this shows.</b> {shows} <b>Why it matters.</b> {matters} <b>Keep in mind.</b> {limit}</div>')
