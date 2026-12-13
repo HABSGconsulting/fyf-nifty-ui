@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "data", "economy")
 AMFI_JSON = os.path.join(OUT_DIR, "amfi_monthly.json")
 LIQ_CSV = os.path.join(OUT_DIR, "liquidity.csv")
-PARSER_VERSION = "amfi-1"
+PARSER_VERSION = "amfi-2"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 MON = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 
@@ -49,8 +49,12 @@ def parse_amfi_text(text):
         return None
     groups = {}
     names = ["debt", "equity", "hybrid", "solution", "other"]            # AMFI's order inside open-ended schemes
-    for nm, r in zip(names, subs):
+    for nm, r in zip(names[:4], subs[:4]):                        # debt, equity, hybrid, solution oriented
         groups[nm] = {"net_cr": r[2], "aum_cr": r[3], "folios": r[1]}
+    rest = subs[4:]                                              # close-ended, index funds, ETFs, fund of funds, interval...
+    if rest:
+        groups["other"] = {"net_cr": round(sum(x[2] or 0 for x in rest), 2), "aum_cr": round(sum(x[3] or 0 for x in rest), 2),
+                           "folios": sum(x[1] or 0 for x in rest)}
     return {"groups": groups, "total": {"net_cr": total[2], "aum_cr": total[3], "folios": total[1]}, "rows": len(rows), "evidence": evidence}
 
 
@@ -88,7 +92,8 @@ def run_amfi(months=26, dry=False):
         if m == 0:
             y, m = y - 1, 12
         key = f"{y}-{m:02d}"
-        if key in store and _ > 1:                     # re-read only the latest two months (AMFI can revise)
+        stale_parser = (store.get(key, {}).get("src") or {}).get("parser") != PARSER_VERSION
+        if key in store and _ > 1 and not stale_parser:   # re-read the latest two months (AMFI can revise) and any month parsed by an older parser
             continue
         res, err = fetch_amfi_month(y, m)
         if res:

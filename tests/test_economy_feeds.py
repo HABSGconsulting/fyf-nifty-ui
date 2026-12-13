@@ -43,3 +43,20 @@ class Rbi(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OtherGroup(unittest.TestCase):
+    def test_other_is_everything_after_the_first_four_groups(self):
+        from scripts import economy_feeds as f
+        text = "\n".join([
+            "Sub Total - I 343 99,31,249 14,15,109.84 13,01,671.95 1,13,437.89 18,81,341.37 19,57,378.98 7.00 -",
+            "Sub Total - II 584 19,19,37,225 65,581.36 32,587.72 32,993.64 37,14,550.45 37,27,920.82 - -",
+            "Sub Total - III 191 2,29,80,835 34,113.53 30,599.47 3,514.06 11,48,634.30 12,34,171.35 3.00 -",
+            "Sub Total - IV 7 38,248 98.11 1.75 96.36 261.32 215.76 - -",
+            "Sub Total - V 40 41,70,235 529.72 224.78 304.94 54,441.63 58,283.97 - -",
+            "Sub Total - VI 386 1,60,27,277 13,315.45 10,224.94 3,090.51 3,22,388.83 3,21,888.41 - -",
+            "Sub Total - VII 366 4,03,37,537 38,142.25 17,849.20 20,293.05 11,57,292.45 11,55,566.12 - -",
+            "Grand Total 2,015 28,78,11,511 15,68,132.38 13,94,303.39 1,73,828.98 83,38,858.06 85,17,504.70 10.00 -"])
+        g = f.parse_amfi_text(text)["groups"]
+        self.assertEqual(sorted(g), ["debt", "equity", "hybrid", "other", "solution"])
+        self.assertAlmostEqual(g["other"]["net_cr"], 304.94 + 3090.51 + 20293.05, 2)
