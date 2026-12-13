@@ -8,6 +8,23 @@ from economy_mospi_feed import Api
 
 def main():
     api = Api()
+    for path, prm in (("/api/cpi/getCpiBaseYear", {}), ("/api/cpi/getCpiFilterByLevelAndBaseYear", {"base_year": "2024", "level": "Division", "series_code": "Current"}),
+                      ("/api/cpi/getCpiFilterByLevelAndBaseYear", {"base_year": "2024", "level": "Group", "series_code": "Current"})):
+        j = api.get(path, prm)
+        print("meta", path, prm.get("level", ""), "->", json.dumps(j, ensure_ascii=False)[:1500])
+    U = "/api/cpi/getCPIData"
+    for prm in ({"base_year": "2024"}, {"base_year": "2024", "year": "2026"}, {"base_year": "2024", "series": "Current", "year": "2026", "state_code": "99", "sector_code": "3"},
+                {"base_year": "2024", "year": "2026", "state_code": "99", "sector_code": "3", "level": "Division"}):
+        j = api.get(U, {**prm, "page": "1"})
+        d = j.get("data") or []
+        print("unified", prm, "->", len(d), "| total", (j.get("meta_data") or {}).get("totalRecords"), "| msg", str(j.get("msg") or j.get("message"))[:80])
+        if d:
+            print("   keys:", sorted(d[0]), "| sample:", json.dumps(d[:3], ensure_ascii=False)[:800])
+            for k in ("month", "division", "group", "class", "level", "state", "sector"):
+                v = sorted({str(x.get(k)) for x in d if k in x})
+                if v:
+                    print(f"   {k} ({len(v)}):", v[:30])
+            print("   weight-like keys:", [k for k in d[0] if "weight" in k.lower()])
     P = "/api/cpi/getCPIIndex"
     for label, prm in (("2024 / 2026 / state 99 / sector 3", {"base_year": "2024", "series": "Current", "year": "2026", "state_code": "99", "sector_code": "3"}),
                        ("2024 / 2026 / no state", {"base_year": "2024", "series": "Current", "year": "2026"})):
