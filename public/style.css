@@ -651,3 +651,8 @@ img, svg { max-width: 100%; }
   .fp-card, .tm-panel { overflow-x: auto; }
   .dp-table { font-size: 11px; }
 }
+
+/* forward-outcomes block: table on top, chart full width below */
+.dp-fwd { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.dp-fwd-t { overflow-x: auto; }
+.dp-fwd-c .fp-svg { width: 100%; max-width: none; }
