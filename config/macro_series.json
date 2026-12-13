@@ -8,6 +8,8 @@
     {"id": "us10y",   "ticker": "^TNX",      "label": "US 10-year yield",  "kind": "diff", "us_close": true},
     {"id": "gold",    "ticker": "GC=F",      "label": "Gold (USD)",        "kind": "ret",  "us_close": true},
     {"id": "brent",   "ticker": "BZ=F",      "label": "Brent crude (USD)", "kind": "ret",  "us_close": true},
-    {"id": "dxy",     "ticker": "DX-Y.NYB",  "label": "US dollar index",   "kind": "ret",  "us_close": true}
+    {"id": "dxy",     "ticker": "DX-Y.NYB",  "label": "US dollar index",   "kind": "ret",  "us_close": true},
+    {"id": "midcap50", "ticker": "^NSEMDCP50", "label": "NIFTY Midcap 50",   "kind": "ret",  "us_close": false},
+    {"id": "smallcap250", "ticker": "NIFTYSMLCAP250.NS", "label": "NIFTY Smallcap 250", "kind": "ret", "us_close": false}
   ]
 }
