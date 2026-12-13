@@ -74,49 +74,43 @@ def main():
             token = tok; print("token received, length", len(tok)); break
     if not token:
         print("NO TOKEN: login did not work with either field name"); return 0
-    # 2b. every script chunk of the front end: where does it call?
-    try:
-        man = s.get(BASE + "/asset-manifest.json", timeout=30)
-        files = sorted({v for v in (man.json().get("files") or {}).values() if v.endswith(".js")}) if man.status_code == 200 else []
-    except Exception:
-        files = []
-    files = files or ["/static/js/main.addddd18.js"]
-    print("js files:", len(files))
-    for f in files:
+    H = {"Authorization": token}
+
+    def call(path, prm):
+        r = s.get(BASE + path, params=prm, headers=H, timeout=120)
         try:
-            js = s.get(BASE + f, timeout=60).text
-        except Exception as e:
-            print(f, type(e).__name__); continue
-        hits = sorted(set(re.findall(r'["\'`]((?:https?://[^"\'`\s]*|/)?(?:api|cpi|wpi|iip|nas|swagger)[A-Za-z0-9_/\-\.\?=&]*(?:json|Index|index|login|signup|metadata|Metadata|docs)[A-Za-z0-9_/\-\.\?=&]*)', js)))
-        print(f, len(js), hits[:25])
-        for m in list(re.finditer(r'(?:Series|base_year|getCPI|getItem|getWPI|getIIP|swagger\.json|openapi)', js))[:4]:
-            print("    ctx:", js[max(0, m.start() - 120): m.start() + 200].replace("\n", " "))
-    for path, prm in (("/api/cpi", {}), ("/api/wpi", {}), ("/api/iip", {}), ("/cpi", {}), ("/api/cpi/swagger.json", {}), ("/api/cpi/docs", {}), ("/api/cpi/getCPIIndex", {"Series": "Current_series_2012", "Year": "2024", "Month": "1", "Format": "JSON"}),
-                      ("/api/cpi/getCPIIndex", {"base_year": "2024", "series": "Current", "year": "2026", "month_code": "10"})):
-        r = s.get(BASE + path, params=prm, headers={"Authorization": token}, timeout=60)
-        print("RAW", path, prm, "→", r.status_code, r.headers.get("content-type", "")[:25], clean(r.text)[:200].replace("\n", " "))
-    # 3. CPI rows
-    def get(path, params):
-        for auth in (token, "Bearer " + token):
-            r = s.get(BASE + path, params=params, headers={"Authorization": auth}, timeout=90)
-            try:
-                d = r.json().get("data", [])
-            except Exception:
-                d = []
-            if len(d) > 10:
-                return r.status_code, d, "raw" if auth == token else "Bearer"
-        return r.status_code, d, "none"
-    code, rows, how = get("/api/getCPIIndex", {"Series": "Current_series_2012", "Year": "2026", "Month": "10", "Format": "JSON"})
-    print("getCPIIndex 2026-10:", code, len(rows), "rows; auth style:", how)
+            j = r.json()
+        except Exception:
+            return r.status_code, [], clean(r.text)[:120]
+        return r.status_code, j.get("data") or [], clean(j.get("msg"))
+
+    P = "/api/cpi/getCPIIndex"
+    code, rows, msg = call(P, {"Series": "Current_series_2012", "Year": "2025", "Month": "12", "Format": "JSON"})
+    print("2012 series, Dec 2025:", code, len(rows), msg)
     if rows:
         print("keys:", sorted(rows[0]))
-        for k in ("state", "sector", "group", "status"):
-            print(" ", k, sorted({str(r.get(k)) for r in rows})[:12])
-        print("  sample:", json.dumps([r for r in rows if r.get("state") == "ALL India" and r.get("sector") == "Combined"][:6], ensure_ascii=False)[:900])
-    code, rows, how = get("/api/getCPIIndex", {"Series": "Current_series_2012", "Year": "2026", "Format": "JSON"})
-    print("getCPIIndex all of 2026:", code, len(rows), "rows;", sorted({str(r.get("month")) for r in rows}))
-    code, rows, how = get("/api/getItemIndex", {"Year": "2026", "Month": "10", "Format": "JSON"})
-    print("getItemIndex 2026-10:", code, len(rows), "rows; sample:", json.dumps(rows[:2], ensure_ascii=False)[:300])
+        for k in ("baseyear", "state", "sector", "status"):
+            print(" ", k, sorted({str(r.get(k)) for r in rows})[:10])
+        print("  groups:", sorted({str(r.get("group")) for r in rows})[:30])
+        print("  all-india combined:", json.dumps([r for r in rows if str(r.get("state")).lower() == "all india" and r.get("sector") == "Combined"][:5], ensure_ascii=False)[:700])
+    variants = [
+        {"Series": "Current_series_2024", "Year": "2026", "Format": "JSON"},
+        {"Series": "Current_series_2024", "Year": "2026", "Month": "10", "Format": "JSON"},
+        {"Series": "Current", "Year": "2026", "Format": "JSON"},
+        {"Series": "Current_series_2012", "Year": "2026", "Format": "JSON"},
+        {"base_year": "2024", "series": "Current", "year": "2026", "month": "10"},
+        {"base_year": "2024", "series": "Current", "year": "2026"},
+        {"base_year": "2024", "series": "Current"},
+        {"base_year": "2012", "series": "Current", "year": "2025", "month": "12"},
+        {"Year": "2026", "Month": "10", "Format": "JSON"},
+        {"Series": "Back_series_2012", "Year": "2013", "Month": "1", "Format": "JSON"},
+    ]
+    for v in variants:
+        code, rows, msg = call(P, v)
+        print("VARIANT", v, "→", code, len(rows), msg, "|", sorted({(str(r.get('baseyear')), str(r.get('year')), str(r.get('month'))) for r in rows})[:4])
+    for path in ("/api/cpi/getItemIndex", "/api/cpi/getMetaData", "/api/cpi/metadata", "/api/cpi/getMetadata"):
+        code, rows, msg = call(path, {"Series": "Current_series_2012", "Year": "2025", "Month": "12", "Format": "JSON"})
+        print(path, code, len(rows), msg, json.dumps(rows[:1], ensure_ascii=False)[:250])
     # 4. metadata link on the home page
     try:
         h = s.get(BASE, timeout=30).text
