@@ -262,6 +262,19 @@ def us_on(series, day, within=4):
     return None
 
 
+def flows_entry(ind, today):
+    """Latest day's net flow for one category from data/flows/fii_dii.csv, with the stored daily nets as the sparkline."""
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import flows_feed as ff
+    rows = sorted((r["date"], r["net"]) for r in ff.load() if r["category"] == ind["feed"]["category"])
+    if not rows:
+        return None
+    d, v = rows[-1]
+    return {"value": round(v, 0), "asof": d, "unit": ind["unit"], "chg_1m": None, "chg_1y": None, "chg_kind": "abs", "decimals": 0,
+            "spark": [round(x, 0) for _, x in rows[-63:]], "stale": (today - date.fromisoformat(d)).days > STALE_DAYS["Daily"],
+            "source_url": "https://www.nseindia.com/reports/fii-dii"}
+
+
 def nas_entry(ind, today):
     """Quarterly national-accounts growth from data/economy/nas_quarterly.csv (MoSPI API). Growth is computed inside one base year."""
     sys.path.insert(0, os.path.join(ROOT, "scripts"))
@@ -414,7 +427,7 @@ def build(today=None):
                     data[k] = e
                 continue
             e = (macro_entry(ind, today) if kind == "macro_csv" else repo_entry(ind, today) if kind == "repo_rate"
-                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else rbi_weekly_entry(ind, today) if kind in ("rbi_weekly", "rbi_weekly_spread", "rbi_weekly_minus_macro") else core_entry(ind, today) if kind == "cpi2024_core" else nas_entry(ind, today) if kind == "mospi_nas" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
+                 else cpi_entry(ind, today) if kind == "mospi_cpi" else wpi_entry(ind, today) if kind == "mospi_wpi" else extracted_entry(ind, today) if kind == "extracted" else rbi_weekly_entry(ind, today) if kind in ("rbi_weekly", "rbi_weekly_spread", "rbi_weekly_minus_macro") else core_entry(ind, today) if kind == "cpi2024_core" else nas_entry(ind, today) if kind == "mospi_nas" else flows_entry(ind, today) if kind == "flows_csv" else amfi_entry(ind, today) if kind == "amfi" else liquidity_entry(ind, today) if kind == "rbi_mmo" else None)
         except Exception as ex:                      # one bad file must not block the rest
             print(f"{k}: skipped ({type(ex).__name__}: {ex})", file=sys.stderr)
             e = None

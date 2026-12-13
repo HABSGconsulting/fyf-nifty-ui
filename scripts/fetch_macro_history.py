@@ -49,6 +49,11 @@ def fetch(ticker, start):
     return out
 
 
+def trim(rows, floor):
+    """Drop bars dated before `floor` (a series' own start date, used to cut a known bad opening bar)."""
+    return {d: v for d, v in rows.items() if d >= floor}
+
+
 def main():
     cfg = json.load(open(CFG, encoding="utf-8"))
     os.makedirs(OUT, exist_ok=True)
@@ -56,7 +61,12 @@ def main():
     for s in cfg["series"]:
         path = os.path.join(OUT, s["id"] + ".csv")
         have = read_csv(path)
-        start = cfg["start"]
+        floor = s.get("start", cfg["start"])
+        if have and min(have) < floor:
+            have = trim(have, floor)
+            write_csv(path, have)
+            print(f"[{s['id']}] bars before {floor} removed")
+        start = floor
         if have:
             start = (datetime.fromisoformat(max(have)) - timedelta(days=7)).date().isoformat()
         try:
