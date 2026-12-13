@@ -240,10 +240,16 @@ def run_backfill(ids, key, models, session, dry):
         i, p = job
         t = TARGETS[i]
         label = period_label(p, quarterly=(i == "gdp"))
-        model, text, raw = ask(models, key, PROMPT_PERIOD.format(today=date.today().isoformat(), what=t["what"], label=label, period=p, unit=t["unit"]))
-        if not model:
-            return job, None, [f"no answer ({text[:80]})"]
-        item = parse_model_json(text)
+        prompt = PROMPT_PERIOD.format(today=date.today().isoformat(), what=t["what"], label=label, period=p, unit=t["unit"])
+        item = None
+        for attempt in range(2):                              # second try nudges the search toward the monthly press release / table
+            extra = "" if attempt == 0 else f"\nTip: search for the official press release or monthly table published in the weeks after {label} ended, and for later releases that repeat {label} in a comparison table."
+            model, text, raw = ask(models, key, prompt + extra)
+            if not model:
+                return job, None, [f"no answer ({text[:80]})"]
+            item = parse_model_json(text)
+            if item and item.get("value") is not None:
+                break
         if not item or item.get("value") is None:
             return job, None, ["model found nothing on an official page"]
         try:
