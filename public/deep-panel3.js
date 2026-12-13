@@ -9,6 +9,7 @@
   function sg(v, d, u) { return (v == null || isNaN(v)) ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + n(Math.abs(v), d) + (u || ""); }
   function ord(v) { v = Math.round(v); var s = ["th", "st", "nd", "rd"], m = v % 100; return v + (s[(m - 20) % 10] || s[m] || s[0]); }
   function el(name, a, t) { var e = document.createElementNS(NS, name); for (var k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; }
+  function fw(){ var c=document.querySelector(".tm-main")||document.body; return Math.max(300, Math.min(1180, c.clientWidth - 70)); }
   function svg(w, h, label) { return el("svg", { viewBox: "0 0 " + w + " " + h, role: "img", "aria-label": label, "class": "fp-svg", preserveAspectRatio: "xMidYMid meet" }); }
   function kpi(l, v, s) { return '<div class="fp-kpi"><span>' + esc(l) + '</span><strong class="mono">' + v + '</strong><small>' + s + '</small></div>'; }
   function maths(t, h) { return '<details class="dp-maths"><summary>Show the maths · ' + esc(t) + '</summary><div>' + h + '</div></details>'; }
@@ -16,7 +17,7 @@
   function sc(d0, d1, r0, r1) { return function (v) { return r0 + (v - d0) / ((d1 - d0) || 1) * (r1 - r0); }; }
 
   function peChart(D) {
-    var w = 560, h = 230, x0 = 34, x1 = w - 8, y0 = 10, y1 = h - 24, S = D.pe_series, B = D.pe_bands;
+    var w = fw(), h = 250, x0 = 34, x1 = w - 8, y0 = 10, y1 = h - 24, S = D.pe_series, B = D.pe_bands;
     var s = svg(w, h, "P/E history with its 10th, 25th, 50th, 75th and 90th percentile lines");
     var vals = S.map(function (p) { return p[1]; }), lo = Math.min.apply(null, vals) - 1, hi = Math.max.apply(null, vals) + 1;
     var xs = function (i) { return x0 + i / (S.length - 1) * (x1 - x0); }, ys = sc(lo, hi, y1, y0);

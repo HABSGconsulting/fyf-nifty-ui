@@ -10,13 +10,14 @@
   function sg(v, d, u) { return (v == null || isNaN(v)) ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + n(Math.abs(v), d) + (u || ""); }
   function ord(v) { v = Math.round(v); var s = ["th", "st", "nd", "rd"], m = v % 100; return v + (s[(m - 20) % 10] || s[m] || s[0]); }
   function el(name, a, t) { var e = document.createElementNS(NS, name); for (var k in a) e.setAttribute(k, a[k]); if (t != null) e.textContent = t; return e; }
+  function fw(){ var c=document.querySelector(".tm-main")||document.body; return Math.max(300, Math.min(1180, c.clientWidth - 70)); }
   function svg(w, h, label) { return el("svg", { viewBox: "0 0 " + w + " " + h, role: "img", "aria-label": label, "class": "fp-svg", preserveAspectRatio: "xMidYMid meet" }); }
   function kpi(l, v, s) { return '<div class="fp-kpi"><span>' + esc(l) + '</span><strong class="mono">' + v + '</strong><small>' + s + '</small></div>'; }
   function maths(t, h) { return '<details class="dp-maths"><summary>Show the maths · ' + esc(t) + '</summary><div>' + h + '</div></details>'; }
   function card(title, sub, body, cls) { var c = document.createElement("div"); c.className = "fp-card " + (cls || ""); c.innerHTML = '<div class="fp-card-h"><h3>' + esc(title) + '</h3><p>' + esc(sub) + '</p></div>' + body; return c; }
 
   function lineChart(series, opts) {      // series: [{pts:[[label,val]...], cls}], opts: {w,h,yfmt,zero,band:[lo[],hi[]] }
-    var w = opts.w || 520, h = opts.h || 190, x0 = 38, x1 = w - 8, y0 = 10, y1 = h - 24;
+    var w = opts.w || (opts.wide ? fw() : 520), h = opts.h || 190, x0 = 38, x1 = w - 8, y0 = 10, y1 = h - 24;
     var s = svg(w, h, opts.label || "chart");
     var all = []; series.forEach(function (ss) { ss.pts.forEach(function (p) { all.push(p[1]); }); });
     if (opts.band) { opts.band[0].concat(opts.band[1]).forEach(function (v) { all.push(v); }); }
@@ -60,7 +61,7 @@
       var draw = function (id) {
         var a = L.assets.filter(function (x) { return x.id === id; })[0] || L.assets[0];
         c.querySelectorAll("tbody tr").forEach(function (tr) { tr.classList.toggle("is-active", tr.getAttribute("data-asset") === a.id); });
-        $("dpRoll").innerHTML = ""; if (a.rolling_60d && a.rolling_60d.length > 5) $("dpRoll").appendChild(lineChart([{ pts: a.rolling_60d }], { zero: true, label: "Rolling 60-day correlation of NIFTY with " + a.label, xlabels: null }));
+        $("dpRoll").innerHTML = ""; if (a.rolling_60d && a.rolling_60d.length > 5) $("dpRoll").appendChild(lineChart([{ pts: a.rolling_60d }], { zero: true, wide: true, h: 230, label: "Rolling 60-day correlation of NIFTY with " + a.label, xlabels: null }));
         $("dpRollNote").textContent = "60-day correlation with " + a.label + ": ranged " + (a.corr_range_3y ? sg(a.corr_range_3y[0], 2) + " to " + sg(a.corr_range_3y[1], 2) : "—") + " over three years.";
       };
       c.querySelectorAll("tbody tr").forEach(function (tr) { tr.addEventListener("click", function () { draw(tr.getAttribute("data-asset")); }); });
