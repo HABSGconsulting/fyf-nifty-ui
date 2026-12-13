@@ -9,6 +9,15 @@ import kit as K  # noqa: E402
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 J = lambda *p: json.load(open(os.path.join(ROOT, *p), encoding="utf-8"))
 SITE = "https://markets.fundyourfreedom.in/economy/"
+INSIGHTS = {
+    "Inflation: what the basket costs": ("How retail, food and wholesale prices compare with a year earlier, month by month.", "Food swings with weather and drives much of the headline; wholesale prices show what businesses pay before it reaches shops.", "A year-on-year rate also carries last year’s base, so the same price move reads differently in different months."),
+    "Growth and activity": ("Quarterly GDP growth, monthly factory output and monthly GST collections.", "Together they show whether output, industry and tax-paying activity are moving the same way.", "Early estimates are revised, monthly series are noisy, and GST is a nominal rupee amount that rises with prices."),
+    "Policy rate and liquidity": ("The RBI’s policy rate, what remains after subtracting retail inflation, and cash in the banking system.", "The rate after inflation is what borrowers and savers actually experience; liquidity shows how easy cash is for banks.", "Real rates depend on which inflation figure is used; this report uses the latest monthly headline."),
+    "Currency, crude oil and global rates": ("The rupee, Brent crude, the US 10-year yield and the dollar index over about three months.", "India imports most of its oil and draws on global capital, so these move through its prices and flows.", "Each reading is a market price for one day; three months is a short window and says nothing about the next."),
+    "The mutual fund industry": ("Industry assets, equity net flows and folios from the monthly AMFI data.", "Assets rise with new money and with market values; flows show only the new money.", "A folio is an account, not an investor, and one month’s net flow can reflect a few large redemptions."),
+    "More indicators": ("Further series now published on the economy page.", "Each adds one more angle on the same picture.", "Each series has its own release timing and definition; read the note under each figure."),
+}
+
 GROUPS = [  # (kicker, title, lead, [keys], columns)
     ("Prices", "Inflation: what the basket costs", "Retail and wholesale price changes compared with the same month a year earlier.", ["cpi_headline", "cpi_food", "wpi"], 1),
     ("Output and tax", "Growth and activity", "Output, factory activity and tax collections.", ["gdp", "iip", "gst"], 1),
@@ -111,9 +120,10 @@ def build(now=None):
         if cols == 2:
             body = '<div class="g2">' + "".join(block(k, ind, cfg, 120) for k in keys) + "</div>"
         else:
-            body = "".join(block(k, ind, cfg, 118 if len(keys) == 3 else 140) for k in keys)
+            body = "".join(block(k, ind, cfg, 100 if len(keys) == 3 else 130) for k in keys)
         first_guide = next(s for s in cfg[keys[0]]["guides"] if s in g)
-        pages.append((title, title, f'<div class="kick">{K.e(kick)}</div><h1>{K.e(title)}</h1><p class="lead">{K.e(lead)}</p>' + body, K.more(g[first_guide]["title"], g[first_guide]["url_en"])))
+        ins = K.insight(*INSIGHTS[title]) if title in INSIGHTS else ""
+        pages.append((title, title, f'<div class="kick">{K.e(kick)}</div><h1>{K.e(title)}</h1><p class="lead">{K.e(lead)}</p>' + body + ins, K.more(g[first_guide]["title"], g[first_guide]["url_en"])))
 
     picks = ["inflation-rates-growth-dials", "macro-data-and-long-term-plans", "base-effects"]
     gh = ""
