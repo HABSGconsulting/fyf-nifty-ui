@@ -1,0 +1,34 @@
+#!/usr/bin/env python3
+"""Read-only probe of the MoSPI CPI base-2024 series (All-India, combined). Prints the shape, the divisions available and
+whether weights come with the rows, so the core-CPI calculation is written against facts. Never prints credentials."""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from economy_mospi_feed import Api
+
+
+def main():
+    api = Api()
+    P = "/api/cpi/getCPIIndex"
+    for label, prm in (("2024 / 2026 / state 99 / sector 3", {"base_year": "2024", "series": "Current", "year": "2026", "state_code": "99", "sector_code": "3"}),
+                       ("2024 / 2026 / no state", {"base_year": "2024", "series": "Current", "year": "2026"})):
+        rows = api.pages(P, prm)
+        print(f"== {label}: {len(rows)} rows")
+        if not rows:
+            continue
+        print("keys:", sorted(rows[0]))
+        print("first rows:", json.dumps(rows[:3], ensure_ascii=False)[:900])
+        for k in ("month", "state", "sector", "division", "group", "class", "subclass", "sub_class", "subgroup", "imputation"):
+            vals = sorted({str(x.get(k)) for x in rows if k in x})
+            if vals:
+                print(f"  {k} ({len(vals)}):", vals[:40])
+        print("  weight-like keys:", [k for k in rows[0] if "weight" in k.lower() or k.lower() in ("wt", "w")])
+        gen = [x for x in rows if "general" in json.dumps(x).lower()][:6]
+        print("  general rows:", json.dumps(gen, ensure_ascii=False)[:700])
+    for yr in ("2025",):
+        rows = api.pages(P, {"base_year": "2024", "series": "Current", "year": yr, "state_code": "99", "sector_code": "3"})
+        print(f"== 2024-base for {yr}: {len(rows)} rows; months:", sorted({str(x.get('month')) for x in rows}))
+    print("api calls:", api.calls)
+
+
+if __name__ == "__main__":
+    main()
