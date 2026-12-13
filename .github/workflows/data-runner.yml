@@ -106,6 +106,10 @@ jobs:
         continue-on-error: true
         run: python engine/pipeline/fetch_context.py
 
+      - name: Sector close history (non-critical)
+        continue-on-error: true
+        run: python scripts/sector_history.py
+
       - name: Valuation archive (non-critical)
         continue-on-error: true
         env:
@@ -204,7 +208,7 @@ jobs:
           git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
           for p in data/snapshots data/history_archive.json data/valuation_archive.json public/chart-data.json \
-                   data/futures public/futures public/deep data/macro data/valuation data/valuation_archive.json data/economy data/catalog.json public/economy/data.json public/status.json; do
+                   data/futures public/futures public/deep data/macro data/valuation data/valuation_archive.json data/sectors data/economy data/catalog.json public/economy/data.json public/status.json; do
             [ -e "$p" ] && git add "$p"
           done
           if git diff --cached --quiet; then echo "No data changes to commit."; exit 0; fi
