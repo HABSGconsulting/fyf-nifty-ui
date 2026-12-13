@@ -85,22 +85,24 @@ def main():
               sorted({(str(x.get('baseyear')), str(x.get('year')), str(x.get('month'))[:3]) for x in d})[:5],
               sorted({str(x.get('state')) for x in d})[:2], sorted({str(x.get('sector')) for x in d}))
         return d, md
-    base = {"base_year": "2012", "series": "Current", "year": "2025"}
-    probe("month_code=12", {**base, "month_code": "12"})
-    probe("Month_code=12", {**base, "Month_code": "12"})
-    probe("month_code=12 state 99 sector 3", {**base, "month_code": "12", "state_code": "99", "sector_code": "3"})
-    probe("month=December", {**base, "month": "December"})
-    d, _ = probe("state 99 sector 3 group 0? (whole year)", {**base, "state_code": "99", "sector_code": "3"})
-    print("   groups/subgroups seen:", sorted({(str(x.get("group")), str(x.get("subgroup"))) for x in d})[:14])
-    for by in ("2024", "24", "2025", "2026"):
-        for se in ("Current", "New", "Current_series_2024", ""):
-            prm = {"base_year": by, "series": se} if se else {"base_year": by}
-            d, md = probe(f"base_year={by} series={se or '-'}", prm)
-    probe("year=2026 only", {"year": "2026"})
-    probe("year=2026 series=Current", {"year": "2026", "series": "Current"})
-    for pth in ("/api/wpi/getWpiRecords", "/api/wpi/getWPIIndex", "/api/iip/getIIPRecords", "/api/iip/getIIPIndex", "/api/nas/getNASIndicatorRecords", "/api/cpi/getMetadata"):
-        r = s.get(BASE + pth, params={"page": "1", "limit": "5"}, headers=H, timeout=60)
-        print("PATH", pth, r.status_code, r.headers.get("content-type", "")[:20], clean(r.text)[:120].replace("\n", " "))
+    W = "/api/wpi/getWpiRecords"
+    d, md = probe("WPI none", {}, W)
+    print("   keys:", sorted(d[0]) if d else None, "| first:", json.dumps(d[:2], ensure_ascii=False)[:600])
+    print("   majorgroups:", sorted({str(x.get("majorgroup")) for x in d}), "| groups:", sorted({str(x.get("group")) for x in d})[:6])
+    for label, prm in (("year=2026", {"year": "2026"}), ("year=2026 month_code=9", {"year": "2026", "month_code": "9"}),
+                       ("year=2026 month_code=10", {"year": "2026", "month_code": "10"}), ("year=2026 month_code=11", {"year": "2026", "month_code": "11"}),
+                       ("base_year=2011-12 year=2026", {"base_year": "2011-12", "year": "2026"}),
+                       ("year=2025 month_code=12", {"year": "2025", "month_code": "12"}), ("year=2013", {"year": "2013"}), ("year=2012", {"year": "2012"})):
+        probe("WPI " + label, prm, W)
+    d, md = probe("WPI 2026 majorgroup filter?", {"year": "2026", "majorgroup_code": "1"}, W)
+    big = []
+    for pg in range(1, 4):
+        r = s.get(BASE + W, params={"year": "2026", "page": str(pg), "limit": "200"}, headers=H, timeout=120).json()
+        big += r.get("data") or []
+    print("WPI 2026 sample rows:", len(big), sorted({(str(x.get("year")), str(x.get("month"))) for x in big}))
+    top = [x for x in big if str(x.get("majorgroup")).lower().startswith("wholesale price index")][:6]
+    print("   headline rows:", json.dumps(top, ensure_ascii=False)[:900])
+    print("   majorgroups seen:", sorted({str(x.get("majorgroup")) for x in big}))
     # 4. metadata link on the home page
     try:
         h = s.get(BASE, timeout=30).text
