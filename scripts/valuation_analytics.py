@@ -47,6 +47,24 @@ def load_closes(path=ARCHIVE):
     return {d: float(c) for d, c in json.load(open(path, encoding="utf-8"))}
 
 
+def snapshot_closes(after, folder=os.path.join(ROOT, "data", "snapshots")):
+    """Closes from the daily snapshots newer than `after`. The price archive can lag the P/E file by several days,
+    which would leave today's P/E with no matching price. Partial bars (volume 0) are skipped."""
+    out = {}
+    if os.path.isdir(folder):
+        for fn in sorted(os.listdir(folder)):
+            d = fn[:-5]
+            if not fn.endswith(".json") or d <= after:
+                continue
+            try:
+                x = json.load(open(os.path.join(folder, fn), encoding="utf-8"))
+                if x.get("type", "trading") == "trading" and x.get("close") and (x.get("volume") or 0) > 0 and x.get("_final", True):
+                    out[d] = float(x["close"])
+            except (ValueError, OSError):
+                pass
+    return out
+
+
 def load_repo(path=REPO):
     out = []
     if os.path.isfile(path):
@@ -196,8 +214,11 @@ def build(rows, closes, repo):
     step = max(1, len(rows) // 330)
     res["pe_series"] = [[r[0], r[1]] for r in rows[::step]] + ([[rows[-1][0], rows[-1][1]]] if (len(rows) - 1) % step else [])
     res["pe_bands"] = {str(p): r2(np.percentile(pes, p), 1) for p in (10, 25, 50, 75, 90)}
-    if as_of in closes:
-        res["decomposition"] = block_decomp(rows, closes, pe_now, as_of, closes[as_of])
+    common = [r for r in rows if r[0] in closes]          # latest day that has both a P/E and a close
+    if common and (datetime.fromisoformat(as_of) - datetime.fromisoformat(common[-1][0])).days <= 10:
+        d_c, pe_c = common[-1][0], common[-1][1]
+        res["decomposition"] = block_decomp(rows, closes, pe_c, d_c, closes[d_c])
+        res["decomposition_as_of"] = d_c
     fw = {}
     for yrs in (3, 5):
         b = block_forward(rows, closes, yrs, pe_now)
@@ -212,7 +233,9 @@ def main():
     if not os.path.isfile(HIST):
         print("no data/valuation/pe_history.csv yet; nothing to do"); return 0
     rows = load_val()
-    res = build(rows, load_closes(), load_repo())
+    closes = load_closes()
+    closes.update(snapshot_closes(max(closes) if closes else ""))
+    res = build(rows, closes, load_repo())
     if not res:
         print("not enough valuation rows yet"); return 0
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
