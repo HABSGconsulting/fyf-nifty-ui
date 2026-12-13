@@ -213,6 +213,19 @@ jobs:
           done
           echo "Could not push after 3 attempts"; exit 1
 
+      - name: Market booklet PDF (non-critical; end-of-day run only)
+        if: ${{ always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 15 * * 1-5') }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull --rebase origin main || true
+          npm install --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+          node scripts/build_booklet.js
+          gh release view booklet-latest >/dev/null 2>&1 || gh release create booklet-latest --title "Latest market booklet" --notes "Rebuilt after each trading day. The asset is replaced, not added to, so the repository does not grow."
+          gh release upload booklet-latest public/booklet/fyf-market-booklet.pdf --clobber
+
       - name: Verdict (fail the run if a critical step failed)
         if: always()
         run: |
