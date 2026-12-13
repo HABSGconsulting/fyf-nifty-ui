@@ -38,6 +38,15 @@ class Verify(unittest.TestCase):
         self.assertEqual(x.indian(216548), "2,16,548")
         self.assertEqual(x.pib_url("https://pib.gov.in/PressReleaseDetail.aspx?PRID=2335416"), "https://pib.gov.in/PressReleasePage.aspx?PRID=2335416")
 
+    def test_backfill_periods_and_requested_month(self):
+        self.assertEqual(x.backfill_periods("cpi_headline", TODAY, 3), ["2026-10", "2026-09", "2026-08"])
+        self.assertEqual(x.backfill_periods("gdp", TODAY), ["2026-06", "2026-03", "2025-12", "2025-09", "2025-06"])
+        self.assertEqual(x.period_label("2026-09", True), "the quarter ending September 2026")
+        old = {**ITEM, "period": "2026-08", "quote": ITEM["quote"].replace("November 2026", "August 2026")}
+        page = PAGE.replace("November 2026", "August 2026")
+        self.assertTrue(x.verify(old, T, page, None, TODAY, requested="2026-08")[0])
+        self.assertFalse(x.verify(old, T, page, None, TODAY, requested="2026-09")[0])
+
     def test_must_be_newer(self):
         self.assertFalse(x.verify(ITEM, T, PAGE, "2026-11", TODAY)[0])
 

@@ -36,6 +36,35 @@ Reply with ONE JSON object and nothing else:
 If you cannot find it on an official page, reply {{"value": null}}."""
 
 
+PROMPT_PERIOD = """Today is {today}. Use Google Search to find {what}, but for {label}, not the latest one.
+Rules: use ONLY an official release page (pib.gov.in, mospi.gov.in, rbi.org.in, gst.gov.in). The figure must be the one published for {label}.
+Reply with ONE JSON object and nothing else:
+{{"value": <number>, "period": "{period}", "unit": "{unit}", "source_url": "<exact URL of the official page>", "quote": "<one sentence copied word for word from that page that contains the number>"}}
+If you cannot find it on an official page, reply {{"value": null}}."""
+
+MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def period_label(period, quarterly=False):
+    y, m = int(period[:4]), int(period[5:])
+    return f"the quarter ending {MONTH_NAMES[m - 1]} {y}" if quarterly else f"{MONTH_NAMES[m - 1]} {y}"
+
+
+def backfill_periods(i, today, months=12):
+    t = TARGETS[i]
+    latest = months_back(today, t.get("lag", 1))
+    if i == "gdp":                                             # quarter-end months, going back
+        y, m = int(latest[:4]), int(latest[5:])
+        out = []
+        for _ in range(5):
+            out.append(f"{y:04d}-{m:02d}")
+            m -= 3
+            if m < 1:
+                y, m = y - 1, m + 12
+        return out
+    return [months_back(today, t.get("lag", 1) + k) for k in range(1, months + 1)]
+
+
 def norm(t):
     t = str(t).replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"').replace("–", "-").replace("—", "-").replace(" ", " ")
     return re.sub(r"\s+", " ", t).strip().lower()
@@ -117,7 +146,7 @@ def page_text(session, url):
     return re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>|<[^>]+>", " ", r.text)
 
 
-def verify(item, target, page, held_period=None, today=None):
+def verify(item, target, page, held_period=None, today=None, requested=None):
     """Return (ok, checks list). Pure function: easy to test."""
     checks = []
     try:
@@ -131,13 +160,18 @@ def verify(item, target, page, held_period=None, today=None):
         return False, checks + [f"bad period {item.get('period')!r}"]
     checks.append("period format ok")
     today = today or date.today()
-    oldest = months_back(today, target.get("lag", 1) + 1)
-    if str(item["period"]) < oldest:
-        return False, checks + [f"too old: {item['period']} is before {oldest}"]
-    checks.append("recent enough")
-    if held_period and str(item["period"]) <= held_period:
-        return False, checks + [f"not newer than held {held_period}"]
-    checks.append("newer than held")
+    if requested:                                              # history mode: it must be exactly the month we asked for
+        if str(item["period"]) != requested:
+            return False, checks + [f"asked for {requested}, got {item['period']}"]
+        checks.append("period is the one requested")
+    else:
+        oldest = months_back(today, target.get("lag", 1) + 1)
+        if str(item["period"]) < oldest:
+            return False, checks + [f"too old: {item['period']} is before {oldest}"]
+        checks.append("recent enough")
+        if held_period and str(item["period"]) <= held_period:
+            return False, checks + [f"not newer than held {held_period}"]
+        checks.append("newer than held")
     if not domain_ok(item.get("source_url", "")):
         return False, checks + ["source is not an official domain"]
     checks.append("official domain")
@@ -187,10 +221,63 @@ def held(indicator):
     return best or None
 
 
+def held_periods(indicator):
+    if not os.path.isfile(OUT):
+        return set()
+    return {r["period"] for r in csv.DictReader(open(OUT, encoding="utf-8")) if r["indicator"] == indicator}
+
+
+def run_backfill(ids, key, models, session, dry):
+    """One-time history: ask for each missing month separately; every figure goes through the same checks."""
+    from concurrent.futures import ThreadPoolExecutor
+    jobs = []
+    for i in ids:
+        have = held_periods(i)
+        jobs += [(i, p) for p in backfill_periods(i, date.today()) if p not in have]
+    print(f"backfill: {len(jobs)} month(s) to look up")
+
+    def work(job):
+        i, p = job
+        t = TARGETS[i]
+        label = period_label(p, quarterly=(i == "gdp"))
+        model, text, raw = ask(models, key, PROMPT_PERIOD.format(today=date.today().isoformat(), what=t["what"], label=label, period=p, unit=t["unit"]))
+        if not model:
+            return job, None, [f"no answer ({text[:80]})"]
+        item = parse_model_json(text)
+        if not item or item.get("value") is None:
+            return job, None, ["model found nothing on an official page"]
+        try:
+            page = page_text(session, pib_url(item.get("source_url", ""))) if domain_ok(item.get("source_url", "")) else None
+        except Exception as e:
+            page = None
+        ok, checks = verify(item, t, page, None, None, requested=p)
+        return job, ({"indicator": i, "period": p, "value": item["value"], "unit": t["unit"], "source_url": item["source_url"], "quote": item["quote"][:400],
+                      "checks": "; ".join(checks), "model": model, "fetched_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "parser": PARSER} if ok else None), checks
+
+    rows, bad = [], 0
+    with ThreadPoolExecutor(3) as ex:
+        for (i, p), row, checks in ex.map(work, jobs):
+            if row:
+                rows.append(row); print(f"  {i} {p}: {row['value']}  OK")
+            else:
+                bad += 1; print(f"  {i} {p}: not stored ({checks[-1]})")
+    if rows and not dry:
+        os.makedirs(os.path.dirname(OUT), exist_ok=True)
+        new = not os.path.isfile(OUT)
+        with open(OUT, "a", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=FIELDS)
+            if new:
+                w.writeheader()
+            w.writerows(rows)
+    print(f"backfill: stored {len(rows)}, not stored {bad}")
+    return 0
+
+
 def main(argv=None):
     a = argv if argv is not None else sys.argv[1:]
     dry = "--dry" in a
     ids = [x for x in a if x in TARGETS] or list(TARGETS)
+    backfill = "--backfill" in a
     key = os.environ.get("GEMINI_API_KEY_DATA", "")
     if not key:
         print("GEMINI_API_KEY_DATA is not set"); return 0
@@ -203,6 +290,8 @@ def main(argv=None):
         print("model check skipped:", type(e).__name__)
     s = requests.Session(); s.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"})
     rows = []
+    if backfill:
+        return run_backfill(ids, key, models, s, dry)
     for i in ids:
         t = TARGETS[i]
         h = held(i)

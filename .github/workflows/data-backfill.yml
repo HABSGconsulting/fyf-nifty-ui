@@ -10,7 +10,7 @@ on:
         required: true
         default: 'futures'
         type: choice
-        options: ['futures', 'prices', 'valuation']
+        options: ['futures', 'prices', 'valuation', 'official_history']
       start_date:
         description: 'Start date (YYYY-MM-DD). Futures: 2010-01-04 loads the whole record.'
         required: true
@@ -71,6 +71,19 @@ jobs:
           rm -f data/futures/_spot_from_archive.csv
           true
 
+      # ---------- one-time history of the official monthly figures (CPI, WPI, IIP, GST, GDP) ----------
+      - name: Official figures - history
+        if: ${{ github.event.inputs.dataset == 'official_history' }}
+        env:
+          MOSPI_USERNAME: ${{ secrets.MOSPI_USERNAME }}
+          MOSPI_PASS: ${{ secrets.MOSPI_PASS }}
+          GEMINI_API_KEY_DATA: ${{ secrets.GEMINI_API_KEY_DATA }}
+        run: |
+          pip install pypdf
+          python scripts/economy_extract.py --backfill
+          python scripts/economy_data.py
+          python scripts/build_catalog.py | tail -3
+
       # ---------- valuation (P/E, P/B, dividend yield from NSE's daily index file) ----------
       - name: Valuation - backfill from NSE daily index file
         if: ${{ github.event.inputs.dataset == 'valuation' }}
@@ -112,7 +125,7 @@ jobs:
         run: |
           git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
-          for p in data/snapshots public/chart-data.json data/futures public/futures data/valuation data/valuation_archive.json public/deep; do
+          for p in data/snapshots public/chart-data.json data/futures public/futures data/valuation data/valuation_archive.json public/deep data/economy data/catalog.json public/economy/data.json; do
             [ -e "$p" ] && git add "$p"
           done
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
