@@ -1,6 +1,9 @@
 """Indian economy report from public/economy/data.json + config/economy_indicators.json (same kit as the market report).
 Descriptive only: levels, changes, and where the latest reading sits among the readings shown. No forecasts."""
 import json, os, sys
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+from arn import VALID_EN
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -182,7 +185,7 @@ def build(now=None):
                   + f'<div class="box" style="margin-top:6mm"><p><b>The live economy page</b> is updated as each release arrives: <a href="{SITE}" style="color:{K.TEAL_D};font-weight:700">{SITE.replace("https://", "")}</a></p></div>', ""))
     legal = ('<div class="kick">Important information</div><h1>Disclosures</h1><div class="legal">'
              '<p><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b></p>'
-             '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. This report is strictly for education and historical perspective. It describes published data and is not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future.</p>'
+             '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till ' + VALID_EN + '), EUIN E-136766. This report is strictly for education and historical perspective. It describes published data and is not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future.</p>'
              '<p>Every figure is a published statistic with the date it covers. Nothing here is a forecast. Official figures are revised by their publishers; the latest release prevails. Real repo rate is the repo rate in force at month end minus that month’s headline retail inflation, calculated by Fund Your Freedom.</p>'
              '<p>Sources: Ministry of Statistics and Programme Implementation (CPI, IIP, GDP), Office of the Economic Adviser (WPI), GST Council and PIB (GST), Reserve Bank of India (repo rate, liquidity), AMFI (mutual fund data), and public market data (USD/INR, Brent crude, US 10-year yield, US dollar index). Each indicator names its source on its page.</p>'
              '<p>Disclosures and disclaimer: fundyourfreedom.in/legal/disclosures/ and fundyourfreedom.in/legal/disclaimer/. Verify the ARN at amfiindia.com/locate-distributor. Investor grievances: SEBI SCORES (scores.sebi.gov.in) and SMART ODR (smartodr.in).</p></div>')

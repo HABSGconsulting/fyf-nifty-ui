@@ -197,10 +197,17 @@ def write_page(lang, body):
         a = page.index('<div class="econ-grid">')
         b = page.index("</article>", a)
         page = page[:a] + block + "\n    " + page[b:]
+    # build_guides.py rewrites the page shell; keep the header PDF button and the sign-in helper in place.
+    if "econ-hdr-btn" not in page:
+        ttl = "भारतीय अर्थव्यवस्था रिपोर्ट डाउनलोड करें (PDF)" if lang == "hi" else "Download the Indian Economy Report (PDF)"
+        btn = f'        <button type="button" class="econ-hdr-btn" data-pdf="economy" title="{ttl}">⎙ PDF</button>\n'
+        page = page.replace('        <div class="fyf-lang-toggle"', btn + '        <div class="fyf-lang-toggle"', 1)
     if "/economy/economy.css" not in page:
         page = page.replace("</head>", '  <link rel="stylesheet" href="/economy/economy.css">\n</head>')
     if "/economy/economy.js" not in page:
         page = page.replace("</body>", '  <script src="/economy/economy.js" defer></script>\n</body>')
+    if "/fyf-ui/fyf-auth.js" not in page:
+        page = page.replace('  <script src="/economy/economy.js"', '  <script src="/fyf-ui/fyf-auth.js" defer></script>\n  <script src="/economy/economy.js"', 1)
     open(path, "w", encoding="utf-8").write(page)
 
 

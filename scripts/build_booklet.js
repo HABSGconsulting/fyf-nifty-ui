@@ -63,7 +63,8 @@ body > *:not(#booklet) { display: none !important; }
   await page.evaluate(() => { document.documentElement.removeAttribute("data-theme"); try { localStorage.removeItem("tm-theme"); } catch (e) {} });
   await page.waitForTimeout(3500);
 
-  const info = await page.evaluate((css) => {
+  const ARN_VALID = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "config", "arn.json"), "utf8")).arn_valid_till_en;
+  const info = await page.evaluate(([css, ARN_VALID]) => {
     const $ = (s, r) => (r || document).querySelector(s), txt = (e) => (e ? e.textContent.replace(/\s+/g, " ").trim() : "");
     const asof = (txt($("#metaUpdated")).match(/\d{4}-\d{2}-\d{2}/) || [""])[0];
     const gen = new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
@@ -151,7 +152,7 @@ body > *:not(#booklet) { display: none !important; }
     pages.forEach((p, i) => { p.pg.querySelector(".n").textContent = `Page ${i + 2}`; });
     const last = mk("last", "Disclosures"); $(".pg-b", last).innerHTML = `<div class="box"><h2>Important information</h2>
       <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
-      <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. This booklet is strictly for investor education and historical perspective: it describes past data, is not investment advice and is not a recommendation of any scheme or security. Past performance may or may not be sustained in the future.</p>
+      <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till ${ARN_VALID}), EUIN E-136766. This booklet is strictly for investor education and historical perspective: it describes past data, is not investment advice and is not a recommendation of any scheme or security. Past performance may or may not be sustained in the future.</p>
       <p>Every figure is a descriptive statistic of past data with its sample size. Nothing here is a forecast. Sources are named on the live terminal at markets.fundyourfreedom.in; the methodology page explains each measure.</p>
       <p>Disclosures and disclaimer: fundyourfreedom.in/legal · Verify the ARN at amfiindia.com/locate-distributor · SEBI SCORES: scores.sebi.gov.in</p></div>`;
     wrap.insertBefore(cover, wrap.firstChild); wrap.appendChild(last);
@@ -163,7 +164,7 @@ body > *:not(#booklet) { display: none !important; }
       <div class="dt">Data as of <b>${asofNice}</b><br>Generated <b>${gen}</b></div></div>
       <div><div class="cvh">Contents</div><div class="tc">${[pages.slice(0, Math.ceil(pages.length / 2)), pages.slice(Math.ceil(pages.length / 2))].map((grp, g) => `<ol>${grp.map((p, i) => `<li><span>${p.title.replace(/</g, "&lt;")}</span><i></i><span>${i + 2 + g * Math.ceil(pages.length / 2)}</span></li>`).join("")}</ol>`).join("")}</div></div>`;
     return { pages: pages.length, scales: pages.map((p) => [p.title, +p.s.toFixed(2)]) };
-  }, PAGE_CSS);
+  }, [PAGE_CSS, ARN_VALID]);
 
   console.log("topics:", info.pages); info.scales.forEach((x) => console.log(" ", x[1], x[0]));
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
