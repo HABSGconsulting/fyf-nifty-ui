@@ -11,6 +11,7 @@ public/economy/index.html and public/hi/economy/index.html. Fails loudly on a mi
 FYF_HI_GUIDES_DIR (optional) points at a folder of *.hi.md to take Hindi guide titles from.
 """
 import html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REG = os.path.join(ROOT, "config", "economy_indicators.json")
@@ -167,6 +168,7 @@ def render(reg, titles, hi=None, lang="en"):
     shown = [s for s in reg["sections"] if s["id"] not in ("library",)]
     out = ['<div class="econ-bar"><nav class="econ-jump" aria-label="{}">'.format(e(T.ui["jump"])) +
            "".join(f'<a href="#sec-{s["id"]}">{e(T.sec(s, "title"))}</a>' for s in shown if s["id"] != "snapshot") +
+           ('<a href="#sec-policy">RBI policy</a>' if lang == "en" else "") +
            f'<a href="#sec-links" id="econLinksJump" hidden>{e(L["title"])}</a></nav>'
            f'<button type="button" class="econ-method-btn" id="econMethodBtn">{e(T.ui["method_btn"])}</button></div>']
     for s in shown:
@@ -182,6 +184,17 @@ def render(reg, titles, hi=None, lang="en"):
         if s.get("indicators"):
             out.append('<div class="econ-grid">' + "".join(card(k, T) for k in s["indicators"]) + "</div>")
         out.append("</section>")
+    if lang == "en":
+        import mpc_policy
+        docs = mpc_policy.load_all()
+        bad = [(d["id"], p) for i, d in enumerate(docs) for p in mpc_policy.check(d, docs[i - 1] if i else None)]
+        if bad:
+            raise SystemExit(f"RBI policy files failed their checks: {bad[:3]}")
+        if docs:
+            out.append('<section class="econ-sec econ-mpc" id="sec-policy"><div class="econ-sec-head"><h2>RBI monetary policy: what it said, what to watch</h2></div>'
+                       '<p class="econ-blurb">A plain reading of each policy: the decision, what the RBI said on inflation, growth, the rupee, liquidity and rates, and what to follow until the next meeting. '
+                       'It describes what the RBI published. The three most recent policies are shown, newest first.</p>' + mpc_policy.render_html(docs) +
+                       f'<p class="econ-note">{mpc_policy.DISCLAIMER}</p></section>')
     out.append(f'<section class="econ-sec econ-links" id="sec-links" hidden><div class="econ-sec-head"><h2>{e(L["title"])}</h2></div>'
                f'<p class="econ-blurb">{e(L["blurb"])}</p><div id="econLinksBody"></div></section>')
     out.append(f'<p class="econ-note">{T.ui["note"]}</p><p class="econ-asof" id="econAsOf" hidden></p>')

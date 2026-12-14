@@ -1,3 +1,4 @@
+import re
 import json, os, sys, tempfile, unittest
 from datetime import date
 ROOT = os.path.join(os.path.dirname(__file__), "..")
@@ -44,6 +45,7 @@ class Registry(unittest.TestCase):
         body = be.render(self.reg, self.titles)
         face = body.split('<script type="application/json"')[0]
         face = face.split('<aside class="econ-drawer"')[0]
+        face = re.sub(r'<section class="econ-sec econ-mpc".*?(?=<section class="econ-sec econ-links")', "", face, flags=re.S)   # RBI policy section cites its RBI sources on purpose
         self.assertNotIn('href="/guides/', face)           # guides are reached only through the drawer
         self.assertNotIn("http", face.replace("</", ""))     # and no card sends the reader off the site
         self.assertIn('class="econ-cue"', face)

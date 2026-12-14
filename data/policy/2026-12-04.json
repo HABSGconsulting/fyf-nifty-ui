@@ -1,0 +1,270 @@
+{
+ "id": "2026-12-04",
+ "meeting": {
+  "number": 64,
+  "start": "2026-12-02",
+  "end": "2026-12-04",
+  "next_start": "2027-02-03",
+  "next_end": "2027-02-05",
+  "minutes_due": "2026-12-18"
+ },
+ "decision": {
+  "repo_pct": 6.0,
+  "change_bps": 50,
+  "sdf_pct": 5.75,
+  "msf_bank_pct": 6.25,
+  "stance": {
+   "text": "Calibrated tightening",
+   "previous": "Calibrated tightening",
+   "changed": false
+  },
+  "vote_summary": "Five of six members voted for a 50 bps increase. Dr. Nagesh Kumar voted for 25 bps. On the stance, five members preferred calibrated tightening and Prof. Ram Singh preferred neutral.",
+  "dissent": [
+   "Dr. Nagesh Kumar: 25 bps increase instead of 50 bps.",
+   "Prof. Ram Singh: neutral stance instead of calibrated tightening."
+  ]
+ },
+ "projections": {
+  "cpi": {
+   "fy": 5.3,
+   "q": {
+    "Q3 2026-27": 6.3,
+    "Q4 2026-27": 6.1,
+    "Q1 2027-28": 5.8,
+    "Q2 2027-28": 5.3
+   },
+   "risks": "evenly balanced"
+  },
+  "gdp": {
+   "fy": 7.5,
+   "q": {
+    "Q3 2026-27": 7.5,
+    "Q4 2026-27": 7.1,
+    "Q1 2027-28": 7.2,
+    "Q2 2027-28": 7.3
+   },
+   "risks": "evenly balanced"
+  },
+  "core_cpi_fy": 4.3
+ },
+ "latest_prints": {
+  "cpi": {
+   "value": 6.1,
+   "month": "Oct 2026"
+  },
+  "core_cpi": {
+   "value": 4.5,
+   "month": "Oct 2026"
+  },
+  "gdp_growth": {
+   "value": 7.9,
+   "period": "Q2 2026-27"
+  },
+  "forex_reserves_usd_bn": {
+   "value": 699.4,
+   "as_on": "27 Nov 2026"
+  },
+  "system_liquidity_lakh_cr": {
+   "value": 1.4,
+   "basis": "average daily surplus since the October policy"
+  },
+  "credit_growth_pct": {
+   "value": 19.3,
+   "as_on": "15 Nov 2026"
+  },
+  "deposit_growth_pct": {
+   "value": 16.41,
+   "as_on": "15 Nov 2026"
+  }
+ },
+ "topics": {
+  "inflation": {
+   "prominence": "central",
+   "headline": "Headline CPI rose to 6.1% in October, above the 6% upper tolerance level for the first time in two years, and the RBI lists upside risks.",
+   "points": [
+    {
+     "text": "Headline CPI went from 5.5% in September to 6.1% in October, driven by food. Core inflation rose from 4.3% to 4.5%.",
+     "ref": "Resolution para 6"
+    },
+    {
+     "text": "The RBI projects CPI at 5.3% for 2026-27, with 6.3% in Q3 and 6.1% in Q4, then 5.8% in Q1 2027-28 and 5.3% in Q2.",
+     "ref": "Resolution para 7"
+    },
+    {
+     "text": "The upside risks it names are elevated inflation expectations, extended El Niño conditions, and strong activity alongside large monetary and credit expansion.",
+     "ref": "Resolution para 9"
+    }
+   ]
+  },
+  "growth": {
+   "prominence": "noted",
+   "headline": "Growth was 7.9% in Q2, and the RBI raised its outlook, while expecting some moderation in the second half because of weak rural demand.",
+   "points": [
+    {
+     "text": "Real GDP grew 7.9% in Q2 2026-27. The projection for 2026-27 is 7.5%, with 7.5% in Q3 and 7.1% in Q4.",
+     "ref": "Resolution paras 4-5"
+    },
+    {
+     "text": "It notes weak rural demand, with kharif foodgrain output estimated 3.6% lower and rabi sowing 8.6% lower.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "Manufacturing is strong: IIP manufacturing grew 14.3% in October and the manufacturing PMI was 55.7 in November.",
+     "ref": "Governor's Statement"
+    }
+   ]
+  },
+  "external": {
+   "prominence": "noted",
+   "headline": "The RBI describes a sharply stronger US dollar and tighter global conditions, and commits to orderly rupee adjustments.",
+   "points": [
+    {
+     "text": "Global growth has been resilient, but the US dollar has strengthened sharply and most advanced-economy central banks are tightening.",
+     "ref": "Resolution para 3"
+    },
+    {
+     "text": "The RBI says it is committed to orderly adjustments in the rupee and to curbing excessive volatility.",
+     "quote": "orderly adjustments",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "Forex reserves were $699.4 billion on 27 November, about 10 months of import cover. They were $734.6 billion on 2 October.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "The current account deficit was 2.0% of GDP in Q2. FPI net inflows were $17.8 billion in November, and net capital inflows were $92.2 billion in the first half.",
+     "ref": "Governor's Statement"
+    }
+   ]
+  },
+  "liquidity": {
+   "prominence": "noted",
+   "headline": "The liquidity surplus has shrunk since October and short-term money-market rates have been trading above the repo rate.",
+   "points": [
+    {
+     "text": "Average daily surplus since the last policy was ₹1.4 lakh crore, but it moderated in October and November. Net absorption averaged ₹2.4 lakh crore in October and ₹1.1 lakh crore in November.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "The weighted average call rate has run about 10 bps above the repo rate, mostly in the upper half of the corridor.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "The RBI says it will keep providing sufficient liquidity to align the operating target with the policy rate. It ran a 29-day VRRR auction and an OMO sale of ₹25,000 crore.",
+     "ref": "Governor's Statement"
+    }
+   ]
+  },
+  "rates_guidance": {
+   "prominence": "central",
+   "headline": "The RBI raised the repo rate 50 bps to 6.00%, kept the calibrated-tightening stance, and said the size and length of the cycle are not known yet.",
+   "points": [
+    {
+     "text": "The MPC describes the quantum and duration of the tightening cycle as unknown and dependent on incoming data.",
+     "quote": "unknown at this juncture",
+     "ref": "Resolution paras 2, 11"
+    },
+    {
+     "text": "It says it will act decisively to bring inflation back to target and anchor expectations.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "The next meeting is 3 to 5 February 2027. Minutes of this meeting are due on 18 December.",
+     "ref": "Resolution paras 14-16"
+    }
+   ]
+  },
+  "financial_stability": {
+   "prominence": "brief",
+   "headline": "Banks report strong capital and low bad loans, while credit is growing faster than deposits.",
+   "points": [
+    {
+     "text": "Credit grew 19.3% year on year against deposits at 16.41%, so the credit-deposit gap widened to 290 bps.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "Scheduled commercial banks: capital ratio 17.63%, gross NPA 1.52%, net NPA 0.34% (September).",
+     "ref": "Governor's Statement"
+    }
+   ]
+  }
+ },
+ "watch": [
+  {
+   "topic": "inflation",
+   "rbi_flagged": "Headline CPI is above the 6% upper tolerance level, and the RBI projects it at 6.3% in Q3 and 6.1% in Q4.",
+   "quote": "",
+   "ref": "Resolution paras 6-7",
+   "watch_item": "Monthly CPI inflation (headline and core) against the RBI path.",
+   "when": "November CPI was due 12 Dec; December CPI due 12 Jan 2027; January CPI due 12 Feb.",
+   "if_it_happens": "If CPI stays near the RBI's 6.3% for Q3, the real rate (repo 6.00% minus CPI) stays close to zero. If CPI comes in clearly below its path, the real rate widens and the pressure for further increases eases."
+  },
+  {
+   "topic": "external",
+   "rbi_flagged": "The US dollar has strengthened sharply and the RBI is committed to orderly adjustments in the rupee.",
+   "quote": "orderly adjustments",
+   "ref": "Resolution para 3; Governor's Statement",
+   "watch_item": "Weekly forex reserves, monthly trade deficit and FPI flows.",
+   "when": "Reserves every Friday; trade data in mid-month; FPI data daily.",
+   "if_it_happens": "If the dollar keeps strengthening and foreign portfolio flows turn to outflows, the rupee can come under pressure and reserves can fall further, as they did from $734.6 billion in early October to $699.4 billion in late November. Larger inflows would work the other way."
+  },
+  {
+   "topic": "liquidity",
+   "rbi_flagged": "The surplus in the banking system has moderated and call rates have run above the repo rate.",
+   "quote": "",
+   "ref": "Governor's Statement",
+   "watch_item": "Net liquidity absorbed or injected by the RBI, and the weighted average call rate against the 6.00% repo rate.",
+   "when": "RBI daily liquidity data; weekly statistical supplement.",
+   "if_it_happens": "If the surplus keeps shrinking, overnight rates can move toward the top of the corridor (6.25%), raising funding costs for banks and money-market funds. If the RBI absorbs less and the surplus rebuilds, call rates can settle closer to the repo rate."
+  },
+  {
+   "topic": "financial_stability",
+   "rbi_flagged": "Credit is growing faster than deposits (19.3% against 16.41%), and the RBI lists strong monetary and credit expansion as an inflation risk.",
+   "quote": "",
+   "ref": "Resolution para 9; Governor's Statement",
+   "watch_item": "Fortnightly bank credit and deposit growth.",
+   "when": "RBI fortnightly data, published every two weeks.",
+   "if_it_happens": "If the credit-deposit gap widens further, banks can compete harder for deposits, which tends to lift deposit rates, and can lean on bond issuance for funds. If deposits catch up, that pressure eases."
+  },
+  {
+   "topic": "rates_guidance",
+   "rbi_flagged": "The size and duration of the tightening cycle are unknown and depend on incoming data.",
+   "quote": "unknown at this juncture",
+   "ref": "Resolution para 11",
+   "watch_item": "The MPC minutes, then the 3 to 5 February 2027 policy.",
+   "when": "Minutes 18 Dec 2026; policy decision 5 Feb 2027.",
+   "if_it_happens": "If inflation and the dollar behave as the RBI feared, its own wording points to further increases, which generally lift bond yields and lower prices of existing bonds; longer-maturity papers move more than shorter ones. If data surprise on the lower side, the same wording allows a pause."
+  },
+  {
+   "topic": "growth",
+   "rbi_flagged": "Growth is expected to moderate in the second half on weak rural demand, with lower kharif output and rabi sowing.",
+   "quote": "",
+   "ref": "Resolution para 5; Governor's Statement",
+   "watch_item": "Rabi sowing progress, IIP, and the first advance estimate of 2026-27 GDP.",
+   "when": "IIP 28 Dec; first advance GDP estimate 7 Jan 2027.",
+   "if_it_happens": "If rural demand and sowing stay weak, growth can fall below the RBI's 7.5% projection and food prices can stay firm, which makes the growth-inflation balance harder. If sowing recovers, both pressures can ease."
+  }
+ ],
+ "followup": [],
+ "minutes": null,
+ "provenance": {
+  "sources": [
+   {
+    "kind": "resolution",
+    "title": "MPC Resolution, 4 December 2026",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+    "retrieved_at": "2026-12-14"
+   },
+   {
+    "kind": "governor_statement",
+    "title": "Governor's Statement, 4 December 2026",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117",
+    "retrieved_at": "2026-12-14"
+   }
+  ],
+  "method": "manual",
+  "generated_at": "2026-12-14",
+  "quotes_verified": false,
+  "review": "draft"
+ }
+}
