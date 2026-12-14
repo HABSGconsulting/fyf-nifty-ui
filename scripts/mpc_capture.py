@@ -295,6 +295,7 @@ def run_policy(D, today, fetch, root=ROOT, ask=None, dry=False):
             fu = []
         if not problems:
             if dry:
+                print("----- synopsis as it would be stored (markdown) -----\n" + mpc_policy.markdown(d, prev) + "\n-----")
                 return "stored", f"dry run: synopsis for {D} passed all checks"
             os.makedirs(paths(root)["dir"], exist_ok=True)
             write_synopsis(d, prev, fu, root)
