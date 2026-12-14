@@ -34,6 +34,11 @@ class Policy(unittest.TestCase):
         d = copy.deepcopy(self.docs[-1]); d["decision"]["change_bps"] = 25
         self.assertTrue(any("change_bps" in p for p in mp.check(d, self.docs[-2])))
 
+    def test_watch_must_span_topics(self):
+        d = copy.deepcopy(self.docs[-1])
+        for w in d["watch"]: w["topic"] = "inflation"
+        self.assertTrue(any("three different topics" in p for p in mp.check(d)))
+
     def test_html_and_markdown_build(self):
         h = mp.render_html(self.docs)
         self.assertIn("What to watch before the next policy", h); self.assertIn("Since the previous policy", h)

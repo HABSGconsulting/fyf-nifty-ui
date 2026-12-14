@@ -62,6 +62,8 @@ def check(d, prev=None, source_text=None):
         for k in ("rbi_flagged", "watch_item"):
             if NOT_COND.search(w[k]):
                 bad.append(f"watch[{i}].{k} has forecast wording")
+    if len({w["topic"] for w in d["watch"]}) < 3:
+        bad.append("watch items must cover at least three different topics")
     quotes = [(p, t) for p, t in texts(d) if p.endswith(".quote") and t]
     for p, q in quotes:
         if len(q.split()) > 18:
