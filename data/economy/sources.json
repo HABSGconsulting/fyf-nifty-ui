@@ -1,0 +1,6 @@
+{
+ "sip": ["https://www.amfiindia.com/mutual-fund"],
+ "forex": ["https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/215T_HBIE310720263381697DEC8847C887856367E4BAE81A.PDF", "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28894"],
+ "demat": ["https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/June%20-2026.pdf", "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/July%20-2026.pdf", "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/August%20-2026.pdf"],
+ "ca": ["https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64095", "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63493", "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62890"]
+}
