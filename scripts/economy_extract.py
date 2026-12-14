@@ -140,8 +140,12 @@ def quote_on_page(quote, page, value, scale=1):
     return None
 
 
+LAST_STATUS = {}
+
+
 def page_text(session, url):
     r = session.get(url, timeout=45)
+    LAST_STATUS[url] = f"HTTP {r.status_code}"
     if r.status_code != 200:
         return None
     if r.content[:4] == b"%PDF":
@@ -429,6 +433,21 @@ def scan_prids(session, known, dry=False):
     print(f"  ca: probed release numbers {start}..{start + PRID_BATCH - 1}, found {len(found)} balance-of-payments release(s)")
     return found
 
+def rescale(item, target):
+    """Pages often print US$ million where we store US$ billion (687,930 instead of 687.9). Divide by 1000 only when the
+    original number is really in the quoted line, so the check against the page still means something."""
+    try:
+        v = float(item.get("value"))
+    except (TypeError, ValueError):
+        return item
+    if "billion" in target.get("unit", "").lower() and v >= 10000:
+        q = str(item.get("quote", ""))
+        raw = f"{v:,.0f}"
+        if raw in q or f"{v:.0f}" in q:
+            return {**item, "value": round(v / 1000, 3), "quote": q + f" [page prints {raw} in millions]"}
+    return item
+
+
 def ask_free(models, keys, prompt):
     """Try each free key in turn; move to the next when one is out of quota or refused. Never prints a key."""
     last = "no free key set"
@@ -470,10 +489,10 @@ def run_direct(ids, key, session, dry, latest=False):
         for url in queue:
             try:
                 page = page_text(session, url)
-            except Exception:
-                page = None
+            except Exception as ex:
+                page = None; LAST_STATUS[url] = type(ex).__name__
             if not page:
-                print(f"  {i}: could not fetch {url}"); continue
+                print(f"  {i}: could not fetch {url} ({LAST_STATUS.get(url, 'no answer')})"); continue
             if followed < FOLLOW_MAX * 3 and url in src.get(i, []):       # an index page: also try its newest release links
                 for u in page_links(session, url, LINK_WORDS.get(i))[:FOLLOW_MAX]:
                     if u not in seen:
@@ -488,7 +507,7 @@ def run_direct(ids, key, session, dry, latest=False):
                 p = str(item.get("period", ""))
                 if p not in need or p in got:
                     continue
-                item = {**item, "source_url": url}
+                item = rescale({**item, "source_url": url}, t)
                 ok, checks = verify(item, t, page, None, None, requested=p)
                 print(f"  {i} {p}: {item.get('value')}  {'OK' if ok else 'not stored (' + checks[-1] + ')'}")
                 if ok:
