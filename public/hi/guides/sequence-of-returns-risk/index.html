@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>प्रतिफल-क्रम का जोखिम: निकासी के समय प्रतिफलों का क्रम क्यों मायने रखता है | मार्गदर्शिकाएँ · फंड योर फ़्रीडम</title>
+  <meta name="description" content="समान औसत प्रतिफल वाले दो निवेश संग्रह, निकासी होने पर, बहुत भिन्न शेष पर क्यों पहुँच सकते हैं, और सेवानिवृत्ति के निकट इसका क्या अर्थ है।">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/hi/guides/sequence-of-returns-risk/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>अखिलेश गुरुरानी</b> · AMFI-पंजीकृत म्यूचुअल फंड वितरक · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">AMFI पर ARN सत्यापित करें ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/hi/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="बाज़ार और अर्थव्यवस्था logo" width="42" height="42">
+        <span>
+          बाज़ार और अर्थव्यवस्था
+          <span class="fyf-brand-sub">फ़ंड योर फ़्रीडम द्वारा</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="https://fundyourfreedom.in/hi/">मुखपृष्ठ</a></li>
+            <li><a href="/">टर्मिनल</a></li>
+            <li><a href="/hi/economy/">अर्थव्यवस्था</a></li>
+            <li><a href="/hi/guides/" aria-current="page">मार्गदर्शिकाएँ</a></li>
+            <li><a href="/hi/methodology/">कार्यप्रणाली</a></li>
+            <li><a href="/hi/glossary/">शब्दकोश</a></li>
+            <li class="fyf-explore"><details class="fyf-explore-dd"><summary>अन्य मंच ▾</summary><ul><li class="fyf-dd-grp">योजना</li><li><a href="https://freedom.fundyourfreedom.in/" target="_blank" rel="noopener">स्वतंत्रता राशि (Freedom Number) <span>↗</span></a></li><li class="fyf-dd-grp fyf-dd-grp-sep">शिक्षा मंच</li><li><a href="https://learn.fundyourfreedom.in/" target="_blank" rel="noopener">अध्ययन (The Study) <span>↗</span></a></li><li><a href="https://storybooks.fundyourfreedom.in/" target="_blank" rel="noopener">कहानियाँ (Storybooks) <span>↗</span></a></li><li><a href="https://math.fundyourfreedom.in/" target="_blank" rel="noopener">गणित (Math &amp; Tools) <span>↗</span></a></li><li><a href="https://books.fundyourfreedom.in/" target="_blank" rel="noopener">पुस्तकें (Books) <span>↗</span></a></li><li><a href="https://blog.fundyourfreedom.in/" target="_blank" rel="noopener">पठन कक्ष (The Reading Room) <span>↗</span></a></li><li><a href="https://library.fundyourfreedom.in/" target="_blank" rel="noopener">गहन अध्ययन (Deep Dive) <span>↗</span></a></li><li class="fyf-dd-grp fyf-dd-grp-sep">लाइव बाज़ार और डेटा</li><li><a href="https://news.fundyourfreedom.in/" target="_blank" rel="noopener">समाचार (News) <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/" target="_blank" rel="noopener">बाज़ार (Markets) <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/economy/" target="_blank" rel="noopener">अर्थव्यवस्था (Economy) <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/guides/" target="_blank" rel="noopener">मार्गदर्शिकाएँ (Guides) <span>↗</span></a></li></ul></details></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/sequence-of-returns-risk/" lang="en" aria-current="false">EN</a>
+          <a href="/hi/guides/sequence-of-returns-risk/" lang="hi" aria-current="true">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp करें">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp करें</span>
+            <span class="fyf-wa-qr-sub">स्कैन या क्लिक</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose" lang="hi">
+              <span class="duck-kicker">मूल अवधारणा · सेवानिवृत्ति की योजना</span>
+              <h1>प्रतिफल-क्रम का जोखिम: निकासी के समय प्रतिफलों का क्रम क्यों मायने रखता है</h1>
+              <p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> प्रतिफलों का क्रम · निकासी के समय आरंभ की गिरावट अधिक भारी क्यों · औसत प्रतिफल बनाम वास्तविक मार्ग</p>
+              <div class="duck-meta">
+                <span>लाइव देखें: <a href="/">टर्मिनल</a></span>
+                <span>·</span>
+                <span>समीक्षा 2026-12-14</span>
+              </div>
+              <div class="gd-prereq-box"><div class="gd-prereq-title">इसे पढ़ने से पहले</div><div class="gd-pill-row"><a class="gd-pill" href="/hi/guides/arithmetic-vs-geometric-returns/">अंकगणितीय बनाम ज्यामितीय प्रतिफल: −50% की भरपाई के लिए +100% क्यों चाहिए</a><a class="gd-pill" href="/hi/guides/risk-volatility-and-loss/">जोखिम, अस्थिरता और स्थायी हानि अलग-अलग बातें हैं</a><a class="gd-pill" href="/hi/guides/retirement-corpus-and-withdrawal-phase/">सेवानिवृत्ति कोष और निकासी का चरण: धन का भंडार कैसे उपयोग होता है</a></div></div>
+              <p><em>इस मार्गदर्शिका के अंत तक आप जान जाएँगे कि निकासी आरंभ होने पर वार्षिक प्रतिफलों का क्रम क्यों मायने रखता है, चाहे औसत प्रतिफल समान हो।</em></p>
+<p>देव ने दो मित्रों की तुलना की। दोनों ₹1 करोड़ लेकर सेवानिवृत्त होते हैं। दोनों को वही पाँच वार्षिक प्रतिफल मिलते हैं, पर उलटे क्रम में। "प्रतिफल समान हैं, तो परिणाम भी समान," देव ने कहा। मीरा ने उसे गणित दिखाया।</p>
+<p>जब कोई निकासी नहीं होती, तब प्रतिफलों का क्रम अंतिम मूल्य को नहीं बदलता। जब हर वर्ष धन बाहर जाता है, तब बदलता है।</p>
+<h2>समान प्रतिफल, भिन्न क्रम</h2>
+<p><strong>वार्षिक निकासी होने पर, प्रतिफलों का वही समूह भिन्न क्रम में भिन्न अंतिम शेष देता है।</strong> ₹1 करोड़ से आरंभ करें और हर वर्ष के आरंभ में ₹6 लाख निकालें, जो हर वर्ष 5% बढ़ता है। मान लें पाँच वार्षिक प्रतिफल +20%, +12%, +6%, -10% और -18% हैं। पाँच वर्ष बाद शेष लगभग ₹77.0 लाख है। क्रम उलट दें, -18%, -10%, +6%, +12%, +20%, तो शेष लगभग ₹63.2 लाख है (<em>उदाहरण के आँकड़े</em>)।</p>
+<p>दोनों स्थितियों में औसत प्रतिफल 2% है और प्रतिफलों का वृद्धि-गुणक 1.0514 समान है। केवल क्रम भिन्न है, और अंतर लगभग ₹13.8 लाख का है।</p>
+<hr />
+<h2>क्रम क्यों मायने रखता है</h2>
+<p><strong>निकासी के चरण के आरंभ में गिरावट आने पर इकाइयाँ नीचे के मूल्य पर बेचनी पड़ती हैं, और वे इकाइयाँ आगे की वापसी में भाग नहीं ले पातीं।</strong> निकाला हुआ धन सदा के लिए चला जाता है। कई अच्छे वर्षों के बाद आने वाली गिरावट बड़े कोष पर लगती है, पर पहले के लाभ को नहीं छूती।</p>
+<hr />
+<h2>किन पर प्रभाव पड़ता है</h2>
+<p><strong>जोखिम सेवानिवृत्ति की तिथि के ठीक पहले और ठीक बाद के वर्षों में सबसे अधिक होता है, जब कोष सबसे बड़ा होता है और निकासी आरंभ होने वाली होती है।</strong> जो युवा बचतकर्ता नियमित धन जोड़ रहा है, उसे नीचे के मूल्यों से लाभ भी हो सकता है। इसी कारण अनेक योजनाकार सेवानिवृत्ति निकट आने पर परिसंपत्तियों का मिश्रण बदलते हैं, जिसकी चर्चा सेवानिवृत्ति से पहले और बाद के मिश्रण वाली मार्गदर्शिका में है।</p>
+<p><em>उदाहरण: वही पाँच प्रतिफल, उलटा क्रम, ₹6 लाख की वार्षिक निकासी: लगभग ₹77.0 लाख बनाम लगभग ₹63.2 लाख</em></p>
+<ul>
+<li><strong>गिरावट का पूर्वानुमान।</strong> उदाहरण गणित दिखाता है, यह मत नहीं कि गिरावट आएगी।</li>
+<li><strong>वृद्धि परिसंपत्तियों से बचने का कारण।</strong> यह दिखाता है कि मिश्रण और निकासी का आकार क्यों मायने रखते हैं, यह नहीं कि कोई परिसंपत्ति वर्ग अनुपयुक्त है।</li>
+<li><strong>केवल औसत की समस्या।</strong> केवल एक औसत प्रतिफल मार्ग को छिपा देता है। निकासी के समय परिणाम मार्ग से निर्धारित होता है।</li>
+</ul>
+<p>देव ने दोनों शेष देखे। "औसत समान, पर ₹13.8 लाख का अंतर।" मीरा ने सिर हिलाया। "मार्ग मायने रखता है, केवल औसत नहीं।"</p>
+<p>यदि आपकी योजना के सेवानिवृत्ति के पहले पाँच वर्षों में प्रतिफल अधिक दुर्बल रहें, तो क्या कोष आपकी चुनी आयु तक चलेगा?</p>
+<p>प्रतिफल-क्रम का जोखिम वह अतिरिक्त प्रभाव है जो धन निकालते समय प्रतिफलों के क्रम से पड़ता है। इसी कारण गणक सेवानिवृत्ति से दो वर्ष पहले का परीक्षण देता है। यह मार्गदर्शिका केवल शिक्षा के लिए है, परामर्श नहीं।</p>
+              
+              
+            </article>
+  </main>
+  <script>window.FYF_FOOTER_NOTE = {en: "Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.", hi: "इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।"};</script>
+  <div id="fyf-footer">
+    <footer style="background:#122B25;color:#C8DBD5;padding:28px 16px;font-size:14px;margin-top:64px">
+      <div style="max-width:1160px;margin:0 auto">
+        <p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        <p>अखिलेश गुरुरानी, AMFI-पंजीकृत म्यूचुअल फंड वितरक, ARN-76668, EUIN E-136766। <a href="https://fundyourfreedom.in/hi/legal/disclosures/" style="color:#DDF2EC">प्रकटीकरण</a></p>
+      </div>
+    </footer>
+  </div>
+  <script charset="utf-8" src="https://fundyourfreedom.in/fyf-ui/footer.js" defer></script>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

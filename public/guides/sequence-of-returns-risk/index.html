@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cream">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sequence-of-Returns Risk: Why the Order of Returns Matters When You Withdraw | Guides · Fund Your Freedom</title>
+  <meta name="description" content="Why two portfolios with the same average return can end with very different balances when money is being withdrawn, and what this means near retirement.">
+  <link rel="canonical" href="https://markets.fundyourfreedom.in/guides/sequence-of-returns-risk/">
+  <link rel="icon" type="image/png" href="/fyf-ui/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/fyf-ui/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/fyf-ui/tokens.css">
+  <link rel="stylesheet" href="/fyf-ui/components.css">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/assets/duck-editorial-tokens.css">
+  <link rel="stylesheet" href="/assets/duck-editorial.css">
+  <style>
+    body.fyf-body { background: #FAF7F2; }
+    .gd-prereq-box { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:12px 16px; margin:16px 0 22px; font-size:14px; }
+    .gd-prereq-title { font-weight:600; color:#122B25; margin-bottom:8px; font-size:13px; text-transform:uppercase; letter-spacing:0.04em; }
+    .gd-pill-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .gd-pill { display:inline-block; background:#FFFFFF; border:1px solid rgba(11,79,74,0.22); color:#0B4F4A; padding:4px 11px; border-radius:999px; font-size:13px; font-weight:500; text-decoration:none; }
+    .gd-pill:hover { background:#0B4F4A; color:#FFFFFF; text-decoration:none; }
+    .gd-also-covers { font-size:13.5px; color:rgba(0,0,0,0.62); margin:-4px 0 12px; }
+    .gd-search-input { width:100%; max-width:420px; padding:9px 14px; border:1px solid rgba(0,0,0,0.16); border-radius:8px; background:#FFFFFF; font-size:14px; margin-bottom:14px; }
+    .gd-path-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:14px 0 26px; }
+    .gd-path-card { background:#F3EEE5; border:1px solid rgba(0,0,0,0.10); border-radius:8px; padding:14px 16px; }
+    .gd-path-card h4 { margin:0 0 6px; font-size:15px; color:#122B25; }
+    .gd-path-card p { margin:0; font-size:13px; color:rgba(0,0,0,0.68); line-height:1.5; }
+    .econ-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:22px 0; }
+    .econ-tile { background:#FFFFFF; border:1px solid rgba(0,0,0,0.10); border-radius:10px; padding:16px 18px; }
+    .econ-tile .kicker { font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; color:#0B4F4A; }
+    .econ-tile h3 { margin:6px 0; font-size:17px; color:#122B25; }
+    .econ-tile p { margin:0 0 10px; font-size:13.5px; color:rgba(0,0,0,0.68); line-height:1.5; }
+  </style>
+</head>
+<body class="fyf-body">
+  <div class="duck-progress" aria-hidden="true"></div>
+  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
+    <div class="fyf-wrap">
+      <span><b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</span>
+      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">Verify ARN on AMFI ↗</a></span>
+    </div>
+  </div>
+  <header class="fyf-header">
+    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
+      <a class="fyf-brand" href="/guides/">
+        <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets &amp; Economy logo" width="42" height="42">
+        <span>
+          Markets &amp; Economy
+          <span class="fyf-brand-sub">by Fund Your Freedom</span>
+        </span>
+      </a>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
+        <nav aria-label="Main Navigation">
+          <ul class="fyf-nav" style="flex-wrap:nowrap">
+            <li><a href="https://fundyourfreedom.in/">Home</a></li>
+            <li><a href="/">Terminal</a></li>
+            <li><a href="/economy/">Economy</a></li>
+            <li><a href="/guides/" aria-current="page">Guides</a></li>
+            <li><a href="/methodology/">Methodology</a></li>
+            <li><a href="/glossary/">Glossary</a></li>
+            <li class="fyf-explore"><details class="fyf-explore-dd"><summary>Explore ▾</summary><ul><li class="fyf-dd-grp">Plan</li><li><a href="https://freedom.fundyourfreedom.in/" target="_blank" rel="noopener">Freedom Number <span>↗</span></a></li><li class="fyf-dd-grp fyf-dd-grp-sep">Learning Ecosystem</li><li><a href="https://learn.fundyourfreedom.in/" target="_blank" rel="noopener">The Study <span>↗</span></a></li><li><a href="https://storybooks.fundyourfreedom.in/" target="_blank" rel="noopener">Storybooks <span>↗</span></a></li><li><a href="https://math.fundyourfreedom.in/" target="_blank" rel="noopener">Math &amp; Tools <span>↗</span></a></li><li><a href="https://books.fundyourfreedom.in/" target="_blank" rel="noopener">Books <span>↗</span></a></li><li><a href="https://blog.fundyourfreedom.in/" target="_blank" rel="noopener">The Reading Room <span>↗</span></a></li><li><a href="https://library.fundyourfreedom.in/" target="_blank" rel="noopener">Deep Dive <span>↗</span></a></li><li class="fyf-dd-grp fyf-dd-grp-sep">Live Markets &amp; Data</li><li><a href="https://news.fundyourfreedom.in/" target="_blank" rel="noopener">News <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/" target="_blank" rel="noopener">Markets <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/economy/" target="_blank" rel="noopener">Economy <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/guides/" target="_blank" rel="noopener">Guides <span>↗</span></a></li></ul></details></li>
+          </ul>
+        </nav>
+        <div class="fyf-lang-toggle" aria-label="Language">
+          <a href="/guides/sequence-of-returns-risk/" lang="en" aria-current="true">EN</a>
+          <a href="/hi/guides/sequence-of-returns-risk/" lang="hi" aria-current="false">हिंदी</a>
+        </div>
+        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="WhatsApp me">
+          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
+          <span class="fyf-wa-qr-text">
+            <span class="fyf-wa-qr-title">WhatsApp me</span>
+            <span class="fyf-wa-qr-sub">Scan or tap</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article class="duck-prose">
+          <span class="duck-kicker">Concepts · Retirement Planning</span>
+          <h1>Sequence-of-Returns Risk: Why the Order of Returns Matters When You Withdraw</h1>
+          <p class="gd-also-covers"><strong>Also covers:</strong> Order of Returns · Why Early Falls Hurt More During Withdrawals · Average Return vs Actual Journey</p>
+          <div class="duck-meta">
+            <span>View live: <a href="/">Live View</a></span>
+            <span>·</span>
+            <span>Reviewed 2026-12-14</span>
+          </div>
+          <div class="gd-prereq-box"><div class="gd-prereq-title">Before you read this</div><div class="gd-pill-row"><a class="gd-pill" href="/guides/arithmetic-vs-geometric-returns/">Arithmetic vs Geometric Returns: Why −50% Needs +100%</a><a class="gd-pill" href="/guides/risk-volatility-and-loss/">Risk, Volatility and Loss Are Different Things</a><a class="gd-pill" href="/guides/retirement-corpus-and-withdrawal-phase/">Retirement Corpus and the Withdrawal Phase: How a Pot of Money Is Drawn Down</a></div></div>
+          <p><em>By the end of this guide, you will know why the order of yearly returns matters once withdrawals begin, even when the average return is identical.</em></p>
+<p>Dev compares two friends. Both retire with ₹1 crore. Both see the same five yearly returns, but in opposite orders. "Same returns, so same result," says Dev. Meera shows him the arithmetic.</p>
+<p>When no money is withdrawn, the order of returns does not change the final value. Once money leaves every year, it does.</p>
+<h2>Same Returns, Different Order</h2>
+<p><strong>With yearly withdrawals, the same set of returns in a different order gives a different ending balance.</strong> Start with ₹1 crore and withdraw ₹6 lakh at the start of each year, raised 5% every year. Suppose the five yearly returns are +20%, +12%, +6%, -10% and -18%. The balance after five years is about ₹77.0 lakh. Reverse the order, -18%, -10%, +6%, +12%, +20%, and the balance is about ₹63.2 lakh (<em>illustrative figures</em>).</p>
+<p>The average return is 2% in both cases and the growth factor of the returns, 1.0514, is identical. Only the order differs, and the gap is about ₹13.8 lakh.</p>
+<hr />
+<h2>Why Order Matters</h2>
+<p><strong>A fall early in the withdrawal phase forces units to be sold at low prices, and those units cannot take part in the later recovery.</strong> The money withdrawn is gone for good. A fall that arrives after several good years hits a larger pot but leaves earlier gains untouched.</p>
+<hr />
+<h2>Who This Affects</h2>
+<p><strong>The risk is largest in the years just before and just after the retirement date, when the pot is at its biggest and withdrawals are about to start.</strong> A young saver who is adding money regularly may even gain from low prices. This is one reason many planners change the mix of assets as retirement nears, a topic covered in the guide on asset mix before and after retirement.</p>
+<p><em>Illustration: same five returns, opposite order, with ₹6 lakh yearly withdrawals: about ₹77.0 lakh against about ₹63.2 lakh</em></p>
+<ul>
+<li><strong>A prediction of a fall.</strong> The example shows arithmetic, not a view that a fall will occur.</li>
+<li><strong>A reason to avoid growth assets.</strong> It shows why the mix and the size of withdrawals matter, not that any asset class is unsuitable.</li>
+<li><strong>A problem for averages alone.</strong> A single average return hides the path. The path decides the outcome during withdrawals.</li>
+</ul>
+<p>Dev looks at the two balances. "Same average, ₹13.8 lakh apart." Meera nods. "The journey matters, not only the average."</p>
+<p>If your plan used a worse set of returns in its first five retirement years, would the pot still last to the age you chose?</p>
+<p>Sequence-of-returns risk is the extra effect of return order when money is being withdrawn. It is one reason a calculator offers a stress test two years before retirement. This guide is for education only and is not advice.</p>
+          
+          
+        </article>
+  </main>
+  <script>window.FYF_FOOTER_NOTE = {en: "Guides and indicators on this site are for investor education and awareness only and do not constitute investment advice or an assurance of returns.", hi: "इस पृष्ठ की सामग्री केवल निवेशक जागरूकता और शिक्षा के लिए है; यह निवेश परामर्श या प्रतिफल का आश्वासन नहीं है।"};</script>
+  <div id="fyf-footer">
+    <footer style="background:#122B25;color:#C8DBD5;padding:28px 16px;font-size:14px;margin-top:64px">
+      <div style="max-width:1160px;margin:0 auto">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani, AMFI-registered Mutual Fund Distributor, ARN-76668, EUIN E-136766. <a href="https://fundyourfreedom.in/legal/disclosures/" style="color:#DDF2EC">Disclosures</a></p>
+      </div>
+    </footer>
+  </div>
+  <script charset="utf-8" src="https://fundyourfreedom.in/fyf-ui/footer.js" defer></script>
+  <script src="/assets/duck-editorial.js" defer></script>
+</body>
+</html>

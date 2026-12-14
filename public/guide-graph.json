@@ -1,5 +1,5 @@
 {
-  "count": 107,
+  "count": 115,
   "guides": {
     "what-is-nifty-50": {
       "title": "What the NIFTY 50 Actually Is",
@@ -156,7 +156,10 @@
         "Purchasing Power Erosion",
         "Nominal vs Real Wealth"
       ],
-      "leads_to": [],
+      "leads_to": [
+        "asset-allocation-before-and-after-retirement",
+        "retirement-corpus-and-withdrawal-phase"
+      ],
       "url_en": "https://markets.fundyourfreedom.in/guides/real-returns-inflation/"
     },
     "rolling-returns-and-sip-xirr": {
@@ -381,9 +384,27 @@
       "leads_to": [
         "bogle-return-decomposition",
         "underwater-curves-intra-year-drawdowns",
-        "cost-of-missing-best-days"
+        "cost-of-missing-best-days",
+        "sequence-of-returns-risk"
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/arithmetic-vs-geometric-returns/"
+    },
+    "asset-allocation-before-and-after-retirement": {
+      "title": "Asset Mix Before and After Retirement: Why the Blend Usually Changes",
+      "domain": "concepts",
+      "track": "Retirement Planning",
+      "level": "core",
+      "prerequisites": [
+        "risk-volatility-and-loss",
+        "real-returns-inflation"
+      ],
+      "also_covers": [
+        "Blended Return",
+        "Glide Path",
+        "Growth Assets vs Steady Assets"
+      ],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/asset-allocation-before-and-after-retirement/"
     },
     "aum-growth-flows-vs-markets": {
       "title": "AUM Growth: New Money vs Market Movement",
@@ -492,6 +513,23 @@
         "budgets-rbi-elections-market-behaviour"
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/budget-and-fiscal-deficit/"
+    },
+    "coast-fire": {
+      "title": "Coast: When Money Already Saved Can Do the Job on Its Own",
+      "domain": "concepts",
+      "track": "Retirement Planning",
+      "level": "core",
+      "prerequisites": [
+        "time-value-of-money",
+        "retirement-corpus-and-withdrawal-phase"
+      ],
+      "also_covers": [
+        "Coast FIRE",
+        "Overfunded Plan",
+        "Retiring Earlier or Spending More"
+      ],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/coast-fire/"
     },
     "comparing-countries": {
       "title": "Comparing Countries: Growth, Inflation and Purchasing Power",
@@ -618,6 +656,22 @@
       ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/duration-in-plain-words/"
+    },
+    "emergency-funds": {
+      "title": "Emergency Funds: The Cushion That Sits Outside Your Retirement Plan",
+      "domain": "concepts",
+      "track": "Retirement Planning",
+      "level": "foundation",
+      "prerequisites": [
+        "risk-volatility-and-loss"
+      ],
+      "also_covers": [
+        "Rainy-Day Fund",
+        "Liquidity",
+        "Why Long-Term Money Should Not Be Used for Emergencies"
+      ],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/emergency-funds/"
     },
     "exchange-rates-101": {
       "title": "Exchange Rates 101: Reading a Currency Pair",
@@ -980,6 +1034,22 @@
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/leverage-and-margin/"
     },
+    "longevity-and-life-expectancy": {
+      "title": "Living Longer Than Planned: Choosing the Age Your Plan Runs To",
+      "domain": "concepts",
+      "track": "Retirement Planning",
+      "level": "foundation",
+      "prerequisites": [
+        "retirement-corpus-and-withdrawal-phase"
+      ],
+      "also_covers": [
+        "Life Expectancy as an Average",
+        "Plan End Age",
+        "Longevity Risk"
+      ],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/longevity-and-life-expectancy/"
+    },
     "macro-data-and-long-term-plans": {
       "title": "Macro Data and a Long-Term Plan: What Deserves Attention and What Is Noise",
       "domain": "data",
@@ -1132,6 +1202,23 @@
       ],
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/personal-inflation-vs-cpi/"
+    },
+    "planning-for-lumpsum-goals": {
+      "title": "Planning for One-Time Goals: Costs That Arrive After You Stop Working",
+      "domain": "concepts",
+      "track": "Retirement Planning",
+      "level": "core",
+      "prerequisites": [
+        "what-is-inflation",
+        "time-value-of-money"
+      ],
+      "also_covers": [
+        "Lumpsum Goals",
+        "Future Cost of a Goal",
+        "Present Value of a One-Time Expense"
+      ],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/planning-for-lumpsum-goals/"
     },
     "primary-vs-secondary-sources": {
       "title": "Where the Numbers Come From: Primary vs Secondary Sources",
@@ -1308,6 +1395,28 @@
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/repo-rate-explained/"
     },
+    "retirement-corpus-and-withdrawal-phase": {
+      "title": "Retirement Corpus and the Withdrawal Phase: How a Pot of Money Is Drawn Down",
+      "domain": "concepts",
+      "track": "Retirement Planning",
+      "level": "core",
+      "prerequisites": [
+        "what-is-inflation",
+        "time-value-of-money",
+        "real-returns-inflation"
+      ],
+      "also_covers": [
+        "What Is a Retirement Corpus",
+        "Drawdown Explained",
+        "Why Spending Is Raised for Inflation"
+      ],
+      "leads_to": [
+        "coast-fire",
+        "longevity-and-life-expectancy",
+        "sequence-of-returns-risk"
+      ],
+      "url_en": "https://markets.fundyourfreedom.in/guides/retirement-corpus-and-withdrawal-phase/"
+    },
     "risk-volatility-and-loss": {
       "title": "Risk, Volatility and Loss Are Different Things",
       "domain": "concepts",
@@ -1322,7 +1431,10 @@
       "leads_to": [
         "direction-vs-width-market-temperament",
         "implied-vs-realised-volatility-india-vix",
-        "underwater-curves-intra-year-drawdowns"
+        "underwater-curves-intra-year-drawdowns",
+        "asset-allocation-before-and-after-retirement",
+        "emergency-funds",
+        "sequence-of-returns-risk"
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/risk-volatility-and-loss/"
     },
@@ -1373,6 +1485,24 @@
       "leads_to": [],
       "url_en": "https://markets.fundyourfreedom.in/guides/sebi-mf-categories/"
     },
+    "sequence-of-returns-risk": {
+      "title": "Sequence-of-Returns Risk: Why the Order of Returns Matters When You Withdraw",
+      "domain": "concepts",
+      "track": "Retirement Planning",
+      "level": "core",
+      "prerequisites": [
+        "arithmetic-vs-geometric-returns",
+        "risk-volatility-and-loss",
+        "retirement-corpus-and-withdrawal-phase"
+      ],
+      "also_covers": [
+        "Order of Returns",
+        "Why Early Falls Hurt More During Withdrawals",
+        "Average Return vs Actual Journey"
+      ],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/sequence-of-returns-risk/"
+    },
     "short-selling-basics": {
       "title": "Short Selling and Going Short",
       "domain": "concepts",
@@ -1400,7 +1530,8 @@
       ],
       "leads_to": [
         "absolute-cagr-xirr",
-        "price-index-vs-tri-dividend-yield"
+        "price-index-vs-tri-dividend-yield",
+        "step-up-sips"
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/simple-vs-compound-interest/"
     },
@@ -1417,7 +1548,8 @@
       ],
       "leads_to": [
         "rolling-returns-and-sip-xirr",
-        "reading-fii-dii-sip-flows"
+        "reading-fii-dii-sip-flows",
+        "step-up-sips"
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/sip-mechanics/"
     },
@@ -1466,6 +1598,23 @@
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/spread-and-standard-deviation/"
     },
+    "step-up-sips": {
+      "title": "Step-Up SIPs: Raising the Instalment as Income Rises",
+      "domain": "concepts",
+      "track": "Retirement Planning",
+      "level": "foundation",
+      "prerequisites": [
+        "sip-mechanics",
+        "simple-vs-compound-interest"
+      ],
+      "also_covers": [
+        "Annual Step-Up",
+        "Flat vs Rising SIP",
+        "Percentage vs Fixed Amount Step-Up"
+      ],
+      "leads_to": [],
+      "url_en": "https://markets.fundyourfreedom.in/guides/step-up-sips/"
+    },
     "system-liquidity-explained": {
       "title": "System Liquidity: Why Surplus and Deficit Matter",
       "domain": "data",
@@ -1494,7 +1643,10 @@
       "leads_to": [
         "absolute-cagr-xirr",
         "real-returns-inflation",
-        "rolling-returns-and-sip-xirr"
+        "rolling-returns-and-sip-xirr",
+        "coast-fire",
+        "planning-for-lumpsum-goals",
+        "retirement-corpus-and-withdrawal-phase"
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/time-value-of-money/"
     },
@@ -1552,7 +1704,9 @@
         "Why Prices Rise Over Time"
       ],
       "leads_to": [
-        "real-returns-inflation"
+        "real-returns-inflation",
+        "planning-for-lumpsum-goals",
+        "retirement-corpus-and-withdrawal-phase"
       ],
       "url_en": "https://markets.fundyourfreedom.in/guides/what-is-inflation/"
     },

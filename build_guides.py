@@ -197,6 +197,7 @@ TRACKS_HI = {
     "Valuation": "मूल्यांकन",
     "Market Structure": "बाज़ार संरचना",
     "Charts": "चार्ट समझना",
+    "Retirement Planning": "सेवानिवृत्ति की योजना",
 }
 
 GLOSSARY_TERMS = [
