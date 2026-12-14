@@ -7,6 +7,9 @@ Nothing is copied from the web page; every figure is read from the data and desc
 Wording rule: descriptive statistics of past data only. No forecast, no recommendation.
 """
 import json
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+from arn import VALID_EN
 import os
 import sys
 from datetime import date, datetime, timedelta, timezone
@@ -427,7 +430,7 @@ def build(now=None):
     pages.append(("Read more", "Read more", inner, ""))
     legal = ('<div class="kick">Important information</div><h1>Disclosures</h1><div class="legal">'
              '<p><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b></p>'
-             '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. This report is strictly for investor education and historical perspective. It describes past data and is not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future.</p>'
+             '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till ' + VALID_EN + '), EUIN E-136766. This report is strictly for investor education and historical perspective. It describes past data and is not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future.</p>'
              '<p>Every figure is a descriptive statistic of past data, shown with its sample size where relevant. Nothing in it is a forecast. Percentiles, correlations and fitted lines describe what happened in the periods shown and may differ in other periods. Index figures are for the price index and exclude dividends unless stated.</p>'
              '<p>Sources: NSE index closing and valuation data, NSE end-of-day derivatives data, India VIX, RBI policy rate, and public market data for linked markets. Methods are described in the guides at fundyourfreedom.in and on the Markets terminal methodology page.</p>'
              '<p>Disclosures and disclaimer: fundyourfreedom.in/legal/disclosures/ and fundyourfreedom.in/legal/disclaimer/. Verify the ARN at amfiindia.com/locate-distributor. Investor grievances: SEBI SCORES (scores.sebi.gov.in) and SMART ODR (smartodr.in).</p></div>')

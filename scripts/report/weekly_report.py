@@ -1,6 +1,9 @@
 """Weekly review: the latest five sessions, linked markets and rates against a week earlier, and the latest official releases.
 Same kit and rules as the other reports: descriptive, past data only, no outlook."""
 import csv, json, os, sys
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+from arn import VALID_EN
 from datetime import date, datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -138,7 +141,7 @@ def build(now=None):
         gi = g[s_]
         gh += f'<div class="guide"><div class="gq">{K.qr_svg(gi["url_en"])}</div><div><div class="tag">{K.e(gi.get("track", "Guide"))}</div><h3>{K.e(gi["title"])}</h3><a href="{K.e(gi["url_en"])}">{K.e(gi["url_en"])}</a></div></div>'
     legal = ('<h2>Disclosures</h2><div class="legal"><p><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b></p>'
-             '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766. This review is for education and historical perspective. It describes past data and is not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future. Nothing in it is a forecast.</p>'
+             '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till ' + VALID_EN + '), EUIN E-136766. This review is for education and historical perspective. It describes past data and is not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future. Nothing in it is a forecast.</p>'
              '<p>Sources: NSE index data, public market data for linked markets, RBI weekly statistical supplement, and official releases named on the economy page. Disclosures: fundyourfreedom.in/legal/disclosures/. Verify the ARN at amfiindia.com/locate-distributor. Grievances: SEBI SCORES (scores.sebi.gov.in) and SMART ODR (smartodr.in).</p></div>')
     p3 = ('<div class="kick">Read more</div><h1>Go deeper on the website</h1><p class="lead">The guides explain how each number here is measured. Scan a code or tap a link.</p>' + gh + dates_block(now) + legal)
     return ctx, [("The week", "The week", p1, K.more(*[(g["daily-standard-deviation-sigma"]["title"], g["daily-standard-deviation-sigma"]["url_en"])][0])),

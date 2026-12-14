@@ -1,0 +1,5 @@
+{
+ "_note": "Local copy. The source of truth is https://fundyourfreedom.in/fyf-ui/compliance.json (fyf-main data/compliance.yaml). scripts/sync_arn.py refreshes this file.",
+ "arn_valid_till_en": "14 January 2028",
+ "arn_valid_till_hi": "14 जनवरी 2028"
+}

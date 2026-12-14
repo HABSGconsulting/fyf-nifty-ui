@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=13">
+  <link rel="stylesheet" href="./style.css?v=14">
   <style id="tm-ui-polish-v14">
     @media (min-width: 1361px) {
     /* Single-row header (needs about 1360px: brand, pill, status and eight buttons) */
@@ -714,23 +714,16 @@
     <div class="tm-drawer-body" id="drawerBody"></div>
   </aside>
 
-  <footer class="tm-footer">
-    <div class="tm-wrap">
-      <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
-      <p>
-        Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till 14 January 2028), EUIN E-136766.
-        This market data terminal is strictly for investor education and historical perspective — not investment advice or a recommendation of any scheme or security.
-        Past performance may or may not be sustained in the future.
-      </p>
-      <p class="tm-footer-links">
-        <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a> ·
-        <a href="https://fundyourfreedom.in/legal/disclaimer/" target="_blank" rel="noopener">Disclaimer</a> ·
-        <a href="https://scores.sebi.gov.in/" target="_blank" rel="noopener">SEBI SCORES</a> ·
-        <a href="https://smartodr.in/" target="_blank" rel="noopener">SEBI SMART ODR</a> ·
-        <a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN ↗</a>
-      </p>
-    </div>
-  </footer>
+  <script>window.FYF_FOOTER_NOTE = {en: "This market data terminal is strictly for investor education and historical perspective, not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future."};</script>
+  <div id="fyf-footer">
+    <footer class="tm-footer">
+      <div class="tm-wrap">
+        <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
+        <p>Akhilesh Gururani, AMFI-registered Mutual Fund Distributor, ARN-76668, EUIN E-136766. <a href="https://fundyourfreedom.in/legal/disclosures/" target="_blank" rel="noopener">Disclosures</a></p>
+      </div>
+    </footer>
+  </div>
+  <script charset="utf-8" src="https://fundyourfreedom.in/fyf-ui/footer.js" defer></script>
 
   <script src="/fyf-ui/fyf-auth.js" defer></script>
   <script src="./app.js?v=8" defer></script>

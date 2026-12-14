@@ -207,6 +207,7 @@ jobs:
           python scripts/economy_extract.py --latest || true   # free keys: saved pages, date-pattern PDFs, newest index links
           python scripts/economy_extract.py || true
           python scripts/economy_data.py
+          python scripts/sync_arn.py || true          # follow the ARN date kept in fyf-main
           python scripts/economy_links.py || true     # history pairs and correlation table for the Economy page
           python scripts/build_catalog.py
 
@@ -221,7 +222,7 @@ jobs:
           git config user.name  "fyf-nifty-bot"
           git config user.email "bot@fundyourfreedom.in"
           for p in data/snapshots data/history_archive.json data/valuation_archive.json public/chart-data.json \
-                   data/futures public/futures public/deep data/macro data/valuation data/valuation_archive.json data/sectors data/flows data/economy data/catalog.json public/economy/data.json public/economy/links.json public/status.json; do
+                   data/futures public/futures public/deep data/macro data/valuation data/valuation_archive.json data/sectors data/flows data/economy data/catalog.json public/economy/data.json public/economy/links.json config/arn.json public/status.json; do
             [ -e "$p" ] && git add "$p"
           done
           if git diff --cached --quiet; then echo "No data changes to commit."; exit 0; fi
