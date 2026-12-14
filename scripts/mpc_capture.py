@@ -384,6 +384,7 @@ def main(argv, fetch=None, root=ROOT, ask=None):
         print(f"mpc capture REHEARSAL {D}: {status}: {msg}")
         return 0 if status == "stored" else 1
     st = jload(paths(root)["state"], {})
+    orig = json.loads(json.dumps(st))
     changed, lines = False, []
     todo = due(today, root)
     for D in expired(today, root):
@@ -406,7 +407,7 @@ def main(argv, fetch=None, root=ROOT, ask=None):
             rec["gave_up" if lane == "policy" else "minutes_gave_up"] = True
             lines.append(f"::error::{lane} for {D} not stored by the end of its window: {msg}")
             changed = True
-    if not dry:
+    if not dry and st != orig:                                  # a quiet day must leave no trace in git
         os.makedirs(paths(root)["dir"], exist_ok=True)
         json.dump(st, open(paths(root)["state"], "w", encoding="utf-8"), indent=1)
     print("\n".join(lines))
