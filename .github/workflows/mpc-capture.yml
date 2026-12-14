@@ -90,7 +90,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "fyf-data-bot"; git config user.email "fyf-data-bot@users.noreply.github.com"
-          git add data/policy data/usage config/mpc_calendar.json public/economy/index.html
+          for p in data/policy data/usage config/mpc_calendar.json public/economy/index.html; do [ -e "$p" ] && git add -- "$p"; done
           if git diff --cached --quiet; then echo "Nothing to publish."; exit 0; fi
           MODE=$(python -c "import json;print(json.load(open('config/mpc_settings.json')).get('publish','pr'))")
           MSG="RBI policy: synopsis and calendar update ($(date -u +%F))"
