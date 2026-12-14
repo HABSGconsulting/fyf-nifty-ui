@@ -96,3 +96,13 @@ class Capture(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Rehearsal(Capture):
+    def test_rehearsal_writes_nothing_even_when_synopsis_exists(self):
+        shutil.copy(f"{REPO}/data/policy/{D}.json", self.root + "/data/policy/")
+        before = open(self.root + f"/data/policy/{D}.json").read()
+        rc = mc.main(["--rehearse", D], fetch=self.full, root=self.root, ask=self.ask_ok)
+        self.assertEqual(rc, 0); self.assertEqual(self.asked, 1)
+        self.assertEqual(open(self.root + f"/data/policy/{D}.json").read(), before)
+        self.assertFalse(os.path.exists(self.root + "/data/policy/state.json"))

@@ -16,6 +16,10 @@ on:
         description: 'Pretend today is (YYYY-MM-DD, IST). Blank = today.'
         required: false
         default: ''
+      rehearse:
+        description: 'Live test: run the full pipeline for a past decision day (YYYY-MM-DD, e.g. 2026-12-04). Nothing is stored or published.'
+        required: false
+        default: ''
       force_calendar:
         description: 'Re-read the RBI meeting schedule now'
         required: false
@@ -56,8 +60,16 @@ jobs:
           [ "${{ github.event.inputs.force_calendar }}" = "true" ] && ARGS="--force"
           python scripts/mpc_calendar.py $ARGS
 
+      - name: Rehearsal (only when a date is given)
+        if: github.event.inputs.rehearse != ''
+        env:
+          GEMINI_API_KEY_FREE_1: ${{ secrets.GEMINI_API_KEY_FREE_1 }}
+          GEMINI_API_KEY_FREE_2: ${{ secrets.GEMINI_API_KEY_FREE_2 }}
+        run: python scripts/mpc_capture.py --rehearse "${{ github.event.inputs.rehearse }}"
+
       - name: Capture the policy (or the minutes) if one is due
         id: capture
+        if: github.event.inputs.rehearse == ''
         env:
           GEMINI_API_KEY_FREE_1: ${{ secrets.GEMINI_API_KEY_FREE_1 }}
           GEMINI_API_KEY_FREE_2: ${{ secrets.GEMINI_API_KEY_FREE_2 }}
@@ -67,11 +79,13 @@ jobs:
           python scripts/mpc_capture.py $ARGS
 
       - name: Validate everything that is stored, then rebuild the Economy page
+        if: github.event.inputs.rehearse == ''
         run: |
           python scripts/mpc_policy.py check
           python scripts/build_economy.py
 
       - name: Publish (pull request, or straight to main)
+        if: github.event.inputs.rehearse == ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
