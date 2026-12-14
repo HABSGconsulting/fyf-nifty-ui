@@ -102,8 +102,11 @@ jobs:
             git checkout -q -b "$BR"
             git commit -qm "$MSG"
             git push -q origin "$BR"
-            gh pr create --base "${GITHUB_REF_NAME}" --head "$BR" --title "$MSG" \
-              --body "Automatic. New or updated RBI policy synopsis (data/policy/*.md has the text), built by scripts/mpc_capture.py from the RBI documents and checked against config/mpc_policy.schema.json. Please read the 'What to watch' section before merging. Education, not advice."
+            if ! gh pr create --base "${GITHUB_REF_NAME}" --head "$BR" --title "$MSG" \
+              --body "Automatic. New or updated RBI policy synopsis (data/policy/*.md has the text), built by scripts/mpc_capture.py from the RBI documents and checked against config/mpc_policy.schema.json. Please read the 'What to watch' section before merging. Education, not advice."; then
+              echo "::warning::The branch $BR was pushed but a pull request could not be opened. Turn on Settings > Actions > General > 'Allow GitHub Actions to create and approve pull requests', or open it from the compare link in the issue."
+              gh issue create --title "[RBI policy] Review needed: branch $BR" --body "A new RBI policy synopsis is ready on branch \`$BR\`. Open a pull request: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/${GITHUB_REF_NAME}...$BR?expand=1"
+            fi
           fi
 
       - name: Fail the run (so an issue is opened) if a policy or the minutes were given up

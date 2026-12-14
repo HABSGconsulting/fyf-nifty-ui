@@ -148,3 +148,9 @@ class Prune(unittest.TestCase):
         d = {"a": [{"quote": "orderly adjustments"}, {"quote": "made up words that are not there"}]}
         n = mc.prune_quotes(d, "committed to orderly adjustments in the rupee")
         self.assertEqual(n, 1); self.assertEqual(d["a"][0]["quote"], "orderly adjustments"); self.assertEqual(d["a"][1]["quote"], "")
+
+
+class Quiet(Capture):
+    def test_quiet_day_writes_no_state_file(self):
+        self.run_day("2026-12-14", Fake({}))
+        self.assertFalse(os.path.exists(self.root + "/data/policy/state.json"))
