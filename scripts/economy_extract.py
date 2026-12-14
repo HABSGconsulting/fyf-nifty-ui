@@ -323,6 +323,10 @@ def run_discover(ids, key, models, session, dry):
             print(f"  {i}: sources already saved"); continue
         model, text, raw = ask(models, key, DISCOVER.format(today=date.today().isoformat(), what=TARGETS[i]["what"]))
         item = parse_model_json(text) if model else None
+        if not model:
+            print(f"  {i}: search call failed ({text[:160]})")
+        elif not item:
+            print(f"  {i}: search answered but gave no readable list")
         urls = []
         for u in (item or {}).get("urls", []):
             u = pib_url(u)
@@ -347,6 +351,84 @@ def free_keys():
     return [k for k in (os.environ.get("GEMINI_API_KEY_FREE_1", ""), os.environ.get("GEMINI_API_KEY_FREE_2", "")) if k]
 
 
+TEMPLATES = {   # addresses that follow a pattern; filled in for each wanted month (see template_urls)
+    "demat": ["https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/{Month}%20-{YYYY}.pdf",
+              "https://www.cdslindia.com/Downloads/Publications/Depository%20Statistics/Investor%20Archive/BO-Aggregate-{Month}-{YYYY}.csv"],
+    "sip": ["https://portal.amfiindia.com/spages/am{mon}{YYYY}repo.pdf"],
+    "forex": ["https://www.rbi.org.in/Scripts/BS_viewWssExtract.aspx?SelectedDate={LASTFRI}"],
+}
+LINK_WORDS = {"ca": "balance of payments"}   # for these, an index link is followed only if its text has these words
+PRID_STATE = os.path.join(os.path.dirname(OUT), "prid_scan.json")
+PRID_BATCH = 150        # release numbers probed per run (resumable)
+FOLLOW_MAX = 6          # newest links followed from each index page
+
+
+def page_links(session, url, words=None):
+    """Links on an index page that point at a PDF or a release page, in page order, same official domain only.
+    With `words`, only links whose visible text contains them."""
+    try:
+        r = session.get(url, timeout=45)
+    except Exception:
+        return []
+    if r.status_code != 200 or r.content[:4] == b"%PDF":
+        return []
+    from urllib.parse import urljoin
+    out = []
+    for h, label in re.findall(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', r.text, re.I | re.S):
+        u = urljoin(url, h.strip())
+        text = re.sub(r"<[^>]+>", " ", label).lower()
+        if words and words not in " ".join(text.split()):
+            continue
+        if domain_ok(u) and (u.lower().split("?")[0].endswith(".pdf") or "pressrelease" in u.lower() or "prid=" in u.lower()) and u not in out:
+            out.append(u)
+    return out
+
+
+def last_friday(period):
+    import calendar
+    y, m = int(period[:4]), int(period[5:])
+    d = calendar.monthrange(y, m)[1]
+    while date(y, m, d).weekday() != 4:
+        d -= 1
+    return f"{m:02d}/{d:02d}/{y}"
+
+
+def template_urls(i, periods):
+    urls = []
+    for p in periods:
+        for t in TEMPLATES.get(i, []):
+            urls.append(t.format(Month=MONTH_NAMES[int(p[5:]) - 1], mon=MONTH_NAMES[int(p[5:]) - 1][:3].lower(), YYYY=p[:4], LASTFRI=last_friday(p)))
+    return urls
+
+
+def scan_prids(session, known, dry=False):
+    """RBI release numbers only go up (about 600 a quarter). Starting after the highest one we know, probe a batch of numbers
+    and keep those whose page is a balance-of-payments release. Progress is saved so each run continues where the last stopped."""
+    base = "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid="
+    nums = [int(m.group(1)) for u in known for m in [re.search(r"prid=(\d+)", u, re.I)] if m]
+    try:
+        start = int(json.load(open(PRID_STATE)).get("next", 0))
+    except (OSError, ValueError):
+        start = 0
+    start = max(start, max(nums) + 1 if nums else 0)
+    if not start:
+        return []
+    found, last_real = [], start - 1
+    for n in range(start, start + PRID_BATCH):
+        try:
+            txt = page_text(session, base + str(n)) or ""
+        except Exception:
+            continue
+        if len(txt) > 1500:
+            last_real = n
+            if "balance of payments" in " ".join(txt.lower().split())[:3000]:
+                found.append(base + str(n))
+        time.sleep(0.2)
+    if not dry:
+        json.dump({"next": last_real + 1}, open(PRID_STATE, "w"))
+    print(f"  ca: probed release numbers {start}..{start + PRID_BATCH - 1}, found {len(found)} balance-of-payments release(s)")
+    return found
+
 def ask_free(models, keys, prompt):
     """Try each free key in turn; move to the next when one is out of quota or refused. Never prints a key."""
     last = "no free key set"
@@ -358,7 +440,7 @@ def ask_free(models, keys, prompt):
     return None, last, None
 
 
-def run_direct(ids, key, session, dry):
+def run_direct(ids, key, session, dry, latest=False):
     """Stage 2 (free model, no Search): fetch each saved page ourselves and have the model read the wanted months from it.
     Every figure still passes verify(): official domain, quote on the fetched page, number in the quote, exact period."""
     from gemini_models import models_for
@@ -371,17 +453,31 @@ def run_direct(ids, key, session, dry):
     rows, left = [], 0
     for i in ids:
         t = TARGETS[i]
-        want = [p for p in backfill_periods(i, date.today()) if p not in held_periods(i)]
+        if latest:                                              # monthly update: only the newest period, and only if we lack it
+            lp = months_back(date.today(), t.get("lag", 1))
+            want = [lp] if lp not in held_periods(i) else []
+        else:
+            want = [p for p in backfill_periods(i, date.today()) if p not in held_periods(i)]
         if not want:
             continue
         got = set()
-        for url in src.get(i, []):
+        urls = list(src.get(i, [])) + template_urls(i, want)
+        if i == "ca" and latest:
+            urls += scan_prids(session, src.get(i, []), dry)
+        seen = set(urls)
+        queue = list(urls)
+        followed = 0
+        for url in queue:
             try:
                 page = page_text(session, url)
             except Exception:
                 page = None
             if not page:
                 print(f"  {i}: could not fetch {url}"); continue
+            if followed < FOLLOW_MAX * 3 and url in src.get(i, []):       # an index page: also try its newest release links
+                for u in page_links(session, url, LINK_WORDS.get(i))[:FOLLOW_MAX]:
+                    if u not in seen:
+                        seen.add(u); queue.append(u); followed += 1
             need = [p for p in want if p not in got]
             if not need:
                 break
@@ -418,6 +514,10 @@ def main(argv=None):
     ids = [x for x in a if x in TARGETS] or list(TARGETS)
     backfill = "--backfill" in a
     key = os.environ.get("GEMINI_API_KEY_DATA", "")
+    free_only = "--latest" in a or (backfill and "--search" not in a and "--discover" not in a)
+    if free_only:                                              # these modes use only the free keys
+        s = requests.Session(); s.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"})
+        return run_direct(ids, key, s, dry, latest="--latest" in a)
     if not key:
         print("GEMINI_API_KEY_DATA is not set"); return 0
     from gemini_models import models_for, check_models
@@ -431,6 +531,8 @@ def main(argv=None):
     rows = []
     if "--discover" in a:
         return run_discover(ids, key, models, s, dry)
+    if "--latest" in a:                                        # monthly update on the free keys: saved pages, patterns and index links
+        return run_direct(ids, key, s, dry, latest=True)
     if backfill and "--search" not in a:                       # default: saved URLs + free reader, no Search
         return run_direct(ids, key, s, dry)
     if backfill:

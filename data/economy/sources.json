@@ -1,0 +1,41 @@
+{
+ "sip": [
+  "https://www.amfiindia.com/mutual-fund",
+  "https://www.amfiindia.com/research-information/amfi-monthly",
+  "https://www.amfiindia.com/research-information/amfi-data",
+  "https://portal.amfiindia.com/spages/amsep2026repo.pdf",
+  "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_September2026_554f6604b6.pdf",
+  "https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Mar_2026_1f0a1f5c48.pdf"
+ ],
+ "forex": [
+  "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/215T_HBIE310720263381697DEC8847C887856367E4BAE81A.PDF",
+  "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28894",
+  "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28864",
+  "https://www.rbi.org.in/scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2",
+  "https://www.rbi.org.in/scripts/WSSViewDetail.aspx?PARAM1=2&TYPE=Section",
+  "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24035",
+  "https://www.rbi.org.in/Scripts/BS_NSDPDisplay.aspx?param=2",
+  "https://www.rbi.org.in/Scripts/BS_viewWssExtract.aspx?SelectedDate=11/27/2026",
+  "https://rbi.org.in/scripts/WSSView.aspx?Id=28354"
+ ],
+ "demat": [
+  "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/June%20-2026.pdf",
+  "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/July%20-2026.pdf",
+  "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/August%20-2026.pdf",
+  "https://www.cdslindia.com/publications/periodicstats.aspx",
+  "https://www.cdslindia.com/downloads/Publications/Depository%20Statistics/Investor%20Archive/BO-Aggregate-June-2026.csv",
+  "https://nsdl.co.in/publications/nest.php/index.php/publications/downloadables/downloadables/pdf/NSDL_Newsletter_-The_Financial_Kaleidoscope-_October_2025.pdf",
+  "https://www.cdslindia.com/Publications/InvestorArchive.html",
+  "https://www.cdslindia.com/downloads/Publications/Periodic%20Stats/Depository%20Statistics%20-%20BO%20Aggregate.pdf"
+ ],
+ "ca": [
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64095",
+  "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63493",
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62890",
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62317",
+  "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24022",
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60727",
+  "https://www.rbi.org.in/scripts/SDDS_ViewDetails.aspx?Id=5&IndexTitle=Balance%20of%20Payment",
+  "https://m.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64095"
+ ]
+}

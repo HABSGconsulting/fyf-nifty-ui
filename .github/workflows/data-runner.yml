@@ -189,6 +189,8 @@ jobs:
           MOSPI_USERNAME: ${{ secrets.MOSPI_USERNAME }}
           MOSPI_PASS: ${{ secrets.MOSPI_PASS }}
           GEMINI_API_KEY_DATA: ${{ secrets.GEMINI_API_KEY_DATA }}
+          GEMINI_API_KEY_FREE_1: ${{ secrets.GEMINI_API_KEY_FREE_1 }}
+          GEMINI_API_KEY_FREE_2: ${{ secrets.GEMINI_API_KEY_FREE_2 }}
         run: |
           # MoSPI history changes monthly: refresh on Mondays, or whenever the files are missing
           if [ "$(date -u +%u)" = "1" ] || [ ! -f data/economy/cpi_allindia.csv ] || [ ! -f data/economy/cpi2024_allindia.csv ]; then
@@ -202,6 +204,7 @@ jobs:
           python scripts/economy_feeds.py amfi --months 3 || true
           python scripts/economy_bonds.py || true
           python scripts/economy_feeds.py rbi || true
+          python scripts/economy_extract.py --latest || true   # free keys: saved pages, date-pattern PDFs, newest index links
           python scripts/economy_extract.py || true
           python scripts/economy_data.py
           python scripts/build_catalog.py
