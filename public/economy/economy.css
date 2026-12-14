@@ -62,3 +62,30 @@ a.econ-method-btn{display:inline-block;text-decoration:none}.econ-pdf{margin:6px
 .econ-spark:empty{display:none}.econ-card:not(.has-data) .econ-val{min-height:0}
 
 .econ-card[hidden],.econ-sec[hidden],.econ-jump a[hidden]{display:none!important}
+
+/* How the pieces connect */
+.econ-lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin-top:12px}
+.econ-lpanel{background:var(--fyf-card,#fff);border:1px solid var(--fyf-line,#e5e0d6);border-radius:14px;padding:16px 16px 12px;min-width:0}
+.econ-lpanel h3{margin:0 0 8px;font-size:1.05rem}
+.econ-lidea,.econ-lread,.econ-lstat{margin:8px 0;line-height:1.5;font-size:.93rem}
+.econ-lstat{font-weight:600}
+.econ-ch{width:100%;height:auto;display:block;margin-top:6px}
+.econ-grid-ln{stroke:var(--fyf-line,#e5e0d6);stroke-width:1}
+.econ-zero-ln{stroke:var(--fyf-muted,#888);stroke-width:1;stroke-dasharray:4 3}
+.econ-ax{font-size:10px;fill:var(--fyf-muted,#777)}
+.econ-leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.82rem;margin:4px 0 2px}
+.econ-leg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.econ-lguides{list-style:none;padding:0;margin:8px 0 0;font-size:.9rem}
+.econ-lguides li{margin:4px 0}
+.econ-mx-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.econ-mx{border-collapse:collapse;font-size:.8rem;min-width:560px;width:100%}
+.econ-mx caption{text-align:left;font-size:.82rem;color:var(--fyf-muted,#777);padding:4px 0}
+.econ-mx th,.econ-mx td{padding:5px 6px;text-align:center;border:1px solid var(--fyf-line,#e5e0d6)}
+.econ-mx th[scope=row]{text-align:left;white-space:nowrap}
+.econ-lnote{font-size:.85rem;color:var(--fyf-muted,#777);margin:12px 0 0}
+.econ-sec[hidden]{display:none!important}
+@media (max-width:640px){.econ-ax{font-size:18px}}
+
+/* PDF button in the header, same look as the terminal's header buttons */
+.econ-hdr-btn{appearance:none;border:1px solid var(--fyf-line,#e5e0d6);background:var(--fyf-soft,#f3efe6);color:var(--fyf-ink,#122b25);font-family:inherit;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.econ-hdr-btn:hover{border-color:var(--fyf-teal,#0f766e)}

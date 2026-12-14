@@ -203,3 +203,35 @@ class TestGateAndMissing(unittest.TestCase):
         self.assertIn("- sip:", txt)
         self.assertNotIn("- a:", txt)
         self.assertIn("Not available yet: 1", txt)
+
+
+class TestLinks(unittest.TestCase):
+    def test_corr_and_changes(self):
+        import economy_links as el
+        x = {str(i): float(i) for i in range(40)}
+        self.assertEqual(el.corr(x, x)[0], 1.0)
+        self.assertEqual(el.corr(x, {k: -v for k, v in x.items()})[0], -1.0)
+        self.assertEqual(el.corr({"a": 1.0}, {"a": 2.0}), (None, 0))
+
+    def test_rebase_starts_at_100_and_skips_gaps(self):
+        import economy_links as el
+        self.assertEqual(el.rebase({"2020-01": 50.0, "2020-03": 100.0}, ["2020-01", "2020-02", "2020-03"]), [100.0, None, 200.0])
+
+    def test_text_exists_in_both_languages_for_every_panel_and_guides_exist(self):
+        import economy_links as el, json
+        cfg = json.load(open(os.path.join(el.ROOT, "config", "economy_links.json"), encoding="utf-8"))
+        for pid in cfg["en"]["panels"]:
+            for k in ("title", "idea", "read"):
+                self.assertTrue(cfg["hi"]["panels"][pid][k], (pid, k))
+        for lang in ("en", "hi"):
+            for k in cfg["en"]["labels"]:
+                self.assertIn(k, cfg[lang]["labels"])
+            for k in cfg["en"]["ui"]:
+                self.assertIn(k, cfg[lang]["ui"])
+        be.links_text("en", be.guide_titles("en"), "/guides/")
+
+    def test_no_forbidden_words_in_section_text(self):
+        import economy_links as el
+        raw = open(os.path.join(el.ROOT, "config", "economy_links.json"), encoding="utf-8").read().lower()
+        for w in ("bullish", "bearish", "aggressive", "overheated", "cheap", "expensive", "sentiment", "signal", "buy ", "sell "):
+            self.assertNotIn(w, raw, w)

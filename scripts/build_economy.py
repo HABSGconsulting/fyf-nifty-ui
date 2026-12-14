@@ -15,6 +15,7 @@ import html, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REG = os.path.join(ROOT, "config", "economy_indicators.json")
 REG_HI = os.path.join(ROOT, "config", "economy_indicators.hi.json")
+LINKS = os.path.join(ROOT, "config", "economy_links.json")
 GUIDES = os.path.join(ROOT, "content", "guides")
 START, END = "<!-- ECON:START -->", "<!-- ECON:END -->"
 e = html.escape
@@ -126,6 +127,22 @@ def content_json(reg, titles, T, gp):
             "method": {"guides": glinks(library["guides"]), "sources": srcs}}
 
 
+def links_text(lang, titles, gp):
+    """Text for the 'How the pieces connect' section, with guide links resolved. Fails loudly on a guide that does not exist."""
+    allcfg = json.load(open(LINKS, encoding="utf-8"))
+    cfg, en = allcfg[lang], allcfg["en"]                       # guide lists live in the English block and are shared
+    for k, p in cfg["panels"].items():
+        p["guides"] = en["panels"][k].get("guides", [])
+    cfg["matrix"]["guides"] = en["matrix"].get("guides", [])
+    wanted = {g for p in cfg["panels"].values() for g in p.get("guides", [])} | set(cfg["matrix"].get("guides", []))
+    missing = wanted - set(titles)
+    if missing:
+        raise SystemExit(f"Connections section points to guides that do not exist ({lang}): {sorted(missing)}")
+    for p in list(cfg["panels"].values()) + [cfg["matrix"]]:
+        p["guides"] = [{"href": f"{gp}{g}/", "title": titles[g]} for g in p.get("guides", [])]
+    return cfg
+
+
 def render(reg, titles, hi=None, lang="en"):
     gp = LANGS[lang]["gp"]
     if lang == "hi":
@@ -137,9 +154,11 @@ def render(reg, titles, hi=None, lang="en"):
     if lang == "hi":
         check_complete(reg, hi)
     T = Text(reg, hi, lang)
+    L = links_text(lang, titles, gp)
     shown = [s for s in reg["sections"] if s["id"] not in ("library",)]
     out = ['<div class="econ-bar"><nav class="econ-jump" aria-label="{}">'.format(e(T.ui["jump"])) +
-           "".join(f'<a href="#sec-{s["id"]}">{e(T.sec(s, "title"))}</a>' for s in shown if s["id"] != "snapshot") + "</nav>"
+           "".join(f'<a href="#sec-{s["id"]}">{e(T.sec(s, "title"))}</a>' for s in shown if s["id"] != "snapshot") +
+           f'<a href="#sec-links" id="econLinksJump" hidden>{e(L["title"])}</a></nav>'
            f'<button type="button" class="econ-method-btn" id="econMethodBtn">{e(T.ui["method_btn"])}</button></div>']
     for s in shown:
         cue = (f'<button type="button" class="econ-sec-cue" data-sec="{s["id"]}">{e(T.ui["sec_cue"])}</button>'
@@ -154,6 +173,8 @@ def render(reg, titles, hi=None, lang="en"):
         if s.get("indicators"):
             out.append('<div class="econ-grid">' + "".join(card(k, T) for k in s["indicators"]) + "</div>")
         out.append("</section>")
+    out.append(f'<section class="econ-sec econ-links" id="sec-links" hidden><div class="econ-sec-head"><h2>{e(L["title"])}</h2></div>'
+               f'<p class="econ-blurb">{e(L["blurb"])}</p><div id="econLinksBody"></div></section>')
     out.append(f'<p class="econ-note">{T.ui["note"]}</p><p class="econ-asof" id="econAsOf" hidden></p>')
     out.append('<div class="econ-backdrop" id="econBackdrop" hidden></div>'
                '<aside class="econ-drawer" id="econDrawer" aria-hidden="true" aria-labelledby="econDrawerTitle">'
@@ -162,6 +183,7 @@ def render(reg, titles, hi=None, lang="en"):
                '<div class="econ-drawer-body" id="econDrawerBody"></div></aside>')
     payload = json.dumps(content_json(reg, titles, T, gp), ensure_ascii=False).replace("</", "<\\/")
     out.append(f'<script type="application/json" id="econContent">{payload}</script>')
+    out.append('<script type="application/json" id="econLinksText">' + json.dumps(L, ensure_ascii=False).replace("</", "<\\/") + "</script>")
     return "\n".join(out)
 
 
