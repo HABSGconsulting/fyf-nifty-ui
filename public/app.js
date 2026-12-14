@@ -339,7 +339,7 @@
       var gv = minV + ((maxV - minV) * g) / 4;
       var gy = yPos(gv);
       parts.push('<line x1="' + m.l + '" y1="' + gy.toFixed(1) + '" x2="' + (W - m.r) + '" y2="' + gy.toFixed(1) + '" stroke="var(--border)" stroke-width="1"/>');
-      parts.push('<text x="' + (m.l - 8) + '" y="' + (gy + 4).toFixed(1) + '" text-anchor="end" fill="var(--muted)" font-family="var(--mono)" font-size="11">' + fmtNum(gv, 0) + '</text>');
+      parts.push('<text x="' + (m.l - 8) + '" y="' + (gy + 4).toFixed(1) + '" text-anchor="end" fill="var(--muted)" font-family="var(--mono)" font-size="12.5">' + fmtNum(gv, 0) + '</text>');
     }
 
     // Clean weekend-only bands (Sat-Sun) + mid-week NSE holiday diamond pins on bottom axis
@@ -367,7 +367,7 @@
       // 2-row staggered X-axis in 90D mode so dates never overlap
       if (i % tickStep === 0 || i === days.length - 1) {
         var rowY = is90 ? ((tickCount % 2 === 0) ? (m.t + ph + 16) : (m.t + ph + 32)) : (H - 12);
-        parts.push('<text x="' + cx.toFixed(1) + '" y="' + rowY + '" text-anchor="middle" fill="var(--muted)" font-family="var(--mono)" font-size="10.2">' + fmtDateShort(d.date) + '</text>');
+        parts.push('<text x="' + cx.toFixed(1) + '" y="' + rowY + '" text-anchor="middle" fill="var(--muted)" font-family="var(--mono)" font-size="12">' + fmtDateShort(d.date) + '</text>');
         tickCount++;
       }
     });
@@ -437,7 +437,7 @@
       [0, ddFloor / 2, ddFloor].forEach(function (gv) {
         var gy = ddY(gv);
         dParts.push('<line x1="' + dm.l + '" y1="' + gy.toFixed(1) + '" x2="' + (W - dm.r) + '" y2="' + gy.toFixed(1) + '" stroke="var(--border)" stroke-width="1"/>');
-        dParts.push('<text x="' + (dm.l - 8) + '" y="' + (gy + 3.5).toFixed(1) + '" text-anchor="end" fill="var(--muted)" font-family="var(--mono)" font-size="10">' + gv.toFixed(1) + '%</text>');
+        dParts.push('<text x="' + (dm.l - 8) + '" y="' + (gy + 3.5).toFixed(1) + '" text-anchor="end" fill="var(--muted)" font-family="var(--mono)" font-size="12">' + gv.toFixed(1) + '%</text>');
       });
       if (ddPts.length > 1) {
         var lineStr = ddPts.map(function (p) { return p.x.toFixed(1) + "," + ddY(p.dd).toFixed(1); }).join(" ");
