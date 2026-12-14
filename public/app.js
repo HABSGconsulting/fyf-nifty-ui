@@ -1077,14 +1077,9 @@
   });
 
   if ($("btnExportCsv")) $("btnExportCsv").addEventListener("click", exportHistoryCsv);
-  if ($("btnPrintPdf")) $("btnPrintPdf").addEventListener("click", function () {
-    // The booklet is built after each trading day (one topic per page). If it is not there yet, fall back to the browser print dialogue.
-    var url = "https://github.com/HABSGconsulting/fyf-nifty-ui/releases/download/booklet-latest/fyf-market-booklet.pdf";
-    var a = document.createElement("a"); a.href = url; a.rel = "noopener"; a.download = "FYF-NIFTY-Market-Booklet.pdf"; document.body.appendChild(a); a.click(); a.remove();
-  });
-  if ($("btnWeeklyPdf")) $("btnWeeklyPdf").addEventListener("click", function () {
-    var a = document.createElement("a"); a.href = "https://github.com/HABSGconsulting/fyf-nifty-ui/releases/download/booklet-latest/fyf-weekly-review.pdf"; a.rel = "noopener"; a.download = "FYF-NIFTY-Weekly-Review.pdf"; document.body.appendChild(a); a.click(); a.remove();
-  });
+  // PDF reports are for signed-in members: the buttons ask FYF.auth (public/fyf-ui/fyf-auth.js) to check the session first.
+  function gatedPdf(id, name) { if ($(id)) $(id).addEventListener("click", function () { if (window.FYF && FYF.auth) FYF.auth.download(name); }); }
+  gatedPdf("btnPrintPdf", "market"); gatedPdf("btnWeeklyPdf", "weekly");
   $("btnDrawerClose").addEventListener("click", closeDrawer);
   $("drawerBackdrop").addEventListener("click", closeDrawer);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });

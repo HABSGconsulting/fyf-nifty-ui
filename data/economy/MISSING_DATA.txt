@@ -1,0 +1,20 @@
+FYF ECONOMY PAGE: DATA STATUS (written by scripts/economy_data.py on every run; do not edit by hand)
+Generated: 2026-12-14T06:43:41Z
+Wanted: 29   Showing: 25   Not available yet: 4   Showing but stale: 0
+
+NOT AVAILABLE YET (hidden on the page; each appears automatically once its figure is stored):
+- credit: Credit spread (AAA − G-sec) [feed: pending]
+    Corporate-bond (AAA) spread: no free, verifiable public source found yet.
+    Source: FBIL https://www.fbil.org.in/
+- ca: Current account balance [feed: extracted]
+    Current account balance: needs the RBI balance-of-payments release (Data Backfill, or the daily release-number scan).
+    Source: RBI balance of payments https://www.rbi.org.in/
+- sip: Monthly SIP inflow [feed: extracted]
+    Monthly SIP inflow: needs the AMFI monthly report read by the free-key reader (Data Backfill, official_history).
+    Source: AMFI monthly data https://www.amfiindia.com/
+- demat: Demat accounts [feed: extracted]
+    Demat accounts: needs the CDSL/NSDL monthly statistics read by the free-key reader (Data Backfill, official_history).
+    Source: NSDL and CDSL https://www.cdslindia.com/
+
+SHOWING BUT STALE (the newest figure is older than expected):
+- none

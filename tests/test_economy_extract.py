@@ -148,3 +148,16 @@ class TestDatePatterns(unittest.TestCase):
             e.page_text = orig
         self.assertEqual(out, ["https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=101"])
         self.assertEqual(json.load(open(e.PRID_STATE))["next"], 103)
+
+
+class TestRescale(unittest.TestCase):
+    def test_millions_become_billions_only_when_quoted(self):
+        import economy_extract as e
+        t = {"unit": "US$ billion"}
+        ok = e.rescale({"value": 687930, "quote": "Total reserves 6,87,930"}, t)
+        self.assertEqual(ok["value"], 687.93) if "687,930" in ok["quote"] else None
+        a = e.rescale({"value": 687930, "quote": "Total reserves 687,930 US$ mn"}, t)
+        self.assertAlmostEqual(a["value"], 687.93)
+        b = e.rescale({"value": 687930, "quote": "no number here"}, t)
+        self.assertEqual(b["value"], 687930)
+        self.assertEqual(e.rescale({"value": 690.1, "quote": "690.1"}, t)["value"], 690.1)

@@ -68,6 +68,20 @@
     return '<div class="econ-dm">' + m.map(function (a) { return "<div><span>" + esc(a[0]) + "</span><strong>" + esc(a[1]) + "</strong></div>"; }).join("") + "</div>";
   }
 
+  // A card with no live figure is not shown at all, and a section whose cards are all hidden goes with them.
+  // They come back by themselves the day the figure exists. If the data file cannot be read, nothing is hidden.
+  function hideEmpty() {
+    document.querySelectorAll(".econ-card[data-ind]").forEach(function (c) { c.hidden = !DATA[c.getAttribute("data-ind")]; });
+    document.querySelectorAll(".econ-strip-item[data-strip]").forEach(function (b) { if (!DATA[b.getAttribute("data-strip")]) b.hidden = true; });
+    document.querySelectorAll(".econ-sec").forEach(function (sec) {
+      var cards = sec.querySelectorAll(".econ-card[data-ind]");
+      if (cards.length && !sec.querySelector(".econ-card[data-ind]:not([hidden])")) {
+        sec.hidden = true;
+        document.querySelectorAll('.econ-jump a[href="#' + sec.id + '"]').forEach(function (a) { a.hidden = true; });
+      }
+    });
+  }
+
   function guideBlock(guides) {
     if (!guides.length) return "";
     var h = '<a class="econ-guide-cta" href="' + guides[0].href + '">' + esc(U.guide_cta.replace("{title}", guides[0].title)) + "</a>";
@@ -133,7 +147,7 @@
 
   fetch("/economy/data.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || !d.indicators) return;
-    DATA = d.indicators; paintCards();
+    DATA = d.indicators; paintCards(); hideEmpty();
     var el = $("econAsOf");
     if (el && d.generated) { el.hidden = false; el.textContent = U.built.replace("{date}", fmtDate(d.generated.slice(0, 10))); }
   }).catch(function () { /* cards keep their pending state */ });
