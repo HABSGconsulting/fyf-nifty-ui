@@ -147,7 +147,7 @@
 
   fetch("/economy/data.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || !d.indicators) return;
-    DATA = d.indicators; paintCards(); hideEmpty();
+    DATA = d.indicators; paintCards(); hideEmpty(); placeConns();
     var el = $("econAsOf");
     if (el && d.generated) { el.hidden = false; el.textContent = U.built.replace("{date}", fmtDate(d.generated.slice(0, 10))); }
   }).catch(function () { /* cards keep their pending state */ });
@@ -179,7 +179,7 @@
     });
     svg += "</svg>";
     var leg = '<div class="econ-leg">' + P.series.map(function (sr, k) { return '<span><i style="background:' + LCOL[k] + '"></i>' + esc(L.labels[sr.key] || sr.key) + "</span>"; }).join("") + "</div>";
-    return svg + leg;
+    return '<div class="econ-chwrap">' + svg + leg + "</div>";
   }
   function monthLabel(m, L) { return L.ui.months[+m.slice(5) - 1] + " " + m.slice(0, 4); }
   function corrWord(r, ui) { var a = Math.abs(r); return r >= 0.6 ? ui.w_pp : r >= 0.25 ? ui.w_p : r > -0.25 ? ui.w_0 : r > -0.6 ? ui.w_n : ui.w_nn; }
@@ -207,8 +207,8 @@
       M.keys.map(function (k) { return "<th scope=\"col\">" + esc(L.keys[k]) + "</th>"; }).join("") + "</tr></thead><tbody>";
     M.cells.forEach(function (row, i) {
       h += '<tr><th scope="row">' + esc(L.keys[M.keys[i]]) + "</th>" + row.map(function (v, j) {
-        var a = v === null ? 0 : Math.abs(v), bg = i === j ? "transparent" : (v >= 0 ? "rgba(15,118,110," : "rgba(180,83,9,") + (a * 0.55).toFixed(2) + ")";
-        return '<td style="background:' + bg + '">' + (v === null ? "–" : (i === j ? "1" : (v > 0 ? "+" : "") + v.toFixed(2))) + "</td>";
+        var a = v === null ? 0 : Math.abs(v), bg = i === j ? "#f3efe6" : (v >= 0 ? "rgba(15,118,110," : "rgba(180,83,9,") + (a * 0.55).toFixed(2) + ")";
+        return '<td class="' + (i === j ? "mx-d" : (a >= 0.5 ? "mx-s" : "")) + '" style="background:' + bg + '">' + (v === null ? "–" : (i === j ? "·" : (v > 0 ? "+" : "") + v.toFixed(2))) + "</td>";
       }).join("") + "</tr>";
     });
     return h + '</tbody></table></div><p class="econ-lread">' + esc(m.caution) + "</p>" + guidesHtml(m.guides, L) + "</article>";
@@ -221,6 +221,14 @@
       '<details class="econ-ldet"><summary>' + esc(L.ui.idea) + " / " + esc(L.ui.read) + "</summary>" +
       '<p class="econ-lidea"><b>' + esc(L.ui.idea) + ":</b> " + esc(T.idea) + '</p><p class="econ-lread"><b>' + esc(L.ui.read) + ":</b> " + esc(T.read) + "</p>" + guidesHtml(T.guides, L) + "</details>";
   }
+  var CONNS = [];
+  function placeConns() {
+    CONNS.forEach(function (x) {
+      var vis = Array.prototype.filter.call(x.grid.children, function (c) { return c.classList.contains("econ-card") && !c.hidden; });
+      var ref = vis[4] || null;               // four small boxes, then the chart, then the rest
+      if (ref) x.grid.insertBefore(x.conn, ref); else x.grid.appendChild(x.conn);
+    });
+  }
   function paintLinks() {
     var tx = document.getElementById("econLinksText"), body = $("econLinksBody");
     if (!tx || !body) return;
@@ -232,8 +240,8 @@
       Object.keys(homes).forEach(function (sid) {
         var sec = $("sec-" + sid), grid = sec && sec.querySelector(".econ-grid");
         if (!grid) return;
-        var list = homes[sid], split = document.createElement("div"), conn = document.createElement("div");
-        split.className = "econ-split"; conn.className = "econ-conn";
+        var list = homes[sid], conn = document.createElement("div");
+        conn.className = "econ-conn";
         var tabs = list.length > 1 ? '<div class="econ-tabs" role="tablist">' + list.map(function (x, i) { return '<button type="button" role="tab" class="econ-tab" aria-selected="' + (i === 0) + '" data-tab="' + i + '">' + esc(x[1].title) + "</button>"; }).join("") + "</div>" : "";
         conn.innerHTML = tabs + list.map(function (x, i) { return '<div class="econ-lpanel" data-pane="' + i + '"' + (i ? " hidden" : "") + ">" + panelHtml(x[0], x[1], L) + "</div>"; }).join("");
         conn.addEventListener("click", function (ev) {
@@ -241,8 +249,9 @@
           conn.querySelectorAll(".econ-tab").forEach(function (b) { b.setAttribute("aria-selected", String(b === t)); });
           conn.querySelectorAll(".econ-lpanel").forEach(function (pn) { pn.hidden = pn.getAttribute("data-pane") !== t.getAttribute("data-tab"); });
         });
-        grid.parentNode.insertBefore(split, grid); split.appendChild(grid); split.appendChild(conn);
+        CONNS.push({ grid: grid, conn: conn });
       });
+      placeConns();
       if (d.matrix) {
         body.innerHTML = matrixHtml(d.matrix, L) + '<p class="econ-lnote">' + esc(L.ui.note) + "</p>";
         $("sec-links").hidden = false;
