@@ -139,3 +139,10 @@ class Trim(unittest.TestCase):
         d = {"watch": [{"quote": " ".join(f"w{i}" for i in range(30))}], "topics": {"a": {"points": [{"quote": "short one"}]}}}
         mc.trim_quotes(d)
         self.assertEqual(len(d["watch"][0]["quote"].split()), 15); self.assertEqual(d["topics"]["a"]["points"][0]["quote"], "short one")
+
+
+class Prune(unittest.TestCase):
+    def test_unverifiable_quotes_are_blanked_not_fatal(self):
+        d = {"a": [{"quote": "orderly adjustments"}, {"quote": "made up words that are not there"}]}
+        n = mc.prune_quotes(d, "committed to orderly adjustments in the rupee")
+        self.assertEqual(n, 1); self.assertEqual(d["a"][0]["quote"], "orderly adjustments"); self.assertEqual(d["a"][1]["quote"], "")

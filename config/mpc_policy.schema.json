@@ -125,6 +125,7 @@
         "method": {"type": "string", "enum": ["manual", "gemini"]},
         "model": {"type": "string"},
         "generated_at": {"type": "string"},
+        "quotes_dropped": {"type": "integer", "minimum": 0, "description": "Quotes the model gave that were not word for word in the source and were removed."},
         "quotes_verified": {"type": "boolean", "description": "True once every quote has been found word for word in the stored source text."},
         "review": {"type": "string", "enum": ["draft", "reviewed"]}
       }

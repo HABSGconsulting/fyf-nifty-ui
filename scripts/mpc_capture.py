@@ -212,6 +212,21 @@ def trim_quotes(x, n=15):
             trim_quotes(v, n)
 
 
+def prune_quotes(x, source_text):
+    """Blank any quote that is not word for word in the RBI text (a quote is optional; the sentence next to it still stands). Returns how many were dropped."""
+    dropped = 0
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k == "quote" and isinstance(v, str) and v and mpc_policy.norm(v) not in mpc_policy.norm(source_text):
+                x[k] = ""; dropped += 1
+            else:
+                dropped += prune_quotes(v, source_text)
+    elif isinstance(x, list):
+        for v in x:
+            dropped += prune_quotes(v, source_text)
+    return dropped
+
+
 def finalise(obj, meeting, nxt, prev, texts, model, today):
     """Overwrite everything the program knows for certain, so the model cannot get it wrong."""
     d = obj["policy"]
@@ -270,6 +285,9 @@ def run_policy(D, today, fetch, root=ROOT, ask=None, dry=False):
                 return "failed", f"Gemini unavailable ({out[:100]}); will try again on the next run"
             continue
         d = finalise(obj, meeting, nxt, prev, found, model, today)
+        d["provenance"]["quotes_dropped"] = prune_quotes(d, source_text)
+        if d["provenance"]["quotes_dropped"]:
+            print(f"  note: {d['provenance']['quotes_dropped']} quote(s) were not word for word in the RBI text and were removed")
         problems = mpc_policy.check(d, prev, source_text)
         fu = obj.get("prev_followup") or []
         bad_fu = [p for p, t in mpc_policy.texts(fu) if mpc_policy.BANNED.search(t) or mpc_policy.NOT_COND.search(t)]
