@@ -301,6 +301,14 @@ def make_fetch():
 def main(argv, fetch=None, root=ROOT, ask=None):
     today = date.fromisoformat(argv[argv.index("--today") + 1]) if "--today" in argv else datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=5, minutes=30))).date()
     dry = "--dry" in argv
+    if "--rehearse" in argv:                                   # safe live test: run the whole pipeline for a past decision, store nothing
+        D = argv[argv.index("--rehearse") + 1]
+        if not any(m["decision"] == D for m in decisions(root)):
+            print(f"rehearse: {D} is not a decision day in the calendar"); return 1
+        fetch = fetch or make_fetch()
+        status, msg = run_policy(D, date.fromisoformat(D), fetch, root, ask, True)
+        print(f"mpc capture REHEARSAL {D}: {status}: {msg}")
+        return 0 if status == "stored" else 1
     st = jload(paths(root)["state"], {})
     changed, lines = False, []
     todo = due(today, root)
