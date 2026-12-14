@@ -634,10 +634,13 @@ html, body {
 html, body { overflow-x: hidden; }
 img, svg { max-width: 100%; }
 .tm-explore-dd ul { max-width: calc(100vw - 24px); max-height: 70vh; overflow-y: auto; }
-@media (max-width: 1100px) {
+@media (max-width: 1360px) {
   .tm-header-bar { flex-wrap: wrap; row-gap: 8px; padding-top: 8px; padding-bottom: 8px; }
   .tm-header-actions { width: 100%; flex-wrap: wrap; gap: 8px; }
   .tm-updated-pill { flex: 1 1 100%; order: 9; }
+  .tm-explore-dd ul { left: 0; right: auto; }   /* the button now starts at the left edge, so open rightwards */
+}
+@media (max-width: 1100px) {
   .tm-explore-dd ul { position: fixed; left: 12px; right: 12px; top: auto; margin-top: 8px; min-width: 0; }
 }
 @media (max-width: 760px) {

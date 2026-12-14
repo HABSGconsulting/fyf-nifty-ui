@@ -336,3 +336,17 @@ footer.fyf-footer, .fyf-footer {
   .fyf-wa-qr { padding: 3px 8px 3px 4px; }
   .fyf-wa-qr img { width: 30px; height: 30px; }
 }
+
+/* ---- Header on tablet and phone: nothing may run off the screen ----
+ * The page headers set flex-wrap:nowrap inline, so these rules use !important to win. */
+@media (max-width: 1100px) {
+  .fyf-bar { flex-wrap: wrap !important; row-gap: 8px; padding-top: 8px; padding-bottom: 8px; }
+  .fyf-bar > div { flex-wrap: wrap !important; width: 100%; row-gap: 8px; justify-content: space-between; }
+  .fyf-bar nav { flex: 1 1 100%; }
+  .fyf-bar .fyf-nav { flex-wrap: wrap !important; }
+}
+@media (max-width: 760px) {
+  .fyf-brand { font-size: 1.1rem; }
+  .fyf-brand > span { white-space: nowrap; }
+  .fyf-nav a { padding: 7px 9px; font-size: 14px; }
+}
