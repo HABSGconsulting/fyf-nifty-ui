@@ -36,7 +36,7 @@ UI_EN = {
     "method_p2": "Cards without a number are waiting for an automatic feed; their explanations and guides work now. Figures can be revised, and every card shows its own as-of date.",
     "method_guides": "Guides on reading data", "method_sources": "Sources",
     "sec_cue": "Read insight →", "sec_what": "What this section covers",
-    "asof_prefix": "As of", "c1m": "1M", "c1y": "1Y", "stale": "Older than expected for a daily series",
+    "asof_prefix": "As of", "c1m": "1M", "c1y": "1Y", "stale": "Older than expected; a newer release is awaited",
     "verify": "Awaiting verification against the RBI press release", "nochg": "No change at the last meeting", "pp": " pp",
     "built": "Data file built {date}. Each card shows its own as-of date.",
     "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],

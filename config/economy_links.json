@@ -1,8 +1,8 @@
 {
  "_readme": "Text for the 'How the pieces connect' section of the Economy page. Descriptive only: how series moved in the past, never a forecast. Hindi must pass the Hindi vetting checker. Numbers come from public/economy/links.json (scripts/economy_links.py).",
  "en": {
-  "title": "How the pieces connect",
-  "blurb": "A single number says little. These charts set related series side by side over the years we hold, with the idea that links them. They describe how the data moved in the past. They do not say what will happen next.",
+  "title": "Who moves with whom",
+  "blurb": "The charts for each topic sit beside its numbers above. This table puts the main series side by side: how their monthly changes lined up over five years. It describes the past and does not forecast.",
   "ui": {
    "idea": "The idea",
    "read": "How to read it",
@@ -31,7 +31,7 @@
     "Dec"
    ],
    "right_axis": "right axis",
-   "table_h": "Who moves with whom",
+   "table_h": "Monthly changes lined up",
    "table_unit": "Monthly changes, {from} to {to}",
    "note": "Education, not advice. Charts use official and market data held in this repository; a window of years is a sample, not a rule."
   },
@@ -156,8 +156,8 @@
   }
  },
  "hi": {
-  "title": "आँकड़े आपस में कैसे जुड़ते हैं",
-  "blurb": "अकेली संख्या से बहुत कम पता चलता है। इन आलेखों में संबंधित श्रृंखलाओं को हमारे पास उपलब्ध वर्षों में साथ-साथ रखा गया है, और उनके बीच की कड़ी का विचार भी दिया गया है। ये बीते समय में आँकड़ों की चाल बताते हैं। आगे क्या होगा, यह नहीं बताते।",
+  "title": "कौन किसके साथ चलता है",
+  "blurb": "हर विषय के आलेख ऊपर उसकी संख्याओं के साथ रखे हैं। यह सारणी मुख्य श्रृंखलाओं को साथ-साथ रखती है: पाँच वर्षों में उनके मासिक बदलाव कैसे मेल खाए। यह बीते समय का वर्णन है, आगे का अनुमान नहीं।",
   "ui": {
    "idea": "मूल विचार",
    "read": "इसे कैसे पढ़ें",
@@ -186,7 +186,7 @@
     "दिस"
    ],
    "right_axis": "दायाँ अक्ष",
-   "table_h": "कौन किसके साथ चलता है",
+   "table_h": "मासिक बदलावों का मेल",
    "table_unit": "मासिक बदलाव, {from} से {to}",
    "note": "यह शिक्षा के लिए है, परामर्श नहीं। आलेखों में इस भंडार में रखे सरकारी और बाजार के आँकड़े हैं। वर्षों की कोई अवधि एक नमूना है, नियम नहीं।"
   },

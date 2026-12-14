@@ -659,3 +659,6 @@ img, svg { max-width: 100%; }
 .dp-fwd { display: grid; grid-template-columns: 1fr; gap: 14px; }
 .dp-fwd-t { overflow-x: auto; }
 .dp-fwd-c .fp-svg { width: 100%; max-width: none; }
+
+/* Wider column on large screens (the terminal was 1240px at any size) */
+@media (min-width: 1600px) { .tm-wrap { width: min(1360px, calc(100% - 32px)); } }

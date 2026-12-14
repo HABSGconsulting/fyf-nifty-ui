@@ -89,3 +89,22 @@ a.econ-method-btn{display:inline-block;text-decoration:none}.econ-pdf{margin:6px
 /* PDF button in the header, same look as the terminal's header buttons */
 .econ-hdr-btn{appearance:none;border:1px solid var(--fyf-line,#e5e0d6);background:var(--fyf-soft,#f3efe6);color:var(--fyf-ink,#122b25);font-family:inherit;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
 .econ-hdr-btn:hover{border-color:var(--fyf-teal,#0f766e)}
+
+/* Cards on the left, the linked chart on the right */
+:root{--econ-max:1240px}
+@media (min-width:1600px){:root{--econ-max:1360px}}
+main > article.duck-prose{max-width:var(--econ-max)}
+main > article.duck-prose > h1,main > article.duck-prose > p:not(.econ-note):not(.econ-asof){max-width:900px}
+.fyf-header .fyf-wrap,.fyf-strip .fyf-wrap{max-width:var(--econ-max)}
+.econ-split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px;align-items:start}
+.econ-split > .econ-grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.econ-conn{min-width:0}
+.econ-conn .econ-lpanel{margin:0}
+.econ-conn .econ-lpanel[hidden]{display:none}
+.econ-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.econ-tab{appearance:none;border:1px solid var(--fyf-line,#e5e0d6);background:var(--fyf-soft,#f3efe6);color:var(--fyf-ink,#122b25);font:inherit;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer}
+.econ-tab[aria-selected=true]{background:#0f766e;border-color:#0f766e;color:#fff}
+.econ-ldet{margin-top:6px;font-size:.9rem}
+.econ-ldet summary{cursor:pointer;font-weight:600;color:#0f766e;padding:4px 0}
+@media (max-width:900px){.econ-split{grid-template-columns:minmax(0,1fr)}.econ-split > .econ-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+.econ-cue{white-space:nowrap}.econ-kick{min-width:0}
