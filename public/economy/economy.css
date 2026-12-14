@@ -60,3 +60,5 @@ a.econ-method-btn{display:inline-block;text-decoration:none}.econ-pdf{margin:6px
 .econ-boundary{background:#F4EFE6;border:1px solid #E4DDD0;border-radius:8px;padding:10px 13px;font-size:12px;color:#5B6E68}
 @media print{.econ-drawer,.econ-backdrop,.econ-cue,.econ-sec-cue,.econ-method-btn{display:none!important}}
 .econ-spark:empty{display:none}.econ-card:not(.has-data) .econ-val{min-height:0}
+
+.econ-card[hidden],.econ-sec[hidden],.econ-jump a[hidden]{display:none!important}

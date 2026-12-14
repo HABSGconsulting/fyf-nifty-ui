@@ -436,11 +436,49 @@ def build(today=None):
     return {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "indicators": data}
 
 
+MISSING_TXT = os.path.join(ROOT, "data", "economy", "MISSING_DATA.txt")
+WHY = {   # what is needed for each indicator that has no live figure; the page hides it until the figure exists
+    "sip": "Monthly SIP inflow: needs the AMFI monthly report read by the free-key reader (Data Backfill, official_history).",
+    "demat": "Demat accounts: needs the CDSL/NSDL monthly statistics read by the free-key reader (Data Backfill, official_history).",
+    "ca": "Current account balance: needs the RBI balance-of-payments release (Data Backfill, or the daily release-number scan).",
+    "credit": "Corporate-bond (AAA) spread: no free, verifiable public source found yet.",
+}
+
+
+def missing_report(reg, out):
+    """Plain-text list of every indicator the page wants but has no live figure for. Rewritten on every run, so it
+    shrinks by itself as feeds arrive. The page hides these blocks and shows them again on its own."""
+    want = reg["indicators"]
+    gone = [k for k in want if k not in out["indicators"]]
+    stale = [k for k, v in out["indicators"].items() if v.get("stale")]
+    lines = ["FYF ECONOMY PAGE: DATA STATUS (written by scripts/economy_data.py on every run; do not edit by hand)",
+             f"Generated: {out['generated']}",
+             f"Wanted: {len(want)}   Showing: {len(out['indicators'])}   Not available yet: {len(gone)}   Showing but stale: {len(stale)}", ""]
+    lines.append("NOT AVAILABLE YET (hidden on the page; each appears automatically once its figure is stored):")
+    for k in gone:
+        ind = want[k]
+        lines.append(f"- {k}: {ind.get('title', k)} [feed: {ind['feed']['kind']}]")
+        lines.append(f"    {WHY.get(k, 'Feed returned nothing in the last run; check the source and the run log.')}")
+        if ind.get("source"):
+            src = ind["source"]
+            lines.append(f"    Source: {src.get('name', '')} {src.get('url', '')}".rstrip() if isinstance(src, dict) else f"    Source: {src}")
+    if not gone:
+        lines.append("- none")
+    lines += ["", "SHOWING BUT STALE (the newest figure is older than expected):"]
+    lines += [f"- {k}: as of {out['indicators'][k].get('asof')}" for k in stale] or ["- none"]
+    return "\n".join(lines) + "\n"
+
+
 def main():
     out = build()
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    try:
+        os.makedirs(os.path.dirname(MISSING_TXT), exist_ok=True)
+        open(MISSING_TXT, "w", encoding="utf-8").write(missing_report(json.load(open(REG, encoding="utf-8")), out))
+    except OSError as ex:
+        print("missing-data note not written:", ex, file=sys.stderr)
     print(f"economy data: {len(out['indicators'])} indicator(s): {', '.join(sorted(out['indicators']))}")
     return 0
 

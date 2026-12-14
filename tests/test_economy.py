@@ -186,3 +186,20 @@ class YieldGap(unittest.TestCase):
         self.assertEqual(ed.us_on(s, "2026-12-03"), 4.2)
         self.assertIsNone(ed.us_on(s, "2026-12-20"))
         self.assertIsNone(ed.us_on(s, "2026-11-30"))
+
+
+class TestGateAndMissing(unittest.TestCase):
+    def test_no_page_links_the_pdfs_directly(self):
+        import glob
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        for f in glob.glob(os.path.join(root, "public", "**", "*.html"), recursive=True) + glob.glob(os.path.join(root, "public", "*.js")):
+            self.assertNotIn("booklet-latest", open(f, encoding="utf-8").read(), f)
+
+    def test_missing_report_lists_only_what_is_absent(self):
+        import economy_data as ed
+        reg = {"indicators": {"a": {"title": "A", "feed": {"kind": "x"}}, "sip": {"title": "SIP", "feed": {"kind": "extracted"}}}}
+        out = {"generated": "t", "indicators": {"a": {"asof": "2026-01-01"}}}
+        txt = ed.missing_report(reg, out)
+        self.assertIn("- sip:", txt)
+        self.assertNotIn("- a:", txt)
+        self.assertIn("Not available yet: 1", txt)
