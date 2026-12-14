@@ -19,8 +19,8 @@ class Fake:
     def __call__(self, url, raw=False):
         if raw:
             return "".join(f'<a href="BS_PressReleaseDisplay.aspx?prid={n}">x</a>' for n in self.pages) if self.index else ""
-        t = self.pages.get(int(url.rsplit("=", 1)[1]))
-        return MENU + t if t else None
+        t = self.pages.get(int(url.rsplit("=", 1)[1]), "Press Releases. No release with this number.")   # RBI answers 200 for any number
+        return MENU + t
 
 
 class Capture(unittest.TestCase):
