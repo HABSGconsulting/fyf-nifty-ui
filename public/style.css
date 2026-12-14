@@ -662,3 +662,9 @@ img, svg { max-width: 100%; }
 
 /* Wider column on large screens (the terminal was 1240px at any size) */
 @media (min-width: 1600px) { .tm-wrap { width: min(1360px, calc(100% - 32px)); } }
+
+/* Uniform header: WhatsApp badge (same look as .fyf-wa-qr on the other sites) */
+.tm-wa{display:inline-flex;align-items:center;gap:8px;padding:3px 10px 3px 4px;border:1px solid var(--border);border-radius:10px;background:var(--surface-2);color:var(--ink);text-decoration:none;line-height:1.1}
+.tm-wa img{width:30px;height:30px;border-radius:5px;background:#fff}
+.tm-wa span{display:flex;flex-direction:column;font-size:12px}.tm-wa b{font-weight:700}.tm-wa i{font-style:normal;font-size:10px;color:var(--muted)}
+@media (max-width:640px){.tm-wa span{display:none}.tm-wa{padding:3px}}
