@@ -359,7 +359,18 @@
    "ev_n": "Marked dates are context for the swings, not claims about cause.",
    "levels": "Chart and number differ: the lines show levels over {cf} to {to}, and both can drift in one direction for years, which makes them look more tied together than they are. The correlation uses only month-to-month changes from {from} to {to}, which removes that shared drift.",
    "cites_h": "Further context, with sources",
-   "cites_n": "These are pointers to public series, not live figures. Check the source for current numbers."
+   "cites_n": "These are pointers to public series, not live figures. Check the source for current numbers.",
+   "cta": "Read insight →",
+   "kick": "Insight",
+   "m_head": "{r}: a {s}, {sign} link",
+   "m_r2": "About {p}% of the ups and downs lined up with the other line.",
+   "m_ci0": "Likely range {lo} to {hi}: in this sample, not separable from chance.",
+   "m_ci1": "Likely range {lo} to {hi}: stays on one side of zero.",
+   "m_ex": "Without the 2020 quarters: {r}.",
+   "m_lev": "The lines show levels; the number uses monthly changes.",
+   "m_rates1": "Real rate averaged {avg} points since {from}.",
+   "m_rates2": "CPI above the 6% band in {hi} of {months} months.",
+   "m_rates3": "Shaded: real rate below zero. Dashed: 4% target."
   }
  },
  "hi": {
@@ -680,7 +691,18 @@
    "ev_n": "चिह्नित तिथियाँ उतार-चढ़ाव का संदर्भ हैं, कारण का दावा नहीं।",
    "levels": "आलेख और संख्या में अंतर है: रेखाएँ {cf} से {to} तक के स्तर दिखाती हैं, और दोनों वर्षों तक एक ही दिशा में बह सकती हैं, जिससे वे वास्तविकता से अधिक जुड़ी दिखती हैं। सहसंबंध केवल {from} से {to} के माह-दर-माह बदलावों पर आधारित है, जो इस साझा बहाव को हटा देता है।",
    "cites_h": "और संदर्भ, स्रोतों सहित",
-   "cites_n": "ये सार्वजनिक श्रृंखलाओं के संकेत हैं, नवीन आँकड़े नहीं। वर्तमान संख्याओं के लिए स्रोत देखें।"
+   "cites_n": "ये सार्वजनिक श्रृंखलाओं के संकेत हैं, नवीन आँकड़े नहीं। वर्तमान संख्याओं के लिए स्रोत देखें।",
+   "cta": "अंतर्दृष्टि पढ़ें →",
+   "kick": "अंतर्दृष्टि",
+   "m_head": "{r}: {s}, {sign} संबंध",
+   "m_r2": "लगभग {p}% उतार-चढ़ाव दूसरी रेखा से मेल खाए।",
+   "m_ci0": "संभावित सीमा {lo} से {hi}: इस नमूने में संयोग से अलग नहीं।",
+   "m_ci1": "संभावित सीमा {lo} से {hi}: शून्य के एक ही ओर।",
+   "m_ex": "2020 की तिमाहियाँ हटाने पर: {r}।",
+   "m_lev": "रेखाएँ स्तर दिखाती हैं; संख्या मासिक बदलावों पर आधारित है।",
+   "m_rates1": "{from} से वास्तविक दर का औसत {avg} अंक रहा।",
+   "m_rates2": "{months} में से {hi} माह मुद्रास्फीति 6% की सीमा से ऊपर रही।",
+   "m_rates3": "छायांकित: वास्तविक दर शून्य से नीचे। बिंदीदार: 4% लक्ष्य।"
   }
  }
 }

@@ -149,3 +149,15 @@ main > article.duck-prose > h1,main > article.duck-prose > p:not(.econ-note):not
 @media (max-width:700px){.econ-xp-two{grid-template-columns:1fr}}
 
 .econ-ctx-ch{width:100%;height:auto;display:block;margin:4px 0 6px}.econ-ctx-n{font-size:.84rem;color:var(--fyf-muted,#6b7280)}
+
+/* compact takeaways beside the chart; the long commentary opens in the side drawer */
+.econ-conn .econ-lpanel > .econ-chwrap{grid-row:2/5}
+.econ-conn .econ-lpanel > .econ-mini{grid-column:2;grid-row:3;margin-top:10px}
+.econ-conn .econ-lpanel > .econ-ldet{grid-row:4}
+.econ-mini-h{margin:0;font-weight:600;font-size:.95rem}
+.econ-mini-l{margin:6px 0 0;padding-left:18px;font-size:.88rem;line-height:1.45;color:#26403a}.econ-mini-l li{margin:3px 0}
+.econ-mini .econ-xp-bar{margin:12px 6px 22px}
+.econ-insight-btn{appearance:none;margin-top:10px;border:1px solid #0f766e;background:#fff;color:#0f766e;font:inherit;font-size:.88rem;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer}
+.econ-insight-btn:hover{background:#0f766e;color:#fff}
+.econ-drawer-body .econ-xp{margin:0;padding:0;border:0}.econ-drawer-body .econ-xp-two{grid-template-columns:1fr}
+@media (max-width:1000px){.econ-conn .econ-lpanel > .econ-mini{margin-top:12px}}
