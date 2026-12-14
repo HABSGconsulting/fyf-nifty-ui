@@ -97,3 +97,21 @@ class DirectReader(unittest.TestCase):
         import os
         os.environ.pop("GEMINI_API_KEY_FREE_1", None); os.environ.pop("GEMINI_API_KEY_FREE_2", None)
         self.assertEqual(x.free_keys(), [])
+
+
+class TestLatestAndPatterns(unittest.TestCase):
+    def test_template_urls_fill_month_and_year(self):
+        import economy_extract as e
+        u = e.template_urls("demat", ["2026-06"])
+        self.assertEqual(u, ["https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/June%20-2026.pdf"])
+        self.assertEqual(e.template_urls("sip", ["2026-06"]), [])
+
+    def test_page_links_keep_official_pdf_and_release_links_only(self):
+        import economy_extract as e
+        html = ('<a href="/a/Sep.pdf">x</a><a href="https://evil.com/b.pdf">y</a>'
+                '<a href="/Scripts/BS_PressReleaseDisplay.aspx?prid=1">z</a><a href="/about">n</a>')
+        class R: status_code = 200; content = b"<html>"; text = html
+        class S:
+            def get(self, url, timeout=0): return R()
+        out = e.page_links(S(), "https://www.rbi.org.in/x")
+        self.assertEqual(out, ["https://www.rbi.org.in/a/Sep.pdf", "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=1"])

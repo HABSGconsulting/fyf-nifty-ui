@@ -351,6 +351,37 @@ def free_keys():
     return [k for k in (os.environ.get("GEMINI_API_KEY_FREE_1", ""), os.environ.get("GEMINI_API_KEY_FREE_2", "")) if k]
 
 
+TEMPLATES = {   # pages whose address follows a pattern: {Month} {YYYY} are filled in for each wanted period
+    "demat": ["https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/{Month}%20-{YYYY}.pdf"],
+}
+FOLLOW_MAX = 6          # newest links followed from each index page
+
+
+def page_links(session, url):
+    """Links on an index page that point at a PDF or a release page, in page order, same official domain only."""
+    try:
+        r = session.get(url, timeout=45)
+    except Exception:
+        return []
+    if r.status_code != 200 or r.content[:4] == b"%PDF":
+        return []
+    from urllib.parse import urljoin
+    out = []
+    for h in re.findall(r'href=["\']([^"\']+)["\']', r.text, re.I):
+        u = urljoin(url, h.strip())
+        if domain_ok(u) and (u.lower().split("?")[0].endswith(".pdf") or "pressrelease" in u.lower() or "prid=" in u.lower()) and u not in out:
+            out.append(u)
+    return out
+
+
+def template_urls(i, periods):
+    urls = []
+    for p in periods:
+        for t in TEMPLATES.get(i, []):
+            urls.append(t.format(Month=MONTH_NAMES[int(p[5:]) - 1], YYYY=p[:4]))
+    return urls
+
+
 def ask_free(models, keys, prompt):
     """Try each free key in turn; move to the next when one is out of quota or refused. Never prints a key."""
     last = "no free key set"
@@ -362,7 +393,7 @@ def ask_free(models, keys, prompt):
     return None, last, None
 
 
-def run_direct(ids, key, session, dry):
+def run_direct(ids, key, session, dry, latest=False):
     """Stage 2 (free model, no Search): fetch each saved page ourselves and have the model read the wanted months from it.
     Every figure still passes verify(): official domain, quote on the fetched page, number in the quote, exact period."""
     from gemini_models import models_for
@@ -375,17 +406,29 @@ def run_direct(ids, key, session, dry):
     rows, left = [], 0
     for i in ids:
         t = TARGETS[i]
-        want = [p for p in backfill_periods(i, date.today()) if p not in held_periods(i)]
+        if latest:                                              # monthly update: only the newest period, and only if we lack it
+            lp = months_back(date.today(), t.get("lag", 1))
+            want = [lp] if lp not in held_periods(i) else []
+        else:
+            want = [p for p in backfill_periods(i, date.today()) if p not in held_periods(i)]
         if not want:
             continue
         got = set()
-        for url in src.get(i, []):
+        urls = list(src.get(i, [])) + template_urls(i, want)
+        seen = set(urls)
+        queue = list(urls)
+        followed = 0
+        for url in queue:
             try:
                 page = page_text(session, url)
             except Exception:
                 page = None
             if not page:
                 print(f"  {i}: could not fetch {url}"); continue
+            if followed < FOLLOW_MAX * 3 and url in src.get(i, []):       # an index page: also try its newest release links
+                for u in page_links(session, url)[:FOLLOW_MAX]:
+                    if u not in seen:
+                        seen.add(u); queue.append(u); followed += 1
             need = [p for p in want if p not in got]
             if not need:
                 break
@@ -422,6 +465,10 @@ def main(argv=None):
     ids = [x for x in a if x in TARGETS] or list(TARGETS)
     backfill = "--backfill" in a
     key = os.environ.get("GEMINI_API_KEY_DATA", "")
+    free_only = "--latest" in a or (backfill and "--search" not in a and "--discover" not in a)
+    if free_only:                                              # these modes use only the free keys
+        s = requests.Session(); s.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"})
+        return run_direct(ids, key, s, dry, latest="--latest" in a)
     if not key:
         print("GEMINI_API_KEY_DATA is not set"); return 0
     from gemini_models import models_for, check_models
@@ -435,6 +482,8 @@ def main(argv=None):
     rows = []
     if "--discover" in a:
         return run_discover(ids, key, models, s, dry)
+    if "--latest" in a:                                        # monthly update on the free keys: saved pages, patterns and index links
+        return run_direct(ids, key, s, dry, latest=True)
     if backfill and "--search" not in a:                       # default: saved URLs + free reader, no Search
         return run_direct(ids, key, s, dry)
     if backfill:
