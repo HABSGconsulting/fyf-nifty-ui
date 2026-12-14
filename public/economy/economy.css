@@ -161,3 +161,27 @@ main > article.duck-prose > h1,main > article.duck-prose > p:not(.econ-note):not
 .econ-insight-btn:hover{background:#0f766e;color:#fff}
 .econ-drawer-body .econ-xp{margin:0;padding:0;border:0}.econ-drawer-body .econ-xp-two{grid-template-columns:1fr}
 @media (max-width:1000px){.econ-conn .econ-lpanel > .econ-mini{margin-top:12px}}
+
+/* ---- connection panels: header row, chart + takeaways, full-width idea drawer ---- */
+.econ-conn .econ-lpanel{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:28px;row-gap:0}
+.econ-lhead{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px}
+.econ-lhead h3{margin:0;font-size:1.1rem}
+.econ-lhead .econ-insight-btn{margin:0;flex:none}
+.econ-conn .econ-lpanel > .econ-chwrap{grid-column:1;grid-row:2/4}
+.econ-conn .econ-lpanel > .econ-lstat{grid-column:2;grid-row:2;margin:0 0 6px;font-weight:500}
+.econ-conn .econ-lpanel > .econ-mini{grid-column:2;grid-row:3;margin-top:8px}
+.econ-conn .econ-lpanel > .econ-ldet{grid-column:1/-1;grid-row:4;margin-top:14px;padding-top:6px;border-top:1px solid var(--fyf-line,#e5e0d6)}
+.econ-ldet summary{font-size:.95rem}
+.econ-ldet-body{padding:6px 0 4px}
+.econ-ldet-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
+.econ-ldet-cols p{margin:6px 0;font-size:.93rem;line-height:1.55}
+.econ-ldet-cols b{display:block;font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:#0f766e;margin-bottom:3px}
+.econ-ldet-body .econ-lguides{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0}
+.econ-ldet-body .econ-lguides li{margin:0}
+.econ-ldet-body .econ-lguides a{display:inline-block;padding:6px 12px;border:1px solid var(--fyf-line,#e5e0d6);border-radius:999px;background:#faf7f2;font-size:.84rem;text-decoration:none}
+.econ-ldet-body .econ-lguides a:hover{border-color:#0f766e}
+@media (max-width:1000px){.econ-conn .econ-lpanel{display:block}.econ-ldet-cols{grid-template-columns:1fr}.econ-conn .econ-lpanel > .econ-lstat{margin-top:10px}}
+@media (max-width:520px){.econ-lhead{flex-wrap:wrap}}
+.econ-conn .econ-lpanel{grid-template-rows:auto auto 1fr auto}
+.econ-conn .econ-lpanel > .econ-mini{align-self:start}
+.econ-ldet-body .econ-lguides,.econ-ldet-body .econ-lguides li{list-style:none}.econ-ldet-body .econ-lguides li::marker{content:""}

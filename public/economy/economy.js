@@ -289,7 +289,7 @@
   function miniList(items) { return '<ul class="econ-mini-l">' + items.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>"; }
   function explainMini(P, T, L) {
     var S = P.stat, x = L.ex; if (!x) return "";
-    var cta = '<button type="button" class="econ-insight-btn" data-insight="' + esc(P.id) + '">' + esc(x.cta) + "</button>";
+    var cta = "";
     if (P.id === "rates") {
       var real = P.series[2].values, cpi = P.series[1].values, avg = real.reduce(function (a, b) { return a + b; }, 0) / real.length, hi = cpi.filter(function (v) { return v > 6; }).length;
       return '<div class="econ-mini">' + miniList([fill(x.m_rates1, { avg: sg(avg), from: monthLabel(S.from, L) }), fill(x.m_rates2, { hi: hi, months: real.length }), x.m_rates3]) + cta + "</div>";
@@ -325,10 +325,11 @@
   // Each chart sits beside the numbers it explains: cards on the left, the linked chart(s) on the right.
   var HOME = { rates: "rates", growth: "growth", rupee: "currency", oil: "currency", gold: "currency", global: "global", vix: "global" };
   function panelHtml(P, T, L) {
-    var st = statLine(P, L);
-    return '<h3>' + esc(T.title) + "</h3>" + lineChart(P, L) + (st ? '<p class="econ-lstat">' + esc(st) + "</p>" : "") +
+    var st = statLine(P, L), mini = explain(P, T, L);
+    var btn = mini ? '<button type="button" class="econ-insight-btn" data-insight="' + esc(P.id) + '">' + esc(L.ex.cta) + "</button>" : "";
+    return '<div class="econ-lhead"><h3>' + esc(T.title) + "</h3>" + btn + "</div>" + lineChart(P, L) + (st ? '<p class="econ-lstat">' + esc(st) + "</p>" : "") + mini +
       '<details class="econ-ldet"><summary>' + esc(L.ui.idea) + " / " + esc(L.ui.read) + "</summary>" +
-      '<p class="econ-lidea"><b>' + esc(L.ui.idea) + ":</b> " + esc(T.idea) + '</p><p class="econ-lread"><b>' + esc(L.ui.read) + ":</b> " + esc(T.read) + "</p>" + guidesHtml(T.guides, L) + "</details>" + explain(P, T, L);
+      '<div class="econ-ldet-body"><div class="econ-ldet-cols"><p class="econ-lidea"><b>' + esc(L.ui.idea) + "</b>" + esc(T.idea) + '</p><p class="econ-lread"><b>' + esc(L.ui.read) + "</b>" + esc(T.read) + "</p></div>" + guidesHtml(T.guides, L) + "</div></details>";
   }
   var CONNS = [];
   function placeConns() {
