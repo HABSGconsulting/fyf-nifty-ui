@@ -57,7 +57,7 @@ def bullets(P, T, L):
         n = len(real); avg = sum(real) / n
         hi = sum(1 for v in cpi if v > 6); lo = sum(1 for v in cpi if v < 2)
         m = dict(real=sg(S["latest"]["real"]), repo=f"{S['latest']['repo']:.2f}", cpi=f"{S['latest']['cpi']:.2f}", **{"from": mlabel(S["from"])},
-                 avg=sg(avg), below=S["below_zero_months"], months=n, share=int(S["below_zero_months"] / n * 100 + .5), hi=hi, lo=lo, mid=n - hi - lo)
+                 avg=sg(avg), below=S["below_zero_months"], months=n, share=int(S["below_zero_months"] / n * 100 + .5), hi=hi, lo=lo, mid=n - hi - lo, r2=sg(S["latest"]["repo"] - 2), r6=sg(S["latest"]["repo"] - 6))
         for k in ("rates_b1", "rates_b2", "rates_b3", "rates_b4"):
             out.append(fill(x[k], **m))
         return out, x["rates_cav"]

@@ -253,7 +253,7 @@
   function explainRatesFull(P, T, L) {
     var x = L.ex, S = P.stat, real = P.series[2].values, cpi = P.series[1].values, n = real.length, avg = real.reduce(function (a, b) { return a + b; }, 0) / n;
     var hi = cpi.filter(function (v) { return v > 6; }).length, lo = cpi.filter(function (v) { return v < 2; }).length;
-    var m = { real: sg(S.latest.real), repo: S.latest.repo.toFixed(2), cpi: S.latest.cpi.toFixed(2), from: monthLabel(S.from, L), avg: sg(avg), below: S.below_zero_months, months: n, share: Math.round(S.below_zero_months / n * 100), hi: hi, lo: lo, mid: n - hi - lo };
+    var m = { real: sg(S.latest.real), repo: S.latest.repo.toFixed(2), cpi: S.latest.cpi.toFixed(2), from: monthLabel(S.from, L), avg: sg(avg), below: S.below_zero_months, months: n, share: Math.round(S.below_zero_months / n * 100), hi: hi, lo: lo, mid: n - hi - lo, r2: sg(S.latest.repo - 2), r6: sg(S.latest.repo - 6) };
     var evs = Object.keys(x.events || {}).filter(function (k) { return P.months.indexOf(k) >= 0; });
     var key = '<p class="econ-xp-key"><i class="k-neg"></i>' + esc(x.neg_shade) + ' <i class="k-band"></i>' + esc(x.band) + ' <i class="k-tgt"></i>' + esc(x.tgt) + "</p>";
     var ev = evs.length ? '<p class="econ-xp-ev"><b>' + esc(x.ev_h) + ":</b> " + evs.map(function (k) { return esc(monthLabel(k, L) + ": " + x.events[k]); }).join("; ") + ". " + esc(x.ev_n) + "</p>" : "";
