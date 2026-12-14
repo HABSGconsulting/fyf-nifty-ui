@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-13T09:43Z",
+ "generated": "2026-12-14T04:03Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -71,10 +71,10 @@
    "source": "Yahoo Finance",
    "unit": "INR per USD",
    "present": true,
-   "bytes": 209389,
+   "bytes": 209428,
    "first": "2007-09-17",
-   "last": "2026-12-13",
-   "rows": 4989
+   "last": "2026-12-14",
+   "rows": 4990
   },
   {
    "id": "macro.brent",
@@ -85,10 +85,10 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 200474,
+   "bytes": 200514,
    "first": "2007-09-17",
-   "last": "2026-12-11",
-   "rows": 4789
+   "last": "2026-12-13",
+   "rows": 4790
   },
   {
    "id": "macro.us10y",
@@ -113,10 +113,10 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186040,
+   "bytes": 186085,
    "first": "2007-09-17",
-   "last": "2026-12-11",
-   "rows": 4842
+   "last": "2026-12-13",
+   "rows": 4843
   },
   {
    "id": "macro.gold",
@@ -126,10 +126,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219006,
+   "bytes": 219055,
    "first": "2007-09-17",
-   "last": "2026-12-11",
-   "rows": 4841
+   "last": "2026-12-13",
+   "rows": 4842
   },
   {
    "id": "macro.sp500",
@@ -152,10 +152,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 172797,
+   "bytes": 172839,
    "first": "2008-03-03",
-   "last": "2026-12-11",
-   "rows": 4600
+   "last": "2026-12-14",
+   "rows": 4601
   },
   {
    "id": "macro.nifty_yahoo",
@@ -165,10 +165,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 270697,
+   "bytes": 270755,
    "first": "2007-09-17",
-   "last": "2026-12-11",
-   "rows": 4719
+   "last": "2026-12-14",
+   "rows": 4720
   },
   {
    "id": "mf.amfi_monthly",
@@ -195,10 +195,10 @@
    "unit": "₹ crore, %",
    "provenance": "fetched_at column",
    "present": true,
-   "bytes": 89,
+   "bytes": 134,
    "first": "2026-12-10",
-   "last": "2026-12-10",
-   "rows": 1
+   "last": "2026-12-11",
+   "rows": 2
   },
   {
    "id": "policy.repo_rate",
@@ -266,10 +266,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 243263,
-   "first": "2007-09-24",
-   "last": "2026-12-11",
-   "rows": 4687
+   "bytes": 243230,
+   "first": "2007-09-26",
+   "last": "2026-12-14",
+   "rows": 4686
   },
   {
    "id": "macro.smallcap250",
@@ -279,10 +279,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 245753,
+   "bytes": 245811,
    "first": "2007-09-17",
-   "last": "2026-12-11",
-   "rows": 4734
+   "last": "2026-12-14",
+   "rows": 4735
   }
  ]
 }
