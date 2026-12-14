@@ -213,25 +213,42 @@
     });
     return h + '</tbody></table></div><p class="econ-lread">' + esc(m.caution) + "</p>" + guidesHtml(m.guides, L) + "</article>";
   }
+  // Each chart sits beside the numbers it explains: cards on the left, the linked chart(s) on the right.
+  var HOME = { rates: "rates", growth: "growth", rupee: "currency", oil: "currency", gold: "currency", global: "global", vix: "global" };
+  function panelHtml(P, T, L) {
+    var st = statLine(P, L);
+    return '<h3>' + esc(T.title) + "</h3>" + lineChart(P, L) + (st ? '<p class="econ-lstat">' + esc(st) + "</p>" : "") +
+      '<details class="econ-ldet"><summary>' + esc(L.ui.idea) + " / " + esc(L.ui.read) + "</summary>" +
+      '<p class="econ-lidea"><b>' + esc(L.ui.idea) + ":</b> " + esc(T.idea) + '</p><p class="econ-lread"><b>' + esc(L.ui.read) + ":</b> " + esc(T.read) + "</p>" + guidesHtml(T.guides, L) + "</details>";
+  }
   function paintLinks() {
     var tx = document.getElementById("econLinksText"), body = $("econLinksBody");
     if (!tx || !body) return;
     var L = JSON.parse(tx.textContent);
     fetch("/economy/links.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-      if (!d || !d.panels || !d.panels.length) return;
-      var h = "";
-      d.panels.forEach(function (P) {
-        var T = L.panels[P.id]; if (!T) return;
-        P.title = T.title;
-        h += '<article class="econ-lpanel"><h3>' + esc(T.title) + '</h3><p class="econ-lidea"><b>' + esc(L.ui.idea) + ":</b> " + esc(T.idea) + "</p>" +
-          lineChart(P, L) + '<p class="econ-lread"><b>' + esc(L.ui.read) + ":</b> " + esc(T.read) + "</p>" +
-          (statLine(P, L) ? '<p class="econ-lstat">' + esc(statLine(P, L)) + "</p>" : "") + guidesHtml(T.guides, L) + "</article>";
+      if (!d) return;
+      var homes = {};
+      (d.panels || []).forEach(function (P) { var T = L.panels[P.id]; if (!T || !HOME[P.id]) return; P.title = T.title; (homes[HOME[P.id]] = homes[HOME[P.id]] || []).push([P, T]); });
+      Object.keys(homes).forEach(function (sid) {
+        var sec = $("sec-" + sid), grid = sec && sec.querySelector(".econ-grid");
+        if (!grid) return;
+        var list = homes[sid], split = document.createElement("div"), conn = document.createElement("div");
+        split.className = "econ-split"; conn.className = "econ-conn";
+        var tabs = list.length > 1 ? '<div class="econ-tabs" role="tablist">' + list.map(function (x, i) { return '<button type="button" role="tab" class="econ-tab" aria-selected="' + (i === 0) + '" data-tab="' + i + '">' + esc(x[1].title) + "</button>"; }).join("") + "</div>" : "";
+        conn.innerHTML = tabs + list.map(function (x, i) { return '<div class="econ-lpanel" data-pane="' + i + '"' + (i ? " hidden" : "") + ">" + panelHtml(x[0], x[1], L) + "</div>"; }).join("");
+        conn.addEventListener("click", function (ev) {
+          var t = ev.target.closest(".econ-tab"); if (!t) return;
+          conn.querySelectorAll(".econ-tab").forEach(function (b) { b.setAttribute("aria-selected", String(b === t)); });
+          conn.querySelectorAll(".econ-lpanel").forEach(function (pn) { pn.hidden = pn.getAttribute("data-pane") !== t.getAttribute("data-tab"); });
+        });
+        grid.parentNode.insertBefore(split, grid); split.appendChild(grid); split.appendChild(conn);
       });
-      if (d.matrix) h += matrixHtml(d.matrix, L);
-      body.innerHTML = '<div class="econ-lgrid">' + h + "</div><p class=\"econ-lnote\">" + esc(L.ui.note) + "</p>";
-      $("sec-links").hidden = false;
-      var j = $("econLinksJump"); if (j) j.hidden = false;
-    }).catch(function () { /* the section stays hidden */ });
+      if (d.matrix) {
+        body.innerHTML = matrixHtml(d.matrix, L) + '<p class="econ-lnote">' + esc(L.ui.note) + "</p>";
+        $("sec-links").hidden = false;
+        var j = $("econLinksJump"); if (j) j.hidden = false;
+      }
+    }).catch(function () { /* the cards stay as they are */ });
   }
   paintLinks();
 })();
