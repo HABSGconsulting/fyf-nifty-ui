@@ -1,22 +1,29 @@
 {
  "sip": [
   "https://www.amfiindia.com/mutual-fund",
-  "https://www.amfiindia.com/research-information/amfi-monthly"
+  "https://www.amfiindia.com/research-information/amfi-monthly",
+  "https://www.amfiindia.com/research-information/amfi-data",
+  "https://portal.amfiindia.com/spages/amsep2026repo.pdf"
  ],
  "forex": [
   "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/215T_HBIE310720263381697DEC8847C887856367E4BAE81A.PDF",
   "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28894",
-  "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28864"
+  "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28864",
+  "https://www.rbi.org.in/scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2"
  ],
  "demat": [
   "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/June%20-2026.pdf",
   "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/July%20-2026.pdf",
-  "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/August%20-2026.pdf"
+  "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/August%20-2026.pdf",
+  "https://www.cdslindia.com/publications/periodicstats.aspx",
+  "https://www.cdslindia.com/downloads/Publications/Depository%20Statistics/Investor%20Archive/BO-Aggregate-June-2026.csv",
+  "https://nsdl.co.in/publications/nest.php/index.php/publications/downloadables/downloadables/pdf/NSDL_Newsletter_-The_Financial_Kaleidoscope-_October_2025.pdf"
  ],
  "ca": [
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64095",
   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63493",
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62890",
-  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62317"
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62317",
+  "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24022"
  ]
 }
