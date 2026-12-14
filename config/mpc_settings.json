@@ -1,0 +1,1 @@
+{"publish": "pr", "window_days_after_decision": 2, "minutes_window_days": 2, "note": "publish: pr opens a pull request with the new synopsis for review; direct commits it straight to main (switch once the output has been trusted for a few policies)."}

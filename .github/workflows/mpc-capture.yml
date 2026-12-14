@@ -1,0 +1,111 @@
+name: RBI policy capture
+
+# Reads each RBI Monetary Policy Committee decision once, writes a checked synopsis (data/policy/<date>.json + .md) and rebuilds the
+# Economy page. Runs every night at 23:00 IST. On a day with nothing due it exits in seconds without a Gemini call.
+#   - Calendar: scripts/mpc_calendar.py reads the RBI's meeting schedule (1-15 April, the 1st of each month, or when the year is missing).
+#   - Capture:  scripts/mpc_capture.py looks on the decision day and, as a failsafe, the two days after, and stops as soon as it has stored the synopsis.
+#               Two weeks later it adds the members' views from the minutes.
+#   - Publish:  config/mpc_settings.json "publish": "pr" (default) opens a pull request for review; "direct" commits to main.
+# Gemini: free-tier keys only (GEMINI_API_KEY_FREE_1 / _2). Every call is logged in data/usage/gemini_usage.csv.
+on:
+  schedule:
+    - cron: '30 17 * * *'
+  workflow_dispatch:
+    inputs:
+      today:
+        description: 'Pretend today is (YYYY-MM-DD, IST). Blank = today.'
+        required: false
+        default: ''
+      force_calendar:
+        description: 'Re-read the RBI meeting schedule now'
+        required: false
+        default: 'false'
+        type: choice
+        options: ['false', 'true']
+
+concurrency:
+  group: nifty-data
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests pypdf jsonschema
+
+      - name: Checks on the synopsis code and data
+        run: python -m unittest tests.test_mpc_policy tests.test_mpc_calendar tests.test_mpc_capture
+
+      - name: Meeting calendar
+        run: |
+          ARGS=""
+          [ "${{ github.event.inputs.force_calendar }}" = "true" ] && ARGS="--force"
+          python scripts/mpc_calendar.py $ARGS
+
+      - name: Capture the policy (or the minutes) if one is due
+        id: capture
+        env:
+          GEMINI_API_KEY_FREE_1: ${{ secrets.GEMINI_API_KEY_FREE_1 }}
+          GEMINI_API_KEY_FREE_2: ${{ secrets.GEMINI_API_KEY_FREE_2 }}
+        run: |
+          ARGS=""
+          [ -n "${{ github.event.inputs.today }}" ] && ARGS="--today ${{ github.event.inputs.today }}"
+          python scripts/mpc_capture.py $ARGS
+
+      - name: Validate everything that is stored, then rebuild the Economy page
+        run: |
+          python scripts/mpc_policy.py check
+          python scripts/build_economy.py
+
+      - name: Publish (pull request, or straight to main)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "fyf-data-bot"; git config user.email "fyf-data-bot@users.noreply.github.com"
+          git add data/policy data/usage config/mpc_calendar.json public/economy/index.html
+          if git diff --cached --quiet; then echo "Nothing to publish."; exit 0; fi
+          MODE=$(python -c "import json;print(json.load(open('config/mpc_settings.json')).get('publish','pr'))")
+          MSG="RBI policy: synopsis and calendar update ($(date -u +%F))"
+          if [ "$MODE" = "direct" ]; then
+            git commit -qm "$MSG"
+            for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+          else
+            BR="mpc/$(date -u +%Y%m%d-%H%M)"
+            git checkout -q -b "$BR"
+            git commit -qm "$MSG"
+            git push -q origin "$BR"
+            gh pr create --base "${GITHUB_REF_NAME}" --head "$BR" --title "$MSG" \
+              --body "Automatic. New or updated RBI policy synopsis (data/policy/*.md has the text), built by scripts/mpc_capture.py from the RBI documents and checked against config/mpc_policy.schema.json. Please read the 'What to watch' section before merging. Education, not advice."
+          fi
+
+      - name: Fail the run (so an issue is opened) if a policy or the minutes were given up
+        if: steps.capture.outputs.gave_up == 'true'
+        run: |
+          echo "A policy or its minutes could not be stored within the window. See the capture step."
+          exit 1
+
+      - name: Open an issue if a policy could not be captured
+        if: failure()
+        continue-on-error: true
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = `[RBI policy] Capture failed - ${new Date().toISOString().slice(0,10)}`;
+            const open = await github.paginate(github.rest.issues.listForRepo, {owner: context.repo.owner, repo: context.repo.repo, state: 'open', per_page: 100});
+            if (open.some(i => i.title === title)) return;
+            await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo, title,
+              body: `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\n\nSee the step "Capture the policy" for the reason. You can run the workflow by hand with a date.`});

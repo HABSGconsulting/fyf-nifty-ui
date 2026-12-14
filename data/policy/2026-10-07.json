@@ -1,0 +1,293 @@
+{
+ "id": "2026-10-07",
+ "meeting": {
+  "number": 63,
+  "start": "2026-10-05",
+  "end": "2026-10-07",
+  "next_start": "2026-12-02",
+  "next_end": "2026-12-04",
+  "minutes_due": "2026-10-21"
+ },
+ "decision": {
+  "repo_pct": 5.5,
+  "change_bps": 25,
+  "sdf_pct": 5.25,
+  "msf_bank_pct": 5.75,
+  "stance": {
+   "text": "Calibrated tightening",
+   "previous": "Neutral",
+   "changed": true
+  },
+  "vote_summary": "All six members voted for a 25 bps increase. Dr. Nagesh Kumar and Prof. Ram Singh preferred to keep the stance neutral.",
+  "dissent": [
+   "Dr. Nagesh Kumar: keep the stance neutral.",
+   "Prof. Ram Singh: keep the stance neutral."
+  ]
+ },
+ "projections": {
+  "cpi": {
+   "fy": 5.2,
+   "q": {
+    "Q2 2026-27": 4.9,
+    "Q3 2026-27": 6.0,
+    "Q4 2026-27": 5.7,
+    "Q1 2027-28": 5.6
+   },
+   "risks": "evenly balanced"
+  },
+  "gdp": {
+   "fy": 7.1,
+   "q": {
+    "Q2 2026-27": 7.2,
+    "Q3 2026-27": 6.9,
+    "Q4 2026-27": 6.8,
+    "Q1 2027-28": 7.1
+   },
+   "risks": "evenly balanced"
+  },
+  "core_cpi_fy": 4.4
+ },
+ "latest_prints": {
+  "cpi": {
+   "value": 4.8,
+   "month": "Aug 2026"
+  },
+  "core_cpi": {
+   "value": 4.2,
+   "month": "Aug 2026"
+  },
+  "gdp_growth": {
+   "value": 7.8,
+   "period": "Q1 2026-27"
+  },
+  "forex_reserves_usd_bn": {
+   "value": 734.6,
+   "as_on": "2 Oct 2026"
+  },
+  "system_liquidity_lakh_cr": {
+   "value": 5.9,
+   "basis": "average daily surplus since the August policy"
+  },
+  "credit_growth_pct": {
+   "value": 18.1,
+   "as_on": "15 Sep 2026"
+  },
+  "deposit_growth_pct": {
+   "value": 17.31,
+   "as_on": "15 Sep 2026"
+  }
+ },
+ "topics": {
+  "inflation": {
+   "prominence": "central",
+   "headline": "The RBI said inflation was no longer benign, projected CPI to reach about 6% in Q3, and moved to contain second-round effects.",
+   "points": [
+    {
+     "text": "CPI was 4.8% in August (4.5% in July). About 37% of the CPI basket by weight had inflation above 4%, up from 20% in March.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "The projection for 2026-27 rose to 5.2% from 5.0%, with 4.9% in Q2, 6.0% in Q3 and 5.7% in Q4.",
+     "ref": "Resolution para 9"
+    },
+    {
+     "text": "Risks named: a deficient monsoon (13% below normal at 30 September), El Niño and volatile oil. Brent rose 22% in September over the July-August average.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "It says inflation is not benign, as it was a year earlier.",
+     "quote": "not benign",
+     "ref": "Resolution para 8"
+    }
+   ]
+  },
+  "growth": {
+   "prominence": "noted",
+   "headline": "Q1 growth was 7.8% and the 2026-27 projection was lifted to 7.1% from 6.7%.",
+   "points": [
+    {
+     "text": "Real GDP grew 7.8% in Q1 2026-27. High-frequency data for Q2 show sustained momentum.",
+     "ref": "Resolution paras 4-5"
+    },
+    {
+     "text": "The 2026-27 projection rose by 40 bps to 7.1%, with Q2 at 7.2%, Q3 at 6.9% and Q4 at 6.8%.",
+     "ref": "Resolution para 7"
+    }
+   ]
+  },
+  "external": {
+   "prominence": "noted",
+   "headline": "The RBI pointed to the West Asia conflict, volatile crude, record-high global bond yields and a strong US dollar.",
+   "points": [
+    {
+     "text": "Global bond yields are at record highs, and downside risks include tighter financial conditions, AI-related valuations and high public debt.",
+     "ref": "Resolution paras 3, 6"
+    },
+    {
+     "text": "The current account deficit was 0.5% of GDP in Q1 (US$4.2 billion). Net FPI outflows were $10.3 billion between April and 5 October.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "Forex reserves were $734.6 billion on 2 October, about 11 months of import cover. The RBI says it is committed to orderly adjustments in the rupee.",
+     "quote": "orderly adjustments",
+     "ref": "Governor's Statement"
+    }
+   ]
+  },
+  "liquidity": {
+   "prominence": "noted",
+   "headline": "The system was in large surplus, and the call rate averaged below the repo rate.",
+   "points": [
+    {
+     "text": "Average daily surplus since the August policy was ₹5.9 lakh crore. Net absorption was ₹5.8 lakh crore in August and ₹7.8 lakh crore in September.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "The weighted average call rate averaged 14 bps below the repo rate, and the RBI aims to align it with the repo rate through VRRR auctions and OMO sales.",
+     "ref": "Governor's Statement"
+    }
+   ]
+  },
+  "rates_guidance": {
+   "prominence": "central",
+   "headline": "The RBI raised the repo rate by 25 bps, moved its stance from neutral to calibrated tightening, and said rate cuts are off the table for now.",
+   "points": [
+    {
+     "text": "It says rate cuts are off the table in the near term, so the next move can only be an increase or a pause.",
+     "quote": "off the table in the near term",
+     "ref": "Resolution para 14"
+    },
+    {
+     "text": "Two members preferred to keep the stance neutral, warning that a tightening stance can imply a long cycle.",
+     "ref": "MPC minutes"
+    },
+    {
+     "text": "The next meeting is 2 to 4 December 2026.",
+     "ref": "Resolution para 18"
+    }
+   ]
+  },
+  "financial_stability": {
+   "prominence": "brief",
+   "headline": "Credit growth was fast and the RBI named strong monetary and credit growth as a risk.",
+   "points": [
+    {
+     "text": "Bank credit grew 18.1% year on year against deposits at 17.31%; the credit-deposit gap narrowed to 81 bps.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "It lists strong growth in monetary and credit aggregates among the risks to the outlook.",
+     "ref": "Resolution para 13"
+    }
+   ]
+  }
+ },
+ "watch": [
+  {
+   "topic": "inflation",
+   "rbi_flagged": "CPI is projected to reach about 6% in Q3 and 5.7% in Q4, with the monsoon and oil as risks.",
+   "quote": "",
+   "ref": "Resolution paras 8-9",
+   "watch_item": "Monthly CPI against the 6.0% Q3 projection.",
+   "when": "September CPI 12 Oct; October CPI 12 Nov.",
+   "if_it_happens": "If CPI reaches the 6% upper tolerance level, the real rate on a 5.50% repo rate turns negative, and the RBI's own guidance says the next move can only be a pause or an increase. If CPI stays well below its path, the case for further increases weakens."
+  },
+  {
+   "topic": "rates_guidance",
+   "rbi_flagged": "Rate cuts are off the table in the near term; the next action is an increase or a pause.",
+   "quote": "off the table in the near term",
+   "ref": "Resolution para 14",
+   "watch_item": "The MPC minutes of 21 October and the 2 to 4 December policy.",
+   "when": "Minutes 21 Oct; policy 4 Dec.",
+   "if_it_happens": "If inflation moves above the RBI path, its wording points to further increases, which generally lift bond yields and lower prices of existing bonds. If inflation comes in below the path, a pause becomes the likelier reading of the same wording."
+  },
+  {
+   "topic": "external",
+   "rbi_flagged": "Global yields are at record highs and crude is volatile, with the dollar strong.",
+   "quote": "",
+   "ref": "Resolution para 3; Governor's Statement",
+   "watch_item": "Weekly forex reserves, FPI flows and Brent crude.",
+   "when": "Reserves every Friday; FPI daily.",
+   "if_it_happens": "If crude rises further and foreign flows turn negative, pressure can build on the rupee and on reserves, and imported inflation can rise. If oil eases and flows return, the pressure eases."
+  }
+ ],
+ "followup": [
+  {
+   "text": "CPI rose to 6.1% in October, above the 6% upper tolerance level for the first time in two years.",
+   "ref": "Dec 2026 Resolution para 6"
+  },
+  {
+   "text": "The RBI raised the repo rate by 50 bps to 6.00% in December, larger than the 25 bps increase in October, and kept the calibrated-tightening stance.",
+   "ref": "Dec 2026 Resolution para 2"
+  },
+  {
+   "text": "Forex reserves were $699.4 billion on 27 November, down from $734.6 billion on 2 October.",
+   "ref": "Dec 2026 Governor's Statement"
+  },
+  {
+   "text": "The average daily liquidity surplus since the October policy was ₹1.4 lakh crore, against ₹5.9 lakh crore in the earlier period.",
+   "ref": "Dec 2026 Governor's Statement"
+  }
+ ],
+ "minutes": {
+  "published": "2026-10-21",
+  "members": [
+   {
+    "name": "Dr. Nagesh Kumar",
+    "vote": "Increase 25 bps; stance neutral",
+    "summary": "Flagged the deficient monsoon, crude, precious metals and rupee depreciation. Called the current account deficit manageable at about 1% of GDP and wanted the stance kept neutral given geopolitical and trade uncertainty."
+   },
+   {
+    "name": "Shri Saugata Bhattacharya",
+    "vote": "Increase 25 bps; calibrated tightening",
+    "summary": "Said input prices were near 9% a year and being passed on. Argued policy may be too accommodative with real rates low, and was concerned about balance-of-payments vulnerabilities."
+   },
+   {
+    "name": "Prof. Ram Singh",
+    "vote": "Increase 25 bps; stance neutral",
+    "summary": "Said inflation had spread beyond fuel and commodities, and that household expectations were rising. Preferred mild, incremental increases and warned a tightening stance could imply a long cycle."
+   },
+   {
+    "name": "Shri Indranil Bhattacharyya",
+    "vote": "Increase 25 bps; calibrated tightening",
+    "summary": "Saw inflation rising, averaging about 5.8% over the next three quarters, and wanted pre-emptive action. Said rate cuts were off the table near term."
+   },
+   {
+    "name": "Dr. Poonam Gupta",
+    "vote": "Increase 25 bps; calibrated tightening",
+    "summary": "Noted headline CPI could reach the 6% upper tolerance level, with limited spread to core so far. Said a further increase may be needed."
+   },
+   {
+    "name": "Shri Sanjay Malhotra (Governor)",
+    "vote": "Increase 25 bps; calibrated tightening",
+    "summary": "Said headline CPI was projected to reach the upper tolerance band in Q3 and that rate cuts were off the table near term."
+   }
+  ]
+ },
+ "provenance": {
+  "sources": [
+   {
+    "kind": "resolution",
+    "title": "MPC Resolution, 7 October 2026",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+    "retrieved_at": "2026-12-14"
+   },
+   {
+    "kind": "governor_statement",
+    "title": "Governor's Statement, 7 October 2026",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63744",
+    "retrieved_at": "2026-12-14"
+   },
+   {
+    "kind": "minutes",
+    "title": "Minutes of the MPC meeting, 5-7 October 2026",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+    "retrieved_at": "2026-12-14"
+   }
+  ],
+  "method": "manual",
+  "generated_at": "2026-12-14",
+  "quotes_verified": false,
+  "review": "draft"
+ }
+}

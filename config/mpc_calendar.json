@@ -1,0 +1,42 @@
+{
+ "note": "Meeting dates from the RBI's own schedule. Read by scripts/mpc_calendar.py; the daily job uses them to know which days to look for a policy.",
+ "years": [
+  {
+   "fy": "2026-27",
+   "source_url": "https://www.rbi.org.in/Scripts/Annualpolicy.aspx",
+   "read_on": "2026-12-14",
+   "meetings": [
+    {
+     "start": "2026-04-06",
+     "end": "2026-04-08",
+     "decision": "2026-04-08"
+    },
+    {
+     "start": "2026-06-03",
+     "end": "2026-06-05",
+     "decision": "2026-06-05"
+    },
+    {
+     "start": "2026-08-03",
+     "end": "2026-08-05",
+     "decision": "2026-08-05"
+    },
+    {
+     "start": "2026-10-05",
+     "end": "2026-10-07",
+     "decision": "2026-10-07"
+    },
+    {
+     "start": "2026-12-02",
+     "end": "2026-12-04",
+     "decision": "2026-12-04"
+    },
+    {
+     "start": "2027-02-03",
+     "end": "2027-02-05",
+     "decision": "2027-02-05"
+    }
+   ]
+  }
+ ]
+}

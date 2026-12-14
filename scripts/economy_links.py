@@ -59,6 +59,15 @@ def repo_by_month():
     return out
 
 
+def repo_now():
+    """Repo rate in force today (it can be newer than the last CPI month) and the date it took effect."""
+    path = os.path.join(ROOT, "config", "repo_rate_history.csv")
+    rows = sorted((r["effective_date"], float(r["repo_rate_pct"])) for r in csv.DictReader(open(path, encoding="utf-8")))
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    cur = [r for r in rows if r[0] <= today]
+    return {"value": cur[-1][1], "since": cur[-1][0]} if cur else None
+
+
 def cpi_by_month():
     import economy_data as ed
     reg = json.load(open(ed.REG, encoding="utf-8"))
@@ -195,7 +204,7 @@ def build():
         panels.append({"id": "rates", "kind": "lines", "months": ms, "unit": "%",
                        "series": [{"key": "repo", "values": [repo[m] for m in ms]}, {"key": "cpi", "values": [cpi[m] for m in ms]},
                                   {"key": "real", "values": [real[m] for m in ms]}],
-                       "stat": {"latest": {"repo": repo[ms[-1]], "cpi": cpi[ms[-1]], "real": real[ms[-1]]}, "from": ms[0], "to": ms[-1],
+                       "stat": {"latest": {"repo": repo[ms[-1]], "cpi": cpi[ms[-1]], "real": real[ms[-1]]}, "repo_now": repo_now(), "from": ms[0], "to": ms[-1],
                                 "below_zero_months": sum(1 for v in real.values() if v < 0), "months": len(ms)}})
 
     def paired(pid, a, b, years=10, extra=None):

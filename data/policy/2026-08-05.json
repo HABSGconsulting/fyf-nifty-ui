@@ -1,0 +1,239 @@
+{
+ "id": "2026-08-05",
+ "meeting": {
+  "number": 62,
+  "start": "2026-08-03",
+  "end": "2026-08-05",
+  "next_start": "2026-10-05",
+  "next_end": "2026-10-07",
+  "minutes_due": "2026-08-19"
+ },
+ "decision": {
+  "repo_pct": 5.25,
+  "change_bps": 0,
+  "sdf_pct": 5.0,
+  "msf_bank_pct": 5.5,
+  "stance": {
+   "text": "Neutral",
+   "previous": "Neutral",
+   "changed": false
+  },
+  "vote_summary": "The MPC voted unanimously to keep the repo rate unchanged and retained the neutral stance.",
+  "dissent": []
+ },
+ "projections": {
+  "cpi": {
+   "fy": 5.0,
+   "q": {
+    "Q2 2026-27": 4.7,
+    "Q3 2026-27": 5.9,
+    "Q4 2026-27": 5.5,
+    "Q1 2027-28": 5.3
+   },
+   "risks": "evenly balanced"
+  },
+  "gdp": {
+   "fy": 6.7,
+   "q": {
+    "Q1 2026-27": 7.0,
+    "Q2 2026-27": 6.4,
+    "Q3 2026-27": 6.5,
+    "Q4 2026-27": 6.8,
+    "Q1 2027-28": 7.3
+   },
+   "risks": "evenly balanced"
+  },
+  "core_cpi_fy": 4.3
+ },
+ "latest_prints": {
+  "cpi": {
+   "value": 4.4,
+   "month": "Jun 2026"
+  },
+  "core_cpi": {
+   "value": 3.9,
+   "month": "May-Jun 2026"
+  },
+  "gdp_growth": null,
+  "forex_reserves_usd_bn": {
+   "value": 692.9,
+   "as_on": "31 Jul 2026"
+  },
+  "system_liquidity_lakh_cr": {
+   "value": 1.0,
+   "basis": "average daily surplus since June"
+  },
+  "credit_growth_pct": {
+   "value": 18.6,
+   "as_on": "Jun 2026"
+  },
+  "deposit_growth_pct": {
+   "value": 13.3,
+   "as_on": "Jun 2026"
+  }
+ },
+ "topics": {
+  "inflation": {
+   "prominence": "central",
+   "headline": "CPI rose to 4.4% in June after 16 months below target, and the RBI expects it to peak in Q3 on food and fuel.",
+   "points": [
+    {
+     "text": "June CPI was 4.4%, after 16 consecutive months below target. Food and beverages inflation was 5.1% and fuel 4.5%.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "The 2026-27 projection is 5.0%, with 4.7% in Q2, 5.9% in Q3 and 5.5% in Q4. The peak is expected in Q3.",
+     "ref": "Resolution paras 9-10"
+    },
+    {
+     "text": "It says the rise is primarily on account of supply-side pressures from food and fuel.",
+     "quote": "primarily on account of supply side pressures caused by food and fuel",
+     "ref": "Resolution para 12"
+    },
+    {
+     "text": "Risks named: El Niño's effect on rainfall, volatile oil prices and second-round effects.",
+     "ref": "Governor's Statement"
+    }
+   ]
+  },
+  "growth": {
+   "prominence": "noted",
+   "headline": "Q1 indicators were better than expected, but the RBI projected lower growth of 6.7% for 2026-27.",
+   "points": [
+    {
+     "text": "The projection for 2026-27 is 6.7%, with 7.0% in Q1, 6.4% in Q2, 6.5% in Q3 and 6.8% in Q4.",
+     "ref": "Resolution para 6"
+    },
+    {
+     "text": "The monsoon was 11.9% below normal on 3 August, and reservoirs were at 44.4% of capacity against 69.3% a year earlier.",
+     "ref": "Governor's Statement"
+    }
+   ]
+  },
+  "external": {
+   "prominence": "noted",
+   "headline": "The RBI pointed to the West Asia conflict, oil prices and US dollar strength as risks, with a healthy balance of payments.",
+   "points": [
+    {
+     "text": "It cites the conflict in West Asia, oil prices and US dollar strength.",
+     "ref": "Resolution para 3"
+    },
+    {
+     "text": "Forex reserves were $692.9 billion on 31 July, over 10 months of import cover. FPIs were net sellers of $4.3 billion between April and July.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "The Indian oil basket averaged $83.22 a barrel in June and has rebounded since early July; Brent was up 34.5% over end-June.",
+     "ref": "Governor's Statement"
+    }
+   ]
+  },
+  "liquidity": {
+   "prominence": "noted",
+   "headline": "The system had a moderate surplus and the call rate sat just above the repo rate.",
+   "points": [
+    {
+     "text": "Average daily surplus since June was ₹1.0 lakh crore. The weighted average call rate averaged 5.31%, 6 bps above the repo rate.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "The RBI says it will use two-way operations to keep liquidity sufficient and align the call rate with the repo rate.",
+     "ref": "Governor's Statement"
+    }
+   ]
+  },
+  "rates_guidance": {
+   "prominence": "central",
+   "headline": "The RBI held the rate and kept a neutral stance, saying it needs greater clarity on inflation before acting.",
+   "points": [
+    {
+     "text": "It says it will maintain a close vigil and needs greater clarity to emerge before any policy action.",
+     "quote": "maintain a close vigil",
+     "ref": "Resolution paras 12-13"
+    },
+    {
+     "text": "The next meeting is 5 to 7 October 2026.",
+     "ref": "Resolution para 15"
+    }
+   ]
+  },
+  "financial_stability": {
+   "prominence": "brief",
+   "headline": "Banks showed strong capital and falling bad loans, with credit growing faster than deposits.",
+   "points": [
+    {
+     "text": "Credit grew 18.6% year on year and deposits 13.3% (June). Scheduled commercial banks: capital ratio 17.78%, gross NPA 1.68%.",
+     "ref": "Governor's Statement"
+    },
+    {
+     "text": "Since February 2025, 125 bps of cuts lowered the average rate on fresh loans by 80 bps and on outstanding loans by 91 bps.",
+     "ref": "Governor's Statement"
+    }
+   ]
+  }
+ },
+ "watch": [
+  {
+   "topic": "inflation",
+   "rbi_flagged": "CPI is projected to peak in Q3 (5.9%) on food and fuel, with El Niño and oil as risks.",
+   "quote": "",
+   "ref": "Resolution paras 10-12",
+   "watch_item": "Monthly CPI against the Q3 peak projection, and the monsoon.",
+   "when": "July CPI 12 Aug; August CPI 12 Sep.",
+   "if_it_happens": "If CPI climbs toward 6% earlier than projected, the RBI's own wording on needing clarity before acting can give way to a change of stance. If CPI stays within its path, the wording allows a continued hold."
+  },
+  {
+   "topic": "external",
+   "rbi_flagged": "West Asia tensions, oil prices and US dollar strength.",
+   "quote": "",
+   "ref": "Resolution para 3",
+   "watch_item": "Brent crude and weekly forex reserves.",
+   "when": "Reserves every Friday.",
+   "if_it_happens": "If crude keeps rising, imported inflation and the trade deficit can widen, and the RBI names second-round effects as a risk. If crude eases, that pressure falls."
+  },
+  {
+   "topic": "rates_guidance",
+   "rbi_flagged": "Greater clarity is needed on inflation before any policy action.",
+   "quote": "greater clarity",
+   "ref": "Resolution para 12",
+   "watch_item": "The MPC minutes of 19 August and the 5 to 7 October policy.",
+   "when": "Minutes 19 Aug; policy 7 Oct.",
+   "if_it_happens": "If incoming inflation data are higher than the RBI path, the neutral stance can be revisited at the October meeting. If lower, a hold can continue."
+  }
+ ],
+ "followup": [
+  {
+   "text": "CPI rose to 4.8% in August (4.4% in June), and the RBI raised its 2026-27 CPI projection to 5.2% from 5.0%.",
+   "ref": "Oct 2026 Resolution paras 8-9"
+  },
+  {
+   "text": "In October the RBI raised the repo rate by 25 bps to 5.50% and moved its stance from neutral to calibrated tightening.",
+   "ref": "Oct 2026 Resolution para 2"
+  },
+  {
+   "text": "The 2026-27 growth projection was raised to 7.1% from 6.7%.",
+   "ref": "Oct 2026 Resolution para 7"
+  }
+ ],
+ "minutes": null,
+ "provenance": {
+  "sources": [
+   {
+    "kind": "resolution",
+    "title": "MPC Resolution, 5 August 2026",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63287",
+    "retrieved_at": "2026-12-14"
+   },
+   {
+    "kind": "governor_statement",
+    "title": "Governor's Statement, 5 August 2026",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63288",
+    "retrieved_at": "2026-12-14"
+   }
+  ],
+  "method": "manual",
+  "generated_at": "2026-12-14",
+  "quotes_verified": false,
+  "review": "draft"
+ }
+}
