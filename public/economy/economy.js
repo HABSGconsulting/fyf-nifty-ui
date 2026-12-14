@@ -144,6 +144,8 @@
   }
 
   document.addEventListener("click", function (ev) {
+    var ib = ev.target.closest("[data-insight]");
+    if (ib && INSIGHT[ib.getAttribute("data-insight")]) { var I = INSIGHT[ib.getAttribute("data-insight")]; return open(I.kick.toUpperCase(), I.title, I.html); }
     var c = ev.target.closest("[data-ind]"), s = ev.target.closest("[data-sec]"), st = ev.target.closest("[data-strip]");
     if (ev.target.closest("#econMethodBtn")) return openMethod();
     if (s) return openSection(s.getAttribute("data-sec"));
@@ -248,7 +250,7 @@
     if (!T.cites || !T.cites.length) return "";
     return "<h5>" + esc(L.ex.cites_h) + '</h5><ul class="econ-xp-cites">' + T.cites.map(function (c) { return "<li>" + esc(c.t) + ' <a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.src) + " ↗</a></li>"; }).join("") + '</ul><p class="econ-xp-n">' + esc(L.ex.cites_n) + "</p>";
   }
-  function explainRates(P, T, L) {
+  function explainRatesFull(P, T, L) {
     var x = L.ex, S = P.stat, real = P.series[2].values, cpi = P.series[1].values, n = real.length, avg = real.reduce(function (a, b) { return a + b; }, 0) / n;
     var hi = cpi.filter(function (v) { return v > 6; }).length, lo = cpi.filter(function (v) { return v < 2; }).length;
     var m = { real: sg(S.latest.real), repo: S.latest.repo.toFixed(2), cpi: S.latest.cpi.toFixed(2), from: monthLabel(S.from, L), avg: sg(avg), below: S.below_zero_months, months: n, share: Math.round(S.below_zero_months / n * 100), hi: hi, lo: lo, mid: n - hi - lo };
@@ -258,9 +260,9 @@
     return '<div class="econ-xp"><h4>' + esc(x.rates_h) + "</h4>" + key + "<ul><li>" + esc(fill(x.rates_b1, m)) + "</li><li>" + esc(x.rates_b2) + "</li><li>" + esc(fill(x.rates_b3, m)) + "</li><li>" + esc(x.rates_b4) + "</li></ul>" + ev +
       '<p class="econ-xp-cav">' + esc(x.rates_cav) + '</p><h5>' + esc(x.drivers_h) + "</h5><p>" + esc(T.drivers) + "</p>" + citesHtml(T, L) + '<p class="econ-xp-foot">' + esc(x.foot) + "</p></div>";
   }
-  function explain(P, T, L) {
+  function explainFull(P, T, L) {
     var S = P.stat, x = L.ex; if (!x) return "";
-    if (P.id === "rates") return explainRates(P, T, L);
+    if (P.id === "rates") return explainRatesFull(P, T, L);
     if (S.r === null || S.r === undefined || !T.lead) return "";
     var q = !!P.quarterly, a = Math.abs(S.r), si = a < 0.2 ? 0 : a < 0.4 ? 1 : a < 0.7 ? 2 : 3, r = sg(S.r), li = [];
     var unit = q ? x.unit_q : x.unit_m;
@@ -283,6 +285,26 @@
       '<div class="econ-xp-two">' + scatter(P, T, L) + "<div>" + tab + "</div></div>" +
       "<h5>" + esc(x.drivers_h) + "</h5><p>" + esc(T.drivers) + "</p>" + citesHtml(T, L) + '<p class="econ-xp-foot">' + esc(x.foot) + "</p></div>";
   }
+  var INSIGHT = {};
+  function miniList(items) { return '<ul class="econ-mini-l">' + items.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>"; }
+  function explainMini(P, T, L) {
+    var S = P.stat, x = L.ex; if (!x) return "";
+    var cta = '<button type="button" class="econ-insight-btn" data-insight="' + esc(P.id) + '">' + esc(x.cta) + "</button>";
+    if (P.id === "rates") {
+      var real = P.series[2].values, cpi = P.series[1].values, avg = real.reduce(function (a, b) { return a + b; }, 0) / real.length, hi = cpi.filter(function (v) { return v > 6; }).length;
+      return '<div class="econ-mini">' + miniList([fill(x.m_rates1, { avg: sg(avg), from: monthLabel(S.from, L) }), fill(x.m_rates2, { hi: hi, months: real.length }), x.m_rates3]) + cta + "</div>";
+    }
+    if (S.r === null || S.r === undefined || !T.lead) return "";
+    var a = Math.abs(S.r), si = a < 0.2 ? 0 : a < 0.4 ? 1 : a < 0.7 ? 2 : 3, li = [], r = sg(S.r);
+    var pos = function (v) { return ((v + 1) / 2 * 100).toFixed(1); };
+    var bar = '<div class="econ-xp-bar" role="img" aria-label="' + esc(r) + '"><span class="rg" style="left:' + (S.ci ? pos(S.ci[0]) : pos(S.r)) + "%;width:" + (S.ci ? (pos(S.ci[1]) - pos(S.ci[0])).toFixed(1) : 0) + '%"></span><span class="mk" style="left:' + pos(S.r) + '%"></span><em>\u22121</em><em>0</em><em>+1</em></div>';
+    if (S.r2 !== undefined) li.push(fill(x.m_r2, { p: Math.round(S.r2 * 100) }));
+    if (S.ci) li.push(fill(S.ci[0] <= 0 && S.ci[1] >= 0 ? x.m_ci0 : x.m_ci1, { lo: sg(S.ci[0]), hi: sg(S.ci[1]) }));
+    if (S.ex && Math.abs(S.r) - Math.abs(S.ex.r) > 0.15) li.push(fill(x.m_ex, { r: sg(S.ex.r) }));
+    else if (P.kind === "rebased" || P.dual) li.push(x.m_lev);
+    return '<div class="econ-mini"><p class="econ-mini-h"><span class="econ-xp-r">' + esc(r) + "</span> " + esc(fill(x.m_head, { r: "", s: x.s[si], sign: S.r >= 0 ? x.pos : x.neg }).replace(/^[:\s]+/, "")) + "</p>" + bar + miniList(li) + cta + "</div>";
+  }
+  function explain(P, T, L) { INSIGHT[P.id] = { title: T.title, html: explainFull(P, T, L), kick: (L.ex && L.ex.kick) || "" }; return explainMini(P, T, L); }
   function guidesHtml(gs, L) {
     if (!gs || !gs.length) return "";
     return '<ul class="econ-lguides">' + gs.map(function (g) { return '<li><a href="' + g.href + '">' + esc(L.ui.guide.replace("{title}", g.title)) + "</a></li>"; }).join("") + "</ul>";
