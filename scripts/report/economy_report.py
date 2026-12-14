@@ -78,6 +78,8 @@ EXTRA_CSS = """
 .eb{border-top:.4mm solid #DDD5C6;padding:3mm 0 2.6mm}.eb:first-of-type{border-top:0;padding-top:0}
 .eh{display:flex;justify-content:space-between;align-items:flex-end}.en{font:600 12.5pt Fraunces,serif;color:#122B25}.eu{font-size:7.8pt;color:#5B6E68;margin-top:.6mm}
 .ev{font:600 22pt Fraunces,serif;color:#0B4F4A}.et{margin:1mm 0 0;font-size:8.6pt;line-height:1.42;color:#3D524C}.et.warn{color:#6b5a3a}
+.dn ul.pts li{font-size:8.1pt;line-height:1.36;padding-bottom:.9mm}.dn ul.pts li:before{top:1.6mm;width:1.6mm;height:1.6mm}.dn .et,.dn .box p{font-size:8.1pt;line-height:1.38;margin:0 0 1mm}.dn .box{padding:2mm 3mm;margin:0 0 2mm}.dn h2{font-size:10pt;margin:2mm 0 1mm}.dn .note{font-size:7.3pt;margin:1mm 0 0}.dn .fig{margin:0}.dn .cap{font-size:7.2pt}.dn table{font-size:8pt}
+table.apx{font-size:8pt}table.apx td{vertical-align:top;padding:1.6mm 2mm;line-height:1.35}table.apx td:first-child{width:24%}table.apx td:last-child{width:22%;color:#5B6E68}
 .es{font-size:7.8pt;color:#5B6E68;margin-top:1.2mm}.g2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}.g2 .eb{border-top:0}.g2 .ev{font-size:17pt}
 """
 
@@ -149,10 +151,14 @@ def build(now=None):
            f"<b>Rupee.</b> USD/INR is {ind['usdinr']['value']}, {fmt_chg(ind['usdinr']['chg_1y'], 'pct')} over a year; Brent crude is US${ind['brent']['value']} a barrel.",
            f"<b>Investors.</b> Mutual fund assets stand at ₹{ind['aum']['value']} lakh crore across {ind['folios']['value']} crore folios."]
     inner = ('<div class="kick">Snapshot</div><h1>The economy at a glance</h1>'
-             '<p class="lead">Sixteen official and market series, each shown with its latest reading and its change over one month and one year.</p>'
-             + K.table(["Indicator", "Unit", "Latest", "1 month", "1 year", "As of"], rows, right=(2, 3, 4)) + '<h2>In brief</h2>' + K.points(pts)
+             '<p class="lead">The official and market series now live,, each shown with its latest reading and its change over one month and one year.</p>'
+             + K.table(["Indicator", "Unit", "Latest", "1 month", "1 year", "As of"], rows[:15], right=(2, 3, 4))
              + '<p class="note">Changes are in percentage points (pp) for rates and growth figures, and per cent for levels. Where a monthly release is the latest, “as of” is the month it covers.</p>')
-    pages.append(("At a glance", "The economy at a glance", inner, K.more(g["inflation-rates-growth-dials"]["title"], g["inflation-rates-growth-dials"]["url_en"])))
+    pages.append(("At a glance", "The economy at a glance", inner, ""))
+    inner2 = ('<div class="kick">Snapshot</div><h1>The economy at a glance (continued)</h1>'
+              + K.table(["Indicator", "Unit", "Latest", "1 month", "1 year", "As of"], rows[15:], right=(2, 3, 4)) + '<h2>In brief</h2>' + K.points(pts)
+              + '<p class="note">Changes are in percentage points (pp) for rates and growth figures, and per cent for levels.</p>')
+    pages.append(("At a glance (continued)", "At a glance (continued)", inner2, K.more(g["inflation-rates-growth-dials"]["title"], g["inflation-rates-growth-dials"]["url_en"])))
 
     # any live indicator not placed in a group above still reaches the report (new feeds appear automatically)
     placed = {k for g_ in GROUPS for k in g_[3]}
@@ -175,6 +181,15 @@ def build(now=None):
     gp = growth_history_page(g)
     if gp:
         pages.append(gp)
+
+    app = ["<tr><td><b>" + K.e(cfg[k]["title"]) + "</b></td><td>" + K.e(cfg[k]["mechanism"]) + "</td><td>" + ", ".join(K.e(g[x]["title"]) for x in cfg[k]["guides"][:1] if x in g) + "</td></tr>" for k in cfg if k in ind]
+    per = 9
+    for i in range(0, len(app), per):
+        n_ = i // per + 1
+        pages.append(("How to read each indicator", "How to read each indicator" + (f" ({n_})" if len(app) > per else ""),
+                      '<div class="kick">Appendix</div><h1>How to read each indicator</h1><p class="lead">How each series is built and where to read more on the website.</p><table class="apx"><thead><tr><th>Indicator</th><th>How it works</th><th>Guide</th></tr></thead><tbody>' + "".join(app[i:i + per]) + "</tbody></table>", ""))
+    import economy_links_pages as ELP
+    pages += ELP.pages(g)
 
     picks = ["inflation-rates-growth-dials", "macro-data-and-long-term-plans", "base-effects"]
     gh = ""
