@@ -323,6 +323,10 @@ def run_discover(ids, key, models, session, dry):
             print(f"  {i}: sources already saved"); continue
         model, text, raw = ask(models, key, DISCOVER.format(today=date.today().isoformat(), what=TARGETS[i]["what"]))
         item = parse_model_json(text) if model else None
+        if not model:
+            print(f"  {i}: search call failed ({text[:160]})")
+        elif not item:
+            print(f"  {i}: search answered but gave no readable list")
         urls = []
         for u in (item or {}).get("urls", []):
             u = pib_url(u)

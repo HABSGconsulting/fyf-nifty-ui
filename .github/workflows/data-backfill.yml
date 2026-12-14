@@ -134,5 +134,5 @@ jobs:
           done
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
           git commit -m "data: backfill ${{ github.event.inputs.dataset }} ${{ github.event.inputs.start_date }} to ${{ github.event.inputs.end_date }}"
-          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 5; done
+          for i in 1 2 3; do git pull --rebase --autostash origin main && git push origin main && exit 0; sleep 5; done
           exit 1
