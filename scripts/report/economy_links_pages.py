@@ -54,10 +54,11 @@ def bullets(P, T, L):
     out = []
     if P["id"] == "rates":
         real, cpi = P["series"][2]["values"], P["series"][1]["values"]
+        rn = S["repo_now"]["value"] if S.get("repo_now") else S["latest"]["repo"]
         n = len(real); avg = sum(real) / n
         hi = sum(1 for v in cpi if v > 6); lo = sum(1 for v in cpi if v < 2)
         m = dict(real=sg(S["latest"]["real"]), repo=f"{S['latest']['repo']:.2f}", cpi=f"{S['latest']['cpi']:.2f}", **{"from": mlabel(S["from"])},
-                 avg=sg(avg), below=S["below_zero_months"], months=n, share=int(S["below_zero_months"] / n * 100 + .5), hi=hi, lo=lo, mid=n - hi - lo, r2=sg(S["latest"]["repo"] - 2), r6=sg(S["latest"]["repo"] - 6))
+                 avg=sg(avg), below=S["below_zero_months"], months=n, share=int(S["below_zero_months"] / n * 100 + .5), hi=hi, lo=lo, mid=n - hi - lo, r2=sg(rn - 2), r6=sg(rn - 6), repo_now=f"{rn:.2f}", since=mlabel(S["repo_now"]["since"][:7]) if S.get("repo_now") else "", to=mlabel(S["to"]))
         for k in ("rates_b1", "rates_b2", "rates_b3", "rates_b4"):
             out.append(fill(x[k], **m))
         return out, x["rates_cav"]

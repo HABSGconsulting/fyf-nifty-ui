@@ -213,7 +213,7 @@
   function statLine(P, L) {
     var st = P.stat, T = L.panels[P.id], u = L.ui, nm = L.names;
     if (T.stat) return T.stat.replace(/\{(\w+)\}/g, function (_, k) {
-      var map = { repo: st.latest && st.latest.repo, cpi: st.latest && st.latest.cpi, real: st.latest && st.latest.real, below: st.below_zero_months, months: st.months,
+      var rn = st.repo_now || {}; var map = { repo: st.latest && st.latest.repo, repo_now: rn.value !== undefined ? rn.value : (st.latest && st.latest.repo), since: rn.since ? monthLabel(rn.since.slice(0, 7), L) : "", to: st.to && monthLabel(st.to, L), cpi: st.latest && st.latest.cpi, real: st.latest && st.latest.real, below: st.below_zero_months, months: st.months,
                   from: st.from && monthLabel(st.from, L), start: st.start && monthLabel(st.start, L), usd: st.usd_total, inr: st.inr_total };
       var v = map[k]; return v === undefined || v === null ? "" : (typeof v === "number" ? fmtNum(v, k === "months" || k === "below" ? 0 : (k === "usd" || k === "inr" ? 0 : 2)) : v);
     });
@@ -251,13 +251,13 @@
     return "<h5>" + esc(L.ex.cites_h) + '</h5><ul class="econ-xp-cites">' + T.cites.map(function (c) { return "<li>" + esc(c.t) + ' <a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.src) + " ↗</a></li>"; }).join("") + '</ul><p class="econ-xp-n">' + esc(L.ex.cites_n) + "</p>";
   }
   function explainRatesFull(P, T, L) {
-    var x = L.ex, S = P.stat, real = P.series[2].values, cpi = P.series[1].values, n = real.length, avg = real.reduce(function (a, b) { return a + b; }, 0) / n;
+    var x = L.ex, S = P.stat, rn = S.repo_now ? S.repo_now.value : S.latest.repo, real = P.series[2].values, cpi = P.series[1].values, n = real.length, avg = real.reduce(function (a, b) { return a + b; }, 0) / n;
     var hi = cpi.filter(function (v) { return v > 6; }).length, lo = cpi.filter(function (v) { return v < 2; }).length;
-    var m = { real: sg(S.latest.real), repo: S.latest.repo.toFixed(2), cpi: S.latest.cpi.toFixed(2), from: monthLabel(S.from, L), avg: sg(avg), below: S.below_zero_months, months: n, share: Math.round(S.below_zero_months / n * 100), hi: hi, lo: lo, mid: n - hi - lo, r2: sg(S.latest.repo - 2), r6: sg(S.latest.repo - 6) };
+    var m = { real: sg(S.latest.real), repo: S.latest.repo.toFixed(2), cpi: S.latest.cpi.toFixed(2), from: monthLabel(S.from, L), avg: sg(avg), below: S.below_zero_months, months: n, share: Math.round(S.below_zero_months / n * 100), hi: hi, lo: lo, mid: n - hi - lo, r2: sg(rn - 2), r6: sg(rn - 6), repo_now: rn.toFixed(2), since: S.repo_now ? monthLabel(S.repo_now.since.slice(0, 7), L) : "", to: monthLabel(S.to, L) };
     var evs = Object.keys(x.events || {}).filter(function (k) { return P.months.indexOf(k) >= 0; });
     var key = '<p class="econ-xp-key"><i class="k-neg"></i>' + esc(x.neg_shade) + ' <i class="k-band"></i>' + esc(x.band) + ' <i class="k-tgt"></i>' + esc(x.tgt) + "</p>";
     var ev = evs.length ? '<p class="econ-xp-ev"><b>' + esc(x.ev_h) + ":</b> " + evs.map(function (k) { return esc(monthLabel(k, L) + ": " + x.events[k]); }).join("; ") + ". " + esc(x.ev_n) + "</p>" : "";
-    return '<div class="econ-xp"><h4>' + esc(x.rates_h) + "</h4>" + key + "<ul><li>" + esc(fill(x.rates_b1, m)) + "</li><li>" + esc(x.rates_b2) + "</li><li>" + esc(fill(x.rates_b3, m)) + "</li><li>" + esc(x.rates_b4) + "</li></ul>" + ev +
+    return '<div class="econ-xp"><h4>' + esc(x.rates_h) + "</h4>" + key + "<ul><li>" + esc(fill(x.rates_b1, m)) + "</li><li>" + esc(x.rates_b2) + "</li><li>" + esc(fill(x.rates_b3, m)) + "</li><li>" + esc(fill(x.rates_b4, m)) + "</li></ul>" + ev +
       '<p class="econ-xp-cav">' + esc(x.rates_cav) + '</p><h5>' + esc(x.drivers_h) + "</h5><p>" + esc(T.drivers) + "</p>" + citesHtml(T, L) + '<p class="econ-xp-foot">' + esc(x.foot) + "</p></div>";
   }
   function explainFull(P, T, L) {
