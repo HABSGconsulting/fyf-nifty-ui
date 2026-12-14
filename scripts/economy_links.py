@@ -101,6 +101,80 @@ def corr(x, y):
     return round(sum((a - mx) * (b - my) for a, b in zip(xs, ys)) / (sx * sy), 2), len(keys)
 
 
+def _pearson(xs, ys):
+    n = len(xs)
+    if n < 8:
+        return None
+    mx, my = sum(xs) / n, sum(ys) / n
+    sx = math.sqrt(sum((a - mx) ** 2 for a in xs)); sy = math.sqrt(sum((b - my) ** 2 for b in ys))
+    if not sx or not sy:
+        return None
+    return sum((a - mx) * (b - my) for a, b in zip(xs, ys)) / (sx * sy)
+
+
+def _ranks(v):
+    order = sorted(range(len(v)), key=lambda i: v[i]); rk = [0.0] * len(v); i = 0
+    while i < len(order):
+        j = i
+        while j + 1 < len(order) and v[order[j + 1]] == v[order[i]]:
+            j += 1
+        for k in range(i, j + 1):
+            rk[order[k]] = (i + j) / 2 + 1
+        i = j + 1
+    return rk
+
+
+def _ci(r, n):
+    """95% interval for r by the Fisher transform, and a two-sided p-value (normal approximation)."""
+    if n < 5 or abs(r) >= 0.9999:
+        return None, None
+    z, se = math.atanh(r), 1 / math.sqrt(n - 3)
+    p = math.erfc(abs(z) / se / math.sqrt(2))
+    return [round(math.tanh(z - 1.96 * se), 2), round(math.tanh(z + 1.96 * se), 2)], round(p, 3)
+
+
+def more_stats(x, y, eff_div=1, skip=None, roll_w=None, lags=(-3, 3), periods=None, sx=1, sy=1):
+    """Extra descriptive numbers for one pair of series (dicts keyed by period).
+    eff_div: overlapping windows (a year-on-year figure every quarter overlaps its neighbours by 3 of 4 quarters),
+    so the effective sample is n / eff_div and the interval widens to match.
+    skip: periods left out for the 'without the shock' check."""
+    keys = sorted(set(x) & set(y))
+    xs, ys = [x[k] for k in keys], [y[k] for k in keys]
+    r = _pearson(xs, ys)
+    if r is None:
+        return {}
+    n = len(keys); neff = max(6, round(n / eff_div))
+    ci, pv = _ci(r, neff)
+    out = {"r2": round(r * r, 3), "n_eff": neff, "ci": ci, "p": pv}
+    rho = _pearson(_ranks(xs), _ranks(ys))
+    out["rho"] = None if rho is None else round(rho, 2)
+    if skip:
+        k2 = [k for k in keys if k not in skip]
+        r2 = _pearson([x[k] for k in k2], [y[k] for k in k2])
+        if r2 is not None:
+            out["ex"] = {"r": round(r2, 2), "n": len(k2), "dropped": len(keys) - len(k2)}
+    if roll_w and n > roll_w + 4:
+        rr = [_pearson(xs[i - roll_w:i], ys[i - roll_w:i]) for i in range(roll_w, n + 1)]
+        rr = [v for v in rr if v is not None]
+        if rr:
+            out["roll"] = {"w": roll_w, "min": round(min(rr), 2), "max": round(max(rr), 2), "last": round(rr[-1], 2),
+                           "neg_share": round(sum(1 for v in rr if v < 0) / len(rr), 2), "k": len(rr)}
+    if periods:
+        best = None
+        for L in range(lags[0], lags[1] + 1):
+            pr = [(x[k], y[periods[periods.index(k) + L]]) for k in keys if k in periods and 0 <= periods.index(k) + L < len(periods) and periods[periods.index(k) + L] in y]
+            if len(pr) >= 20:
+                v = _pearson([a for a, b in pr], [b for a, b in pr])
+                if v is not None and (best is None or abs(v) > abs(best["r"])):
+                    best = {"k": L, "r": round(v, 2), "n": len(pr)}
+        zero = out.get("r")
+        out["lag"] = best
+    step = max(1, n // 60)
+    out["pts"] = [[round(a * sx, 2), round(b * sy, 2)] for a, b in list(zip(xs, ys))[::step]]
+    out["xr"] = [round(min(xs) * sx, 2), round(max(xs) * sx, 2)]; out["yr"] = [round(min(ys) * sy, 2), round(max(ys) * sy, 2)]
+    return out
+
+
 def window(months, n):
     return months[-n:] if len(months) > n else months
 
@@ -128,10 +202,14 @@ def build():
         ms = window([m for m in allm if m in S[a] and m in S[b]], years * 12)
         if len(ms) < MIN_MONTHS:
             return
-        r, n = corr(pct_changes(S[a], window(ms, 60)), pct_changes(S[b], window(ms, 60)))
+        w60 = window(ms, 60)
+        r, n = corr(pct_changes(S[a], w60), pct_changes(S[b], w60))
+        pa, pb = pct_changes(S[a], ms), pct_changes(S[b], ms)
+        st = {"r": r, "n": n, "from": w60[0], "to": ms[-1]}
+        st.update(more_stats({k: v for k, v in pa.items() if k >= w60[1]}, {k: v for k, v in pb.items() if k >= w60[1]}, 1, None, 24, periods=ms, sx=100, sy=100))
         panels.append({"id": pid, "kind": "rebased", "months": ms, "unit": "index, start = 100",
                        "series": [{"key": a, "values": rebase(S[a], ms)}, {"key": b, "values": rebase(S[b], ms)}],
-                       "stat": {"r": r, "n": n, "from": window(ms, 60)[0], "to": ms[-1]}})
+                       "stat": st})
 
     paired("rupee", "inr", "dxy")
     paired("oil", "brent", "inr")
@@ -142,10 +220,12 @@ def build():
     if len(ms) >= MIN_MONTHS:
         gi = {m: S["gold"][m] * S["inr"][m] for m in ms}
         r, n = corr(pct_changes(S["gold"], ms[-60:]), pct_changes(S["inr"], ms[-60:]))
+        gx = pct_changes(S["gold"], ms), pct_changes(S["inr"], ms)
+        gst = more_stats({k: v for k, v in gx[0].items() if k >= ms[-60:][0]}, {k: v for k, v in gx[1].items() if k >= ms[-60:][0]}, 1, None, 24, periods=ms, sx=100, sy=100)
         panels.append({"id": "gold", "kind": "rebased", "months": ms, "unit": "index, start = 100",
                        "series": [{"key": "gold_usd", "values": rebase(S["gold"], ms)}, {"key": "gold_inr", "values": rebase(gi, ms)}],
-                       "stat": {"r": r, "n": n, "start": ms[0], "from": ms[-60:][0], "to": ms[-1], "usd_total": round(rebase(S["gold"], ms)[-1] - 100, 1),
-                                "inr_total": round(rebase(gi, ms)[-1] - 100, 1)}})
+                       "stat": dict({"r": r, "n": n, "start": ms[0], "from": ms[-60:][0], "to": ms[-1], "usd_total": round(rebase(S["gold"], ms)[-1] - 100, 1),
+                                "inr_total": round(rebase(gi, ms)[-1] - 100, 1)}, **gst)})
 
     # growth and the market, by quarter
     g = gdp_yoy_by_quarter()
@@ -153,17 +233,22 @@ def build():
     if len(qs) >= MIN_QUARTERS:
         ny = {q: round((S["nifty"][q] / S["nifty"][shift(q, -12)] - 1) * 100, 1) for q in qs}
         r, n = corr({q: g[q] for q in qs}, ny)
+        shock = {q for q in qs if "2020-03" <= q <= "2021-06"}      # the 2020 fall and the rebound, left out in one check
+        st = {"r": r, "n": n, "from": qs[0], "to": qs[-1], "span_quarters": len(qs)}
+        st.update(more_stats({q: g[q] for q in qs}, ny, 4, shock, 20, periods=qs))
         panels.append({"id": "growth", "kind": "lines", "months": qs, "unit": "% year on year", "quarterly": True,
                        "series": [{"key": "gdp", "values": [round(g[q], 1) for q in qs]}, {"key": "nifty_yoy", "values": [ny[q] for q in qs]}],
-                       "stat": {"r": r, "n": n, "from": qs[0], "to": qs[-1]}})
+                       "stat": st})
 
     # India VIX against the index
     ms = window([m for m in allm if m in S["vix"] and m in S["nifty"]], 120)
     if len(ms) >= MIN_MONTHS:
         r, n = corr(pct_changes(S["nifty"], ms[-60:]), diff_changes(S["vix"], ms[-60:]))
+        vx = {k: v for k, v in pct_changes(S["nifty"], ms).items() if k >= ms[-60:][0]}, {k: v for k, v in diff_changes(S["vix"], ms).items() if k >= ms[-60:][0]}
+        vst = more_stats(vx[0], vx[1], 1, None, 24, periods=ms, sx=100)
         panels.append({"id": "vix", "kind": "lines", "months": ms, "unit": "VIX level / index, start = 100", "dual": True,
                        "series": [{"key": "nifty", "values": rebase(S["nifty"], ms)}, {"key": "vix", "values": [round(S["vix"][m], 2) for m in ms]}],
-                       "stat": {"r": r, "n": n, "from": ms[-60:][0], "to": ms[-1]}})
+                       "stat": dict({"r": r, "n": n, "from": ms[-60:][0], "to": ms[-1]}, **vst)})
 
     # correlation table: monthly changes over the last five years
     keys = ["nifty", "mid", "small", "sp", "inr", "dxy", "brent", "gold", "vix", "us10y"]

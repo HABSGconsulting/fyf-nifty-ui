@@ -82,6 +82,21 @@
      "real-interest-rates",
      "repo-rate-explained",
      "nominal-vs-real"
+    ],
+    "drivers": "Moves in the real rate come from two sides: policy (the RBI's repo decisions) and prices (food, fuel and core inflation). Core CPI, food inflation, the 10-year G-sec yield and credit growth sit in the cards above and below.",
+    "xlab": "",
+    "ylab": "",
+    "cites": [
+     {
+      "t": "Inflation targeting: the RBI is tasked with keeping CPI inflation at 4%, with a tolerance band of 2% to 6%. A real rate that stays below zero for long means prices have outrun the policy rate.",
+      "src": "RBI",
+      "url": "https://www.rbi.org.in/"
+     },
+     {
+      "t": "Lending and deposit rates (not held here) show how much of a repo change reaches borrowers and savers.",
+      "src": "RBI",
+      "url": "https://www.rbi.org.in/"
+     }
     ]
    },
    "rupee": {
@@ -92,6 +107,21 @@
      "why-the-rupee-moves",
      "us-yields-and-the-dollar",
      "exchange-rates-101"
+    ],
+    "meaning": "A positive number means months when the dollar index rose also tended to be months when USD/INR rose (a weaker rupee).",
+    "drivers": "Other things that move the rupee: the trade and current-account gap, foreign capital flows, oil prices, RBI's market operations and the interest-rate gap with the US.",
+    "xlab": "USD/INR, monthly % change",
+    "ylab": "Dollar index, monthly % change",
+    "lead": [
+     "USD/INR",
+     "the dollar index"
+    ],
+    "cites": [
+     {
+      "t": "The RBI publishes a real effective exchange rate (REER), which measures the rupee against a trade-weighted basket and is a closer gauge of rupee strength than the dollar index alone.",
+      "src": "RBI",
+      "url": "https://www.rbi.org.in/"
+     }
     ]
    },
    "oil": {
@@ -102,6 +132,26 @@
      "crude-oil-and-india",
      "current-account-explained",
      "why-the-rupee-moves"
+    ],
+    "meaning": "A positive number means months when Brent rose also tended to be months when USD/INR rose (a weaker rupee).",
+    "drivers": "Oil is one of several drivers. Capital flows, the strength of the dollar and RBI operations can outweigh it for long stretches.",
+    "xlab": "Brent, monthly % change",
+    "ylab": "USD/INR, monthly % change",
+    "lead": [
+     "Brent",
+     "USD/INR"
+    ],
+    "cites": [
+     {
+      "t": "India's crude import volumes and bill are published by the petroleum ministry's planning cell; the dollar bill is what reaches the rupee.",
+      "src": "PPAC, Ministry of Petroleum",
+      "url": "https://ppac.gov.in/"
+     },
+     {
+      "t": "The current-account balance shows how much of that dollar demand is met by trade and how much needs capital inflows.",
+      "src": "RBI",
+      "url": "https://www.rbi.org.in/"
+     }
     ]
    },
    "global": {
@@ -112,6 +162,21 @@
      "why-india-watches-the-fed",
      "comparing-countries",
      "correlation-is-not-cause"
+    ],
+    "meaning": "A positive number means months when the S&P 500 rose also tended to be months when the NIFTY 50 rose.",
+    "drivers": "The NIFTY 50 also follows Indian company earnings, domestic fund flows, RBI and government policy and local news.",
+    "xlab": "NIFTY 50, monthly % change",
+    "ylab": "S&P 500, monthly % change",
+    "lead": [
+     "the NIFTY 50",
+     "the S&P 500"
+    ],
+    "cites": [
+     {
+      "t": "Index levels, valuation ratios (P/E, P/B) and turnover for the NIFTY 50 are published by the exchange.",
+      "src": "NSE India",
+      "url": "https://www.nseindia.com/"
+     }
     ]
    },
    "gold": {
@@ -123,6 +188,31 @@
      "exchange-rates-101",
      "why-the-rupee-moves",
      "nominal-vs-real"
+    ],
+    "meaning": "A negative number means months when the rupee weakened (USD/INR up) tended to be months when gold's dollar price rose less, or fell.",
+    "drivers": "The gap between the two lines is the rupee's effect. Gold's dollar price itself moves with real interest rates, the dollar, central-bank buying and demand in India.",
+    "xlab": "Gold in dollars, monthly % change",
+    "ylab": "USD/INR, monthly % change",
+    "lead": [
+     "gold",
+     "USD/INR"
+    ],
+    "cites": [
+     {
+      "t": "The real yield on US inflation-indexed 10-year bonds is the usual yardstick for what holding gold gives up. It is not held here; the series is public.",
+      "src": "FRED, US Treasury inflation-indexed 10-year yield",
+      "url": "https://fred.stlouisfed.org/series/DFII10"
+     },
+     {
+      "t": "Central-bank purchases and ETF flows are reported by the council each quarter.",
+      "src": "World Gold Council",
+      "url": "https://www.gold.org/goldhub"
+     },
+     {
+      "t": "Indian customs duty and GST on gold change the rupee price independent of the dollar price.",
+      "src": "CBIC",
+      "url": "https://www.cbic.gov.in/"
+     }
     ]
    },
    "growth": {
@@ -133,6 +223,26 @@
      "growth-vs-stock-returns",
      "reading-gdp-growth",
      "correlation-is-not-cause"
+    ],
+    "meaning": "A positive number would mean quarters with faster GDP growth tended to be quarters with a higher NIFTY 50 change over the year.",
+    "drivers": "Other things that move the index: company earnings growth, interest rates and bond yields, inflation, foreign and domestic fund flows, credit growth, and the price paid for each rupee of earnings (the P/E ratio).",
+    "xlab": "GDP growth, % year on year",
+    "ylab": "NIFTY 50, % over the year",
+    "lead": [
+     "GDP growth",
+     "the NIFTY 50"
+    ],
+    "cites": [
+     {
+      "t": "GDP growth is released quarterly with a lag, and early estimates are later revised. Official release calendars are on the ministry's site.",
+      "src": "MoSPI",
+      "url": "https://www.mospi.gov.in/"
+     },
+     {
+      "t": "The index also reflects the price paid for each rupee of earnings (P/E), published by the exchange.",
+      "src": "NSE India",
+      "url": "https://www.nseindia.com/"
+     }
     ]
    },
    "vix": {
@@ -143,6 +253,21 @@
      "implied-vs-realised-volatility-india-vix",
      "risk-volatility-and-loss",
      "correlation-is-not-cause"
+    ],
+    "meaning": "A negative number means months when the NIFTY 50 fell tended to be months when India VIX rose.",
+    "drivers": "India VIX also moves with scheduled events (the Budget, elections, results), global swings and demand for options.",
+    "xlab": "NIFTY 50, monthly % change",
+    "ylab": "India VIX, monthly change in points",
+    "lead": [
+     "the NIFTY 50",
+     "India VIX"
+    ],
+    "cites": [
+     {
+      "t": "India VIX methodology and history are published by the exchange; it reflects option prices for the next 30 days and carries no direction.",
+      "src": "NSE India",
+      "url": "https://www.nseindia.com/"
+     }
     ]
    }
   },
@@ -153,6 +278,88 @@
     "correlation-is-not-cause",
     "reading-charts-axes-scales"
    ]
+  },
+  "ex": {
+   "h": "What this number means",
+   "scale": "The scale runs from −1 (always opposite) through 0 (no link) to +1 (always together). A correlation of {r} is {s} and {sign}: a tendency, not a dependable rule.",
+   "s": [
+    "very weak",
+    "weak",
+    "moderate",
+    "strong"
+   ],
+   "pos": "positive",
+   "neg": "negative",
+   "r2": "Shared variation (r²) is {p}%: about {p}% of the ups and downs in one line lined up with the other. The other {q}% came from other things.",
+   "ci": "Confidence: with {n} independent {unit}, the likely range for the true correlation is {lo} to {hi} (95% range).",
+   "ci0": "That range includes zero, so in this sample a real link cannot be told apart from chance.",
+   "ci1": "That range stays on one side of zero, so chance alone is an unlikely explanation in this sample.",
+   "overlap": "Each point is a full year of change, reported every quarter, so neighbouring points share three of their four quarters. That leaves about {neff} independent observations, not {n}, which is why the range is wide.",
+   "ex_a": "Leave out the {d} quarters of the 2020 fall and rebound and the correlation becomes {r}.",
+   "ex_big": "So most of the main figure came from that one episode.",
+   "ex_ok": "So the link does not rest on that one episode.",
+   "roll": "In rolling {w}-{unit} windows the correlation ran from {min} to {max}, and was {last} in the latest window.",
+   "roll_neg": "{pct}% of the windows were below zero.",
+   "roll_end": "One number hides this movement.",
+   "rho": "Ranking the observations instead of using their size (Spearman rank correlation) gives {rho}.",
+   "rho_gap": "A large gap from {r} means a few extreme points are driving the main figure.",
+   "rho_ok": "That is close to {r}, so extreme points are not driving the result.",
+   "lag": "Lining up {lead} {k} {u} ahead of {other} gives {rl}, against {r} for the same period, so timing differences matter.",
+   "step_q": [
+    "quarter",
+    "quarters"
+   ],
+   "step_m": [
+    "month",
+    "months"
+   ],
+   "unit_q": "quarters",
+   "unit_m": "months",
+   "drivers_h": "What else moves it",
+   "tab_h": "How to read the number",
+   "tab": [
+    [
+     "0 to 0.2",
+     "Very weak"
+    ],
+    [
+     "0.2 to 0.4",
+     "Weak"
+    ],
+    [
+     "0.4 to 0.7",
+     "Moderate"
+    ],
+    [
+     "0.7 and above",
+     "Strong"
+    ]
+   ],
+   "tab_n": "The same strengths apply to negative numbers; the sign only gives the direction.",
+   "sc_h": "Each dot is one {period}",
+   "sc_cap": "{x} across, {y} up. A tight upward or downward slope means a firmer link; a shapeless cloud means a loose one.",
+   "per_q": "quarter",
+   "per_m": "month",
+   "foot": "A description of the past on the data held here. It does not forecast, and it does not show that one thing causes the other. Education, not advice.",
+   "rates_h": "What the chart shows",
+   "rates_b1": "Latest: the real rate is {real} percentage points ({repo}% repo rate against {cpi}% CPI inflation). Since {from}, the real rate has averaged {avg} points and was below zero in {below} of {months} months ({share}% of the time).",
+   "rates_b2": "The shaded bands mark the months when the real rate was below zero: prices rose faster than the policy rate. The dashed line is the RBI's 4% inflation target, with the 2% to 6% tolerance band in light shade.",
+   "rates_b3": "CPI inflation was above 6% in {hi} of {months} months, within 2% to 6% in {mid} and below 2% in {lo}.",
+   "rates_b4": "Same repo rate, different meaning: at 5.5% with inflation at 2% a saver or borrower faces a real rate of +3.5 points; with inflation at 6% it is −0.5. This is why the real rate matters more than the headline rate.",
+   "rates_cav": "The real rate here uses inflation that has already happened. What people expect for the year ahead can differ, and no free official series of it is held here. Policy turns are also shaped by growth, global conditions and the exchange rate, not by inflation alone.",
+   "tgt": "4% target",
+   "band": "2% to 6% band",
+   "neg_shade": "Real rate below zero",
+   "events": {
+    "2013-05": "2013 US taper talk",
+    "2020-03": "2020 pandemic cuts",
+    "2022-05": "2022 hikes begin"
+   },
+   "ev_h": "Marked dates",
+   "ev_n": "Marked dates are context for the swings, not claims about cause.",
+   "levels": "Chart and number differ: the lines show levels over {cf} to {to}, and both can drift in one direction for years, which makes them look more tied together than they are. The correlation uses only month-to-month changes from {from} to {to}, which removes that shared drift.",
+   "cites_h": "Further context, with sources",
+   "cites_n": "These are pointers to public series, not live figures. Check the source for current numbers."
   }
  },
  "hi": {
@@ -232,43 +439,248 @@
     "title": "नीतिगत दर, मुद्रास्फीति और वास्तविक दर",
     "idea": "बचत करने वाले या ऋण लेने वाले के लिए मुद्रास्फीति घटाने के बाद की दर मायने रखती है, अर्थात वास्तविक दर। मूल्य धीरे बढ़ रहे हों तो वही रेपो दर अधिक अर्थ रखती है, मूल्य तीव्र गति से बढ़ रहे हों तो कम।",
     "read": "तीन रेखाएँ, प्रतिशत में। वास्तविक दर अर्थात रेपो दर में से खुदरा (उपभोक्ता मूल्य) मुद्रास्फीति घटाने पर बचा मान। शून्य से नीचे का अर्थ है कि मूल्य नीतिगत दर से तेज बढ़े।",
-    "stat": "नवीनतम: रेपो दर {repo}%, मुद्रास्फीति {cpi}%, वास्तविक दर {real} प्रतिशत अंक। {from} से अब तक {months} माह में से {below} माह में वास्तविक दर शून्य से नीचे रही।"
+    "stat": "नवीनतम: रेपो दर {repo}%, मुद्रास्फीति {cpi}%, वास्तविक दर {real} प्रतिशत अंक। {from} से अब तक {months} माह में से {below} माह में वास्तविक दर शून्य से नीचे रही।",
+    "drivers": "वास्तविक दर दो ओर से बदलती है: नीति (रिज़र्व बैंक के रेपो निर्णय) और मूल्य (खाद्य, ईंधन और मूल मुद्रास्फीति)। मूल मुद्रास्फीति, खाद्य मुद्रास्फीति, 10 वर्षीय सरकारी प्रतिभूति प्रतिफल और ऋण वृद्धि ऊपर-नीचे के कार्डों में हैं।",
+    "cites": [
+     {
+      "t": "मुद्रास्फीति लक्ष्य: रिज़र्व बैंक का दायित्व उपभोक्ता मूल्य मुद्रास्फीति को 4% पर रखना है, 2% से 6% की सहनशील सीमा के साथ। वास्तविक दर लंबे समय तक शून्य से नीचे रहे तो मूल्य नीति दर से आगे निकल चुके हैं।",
+      "src": "रिज़र्व बैंक",
+      "url": "https://www.rbi.org.in/"
+     },
+     {
+      "t": "उधार और जमा दरें (यहाँ नहीं रखी गई) दिखाती हैं कि रेपो के बदलाव का कितना अंश ऋणी और बचतकर्ता तक पहुँचा।",
+      "src": "रिज़र्व बैंक",
+      "url": "https://www.rbi.org.in/"
+     }
+    ]
    },
    "rupee": {
     "title": "रुपया और डॉलर सूचकांक",
     "idea": "डॉलर/रुपया एक डॉलर का रुपयों में मूल्य है। डॉलर सूचकांक अन्य प्रमुख मुद्राओं की टोकरी के सामने डॉलर को मापता है। जब विश्व भर में डॉलर दृढ़ होता है तो रुपये पर भी प्रभाव दिखता है, पर भारत का अपना व्यापार, पूँजी प्रवाह और नीति भी मायने रखती है।",
-    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं, इसलिए स्तर नहीं, चाल की तुलना होती है। डॉलर/रुपया की रेखा ऊपर जाने का अर्थ है रुपया दुर्बल हुआ।"
+    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं, इसलिए स्तर नहीं, चाल की तुलना होती है। डॉलर/रुपया की रेखा ऊपर जाने का अर्थ है रुपया दुर्बल हुआ।",
+    "meaning": "धनात्मक संख्या का अर्थ है कि जिन माहों में डॉलर सूचकांक चढ़ा, उनमें डॉलर/रुपया भी प्रायः चढ़ा (रुपया दुर्बल)।",
+    "drivers": "रुपये को और ये हिलाते हैं: व्यापार और चालू खाते का अंतर, विदेशी पूँजी प्रवाह, तेल के मूल्य, रिज़र्व बैंक के बाजार संचालन और अमेरिका से ब्याज दरों का अंतर।",
+    "xlab": "डॉलर/रुपया, मासिक % बदलाव",
+    "ylab": "डॉलर सूचकांक, मासिक % बदलाव",
+    "lead": [
+     "डॉलर/रुपया",
+     "डॉलर सूचकांक"
+    ],
+    "cites": [
+     {
+      "t": "रिज़र्व बैंक वास्तविक प्रभावी विनिमय दर (रीर) प्रकाशित करता है, जो रुपये को व्यापार-भारित टोकरी के सामने मापती है और अकेले डॉलर सूचकांक से रुपये की शक्ति का निकटतर माप है।",
+      "src": "रिज़र्व बैंक",
+      "url": "https://www.rbi.org.in/"
+     }
+    ]
    },
    "oil": {
     "title": "कच्चा तेल और रुपया",
     "idea": "भारत अपना अधिकांश कच्चा तेल बाहर से खरीदता है और भुगतान डॉलर में करता है। तेल का मूल्य बढ़ने से डॉलर में बिल बढ़ता है, जिसका दबाव चालू खाते और रुपये पर पड़ सकता है। यह कड़ी ढीली है: लंबे समय तक अन्य प्रवाह इसे पीछे छोड़ सकते हैं।",
-    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं। डॉलर/रुपया की रेखा ऊपर जाने का अर्थ है रुपया दुर्बल हुआ।"
+    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं। डॉलर/रुपया की रेखा ऊपर जाने का अर्थ है रुपया दुर्बल हुआ।",
+    "meaning": "धनात्मक संख्या का अर्थ है कि जिन माहों में ब्रेंट चढ़ा, उनमें डॉलर/रुपया भी प्रायः चढ़ा (रुपया दुर्बल)।",
+    "drivers": "तेल कई कारणों में से एक है। पूँजी प्रवाह, डॉलर की शक्ति और रिज़र्व बैंक का संचालन लंबे समय तक इससे भारी पड़ सकते हैं।",
+    "xlab": "ब्रेंट, मासिक % बदलाव",
+    "ylab": "डॉलर/रुपया, मासिक % बदलाव",
+    "lead": [
+     "ब्रेंट",
+     "डॉलर/रुपया"
+    ],
+    "cites": [
+     {
+      "t": "भारत के कच्चे तेल आयात की मात्रा और बिल पेट्रोलियम मंत्रालय की योजना शाखा प्रकाशित करती है; रुपये तक डॉलर का बिल ही पहुँचता है।",
+      "src": "पीपीएसी, पेट्रोलियम मंत्रालय",
+      "url": "https://ppac.gov.in/"
+     },
+     {
+      "t": "चालू खाते का शेष दिखाता है कि डॉलर की उस माँग का कितना भाग व्यापार से पूरा हुआ और कितने के लिए पूँजी प्रवाह चाहिए।",
+      "src": "रिज़र्व बैंक",
+      "url": "https://www.rbi.org.in/"
+     }
+    ]
    },
    "global": {
     "title": "भारत और अमेरिकी बाजार",
     "idea": "बड़े वैश्विक निवेशक लगातार बाजारों की तुलना करते हैं, इसलिए अमेरिका की बड़ी हलचल प्रायः उसी दिन या अगले दिन भारत तक पहुँचती है। भारत अपनी कंपनियों की कमाई, नीति और पूँजी प्रवाह का भी अनुसरण करता है, इसलिए दोनों कदम से कदम मिलाकर नहीं चलते।",
-    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं, इसलिए स्तर नहीं, चाल की तुलना होती है।"
+    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं, इसलिए स्तर नहीं, चाल की तुलना होती है।",
+    "meaning": "धनात्मक संख्या का अर्थ है कि जिन माहों में एस एंड पी 500 चढ़ा, उनमें निफ्टी 50 भी प्रायः चढ़ा।",
+    "drivers": "निफ्टी 50 भारतीय कंपनियों की कमाई, घरेलू पूँजी प्रवाह, रिज़र्व बैंक और सरकार की नीति तथा स्थानीय समाचारों का भी अनुसरण करता है।",
+    "xlab": "निफ्टी 50, मासिक % बदलाव",
+    "ylab": "एस एंड पी 500, मासिक % बदलाव",
+    "lead": [
+     "निफ्टी 50",
+     "एस एंड पी 500"
+    ],
+    "cites": [
+     {
+      "t": "निफ्टी 50 के सूचकांक स्तर, मूल्यांकन अनुपात (पी/ई, पी/बी) और व्यापार की मात्रा एक्सचेंज प्रकाशित करता है।",
+      "src": "एनएसई इंडिया",
+      "url": "https://www.nseindia.com/"
+     }
+    ]
    },
    "gold": {
     "title": "डॉलर और रुपये में सोना",
     "idea": "सोने का मूल्य पूरे विश्व में डॉलर में निश्चित होता है। भारतीय क्रेता रुपये में भुगतान करता है, इसलिए रुपये की चाल डॉलर मूल्य के प्रभाव में कुछ जोड़ती या घटाती है।",
     "read": "दोनों रेखाएँ 100 से आरंभ होती हैं। दोनों के बीच का अंतर रुपये की चाल का प्रभाव है।",
-    "stat": "{start} से अब तक डॉलर में सोना {usd}% और रुपये में सोना {inr}% बदला।"
+    "stat": "{start} से अब तक डॉलर में सोना {usd}% और रुपये में सोना {inr}% बदला।",
+    "meaning": "ऋणात्मक संख्या का अर्थ है कि जिन माहों में रुपया दुर्बल हुआ (डॉलर/रुपया ऊपर), उनमें सोने का डॉलर मूल्य प्रायः कम चढ़ा या गिरा।",
+    "drivers": "दोनों रेखाओं का अंतर रुपये का प्रभाव है। सोने का डॉलर मूल्य स्वयं वास्तविक ब्याज दरों, डॉलर, केंद्रीय बैंकों की खरीद और भारत की माँग के साथ बदलता है।",
+    "xlab": "डॉलर में सोना, मासिक % बदलाव",
+    "ylab": "डॉलर/रुपया, मासिक % बदलाव",
+    "lead": [
+     "सोना",
+     "डॉलर/रुपया"
+    ],
+    "cites": [
+     {
+      "t": "अमेरिकी मुद्रास्फीति-सूचकांकित 10 वर्षीय बॉन्ड का वास्तविक प्रतिफल यह मापने का सामान्य पैमाना है कि सोना रखने में क्या छूटता है। यह यहाँ नहीं रखा है; श्रृंखला सार्वजनिक है।",
+      "src": "फ्रेड, अमेरिकी वास्तविक प्रतिफल",
+      "url": "https://fred.stlouisfed.org/series/DFII10"
+     },
+     {
+      "t": "केंद्रीय बैंकों की खरीद और ईटीएफ प्रवाह की रिपोर्ट परिषद हर तिमाही देती है।",
+      "src": "वर्ल्ड गोल्ड काउंसिल",
+      "url": "https://www.gold.org/goldhub"
+     },
+     {
+      "t": "भारत में सोने पर सीमा शुल्क और जीएसटी डॉलर मूल्य से स्वतंत्र रूप से रुपये का मूल्य बदलते हैं।",
+      "src": "सीबीआईसी",
+      "url": "https://www.cbic.gov.in/"
+     }
+    ]
    },
    "growth": {
     "title": "आर्थिक वृद्धि और शेयर बाजार",
     "idea": "बढ़ती अर्थव्यवस्था के साथ शेयर सूचकांक कदम मिलाकर नहीं चलता। सूचकांक अपेक्षित कमाई, मूल्य और पूँजी प्रवाह को तौलता है और रोज बदलता है। जीडीपी तिमाही में एक बार आती है और बीते समय को देखती है।",
-    "read": "हर बिंदु एक तिमाही है। एक रेखा एक वर्ष की वास्तविक जीडीपी वृद्धि है, दूसरी उसी वर्ष में, तिमाही के अंतिम माह तक, निफ्टी 50 का बदलाव।"
+    "read": "हर बिंदु एक तिमाही है। एक रेखा एक वर्ष की वास्तविक जीडीपी वृद्धि है, दूसरी उसी वर्ष में, तिमाही के अंतिम माह तक, निफ्टी 50 का बदलाव।",
+    "meaning": "धनात्मक संख्या का अर्थ होता कि जिन तिमाहियों में जीडीपी वृद्धि तेज रही, उनमें वर्ष भर में निफ्टी 50 का बदलाव भी प्रायः अधिक रहा।",
+    "drivers": "सूचकांक को और ये हिलाते हैं: कंपनियों की कमाई की वृद्धि, ब्याज दरें और बॉन्ड प्रतिफल, मुद्रास्फीति, विदेशी और घरेलू पूँजी प्रवाह, ऋण वृद्धि, और कमाई के प्रत्येक रुपये के लिए चुकाया गया मूल्य (पी/ई अनुपात)।",
+    "xlab": "जीडीपी वृद्धि, % वार्षिक",
+    "ylab": "निफ्टी 50, % वर्ष भर में",
+    "lead": [
+     "जीडीपी वृद्धि",
+     "निफ्टी 50"
+    ],
+    "cites": [
+     {
+      "t": "जीडीपी वृद्धि तिमाही में विलंब से आती है और आरंभिक अनुमान बाद में संशोधित होते हैं। आधिकारिक कैलेंडर मंत्रालय के स्थल पर हैं।",
+      "src": "सांख्यिकी मंत्रालय",
+      "url": "https://www.mospi.gov.in/"
+     },
+     {
+      "t": "सूचकांक में कमाई के प्रत्येक रुपये के लिए चुकाया मूल्य (पी/ई) भी झलकता है, जिसे एक्सचेंज प्रकाशित करता है।",
+      "src": "एनएसई इंडिया",
+      "url": "https://www.nseindia.com/"
+     }
+    ]
    },
    "vix": {
     "title": "इंडिया वीआईएक्स और सूचकांक",
     "idea": "इंडिया वीआईएक्स उन उतार-चढ़ावों का आकार मापता है जो विकल्प के भावों से अगले 30 दिनों के लिए झलकते हैं। यह दिशा के बारे में कुछ नहीं कहता। सूचकांक में तेज गिरावट के समय यह उछलता है और शांत समय में थमा रहता है।",
-    "read": "सूचकांक 100 से आरंभ होता है (बायाँ अक्ष)। इंडिया वीआईएक्स अपने स्तर में दिखाया गया है (दायाँ अक्ष)।"
+    "read": "सूचकांक 100 से आरंभ होता है (बायाँ अक्ष)। इंडिया वीआईएक्स अपने स्तर में दिखाया गया है (दायाँ अक्ष)।",
+    "meaning": "ऋणात्मक संख्या का अर्थ है कि जिन माहों में निफ्टी 50 गिरा, उनमें इंडिया वीआईएक्स प्रायः चढ़ा।",
+    "drivers": "इंडिया वीआईएक्स निर्धारित घटनाओं (बजट, चुनाव, परिणाम), वैश्विक उतार-चढ़ाव और विकल्पों की माँग के साथ भी बदलता है।",
+    "xlab": "निफ्टी 50, मासिक % बदलाव",
+    "ylab": "इंडिया वीआईएक्स, मासिक बदलाव (अंक)",
+    "lead": [
+     "निफ्टी 50",
+     "इंडिया वीआईएक्स"
+    ],
+    "cites": [
+     {
+      "t": "इंडिया वीआईएक्स की पद्धति और इतिहास एक्सचेंज प्रकाशित करता है; यह अगले 30 दिनों के विकल्प मूल्यों को दर्शाता है और इसमें कोई दिशा नहीं होती।",
+      "src": "एनएसई इंडिया",
+      "url": "https://www.nseindia.com/"
+     }
+    ]
    }
   },
   "matrix": {
    "idea": "हर खाना बताता है कि पिछले पाँच वर्षों में दो श्रृंखलाओं के मासिक बदलाव कैसे मेल खाए। +1 का अर्थ हर माह एक ही दिशा में चाल, −1 का अर्थ हर माह उलटी दिशा में चाल, 0 का अर्थ कोई क्रम नहीं। पंक्ति के साथ पढ़ें।",
    "caution": "बीता क्रम मिट सकता है। दो श्रृंखलाएँ इसलिए भी साथ चल सकती हैं कि कोई तीसरी बात दोनों को चलाती है।"
+  },
+  "ex": {
+   "h": "इस संख्या का अर्थ",
+   "scale": "पैमाना −1 (सदा विपरीत) से 0 (कोई संबंध नहीं) होते हुए +1 (सदा साथ) तक जाता है। {r} का सहसंबंध {s} और {sign} है: यह एक झुकाव है, अटल नियम नहीं।",
+   "s": [
+    "अत्यंत दुर्बल",
+    "दुर्बल",
+    "मध्यम",
+    "प्रबल"
+   ],
+   "pos": "धनात्मक",
+   "neg": "ऋणात्मक",
+   "r2": "साझा उतार-चढ़ाव (r²) {p}% है: एक रेखा के लगभग {p}% उतार-चढ़ाव दूसरी से मेल खाए। शेष {q}% अन्य कारणों से आए।",
+   "ci": "विश्वास: {n} स्वतंत्र {unit} के आधार पर वास्तविक सहसंबंध की संभावित सीमा {lo} से {hi} है (95% सीमा)।",
+   "ci0": "इस सीमा में शून्य भी आता है, इसलिए इस नमूने में वास्तविक संबंध को संयोग से अलग नहीं किया जा सकता।",
+   "ci1": "यह सीमा शून्य के एक ही ओर रहती है, इसलिए इस नमूने में केवल संयोग की संभावना कम है।",
+   "overlap": "हर बिंदु पूरे एक वर्ष का बदलाव है जो हर तिमाही दोहराया जाता है, इसलिए पास के बिंदु अपनी चार में से तीन तिमाहियाँ साझा करते हैं। इससे स्वतंत्र प्रेक्षण {n} नहीं, लगभग {neff} रह जाते हैं; इसीलिए सीमा चौड़ी है।",
+   "ex_a": "2020 की गिरावट और उछाल की {d} तिमाहियाँ हटाने पर सहसंबंध {r} हो जाता है।",
+   "ex_big": "अतः मुख्य संख्या का अधिकांश उसी एक प्रसंग से आया।",
+   "ex_ok": "अतः संबंध उसी एक प्रसंग पर टिका नहीं है।",
+   "roll": "{w}-{unit} की चलती खिड़कियों में सहसंबंध {min} से {max} के बीच रहा और नवीनतम खिड़की में {last} है।",
+   "roll_neg": "{pct}% खिड़कियों में यह शून्य से नीचे था।",
+   "roll_end": "एक संख्या इस उतार-चढ़ाव को छिपा देती है।",
+   "rho": "आकार के स्थान पर क्रम लेने पर (स्पीयरमैन क्रम सहसंबंध) संख्या {rho} आती है।",
+   "rho_gap": "{r} से बड़ा अंतर बताता है कि कुछ चरम बिंदु मुख्य संख्या को खींच रहे हैं।",
+   "rho_ok": "यह {r} के निकट है, इसलिए चरम बिंदु परिणाम को नहीं खींच रहे।",
+   "lag": "{lead} को {other} से {k} {u} आगे रखने पर सहसंबंध {rl} आता है, जबकि उसी अवधि का {r} है; इसलिए समय का अंतर मायने रखता है।",
+   "step_q": [
+    "तिमाही",
+    "तिमाही"
+   ],
+   "step_m": [
+    "माह",
+    "माह"
+   ],
+   "unit_q": "तिमाहियों",
+   "unit_m": "माहों",
+   "drivers_h": "और क्या इसे हिलाता है",
+   "tab_h": "संख्या को कैसे पढ़ें",
+   "tab": [
+    [
+     "0 से 0.2",
+     "अत्यंत दुर्बल"
+    ],
+    [
+     "0.2 से 0.4",
+     "दुर्बल"
+    ],
+    [
+     "0.4 से 0.7",
+     "मध्यम"
+    ],
+    [
+     "0.7 और ऊपर",
+     "प्रबल"
+    ]
+   ],
+   "tab_n": "ऋणात्मक संख्याओं पर भी यही सीमाएँ लागू हैं; चिह्न केवल दिशा बताता है।",
+   "sc_h": "हर बिंदु एक {period} है",
+   "sc_cap": "{x} आड़े में, {y} ऊपर। कसा हुआ चढ़ाव या ढलान दृढ़ संबंध दर्शाता है; बिखरा हुआ समूह ढीला संबंध।",
+   "per_q": "तिमाही",
+   "per_m": "माह",
+   "foot": "यहाँ रखे आँकड़ों पर बीते समय का वर्णन। यह कोई अनुमान नहीं है और इससे यह सिद्ध नहीं होता कि एक दूसरे का कारण है। शिक्षा के लिए, परामर्श नहीं।",
+   "rates_h": "आलेख क्या दिखाता है",
+   "rates_b1": "नवीनतम: वास्तविक दर {real} प्रतिशत अंक है ({repo}% रेपो दर, {cpi}% उपभोक्ता मूल्य मुद्रास्फीति)। {from} से वास्तविक दर का औसत {avg} अंक रहा और {months} में से {below} माह ({share}%) यह शून्य से नीचे थी।",
+   "rates_b2": "छायांकित पट्टियाँ उन माहों को दिखाती हैं जब वास्तविक दर शून्य से नीचे थी: मूल्य नीति दर से तेज बढ़े। बिंदीदार रेखा रिज़र्व बैंक का 4% मुद्रास्फीति लक्ष्य है; हल्की छाया में 2% से 6% की सीमा है।",
+   "rates_b3": "{months} में से {hi} माह मुद्रास्फीति 6% से ऊपर, {mid} माह 2% से 6% के बीच और {lo} माह 2% से नीचे रही।",
+   "rates_b4": "वही रेपो दर, अलग अर्थ: 2% मुद्रास्फीति पर 5.5% की दर से बचतकर्ता या ऋणी को +3.5 अंक की वास्तविक दर मिलती है; 6% मुद्रास्फीति पर यह −0.5 रहती है। इसीलिए घोषित दर से अधिक वास्तविक दर महत्त्व रखती है।",
+   "rates_cav": "यहाँ की वास्तविक दर बीत चुकी मुद्रास्फीति पर आधारित है। अगले वर्ष की लोगों की अपेक्षा इससे भिन्न हो सकती है और उसकी कोई निःशुल्क सरकारी श्रृंखला यहाँ नहीं है। नीतिगत मोड़ केवल मुद्रास्फीति से नहीं, वृद्धि, वैश्विक स्थिति और विनिमय दर से भी बनते हैं।",
+   "tgt": "4% लक्ष्य",
+   "band": "2% से 6% सीमा",
+   "neg_shade": "वास्तविक दर शून्य से नीचे",
+   "events": {
+    "2013-05": "2013 अमेरिकी टेपर चर्चा",
+    "2020-03": "2020 महामारी में कटौती",
+    "2022-05": "2022 वृद्धि का आरंभ"
+   },
+   "ev_h": "चिह्नित तिथियाँ",
+   "ev_n": "चिह्नित तिथियाँ उतार-चढ़ाव का संदर्भ हैं, कारण का दावा नहीं।",
+   "levels": "आलेख और संख्या में अंतर है: रेखाएँ {cf} से {to} तक के स्तर दिखाती हैं, और दोनों वर्षों तक एक ही दिशा में बह सकती हैं, जिससे वे वास्तविकता से अधिक जुड़ी दिखती हैं। सहसंबंध केवल {from} से {to} के माह-दर-माह बदलावों पर आधारित है, जो इस साझा बहाव को हटा देता है।",
+   "cites_h": "और संदर्भ, स्रोतों सहित",
+   "cites_n": "ये सार्वजनिक श्रृंखलाओं के संकेत हैं, नवीन आँकड़े नहीं। वर्तमान संख्याओं के लिए स्रोत देखें।"
   }
  }
 }

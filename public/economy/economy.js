@@ -107,10 +107,22 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
+  function contextBlock(k, x) {
+    var v = x && x.spark; if (!v || v.length < 4) return "";
+    var lo = Math.min.apply(null, v), hi = Math.max.apply(null, v), last = v[v.length - 1], first = v[0], r = hi - lo || 1, dd = x.decimals, f = function (n) { return fmtNum(n, dd); };
+    var frac = (last - lo) / r, pos = frac >= 0.67 ? U.ctx_hi : frac <= 0.33 ? U.ctx_lo : U.ctx_mid, dl = last - first;
+    var tr = Math.abs(dl) < 0.05 * r ? U.ctx_flat : dl > 0 ? U.ctx_up : U.ctx_dn;
+    var w = 300, h = 90, pl = 4, pts = v.map(function (a, i) { return [pl + i / (v.length - 1) * (w - 2 * pl), 8 + (1 - (a - lo) / r) * (h - 22)]; });
+    var svg = '<svg viewBox="0 0 ' + w + " " + h + '" class="econ-ctx-ch" role="img" aria-label="' + esc(U.h_ctx) + '"><line x1="0" x2="' + w + '" y1="8" y2="8" class="econ-grid-ln"/><line x1="0" x2="' + w + '" y1="' + (h - 14) + '" y2="' + (h - 14) + '" class="econ-grid-ln"/>' +
+      '<polyline points="' + pts.map(function (p) { return p[0].toFixed(1) + "," + p[1].toFixed(1); }).join(" ") + '" fill="none" stroke="#0f766e" stroke-width="2"/><circle cx="' + pts[pts.length - 1][0] + '" cy="' + pts[pts.length - 1][1] + '" r="3.5" fill="#b45309"/>' +
+      '<text x="' + (w - 2) + '" y="6" text-anchor="end" class="econ-ax">' + f(hi) + '</text><text x="' + (w - 2) + '" y="' + (h - 3) + '" text-anchor="end" class="econ-ax">' + f(lo) + "</text></svg>";
+    return '<div class="econ-ds"><h4>' + esc(U.h_ctx) + "</h4>" + svg + "<p>" + esc(U.ctx_range.replace("{n}", v.length).replace("{lo}", f(lo)).replace("{hi}", f(hi)).replace("{v}", f(last)).replace("{pos}", pos)) + " " +
+      esc(tr.replace("{first}", f(first)).replace("{d}", f(Math.abs(dl)))) + '</p><p class="econ-ctx-n">' + esc(U.ctx_note) + "</p></div>";
+  }
   function openIndicator(k) {
     var i = C.inds[k], x = DATA[k];
     var h = metrics(k, x) +
-      '<div class="econ-ds"><h4>' + esc(U.h_what) + "</h4><p>" + esc(i.what) + "</p><p>" + esc(nowSentence(k, x)) + "</p></div>" +
+      '<div class="econ-ds"><h4>' + esc(U.h_what) + "</h4><p>" + esc(i.what) + "</p><p>" + esc(nowSentence(k, x)) + "</p></div>" + contextBlock(k, x) +
       '<div class="econ-ds"><h4>' + esc(U.h_mislead) + "</h4><p>" + esc(i.caution) + "</p></div>" +
       '<div class="econ-ds"><h4>' + esc(U.h_mech) + "</h4><p>" + esc(i.mechanism) + "</p></div>" +
       '<div class="econ-q">' + esc(i.prompt) + "</div>" + guideBlock(i.guides) +
@@ -169,6 +181,19 @@
       svg += '<text x="' + (pl - 6) + '" y="' + (gy + 3) + '" text-anchor="end" class="econ-ax" fill="' + LCOL[0] + '">' + fmtNum(v0, Math.abs(rs[0][1] - rs[0][0]) < 10 ? 1 : 0) + "</text>";
       if (P.dual) { var v1 = rs[1][1] - (t / 4) * (rs[1][1] - rs[1][0]); svg += '<text x="' + (w - pr + 6) + '" y="' + (gy + 3) + '" class="econ-ax" fill="' + LCOL[1] + '">' + fmtNum(v1, 0) + "</text>"; }
     }
+    if (P.id === "rates" && L.ex) {
+      var yv = function (v) { return Y(v, rs[0]); }, ex = L.ex, rl = P.series[2].values, tgt = function (txt, v) { return '<text x="' + (w - pr - 4) + '" y="' + (yv(v) - 3) + '" text-anchor="end" class="econ-ax" fill="#6b7280">' + esc(txt) + "</text>"; };
+      var under = "";
+      if (rs[0][0] < 2 && rs[0][1] > 6) under += '<rect x="' + pl + '" y="' + yv(6) + '" width="' + (w - pl - pr) + '" height="' + (yv(2) - yv(6)) + '" fill="#0f766e" opacity=".07"/>';
+      for (var q = 0, st0 = -1; q <= n; q++) {
+        var neg = q < n && rl[q] !== null && rl[q] < 0;
+        if (neg && st0 < 0) st0 = q;
+        if (!neg && st0 >= 0) { under += '<rect x="' + X(st0) + '" y="' + pt + '" width="' + Math.max(1.5, X(q - 1) - X(st0)) + '" height="' + (h - pt - pb) + '" fill="#b45309" opacity=".13"/>'; st0 = -1; }
+      }
+      svg = svg.replace(/(<svg[^>]*>)/, "$1" + under);
+      if (rs[0][0] < 4 && rs[0][1] > 4) svg += '<line x1="' + pl + '" x2="' + (w - pr) + '" y1="' + yv(4) + '" y2="' + yv(4) + '" stroke="#6b7280" stroke-dasharray="5 4" stroke-width="1.2"/>' + tgt(ex.tgt, 4);
+      Object.keys(ex.events || {}).forEach(function (m) { var i = P.months.indexOf(m); if (i < 0) return; svg += '<line x1="' + X(i) + '" x2="' + X(i) + '" y1="' + pt + '" y2="' + (h - pb) + '" stroke="#475569" stroke-width="1" stroke-dasharray="2 3"/><circle cx="' + X(i) + '" cy="' + (pt + 3) + '" r="3" fill="#475569"><title>' + esc(ex.events[m]) + "</title></circle>"; });
+    }
     if (!P.dual && rs[0][0] < 0 && rs[0][1] > 0) svg += '<line x1="' + pl + '" x2="' + (w - pr) + '" y1="' + Y(0, rs[0]) + '" y2="' + Y(0, rs[0]) + '" class="econ-zero-ln"/>';
     var step = n > 150 ? 24 : n > 70 ? 12 : n > 30 ? 12 : 12, yrs = Math.max(1, Math.round(n / 12 / 6));
     P.months.forEach(function (m, i) { if (m.slice(5) === "01" && (+m.slice(0, 4)) % yrs === 0 || i === 0 && n < 14) svg += '<text x="' + X(i) + '" y="' + (h - 6) + '" text-anchor="middle" class="econ-ax">' + m.slice(0, 4) + "</text>"; });
@@ -196,6 +221,68 @@
     return u.corr.replace("{from}", monthLabel(st.from, L)).replace("{to}", monthLabel(st.to, L)).replace("{n}", st.n).replace("{unit}", P.quarterly ? u.unit_quarter : u.unit_month)
       .replace("{a}", nm[pair[0]]).replace("{b}", nm[pair[1]]).replace("{r}", (st.r > 0 ? "+" : "") + st.r.toFixed(2)).replace("{word}", corrWord(st.r, u));
   }
+  function sg(v, d) { return (v > 0 ? "+" : v < 0 ? "\u2212" : "") + Math.abs(v).toFixed(d == null ? 2 : d); }
+  function fill(t, m) { return t.replace(/\{(\w+)\}/g, function (_, k) { return m[k] === undefined ? "" : m[k]; }); }
+  function stepWord(L, q, k) { var a = q ? L.ex.step_q : L.ex.step_m; return Math.abs(k) === 1 ? a[0] : a[1]; }
+  function scatter(P, T, L) {
+    var S = P.stat, pts = S.pts; if (!pts || pts.length < 8) return "";
+    var w = 300, h = 210, pl = 34, pb = 26, pt = 8, pr = 8, xr = S.xr, yr = S.yr;
+    function X(v) { return pl + (v - xr[0]) / ((xr[1] - xr[0]) || 1) * (w - pl - pr); }
+    function Y(v) { return pt + (1 - (v - yr[0]) / ((yr[1] - yr[0]) || 1)) * (h - pt - pb); }
+    var n = pts.length, mx = 0, my = 0; pts.forEach(function (p) { mx += p[0] / n; my += p[1] / n; });
+    var sxy = 0, sxx = 0; pts.forEach(function (p) { sxy += (p[0] - mx) * (p[1] - my); sxx += (p[0] - mx) * (p[0] - mx); });
+    var b = sxx ? sxy / sxx : 0, a = my - b * mx;
+    var svg = '<svg viewBox="0 0 ' + w + " " + h + '" class="econ-sc" role="img" aria-label="' + esc(T.xlab + " / " + T.ylab) + '">';
+    if (xr[0] < 0 && xr[1] > 0) svg += '<line x1="' + X(0) + '" x2="' + X(0) + '" y1="' + pt + '" y2="' + (h - pb) + '" class="econ-zero-ln"/>';
+    if (yr[0] < 0 && yr[1] > 0) svg += '<line x1="' + pl + '" x2="' + (w - pr) + '" y1="' + Y(0) + '" y2="' + Y(0) + '" class="econ-zero-ln"/>';
+    svg += '<rect x="' + pl + '" y="' + pt + '" width="' + (w - pl - pr) + '" height="' + (h - pt - pb) + '" fill="none" stroke="#e4ddd0"/>';
+    pts.forEach(function (p) { svg += '<circle cx="' + X(p[0]).toFixed(1) + '" cy="' + Y(p[1]).toFixed(1) + '" r="3" fill="#0f766e" fill-opacity=".55"/>'; });
+    var x0 = xr[0], x1 = xr[1], y0 = a + b * x0, y1 = a + b * x1;
+    y0 = Math.max(yr[0], Math.min(yr[1], y0)); y1 = Math.max(yr[0], Math.min(yr[1], y1));
+    svg += '<line x1="' + X(x0) + '" y1="' + Y(a + b * x0 < yr[0] || a + b * x0 > yr[1] ? y0 : a + b * x0) + '" x2="' + X(x1) + '" y2="' + Y(a + b * x1 < yr[0] || a + b * x1 > yr[1] ? y1 : a + b * x1) + '" stroke="#b45309" stroke-width="2"/>';
+    [xr[0], xr[1]].forEach(function (v, i) { svg += '<text x="' + X(v) + '" y="' + (h - 8) + '" text-anchor="' + (i ? "end" : "start") + '" class="econ-ax">' + fmtNum(v, Math.abs(v) < 10 ? 1 : 0) + "</text>"; });
+    [yr[0], yr[1]].forEach(function (v) { svg += '<text x="' + (pl - 4) + '" y="' + (Y(v) + 3) + '" text-anchor="end" class="econ-ax">' + fmtNum(v, Math.abs(v) < 10 ? 1 : 0) + "</text>"; });
+    return '<div class="econ-xp-sc"><h5>' + esc(fill(L.ex.sc_h, { period: P.quarterly ? L.ex.per_q : L.ex.per_m })) + "</h5>" + svg + "</svg><p>" + esc(fill(L.ex.sc_cap, { x: T.xlab, y: T.ylab })) + "</p></div>";
+  }
+  function citesHtml(T, L) {
+    if (!T.cites || !T.cites.length) return "";
+    return "<h5>" + esc(L.ex.cites_h) + '</h5><ul class="econ-xp-cites">' + T.cites.map(function (c) { return "<li>" + esc(c.t) + ' <a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.src) + " ↗</a></li>"; }).join("") + '</ul><p class="econ-xp-n">' + esc(L.ex.cites_n) + "</p>";
+  }
+  function explainRates(P, T, L) {
+    var x = L.ex, S = P.stat, real = P.series[2].values, cpi = P.series[1].values, n = real.length, avg = real.reduce(function (a, b) { return a + b; }, 0) / n;
+    var hi = cpi.filter(function (v) { return v > 6; }).length, lo = cpi.filter(function (v) { return v < 2; }).length;
+    var m = { real: sg(S.latest.real), repo: S.latest.repo.toFixed(2), cpi: S.latest.cpi.toFixed(2), from: monthLabel(S.from, L), avg: sg(avg), below: S.below_zero_months, months: n, share: Math.round(S.below_zero_months / n * 100), hi: hi, lo: lo, mid: n - hi - lo };
+    var evs = Object.keys(x.events || {}).filter(function (k) { return P.months.indexOf(k) >= 0; });
+    var key = '<p class="econ-xp-key"><i class="k-neg"></i>' + esc(x.neg_shade) + ' <i class="k-band"></i>' + esc(x.band) + ' <i class="k-tgt"></i>' + esc(x.tgt) + "</p>";
+    var ev = evs.length ? '<p class="econ-xp-ev"><b>' + esc(x.ev_h) + ":</b> " + evs.map(function (k) { return esc(monthLabel(k, L) + ": " + x.events[k]); }).join("; ") + ". " + esc(x.ev_n) + "</p>" : "";
+    return '<div class="econ-xp"><h4>' + esc(x.rates_h) + "</h4>" + key + "<ul><li>" + esc(fill(x.rates_b1, m)) + "</li><li>" + esc(x.rates_b2) + "</li><li>" + esc(fill(x.rates_b3, m)) + "</li><li>" + esc(x.rates_b4) + "</li></ul>" + ev +
+      '<p class="econ-xp-cav">' + esc(x.rates_cav) + '</p><h5>' + esc(x.drivers_h) + "</h5><p>" + esc(T.drivers) + "</p>" + citesHtml(T, L) + '<p class="econ-xp-foot">' + esc(x.foot) + "</p></div>";
+  }
+  function explain(P, T, L) {
+    var S = P.stat, x = L.ex; if (!x) return "";
+    if (P.id === "rates") return explainRates(P, T, L);
+    if (S.r === null || S.r === undefined || !T.lead) return "";
+    var q = !!P.quarterly, a = Math.abs(S.r), si = a < 0.2 ? 0 : a < 0.4 ? 1 : a < 0.7 ? 2 : 3, r = sg(S.r), li = [];
+    var unit = q ? x.unit_q : x.unit_m;
+    li.push(fill(x.scale, { r: r, s: x.s[si], sign: S.r >= 0 ? x.pos : x.neg }) + (T.meaning ? " " + T.meaning : ""));
+    if (P.kind === "rebased" || P.dual) li.push(fill(x.levels, { cf: monthLabel(P.months[0], L), from: monthLabel(S.from, L), to: monthLabel(S.to, L) }));
+    if (S.r2 !== undefined) { var p = Math.round(S.r2 * 100); li.push(fill(x.r2, { p: p, q: 100 - p })); }
+    if (S.ci) li.push(fill(x.ci, { n: S.n_eff, unit: unit, lo: sg(S.ci[0]), hi: sg(S.ci[1]) }) + " " + (S.ci[0] <= 0 && S.ci[1] >= 0 ? x.ci0 : x.ci1) + (S.n_eff < S.n * 0.6 ? " " + fill(x.overlap, { neff: S.n_eff, n: S.n }) : ""));
+    if (S.ex) li.push(fill(x.ex_a, { d: S.ex.dropped, r: sg(S.ex.r) }) + " " + (Math.abs(S.r) - Math.abs(S.ex.r) > 0.15 ? x.ex_big : x.ex_ok));
+    if (S.roll) li.push(fill(x.roll, { w: S.roll.w, unit: (q ? x.step_q : x.step_m)[0], min: sg(S.roll.min), max: sg(S.roll.max), last: sg(S.roll.last) }) + (S.roll.neg_share > 0.05 && S.roll.neg_share < 0.95 ? " " + fill(x.roll_neg, { pct: Math.round(S.roll.neg_share * 100) }) : "") + " " + x.roll_end);
+    if (S.rho !== null && S.rho !== undefined) li.push(fill(x.rho, { rho: sg(S.rho) }) + " " + (Math.abs(S.rho - S.r) > 0.2 ? fill(x.rho_gap, { r: r }) : fill(x.rho_ok, { r: r })));
+    if (S.lag && S.lag.k !== 0 && Math.abs(S.lag.r) - a > 0.1) {
+      var lead = S.lag.k > 0 ? T.lead[0] : T.lead[1], other = S.lag.k > 0 ? T.lead[1] : T.lead[0];
+      li.push(fill(x.lag, { lead: lead, other: other, k: Math.abs(S.lag.k), u: stepWord(L, q, S.lag.k), rl: sg(S.lag.r), r: r }));
+    }
+    var tab = '<table class="econ-xp-tab"><caption>' + esc(x.tab_h) + "</caption><tbody>" + x.tab.map(function (t, i) { return "<tr" + (i === si ? ' class="on"' : "") + "><th scope=\"row\">" + esc(t[0]) + "</th><td>" + esc(t[1]) + "</td></tr>"; }).join("") + "</tbody></table><p class=\"econ-xp-n\">" + esc(x.tab_n) + "</p>";
+    // position of r on the -1..+1 scale, with its range
+    var pos = function (v) { return ((v + 1) / 2 * 100).toFixed(1); };
+    var bar = '<div class="econ-xp-bar" role="img" aria-label="' + esc(r) + '"><span class="rg" style="left:' + (S.ci ? pos(S.ci[0]) : pos(S.r)) + "%;width:" + (S.ci ? (pos(S.ci[1]) - pos(S.ci[0])).toFixed(1) : 0) + '%"></span><span class="mk" style="left:' + pos(S.r) + '%"></span><em>\u22121</em><em>0</em><em>+1</em></div>';
+    return '<div class="econ-xp"><h4>' + esc(x.h) + ' <span class="econ-xp-r">' + esc(r) + "</span></h4>" + bar + "<ul>" + li.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
+      '<div class="econ-xp-two">' + scatter(P, T, L) + "<div>" + tab + "</div></div>" +
+      "<h5>" + esc(x.drivers_h) + "</h5><p>" + esc(T.drivers) + "</p>" + citesHtml(T, L) + '<p class="econ-xp-foot">' + esc(x.foot) + "</p></div>";
+  }
   function guidesHtml(gs, L) {
     if (!gs || !gs.length) return "";
     return '<ul class="econ-lguides">' + gs.map(function (g) { return '<li><a href="' + g.href + '">' + esc(L.ui.guide.replace("{title}", g.title)) + "</a></li>"; }).join("") + "</ul>";
@@ -219,7 +306,7 @@
     var st = statLine(P, L);
     return '<h3>' + esc(T.title) + "</h3>" + lineChart(P, L) + (st ? '<p class="econ-lstat">' + esc(st) + "</p>" : "") +
       '<details class="econ-ldet"><summary>' + esc(L.ui.idea) + " / " + esc(L.ui.read) + "</summary>" +
-      '<p class="econ-lidea"><b>' + esc(L.ui.idea) + ":</b> " + esc(T.idea) + '</p><p class="econ-lread"><b>' + esc(L.ui.read) + ":</b> " + esc(T.read) + "</p>" + guidesHtml(T.guides, L) + "</details>";
+      '<p class="econ-lidea"><b>' + esc(L.ui.idea) + ":</b> " + esc(T.idea) + '</p><p class="econ-lread"><b>' + esc(L.ui.read) + ":</b> " + esc(T.read) + "</p>" + guidesHtml(T.guides, L) + "</details>" + explain(P, T, L);
   }
   var CONNS = [];
   function placeConns() {
