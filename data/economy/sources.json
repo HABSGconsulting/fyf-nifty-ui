@@ -9,7 +9,8 @@
   "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/215T_HBIE310720263381697DEC8847C887856367E4BAE81A.PDF",
   "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28894",
   "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28864",
-  "https://www.rbi.org.in/scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2"
+  "https://www.rbi.org.in/scripts/WSSViewDetail.aspx?TYPE=Section&PARAM1=2",
+  "https://www.rbi.org.in/scripts/WSSViewDetail.aspx?PARAM1=2&TYPE=Section"
  ],
  "demat": [
   "https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/June%20-2026.pdf",
@@ -24,6 +25,7 @@
   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63493",
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62890",
   "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62317",
-  "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24022"
+  "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24022",
+  "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60727"
  ]
 }
