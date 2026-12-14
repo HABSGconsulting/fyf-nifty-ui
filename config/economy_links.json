@@ -1,0 +1,274 @@
+{
+ "_readme": "Text for the 'How the pieces connect' section of the Economy page. Descriptive only: how series moved in the past, never a forecast. Hindi must pass the Hindi vetting checker. Numbers come from public/economy/links.json (scripts/economy_links.py).",
+ "en": {
+  "title": "How the pieces connect",
+  "blurb": "A single number says little. These charts set related series side by side over the years we hold, with the idea that links them. They describe how the data moved in the past. They do not say what will happen next.",
+  "ui": {
+   "idea": "The idea",
+   "read": "How to read it",
+   "guide": "Read the guide: {title} →",
+   "cue": "chart",
+   "corr": "Over {from} to {to} ({n} {unit}), {a} and {b} had a correlation of {r}: {word}. Correlation describes the past. It does not show that one causes the other.",
+   "unit_month": "monthly changes",
+   "unit_quarter": "quarters",
+   "w_pp": "they tended to rise and fall together",
+   "w_p": "they leaned towards moving together",
+   "w_0": "no clear link",
+   "w_n": "they leaned towards moving in opposite directions",
+   "w_nn": "they tended to move in opposite directions",
+   "months": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+   ],
+   "right_axis": "right axis",
+   "table_h": "Who moves with whom",
+   "table_unit": "Monthly changes, {from} to {to}",
+   "note": "Education, not advice. Charts use official and market data held in this repository; a window of years is a sample, not a rule."
+  },
+  "labels": {
+   "repo": "Repo rate",
+   "cpi": "CPI inflation",
+   "real": "Real rate (repo minus CPI)",
+   "inr": "USD/INR (rebased)",
+   "dxy": "US dollar index (rebased)",
+   "brent": "Brent crude (rebased)",
+   "nifty": "NIFTY 50 (rebased)",
+   "sp": "S&P 500 (rebased)",
+   "gold_usd": "Gold in dollars (rebased)",
+   "gold_inr": "Gold in rupees (rebased)",
+   "gdp": "Real GDP growth, year on year",
+   "nifty_yoy": "NIFTY 50 change over the same year",
+   "vix": "India VIX (right axis)"
+  },
+  "keys": {
+   "nifty": "NIFTY 50",
+   "mid": "Midcap 50",
+   "small": "Smallcap 250",
+   "sp": "S&P 500",
+   "inr": "USD/INR",
+   "dxy": "Dollar index",
+   "brent": "Brent",
+   "gold": "Gold",
+   "vix": "India VIX",
+   "us10y": "US 10Y yield"
+  },
+  "names": {
+   "inr": "USD/INR",
+   "dxy": "the dollar index",
+   "brent": "Brent crude",
+   "nifty": "the NIFTY 50",
+   "sp": "the S&P 500",
+   "gold": "gold in dollars",
+   "gdp": "GDP growth",
+   "vix": "India VIX"
+  },
+  "panels": {
+   "rates": {
+    "title": "Policy rate, inflation and the real rate",
+    "idea": "What matters to a saver or a borrower is the rate after inflation, the real rate. The same repo rate means more when prices are rising slowly than when they are rising fast.",
+    "read": "Three lines, in per cent. The real rate is the repo rate minus retail (CPI) inflation. Below zero means prices rose faster than the policy rate.",
+    "stat": "Latest: repo rate {repo}%, CPI inflation {cpi}%, real rate {real} percentage points. In {below} of {months} months since {from} the real rate was below zero.",
+    "guides": [
+     "real-interest-rates",
+     "repo-rate-explained",
+     "nominal-vs-real"
+    ]
+   },
+   "rupee": {
+    "title": "The rupee and the dollar index",
+    "idea": "USD/INR is the price of one dollar in rupees. The dollar index measures the dollar against a basket of other major currencies. When the dollar is strong across the world, the rupee often feels it too, though India's own trade, flows and policy also matter.",
+    "read": "Both lines start at 100, so you compare moves, not levels. A rising USD/INR line means a weaker rupee.",
+    "guides": [
+     "why-the-rupee-moves",
+     "us-yields-and-the-dollar",
+     "exchange-rates-101"
+    ]
+   },
+   "oil": {
+    "title": "Crude oil and the rupee",
+    "idea": "India buys most of its crude oil from abroad and pays in dollars. A higher oil price raises the dollar bill, which can press on the current account and the rupee. The link is loose: other flows can outweigh it for long stretches.",
+    "read": "Both lines start at 100. A rising USD/INR line means a weaker rupee.",
+    "guides": [
+     "crude-oil-and-india",
+     "current-account-explained",
+     "why-the-rupee-moves"
+    ]
+   },
+   "global": {
+    "title": "India and the US market",
+    "idea": "Large global investors compare markets all the time, so a big move in the US often reaches India the same day or the next. India also follows its own earnings, policy and flows, so the two do not move in step.",
+    "read": "Both lines start at 100, so you compare moves, not levels.",
+    "guides": [
+     "why-india-watches-the-fed",
+     "comparing-countries",
+     "correlation-is-not-cause"
+    ]
+   },
+   "gold": {
+    "title": "Gold in dollars and in rupees",
+    "idea": "Gold is priced in dollars all over the world. An Indian buyer pays in rupees, so the rupee's moves add to or take away from what the dollar price alone shows.",
+    "read": "Both lines start at 100. The gap between them is the effect of the rupee.",
+    "stat": "Since {start}, gold in dollars changed by {usd}% and gold in rupees by {inr}%.",
+    "guides": [
+     "exchange-rates-101",
+     "why-the-rupee-moves",
+     "nominal-vs-real"
+    ]
+   },
+   "growth": {
+    "title": "Economic growth and the stock market",
+    "idea": "A growing economy does not move the share index in step. The index weighs expected company earnings, prices and money flows and changes every day. GDP is reported once a quarter and looks back.",
+    "read": "Each point is one quarter. One line is real GDP growth over a year; the other is the NIFTY 50's change over the same year, to the last month of the quarter.",
+    "guides": [
+     "growth-vs-stock-returns",
+     "reading-gdp-growth",
+     "correlation-is-not-cause"
+    ]
+   },
+   "vix": {
+    "title": "India VIX and the index",
+    "idea": "India VIX measures the size of swings that option prices imply over the next 30 days. It says nothing about direction. It tends to jump when the index falls sharply and settle when markets are calm.",
+    "read": "The index starts at 100 (left). India VIX is shown as its own level (right axis).",
+    "guides": [
+     "implied-vs-realised-volatility-india-vix",
+     "risk-volatility-and-loss",
+     "correlation-is-not-cause"
+    ]
+   }
+  },
+  "matrix": {
+   "idea": "Each cell shows how two series' monthly changes lined up over the last five years. +1 means they moved the same way every month, −1 the opposite way every month, 0 no pattern. Read along a row.",
+   "caution": "A pattern in the past can fade. Two series can move together because a third thing moves both.",
+   "guides": [
+    "correlation-is-not-cause",
+    "reading-charts-axes-scales"
+   ]
+  }
+ },
+ "hi": {
+  "title": "आँकड़े आपस में कैसे जुड़ते हैं",
+  "blurb": "अकेली संख्या से बहुत कम पता चलता है। इन आलेखों में संबंधित श्रृंखलाओं को हमारे पास उपलब्ध वर्षों में साथ-साथ रखा गया है, और उनके बीच की कड़ी का विचार भी दिया गया है। ये बीते समय में आँकड़ों की चाल बताते हैं। आगे क्या होगा, यह नहीं बताते।",
+  "ui": {
+   "idea": "मूल विचार",
+   "read": "इसे कैसे पढ़ें",
+   "guide": "मार्गदर्शिका पढ़ें: {title} →",
+   "cue": "आलेख",
+   "corr": "{from} से {to} तक ({n} {unit}) में {a} और {b} का सहसंबंध {r} रहा: {word}। सहसंबंध बीते समय का वर्णन है। इससे यह सिद्ध नहीं होता कि एक दूसरे का कारण है।",
+   "unit_month": "मासिक बदलाव",
+   "unit_quarter": "तिमाहियाँ",
+   "w_pp": "दोनों प्रायः साथ चढ़े और साथ गिरे",
+   "w_p": "दोनों का झुकाव साथ चलने की ओर रहा",
+   "w_0": "कोई स्पष्ट संबंध नहीं दिखा",
+   "w_n": "दोनों का झुकाव विपरीत दिशा में चलने की ओर रहा",
+   "w_nn": "दोनों प्रायः विपरीत दिशा में चले",
+   "months": [
+    "जन",
+    "फर",
+    "मार्च",
+    "अप्रै",
+    "मई",
+    "जून",
+    "जुला",
+    "अग",
+    "सित",
+    "अक्तू",
+    "नव",
+    "दिस"
+   ],
+   "right_axis": "दायाँ अक्ष",
+   "table_h": "कौन किसके साथ चलता है",
+   "table_unit": "मासिक बदलाव, {from} से {to}",
+   "note": "यह शिक्षा के लिए है, परामर्श नहीं। आलेखों में इस भंडार में रखे सरकारी और बाजार के आँकड़े हैं। वर्षों की कोई अवधि एक नमूना है, नियम नहीं।"
+  },
+  "labels": {
+   "repo": "रेपो दर",
+   "cpi": "उपभोक्ता मूल्य मुद्रास्फीति",
+   "real": "वास्तविक दर (रेपो घटा मुद्रास्फीति)",
+   "inr": "डॉलर/रुपया (आधार = 100)",
+   "dxy": "अमेरिकी डॉलर सूचकांक (आधार = 100)",
+   "brent": "ब्रेंट कच्चा तेल (आधार = 100)",
+   "nifty": "निफ्टी 50 (आधार = 100)",
+   "sp": "एस एंड पी 500 (आधार = 100)",
+   "gold_usd": "डॉलर में सोना (आधार = 100)",
+   "gold_inr": "रुपये में सोना (आधार = 100)",
+   "gdp": "वास्तविक जीडीपी वृद्धि, वार्षिक",
+   "nifty_yoy": "उसी अवधि में निफ्टी 50 का बदलाव",
+   "vix": "इंडिया वीआईएक्स (दायाँ अक्ष)"
+  },
+  "keys": {
+   "nifty": "निफ्टी 50",
+   "mid": "मिडकैप 50",
+   "small": "स्मॉलकैप 250",
+   "sp": "एस एंड पी 500",
+   "inr": "डॉलर/रुपया",
+   "dxy": "डॉलर सूचकांक",
+   "brent": "ब्रेंट",
+   "gold": "सोना",
+   "vix": "इंडिया वीआईएक्स",
+   "us10y": "अमेरिकी 10 वर्ष प्रतिफल"
+  },
+  "names": {
+   "inr": "डॉलर/रुपया",
+   "dxy": "डॉलर सूचकांक",
+   "brent": "ब्रेंट कच्चा तेल",
+   "nifty": "निफ्टी 50",
+   "sp": "एस एंड पी 500",
+   "gold": "डॉलर में सोना",
+   "gdp": "जीडीपी वृद्धि",
+   "vix": "इंडिया वीआईएक्स"
+  },
+  "panels": {
+   "rates": {
+    "title": "नीतिगत दर, मुद्रास्फीति और वास्तविक दर",
+    "idea": "बचत करने वाले या ऋण लेने वाले के लिए मुद्रास्फीति घटाने के बाद की दर मायने रखती है, अर्थात वास्तविक दर। मूल्य धीरे बढ़ रहे हों तो वही रेपो दर अधिक अर्थ रखती है, मूल्य तीव्र गति से बढ़ रहे हों तो कम।",
+    "read": "तीन रेखाएँ, प्रतिशत में। वास्तविक दर अर्थात रेपो दर में से खुदरा (उपभोक्ता मूल्य) मुद्रास्फीति घटाने पर बचा मान। शून्य से नीचे का अर्थ है कि मूल्य नीतिगत दर से तेज बढ़े।",
+    "stat": "नवीनतम: रेपो दर {repo}%, मुद्रास्फीति {cpi}%, वास्तविक दर {real} प्रतिशत अंक। {from} से अब तक {months} माह में से {below} माह में वास्तविक दर शून्य से नीचे रही।"
+   },
+   "rupee": {
+    "title": "रुपया और डॉलर सूचकांक",
+    "idea": "डॉलर/रुपया एक डॉलर का रुपयों में मूल्य है। डॉलर सूचकांक अन्य प्रमुख मुद्राओं की टोकरी के सामने डॉलर को मापता है। जब विश्व भर में डॉलर दृढ़ होता है तो रुपये पर भी प्रभाव दिखता है, पर भारत का अपना व्यापार, पूँजी प्रवाह और नीति भी मायने रखती है।",
+    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं, इसलिए स्तर नहीं, चाल की तुलना होती है। डॉलर/रुपया की रेखा ऊपर जाने का अर्थ है रुपया दुर्बल हुआ।"
+   },
+   "oil": {
+    "title": "कच्चा तेल और रुपया",
+    "idea": "भारत अपना अधिकांश कच्चा तेल बाहर से खरीदता है और भुगतान डॉलर में करता है। तेल का मूल्य बढ़ने से डॉलर में बिल बढ़ता है, जिसका दबाव चालू खाते और रुपये पर पड़ सकता है। यह कड़ी ढीली है: लंबे समय तक अन्य प्रवाह इसे पीछे छोड़ सकते हैं।",
+    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं। डॉलर/रुपया की रेखा ऊपर जाने का अर्थ है रुपया दुर्बल हुआ।"
+   },
+   "global": {
+    "title": "भारत और अमेरिकी बाजार",
+    "idea": "बड़े वैश्विक निवेशक लगातार बाजारों की तुलना करते हैं, इसलिए अमेरिका की बड़ी हलचल प्रायः उसी दिन या अगले दिन भारत तक पहुँचती है। भारत अपनी कंपनियों की कमाई, नीति और पूँजी प्रवाह का भी अनुसरण करता है, इसलिए दोनों कदम से कदम मिलाकर नहीं चलते।",
+    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं, इसलिए स्तर नहीं, चाल की तुलना होती है।"
+   },
+   "gold": {
+    "title": "डॉलर और रुपये में सोना",
+    "idea": "सोने का मूल्य पूरे विश्व में डॉलर में निश्चित होता है। भारतीय क्रेता रुपये में भुगतान करता है, इसलिए रुपये की चाल डॉलर मूल्य के प्रभाव में कुछ जोड़ती या घटाती है।",
+    "read": "दोनों रेखाएँ 100 से आरंभ होती हैं। दोनों के बीच का अंतर रुपये की चाल का प्रभाव है।",
+    "stat": "{start} से अब तक डॉलर में सोना {usd}% और रुपये में सोना {inr}% बदला।"
+   },
+   "growth": {
+    "title": "आर्थिक वृद्धि और शेयर बाजार",
+    "idea": "बढ़ती अर्थव्यवस्था के साथ शेयर सूचकांक कदम मिलाकर नहीं चलता। सूचकांक अपेक्षित कमाई, मूल्य और पूँजी प्रवाह को तौलता है और रोज बदलता है। जीडीपी तिमाही में एक बार आती है और बीते समय को देखती है।",
+    "read": "हर बिंदु एक तिमाही है। एक रेखा एक वर्ष की वास्तविक जीडीपी वृद्धि है, दूसरी उसी वर्ष में, तिमाही के अंतिम माह तक, निफ्टी 50 का बदलाव।"
+   },
+   "vix": {
+    "title": "इंडिया वीआईएक्स और सूचकांक",
+    "idea": "इंडिया वीआईएक्स उन उतार-चढ़ावों का आकार मापता है जो विकल्प के भावों से अगले 30 दिनों के लिए झलकते हैं। यह दिशा के बारे में कुछ नहीं कहता। सूचकांक में तेज गिरावट के समय यह उछलता है और शांत समय में थमा रहता है।",
+    "read": "सूचकांक 100 से आरंभ होता है (बायाँ अक्ष)। इंडिया वीआईएक्स अपने स्तर में दिखाया गया है (दायाँ अक्ष)।"
+   }
+  },
+  "matrix": {
+   "idea": "हर खाना बताता है कि पिछले पाँच वर्षों में दो श्रृंखलाओं के मासिक बदलाव कैसे मेल खाए। +1 का अर्थ हर माह एक ही दिशा में चाल, −1 का अर्थ हर माह उलटी दिशा में चाल, 0 का अर्थ कोई क्रम नहीं। पंक्ति के साथ पढ़ें।",
+   "caution": "बीता क्रम मिट सकता है। दो श्रृंखलाएँ इसलिए भी साथ चल सकती हैं कि कोई तीसरी बात दोनों को चलाती है।"
+  }
+ }
+}
