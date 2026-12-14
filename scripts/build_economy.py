@@ -21,6 +21,15 @@ START, END = "<!-- ECON:START -->", "<!-- ECON:END -->"
 e = html.escape
 
 UI_EN = {
+    "h_ctx": "In context",
+    "ctx_range": "Over the last {n} readings the figure ranged from {lo} to {hi}. The latest, {v}, sits {pos} of that range.",
+    "ctx_hi": "in the upper part",
+    "ctx_mid": "in the middle",
+    "ctx_lo": "in the lower part",
+    "ctx_up": "Compared with the first of those readings ({first}) it is {d} higher.",
+    "ctx_dn": "Compared with the first of those readings ({first}) it is {d} lower.",
+    "ctx_flat": "Compared with the first of those readings ({first}) it is about the same.",
+    "ctx_note": "A short window shows recent movement only. It is not a long-run average and not a forecast.",
     "cue": "Read insight →", "h_what": "What you are looking at", "h_mislead": "Why the headline can mislead", "h_mech": "How the mechanism works",
     "guide_cta": "Read the full guide: {title} →", "related": "Related guides", "kicker_ind": "Indicator", "kicker_sec": "Section",
     "m_latest": "Latest", "m_asof": "As of", "m_1m": "1-month change", "m_1y": "1-year change", "m_since": "In effect since", "m_lastmove": "Last move",

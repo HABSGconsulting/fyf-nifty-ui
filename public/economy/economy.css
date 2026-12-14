@@ -147,3 +147,5 @@ main > article.duck-prose > h1,main > article.duck-prose > p:not(.econ-note):not
 .econ-xp-key{font-size:.82rem;margin:4px 0}.econ-xp-key i{display:inline-block;width:14px;height:10px;margin:0 4px 0 12px;vertical-align:middle}
 .econ-xp-key i:first-child{margin-left:0}.k-neg{background:rgba(180,83,9,.25)}.k-band{background:rgba(15,118,110,.14)}.k-tgt{height:0!important;border-top:2px dashed #6b7280}
 @media (max-width:700px){.econ-xp-two{grid-template-columns:1fr}}
+
+.econ-ctx-ch{width:100%;height:auto;display:block;margin:4px 0 6px}.econ-ctx-n{font-size:.84rem;color:var(--fyf-muted,#6b7280)}

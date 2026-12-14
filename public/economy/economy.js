@@ -107,10 +107,22 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
+  function contextBlock(k, x) {
+    var v = x && x.spark; if (!v || v.length < 4) return "";
+    var lo = Math.min.apply(null, v), hi = Math.max.apply(null, v), last = v[v.length - 1], first = v[0], r = hi - lo || 1, dd = x.decimals, f = function (n) { return fmtNum(n, dd); };
+    var frac = (last - lo) / r, pos = frac >= 0.67 ? U.ctx_hi : frac <= 0.33 ? U.ctx_lo : U.ctx_mid, dl = last - first;
+    var tr = Math.abs(dl) < 0.05 * r ? U.ctx_flat : dl > 0 ? U.ctx_up : U.ctx_dn;
+    var w = 300, h = 90, pl = 4, pts = v.map(function (a, i) { return [pl + i / (v.length - 1) * (w - 2 * pl), 8 + (1 - (a - lo) / r) * (h - 22)]; });
+    var svg = '<svg viewBox="0 0 ' + w + " " + h + '" class="econ-ctx-ch" role="img" aria-label="' + esc(U.h_ctx) + '"><line x1="0" x2="' + w + '" y1="8" y2="8" class="econ-grid-ln"/><line x1="0" x2="' + w + '" y1="' + (h - 14) + '" y2="' + (h - 14) + '" class="econ-grid-ln"/>' +
+      '<polyline points="' + pts.map(function (p) { return p[0].toFixed(1) + "," + p[1].toFixed(1); }).join(" ") + '" fill="none" stroke="#0f766e" stroke-width="2"/><circle cx="' + pts[pts.length - 1][0] + '" cy="' + pts[pts.length - 1][1] + '" r="3.5" fill="#b45309"/>' +
+      '<text x="' + (w - 2) + '" y="6" text-anchor="end" class="econ-ax">' + f(hi) + '</text><text x="' + (w - 2) + '" y="' + (h - 3) + '" text-anchor="end" class="econ-ax">' + f(lo) + "</text></svg>";
+    return '<div class="econ-ds"><h4>' + esc(U.h_ctx) + "</h4>" + svg + "<p>" + esc(U.ctx_range.replace("{n}", v.length).replace("{lo}", f(lo)).replace("{hi}", f(hi)).replace("{v}", f(last)).replace("{pos}", pos)) + " " +
+      esc(tr.replace("{first}", f(first)).replace("{d}", f(Math.abs(dl)))) + '</p><p class="econ-ctx-n">' + esc(U.ctx_note) + "</p></div>";
+  }
   function openIndicator(k) {
     var i = C.inds[k], x = DATA[k];
     var h = metrics(k, x) +
-      '<div class="econ-ds"><h4>' + esc(U.h_what) + "</h4><p>" + esc(i.what) + "</p><p>" + esc(nowSentence(k, x)) + "</p></div>" +
+      '<div class="econ-ds"><h4>' + esc(U.h_what) + "</h4><p>" + esc(i.what) + "</p><p>" + esc(nowSentence(k, x)) + "</p></div>" + contextBlock(k, x) +
       '<div class="econ-ds"><h4>' + esc(U.h_mislead) + "</h4><p>" + esc(i.caution) + "</p></div>" +
       '<div class="econ-ds"><h4>' + esc(U.h_mech) + "</h4><p>" + esc(i.mechanism) + "</p></div>" +
       '<div class="econ-q">' + esc(i.prompt) + "</div>" + guideBlock(i.guides) +
