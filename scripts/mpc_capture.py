@@ -87,11 +87,14 @@ def expired(today, root=ROOT):
 
 # ---------------- finding and fetching the documents ----------------
 def classify(text):
-    t = " ".join(text[:900].lower().replace("’", "'").split())
+    """The kind whose title appears first in the page text (pages start with site menus, so look well beyond the first lines)."""
+    t = " ".join(text[:8000].lower().replace("’", "'").split())
+    best, at = None, 10 ** 9
     for k, rx in KINDS:
-        if re.search(rx, t):
-            return k
-    return None
+        m = re.search(rx, t)
+        if m and m.start() < at:
+            best, at = k, m.start()
+    return best
 
 
 def date_words(iso):
@@ -99,11 +102,16 @@ def date_words(iso):
     return f"{MONTHS[d.month - 1]} {d.day}, {d.year}", f"{d.day} {MONTHS[d.month - 1]} {d.year}"
 
 
+def date_forms(iso):
+    d = date.fromisoformat(iso)
+    return [*date_words(iso), f"{MONTHS[d.month - 1]} {d.day:02d}, {d.year}", f"{d.day:02d} {MONTHS[d.month - 1]} {d.year}", f"{MONTHS[d.month - 1][:3]} {d.day:02d}, {d.year}"]
+
+
 def mentions_meeting(text, meeting):
     """A document belongs to a meeting when it names the decision day, or the 'start to end' dates of the meeting."""
     t = " ".join(text.replace("’", "'").split())
     s, e = date.fromisoformat(meeting["start"]), date.fromisoformat(meeting["end"])
-    forms = [*date_words(meeting["decision"]), f"{MONTHS[s.month - 1]} {s.day} to {e.day}, {e.year}", f"{MONTHS[s.month - 1]} {s.day}-{e.day}, {e.year}",
+    forms = [*date_forms(meeting["decision"]), f"{MONTHS[s.month - 1]} {s.day} to {e.day}, {e.year}", f"{MONTHS[s.month - 1]} {s.day}-{e.day}, {e.year}",
              f"{s.day}-{e.day} {MONTHS[s.month - 1]} {e.year}", f"{s.day} to {e.day} {MONTHS[s.month - 1]} {e.year}"]
     return any(f.lower() in t.lower() for f in forms)
 
@@ -117,28 +125,52 @@ def index_candidates(html):
     return out
 
 
-def discover(meeting, wanted, fetch, root=ROOT, scan=150):
+DIAG = []
+
+
+def diag(msg):
+    DIAG.append(msg); print("  discover:", msg)
+
+
+def discover(meeting, wanted, fetch, root=ROOT, scan=900):
     """Return {kind: (url, text)} for the wanted kinds. `fetch(url)` -> text or None.
-    1) prid numbers on the index page; 2) fallback: numbers just after the newest one we hold (RBI numbers only go up)."""
+    1) prid numbers on the RBI index page; 2) fallback: probe numbers after the newest release we held BEFORE this meeting
+    (RBI numbers only go up, about 150 a month), several at a time."""
     found = {}
-    html = fetch(INDEX_URL, raw=True) or ""
-    cands = [n for n in index_candidates(html)]
-    for n in sorted(set(cands), reverse=True)[:40]:
-        if len(found) == len(wanted):
-            break
+
+    def consider(n):
         txt = fetch(PRID_URL + str(n))
         k = classify(txt or "")
+        return n, txt, k
+
+    html = fetch(INDEX_URL, raw=True) or ""
+    cands = sorted(set(index_candidates(html)), reverse=True)
+    diag(f"index page: {len(html)} characters, {len(cands)} release links")
+    for n in cands[:40]:
+        if len(found) == len(wanted):
+            break
+        n, txt, k = consider(n)
         if k in wanted and k not in found and mentions_meeting(txt, meeting):
             found[k] = (PRID_URL + str(n), txt)
     if not found:
-        known = [int(m.group(1)) for s in synopses(root).values() for src in s["provenance"]["sources"] for m in [re.search(r"prid=(\d+)", src["url"])] if m]
-        for n in range(max(known) + 1, max(known) + 1 + scan) if known else []:
-            txt = fetch(PRID_URL + str(n))
-            k = classify(txt or "")
-            if k in wanted and k not in found and mentions_meeting(txt, meeting):
-                found[k] = (PRID_URL + str(n), txt)
-            if len(found) == len(wanted):
-                break
+        before = [s for i, s in synopses(root).items() if i < meeting["decision"]]
+        known = [int(m.group(1)) for s in before for src in s["provenance"]["sources"] for m in [re.search(r"prid=(\d+)", src["url"])] if m]
+        if known:
+            from concurrent.futures import ThreadPoolExecutor
+            lo = max(known) + 1
+            diag(f"fallback scan of release numbers {lo}..{lo + scan - 1}")
+            real, t0 = 0, time.time()
+            with ThreadPoolExecutor(8) as ex:
+                for start in range(lo, lo + scan, 32):                       # in batches, so a blocked site stops the scan early
+                    for n, txt, k in ex.map(consider, range(start, min(start + 32, lo + scan))):
+                        real += bool(txt)
+                        if k in wanted and k not in found and mentions_meeting(txt, meeting):
+                            found[k] = (PRID_URL + str(n), txt)
+                    if len(found) == len(wanted) or (start == lo and not real) or time.time() - t0 > 480:
+                        break
+            diag(f"fallback scan read {real} pages, matched {sorted(found)}" + (" (RBI pages are not reachable from here)" if not real else ""))
+        else:
+            diag("no earlier policy on file to start the fallback scan from")
     return found
 
 
@@ -283,17 +315,25 @@ def run_minutes(D, today, fetch, root=ROOT, ask=None, dry=False):
 def make_fetch():
     import requests
     ses = requests.Session()
-    ses.headers["User-Agent"] = "Mozilla/5.0 (compatible; FYF-data/1.0)"
+    ses.headers.update({"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+                        "Accept": "text/html,application/pdf;q=0.9,*/*;q=0.8", "Accept-Language": "en-IN,en;q=0.9"})
     import economy_extract as ex
+    seen = {"n": 0}
 
     def fetch(url, raw=False):
         try:
             if raw:
                 r = ses.get(url, timeout=45)
+                diag(f"GET {url.split('/')[-1][:40]} -> HTTP {r.status_code}, {len(r.text)} characters")
                 return r.text if r.status_code == 200 else None
-            time.sleep(0.2)
-            return ex.page_text(ses, url)
-        except Exception:
+            txt = ex.page_text(ses, url)
+            if txt is None and seen["n"] < 3:
+                seen["n"] += 1
+                diag(f"{url[-28:]} -> {ex.LAST_STATUS.get(url, 'no answer')}")
+            return txt
+        except Exception as e:
+            if seen["n"] < 3:
+                seen["n"] += 1; diag(f"{url[-28:]} -> {type(e).__name__}")
             return None
     return fetch
 

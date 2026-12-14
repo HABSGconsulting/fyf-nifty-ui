@@ -1,4 +1,4 @@
-import copy, json, os, shutil, sys, tempfile, unittest
+import contextlib, copy, io, json, os, shutil, sys, tempfile, unittest
 from datetime import date
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
 import mpc_capture as mc, mpc_calendar as cal, mpc_policy as mp
@@ -11,12 +11,16 @@ DEV = "Statement on Developmental and Regulatory Policies December 4, 2026."
 MIN = "Minutes of the Monetary Policy Committee Meeting, December 2 to 4, 2026. Dr. Nagesh Kumar said ..."
 
 
+MENU = "Home About Us Functions Monetary Policy Press Releases Speeches Publications Data Careers Contact " * 25   # site menus before the title
+
+
 class Fake:
-    def __init__(self, pages): self.pages, self.calls = pages, 0
+    def __init__(self, pages, index=True): self.pages, self.calls, self.index = pages, 0, index
     def __call__(self, url, raw=False):
         if raw:
-            return "".join(f'<a href="BS_PressReleaseDisplay.aspx?prid={n}">x</a>' for n in self.pages)
-        return self.pages.get(int(url.rsplit("=", 1)[1]))
+            return "".join(f'<a href="BS_PressReleaseDisplay.aspx?prid={n}">x</a>' for n in self.pages) if self.index else ""
+        t = self.pages.get(int(url.rsplit("=", 1)[1]))
+        return MENU + t if t else None
 
 
 class Capture(unittest.TestCase):
@@ -39,7 +43,8 @@ class Capture(unittest.TestCase):
         return "fake-model", json.dumps({"policy": self.good, "prev_followup": [{"text": "CPI rose to 6.1% in October.", "ref": "Dec 2026 Resolution para 6"}]})
 
     def run_day(self, day, fetch, ask=None):
-        return mc.main(["--today", day], fetch=fetch, root=self.root, ask=ask or self.ask_ok)
+        with contextlib.redirect_stdout(io.StringIO()):
+            return mc.main(["--today", day], fetch=fetch, root=self.root, ask=ask or self.ask_ok)
 
     def state(self): return json.load(open(self.root + "/data/policy/state.json"))
 
@@ -102,7 +107,28 @@ class Rehearsal(Capture):
     def test_rehearsal_writes_nothing_even_when_synopsis_exists(self):
         shutil.copy(f"{REPO}/data/policy/{D}.json", self.root + "/data/policy/")
         before = open(self.root + f"/data/policy/{D}.json").read()
-        rc = mc.main(["--rehearse", D], fetch=self.full, root=self.root, ask=self.ask_ok)
+        with contextlib.redirect_stdout(io.StringIO()):
+            rc = mc.main(["--rehearse", D], fetch=self.full, root=self.root, ask=self.ask_ok)
         self.assertEqual(rc, 0); self.assertEqual(self.asked, 1)
         self.assertEqual(open(self.root + f"/data/policy/{D}.json").read(), before)
         self.assertFalse(os.path.exists(self.root + "/data/policy/state.json"))
+
+
+class Discovery(Capture):
+    def test_title_after_long_site_menu_is_recognised(self):
+        self.assertEqual(mc.classify(MENU + RES), "resolution"); self.assertEqual(mc.classify(MENU + GOV), "governor_statement")
+
+    def test_zero_padded_dates(self):
+        self.assertTrue(mc.mentions_meeting("Press release dated Dec 04, 2026", {"start": "2026-12-02", "end": "2026-12-04", "decision": D}))
+
+    def test_fallback_scan_finds_documents_far_after_the_last_known_release(self):
+        pages = {63900 + i: None for i in range(0, 0)}
+        far = Fake({64116: RES, 64117: GOV, 64118: DEV}, index=False)   # no index links; Oct minutes were 63839, Dec docs are ~280 later
+        r = mc.discover({"start": "2026-12-02", "end": "2026-12-04", "decision": D}, ["resolution", "governor_statement"], far, self.root)
+        self.assertEqual(sorted(r), ["governor_statement", "resolution"])
+
+    def test_scan_does_not_start_inside_the_meetings_own_documents(self):
+        shutil.copy(f"{REPO}/data/policy/{D}.json", self.root + "/data/policy/")     # rehearsal: the synopsis already exists
+        far = Fake({64116: RES, 64117: GOV}, index=False)
+        r = mc.discover({"start": "2026-12-02", "end": "2026-12-04", "decision": D}, ["resolution", "governor_statement"], far, self.root)
+        self.assertEqual(sorted(r), ["governor_statement", "resolution"])
