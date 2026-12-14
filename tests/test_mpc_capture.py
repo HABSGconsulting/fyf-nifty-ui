@@ -80,9 +80,11 @@ class Capture(unittest.TestCase):
         self.assertTrue(self.state()[D]["gave_up"])
         self.run_day("2026-12-07", self.full, ask)   # nothing more is tried
 
-    def test_quote_not_in_source_is_rejected(self):
+    def test_quote_not_in_source_is_dropped_and_counted(self):
         self.run_day(D, Fake({64116: "Resolution of the Monetary Policy Committee (MPC) December 2 to 4, 2026. text", 64117: "Governor’s Statement: December 4, 2026. text"}))
-        self.assertFalse(os.path.exists(self.root + f"/data/policy/{D}.json"))
+        s = json.load(open(self.root + f"/data/policy/{D}.json"))
+        self.assertGreaterEqual(s["provenance"]["quotes_dropped"], 4)
+        self.assertEqual(s["watch"][1]["quote"], "")
 
     def test_followup_for_previous_policy_is_added_once(self):
         self.run_day(D, self.full)
