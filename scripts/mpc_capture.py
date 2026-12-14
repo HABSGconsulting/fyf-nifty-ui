@@ -182,6 +182,7 @@ Rules:
 2. Every "quote" must be copied word for word from the text, at most 15 words, or "" if there is none.
 3. Describe what the RBI said or published. No forecast, no advice, no judgement words such as bullish, bearish, aggressive, cheap, expensive.
 4. "watch": 3 to 6 items. Each starts from a concern the RBI itself raised. "watch_item" names a published series. "when" must use the release dates listed below when one fits.
+   Cover at least three different topics. Include the rupee and capital flows ("external"), liquidity, and the rate path ("rates_guidance") whenever the text discusses them, not only inflation and growth.
    "if_it_happens" must begin with "If", be conditional, never use the word "will", and give only general economics or arithmetic from published numbers.
 5. "latest_prints" values must be numbers printed in the text. Use null for what the text does not give.
 6. "prev_followup": 2 to 4 factual sentences on what the numbers did since the previous policy, comparing against the previous policy's watch items given below. Facts only.
