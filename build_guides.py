@@ -441,6 +441,8 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
     n_term = "टर्मिनल" if is_hi else "Terminal"
     n_econ = "अर्थव्यवस्था" if is_hi else "Economy"
     n_guides = "मार्गदर्शिकाएँ" if is_hi else "Guides"
+    n_debt = "ऋण फ़ंड" if is_hi else "Debt funds"
+    debt_href = "/debt/"  # English page until a Hindi page is published
     n_meth = "कार्यप्रणाली" if is_hi else "Methodology"
     n_gloss = "शब्दकोश" if is_hi else "Glossary"
     econ_href = "/hi/economy/" if is_hi else "/economy/"
@@ -523,6 +525,7 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
             {home_li}
             <li><a href="/"{' aria-current="page"' if active_nav == "terminal" else ""}>{n_term}</a></li>
             <li><a href="{econ_href}"{' aria-current="page"' if active_nav == "economy" else ""}>{n_econ}</a></li>
+            <li><a href="{debt_href}"{' aria-current="page"' if active_nav == "debt" else ""}>{n_debt}</a></li>
             <li><a href="{guides_href}"{' aria-current="page"' if active_nav == "guides" else ""}>{n_guides}</a></li>
             <li><a href="{meth_href}"{' aria-current="page"' if active_nav == "methodology" else ""}>{n_meth}</a></li>
             <li><a href="{gloss_href}"{' aria-current="page"' if active_nav == "glossary" else ""}>{n_gloss}</a></li>
