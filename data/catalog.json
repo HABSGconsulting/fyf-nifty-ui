@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-14T04:03Z",
+ "generated": "2026-12-14T06:46Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -253,10 +253,10 @@
    "unit": "% or Rs lakh crore",
    "provenance": "per row: source_url, quote, checks, model, fetched_at, parser",
    "present": true,
-   "bytes": 26986,
+   "bytes": 31731,
    "first": "2025-06",
    "last": "2026-11",
-   "rows": 68
+   "rows": 82
   },
   {
    "id": "macro.midcap50",
