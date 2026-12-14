@@ -85,7 +85,19 @@
     ],
     "drivers": "Moves in the real rate come from two sides: policy (the RBI's repo decisions) and prices (food, fuel and core inflation). Core CPI, food inflation, the 10-year G-sec yield and credit growth sit in the cards above and below.",
     "xlab": "",
-    "ylab": ""
+    "ylab": "",
+    "cites": [
+     {
+      "t": "Inflation targeting: the RBI is tasked with keeping CPI inflation at 4%, with a tolerance band of 2% to 6%. A real rate that stays below zero for long means prices have outrun the policy rate.",
+      "src": "RBI",
+      "url": "https://www.rbi.org.in/"
+     },
+     {
+      "t": "Lending and deposit rates (not held here) show how much of a repo change reaches borrowers and savers.",
+      "src": "RBI",
+      "url": "https://www.rbi.org.in/"
+     }
+    ]
    },
    "rupee": {
     "title": "The rupee and the dollar index",
@@ -103,6 +115,13 @@
     "lead": [
      "USD/INR",
      "the dollar index"
+    ],
+    "cites": [
+     {
+      "t": "The RBI publishes a real effective exchange rate (REER), which measures the rupee against a trade-weighted basket and is a closer gauge of rupee strength than the dollar index alone.",
+      "src": "RBI",
+      "url": "https://www.rbi.org.in/"
+     }
     ]
    },
    "oil": {
@@ -121,6 +140,18 @@
     "lead": [
      "Brent",
      "USD/INR"
+    ],
+    "cites": [
+     {
+      "t": "India's crude import volumes and bill are published by the petroleum ministry's planning cell; the dollar bill is what reaches the rupee.",
+      "src": "PPAC, Ministry of Petroleum",
+      "url": "https://ppac.gov.in/"
+     },
+     {
+      "t": "The current-account balance shows how much of that dollar demand is met by trade and how much needs capital inflows.",
+      "src": "RBI",
+      "url": "https://www.rbi.org.in/"
+     }
     ]
    },
    "global": {
@@ -139,6 +170,13 @@
     "lead": [
      "the NIFTY 50",
      "the S&P 500"
+    ],
+    "cites": [
+     {
+      "t": "Index levels, valuation ratios (P/E, P/B) and turnover for the NIFTY 50 are published by the exchange.",
+      "src": "NSE India",
+      "url": "https://www.nseindia.com/"
+     }
     ]
    },
    "gold": {
@@ -158,6 +196,23 @@
     "lead": [
      "gold",
      "USD/INR"
+    ],
+    "cites": [
+     {
+      "t": "The real yield on US inflation-indexed 10-year bonds is the usual yardstick for what holding gold gives up. It is not held here; the series is public.",
+      "src": "FRED, US Treasury inflation-indexed 10-year yield",
+      "url": "https://fred.stlouisfed.org/series/DFII10"
+     },
+     {
+      "t": "Central-bank purchases and ETF flows are reported by the council each quarter.",
+      "src": "World Gold Council",
+      "url": "https://www.gold.org/goldhub"
+     },
+     {
+      "t": "Indian customs duty and GST on gold change the rupee price independent of the dollar price.",
+      "src": "CBIC",
+      "url": "https://www.cbic.gov.in/"
+     }
     ]
    },
    "growth": {
@@ -176,6 +231,18 @@
     "lead": [
      "GDP growth",
      "the NIFTY 50"
+    ],
+    "cites": [
+     {
+      "t": "GDP growth is released quarterly with a lag, and early estimates are later revised. Official release calendars are on the ministry's site.",
+      "src": "MoSPI",
+      "url": "https://www.mospi.gov.in/"
+     },
+     {
+      "t": "The index also reflects the price paid for each rupee of earnings (P/E), published by the exchange.",
+      "src": "NSE India",
+      "url": "https://www.nseindia.com/"
+     }
     ]
    },
    "vix": {
@@ -194,6 +261,13 @@
     "lead": [
      "the NIFTY 50",
      "India VIX"
+    ],
+    "cites": [
+     {
+      "t": "India VIX methodology and history are published by the exchange; it reflects option prices for the next 30 days and carries no direction.",
+      "src": "NSE India",
+      "url": "https://www.nseindia.com/"
+     }
     ]
    }
   },
@@ -283,7 +357,9 @@
    },
    "ev_h": "Marked dates",
    "ev_n": "Marked dates are context for the swings, not claims about cause.",
-   "levels": "Chart and number differ: the lines show levels over {cf} to {to}, and both can drift in one direction for years, which makes them look more tied together than they are. The correlation uses only month-to-month changes from {from} to {to}, which removes that shared drift."
+   "levels": "Chart and number differ: the lines show levels over {cf} to {to}, and both can drift in one direction for years, which makes them look more tied together than they are. The correlation uses only month-to-month changes from {from} to {to}, which removes that shared drift.",
+   "cites_h": "Further context, with sources",
+   "cites_n": "These are pointers to public series, not live figures. Check the source for current numbers."
   }
  },
  "hi": {
@@ -364,7 +440,19 @@
     "idea": "बचत करने वाले या ऋण लेने वाले के लिए मुद्रास्फीति घटाने के बाद की दर मायने रखती है, अर्थात वास्तविक दर। मूल्य धीरे बढ़ रहे हों तो वही रेपो दर अधिक अर्थ रखती है, मूल्य तीव्र गति से बढ़ रहे हों तो कम।",
     "read": "तीन रेखाएँ, प्रतिशत में। वास्तविक दर अर्थात रेपो दर में से खुदरा (उपभोक्ता मूल्य) मुद्रास्फीति घटाने पर बचा मान। शून्य से नीचे का अर्थ है कि मूल्य नीतिगत दर से तेज बढ़े।",
     "stat": "नवीनतम: रेपो दर {repo}%, मुद्रास्फीति {cpi}%, वास्तविक दर {real} प्रतिशत अंक। {from} से अब तक {months} माह में से {below} माह में वास्तविक दर शून्य से नीचे रही।",
-    "drivers": "वास्तविक दर दो ओर से बदलती है: नीति (रिज़र्व बैंक के रेपो निर्णय) और मूल्य (खाद्य, ईंधन और मूल मुद्रास्फीति)। मूल मुद्रास्फीति, खाद्य मुद्रास्फीति, 10 वर्षीय सरकारी प्रतिभूति प्रतिफल और ऋण वृद्धि ऊपर-नीचे के कार्डों में हैं।"
+    "drivers": "वास्तविक दर दो ओर से बदलती है: नीति (रिज़र्व बैंक के रेपो निर्णय) और मूल्य (खाद्य, ईंधन और मूल मुद्रास्फीति)। मूल मुद्रास्फीति, खाद्य मुद्रास्फीति, 10 वर्षीय सरकारी प्रतिभूति प्रतिफल और ऋण वृद्धि ऊपर-नीचे के कार्डों में हैं।",
+    "cites": [
+     {
+      "t": "मुद्रास्फीति लक्ष्य: रिज़र्व बैंक का दायित्व उपभोक्ता मूल्य मुद्रास्फीति को 4% पर रखना है, 2% से 6% की सहनशील सीमा के साथ। वास्तविक दर लंबे समय तक शून्य से नीचे रहे तो मूल्य नीति दर से आगे निकल चुके हैं।",
+      "src": "रिज़र्व बैंक",
+      "url": "https://www.rbi.org.in/"
+     },
+     {
+      "t": "उधार और जमा दरें (यहाँ नहीं रखी गई) दिखाती हैं कि रेपो के बदलाव का कितना अंश ऋणी और बचतकर्ता तक पहुँचा।",
+      "src": "रिज़र्व बैंक",
+      "url": "https://www.rbi.org.in/"
+     }
+    ]
    },
    "rupee": {
     "title": "रुपया और डॉलर सूचकांक",
@@ -377,6 +465,13 @@
     "lead": [
      "डॉलर/रुपया",
      "डॉलर सूचकांक"
+    ],
+    "cites": [
+     {
+      "t": "रिज़र्व बैंक वास्तविक प्रभावी विनिमय दर (रीर) प्रकाशित करता है, जो रुपये को व्यापार-भारित टोकरी के सामने मापती है और अकेले डॉलर सूचकांक से रुपये की शक्ति का निकटतर माप है।",
+      "src": "रिज़र्व बैंक",
+      "url": "https://www.rbi.org.in/"
+     }
     ]
    },
    "oil": {
@@ -390,6 +485,18 @@
     "lead": [
      "ब्रेंट",
      "डॉलर/रुपया"
+    ],
+    "cites": [
+     {
+      "t": "भारत के कच्चे तेल आयात की मात्रा और बिल पेट्रोलियम मंत्रालय की योजना शाखा प्रकाशित करती है; रुपये तक डॉलर का बिल ही पहुँचता है।",
+      "src": "पीपीएसी, पेट्रोलियम मंत्रालय",
+      "url": "https://ppac.gov.in/"
+     },
+     {
+      "t": "चालू खाते का शेष दिखाता है कि डॉलर की उस माँग का कितना भाग व्यापार से पूरा हुआ और कितने के लिए पूँजी प्रवाह चाहिए।",
+      "src": "रिज़र्व बैंक",
+      "url": "https://www.rbi.org.in/"
+     }
     ]
    },
    "global": {
@@ -403,6 +510,13 @@
     "lead": [
      "निफ्टी 50",
      "एस एंड पी 500"
+    ],
+    "cites": [
+     {
+      "t": "निफ्टी 50 के सूचकांक स्तर, मूल्यांकन अनुपात (पी/ई, पी/बी) और व्यापार की मात्रा एक्सचेंज प्रकाशित करता है।",
+      "src": "एनएसई इंडिया",
+      "url": "https://www.nseindia.com/"
+     }
     ]
    },
    "gold": {
@@ -417,6 +531,23 @@
     "lead": [
      "सोना",
      "डॉलर/रुपया"
+    ],
+    "cites": [
+     {
+      "t": "अमेरिकी मुद्रास्फीति-सूचकांकित 10 वर्षीय बॉन्ड का वास्तविक प्रतिफल यह मापने का सामान्य पैमाना है कि सोना रखने में क्या छूटता है। यह यहाँ नहीं रखा है; श्रृंखला सार्वजनिक है।",
+      "src": "फ्रेड, अमेरिकी वास्तविक प्रतिफल",
+      "url": "https://fred.stlouisfed.org/series/DFII10"
+     },
+     {
+      "t": "केंद्रीय बैंकों की खरीद और ईटीएफ प्रवाह की रिपोर्ट परिषद हर तिमाही देती है।",
+      "src": "वर्ल्ड गोल्ड काउंसिल",
+      "url": "https://www.gold.org/goldhub"
+     },
+     {
+      "t": "भारत में सोने पर सीमा शुल्क और जीएसटी डॉलर मूल्य से स्वतंत्र रूप से रुपये का मूल्य बदलते हैं।",
+      "src": "सीबीआईसी",
+      "url": "https://www.cbic.gov.in/"
+     }
     ]
    },
    "growth": {
@@ -430,6 +561,18 @@
     "lead": [
      "जीडीपी वृद्धि",
      "निफ्टी 50"
+    ],
+    "cites": [
+     {
+      "t": "जीडीपी वृद्धि तिमाही में विलंब से आती है और आरंभिक अनुमान बाद में संशोधित होते हैं। आधिकारिक कैलेंडर मंत्रालय के स्थल पर हैं।",
+      "src": "सांख्यिकी मंत्रालय",
+      "url": "https://www.mospi.gov.in/"
+     },
+     {
+      "t": "सूचकांक में कमाई के प्रत्येक रुपये के लिए चुकाया मूल्य (पी/ई) भी झलकता है, जिसे एक्सचेंज प्रकाशित करता है।",
+      "src": "एनएसई इंडिया",
+      "url": "https://www.nseindia.com/"
+     }
     ]
    },
    "vix": {
@@ -443,6 +586,13 @@
     "lead": [
      "निफ्टी 50",
      "इंडिया वीआईएक्स"
+    ],
+    "cites": [
+     {
+      "t": "इंडिया वीआईएक्स की पद्धति और इतिहास एक्सचेंज प्रकाशित करता है; यह अगले 30 दिनों के विकल्प मूल्यों को दर्शाता है और इसमें कोई दिशा नहीं होती।",
+      "src": "एनएसई इंडिया",
+      "url": "https://www.nseindia.com/"
+     }
     ]
    }
   },
@@ -528,7 +678,9 @@
    },
    "ev_h": "चिह्नित तिथियाँ",
    "ev_n": "चिह्नित तिथियाँ उतार-चढ़ाव का संदर्भ हैं, कारण का दावा नहीं।",
-   "levels": "आलेख और संख्या में अंतर है: रेखाएँ {cf} से {to} तक के स्तर दिखाती हैं, और दोनों वर्षों तक एक ही दिशा में बह सकती हैं, जिससे वे वास्तविकता से अधिक जुड़ी दिखती हैं। सहसंबंध केवल {from} से {to} के माह-दर-माह बदलावों पर आधारित है, जो इस साझा बहाव को हटा देता है।"
+   "levels": "आलेख और संख्या में अंतर है: रेखाएँ {cf} से {to} तक के स्तर दिखाती हैं, और दोनों वर्षों तक एक ही दिशा में बह सकती हैं, जिससे वे वास्तविकता से अधिक जुड़ी दिखती हैं। सहसंबंध केवल {from} से {to} के माह-दर-माह बदलावों पर आधारित है, जो इस साझा बहाव को हटा देता है।",
+   "cites_h": "और संदर्भ, स्रोतों सहित",
+   "cites_n": "ये सार्वजनिक श्रृंखलाओं के संकेत हैं, नवीन आँकड़े नहीं। वर्तमान संख्याओं के लिए स्रोत देखें।"
   }
  }
 }

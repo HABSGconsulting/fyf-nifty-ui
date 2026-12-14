@@ -244,6 +244,10 @@
     [yr[0], yr[1]].forEach(function (v) { svg += '<text x="' + (pl - 4) + '" y="' + (Y(v) + 3) + '" text-anchor="end" class="econ-ax">' + fmtNum(v, Math.abs(v) < 10 ? 1 : 0) + "</text>"; });
     return '<div class="econ-xp-sc"><h5>' + esc(fill(L.ex.sc_h, { period: P.quarterly ? L.ex.per_q : L.ex.per_m })) + "</h5>" + svg + "</svg><p>" + esc(fill(L.ex.sc_cap, { x: T.xlab, y: T.ylab })) + "</p></div>";
   }
+  function citesHtml(T, L) {
+    if (!T.cites || !T.cites.length) return "";
+    return "<h5>" + esc(L.ex.cites_h) + '</h5><ul class="econ-xp-cites">' + T.cites.map(function (c) { return "<li>" + esc(c.t) + ' <a href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.src) + " ↗</a></li>"; }).join("") + '</ul><p class="econ-xp-n">' + esc(L.ex.cites_n) + "</p>";
+  }
   function explainRates(P, T, L) {
     var x = L.ex, S = P.stat, real = P.series[2].values, cpi = P.series[1].values, n = real.length, avg = real.reduce(function (a, b) { return a + b; }, 0) / n;
     var hi = cpi.filter(function (v) { return v > 6; }).length, lo = cpi.filter(function (v) { return v < 2; }).length;
@@ -252,7 +256,7 @@
     var key = '<p class="econ-xp-key"><i class="k-neg"></i>' + esc(x.neg_shade) + ' <i class="k-band"></i>' + esc(x.band) + ' <i class="k-tgt"></i>' + esc(x.tgt) + "</p>";
     var ev = evs.length ? '<p class="econ-xp-ev"><b>' + esc(x.ev_h) + ":</b> " + evs.map(function (k) { return esc(monthLabel(k, L) + ": " + x.events[k]); }).join("; ") + ". " + esc(x.ev_n) + "</p>" : "";
     return '<div class="econ-xp"><h4>' + esc(x.rates_h) + "</h4>" + key + "<ul><li>" + esc(fill(x.rates_b1, m)) + "</li><li>" + esc(x.rates_b2) + "</li><li>" + esc(fill(x.rates_b3, m)) + "</li><li>" + esc(x.rates_b4) + "</li></ul>" + ev +
-      '<p class="econ-xp-cav">' + esc(x.rates_cav) + '</p><h5>' + esc(x.drivers_h) + "</h5><p>" + esc(T.drivers) + '</p><p class="econ-xp-foot">' + esc(x.foot) + "</p></div>";
+      '<p class="econ-xp-cav">' + esc(x.rates_cav) + '</p><h5>' + esc(x.drivers_h) + "</h5><p>" + esc(T.drivers) + "</p>" + citesHtml(T, L) + '<p class="econ-xp-foot">' + esc(x.foot) + "</p></div>";
   }
   function explain(P, T, L) {
     var S = P.stat, x = L.ex; if (!x) return "";
@@ -277,7 +281,7 @@
     var bar = '<div class="econ-xp-bar" role="img" aria-label="' + esc(r) + '"><span class="rg" style="left:' + (S.ci ? pos(S.ci[0]) : pos(S.r)) + "%;width:" + (S.ci ? (pos(S.ci[1]) - pos(S.ci[0])).toFixed(1) : 0) + '%"></span><span class="mk" style="left:' + pos(S.r) + '%"></span><em>\u22121</em><em>0</em><em>+1</em></div>';
     return '<div class="econ-xp"><h4>' + esc(x.h) + ' <span class="econ-xp-r">' + esc(r) + "</span></h4>" + bar + "<ul>" + li.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
       '<div class="econ-xp-two">' + scatter(P, T, L) + "<div>" + tab + "</div></div>" +
-      "<h5>" + esc(x.drivers_h) + "</h5><p>" + esc(T.drivers) + '</p><p class="econ-xp-foot">' + esc(x.foot) + "</p></div>";
+      "<h5>" + esc(x.drivers_h) + "</h5><p>" + esc(T.drivers) + "</p>" + citesHtml(T, L) + '<p class="econ-xp-foot">' + esc(x.foot) + "</p></div>";
   }
   function guidesHtml(gs, L) {
     if (!gs || !gs.length) return "";
