@@ -199,9 +199,23 @@ def sha(t):
     return hashlib.sha256(re.sub(r"\s+", " ", t).strip().encode("utf-8")).hexdigest()
 
 
+def trim_quotes(x, n=15):
+    """A quote copied from the RBI text is shortened to its first n words (still word for word, so it still checks against the source)."""
+    if isinstance(x, dict):
+        for k, v in x.items():
+            if k == "quote" and isinstance(v, str) and len(v.split()) > n:
+                x[k] = " ".join(v.split()[:n]).rstrip(",;:") + " …"[:0]
+            else:
+                trim_quotes(v, n)
+    elif isinstance(x, list):
+        for v in x:
+            trim_quotes(v, n)
+
+
 def finalise(obj, meeting, nxt, prev, texts, model, today):
     """Overwrite everything the program knows for certain, so the model cannot get it wrong."""
     d = obj["policy"]
+    trim_quotes(d)
     d["id"] = meeting["decision"]
     d.setdefault("meeting", {}).update({"start": meeting["start"], "end": meeting["end"], "next_start": nxt["start"] if nxt else d["meeting"].get("next_start"),
                                         "next_end": nxt["end"] if nxt else d["meeting"].get("next_end")})

@@ -132,3 +132,10 @@ class Discovery(Capture):
         far = Fake({64116: RES, 64117: GOV}, index=False)
         r = mc.discover({"start": "2026-12-02", "end": "2026-12-04", "decision": D}, ["resolution", "governor_statement"], far, self.root)
         self.assertEqual(sorted(r), ["governor_statement", "resolution"])
+
+
+class Trim(unittest.TestCase):
+    def test_long_quotes_are_cut_to_fifteen_words(self):
+        d = {"watch": [{"quote": " ".join(f"w{i}" for i in range(30))}], "topics": {"a": {"points": [{"quote": "short one"}]}}}
+        mc.trim_quotes(d)
+        self.assertEqual(len(d["watch"][0]["quote"].split()), 15); self.assertEqual(d["topics"]["a"]["points"][0]["quote"], "short one")
