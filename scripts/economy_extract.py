@@ -351,14 +351,21 @@ def free_keys():
     return [k for k in (os.environ.get("GEMINI_API_KEY_FREE_1", ""), os.environ.get("GEMINI_API_KEY_FREE_2", "")) if k]
 
 
-TEMPLATES = {   # pages whose address follows a pattern: {Month} {YYYY} are filled in for each wanted period
-    "demat": ["https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/{Month}%20-{YYYY}.pdf"],
+TEMPLATES = {   # addresses that follow a pattern; filled in for each wanted month (see template_urls)
+    "demat": ["https://www.cdslindia.com/Downloads/Publications/Periodic%20Stats/{Month}%20-{YYYY}.pdf",
+              "https://www.cdslindia.com/Downloads/Publications/Depository%20Statistics/Investor%20Archive/BO-Aggregate-{Month}-{YYYY}.csv"],
+    "sip": ["https://portal.amfiindia.com/spages/am{mon}{YYYY}repo.pdf"],
+    "forex": ["https://www.rbi.org.in/Scripts/BS_viewWssExtract.aspx?SelectedDate={LASTFRI}"],
 }
+LINK_WORDS = {"ca": "balance of payments"}   # for these, an index link is followed only if its text has these words
+PRID_STATE = os.path.join(os.path.dirname(OUT), "prid_scan.json")
+PRID_BATCH = 150        # release numbers probed per run (resumable)
 FOLLOW_MAX = 6          # newest links followed from each index page
 
 
-def page_links(session, url):
-    """Links on an index page that point at a PDF or a release page, in page order, same official domain only."""
+def page_links(session, url, words=None):
+    """Links on an index page that point at a PDF or a release page, in page order, same official domain only.
+    With `words`, only links whose visible text contains them."""
     try:
         r = session.get(url, timeout=45)
     except Exception:
@@ -367,20 +374,60 @@ def page_links(session, url):
         return []
     from urllib.parse import urljoin
     out = []
-    for h in re.findall(r'href=["\']([^"\']+)["\']', r.text, re.I):
+    for h, label in re.findall(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', r.text, re.I | re.S):
         u = urljoin(url, h.strip())
+        text = re.sub(r"<[^>]+>", " ", label).lower()
+        if words and words not in " ".join(text.split()):
+            continue
         if domain_ok(u) and (u.lower().split("?")[0].endswith(".pdf") or "pressrelease" in u.lower() or "prid=" in u.lower()) and u not in out:
             out.append(u)
     return out
+
+
+def last_friday(period):
+    import calendar
+    y, m = int(period[:4]), int(period[5:])
+    d = calendar.monthrange(y, m)[1]
+    while date(y, m, d).weekday() != 4:
+        d -= 1
+    return f"{m:02d}/{d:02d}/{y}"
 
 
 def template_urls(i, periods):
     urls = []
     for p in periods:
         for t in TEMPLATES.get(i, []):
-            urls.append(t.format(Month=MONTH_NAMES[int(p[5:]) - 1], YYYY=p[:4]))
+            urls.append(t.format(Month=MONTH_NAMES[int(p[5:]) - 1], mon=MONTH_NAMES[int(p[5:]) - 1][:3].lower(), YYYY=p[:4], LASTFRI=last_friday(p)))
     return urls
 
+
+def scan_prids(session, known, dry=False):
+    """RBI release numbers only go up (about 600 a quarter). Starting after the highest one we know, probe a batch of numbers
+    and keep those whose page is a balance-of-payments release. Progress is saved so each run continues where the last stopped."""
+    base = "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid="
+    nums = [int(m.group(1)) for u in known for m in [re.search(r"prid=(\d+)", u, re.I)] if m]
+    try:
+        start = int(json.load(open(PRID_STATE)).get("next", 0))
+    except (OSError, ValueError):
+        start = 0
+    start = max(start, max(nums) + 1 if nums else 0)
+    if not start:
+        return []
+    found, last_real = [], start - 1
+    for n in range(start, start + PRID_BATCH):
+        try:
+            txt = page_text(session, base + str(n)) or ""
+        except Exception:
+            continue
+        if len(txt) > 1500:
+            last_real = n
+            if "balance of payments" in " ".join(txt.lower().split())[:3000]:
+                found.append(base + str(n))
+        time.sleep(0.2)
+    if not dry:
+        json.dump({"next": last_real + 1}, open(PRID_STATE, "w"))
+    print(f"  ca: probed release numbers {start}..{start + PRID_BATCH - 1}, found {len(found)} balance-of-payments release(s)")
+    return found
 
 def ask_free(models, keys, prompt):
     """Try each free key in turn; move to the next when one is out of quota or refused. Never prints a key."""
@@ -415,6 +462,8 @@ def run_direct(ids, key, session, dry, latest=False):
             continue
         got = set()
         urls = list(src.get(i, [])) + template_urls(i, want)
+        if i == "ca" and latest:
+            urls += scan_prids(session, src.get(i, []), dry)
         seen = set(urls)
         queue = list(urls)
         followed = 0
@@ -426,7 +475,7 @@ def run_direct(ids, key, session, dry, latest=False):
             if not page:
                 print(f"  {i}: could not fetch {url}"); continue
             if followed < FOLLOW_MAX * 3 and url in src.get(i, []):       # an index page: also try its newest release links
-                for u in page_links(session, url)[:FOLLOW_MAX]:
+                for u in page_links(session, url, LINK_WORDS.get(i))[:FOLLOW_MAX]:
                     if u not in seen:
                         seen.add(u); queue.append(u); followed += 1
             need = [p for p in want if p not in got]
