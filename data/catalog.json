@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-14T06:46Z",
+ "generated": "2026-12-14T07:16Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -71,7 +71,7 @@
    "source": "Yahoo Finance",
    "unit": "INR per USD",
    "present": true,
-   "bytes": 209428,
+   "bytes": 209429,
    "first": "2007-09-17",
    "last": "2026-12-14",
    "rows": 4990
@@ -85,10 +85,10 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 200514,
+   "bytes": 200554,
    "first": "2007-09-17",
-   "last": "2026-12-13",
-   "rows": 4790
+   "last": "2026-12-14",
+   "rows": 4791
   },
   {
    "id": "macro.us10y",
@@ -113,10 +113,10 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186085,
+   "bytes": 186131,
    "first": "2007-09-17",
-   "last": "2026-12-13",
-   "rows": 4843
+   "last": "2026-12-14",
+   "rows": 4844
   },
   {
    "id": "macro.gold",
@@ -126,10 +126,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219055,
+   "bytes": 219101,
    "first": "2007-09-17",
-   "last": "2026-12-13",
-   "rows": 4842
+   "last": "2026-12-14",
+   "rows": 4843
   },
   {
    "id": "macro.sp500",
@@ -195,10 +195,10 @@
    "unit": "₹ crore, %",
    "provenance": "fetched_at column",
    "present": true,
-   "bytes": 134,
+   "bytes": 175,
    "first": "2026-12-10",
-   "last": "2026-12-11",
-   "rows": 2
+   "last": "2026-12-13",
+   "rows": 3
   },
   {
    "id": "policy.repo_rate",
@@ -253,10 +253,10 @@
    "unit": "% or Rs lakh crore",
    "provenance": "per row: source_url, quote, checks, model, fetched_at, parser",
    "present": true,
-   "bytes": 31731,
+   "bytes": 32038,
    "first": "2025-06",
    "last": "2026-11",
-   "rows": 82
+   "rows": 83
   },
   {
    "id": "macro.midcap50",
