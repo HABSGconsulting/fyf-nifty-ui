@@ -230,8 +230,9 @@ def write_page(lang, body):
     # build_guides.py rewrites the page shell; keep the header PDF button and the sign-in helper in place.
     if "econ-hdr-btn" not in page:
         ttl = "भारतीय अर्थव्यवस्था रिपोर्ट डाउनलोड करें (PDF)" if lang == "hi" else "Download the Indian Economy Report (PDF)"
-        btn = f'        <button type="button" class="econ-hdr-btn" data-pdf="economy" title="{ttl}">⎙ PDF</button>\n'
-        page = page.replace('        <div class="fyf-lang-toggle"', btn + '        <div class="fyf-lang-toggle"', 1)
+        btn = f'    <button type="button" class="econ-hdr-btn" data-pdf="economy" title="{ttl}">⎙ PDF</button>\n'
+        page = page.replace('    <p class="fyfh-fallback">', btn + '    <p class="fyfh-fallback">', 1)
+        page = page.replace('<div id="fyf-header" ', '<div id="fyf-header" data-pdf-from=".econ-hdr-btn" ', 1)
     if "/economy/economy.css" not in page:
         page = page.replace("</head>", '  <link rel="stylesheet" href="/economy/economy.css">\n</head>')
     if "/economy/economy.js" not in page:

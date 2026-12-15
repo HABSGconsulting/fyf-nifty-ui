@@ -421,8 +421,6 @@ def md_to_html(body: str) -> str:
     return "\n".join(out)
 
 
-EXPLORE_EN = '<li class="fyf-explore"><details class="fyf-explore-dd"><summary>Explore ▾</summary><ul><li class="fyf-dd-grp">Plan</li><li><a href="https://freedom.fundyourfreedom.in/" target="_blank" rel="noopener">Freedom Number <span>↗</span></a></li><li class="fyf-dd-grp fyf-dd-grp-sep">Learning Ecosystem</li><li><a href="https://learn.fundyourfreedom.in/" target="_blank" rel="noopener">The Study <span>↗</span></a></li><li><a href="https://storybooks.fundyourfreedom.in/" target="_blank" rel="noopener">Storybooks <span>↗</span></a></li><li><a href="https://math.fundyourfreedom.in/" target="_blank" rel="noopener">Math &amp; Tools <span>↗</span></a></li><li><a href="https://books.fundyourfreedom.in/" target="_blank" rel="noopener">Books <span>↗</span></a></li><li><a href="https://blog.fundyourfreedom.in/" target="_blank" rel="noopener">The Reading Room <span>↗</span></a></li><li><a href="https://library.fundyourfreedom.in/" target="_blank" rel="noopener">Deep Dive <span>↗</span></a></li><li class="fyf-dd-grp fyf-dd-grp-sep">Live Markets &amp; Data</li><li><a href="https://news.fundyourfreedom.in/" target="_blank" rel="noopener">News <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/" target="_blank" rel="noopener">Markets <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/economy/" target="_blank" rel="noopener">Economy <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/guides/" target="_blank" rel="noopener">Guides <span>↗</span></a></li></ul></details></li>'
-EXPLORE_HI = '<li class="fyf-explore"><details class="fyf-explore-dd"><summary>अन्य मंच ▾</summary><ul><li class="fyf-dd-grp">योजना</li><li><a href="https://freedom.fundyourfreedom.in/" target="_blank" rel="noopener">स्वतंत्रता राशि (Freedom Number) <span>↗</span></a></li><li class="fyf-dd-grp fyf-dd-grp-sep">शिक्षा मंच</li><li><a href="https://learn.fundyourfreedom.in/" target="_blank" rel="noopener">अध्ययन (The Study) <span>↗</span></a></li><li><a href="https://storybooks.fundyourfreedom.in/" target="_blank" rel="noopener">कहानियाँ (Storybooks) <span>↗</span></a></li><li><a href="https://math.fundyourfreedom.in/" target="_blank" rel="noopener">गणित (Math &amp; Tools) <span>↗</span></a></li><li><a href="https://books.fundyourfreedom.in/" target="_blank" rel="noopener">पुस्तकें (Books) <span>↗</span></a></li><li><a href="https://blog.fundyourfreedom.in/" target="_blank" rel="noopener">पठन कक्ष (The Reading Room) <span>↗</span></a></li><li><a href="https://library.fundyourfreedom.in/" target="_blank" rel="noopener">गहन अध्ययन (Deep Dive) <span>↗</span></a></li><li class="fyf-dd-grp fyf-dd-grp-sep">लाइव बाज़ार और डेटा</li><li><a href="https://news.fundyourfreedom.in/" target="_blank" rel="noopener">समाचार (News) <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/" target="_blank" rel="noopener">बाज़ार (Markets) <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/economy/" target="_blank" rel="noopener">अर्थव्यवस्था (Economy) <span>↗</span></a></li><li><a href="https://markets.fundyourfreedom.in/guides/" target="_blank" rel="noopener">मार्गदर्शिकाएँ (Guides) <span>↗</span></a></li></ul></details></li>'
 
 
 def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_url="/guides/", hi_url="/hi/guides/", active_nav="guides"):
@@ -450,11 +448,18 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
     meth_href = "/hi/methodology/" if is_hi else "/methodology/"
     gloss_href = "/hi/glossary/" if is_hi else "/glossary/"
     wa_lbl = "WhatsApp करें" if is_hi else "WhatsApp me"
-    home_li = '<li><a href="' + home_url + '">' + ("मुखपृष्ठ" if is_hi else "Home") + '</a></li>'
-    explore_li = EXPLORE_HI if is_hi else EXPLORE_EN
-    wa_sub = "स्कैन या क्लिक" if is_hi else "Scan or tap"
-    en_cur = ' aria-current="false"' if is_hi else ' aria-current="true"'
-    hi_cur = ' aria-current="true"' if is_hi else ' aria-current="false"'
+    # The strip, Home, Explore, EN / हिन्दी and WhatsApp come from fyf-main's shared header (/fyf-ui/header.js);
+    # the site list lives in fyf-main data/sites.json. This page only supplies its brand and its own section links.
+    explore_url = "https://fundyourfreedom.in/hi/explore/" if is_hi else "https://fundyourfreedom.in/explore/"
+    site_id = {"economy": "economy", "guides": "guides"}.get(active_nav, "markets")
+    # No EN / हिन्दी switch on a page that has no Hindi version yet (both links point to the same page).
+    lang_attrs = "" if en_url == hi_url else f' data-en="{html.escape(en_url)}" data-hi="{html.escape(hi_url)}"'
+    pdf_btn, pdf_attr = "", ""
+    if active_nav == "economy":
+        # The Economy report button; the shared header moves it up beside the language switch.
+        ttl = "भारतीय अर्थव्यवस्था रिपोर्ट डाउनलोड करें (PDF)" if is_hi else "Download the Indian Economy Report (PDF)"
+        pdf_btn = f'\n    <button type="button" class="econ-hdr-btn" data-pdf="economy" title="{ttl}">⎙ PDF</button>'
+        pdf_attr = ' data-pdf-from=".econ-hdr-btn"'
 
     footer_body = (
         """<p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
@@ -504,48 +509,22 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
 </head>
 <body class="fyf-body">
   <div class="duck-progress" aria-hidden="true"></div>
-  <div class="fyf-strip" style="background:#122B25;color:#D9E6E2">
-    <div class="fyf-wrap">
-      <span>{arn_line}</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener" style="color:#9EE6DA">{verify_lbl}</a></span>
-    </div>
+  <div id="fyf-header" data-site="{site_id}" data-lang="{lang_attr}"{lang_attrs}{pdf_attr}>
+    <a class="fyfh-brand" href="/">
+      <img src="/fyf-ui/assets/markets-logo.svg" alt="{html.escape(site_title)} logo" width="42" height="42">
+      <span>{html.escape(site_title)}<small>{html.escape(site_sub)}</small></span>
+    </a>
+    <ul class="fyfh-own">
+      <li><a href="/"{' aria-current="page"' if active_nav == "terminal" else ""}>{n_term}</a></li>
+      <li><a href="{econ_href}"{' aria-current="page"' if active_nav == "economy" else ""}>{n_econ}</a></li>
+      <li><a href="{debt_href}"{' aria-current="page"' if active_nav == "debt" else ""}>{n_debt}</a></li>
+      <li><a href="{guides_href}"{' aria-current="page"' if active_nav == "guides" else ""}>{n_guides}</a></li>
+      <li><a href="{meth_href}"{' aria-current="page"' if active_nav == "methodology" else ""}>{n_meth}</a></li>
+      <li><a href="{gloss_href}"{' aria-current="page"' if active_nav == "glossary" else ""}>{n_gloss}</a></li>
+    </ul>{pdf_btn}
+    <p class="fyfh-fallback">{arn_line} · <a href="{home_url}">{"मुखपृष्ठ" if is_hi else "Home"}</a> · <a href="{explore_url}">{"सभी मंच" if is_hi else "All sites"}</a> · <a href="https://wa.me/918881851022">{html.escape(wa_lbl)}</a></p>
   </div>
-  <header class="fyf-header">
-    <div class="fyf-wrap fyf-bar" style="flex-wrap:nowrap;gap:12px">
-      <a class="fyf-brand" href="{guides_href}">
-        <img src="/fyf-ui/assets/markets-logo.svg" alt="{html.escape(site_title)} logo" width="42" height="42">
-        <span>
-          {html.escape(site_title)}
-          <span class="fyf-brand-sub">{html.escape(site_sub)}</span>
-        </span>
-      </a>
-      <div style="display:flex;align-items:center;gap:10px;flex-wrap:nowrap">
-        <nav aria-label="Main Navigation">
-          <ul class="fyf-nav" style="flex-wrap:nowrap">
-            {home_li}
-            <li><a href="/"{' aria-current="page"' if active_nav == "terminal" else ""}>{n_term}</a></li>
-            <li><a href="{econ_href}"{' aria-current="page"' if active_nav == "economy" else ""}>{n_econ}</a></li>
-            <li><a href="{debt_href}"{' aria-current="page"' if active_nav == "debt" else ""}>{n_debt}</a></li>
-            <li><a href="{guides_href}"{' aria-current="page"' if active_nav == "guides" else ""}>{n_guides}</a></li>
-            <li><a href="{meth_href}"{' aria-current="page"' if active_nav == "methodology" else ""}>{n_meth}</a></li>
-            <li><a href="{gloss_href}"{' aria-current="page"' if active_nav == "glossary" else ""}>{n_gloss}</a></li>
-            {explore_li}
-          </ul>
-        </nav>
-        <div class="fyf-lang-toggle" aria-label="Language">
-          <a href="{html.escape(en_url)}" lang="en"{en_cur}>EN</a>
-          <a href="{html.escape(hi_url)}" lang="hi"{hi_cur}>हिंदी</a>
-        </div>
-        <a class="fyf-wa-qr" href="https://wa.me/918881851022" target="_blank" rel="noopener" title="{html.escape(wa_lbl)}">
-          <img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="34" height="34">
-          <span class="fyf-wa-qr-text">
-            <span class="fyf-wa-qr-title">{html.escape(wa_lbl)}</span>
-            <span class="fyf-wa-qr-sub">{html.escape(wa_sub)}</span>
-          </span>
-        </a>
-      </div>
-    </div>
-  </header>
+  <script charset="utf-8" src="https://fundyourfreedom.in/fyf-ui/header.js"></script>
   <main>
     {main_html}
   </main>

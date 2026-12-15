@@ -11,6 +11,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css?v=15">
   <style id="tm-ui-polish-v14">
+
+    /* Terminal controls row under the shared header */
+    .tm-toolbar { background: var(--surface); border-bottom: 1px solid var(--border); }
+    .tm-toolbar-in { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
+    .tm-toolbar-actions { display: flex; gap: 8px; margin-left: auto; flex-wrap: wrap; }
+    @media print { .tm-toolbar { display: none !important; } }
     @media (min-width: 1900px) {
     /* Single-row header (needs about 1360px: brand, pill, status and eight buttons) */
     .tm-header-bar { display: flex !important; align-items: center !important; justify-content: space-between !important; flex-wrap: nowrap !important; gap: 12px !important; }
@@ -84,68 +90,36 @@
   </style>
 </head>
 <body>
-  <div class="tm-strip">
-    <div class="tm-wrap tm-strip-inner">
-      <span><strong>AMFI-registered Mutual Fund Distributor</strong> · ARN-76668 · EUIN E-136766</span>
-      <span><a href="https://www.amfiindia.com/locate-distributor" target="_blank" rel="noopener">Verify ARN on AMFI ↗</a></span>
-    </div>
+  <!-- Shared Fund Your Freedom header (fyf-main /fyf-ui/header.js): strip, Home, Explore, WhatsApp. The PDF buttons move up into it. -->
+  <div id="fyf-header" data-site="markets" data-pdf-from="#btnPrintPdf, #btnWeeklyPdf">
+    <a class="fyfh-brand" href="/">
+      <img src="/fyf-ui/assets/markets-logo.svg" alt="Markets logo" width="42" height="42">
+      <span>Markets &amp; Economy<small>by Fund Your Freedom</small></span>
+    </a>
+    <ul class="fyfh-own">
+      <li><a href="/" aria-current="page">Terminal</a></li>
+      <li><a href="/economy/">Economy</a></li>
+      <li><a href="/debt/">Debt funds</a></li>
+      <li><a href="/guides/">Guides</a></li>
+      <li><a href="/methodology/">Methodology</a></li>
+      <li><a href="/glossary/">Glossary</a></li>
+    </ul>
+    <button type="button" class="tm-theme-btn" id="btnPrintPdf" title="Download the Market State booklet (PDF, one topic per page)">⎙ PDF</button>
+    <button type="button" class="tm-theme-btn" id="btnWeeklyPdf" title="Download this week's review (PDF, 3 pages)">⎙ Weekly</button>
+    <p class="fyfh-fallback">Akhilesh Gururani · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766 · <a href="https://fundyourfreedom.in/">Home</a> · <a href="https://fundyourfreedom.in/explore/">All sites</a> · <a href="https://wa.me/918881851022">WhatsApp me</a></p>
   </div>
+  <script charset="utf-8" src="https://fundyourfreedom.in/fyf-ui/header.js"></script>
 
-  <header class="tm-header">
-    <div class="tm-wrap tm-header-bar">
-      <div class="tm-brand-group">
-        <a class="tm-brand" href="https://fundyourfreedom.in/">
-          <span class="tm-brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 32 32" width="22" height="22" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="4" y="19" width="5" height="9" rx="1.5" fill="#9EE6DA"/>
-              <rect x="12.5" y="13" width="5" height="15" rx="1.5" fill="#FAF7F2"/>
-              <rect x="21" y="6" width="5" height="22" rx="1.5" fill="#F59E0B"/>
-              <path d="M5 14L15 8.5L24.5 4" stroke="#9EE6DA" stroke-width="1.8" stroke-linecap="round"/>
-            </svg>
-          </span>
-          <span>
-            <strong>Markets</strong>
-            <small>By Fund Your Freedom</small>
-          </span>
-        </a>
-        <span class="tm-instrument-pill" id="instrumentPill">NSE · NIFTY 50</span>
-      </div>
-
-      <div class="tm-header-actions">
-        <span class="tm-updated-pill" id="metaUpdated">Loading data…</span>
-
-        <a href="https://fundyourfreedom.in/" class="tm-theme-btn" style="text-decoration:none">Home</a>
-        <details class="tm-explore-dd">
-          <summary>Explore ▾</summary>
-          <ul>
-            <li class="tm-dd-grp">Learning Ecosystem</li>
-            <li><a href="https://learn.fundyourfreedom.in/" target="_blank" rel="noopener">The Study <span>↗</span></a></li>
-            <li><a href="https://storybooks.fundyourfreedom.in/" target="_blank" rel="noopener">Storybooks <span>↗</span></a></li>
-            <li><a href="https://math.fundyourfreedom.in/" target="_blank" rel="noopener">Math &amp; Tools <span>↗</span></a></li>
-            <li><a href="https://books.fundyourfreedom.in/" target="_blank" rel="noopener">Books <span>↗</span></a></li>
-            <li><a href="https://blog.fundyourfreedom.in/" target="_blank" rel="noopener">The Reading Room <span>↗</span></a></li>
-            <li><a href="https://library.fundyourfreedom.in/" target="_blank" rel="noopener">Deep Dive <span>↗</span></a></li>
-            <li class="tm-dd-grp tm-dd-sep">Live Markets &amp; Data</li>
-            <li><a href="https://news.fundyourfreedom.in/" target="_blank" rel="noopener">News <span>↗</span></a></li>
-            <li><a href="https://markets.fundyourfreedom.in/" aria-current="page">Markets <span>●</span></a></li>
-            <li><a href="/economy/">Economy <span>→</span></a></li>
-            <li><a href="/debt/">Debt funds <span>→</span></a></li>
-            <li><a href="/guides/">Guides <span>→</span></a></li>
-          </ul>
-        </details>
-
-        <button type="button" class="tm-theme-btn" id="btnExportCsv" title="Download archived daily closes as CSV">↓ CSV</button>
-        <button type="button" class="tm-theme-btn" id="btnPrintPdf" title="Download the Market State booklet (PDF, one topic per page)">⎙ PDF</button>
-        <button type="button" class="tm-theme-btn" id="btnWeeklyPdf" title="Download this week's review (PDF, 3 pages)">⎙ Weekly</button>
-        <a href="/economy/" class="tm-theme-btn" style="text-decoration:none">Economy</a>
-        <a href="/debt/" class="tm-theme-btn" style="text-decoration:none">Debt funds</a>
-        <a href="/guides/" class="tm-theme-btn" style="text-decoration:none">Guides</a>
-        <button type="button" class="tm-theme-btn" data-drawer-btn="methodology" title="Metric definitions, data sources &amp; compliance methodology">Methodology</button>
-        <a class="tm-wa" href="https://wa.me/918881851022?text=Hello%20Akhilesh%2C%20I%20visited%20your%20site%20and%20would%20like%20to%20connect." target="_blank" rel="noopener" title="WhatsApp me"><img src="/fyf-ui/qr/whatsapp.svg" alt="WhatsApp QR code" width="30" height="30"><span><b>WhatsApp me</b><i>Scan or tap</i></span></a>
-        <button type="button" class="tm-theme-btn" id="btnThemeToggle" title="Toggle Dark / Light Terminal">☾ Dark</button>
-      </div>
-    </div>
-  </header>
+  <!-- The terminal's own controls, one row under the header -->
+  <div class="tm-toolbar"><div class="tm-wrap tm-toolbar-in">
+    <span class="tm-instrument-pill" id="instrumentPill">NSE · NIFTY 50</span>
+    <span class="tm-updated-pill" id="metaUpdated">Loading data…</span>
+    <span class="tm-toolbar-actions">
+      <button type="button" class="tm-theme-btn" id="btnExportCsv" title="Download archived daily closes as CSV">↓ CSV</button>
+      <button type="button" class="tm-theme-btn" data-drawer-btn="methodology" title="Metric definitions, data sources &amp; compliance methodology">Methodology</button>
+      <button type="button" class="tm-theme-btn" id="btnThemeToggle" title="Toggle Dark / Light Terminal">☾ Dark</button>
+    </span>
+  </div></div>
 
   <main class="tm-wrap tm-main">
     <div class="tm-alert" id="tmAlert" hidden></div>
