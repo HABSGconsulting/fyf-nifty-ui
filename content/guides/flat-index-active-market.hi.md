@@ -110,5 +110,5 @@ also_covers: ["Sector Rotation Inside NIFTY 50", "Market Breadth vs Index Level"
 
 ### आगे पढ़ें
 
-- **संबंधित मार्गदर्शिकाएँ:** [निफ्टी 50 वास्तव में क्या है](/hi/guides/what-is-nifty-50/) · [बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं](/hi/guides/cost-of-missing-best-days/)
+- **संबंधित मार्गदर्शिकाएँ:** [निफ्टी 50 वास्तव में क्या है](/hi/guides/what-is-nifty-50/) · [बाज़ार के सर्वोत्तम और सबसे दुर्बल दिन प्रायः साथ क्यों आते हैं](/hi/guides/cost-of-missing-best-days/)
 - **शब्दकोश पद:** [सूचकांक भार](/hi/glossary/#index-weight) · [बाजार व्यापकता](/hi/glossary/#market-breadth) · [मुक्त-प्रवाह](/hi/glossary/#free-float)

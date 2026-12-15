@@ -66,7 +66,7 @@ also_covers: ["Drawdown Recovery Maths", "Average Return vs Actual Compounded Re
 
 <figure class="fyf-guide-visual">
   <img src="/guides/assets/svgs/arithmetic-vs-geometric-returns.hi.svg" alt="अंकगणितीय बनाम ज्यामितीय प्रतिफल: −50% की भरपाई के लिए +100% क्यों चाहिए" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
-  <figcaption>गिरावट बनाम आवश्यक पुनर्प्राप्ति लाभ, जो धन की बहाली के गैर-रेखीय गणित को दर्शाते हैं।</figcaption>
+  <figcaption>गिरावट बनाम आवश्यक पुनर्प्राप्ति लाभ, जो धन की बहाली के अरेखीय गणित को दर्शाते हैं।</figcaption>
 </figure>
 
 - **प्रस्तुतियों और विज्ञापनों के औसत।** विक्रेता बहुधा कई वर्षों या संपत्ति वर्गों के साधारण अंकगणितीय औसत प्रस्तुत करते हैं क्योंकि यह संख्या उस राशि से गणितीय रूप से ऊँची होती है जो वास्तव में चक्रवृद्धि होकर किसी निवेशक को मिली।
