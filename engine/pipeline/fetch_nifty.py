@@ -183,6 +183,47 @@ def _fetch_yfinance(target_date: date) -> dict:
     }
 
 # ---------------------------------------------------------------------------
+# Source 2b: Yahoo chart endpoint (raw). Yahoo's daily HISTORY can lag a day behind its live quote; this route has the day.
+# Open/high/low come from the day's bar. The bar's close is empty until Yahoo finalises it, so after 15:30 IST the close is the
+# quote's regularMarketPrice. Probed on 2026-12-15: history had no 14 Dec row; this route had it (25,931.50 close).
+# ---------------------------------------------------------------------------
+
+_IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def parse_yahoo_chart(payload: dict, target_date: date) -> dict:
+    res = payload["chart"]["result"][0]
+    meta, ts, q = res["meta"], res.get("timestamp") or [], res["indicators"]["quote"][0]
+    idx = None
+    for i, t in enumerate(ts):
+        if datetime.fromtimestamp(t, _IST).date() == target_date:
+            idx = i
+    if idx is None:
+        raise ValueError(f"yahoo chart has no bar for {target_date}")
+    o, h, l, c = (q[k][idx] for k in ("open", "high", "low", "close"))
+    if c is None:
+        mt = meta.get("regularMarketTime")
+        when = datetime.fromtimestamp(mt, _IST) if mt else None
+        if when is None or when.date() != target_date or when.time() < dtime(15, 30):
+            raise ValueError(f"yahoo chart close for {target_date} is not final yet")
+        c = meta.get("regularMarketPrice")
+    if None in (o, h, l, c):
+        raise ValueError("yahoo chart bar is incomplete")
+    h, l = max(h, o, c), min(l, o, c)
+    vol = (q.get("volume") or [0] * len(ts))[idx] or 0
+    return {"open": round(float(o), 2), "high": round(float(h), 2), "low": round(float(l), 2), "close": round(float(c), 2),
+            "volume": int(vol), "source": "yahoo_chart_fallback"}
+
+
+def _fetch_yahoo_chart(target_date: date) -> dict:
+    log.info("[yahoo chart] Fetching ^NSEI for %s", target_date)
+    r = requests.get("https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI", params={"range": "5d", "interval": "1d"},
+                     headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+    r.raise_for_status()
+    return parse_yahoo_chart(r.json(), target_date)
+
+
+# ---------------------------------------------------------------------------
 # Source 3: Stooq
 # ---------------------------------------------------------------------------
 
@@ -384,6 +425,7 @@ def fetch_day(target_date: date, force_date: Optional[str] = None,
     for source_fn, source_name in [
         (_fetch_nse,      "NSE primary"),
         (_fetch_yfinance, "yfinance fallback"),
+        (_fetch_yahoo_chart, "Yahoo chart fallback"),
         (_fetch_stooq,    "Stooq fallback"),
     ]:
         try:
