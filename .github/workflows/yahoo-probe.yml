@@ -1,0 +1,17 @@
+name: Yahoo probe
+
+# Read-only. Prints what Yahoo returns for the NIFTY 50 through each route, so we can see which route has the latest day. Commits nothing.
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install yfinance requests pandas
+      - run: python scripts/yahoo_probe.py
