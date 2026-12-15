@@ -1,32 +1,36 @@
-"""Read-only probe of the published fortnightly debt portfolio files. Prints only; stores nothing."""
-import io, re, sys
+"""Read-only probe 2: structure of one fortnightly portfolio workbook. Prints only; stores nothing."""
+import io, re, warnings
 import requests, pandas as pd
+warnings.filterwarnings("ignore")
+URL = "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-FORTNIGHTLY-PORTFOLIO-30-Nov-26.xls"
+r = requests.get(URL, headers={"User-Agent": "Mozilla/5.0 (compatible; fyf-probe/1.0)"}, timeout=90)
+xl = pd.ExcelFile(io.BytesIO(r.content))
+idx = xl.parse("Index", header=None)
+print("== INDEX (code | scheme name | category sentence)")
+for _, row in idx.iterrows():
+    code, txt = row[0], str(row[1]).replace("\n", " ")
+    name = txt.split("(")[0].strip(); rest = txt[len(name):][:150]
+    print(f"{code} | {name} | {rest}")
 
-BASE = "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-FORTNIGHTLY-PORTFOLIO-{d}.xls"
-H = {"User-Agent": "Mozilla/5.0 (compatible; fyf-probe/1.0)"}
-pd.set_option("display.width", 250); pd.set_option("display.max_columns", 30); pd.set_option("display.max_colwidth", 38)
+def cells(df, i):
+    return " ; ".join(f"[{j}] {str(v)[:46]}" for j, v in enumerate(df.iloc[i]) if str(v) != "nan")
 
-for d in ("30-Nov-26", "15-Nov-26", "31-Oct-26", "15-Dec-26"):
-    url = BASE.format(d=d)
-    print("\n=====", d, url)
-    try:
-        r = requests.get(url, headers=H, timeout=60)
-    except Exception as e:
-        print("ERROR", type(e).__name__, str(e)[:200]); continue
-    print("HTTP", r.status_code, r.headers.get("content-type"), "bytes", len(r.content), "magic", r.content[:8].hex())
-    if r.status_code != 200 or d == "15-Dec-26":
-        print("(not parsed)", r.text[:150].replace("\n", " ") if r.status_code != 200 else ""); continue
-    if d != "30-Nov-26":
-        continue
-    try:
-        xl = pd.ExcelFile(io.BytesIO(r.content))
-    except Exception as e:
-        print("cannot open as Excel:", type(e).__name__, str(e)[:200]); continue
-    print("sheets:", len(xl.sheet_names))
-    print(xl.sheet_names)
-    for sn in xl.sheet_names[:3]:
-        df = xl.parse(sn, header=None)
-        print(f"\n--- sheet {sn!r} shape {df.shape}")
-        print(df.head(14).to_string())
-        print("...")
-        print(df.tail(5).to_string())
+for sn in ("LF", "CP", "IP", "GL"):
+    df = xl.parse(sn, header=None)
+    print(f"\n=== sheet {sn} shape {df.shape}")
+    for i in range(0, 9): print(f"r{i}:", cells(df, i))
+    print("... footer (last 24 rows with content)")
+    shown = 0
+    for i in range(len(df) - 1, -1, -1):
+        c = cells(df, i)
+        if c: print(f"r{i}:", c[:330]); shown += 1
+        if shown >= 24: break
+
+# any sheet mentioning duration / yield terms anywhere?
+print("\n== rows mentioning duration/yield/maturity terms (first sheets)")
+for sn in ("LF", "IP", "GL"):
+    df = xl.parse(sn, header=None)
+    for i in range(len(df)):
+        t = " ".join(str(v) for v in df.iloc[i] if str(v) != "nan")
+        if re.search(r"macaulay|modified|average maturity|yield|YTM|duration", t, re.I) and len(t) < 300:
+            print(sn, i, t[:200])
