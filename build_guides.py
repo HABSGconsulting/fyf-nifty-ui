@@ -509,16 +509,16 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
 </head>
 <body class="fyf-body">
   <div class="duck-progress" aria-hidden="true"></div>
-  <div id="fyf-header" data-site="{site_id}" data-lang="{lang_attr}"{lang_attrs}{pdf_attr}>
+  <div id="fyf-header" data-row="single" data-site="{site_id}" data-lang="{lang_attr}"{lang_attrs}{pdf_attr}>
     <a class="fyfh-brand" href="/">
       <img src="/fyf-ui/assets/markets-logo.svg" alt="{html.escape(site_title)} logo" width="42" height="42">
       <span>{html.escape(site_title)}<small>{html.escape(site_sub)}</small></span>
     </a>
     <ul class="fyfh-own">
-      <li><a href="/"{' aria-current="page"' if active_nav == "terminal" else ""}>{n_term}</a></li>
-      <li><a href="{econ_href}"{' aria-current="page"' if active_nav == "economy" else ""}>{n_econ}</a></li>
-      <li><a href="{debt_href}"{' aria-current="page"' if active_nav == "debt" else ""}>{n_debt}</a></li>
-      <li><a href="{guides_href}"{' aria-current="page"' if active_nav == "guides" else ""}>{n_guides}</a></li>
+      <li><a data-inline href="/"{' aria-current="page"' if active_nav == "terminal" else ""}>{n_term}</a></li>
+      <li><a data-inline href="{econ_href}"{' aria-current="page"' if active_nav == "economy" else ""}>{n_econ}</a></li>
+      <li><a data-inline href="{debt_href}"{' aria-current="page"' if active_nav == "debt" else ""}>{n_debt}</a></li>
+      <li><a data-inline href="{guides_href}"{' aria-current="page"' if active_nav == "guides" else ""}>{n_guides}</a></li>
       <li><a href="{meth_href}"{' aria-current="page"' if active_nav == "methodology" else ""}>{n_meth}</a></li>
       <li><a href="{gloss_href}"{' aria-current="page"' if active_nav == "glossary" else ""}>{n_gloss}</a></li>
     </ul>{pdf_btn}
