@@ -9,7 +9,13 @@ a.econ-method-btn{display:inline-block;text-decoration:none}.econ-pdf{margin:6px
 .econ-sec{margin:34px 0 8px;scroll-margin-top:64px}
 .econ-sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .econ-sec h2{margin:0 0 4px}
-.econ-sec-cue,.econ-cue{appearance:none;border:0;background:none;color:#0F766E;font-weight:700;font-size:13px;cursor:pointer;padding:0}
+.econ-ri,.econ-sec-cue,.econ-cue{appearance:none;border:0;background:none;color:#0F766E;font-family:inherit;font-weight:700;font-size:13px;line-height:1.2;cursor:pointer;padding:0;white-space:nowrap}
+.econ-ri:hover,.econ-sec-cue:hover{text-decoration:underline;text-underline-offset:3px}
+.econ-ri:focus-visible,.econ-sec-cue:focus-visible{outline:3px solid #0F766E;outline-offset:3px;border-radius:4px}
+/* boxes that are not cards carry the same cue in the same top-right corner as a card does */
+.econ-lpanel,.econ-mpc{position:relative}
+.econ-ri-abs{position:absolute;top:17px;right:16px;z-index:2}
+.econ-lpanel>h3,.econ-lhead h3{padding-right:112px}
 .econ-blurb{margin:0 0 12px;color:rgba(0,0,0,.66);font-size:14.5px}
 .econ-strip{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 4px}
 .econ-strip-item{appearance:none;border:0;text-align:left;cursor:pointer;background:#122B25;color:#D9E6E2;border-radius:10px;padding:10px 14px;min-width:150px;font:inherit}
@@ -19,7 +25,7 @@ a.econ-method-btn{display:inline-block;text-decoration:none}.econ-pdf{margin:6px
 .econ-card{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #E4DDD0;border-radius:14px;padding:16px 16px 14px;cursor:pointer;scroll-margin-top:64px;transition:box-shadow .15s,border-color .15s}
 .econ-card:hover,.econ-card:focus-visible{border-color:#0F766E;box-shadow:0 4px 18px rgba(15,118,110,.12);outline:none}
 .econ-card:target{border-color:#0F766E}
-.econ-card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.econ-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .econ-kick{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#5B6E68}
 .econ-card h3{margin:2px 0 0;font-size:16px;line-height:1.3;color:#122B25}
 .econ-val{min-height:58px;display:flex;flex-direction:column;gap:3px}
@@ -58,7 +64,7 @@ a.econ-method-btn{display:inline-block;text-decoration:none}.econ-pdf{margin:6px
 .econ-related a,.econ-srcline a{color:#0F766E}
 .econ-srcline{font-size:12px;color:#7B8B86;margin:0 0 12px}
 .econ-boundary{background:#F4EFE6;border:1px solid #E4DDD0;border-radius:8px;padding:10px 13px;font-size:12px;color:#5B6E68}
-@media print{.econ-drawer,.econ-backdrop,.econ-cue,.econ-sec-cue,.econ-method-btn{display:none!important}}
+@media print{.econ-drawer,.econ-backdrop,.econ-cue,.econ-sec-cue,.econ-ri,.econ-method-btn{display:none!important}}
 .econ-spark:empty{display:none}.econ-card:not(.has-data) .econ-val{min-height:0}
 
 .econ-card[hidden],.econ-sec[hidden],.econ-jump a[hidden]{display:none!important}
@@ -75,8 +81,6 @@ a.econ-method-btn{display:inline-block;text-decoration:none}.econ-pdf{margin:6px
 .econ-ax{font-size:10px;fill:var(--fyf-muted,#777)}
 .econ-leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.82rem;margin:4px 0 2px}
 .econ-leg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
-.econ-lguides{list-style:none;padding:0;margin:8px 0 0;font-size:.9rem}
-.econ-lguides li{margin:4px 0}
 .econ-mx-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .econ-mx{border-collapse:collapse;font-size:.8rem;min-width:560px;width:100%}
 .econ-mx caption{text-align:left;font-size:.82rem;color:var(--fyf-muted,#777);padding:4px 0}
@@ -101,9 +105,8 @@ main > article.duck-prose > h1,main > article.duck-prose > p:not(.econ-note):not
 .econ-conn .econ-lpanel{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:24px;align-items:start}
 .econ-conn .econ-lpanel > h3{grid-column:1/-1;margin:0 0 6px}
 .econ-conn .econ-lpanel > .econ-chwrap{grid-column:1;grid-row:2/4;min-width:0}.econ-chwrap .econ-ch{width:100%;height:auto;display:block}
-.econ-conn .econ-lpanel > .econ-lstat,.econ-conn .econ-lpanel > .econ-ldet{grid-column:2}
+.econ-conn .econ-lpanel > .econ-lstat{grid-column:2}
 .econ-conn .econ-lpanel > .econ-lstat{grid-row:2;margin:0;font-weight:500;font-size:.95rem;line-height:1.5;align-self:start}
-.econ-conn .econ-lpanel > .econ-ldet{grid-row:3;margin-top:8px}
 @media (max-width:1000px){.econ-sec .econ-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.econ-conn .econ-lpanel{display:block}}
 @media (max-width:520px){.econ-sec .econ-grid{grid-template-columns:minmax(0,1fr)}}
 .econ-conn{min-width:0}
@@ -112,8 +115,6 @@ main > article.duck-prose > h1,main > article.duck-prose > p:not(.econ-note):not
 .econ-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
 .econ-tab{appearance:none;border:1px solid var(--fyf-line,#e5e0d6);background:var(--fyf-soft,#f3efe6);color:var(--fyf-ink,#122b25);font:inherit;font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer}
 .econ-tab[aria-selected=true]{background:#0f766e;border-color:#0f766e;color:#fff}
-.econ-ldet{margin-top:6px;font-size:.9rem}
-.econ-ldet summary{cursor:pointer;font-weight:600;color:#0f766e;padding:4px 0}
 .econ-cue{white-space:nowrap}.econ-kick{min-width:0}
 
 /* Correlation table */
@@ -153,12 +154,9 @@ main > article.duck-prose > h1,main > article.duck-prose > p:not(.econ-note):not
 /* compact takeaways beside the chart; the long commentary opens in the side drawer */
 .econ-conn .econ-lpanel > .econ-chwrap{grid-row:2/5}
 .econ-conn .econ-lpanel > .econ-mini{grid-column:2;grid-row:3;margin-top:10px}
-.econ-conn .econ-lpanel > .econ-ldet{grid-row:4}
 .econ-mini-h{margin:0;font-weight:600;font-size:.95rem}
 .econ-mini-l{margin:6px 0 0;padding-left:18px;font-size:.88rem;line-height:1.45;color:#26403a}.econ-mini-l li{margin:3px 0}
 .econ-mini .econ-xp-bar{margin:12px 6px 22px}
-.econ-insight-btn{appearance:none;margin-top:10px;border:1px solid #0f766e;background:#fff;color:#0f766e;font:inherit;font-size:.88rem;font-weight:700;padding:7px 14px;border-radius:999px;cursor:pointer}
-.econ-insight-btn:hover{background:#0f766e;color:#fff}
 .econ-drawer-body .econ-xp{margin:0;padding:0;border:0}.econ-drawer-body .econ-xp-two{grid-template-columns:1fr}
 @media (max-width:1000px){.econ-conn .econ-lpanel > .econ-mini{margin-top:12px}}
 
@@ -166,25 +164,13 @@ main > article.duck-prose > h1,main > article.duck-prose > p:not(.econ-note):not
 .econ-conn .econ-lpanel{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:28px;row-gap:0}
 .econ-lhead{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px}
 .econ-lhead h3{margin:0;font-size:1.1rem}
-.econ-lhead .econ-insight-btn{margin:0;flex:none}
 .econ-conn .econ-lpanel > .econ-chwrap{grid-column:1;grid-row:2/4}
 .econ-conn .econ-lpanel > .econ-lstat{grid-column:2;grid-row:2;margin:0 0 6px;font-weight:500}
 .econ-conn .econ-lpanel > .econ-mini{grid-column:2;grid-row:3;margin-top:8px}
-.econ-conn .econ-lpanel > .econ-ldet{grid-column:1/-1;grid-row:4;margin-top:14px;padding-top:6px;border-top:1px solid var(--fyf-line,#e5e0d6)}
-.econ-ldet summary{font-size:.95rem}
-.econ-ldet-body{padding:6px 0 4px}
-.econ-ldet-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
-.econ-ldet-cols p{margin:6px 0;font-size:.93rem;line-height:1.55}
-.econ-ldet-cols b{display:block;font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:#0f766e;margin-bottom:3px}
-.econ-ldet-body .econ-lguides{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0}
-.econ-ldet-body .econ-lguides li{margin:0}
-.econ-ldet-body .econ-lguides a{display:inline-block;padding:6px 12px;border:1px solid var(--fyf-line,#e5e0d6);border-radius:999px;background:#faf7f2;font-size:.84rem;text-decoration:none}
-.econ-ldet-body .econ-lguides a:hover{border-color:#0f766e}
-@media (max-width:1000px){.econ-conn .econ-lpanel{display:block}.econ-ldet-cols{grid-template-columns:1fr}.econ-conn .econ-lpanel > .econ-lstat{margin-top:10px}}
+@media (max-width:1000px){.econ-conn .econ-lpanel{display:block}.econ-conn .econ-lpanel > .econ-lstat{margin-top:10px}}
 @media (max-width:520px){.econ-lhead{flex-wrap:wrap}}
 .econ-conn .econ-lpanel{grid-template-rows:auto auto 1fr auto}
 .econ-conn .econ-lpanel > .econ-mini{align-self:start}
-.econ-ldet-body .econ-lguides,.econ-ldet-body .econ-lguides li{list-style:none}.econ-ldet-body .econ-lguides li::marker{content:""}
 
 /* RBI monetary policy section */
 .econ-mpc .mpc-pol{background:#fff;border:1px solid #E4DDD0;border-radius:14px;margin:0 0 12px;overflow:hidden}

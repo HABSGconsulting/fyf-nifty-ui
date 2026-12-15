@@ -792,22 +792,22 @@
     var GUIDE_SLUGS = {
       closing:          { href: "/guides/daily-standard-deviation-sigma/", label: "Read the full guide: Daily Standard Deviation & Sigma →" },
       temperament:      { href: "/guides/direction-vs-width-market-temperament/", label: "Read the full guide: Direction vs Width →" },
-      valuation:        { href: "/guides/march-2021-nifty-pe-shift/", label: "Read the full guide: The March 2021 NIFTY P/E Shift →" },
-      sectors:          { href: "/guides/sector-rotation-and-market-breadth/", label: "Read the full guide: Why a Flat Index Is Rarely a Flat Market →" },
+      valuation:        { href: "/guides/nifty-pe-march-2021-shift/", label: "Read the full guide: The March 2021 NIFTY P/E Shift →" },
+      sectors:          { href: "/guides/flat-index-active-market/", label: "Read the full guide: Why a Flat Index Is Rarely a Flat Market →" },
       returns:          { href: "/guides/bogle-return-decomposition/", label: "Read the full guide: Bogle's Return Decomposition →" },
       rolling:          { href: "/guides/rolling-returns-and-sip-xirr/", label: "Read the full guide: Rolling Distributions & SIP XIRR →" },
       drawdown:         { href: "/guides/underwater-curves-intra-year-drawdowns/", label: "Read the full guide: Underwater Curves & Intra-Year Dips →" },
       drawdown_tracker: { href: "/guides/underwater-curves-intra-year-drawdowns/", label: "Read the full guide: Underwater Curves & Intra-Year Dips →" },
-      conditional:      { href: "/guides/reading-conditional-historical-ranges/", label: "Read the full guide: Reading Conditional Historical Ranges →" },
+      conditional:      { href: "/guides/reading-historical-ranges/", label: "Read the full guide: Reading Conditional Historical Ranges →" },
       vol_cone:         { href: "/guides/implied-vs-realised-volatility-india-vix/", label: "Read the full guide: Implied vs Realised Volatility →" },
       risk_adj:         { href: "/guides/absolute-cagr-xirr/", label: "Read the full guide: How to Read a Return →" },
       sma20:            { href: "/guides/waterfall-calendar-bridges-moving-averages/", label: "Read the full guide: Waterfall Calendar & Moving Averages →" },
       sma50:            { href: "/guides/waterfall-calendar-bridges-moving-averages/", label: "Read the full guide: Waterfall Calendar & Moving Averages →" },
       sma200:           { href: "/guides/waterfall-calendar-bridges-moving-averages/", label: "Read the full guide: Waterfall Calendar & Moving Averages →" },
       monthly:          { href: "/guides/rolling-returns-and-sip-xirr/", label: "Read the full guide: Rolling Distributions & SIP XIRR →" },
-      weekday:          { href: "/guides/rsi-tail-days-streaks-weekday-patterns/", label: "Read the full guide: RSI, Tail Days & Weekday Patterns →" },
-      streaks:          { href: "/guides/rsi-tail-days-streaks-weekday-patterns/", label: "Read the full guide: RSI, Tail Days & Weekday Patterns →" },
-      dispersion:       { href: "/guides/rsi-tail-days-streaks-weekday-patterns/", label: "Read the full guide: RSI, Tail Days & Weekday Patterns →" },
+      weekday:          { href: "/guides/rsi-tail-days-streaks-weekdays/", label: "Read the full guide: RSI, Tail Days & Weekday Patterns →" },
+      streaks:          { href: "/guides/rsi-tail-days-streaks-weekdays/", label: "Read the full guide: RSI, Tail Days & Weekday Patterns →" },
+      dispersion:       { href: "/guides/rsi-tail-days-streaks-weekdays/", label: "Read the full guide: RSI, Tail Days & Weekday Patterns →" },
       methodology:      { href: "/methodology/", label: "Open full Methodology & Data Trust page →" }
     };
 
@@ -1044,9 +1044,26 @@
     );
   }
 
+  // Boxes whose pop-up text lives in deep-insights.js use the same drawer markup as every other box.
+  function buildExtraContent(x) {
+    var mHtml = x.metrics && x.metrics.length
+      ? '<div class="tm-drawer-metrics">' + x.metrics.map(function (m) { return '<div class="tm-dm-box"><span>' + m[0] + '</span><strong class="mono">' + m[1] + '</strong></div>'; }).join("") + '</div>' : "";
+    var gl = x.guide ? '<a class="tm-drawer-guide-link" href="' + x.guide.href + '">' + x.guide.label + '</a>' : "";
+    return {
+      kicker: x.kicker, title: x.title,
+      html: mHtml +
+        '<div class="tm-drawer-section"><h4>What you are looking at</h4><p>' + x.what + '</p></div>' +
+        '<div class="tm-drawer-section"><h4>Why the headline can mislead</h4><p>' + x.mislead + '</p></div>' +
+        '<div class="tm-drawer-section"><h4>How the mechanism works</h4><p>' + x.mechanism + '</p></div>' +
+        '<div class="tm-drawer-question">' + x.question + '</div>' + gl +
+        '<div class="tm-drawer-boundary"><strong>Where personal context matters:</strong> An index reading can clarify market behaviour, but it cannot know your household cash flow, goal horizon, liquidity needs, or tax position. Treat these numbers as historical orientation rather than an action trigger.</div>'
+    };
+  }
+
   function openDrawer(topic) {
     if (!payload) return;
-    var content = buildDrawerContent(topic, payload);
+    var extra = window.FYF_TM_EXTRA && window.FYF_TM_EXTRA[topic];
+    var content = extra ? buildExtraContent(extra) : buildDrawerContent(topic, payload);
     $("drawerKicker").textContent = content.kicker;
     $("drawerTitle").textContent = content.title;
     $("drawerBody").innerHTML = content.html;
@@ -1100,6 +1117,7 @@
   document.querySelectorAll("[data-drawer-btn]").forEach(function (btn) {
     btn.addEventListener("click", function (e) {
       e.stopPropagation();
+      e.preventDefault();  // a cue inside a <summary> must not also toggle the panel
       openDrawer(btn.getAttribute("data-drawer-btn"));
     });
   });

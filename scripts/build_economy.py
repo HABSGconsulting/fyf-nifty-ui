@@ -54,6 +54,10 @@ UI_EN = {
     "jump": "Jump to a section",
     "note": "<strong>Education, not advice.</strong> These figures describe what has been published or quoted. They are not forecasts and not a recommendation to buy, sell or hold anything. Cards without a number are waiting for an automatic feed; their explanations and guides work now.",
 }
+POLICY_BLURB = ("Each box summarises one meeting of the RBI's Monetary Policy Committee: the decision on the repo rate and the stance, what the RBI said about inflation, "
+                "growth, the rupee, liquidity and rates, and what to follow until the next meeting. The text describes what the RBI published, in plain words. It does not "
+                "predict the next decision, and a rate decision reads best alongside the inflation and growth assessment that came with it.")
+POLICY_GUIDES = ["how-to-read-rbi-policy-statement", "what-the-rbi-does", "rbi-inflation-target"]
 LANGS = {
     "en": {"page": os.path.join(ROOT, "public", "economy", "index.html"), "gp": "/guides/"},
     "hi": {"page": os.path.join(ROOT, "public", "hi", "economy", "index.html"), "gp": "/hi/guides/"},
@@ -116,7 +120,7 @@ def card(key, T):
         f'<span class="econ-src">{e(T.ui["source_line"].format(src=T.src_name(key)))}</span></article>')
 
 
-def content_json(reg, titles, T, gp):
+def content_json(reg, titles, T, gp, lang="en"):
     def glinks(slugs):
         return [{"href": f"{gp}{g}/", "title": titles[g]} for g in slugs]
     inds = {}
@@ -127,6 +131,9 @@ def content_json(reg, titles, T, gp):
                    "source": T.src_name(k), "sourceUrl": i["source"].get("url"), "section": T.sec(sec, "title"),
                    "guides": glinks(i["guides"])}
     secs = {s["id"]: {"title": T.sec(s, "title"), "blurb": T.sec(s, "blurb"), "guides": glinks(s.get("guides", []))} for s in reg["sections"]}
+    if lang == "en":   # the RBI policy box is English-only; its pop-up uses the same section drawer as the others
+        secs["policy"] = {"title": "RBI monetary policy: what it said, what to watch",
+                          "blurb": POLICY_BLURB, "guides": glinks([g for g in POLICY_GUIDES if g in titles])}
     library = next(s for s in reg["sections"] if s["id"] == "library")
     srcs, seen = [], set()
     for k, i in reg["indicators"].items():
@@ -191,7 +198,8 @@ def render(reg, titles, hi=None, lang="en"):
         if bad:
             raise SystemExit(f"RBI policy files failed their checks: {bad[:3]}")
         if docs:
-            out.append('<section class="econ-sec econ-mpc" id="sec-policy"><div class="econ-sec-head"><h2>RBI monetary policy: what it said, what to watch</h2></div>'
+            out.append('<section class="econ-sec econ-mpc" id="sec-policy"><div class="econ-sec-head"><h2>RBI monetary policy: what it said, what to watch</h2>'
+                       f'<button type="button" class="econ-sec-cue" data-sec="policy">{e(T.ui["sec_cue"])}</button></div>'
                        '<p class="econ-blurb">A plain reading of each policy: the decision, what the RBI said on inflation, growth, the rupee, liquidity and rates, and what to follow until the next meeting. '
                        'It describes what the RBI published. The three most recent policies are shown, newest first.</p>' + mpc_policy.render_html(docs) +
                        f'<p class="econ-note">{mpc_policy.DISCLAIMER}</p></section>')
@@ -203,7 +211,7 @@ def render(reg, titles, hi=None, lang="en"):
                '<div class="econ-drawer-head"><div><span class="econ-kick" id="econDrawerKicker"></span><h3 id="econDrawerTitle"></h3></div>'
                f'<button type="button" class="econ-drawer-close" id="econDrawerClose" aria-label="{e(T.ui["close"])}">✕</button></div>'
                '<div class="econ-drawer-body" id="econDrawerBody"></div></aside>')
-    payload = json.dumps(content_json(reg, titles, T, gp), ensure_ascii=False).replace("</", "<\\/")
+    payload = json.dumps(content_json(reg, titles, T, gp, lang), ensure_ascii=False).replace("</", "<\\/")
     out.append(f'<script type="application/json" id="econContent">{payload}</script>')
     out.append('<script type="application/json" id="econLinksText">' + json.dumps(L, ensure_ascii=False).replace("</", "<\\/") + "</script>")
     return "\n".join(out)
