@@ -2,6 +2,8 @@ name: Yahoo probe
 
 # Read-only. Prints what Yahoo returns for the NIFTY 50 through each route, so we can see which route has the latest day. Commits nothing.
 on:
+  push:
+    branches: [yahoo-probe]
   workflow_dispatch:
 
 jobs:
