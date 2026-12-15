@@ -1,16 +1,20 @@
 name: Data Runner
 
-# THE daily scraper. Two runs a day, Monday to Friday:
-#   17:00 IST (11:30 UTC)  main run   - index close, VIX, valuation, sectors, and anything else already published
-#   20:30 IST (15:00 UTC)  backup run - fetches what was not yet published at 17:00 (NSE futures file) and
+# THE daily scraper. Evening runs Monday to Friday plus a catch-up the next morning (see the cron list below):
+#   17:17 IST (11:47 UTC)  main run   - index close, VIX, valuation, sectors, and anything else already published
+#   20:47 IST (15:17 UTC)  backup run - fetches what was not yet published at 17:00 (NSE futures file) and
 #                                       repeats anything the first run missed
 # Both runs do the same thing. Every dataset is SELF-HEALING: it reads its own last stored date and fetches
 # every missing trading day since, so a skipped or failed run is repaired by the next one.
 # Large gaps (or a new dataset) are handled by the Data Backfill workflow.
 on:
   schedule:
-    - cron: '30 11 * * 1-5'
-    - cron: '0 15 * * 1-5'
+    # Odd minutes on purpose: GitHub delays or drops scheduled runs that start at :00 and :30, when everyone's schedules fire
+    # (the news pipeline uses :45 and has never missed). Extra runs are harmless because every dataset is self-healing.
+    - cron: '47 11 * * 1-5'   # 17:17 IST  main run
+    - cron: '17 15 * * 1-5'   # 20:47 IST  backup run
+    - cron: '47 17 * * 1-5'   # 23:17 IST  late catch-up
+    - cron: '17 3 * * 2-6'    # 08:47 IST  next-morning catch-up
   workflow_dispatch:
     inputs:
       force_date:
@@ -51,7 +55,7 @@ jobs:
           cache-dependency-path: engine/requirements.txt
 
       - name: Install dependencies
-        run: pip install -r engine/requirements.txt requests pypdf
+        run: pip install -r engine/requirements.txt requests pypdf jsonschema
 
       - name: Unit tests
         id: tests

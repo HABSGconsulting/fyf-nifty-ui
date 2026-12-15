@@ -421,6 +421,8 @@ if __name__ == "__main__":
     if args.date:
         target = datetime.strptime(args.date, "%Y-%m-%d").date()
         force_date = args.date   # explicit --date always overrides guard
+    elif force_date:
+        target = datetime.strptime(force_date, "%Y-%m-%d").date()   # the workflow's force_date input means "fetch THIS day"
     else:
         target = date.today()
 
