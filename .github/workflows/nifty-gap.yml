@@ -1,0 +1,83 @@
+name: NIFTY price gap fill
+
+# A small, fast runner with one job: make sure the site holds every NIFTY 50 trading day up to the latest one that should be there.
+#   engine/pipeline/price_gap_fill.py compares the site's latest day with the last NSE trading day (today counts after 15:45 IST),
+#   fetches each missing day through the fallback chain (NSE, Yahoo daily history, Yahoo raw chart, Stooq) and stores it.
+# It runs several times each evening and the next morning, at odd minutes (GitHub drops :00 and :30 schedules), and does nothing when there is no gap.
+# If a day is still missing late in the evening or next morning, the run fails and one issue per day is opened.
+on:
+  schedule:
+    - cron: '47 10 * * 1-5'   # 16:17 IST
+    - cron: '17 12 * * 1-5'   # 17:47 IST
+    - cron: '47 13 * * 1-5'   # 19:17 IST
+    - cron: '17 15 * * 1-5'   # 20:47 IST
+    - cron: '47 2 * * 2-6'    # 08:17 IST next morning
+  workflow_dispatch:
+
+concurrency:
+  group: nifty-price
+  cancel-in-progress: false
+
+jobs:
+  gap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r engine/requirements.txt requests
+      - name: Checks on the code
+        run: python -m unittest tests.test_price_gap_fill tests.test_yahoo_chart tests.test_snapshot_rules
+      - name: Report the gap
+        run: python engine/pipeline/price_gap_fill.py --dry || true
+      - name: Fill the gap
+        id: fill
+        run: python engine/pipeline/price_gap_fill.py
+      - name: India VIX and sector context (needed to rebuild the chart data)
+        id: ctx
+        if: ${{ always() && steps.fill.outputs.filled != '' && steps.fill.outputs.filled != '0' }}
+        env:
+          FYF_CONTEXT_PATH: ${{ github.workspace }}/engine/data/market_context.json
+        run: python engine/pipeline/fetch_context.py
+      - name: Rebuild chart-data.json
+        if: ${{ always() && steps.ctx.outcome == 'success' }}
+        env:
+          FYF_SNAPSHOT_DIR: ${{ github.workspace }}/data/snapshots
+          FYF_HISTORY_ARCHIVE: ${{ github.workspace }}/data/history_archive.json
+          FYF_VALUATION_ARCHIVE: ${{ github.workspace }}/data/valuation_archive.json
+          FYF_CONTEXT_PATH: ${{ github.workspace }}/engine/data/market_context.json
+          FYF_OUTPUT_PATH: ${{ github.workspace }}/public/chart-data.json
+        run: python engine/pipeline/build_chart_data.py
+      - name: Commit and push
+        if: ${{ always() && steps.fill.outputs.filled != '' && steps.fill.outputs.filled != '0' }}
+        run: |
+          git config user.name  "fyf-nifty-bot"
+          git config user.email "bot@fundyourfreedom.in"
+          for p in data/snapshots public/chart-data.json; do [ -e "$p" ] && git add "$p"; done
+          if git diff --cached --quiet; then echo "No data changes to commit."; exit 0; fi
+          git commit -m "data: NIFTY price gap filled ($(date -u +'%Y-%m-%d %H:%M') UTC)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && exit 0
+            echo "push attempt $i failed; retrying"; sleep 5
+          done
+          exit 1
+      - name: Open one issue per day if a day is still missing late on
+        if: failure()
+        continue-on-error: true
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const h = (new Date().getUTCHours() + 5.5) % 24;       // IST hour
+            if (h >= 10 && h < 19) return;                          // too early in the evening to call it a failure
+            const title = `[NIFTY price] Day still missing - ${new Date().toISOString().slice(0,10)}`;
+            const open = await github.paginate(github.rest.issues.listForRepo, {owner: context.repo.owner, repo: context.repo.repo, state: 'open', per_page: 100});
+            if (open.some(i => i.title === title)) return;
+            await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo, title,
+              body: `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\n\nEvery price source failed for at least one trading day (see "Fill the gap"). The runner keeps retrying; if this stays open, a source has changed.`});
