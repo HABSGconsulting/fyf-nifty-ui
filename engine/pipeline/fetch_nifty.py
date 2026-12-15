@@ -217,7 +217,9 @@ def parse_yahoo_chart(payload: dict, target_date: date) -> dict:
 
 def _fetch_yahoo_chart(target_date: date) -> dict:
     log.info("[yahoo chart] Fetching ^NSEI for %s", target_date)
-    r = requests.get("https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI", params={"range": "5d", "interval": "1d"},
+    age = (datetime.now(_IST).date() - target_date).days
+    rng = "5d" if age <= 4 else "1mo" if age <= 25 else "6mo"          # long enough to include the wanted day
+    r = requests.get("https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI", params={"range": rng, "interval": "1d"},
                      headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
     r.raise_for_status()
     return parse_yahoo_chart(r.json(), target_date)
