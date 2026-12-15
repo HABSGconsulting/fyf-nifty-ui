@@ -165,5 +165,5 @@
   }
 
   fetch("./deep/latest.json" + V, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
-    .then(function (d) { if (!d || !d.today) throw 0; render(d); }).catch(function () { /* stays hidden */ });
+    .then(function (d) { if (!d || !d.today) throw 0; render(d);  if (window.FYF_DEEP_SET) FYF_DEEP_SET("deep", d); }).catch(function () { /* stays hidden */ });
 })();

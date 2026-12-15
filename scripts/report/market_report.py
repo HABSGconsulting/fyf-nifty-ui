@@ -449,6 +449,7 @@ COVERS = {
     "rolling": "What followed from similar P/E levels", "risk_adj": "The shape of risk", "returns": "Where the index has been", "missing_best": "The shape of risk",
     "methodology": "Disclosures", "drawdown_tracker": "Falls and recoveries", "drawdown": "Falls and recoveries", "conditional": "Regimes and calendar years",
     "valuation": "Three yardsticks of value",
+    "deep": "Latest session", "deep2": "Linked markets", "deep3": "Where the P/E stands",
     "Today in context": "Latest session", "Temperament, measured": "Temperament and volatility", "Range, distance and recovery": "Falls and recoveries",
     "How daily returns are really spread": "The shape of risk", "Linked markets": "Linked markets", "Volatility, three ways": "Temperament and volatility",
     "What happened around scheduled events": "Months, sectors and events", "Where the P/E stands": "Where the P/E stands", "Price = earnings × P/E": "Where the P/E stands",

@@ -304,14 +304,18 @@
     else if (P.kind === "rebased" || P.dual) li.push(x.m_lev);
     return '<div class="econ-mini"><p class="econ-mini-h"><span class="econ-xp-r">' + esc(r) + "</span> " + esc(fill(x.m_head, { r: "", s: x.s[si], sign: S.r >= 0 ? x.pos : x.neg }).replace(/^[:\s]+/, "")) + "</p>" + bar + miniList(li) + cta + "</div>";
   }
-  function explain(P, T, L) { INSIGHT[P.id] = { title: T.title, html: explainFull(P, T, L), kick: (L.ex && L.ex.kick) || "" }; return explainMini(P, T, L); }
-  function guidesHtml(gs, L) {
-    if (!gs || !gs.length) return "";
-    return '<ul class="econ-lguides">' + gs.map(function (g) { return '<li><a href="' + g.href + '">' + esc(L.ui.guide.replace("{title}", g.title)) + "</a></li>"; }).join("") + "</ul>";
+  function dsec(h, t) { return t ? '<div class="econ-ds"><h4>' + esc(h) + "</h4><p>" + esc(t) + "</p></div>" : ""; }
+  // Everything that explains a chart panel opens in the drawer; the guide links are reached only from there.
+  function explain(P, T, L) {
+    INSIGHT[P.id] = { title: T.title, kick: (L.ex && L.ex.kick) || "",
+      html: dsec(L.ui.idea, T.idea) + dsec(L.ui.read, T.read) + explainFull(P, T, L) + guideBlock(T.guides || []) + '<div class="econ-boundary">' + U.boundary + "</div>" };
+    return explainMini(P, T, L);
   }
   function matrixHtml(M, L) {
     var m = L.matrix, u = L.ui;
-    var h = '<article class="econ-lpanel"><h3>' + esc(u.table_h) + '</h3><p class="econ-lidea"><b>' + esc(u.idea) + ":</b> " + esc(m.idea) + "</p>" +
+    INSIGHT.matrix = { title: u.table_h, kick: (L.ex && L.ex.kick) || "",
+      html: dsec(u.idea, m.idea) + dsec(u.read, m.caution) + guideBlock(m.guides || []) + '<div class="econ-boundary">' + U.boundary + "</div>" };
+    var h = '<article class="econ-lpanel"><button type="button" class="econ-ri econ-ri-abs" data-insight="matrix">' + esc((L.ex && L.ex.cta) || U.cue) + "</button><h3>" + esc(u.table_h) + "</h3>" +
       '<div class="econ-mx-wrap"><table class="econ-mx"><caption>' + esc(u.table_unit.replace("{from}", monthLabel(M.from, L)).replace("{to}", monthLabel(M.to, L))) + "</caption><thead><tr><th></th>" +
       M.keys.map(function (k) { return "<th scope=\"col\">" + esc(L.keys[k]) + "</th>"; }).join("") + "</tr></thead><tbody>";
     M.cells.forEach(function (row, i) {
@@ -320,16 +324,14 @@
         return '<td class="' + (i === j ? "mx-d" : (a >= 0.5 ? "mx-s" : "")) + '" style="background:' + bg + '">' + (v === null ? "–" : (i === j ? "·" : (v > 0 ? "+" : "") + v.toFixed(2))) + "</td>";
       }).join("") + "</tr>";
     });
-    return h + '</tbody></table></div><p class="econ-lread">' + esc(m.caution) + "</p>" + guidesHtml(m.guides, L) + "</article>";
+    return h + "</tbody></table></div></article>";
   }
   // Each chart sits beside the numbers it explains: cards on the left, the linked chart(s) on the right.
   var HOME = { rates: "rates", growth: "growth", rupee: "currency", oil: "currency", gold: "currency", global: "global", vix: "global" };
   function panelHtml(P, T, L) {
     var st = statLine(P, L), mini = explain(P, T, L);
-    var btn = mini ? '<button type="button" class="econ-insight-btn" data-insight="' + esc(P.id) + '">' + esc(L.ex.cta) + "</button>" : "";
-    return '<div class="econ-lhead"><h3>' + esc(T.title) + "</h3>" + btn + "</div>" + lineChart(P, L) + (st ? '<p class="econ-lstat">' + esc(st) + "</p>" : "") + mini +
-      '<details class="econ-ldet"><summary>' + esc(L.ui.idea) + " / " + esc(L.ui.read) + "</summary>" +
-      '<div class="econ-ldet-body"><div class="econ-ldet-cols"><p class="econ-lidea"><b>' + esc(L.ui.idea) + "</b>" + esc(T.idea) + '</p><p class="econ-lread"><b>' + esc(L.ui.read) + "</b>" + esc(T.read) + "</p></div>" + guidesHtml(T.guides, L) + "</div></details>";
+    var btn = '<button type="button" class="econ-ri econ-ri-abs" data-insight="' + esc(P.id) + '">' + esc((L.ex && L.ex.cta) || U.cue) + "</button>";
+    return btn + '<div class="econ-lhead"><h3>' + esc(T.title) + "</h3></div>" + lineChart(P, L) + (st ? '<p class="econ-lstat">' + esc(st) + "</p>" : "") + mini;
   }
   var CONNS = [];
   function placeConns() {

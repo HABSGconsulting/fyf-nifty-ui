@@ -154,9 +154,10 @@
     <!-- TOP HERO DECK -->
     <section class="tm-hero-deck">
       <div class="tm-panel tm-quote-panel tm-clickable" id="hero-quote" data-drawer="closing" tabindex="0" role="button" aria-label="Open Closing Level and Standard Deviation insight">
+        <button type="button" class="tm-ri" data-drawer-btn="closing">Read insight →</button>
+
         <div class="tm-card-top-row">
           <div class="tm-panel-kicker" id="heroKicker">NIFTY 50 · CLOSING LEVEL</div>
-          <span class="tm-card-cue">Read insight →</span>
         </div>
         <div class="tm-quote-row">
           <span class="tm-price mono" id="heroClose">—</span>
@@ -191,11 +192,12 @@
       </div>
 
       <div class="tm-panel tm-regime-panel tm-clickable" id="regimePanel" data-drawer="temperament" tabindex="0" role="button" aria-label="Open Market Temperament insight">
+        <button type="button" class="tm-ri" data-drawer-btn="temperament">Read insight →</button>
+
         <div class="tm-regime-top">
           <span class="tm-panel-kicker">2-AXIS MARKET TEMPERAMENT</span>
           <div class="tm-top-right-badges">
             <span class="tm-regime-badge" id="regimeBadge">—</span>
-            <span class="tm-card-cue">Read insight →</span>
           </div>
         </div>
         <h2 class="tm-regime-title" id="regimeLabel">Analyzing market regime…</h2>
@@ -259,6 +261,8 @@
 
     <!-- 3-PILLAR VALUATION CONTEXT (POST-MAR 2021 CONSOLIDATED BASELINE) -->
     <section class="tm-panel tm-val-panel tm-clickable" id="valuationPanel" data-drawer="valuation" tabindex="0" role="button" hidden>
+        <button type="button" class="tm-ri" data-drawer-btn="valuation">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker" id="valKicker">VALUATION CONTEXT · CONSOLIDATED EARNINGS BASELINE (POST-MAR 2021)</span>
@@ -266,7 +270,6 @@
         </div>
         <div class="tm-top-right-badges">
           <span class="tm-val-zone-badge mono" id="valZoneBadge">—</span>
-          <span class="tm-card-cue">Read insight →</span>
         </div>
       </div>
       <div class="tm-val-grid" id="valGrid"></div>
@@ -283,18 +286,21 @@
 
     <!-- UNDER THE HOOD: SECTOR PULSE (AUTO-SHOWN WHEN SECTOR DATA AVAILABLE) -->
     <section class="tm-panel tm-sector-panel tm-clickable" id="sectorPanel" data-drawer="sectors" tabindex="0" role="button" hidden>
+        <button type="button" class="tm-ri" data-drawer-btn="sectors">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker">UNDER THE HOOD · LATEST SESSION</span>
           <h2>Sector Pulse — What Pulled &amp; What Dragged</h2>
         </div>
-        <span class="tm-card-cue">Read insight →</span>
       </div>
       <div class="tm-sector-grid" id="sectorGrid"></div>
     </section>
 
     <!-- DEEP READ: statistics from the full record (filled by deep-panel.js; hidden if deep/latest.json is unavailable) -->
     <section class="tm-panel fp-panel dp-panel" id="deepPanel" aria-labelledby="dpTitle" hidden>
+        <button type="button" class="tm-ri" data-drawer-btn="deep">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker" id="dpKicker">DEEP READ</span>
@@ -308,6 +314,8 @@
 
     <!-- DEEP READ II: linked markets, volatility model, event study (filled by deep-panel2.js; hidden if deep/phase2.json is unavailable) -->
     <section class="tm-panel fp-panel dp-panel" id="deepPanel2" aria-labelledby="dp2Title" hidden>
+        <button type="button" class="tm-ri" data-drawer-btn="deep2">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker">DEEP READ II · CROSS-MARKET</span>
@@ -320,6 +328,8 @@
 
     <!-- VALUATION IN HISTORY (filled by deep-panel3.js; hidden if deep/valuation.json is unavailable) -->
     <section class="tm-panel fp-panel dp-panel" id="deepPanel3" aria-labelledby="dp3Title" hidden>
+        <button type="button" class="tm-ri" data-drawer-btn="deep3">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker">VALUATION · NSE INDICES</span>
@@ -333,6 +343,8 @@
 
     <!-- DERIVATIVES: NIFTY FUTURES TERM STRUCTURE (filled by futures-panel.js; hidden if futures data is unavailable) -->
     <section class="tm-panel fp-panel" id="futuresPanel" aria-labelledby="futTitle" hidden>
+        <button type="button" class="tm-ri" id="futOpen">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker" id="futKicker">DERIVATIVES · NSE END-OF-DAY</span>
@@ -340,7 +352,6 @@
         </div>
         <div class="tm-top-right-badges">
           <span class="tm-val-zone-badge mono fp-state" id="futState">—</span>
-          <button type="button" class="tm-link-cue" id="futOpen">Read insight →</button>
         </div>
       </div>
       <div class="fp-stale" id="futStale" role="status" hidden></div>
@@ -366,13 +377,14 @@
 
     <!-- MULTI-PERIOD PERSPECTIVE WITH MINI SPARKLINES & WORST DIP -->
     <section class="tm-panel tm-returns-panel">
+        <button type="button" class="tm-ri" data-drawer-btn="returns">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker">MULTI-PERIOD PERSPECTIVE</span>
           <h2>Trailing Returns &amp; Path Taken</h2>
         </div>
         <div class="tm-head-right-group">
-          <button type="button" class="tm-link-cue" data-drawer-btn="returns">Read insight →</button>
           <div class="tm-seg-switch" role="group" aria-label="Return display unit">
             <button type="button" class="tm-seg-btn is-active" data-ret-mode="pct">% Return</button>
             <button type="button" class="tm-seg-btn" data-ret-mode="lakh">₹1 Lakh Value</button>
@@ -386,13 +398,14 @@
 
     <!-- PHASE 1 (v5): LONG-HISTORY IMPLICATIONS — ROLLING RETURNS & SIP XIRR -->
     <section class="tm-panel" id="rollingSection" hidden>
+        <button type="button" class="tm-ri" data-drawer-btn="rolling">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker" id="lhKicker">LONG-HISTORY DISTRIBUTION (15+ YEARS)</span>
           <h2>Rolling Returns &amp; Rolling SIP XIRR</h2>
           <p class="tm-card-desc">Distribution of annualized returns across all historical rolling windows — replacing point-to-point snapshots with full range and consistency.</p>
         </div>
-        <button type="button" class="tm-link-cue" data-drawer-btn="rolling">Read insight →</button>
       </div>
       <div class="tm-table-wrap">
         <table class="tm-data-table" id="rollingTable">
@@ -418,13 +431,14 @@
 
     <!-- PHASE 1 (v5): ATH DRAWDOWN TRACKER & INTRA-YEAR DRAWDOWNS -->
     <section class="tm-panel" id="drawdownTrackerSection" hidden>
+        <button type="button" class="tm-ri" data-drawer-btn="drawdown_tracker">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker">RISK &amp; DRAWDOWN REALITY</span>
           <h2>All-Time High &amp; Calendar-Year Drawdown Tracker</h2>
           <p class="tm-card-desc">Every calendar year experiences temporary declines from its peak — even years that finish strongly positive.</p>
         </div>
-        <button type="button" class="tm-link-cue" data-drawer-btn="drawdown_tracker">Read insight →</button>
       </div>
       <div class="tm-ath-strip" id="athStrip"></div>
       <div class="tm-intra-wrap">
@@ -457,6 +471,8 @@
     <!-- PHASE 1 (v5): COST OF MISSING BEST DAYS + CONDITIONAL HISTORY -->
     <section class="tm-two-col" id="implicationsRow" hidden>
       <div class="tm-panel">
+        <button type="button" class="tm-ri" data-drawer-btn="missing_best">Read insight →</button>
+
         <div class="tm-section-head">
           <div>
             <span class="tm-panel-kicker">BEHAVIOURAL REALITY</span>
@@ -464,7 +480,6 @@
             <p class="tm-card-desc">How stepping out during turbulence can alter long-term compounding.</p>
           </div>
           <div class="tm-head-right-group">
-            <button type="button" class="tm-link-cue" data-drawer-btn="missing_best">Read insight →</button>
             <div class="tm-seg-switch" role="group" aria-label="Missing best days horizon">
               <button type="button" class="tm-seg-btn is-active" data-mb-win="10y">10Y</button>
               <button type="button" class="tm-seg-btn" data-mb-win="15y">15Y</button>
@@ -479,13 +494,14 @@
       </div>
 
       <div class="tm-panel">
+        <button type="button" class="tm-ri" data-drawer-btn="conditional">Read insight →</button>
+
         <div class="tm-section-head">
           <div>
             <span class="tm-panel-kicker">CONDITIONAL HISTORY (STATE → IMPLICATION)</span>
             <h2>Past Ranges After Comparable Regimes</h2>
             <p class="tm-card-desc" id="condStateDesc">Subsequent annualized return ranges following historical sessions with a similar drawdown &amp; volatility state.</p>
           </div>
-          <button type="button" class="tm-link-cue" data-drawer-btn="conditional">Read insight →</button>
         </div>
         <div class="tm-table-wrap">
           <table class="tm-data-table">
@@ -513,13 +529,14 @@
     <!-- PHASE 1 COMPLETION (v5.5): VOLATILITY CONE + RISK-ADJUSTED STATS -->
     <section class="tm-two-col" id="volRiskSection" hidden>
       <div class="tm-panel">
+        <button type="button" class="tm-ri" data-drawer-btn="vol_cone">Read insight →</button>
+
         <div class="tm-section-head">
           <div>
             <span class="tm-panel-kicker">REALISED VOLATILITY CONE</span>
             <h2>Volatility Range Across Horizons</h2>
             <p class="tm-card-desc">Current annualized realized volatility compared against its full historical range across 1M, 3M, 6M, and 12M windows.</p>
           </div>
-          <button type="button" class="tm-link-cue" data-drawer-btn="vol_cone">Read insight →</button>
         </div>
         <div class="tm-table-wrap">
           <table class="tm-data-table">
@@ -539,13 +556,14 @@
       </div>
 
       <div class="tm-panel">
+        <button type="button" class="tm-ri" data-drawer-btn="risk_adj">Read insight →</button>
+
         <div class="tm-section-head">
           <div>
             <span class="tm-panel-kicker">RISK-ADJUSTED &amp; TAIL SUMMARY</span>
             <h2>Sharpe, Sortino &amp; Monthly Extremes</h2>
             <p class="tm-card-desc" id="rfNote">Computed using a 6.5% annualized risk-free rate proxy (price index only; excludes dividends).</p>
           </div>
-          <button type="button" class="tm-link-cue" data-drawer-btn="risk_adj">Read insight →</button>
         </div>
         <div class="tm-table-wrap">
           <table class="tm-data-table">
@@ -568,13 +586,14 @@
 
     <!-- SCROLLABLE WATERFALL CALENDAR + SYNCHRONIZED UNDERWATER PANEL -->
     <section class="tm-panel tm-chart-panel">
+        <button type="button" class="tm-ri" data-drawer-btn="waterfall">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker" id="chartWindowKicker">30-DAY WATERFALL CALENDAR</span>
           <h2>Daily Close Progression &amp; Weekly Calendar</h2>
         </div>
         <div class="tm-chart-controls">
-          <button type="button" class="tm-link-cue" data-drawer-btn="waterfall">Read insight →</button>
           <div class="tm-seg-switch" role="group" aria-label="Waterfall window">
             <button type="button" class="tm-seg-btn is-active" data-wf-win="30">30D</button>
             <button type="button" class="tm-seg-btn" data-wf-win="90">90D</button>
@@ -635,13 +654,14 @@
 
     <!-- MONTHLY RETURNS HEATMAP -->
     <section class="tm-panel tm-clickable" data-drawer="monthly" tabindex="0" role="button">
+        <button type="button" class="tm-ri" data-drawer-btn="monthly">Read insight →</button>
+
       <div class="tm-section-head">
         <div>
           <span class="tm-panel-kicker">ROLLING 12 MONTHS</span>
           <h2>Monthly Returns Heatmap</h2>
           <p class="tm-card-desc">Calendar-month returns showing how equity gains and drawdowns cluster over time.</p>
         </div>
-        <span class="tm-card-cue">Read insight →</span>
       </div>
       <div class="tm-heatmap-grid tm-heatmap-wide" id="monthlyHeatmap"></div>
       <div class="tm-card-summary-strip mono" id="monthlySummaryStrip"></div>
@@ -650,9 +670,10 @@
     <!-- STREAKS, GAPS & TREND / DISPERSION SNAPSHOT -->
     <section class="tm-two-col">
       <div class="tm-panel tm-clickable" data-drawer="streaks" tabindex="0" role="button">
+        <button type="button" class="tm-ri" data-drawer-btn="streaks">Read insight →</button>
+
         <div class="tm-card-top-row">
           <div class="tm-panel-kicker">STREAKS &amp; WEEKEND / HOLIDAY GAPS</div>
-          <span class="tm-card-cue">Read insight →</span>
         </div>
         <h2 class="tm-sub-h2">Momentum &amp; Post-Break Behaviour</h2>
         <div class="tm-kv-grid" id="streaksGrid"></div>
@@ -660,9 +681,10 @@
       </div>
 
       <div class="tm-panel tm-clickable" data-drawer="dispersion" tabindex="0" role="button">
+        <button type="button" class="tm-ri" data-drawer-btn="dispersion">Read insight →</button>
+
         <div class="tm-card-top-row">
           <div class="tm-panel-kicker">TREND, DISPERSION &amp; SWING CONTEXT</div>
-          <span class="tm-card-cue">Read insight →</span>
         </div>
         <h2 class="tm-sub-h2">Investor Trend &amp; Session Dispersion</h2>
         <div class="tm-kv-grid" id="techGrid"></div>
@@ -683,14 +705,13 @@
     <!-- DEMOTED / COLLAPSED WEEKDAY WIN-RATE MATRIX -->
     <details class="tm-panel tm-collapse-panel">
       <summary>
-        <span><strong>Weekday Win-Rate Matrix</strong> <small>(Historical curiosity only — collapsed by default)</small></span>
-        <span class="tm-card-cue">Expand ▾</span>
+        <button type="button" class="tm-ri" data-drawer-btn="weekday">Read insight →</button>
+        <span><strong>Weekday Win-Rate Matrix</strong> <small>(Historical curiosity only — collapsed by default)</small> <small class="tm-expand-hint">Expand ▾</small></span>
       </summary>
       <div style="margin-top:14px">
         <div class="tm-section-head">
           <p class="tm-card-desc" style="margin:0">Share of sessions closing higher on each weekday, paired with average daily return.</p>
           <div class="tm-head-right-group">
-            <button type="button" class="tm-link-cue" data-drawer-btn="weekday">Read insight →</button>
             <div class="tm-seg-switch" role="group" aria-label="Weekday window">
               <button type="button" class="tm-seg-btn is-active" data-wd-mode="1y">1 Year</button>
               <button type="button" class="tm-seg-btn" data-wd-mode="30d">30 Days</button>
@@ -728,7 +749,8 @@
   <script charset="utf-8" src="https://fundyourfreedom.in/fyf-ui/footer.js" defer></script>
 
   <script src="/fyf-ui/fyf-auth.js" defer></script>
-  <script src="./app.js?v=8" defer></script>
+  <script src="./deep-insights.js?v=1" defer></script>
+  <script src="./app.js?v=9" defer></script>
   <script src="./futures-panel.js?v=2" defer></script>
   <script src="./deep-panel.js?v=1" defer></script>
   <script src="./deep-panel2.js?v=1" defer></script>

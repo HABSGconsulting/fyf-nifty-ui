@@ -1,0 +1,54 @@
+"""The Read insight pattern: one cue per data box, guide links only inside the pop-up, every guide link resolves."""
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PUB = os.path.join(ROOT, "public")
+
+
+def read(*p):
+    return open(os.path.join(PUB, *p), encoding="utf-8").read()
+
+
+def test_terminal_has_one_cue_style():
+    h = read("index.html")
+    assert "tm-card-cue" not in h and "tm-link-cue" not in h
+    assert h.count('class="tm-ri"') == 20
+
+
+def test_terminal_cue_topics_have_popup_text():
+    h = read("index.html")
+    topics = set(re.findall(r'class="tm-ri" data-drawer-btn="([a-z0-9_]+)"', h))
+    app = read("app.js") + read("terminal-guides-patch.js") + read("deep-insights.js")
+    for t in topics:
+        assert re.search(r'(?<![\w])' + t + r'\s*[:=]', app), f"no pop-up text for cue topic {t}"
+    assert {"deep", "deep2", "deep3"} <= topics
+
+
+def test_every_terminal_guide_link_resolves():
+    for f in ("app.js", "terminal-guides-patch.js", "futures-panel.js", "deep-insights.js"):
+        for slug in set(re.findall(r'/guides/([a-z0-9\-]+)/', read(f))):
+            assert os.path.isdir(os.path.join(PUB, "guides", slug)), f"{f}: broken guide link {slug}"
+
+
+def test_terminal_plain_page_has_no_guide_links_except_nav():
+    h = read("index.html")
+    body = h.split("<main", 1)[1].split("</main>", 1)[0]
+    assert "/guides/" not in body
+
+
+def test_economy_face_has_no_guide_lists():
+    js, css = read("economy", "economy.js"), read("economy", "economy.css")
+    for gone in ("econ-lguides", "econ-ldet", "econ-insight-btn"):
+        assert gone not in js and gone not in css
+    for lang in ("economy", os.path.join("hi", "economy")):
+        page = read(lang, "index.html")
+        face = re.sub(r'<script type="application/json".*?</script>', "", page, flags=re.S)
+        face = face.split('<main', 1)[-1]
+        assert "Read the guide" not in face
+
+
+def test_economy_policy_box_has_a_cue():
+    page = read("economy", "index.html")
+    assert 'data-sec="policy"' in page
+    assert '"policy": {"title"' in page

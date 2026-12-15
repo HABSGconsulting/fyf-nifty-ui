@@ -88,9 +88,14 @@ html, body {
 .tm-clickable { cursor: pointer; }
 .tm-clickable:hover, .tm-clickable:focus-visible { border-color: var(--teal); box-shadow: 0 4px 16px rgba(15, 118, 110, 0.09); outline: none; }
 .tm-card-top-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.tm-card-cue, .tm-link-cue { font-size: 13px; font-weight: 600; color: var(--teal); white-space: nowrap; }
-.tm-link-cue { appearance: none; background: transparent; border: 0; cursor: pointer; padding: 4px 6px; font-family: var(--sans); }
-.tm-link-cue:hover { text-decoration: underline; }
+/* One insight cue for every data box: same element, same top-right corner, same colour, desktop and phone. */
+.tm-panel { position: relative; }
+.tm-ri { position: absolute; top: 16px; right: 20px; z-index: 3; appearance: none; background: transparent; border: 0; cursor: pointer; padding: 4px 6px; margin: 0; font-family: var(--sans); font-size: 13px; font-weight: 600; line-height: 1.2; color: var(--teal); white-space: nowrap; }
+.tm-ri:hover { text-decoration: underline; text-underline-offset: 3px; }
+.tm-ri:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; border-radius: 6px; }
+.tm-ri ~ .tm-section-head, .tm-ri ~ .tm-card-top-row, .tm-ri ~ .tm-regime-top, .tm-collapse-panel > summary { padding-right: 124px; }
+.tm-expand-hint { color: var(--teal); font-weight: 600; margin-left: 8px; }
+@media (max-width: 560px) { .tm-ri { top: 12px; right: 12px; } .tm-ri ~ .tm-section-head, .tm-ri ~ .tm-card-top-row, .tm-ri ~ .tm-regime-top, .tm-collapse-panel > summary { padding-right: 108px; } }
 .tm-top-right-badges { display: flex; align-items: center; gap: 10px; }
 .tm-head-right-group { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 
@@ -513,7 +518,7 @@ html, body {
   .tm-val-zones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media print {
-  .tm-strip, .tm-header-actions, .tm-scroller-bar, .tm-drawer, .tm-drawer-backdrop, .tm-card-cue, .tm-link-cue { display: none !important; }
+  .tm-strip, .tm-header-actions, .tm-scroller-bar, .tm-drawer, .tm-drawer-backdrop, .tm-ri { display: none !important; }
   body { background: #FFFFFF; color: #000000; }
   .tm-panel { box-shadow: none; break-inside: avoid; }
 }

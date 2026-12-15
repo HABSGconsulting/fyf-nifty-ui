@@ -120,5 +120,5 @@
   }
 
   fetch("./deep/phase2.json" + V, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
-    .then(function (d) { render(d); }).catch(function () { /* stays hidden */ });
+    .then(function (d) { render(d);  if (window.FYF_DEEP_SET) FYF_DEEP_SET("deep2", d); }).catch(function () { /* stays hidden */ });
 })();
