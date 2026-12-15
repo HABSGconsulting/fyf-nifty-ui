@@ -60,7 +60,7 @@ jobs:
       - name: Unit tests
         id: tests
         continue-on-error: true
-        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_yahoo_chart tests.test_valuation tests.test_valuation_nse_daily tests.test_economy tests.test_economy_feeds tests.test_catalog tests.test_gemini_models tests.test_economy_extract
+        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_yahoo_chart tests.test_price_gap_fill tests.test_valuation tests.test_valuation_nse_daily tests.test_economy tests.test_economy_feeds tests.test_catalog tests.test_gemini_models tests.test_economy_extract
 
       # ---------------- Prices, VIX, valuation (engine/) ----------------
       - name: Stage snapshots & archives
