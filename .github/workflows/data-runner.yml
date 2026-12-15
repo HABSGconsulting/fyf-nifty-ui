@@ -55,7 +55,7 @@ jobs:
           cache-dependency-path: engine/requirements.txt
 
       - name: Install dependencies
-        run: pip install -r engine/requirements.txt requests pypdf
+        run: pip install -r engine/requirements.txt requests pypdf jsonschema
 
       - name: Unit tests
         id: tests
