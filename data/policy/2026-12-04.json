@@ -246,7 +246,41 @@
   }
  ],
  "followup": [],
- "minutes": null,
+ "minutes": {
+  "published": "2026-10-21",
+  "members": [
+   {
+    "name": "Dr. Nagesh Kumar",
+    "vote": "Increase repo rate by 25 bps, neutral stance",
+    "summary": "The Indian economy showed strong resilience with impressive Q1 GDP growth and robust manufacturing and investment. However, inflation faces challenges from deficient monsoons and high commodity prices, though driven mainly by supply-side factors."
+   },
+   {
+    "name": "Shri Saugata Bhattacharya",
+    "vote": "Increase repo rate by 25 bps, calibrated tightening stance",
+    "summary": "Global financial conditions have tightened and domestic price pressures are getting entrenched with strong credit growth. Economic activity remains resilient, creating a strong case for monetary tightening to anchor inflation expectations."
+   },
+   {
+    "name": "Professor Ram Singh",
+    "vote": "Increase repo rate by 25 bps, neutral stance",
+    "summary": "Domestic inflation has turned less benign with broad-based pressures and higher household expectations. While growth remains steady, incremental rate hikes are needed to realign inflation without disrupting ongoing private investment."
+   },
+   {
+    "name": "Shri Indranil Bhattacharyya",
+    "vote": "Increase repo rate by 25 bps, calibrated tightening stance",
+    "summary": "Economic activity remains on a sound footing, but rising inflation and strong credit growth present clear concerns. Pre-emptive action is necessary to address persistent supply and demand pressures and anchor inflation expectations."
+   },
+   {
+    "name": "Dr. Poonam Gupta",
+    "vote": "Increase repo rate by 25 bps, calibrated tightening stance",
+    "summary": "Domestic growth has outperformed expectations, but inflation driven by food, fuel, and gold is projected to approach the upper tolerance limit. Pre-emptive monetary action is warranted to maintain policy credibility and manage expectations."
+   },
+   {
+    "name": "Shri Sanjay Malhotra",
+    "vote": "Increase repo rate by 25 bps, calibrated tightening stance",
+    "summary": "The Indian economy displays remarkable resilience, but building inflationary pressures and generalisation of price increases require policy recalibration. Monitoring underlying inflation and second-round effects remains crucial for the future path."
+   }
+  ]
+ },
  "provenance": {
   "sources": [
    {
@@ -260,6 +294,13 @@
     "title": "Governor's Statement, 4 December 2026",
     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117",
     "retrieved_at": "2026-12-14"
+   },
+   {
+    "kind": "minutes",
+    "title": "Minutes of the MPC meeting, December 4, 2026",
+    "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+    "sha256": "ad82ccd588cb672a6807baaeaf2fbc6b20caccfbaac409a6832fda549d2b400d",
+    "retrieved_at": "2026-12-18"
    }
   ],
   "method": "manual",
