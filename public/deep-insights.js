@@ -18,7 +18,7 @@
     mislead: "A single percentile or a \"1 in N days\" figure can sound like a verdict. A move that ranks high within one year can be ordinary across the whole record, and a calm reading can sit just before a stretch of wide swings. These are descriptions of a past sample, not signals about what comes next.",
     mechanism: "Today's return is divided by the usual daily size (a standard deviation) to give a number of sigmas, and that number is ranked against past sessions. The same idea is applied to the 30-day path, to the gap from the 200-day average and to the spread of all daily returns, where the extreme days are more frequent than a bell curve would suggest.",
     question: "Before reading anything into today's move, ask: is it large against its own record, or only large to my eye?",
-    guide: { href: "/guides/daily-standard-deviation-sigma/", label: "Read the full guide: Daily Standard Deviation & Sigma →" }
+    guide: { href: "https://guides.fundyourfreedom.in/daily-standard-deviation-sigma/", label: "Read the full guide: Daily Standard Deviation & Sigma →" }
   };
 
   X.deep2 = {
@@ -29,7 +29,7 @@
     mislead: "Two series that move together are not shown to cause each other, and the link changes with time, which is why ranges and sample sizes are shown. The model's volatility figure is a smoothed picture of recent swings, not a forecast. An event average can hide very different outcomes from one event to the next.",
     mechanism: "Correlation compares day-to-day changes in two series over a stated window. The volatility model gives recent days more weight and lets the estimate drift back toward its long-run level. The event study places every past event on day zero, averages the index path around it and sets it beside the size of an ordinary day.",
     question: "When two lines seem to move together, or a model says swings are fading, how much of that is already allowed for in your plan?",
-    guide: { href: "/guides/implied-vs-realised-volatility-india-vix/", label: "Read the full guide: Implied vs Realised Volatility →" }
+    guide: { href: "https://guides.fundyourfreedom.in/implied-vs-realised-volatility-india-vix/", label: "Read the full guide: Implied vs Realised Volatility →" }
   };
 
   X.deep3 = {
@@ -40,7 +40,7 @@
     mislead: "A ratio near its median does not say the market is cheap or fair, and a stretched one does not say a fall is due. NSE changed the index P/E from standalone to consolidated earnings on 31 March 2021, so comparisons across that date need care. The box therefore shows the whole record and the consistent period after it. The three-year table rests on very few independent periods.",
     mechanism: "P/E is the index level divided by the earnings behind it, so it can rise because prices rose or because earnings fell. It is read as a percentile against past values on the same basis. For the forward table, past days are grouped into five valuation ranges and the next three years' return is shown for each range.",
     question: "Which part of what you hold or plan depends on valuation staying where it is, and which part does not?",
-    guide: { href: "/guides/nifty-pe-march-2021-shift/", label: "Read the full guide: The March 2021 NIFTY P/E Shift →" }
+    guide: { href: "https://guides.fundyourfreedom.in/nifty-pe-march-2021-shift/", label: "Read the full guide: The March 2021 NIFTY P/E Shift →" }
   };
 
   // Called by each deep-panel script with its loaded data.

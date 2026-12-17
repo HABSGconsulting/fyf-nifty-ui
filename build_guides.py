@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import html, json, re
+import html, json, re, shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -444,7 +444,7 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
     n_meth = "कार्यप्रणाली" if is_hi else "Methodology"
     n_gloss = "शब्दकोश" if is_hi else "Glossary"
     econ_href = "/hi/economy/" if is_hi else "/economy/"
-    guides_href = "/hi/guides/" if is_hi else "/guides/"
+    guides_href = "https://guides.fundyourfreedom.in/hi/" if is_hi else "https://guides.fundyourfreedom.in/"
     meth_href = "/hi/methodology/" if is_hi else "/methodology/"
     gloss_href = "/hi/glossary/" if is_hi else "/glossary/"
     wa_lbl = "WhatsApp करें" if is_hi else "WhatsApp me"
@@ -463,10 +463,10 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
 
     footer_body = (
         """<p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
-        <p>अखिलेश गुरुरानी, AMFI-पंजीकृत म्यूचुअल फंड वितरक, ARN-76668, EUIN E-136766। <a href="https://fundyourfreedom.in/hi/legal/disclosures/" style="color:#DDF2EC">प्रकटीकरण</a></p>"""
+        <p>अखिलेश गुरुरानी, AMFI-पंजीकृत म्यूचुअल फंड वितरक, ARN-76668, EUIN E-136766। <a href="https://guides.fundyourfreedom.in/" style="color:#DDF2EC">Guides</a> · <a href="https://fundyourfreedom.in/hi/legal/disclosures/" style="color:#DDF2EC">प्रकटीकरण</a></p>"""
         if is_hi else
         """<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
-        <p>Akhilesh Gururani, AMFI-registered Mutual Fund Distributor, ARN-76668, EUIN E-136766. <a href="https://fundyourfreedom.in/legal/disclosures/" style="color:#DDF2EC">Disclosures</a></p>"""
+        <p>Akhilesh Gururani, AMFI-registered Mutual Fund Distributor, ARN-76668, EUIN E-136766. <a href="https://guides.fundyourfreedom.in/" style="color:#DDF2EC">Guides</a> · <a href="https://fundyourfreedom.in/legal/disclosures/" style="color:#DDF2EC">Disclosures</a></p>"""
     )
 
     return f"""<!DOCTYPE html>
@@ -653,215 +653,10 @@ def main():
     if pending_prereqs:
         print(f"  [INFO] {len(pending_prereqs)} prerequisite slug(s) pending creation (links auto-wired once built).")
 
-    cards_en, cards_hi = [], []
-
-    for slug in ordered_slugs:
-        if slug not in parsed_en:
-            continue
-        g_en = parsed_en[slug]
-        has_hi = slug in parsed_hi
-        hi_target = f"/hi/guides/{slug}/" if has_hi else "/hi/guides/"
-        track_en = g_en["track"]
-        track_hi = TRACKS_HI.get(track_en, track_en)
-        dom_label_en = {"markets": "Markets", "data": "Economy", "concepts": "Concepts"}.get(g_en["domain"], "Guides")
-        dom_label_hi = {"markets": "बाज़ार", "data": "अर्थव्यवस्था", "concepts": "मूल अवधारणा"}.get(g_en["domain"], "मार्गदर्शिका")
-
-        # Prerequisite pills (EN)
-        p_pills_en = [
-            f'<a class="gd-pill" href="/guides/{p}/">{html.escape(parsed_en[p]["title"])}</a>'
-            for p in g_en["prerequisites"] if p in parsed_en
-        ]
-        prereq_html_en = (
-            f'<div class="gd-prereq-box"><div class="gd-prereq-title">Before you read this</div><div class="gd-pill-row">{"".join(p_pills_en)}</div></div>'
-            if p_pills_en else ""
-        )
-        also_html_en = (
-            f'<p class="gd-also-covers"><strong>Also covers:</strong> {html.escape(" · ".join(g_en["also_covers"]))}</p>'
-            if g_en["also_covers"] else ""
-        )
-        rev_pills_en = [
-            f'<a class="gd-pill" href="/guides/{r}/">{html.escape(parsed_en[r]["title"])}</a>'
-            for r in reverse_map.get(slug, []) if r in parsed_en
-        ]
-        leads_html_en = (
-            f'<div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">Where this is used</div><div class="gd-pill-row">{"".join(rev_pills_en)}</div></div>'
-            if rev_pills_en else ""
-        )
-
-        rel_items = related_data.get(slug, [])
-        study_en_html = ""
-        if rel_items:
-            lis = []
-            for it in rel_items[:5]:
-                u = it.get("url", "")
-                if u:
-                    sep = "&" if "?" in u else "?"
-                    u_reader = f"{u}{sep}mode=reader"
-                    tr = html.escape(str(it.get("track_label", "The Study")))
-                    lis.append(f'<li><a href="{html.escape(u_reader)}">{html.escape(it.get("title", "Read Companion Post"))}</a> ({tr})</li>')
-            if lis:
-                study_en_html = f'<aside class="practice-bridge"><h3>Go Deeper Across Fund Your Freedom</h3><ul>{"".join(lis)}</ul></aside>'
-
-        art_en = f"""<article class="duck-prose">
-          <span class="duck-kicker">{html.escape(dom_label_en)} · {html.escape(track_en)}</span>
-          <h1>{html.escape(g_en["title"])}</h1>
-          {also_html_en}
-          <div class="duck-meta">
-            <span>View live: <a href="{html.escape(g_en["terminal_anchor"])}">{html.escape(g_en["terminal_section"])}</a></span>
-            <span>·</span>
-            <span>Reviewed {html.escape(g_en["last_reviewed"])}</span>
-          </div>
-          {prereq_html_en}
-          {g_en["body_html"]}
-          {leads_html_en}
-          {study_en_html}
-        </article>"""
-        write_page(f"guides/{slug}/index.html", blog_page_shell(
-            title=f'{g_en["title"]} | Guides · Fund Your Freedom',
-            description=g_en["description"],
-            canonical=g_en["canonical"],
-            main_html=art_en,
-            is_hi=False,
-            en_url=f"/guides/{slug}/",
-            hi_url=hi_target,
-        ))
-
-        search_blob_en = f'{g_en["title"]} {track_en} {" ".join(g_en["also_covers"])}'.lower()
-        cards_en.append(
-            f'<div class="gd-hub-card" data-domain="{html.escape(g_en["domain"])}" data-level="{html.escape(g_en["level"])}" data-search="{html.escape(search_blob_en)}">'
-            f'<div><span class="gd-badge">{html.escape(dom_label_en)} · {html.escape(track_en)}</span></div>'
-            f'<h3><a href="/guides/{slug}/" style="color:inherit;text-decoration:none">{html.escape(g_en["title"])}</a></h3>'
-            f'<p>{html.escape(g_en["description"])}</p>'
-            f'</div>'
-        )
-
-        if has_hi:
-            g_hi = parsed_hi[slug]
-            p_pills_hi = [
-                f'<a class="gd-pill" href="/hi/guides/{p}/">{html.escape(parsed_hi[p]["title"])}</a>'
-                for p in g_hi["prerequisites"] if p in parsed_hi
-            ]
-            prereq_html_hi = (
-                f'<div class="gd-prereq-box"><div class="gd-prereq-title">इसे पढ़ने से पहले</div><div class="gd-pill-row">{"".join(p_pills_hi)}</div></div>'
-                if p_pills_hi else ""
-            )
-            rev_pills_hi = [
-                f'<a class="gd-pill" href="/hi/guides/{r}/">{html.escape(parsed_hi[r]["title"])}</a>'
-                for r in reverse_map.get(slug, []) if r in parsed_hi
-            ]
-            leads_html_hi = (
-                f'<div class="gd-prereq-box" style="margin-top:26px"><div class="gd-prereq-title">आगे किन मार्गदर्शिकाओं में उपयोगी</div><div class="gd-pill-row">{"".join(rev_pills_hi)}</div></div>'
-                if rev_pills_hi else ""
-            )
-            rel_hi = related_data.get(f"{slug}:hi", [])
-            study_hi_html = ""
-            if rel_hi:
-                lis_h = [
-                    f'<li><a href="{html.escape(it.get("url", ""))}">{html.escape(it.get("title", ""))}</a></li>'
-                    for it in rel_hi[:5] if it.get("url")
-                ]
-                if lis_h:
-                    study_hi_html = f'<aside class="practice-bridge"><h3>आगे विस्तार से पढ़ें</h3><ul>{"".join(lis_h)}</ul></aside>'
-
-            also_html_hi = (
-                f'<p class="gd-also-covers"><strong>इसमें यह भी शामिल है:</strong> {html.escape(" · ".join(g_hi["also_covers"]))}</p>'
-                if g_hi.get("also_covers") else ""
-            )
-            art_hi = f"""<article class="duck-prose" lang="hi">
-              <span class="duck-kicker">{html.escape(dom_label_hi)} · {html.escape(track_hi)}</span>
-              <h1>{html.escape(g_hi["title"])}</h1>
-              {also_html_hi}
-              <div class="duck-meta">
-                <span>लाइव देखें: <a href="{html.escape(g_hi["terminal_anchor"])}">{html.escape(g_hi["terminal_section"])}</a></span>
-                <span>·</span>
-                <span>समीक्षा {html.escape(g_hi["last_reviewed"])}</span>
-              </div>
-              {prereq_html_hi}
-              {g_hi["body_html"]}
-              {leads_html_hi}
-              {study_hi_html}
-            </article>"""
-            write_page(f"hi/guides/{slug}/index.html", blog_page_shell(
-                title=f'{g_hi["title"]} | मार्गदर्शिकाएँ · फंड योर फ़्रीडम',
-                description=g_hi["description"],
-                canonical=g_hi["canonical"],
-                main_html=art_hi,
-                is_hi=True,
-                en_url=f"/guides/{slug}/",
-                hi_url=f"/hi/guides/{slug}/",
-            ))
-
-            search_blob_hi = f'{g_hi["title"]} {g_en["title"]} {track_hi} {" ".join(g_hi.get("also_covers", []))} {" ".join(g_en.get("also_covers", []))}'.lower()
-            cards_hi.append(
-                f'<div class="gd-hub-card" data-domain="{html.escape(g_hi["domain"])}" data-level="{html.escape(g_hi["level"])}" data-search="{html.escape(search_blob_hi)}">'
-                f'<div><span class="gd-badge">{html.escape(dom_label_hi)} · {html.escape(track_hi)}</span></div>'
-                f'<h3><a href="/hi/guides/{slug}/" style="color:inherit;text-decoration:none">{html.escape(g_hi["title"])}</a></h3>'
-                f'<p>{html.escape(g_hi["description"])}</p>'
-                f'</div>'
-            )
-
-    hub_filter_js = """<script>
-      (function () {
-        var dom = "all", q = "";
-        var btns = document.querySelectorAll(".gd-filter-btn");
-        var cards = document.querySelectorAll(".gd-hub-card[data-domain]");
-        var inp = document.getElementById("gdSearchInput");
-        function apply() {
-          cards.forEach(function (c) {
-            var okDom = (dom === "all" || c.getAttribute("data-domain") === dom);
-            var okQ = (!q || (c.getAttribute("data-search") || "").indexOf(q) !== -1);
-            c.hidden = !(okDom && okQ);
-          });
-        }
-        btns.forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            btns.forEach(function (b) { b.classList.remove("is-active"); });
-            btn.classList.add("is-active");
-            dom = btn.getAttribute("data-filter");
-            apply();
-          });
-        });
-        if (inp) {
-          inp.addEventListener("input", function () { q = (inp.value || "").trim().toLowerCase(); apply(); });
-        }
-      })();
-    </script>"""
-
-    hub_en = f"""<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px">
-      <section class="blog-hero" style="padding-top:12px;padding-bottom:14px">
-        <span class="blog-kicker">Plain-English Knowledge Library</span>
-        <h1>Guides: Markets, Economy &amp; Foundations</h1>
-        <p>Clear, non-advisory guides on reading NIFTY 50 behaviour, Indian economic indicators, RBI rates, mutual fund industry data, and the core concepts behind them.</p>
-      </section>
-      <input id="gdSearchInput" class="gd-search-input" type="search" placeholder="Search guides by topic or concept (e.g. VIX, inflation, free float)..." aria-label="Search guides">
-      <div class="gd-filter-bar" role="tablist" aria-label="Filter guides by category">
-        <button type="button" class="gd-filter-btn is-active" data-filter="all">All ({len(cards_en)})</button>
-        <button type="button" class="gd-filter-btn" data-filter="concepts">Concepts</button>
-        <button type="button" class="gd-filter-btn" data-filter="markets">Markets</button>
-        <button type="button" class="gd-filter-btn" data-filter="data">Economy</button>
-      </div>
-      <div class="gd-hub-grid">{"".join(cards_en)}</div>
-      {hub_filter_js}
-    </div>"""
-    write_page("guides/index.html", blog_page_shell("Guides | Markets & Economy · Fund Your Freedom", "Plain-English guides explaining NIFTY 50 behaviour, Indian economic data, mutual fund industry trends, and foundational concepts.", "https://markets.fundyourfreedom.in/guides/", hub_en, False, "/guides/", "/hi/guides/", "guides"))
-
-    hub_hi = f"""<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px">
-      <section class="blog-hero" style="padding-top:12px;padding-bottom:14px">
-        <span class="blog-kicker">सरल ज्ञान पुस्तकालय · शुद्ध हिन्दी</span>
-        <h1>मार्गदर्शिकाएँ: बाज़ार, अर्थव्यवस्था और मूल अवधारणाएँ</h1>
-        <p>निफ्टी 50, भारतीय आर्थिक संकेतक, आरबीआई दरें, म्यूचुअल फंड उद्योग के आँकड़े और उनके मूल आधार को सरल हिन्दी में समझने के लिए स्वतंत्र शैक्षिक मार्गदर्शिकाएँ।</p>
-      </section>
-      <input id="gdSearchInput" class="gd-search-input" type="search" placeholder="विषय या अवधारणा खोजें..." aria-label="मार्गदर्शिकाएँ खोजें">
-      <div class="gd-filter-bar" role="tablist" aria-label="श्रेणी के अनुसार छाँटें">
-        <button type="button" class="gd-filter-btn is-active" data-filter="all">सभी ({len(cards_hi)})</button>
-        <button type="button" class="gd-filter-btn" data-filter="concepts">मूल अवधारणा</button>
-        <button type="button" class="gd-filter-btn" data-filter="markets">बाज़ार</button>
-        <button type="button" class="gd-filter-btn" data-filter="data">अर्थव्यवस्था</button>
-      </div>
-      <div class="gd-hub-grid">{"".join(cards_hi)}</div>
-      {hub_filter_js}
-    </div>"""
-    write_page("hi/guides/index.html", blog_page_shell("मार्गदर्शिकाएँ | बाज़ार और अर्थव्यवस्था · फंड योर फ़्रीडम", "बाज़ार, अर्थव्यवस्था और निवेश की मूल अवधारणाओं पर सरल हिन्दी मार्गदर्शिकाएँ।", "https://markets.fundyourfreedom.in/hi/guides/", hub_hi, True, "/guides/", "/hi/guides/", "guides"))
+    # Static guides now live on https://guides.fundyourfreedom.in/ (HABSGconsulting/FYF-guides).
+    # Remove any legacy static public/guides and public/hi/guides directories so Cloudflare Pages evaluates _redirects.
+    shutil.rmtree(PUBLIC_DIR / "guides", ignore_errors=True)
+    shutil.rmtree(PUBLIC_DIR / "hi" / "guides", ignore_errors=True)
 
     # Economy & Industry Indicators landing pages (EN + HI)
     econ_en = """<article class="duck-prose">
@@ -869,10 +664,10 @@ def main():
       <h1>Economy &amp; Industry Indicators</h1>
       <p><em>Inflation, growth, RBI policy rates, currency, yield curve, and AMFI mutual fund industry flows — presented from official primary sources with plain-English context.</em></p>
       <div class="econ-grid">
-        <div class="econ-tile"><span class="kicker">Inflation</span><h3>CPI, Core &amp; WPI</h3><p>Monthly retail and wholesale price trends (MoSPI / DPIIT) with 10-year context and 2026 base-year notes.</p><a href="/guides/">Explore guides →</a></div>
-        <div class="econ-tile"><span class="kicker">Growth &amp; Activity</span><h3>GDP, IIP &amp; GST</h3><p>Quarterly GDP/GVA, monthly factory output, and GST collections separated into nominal vs real context.</p><a href="/guides/">Explore guides →</a></div>
-        <div class="econ-tile"><span class="kicker">Rates &amp; Bonds</span><h3>Repo Rate, Liquidity &amp; Yield Curve</h3><p>RBI MPC policy decisions, real repo rate, banking liquidity, and 1Y–10Y G-sec yield curve slope.</p><a href="/guides/">Explore guides →</a></div>
-        <div class="econ-tile"><span class="kicker">Mutual Fund Industry</span><h3>SIP, AUM &amp; Category Flows</h3><p>Monthly AMFI SIP contributions, net category flows, folios, and NSDL/CDSL demat participation.</p><a href="/guides/">Explore guides →</a></div>
+        <div class="econ-tile"><span class="kicker">Inflation</span><h3>CPI, Core &amp; WPI</h3><p>Monthly retail and wholesale price trends (MoSPI / DPIIT) with 10-year context and 2026 base-year notes.</p><a href="https://guides.fundyourfreedom.in/">Explore guides →</a></div>
+        <div class="econ-tile"><span class="kicker">Growth &amp; Activity</span><h3>GDP, IIP &amp; GST</h3><p>Quarterly GDP/GVA, monthly factory output, and GST collections separated into nominal vs real context.</p><a href="https://guides.fundyourfreedom.in/">Explore guides →</a></div>
+        <div class="econ-tile"><span class="kicker">Rates &amp; Bonds</span><h3>Repo Rate, Liquidity &amp; Yield Curve</h3><p>RBI MPC policy decisions, real repo rate, banking liquidity, and 1Y–10Y G-sec yield curve slope.</p><a href="https://guides.fundyourfreedom.in/">Explore guides →</a></div>
+        <div class="econ-tile"><span class="kicker">Mutual Fund Industry</span><h3>SIP, AUM &amp; Category Flows</h3><p>Monthly AMFI SIP contributions, net category flows, folios, and NSDL/CDSL demat participation.</p><a href="https://guides.fundyourfreedom.in/">Explore guides →</a></div>
       </div>
       <hr>
       <p><strong>Automated feeds in progress:</strong> Live scheduled tiles from MoSPI, RBI, FBIL, and AMFI are being wired into this page alongside the evergreen Economy guides.</p>
@@ -884,10 +679,10 @@ def main():
       <h1>अर्थव्यवस्था और उद्योग संकेतक</h1>
       <p><em>महँगाई, आर्थिक वृद्धि, आरबीआई नीतिगत दरें, रुपया, प्रतिफल वक्र और AMFI म्यूचुअल फंड उद्योग के आँकड़े — आधिकारिक प्राथमिक स्रोतों और सरल संदर्भ के साथ।</em></p>
       <div class="econ-grid">
-        <div class="econ-tile"><span class="kicker">महँगाई</span><h3>CPI, कोर और WPI</h3><p>मासिक खुदरा और थोक मूल्य प्रवृत्तियाँ (MoSPI / DPIIT) और आधार वर्ष का संदर्भ।</p><a href="/hi/guides/">मार्गदर्शिकाएँ देखें →</a></div>
-        <div class="econ-tile"><span class="kicker">वृद्धि और गतिविधि</span><h3>GDP, IIP और GST</h3><p>तिमाही GDP/GVA, मासिक औद्योगिक उत्पादन और GST संग्रह का वास्तविक बनाम अंकित संदर्भ।</p><a href="/hi/guides/">मार्गदर्शिकाएँ देखें →</a></div>
-        <div class="econ-tile"><span class="kicker">दरें और बॉन्ड</span><h3>रेपो दर, तरलता और प्रतिफल वक्र</h3><p>आरबीआई नीति निर्णय, वास्तविक रेपो दर और सरकारी बॉन्ड प्रतिफल वक्र।</p><a href="/hi/guides/">मार्गदर्शिकाएँ देखें →</a></div>
-        <div class="econ-tile"><span class="kicker">म्यूचुअल फंड उद्योग</span><h3>SIP, AUM और श्रेणी प्रवाह</h3><p>मासिक AMFI SIP योगदान, श्रेणी-वार प्रवाह, फोलियो और डीमैट सहभागिता।</p><a href="/hi/guides/">मार्गदर्शिकाएँ देखें →</a></div>
+        <div class="econ-tile"><span class="kicker">महँगाई</span><h3>CPI, कोर और WPI</h3><p>मासिक खुदरा और थोक मूल्य प्रवृत्तियाँ (MoSPI / DPIIT) और आधार वर्ष का संदर्भ।</p><a href="https://guides.fundyourfreedom.in/hi/">मार्गदर्शिकाएँ देखें →</a></div>
+        <div class="econ-tile"><span class="kicker">वृद्धि और गतिविधि</span><h3>GDP, IIP और GST</h3><p>तिमाही GDP/GVA, मासिक औद्योगिक उत्पादन और GST संग्रह का वास्तविक बनाम अंकित संदर्भ।</p><a href="https://guides.fundyourfreedom.in/hi/">मार्गदर्शिकाएँ देखें →</a></div>
+        <div class="econ-tile"><span class="kicker">दरें और बॉन्ड</span><h3>रेपो दर, तरलता और प्रतिफल वक्र</h3><p>आरबीआई नीति निर्णय, वास्तविक रेपो दर और सरकारी बॉन्ड प्रतिफल वक्र।</p><a href="https://guides.fundyourfreedom.in/hi/">मार्गदर्शिकाएँ देखें →</a></div>
+        <div class="econ-tile"><span class="kicker">म्यूचुअल फंड उद्योग</span><h3>SIP, AUM और श्रेणी प्रवाह</h3><p>मासिक AMFI SIP योगदान, श्रेणी-वार प्रवाह, फोलियो और डीमैट सहभागिता।</p><a href="https://guides.fundyourfreedom.in/hi/">मार्गदर्शिकाएँ देखें →</a></div>
       </div>
     </article>"""
     write_page("hi/economy/index.html", blog_page_shell("अर्थव्यवस्था और उद्योग संकेतक | फंड योर फ़्रीडम", "भारतीय महँगाई, जीडीपी, आरबीआई दरें और म्यूचुअल फंड उद्योग के प्रमुख संकेतक।", "https://markets.fundyourfreedom.in/hi/economy/", econ_hi, True, "/economy/", "/hi/economy/", "economy"))
@@ -937,8 +732,8 @@ def main():
     # Unified Glossary (EN + HI) + JSON exports
     g_items_en, g_items_hi, glossary_export = [], [], []
     for anchor, term_en, term_hi, def_en, g_slug in GLOSSARY_TERMS:
-        guide_link_en = f'/guides/{g_slug}/' if g_slug in parsed_en else '/guides/'
-        guide_link_hi = f'/hi/guides/{g_slug}/' if g_slug in parsed_hi else '/hi/guides/'
+        guide_link_en = f'https://guides.fundyourfreedom.in/{g_slug}/' if g_slug in parsed_en else 'https://guides.fundyourfreedom.in/'
+        guide_link_hi = f'https://guides.fundyourfreedom.in/hi/{g_slug}/' if g_slug in parsed_hi else 'https://guides.fundyourfreedom.in/hi/'
         g_items_en.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_en)}</h3><p>{html.escape(def_en)}</p><a href="{guide_link_en}" class="fyf-cta-link">Related guide →</a></div>')
         g_items_hi.append(f'<div class="gd-hub-card" id="{anchor}"><h3>{html.escape(term_hi)} <span style="font-size:13px;color:var(--fyf-muted);font-weight:500">({html.escape(term_en)})</span></h3><p>{html.escape(def_en)}</p><a href="{guide_link_hi}" class="fyf-cta-link">संबंधित मार्गदर्शिका →</a></div>')
         glossary_export.append({"id": anchor, "term_en": term_en, "term_hi": term_hi, "definition_en": def_en, "guide_slug": g_slug, "url_en": f"https://markets.fundyourfreedom.in/glossary/#{anchor}"})
@@ -957,13 +752,20 @@ def main():
             "prerequisites": g["prerequisites"],
             "also_covers": g["also_covers"],
             "leads_to": reverse_map.get(sl, []),
-            "url_en": f"https://markets.fundyourfreedom.in/guides/{sl}/",
+            "url_en": f"https://guides.fundyourfreedom.in/{sl}/",
         }
         for sl, g in parsed_en.items()
     }
     (PUBLIC_DIR / "guide-graph.json").write_text(json.dumps({"count": len(graph_export), "guides": graph_export}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print(f"Compiled {len(cards_en)} EN guides, {len(cards_hi)} HI guides, Economy pages, Methodology, {len(GLOSSARY_TERMS)} glossary terms, and JSON exports.")
+    # Cloudflare Pages 301 cutover redirects to guides.fundyourfreedom.in
+    (PUBLIC_DIR / "_redirects").write_text(
+        "/guides/* https://guides.fundyourfreedom.in/:splat 301\n"
+        "/hi/guides/* https://guides.fundyourfreedom.in/hi/:splat 301\n",
+        encoding="utf-8",
+    )
+
+    print(f"Compiled Economy shells, Methodology, {len(GLOSSARY_TERMS)} glossary terms, JSON exports, and Cloudflare 301 _redirects.")
 
 
 if __name__ == "__main__":

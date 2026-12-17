@@ -27,14 +27,28 @@ def test_terminal_cue_topics_have_popup_text():
 
 def test_every_terminal_guide_link_resolves():
     for f in ("app.js", "terminal-guides-patch.js", "futures-panel.js", "deep-insights.js"):
-        for slug in set(re.findall(r'/guides/([a-z0-9\-]+)/', read(f))):
-            assert os.path.isdir(os.path.join(PUB, "guides", slug)), f"{f}: broken guide link {slug}"
+        txt = read(f)
+        assert "/guides/" not in txt, f"{f}: found unmigrated /guides/ path"
+        for slug in set(re.findall(r'https://guides\.fundyourfreedom\.in/([a-z0-9\-]+)/', txt)):
+            assert os.path.isfile(os.path.join(ROOT, "content", "guides", slug + ".md")), f"{f}: broken guide link {slug}"
+    fut_json = read("futures", "latest.json")
+    assert "/guides/" not in fut_json
+    for slug in set(re.findall(r'https://guides\.fundyourfreedom\.in/([a-z0-9\-]+)/', fut_json)):
+        assert os.path.isfile(os.path.join(ROOT, "content", "guides", slug + ".md")), f"futures/latest.json: broken guide link {slug}"
+
+
+def test_guides_301_redirects_and_no_shadow_static_dirs():
+    redirects = read("_redirects")
+    assert "/guides/* https://guides.fundyourfreedom.in/:splat 301" in redirects
+    assert "/hi/guides/* https://guides.fundyourfreedom.in/hi/:splat 301" in redirects
+    assert not os.path.exists(os.path.join(PUB, "guides"))
+    assert not os.path.exists(os.path.join(PUB, "hi", "guides"))
 
 
 def test_terminal_plain_page_has_no_guide_links_except_nav():
     h = read("index.html")
     body = h.split("<main", 1)[1].split("</main>", 1)[0]
-    assert "/guides/" not in body
+    assert "/guides/" not in body and "guides.fundyourfreedom.in" not in body
 
 
 def test_economy_face_has_no_guide_lists():

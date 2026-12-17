@@ -30,7 +30,7 @@
       mislead: "An 'Elevated Swings' reading does not mean a falling market—an index can advance over a month while still posting wider day-to-day ranges or interim pullbacks.",
       mechanism: "Crossing 30-day direction with the swing multiple (30D average swing vs 1Y normal swing) clarifies whether the climb has been smooth or choppy.",
       prompt: "When daily ranges are wider than normal even during an advance, how well does your time horizon match the routine bumps along the way?",
-      guideHref: "/guides/direction-vs-width-market-temperament/",
+      guideHref: "https://guides.fundyourfreedom.in/direction-vs-width-market-temperament/",
       guideLabel: "Read the full guide: Direction vs Width →"
     },
     missing_best: {
@@ -40,7 +40,7 @@
       mislead: "Stepping out during sharp swings feels protective in the moment, yet the largest up-days often occur close to the largest down-days inside turbulent stretches.",
       mechanism: "Long-term equity compounding relies on staying invested through wide daily ranges rather than trying to sidestep individual sessions.",
       prompt: "If missing just a handful of top sessions materially trims long-window ending value, how is your allocation sized so you do not feel forced to exit during noisy weeks?",
-      guideHref: "/guides/cost-of-missing-best-days/",
+      guideHref: "https://guides.fundyourfreedom.in/cost-of-missing-best-days/",
       guideLabel: "Read the full guide: Cost of Missing Best Days →"
     },
     waterfall: {
@@ -50,7 +50,7 @@
       mislead: "Reading isolated daily bars without weekly calendar context or moving-average baselines can make normal multi-day swings look like a structural trend shift.",
       mechanism: "Close-to-close bridges connect consecutive trading sessions while SMA 20, SMA 50, and SMA 200 show shorter- versus longer-horizon smoothing.",
       prompt: "When you look at a 30-day or 90-day close progression, are you reacting to a single-day step or checking where price sits relative to its broader moving average?",
-      guideHref: "/guides/waterfall-calendar-bridges-moving-averages/",
+      guideHref: "https://guides.fundyourfreedom.in/waterfall-calendar-bridges-moving-averages/",
       guideLabel: "Read the full guide: Waterfall Calendar & Moving Averages →"
     },
     vol_cone: {
@@ -60,7 +60,7 @@
       mislead: "A calm or elevated reading on a 1-month window does not automatically mean the 6-month or 12-month volatility band is in the same percentile.",
       mechanism: "Shorter windows react faster to recent clusters of wide moves, while longer windows reflect broader multi-quarter dispersion.",
       prompt: "How does today's short-horizon volatility compare with its 1-year and full-history median before you judge whether swings are unusually wide?",
-      guideHref: "/guides/daily-standard-deviation-sigma/",
+      guideHref: "https://guides.fundyourfreedom.in/daily-standard-deviation-sigma/",
       guideLabel: "Read the full guide: Routine Noise vs Daily Sigma →"
     },
     risk_adj: {
@@ -70,7 +70,7 @@
       mislead: "High trailing returns without drawdown and downside context can mask steep interim setbacks or extreme single-month swings.",
       mechanism: "Sharpe measures excess return per unit of total volatility, Sortino focuses on downside deviation, and monthly extremes show worst/best calendar months.",
       prompt: "Does the historical drawdown and monthly extreme range fit the holding period and temperament of the investors involved?",
-      guideHref: "/guides/absolute-cagr-xirr/",
+      guideHref: "https://guides.fundyourfreedom.in/absolute-cagr-xirr/",
       guideLabel: "Read the full guide: Absolute, CAGR & XIRR →"
     },
     conditional: {
@@ -80,7 +80,7 @@
       mislead: "Historical post-regime ranges are descriptive distributions from past cycles—not guarantees or forecasts of what happens next.",
       mechanism: "Grouping past sessions by comparable state and measuring independent periods illustrates how wide subsequent outcomes have been.",
       prompt: "Given how wide the historical 25th-to-75th and min-to-max outcomes have been after similar regimes, is your plan built for a range of paths rather than one point outcome?",
-      guideHref: "/guides/direction-vs-width-market-temperament/",
+      guideHref: "https://guides.fundyourfreedom.in/direction-vs-width-market-temperament/",
       guideLabel: "Read the full guide: Direction vs Width →"
     }
   };

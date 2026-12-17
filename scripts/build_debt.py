@@ -54,7 +54,7 @@ def target_table(y):
 def main_html(cats, y):
     band = y["band_bp"]
     asof = nice_date(y["as_of"])
-    links = "".join(f'<a href="/guides/{s}/">{e(t)}</a>' for s, t in LINK_SLUGS)
+    links = "".join(f'<a href="https://guides.fundyourfreedom.in/{s}/">{e(t)}</a>' for s, t in LINK_SLUGS)
     data = json.dumps({"categories": cats["categories"], "yields": {"band_bp": band, "categories": y["categories"]}, "notes": cats["notes"]},
                       ensure_ascii=False).replace("</", "<\\/")
     return f"""
