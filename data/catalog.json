@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-17T10:07Z",
+ "generated": "2026-12-17T17:27Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -12,10 +12,10 @@
    "source": "NSE India",
    "unit": "index points and ratios",
    "present": true,
-   "bytes": 256878,
+   "bytes": 257495,
    "first": "2025-04-01",
-   "last": "2026-12-16",
-   "rows": 422
+   "last": "2026-12-17",
+   "rows": 423
   },
   {
    "id": "market.history_archive",
@@ -37,10 +37,10 @@
    "source": "NSE India index close file (ind_close_all)",
    "unit": "x, x, %",
    "present": true,
-   "bytes": 39045,
+   "bytes": 39072,
    "first": "2021-04-01",
-   "last": "2026-12-16",
-   "rows": 1408
+   "last": "2026-12-17",
+   "rows": 1409
   },
   {
    "id": "market.valuation_archive",
@@ -50,7 +50,7 @@
    "frequency": "daily",
    "source": "derived from market.valuation_daily",
    "present": true,
-   "bytes": 43255
+   "bytes": 43285
   },
   {
    "id": "market.futures",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 2500599
+   "bytes": 4316381
   },
   {
    "id": "macro.usdinr",
@@ -71,7 +71,7 @@
    "source": "Yahoo Finance",
    "unit": "INR per USD",
    "present": true,
-   "bytes": 209562,
+   "bytes": 209561,
    "first": "2007-09-17",
    "last": "2026-12-17",
    "rows": 4993
@@ -85,7 +85,7 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 200678,
+   "bytes": 200679,
    "first": "2007-09-17",
    "last": "2026-12-17",
    "rows": 4794
@@ -99,10 +99,10 @@
    "source": "Yahoo Finance",
    "unit": "%",
    "present": true,
-   "bytes": 181874,
+   "bytes": 181912,
    "first": "2007-09-17",
-   "last": "2026-12-16",
-   "rows": 4842
+   "last": "2026-12-17",
+   "rows": 4843
   },
   {
    "id": "macro.dxy",
@@ -113,7 +113,7 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186256,
+   "bytes": 186255,
    "first": "2007-09-17",
    "last": "2026-12-17",
    "rows": 4847
@@ -139,10 +139,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 281854,
+   "bytes": 281915,
    "first": "2007-09-17",
-   "last": "2026-12-16",
-   "rows": 4844
+   "last": "2026-12-17",
+   "rows": 4845
   },
   {
    "id": "macro.vix",
@@ -152,7 +152,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 172953,
+   "bytes": 172955,
    "first": "2008-03-03",
    "last": "2026-12-17",
    "rows": 4604
@@ -165,7 +165,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 270936,
+   "bytes": 270934,
    "first": "2007-09-17",
    "last": "2026-12-17",
    "rows": 4723
@@ -266,7 +266,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 243408,
+   "bytes": 243411,
    "first": "2007-09-26",
    "last": "2026-12-17",
    "rows": 4689
@@ -279,7 +279,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 245979,
+   "bytes": 245977,
    "first": "2007-09-17",
    "last": "2026-12-17",
    "rows": 4738
