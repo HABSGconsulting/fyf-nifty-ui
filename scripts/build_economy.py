@@ -59,8 +59,8 @@ POLICY_BLURB = ("Each box summarises one meeting of the RBI's Monetary Policy Co
                 "predict the next decision, and a rate decision reads best alongside the inflation and growth assessment that came with it.")
 POLICY_GUIDES = ["how-to-read-rbi-policy-statement", "what-the-rbi-does", "rbi-inflation-target"]
 LANGS = {
-    "en": {"page": os.path.join(ROOT, "public", "economy", "index.html"), "gp": "/guides/"},
-    "hi": {"page": os.path.join(ROOT, "public", "hi", "economy", "index.html"), "gp": "/hi/guides/"},
+    "en": {"page": os.path.join(ROOT, "public", "economy", "index.html"), "gp": "https://guides.fundyourfreedom.in/"},
+    "hi": {"page": os.path.join(ROOT, "public", "hi", "economy", "index.html"), "gp": "https://guides.fundyourfreedom.in/hi/"},
 }
 HI_NEEDED_UI = [k for k in UI_EN if k != "jump"] + ["jump"]
 

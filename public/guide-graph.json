@@ -17,7 +17,7 @@
         "price-index-vs-tri-dividend-yield",
         "flat-index-active-market"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/what-is-nifty-50/"
+      "url_en": "https://guides.fundyourfreedom.in/what-is-nifty-50/"
     },
     "absolute-cagr-xirr": {
       "title": "How to Read a Return: Absolute, CAGR and XIRR",
@@ -35,7 +35,7 @@
         "Compounded Annual Growth Rate"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/absolute-cagr-xirr/"
+      "url_en": "https://guides.fundyourfreedom.in/absolute-cagr-xirr/"
     },
     "daily-standard-deviation-sigma": {
       "title": "Routine Noise vs Real Moves: Reading Daily Standard Deviation",
@@ -54,7 +54,7 @@
         "Daily Return Volatility"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/daily-standard-deviation-sigma/"
+      "url_en": "https://guides.fundyourfreedom.in/daily-standard-deviation-sigma/"
     },
     "direction-vs-width-market-temperament": {
       "title": "Direction vs Width: Why 'Elevated Swings' Doesn't Mean a Falling Market",
@@ -72,7 +72,7 @@
         "2-Axis Market Regime Matrix"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/direction-vs-width-market-temperament/"
+      "url_en": "https://guides.fundyourfreedom.in/direction-vs-width-market-temperament/"
     },
     "implied-vs-realised-volatility-india-vix": {
       "title": "Implied vs Realised Volatility: What India VIX Actually Measures",
@@ -91,7 +91,7 @@
         "30-Day Expected Market Swing"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/implied-vs-realised-volatility-india-vix/"
+      "url_en": "https://guides.fundyourfreedom.in/implied-vs-realised-volatility-india-vix/"
     },
     "futures-hedgers-speculators-arbitrageurs": {
       "title": "Investors, Hedgers, Speculators and Arbitrageurs: Why Futures Track the Cash Market",
@@ -110,7 +110,7 @@
         "How Arbitrage Funds Work"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/futures-hedgers-speculators-arbitrageurs/"
+      "url_en": "https://guides.fundyourfreedom.in/futures-hedgers-speculators-arbitrageurs/"
     },
     "bogle-return-decomposition": {
       "title": "Bogle's Return Decomposition: Earnings, Dividends and Multiple Shifts",
@@ -124,7 +124,7 @@
         "Earnings, EPS and the P/E Ratio"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/bogle-return-decomposition/"
+      "url_en": "https://guides.fundyourfreedom.in/bogle-return-decomposition/"
     },
     "price-index-vs-tri-dividend-yield": {
       "title": "Price Index vs Total Return (TRI) and Dividend Yield Traps",
@@ -139,7 +139,7 @@
         "Dividends: Yield, Payout and Ex-Date"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/price-index-vs-tri-dividend-yield/"
+      "url_en": "https://guides.fundyourfreedom.in/price-index-vs-tri-dividend-yield/"
     },
     "real-returns-inflation": {
       "title": "Real Returns: What Inflation Does to ₹1 Lakh",
@@ -160,7 +160,7 @@
         "asset-allocation-before-and-after-retirement",
         "retirement-corpus-and-withdrawal-phase"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/real-returns-inflation/"
+      "url_en": "https://guides.fundyourfreedom.in/real-returns-inflation/"
     },
     "rolling-returns-and-sip-xirr": {
       "title": "Why Rolling Returns and SIP XIRR Give a Fuller Picture",
@@ -179,7 +179,7 @@
         "Rolling SIP Performance"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/rolling-returns-and-sip-xirr/"
+      "url_en": "https://guides.fundyourfreedom.in/rolling-returns-and-sip-xirr/"
     },
     "underwater-curves-intra-year-drawdowns": {
       "title": "Underwater Curves and Intra-Year Dips: The Admission Price of Equity",
@@ -196,7 +196,7 @@
         "Intra-Year Market Corrections"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/underwater-curves-intra-year-drawdowns/"
+      "url_en": "https://guides.fundyourfreedom.in/underwater-curves-intra-year-drawdowns/"
     },
     "cost-of-missing-best-days": {
       "title": "Why the Best and Worst Market Days Often Cluster Together",
@@ -214,7 +214,7 @@
         "Best and Worst Trading Days"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/cost-of-missing-best-days/"
+      "url_en": "https://guides.fundyourfreedom.in/cost-of-missing-best-days/"
     },
     "nifty-pe-march-2021-shift": {
       "title": "The March 2021 Shift: Why Apples-to-Apples NIFTY P/E Starts Here (Part 1 of 2)",
@@ -232,7 +232,7 @@
       "leads_to": [
         "pe-denominator-trap"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/nifty-pe-march-2021-shift/"
+      "url_en": "https://guides.fundyourfreedom.in/nifty-pe-march-2021-shift/"
     },
     "pe-denominator-trap": {
       "title": "The Denominator Trap: What the FTSE 100 Teaches About Trailing P/E (Part 2 of 2)",
@@ -246,7 +246,7 @@
         "P/B and Other Valuation Ratios"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/pe-denominator-trap/"
+      "url_en": "https://guides.fundyourfreedom.in/pe-denominator-trap/"
     },
     "reading-historical-ranges": {
       "title": "Reading Historical Ranges Without Turning Them Into Forecasts",
@@ -265,7 +265,7 @@
         "History as Description Not Forecast"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/reading-historical-ranges/"
+      "url_en": "https://guides.fundyourfreedom.in/reading-historical-ranges/"
     },
     "flat-index-active-market": {
       "title": "A Flat Index, an Active Market",
@@ -281,7 +281,7 @@
         "Index Divergence"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/flat-index-active-market/"
+      "url_en": "https://guides.fundyourfreedom.in/flat-index-active-market/"
     },
     "reading-fii-dii-sip-flows": {
       "title": "Reading FII, DII and SIP Flows Without Guessing Why",
@@ -299,7 +299,7 @@
         "Flow Data vs Market Direction"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/reading-fii-dii-sip-flows/"
+      "url_en": "https://guides.fundyourfreedom.in/reading-fii-dii-sip-flows/"
     },
     "budgets-rbi-elections-market-behaviour": {
       "title": "Budgets, RBI Meetings and Elections: How the Market Behaved Around Them",
@@ -317,7 +317,7 @@
         "Scheduled Policy Events"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/budgets-rbi-elections-market-behaviour/"
+      "url_en": "https://guides.fundyourfreedom.in/budgets-rbi-elections-market-behaviour/"
     },
     "waterfall-calendar-bridges-moving-averages": {
       "title": "How to Read the Waterfall Calendar, Bridges and Moving Averages",
@@ -334,7 +334,7 @@
         "Monthly Return Waterfall Charts"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/waterfall-calendar-bridges-moving-averages/"
+      "url_en": "https://guides.fundyourfreedom.in/waterfall-calendar-bridges-moving-averages/"
     },
     "rsi-tail-days-streaks-weekdays": {
       "title": "RSI, Tail Days, Streaks and Weekday Claims",
@@ -352,7 +352,7 @@
         "Day-of-Week Market Myths"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/rsi-tail-days-streaks-weekdays/"
+      "url_en": "https://guides.fundyourfreedom.in/rsi-tail-days-streaks-weekdays/"
     },
     "annualising-returns-and-volatility": {
       "title": "Annualising: Turning Days and Months into Yearly Numbers",
@@ -368,7 +368,7 @@
       "leads_to": [
         "implied-vs-realised-volatility-india-vix"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/annualising-returns-and-volatility/"
+      "url_en": "https://guides.fundyourfreedom.in/annualising-returns-and-volatility/"
     },
     "arithmetic-vs-geometric-returns": {
       "title": "Arithmetic vs Geometric Returns: Why −50% Needs +100%",
@@ -387,7 +387,7 @@
         "cost-of-missing-best-days",
         "sequence-of-returns-risk"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/arithmetic-vs-geometric-returns/"
+      "url_en": "https://guides.fundyourfreedom.in/arithmetic-vs-geometric-returns/"
     },
     "asset-allocation-before-and-after-retirement": {
       "title": "Asset Mix Before and After Retirement: Why the Blend Usually Changes",
@@ -404,7 +404,7 @@
         "Growth Assets vs Steady Assets"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/asset-allocation-before-and-after-retirement/"
+      "url_en": "https://guides.fundyourfreedom.in/asset-allocation-before-and-after-retirement/"
     },
     "aum-growth-flows-vs-markets": {
       "title": "AUM Growth: New Money vs Market Movement",
@@ -418,7 +418,7 @@
         "Organic vs Market-Driven AUM"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/aum-growth-flows-vs-markets/"
+      "url_en": "https://guides.fundyourfreedom.in/aum-growth-flows-vs-markets/"
     },
     "average-median-mode": {
       "title": "Average, Median and Mode: Which ‘Typical’ Do You Mean?",
@@ -437,7 +437,7 @@
         "reading-historical-ranges",
         "waterfall-calendar-bridges-moving-averages"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/average-median-mode/"
+      "url_en": "https://guides.fundyourfreedom.in/average-median-mode/"
     },
     "base-effects": {
       "title": "Base Effects: Why Last Year Changes This Year’s Headline",
@@ -451,7 +451,7 @@
         "Statistical Base Distortion"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/base-effects/"
+      "url_en": "https://guides.fundyourfreedom.in/base-effects/"
     },
     "bell-curve-normal-distribution": {
       "title": "The Bell Curve (Normal Distribution): Why It Matters for Market Data",
@@ -468,7 +468,7 @@
         "daily-standard-deviation-sigma",
         "implied-vs-realised-volatility-india-vix"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/bell-curve-normal-distribution/"
+      "url_en": "https://guides.fundyourfreedom.in/bell-curve-normal-distribution/"
     },
     "bond-basics": {
       "title": "Bond Basics: Face Value, Coupon, Maturity and Yield",
@@ -482,7 +482,7 @@
         "How Fixed-Income Bonds Work"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/bond-basics/"
+      "url_en": "https://guides.fundyourfreedom.in/bond-basics/"
     },
     "bond-prices-and-yields": {
       "title": "Bond Prices and Yields: Why They Move in Opposite Directions",
@@ -496,7 +496,7 @@
         "Mark-to-Market Bond Moves"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/bond-prices-and-yields/"
+      "url_en": "https://guides.fundyourfreedom.in/bond-prices-and-yields/"
     },
     "budget-and-fiscal-deficit": {
       "title": "Government Budget Basics: Revenue, Spending and the Fiscal Deficit",
@@ -512,7 +512,7 @@
       "leads_to": [
         "budgets-rbi-elections-market-behaviour"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/budget-and-fiscal-deficit/"
+      "url_en": "https://guides.fundyourfreedom.in/budget-and-fiscal-deficit/"
     },
     "coast-fire": {
       "title": "Coast: When Money Already Saved Can Do the Job on Its Own",
@@ -529,7 +529,7 @@
         "Retiring Earlier or Spending More"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/coast-fire/"
+      "url_en": "https://guides.fundyourfreedom.in/coast-fire/"
     },
     "comparing-countries": {
       "title": "Comparing Countries: Growth, Inflation and Purchasing Power",
@@ -543,7 +543,7 @@
         "Comparing Global Macro Charts"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/comparing-countries/"
+      "url_en": "https://guides.fundyourfreedom.in/comparing-countries/"
     },
     "correlation-is-not-cause": {
       "title": "Two Lines That Move Together: Correlation Is Not Cause",
@@ -557,7 +557,7 @@
         "Reading Two-Line Macro Charts"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/correlation-is-not-cause/"
+      "url_en": "https://guides.fundyourfreedom.in/correlation-is-not-cause/"
     },
     "cpi-vs-wpi": {
       "title": "CPI vs WPI: Two Inflation Numbers, Two Baskets",
@@ -571,7 +571,7 @@
         "Why CPI and WPI Diverge"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/cpi-vs-wpi/"
+      "url_en": "https://guides.fundyourfreedom.in/cpi-vs-wpi/"
     },
     "credit-spreads-explained": {
       "title": "Credit Spreads: How Corporate Bonds Are Paid for Risk",
@@ -585,7 +585,7 @@
         "Widening vs Tightening Spreads"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/credit-spreads-explained/"
+      "url_en": "https://guides.fundyourfreedom.in/credit-spreads-explained/"
     },
     "crude-oil-and-india": {
       "title": "Crude Oil and India: Import Bill, Inflation and the Rupee",
@@ -599,7 +599,7 @@
         "Crude Prices, Inflation and the Rupee"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/crude-oil-and-india/"
+      "url_en": "https://guides.fundyourfreedom.in/crude-oil-and-india/"
     },
     "current-account-explained": {
       "title": "Current Account and Balance of Payments in Plain Words",
@@ -613,7 +613,7 @@
         "Capital Account & Remittances"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/current-account-explained/"
+      "url_en": "https://guides.fundyourfreedom.in/current-account-explained/"
     },
     "data-revisions": {
       "title": "Why Numbers Change After Release: Provisional, Advance and Revised",
@@ -627,7 +627,7 @@
         "First Release vs Revised Data"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/data-revisions/"
+      "url_en": "https://guides.fundyourfreedom.in/data-revisions/"
     },
     "demat-accounts-vs-investors": {
       "title": "Demat Accounts Are Not Investors: Duplicates, Dormant Accounts and Active Users",
@@ -641,7 +641,7 @@
         "Active vs Total Demat Users"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/demat-accounts-vs-investors/"
+      "url_en": "https://guides.fundyourfreedom.in/demat-accounts-vs-investors/"
     },
     "duration-in-plain-words": {
       "title": "Duration in Plain Words: Why Longer Bonds Move More",
@@ -655,7 +655,7 @@
         "Yield Change Price Impact"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/duration-in-plain-words/"
+      "url_en": "https://guides.fundyourfreedom.in/duration-in-plain-words/"
     },
     "emergency-funds": {
       "title": "Emergency Funds: The Cushion That Sits Outside Your Retirement Plan",
@@ -671,7 +671,7 @@
         "Why Long-Term Money Should Not Be Used for Emergencies"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/emergency-funds/"
+      "url_en": "https://guides.fundyourfreedom.in/emergency-funds/"
     },
     "exchange-rates-101": {
       "title": "Exchange Rates 101: Reading a Currency Pair",
@@ -685,7 +685,7 @@
         "How Currency Exchange Rates Move"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/exchange-rates-101/"
+      "url_en": "https://guides.fundyourfreedom.in/exchange-rates-101/"
     },
     "expense-ratio-and-costs": {
       "title": "Expense Ratio and Costs: What Comes Out of Returns",
@@ -699,7 +699,7 @@
         "Direct vs Regular Cost Drag"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/expense-ratio-and-costs/"
+      "url_en": "https://guides.fundyourfreedom.in/expense-ratio-and-costs/"
     },
     "fat-tails-and-skew": {
       "title": "Fat Tails and Skew: When the Bell Curve Fails",
@@ -715,7 +715,7 @@
       "leads_to": [
         "rsi-tail-days-streaks-weekdays"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/fat-tails-and-skew/"
+      "url_en": "https://guides.fundyourfreedom.in/fat-tails-and-skew/"
     },
     "financial-year-and-quarters": {
       "title": "India’s Financial Year and Quarters",
@@ -729,7 +729,7 @@
         "Fiscal Year vs Calendar Year"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/financial-year-and-quarters/"
+      "url_en": "https://guides.fundyourfreedom.in/financial-year-and-quarters/"
     },
     "folio-kyc-demat": {
       "title": "Folio, KYC and Demat: The Three Identities of an Investor",
@@ -743,7 +743,7 @@
         "SoA vs Demat Holding"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/folio-kyc-demat/"
+      "url_en": "https://guides.fundyourfreedom.in/folio-kyc-demat/"
     },
     "folios-vs-investors": {
       "title": "Folios vs Investors: Why Folio Counts Overstate the Number of People",
@@ -757,7 +757,7 @@
         "AMFI Investor Metrics"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/folios-vs-investors/"
+      "url_en": "https://guides.fundyourfreedom.in/folios-vs-investors/"
     },
     "food-inflation-and-monsoon": {
       "title": "Food Prices and the Monsoon: Why Vegetables Move the Headline",
@@ -771,7 +771,7 @@
         "Monsoon Impact on Inflation"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/food-inflation-and-monsoon/"
+      "url_en": "https://guides.fundyourfreedom.in/food-inflation-and-monsoon/"
     },
     "forex-reserves-explained": {
       "title": "Forex Reserves: What They Are For",
@@ -785,7 +785,7 @@
         "Valuation Changes in Reserves"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/forex-reserves-explained/"
+      "url_en": "https://guides.fundyourfreedom.in/forex-reserves-explained/"
     },
     "futures-basics": {
       "title": "Futures Contracts: Lot, Expiry, Margin and Mark-to-Market",
@@ -801,7 +801,7 @@
       "leads_to": [
         "futures-hedgers-speculators-arbitrageurs"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/futures-basics/"
+      "url_en": "https://guides.fundyourfreedom.in/futures-basics/"
     },
     "g-secs-and-t-bills": {
       "title": "Government Securities and Treasury Bills",
@@ -815,7 +815,7 @@
         "Sovereign Benchmark Rates"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/g-secs-and-t-bills/"
+      "url_en": "https://guides.fundyourfreedom.in/g-secs-and-t-bills/"
     },
     "growth-vs-stock-returns": {
       "title": "Growth and Markets: Why a Strong Economy Isn’t a Stock Market Forecast",
@@ -829,7 +829,7 @@
         "Expectations Priced Into Equities"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/growth-vs-stock-returns/"
+      "url_en": "https://guides.fundyourfreedom.in/growth-vs-stock-returns/"
     },
     "gst-collections-explained": {
       "title": "GST Collections: What the Headline Number Includes",
@@ -843,7 +843,7 @@
         "Monthly Tax Revenue as Activity Proxy"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/gst-collections-explained/"
+      "url_en": "https://guides.fundyourfreedom.in/gst-collections-explained/"
     },
     "headline-vs-core-inflation": {
       "title": "Headline vs Core: What Happens When You Strip Out Food and Fuel",
@@ -857,7 +857,7 @@
         "Why Households Feel Headline CPI"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/headline-vs-core-inflation/"
+      "url_en": "https://guides.fundyourfreedom.in/headline-vs-core-inflation/"
     },
     "hedging-basics": {
       "title": "Hedging: Insurance for a Portfolio",
@@ -873,7 +873,7 @@
       "leads_to": [
         "futures-hedgers-speculators-arbitrageurs"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/hedging-basics/"
+      "url_en": "https://guides.fundyourfreedom.in/hedging-basics/"
     },
     "how-a-stock-exchange-works": {
       "title": "How a Stock Exchange Works: From Order to Settlement",
@@ -890,7 +890,7 @@
         "what-is-nifty-50",
         "reading-fii-dii-sip-flows"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/how-a-stock-exchange-works/"
+      "url_en": "https://guides.fundyourfreedom.in/how-a-stock-exchange-works/"
     },
     "how-banks-work-crr-slr": {
       "title": "How Banks Work: Deposits, Loans, CRR and SLR",
@@ -904,7 +904,7 @@
         "Bank Deposits, Credit and Liquidity"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/how-banks-work-crr-slr/"
+      "url_en": "https://guides.fundyourfreedom.in/how-banks-work-crr-slr/"
     },
     "how-to-read-a-data-tile": {
       "title": "How to Read a Data Tile: Latest, Trend and Percentile",
@@ -918,7 +918,7 @@
         "Indicator Context vs Signal"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/how-to-read-a-data-tile/"
+      "url_en": "https://guides.fundyourfreedom.in/how-to-read-a-data-tile/"
     },
     "how-to-read-a-sebi-circular": {
       "title": "How to Read a SEBI Circular: Scope, Effective Date and Who It Applies To",
@@ -932,7 +932,7 @@
         "Separating Proposals from Final Rules"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/how-to-read-a-sebi-circular/"
+      "url_en": "https://guides.fundyourfreedom.in/how-to-read-a-sebi-circular/"
     },
     "how-to-read-amfi-monthly-release": {
       "title": "How to Read an AMFI Monthly Release",
@@ -946,7 +946,7 @@
         "Mapping AMFI PDFs to Dashboard Tiles"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/how-to-read-amfi-monthly-release/"
+      "url_en": "https://guides.fundyourfreedom.in/how-to-read-amfi-monthly-release/"
     },
     "how-to-read-rbi-policy-statement": {
       "title": "How to Read an RBI Policy Statement",
@@ -960,7 +960,7 @@
         "What Matters in Bi-Monthly Policy"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/how-to-read-rbi-policy-statement/"
+      "url_en": "https://guides.fundyourfreedom.in/how-to-read-rbi-policy-statement/"
     },
     "iip-and-core-sector": {
       "title": "IIP and Core Sector: What Factory Output Covers (and Doesn’t)",
@@ -974,7 +974,7 @@
         "Factory Output Indicators"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/iip-and-core-sector/"
+      "url_en": "https://guides.fundyourfreedom.in/iip-and-core-sector/"
     },
     "index-numbers-and-base-years": {
       "title": "Index Numbers and Base Years: What Changed When India Reset Its Data in 2026",
@@ -988,7 +988,7 @@
         "Handling Series Breaks in History"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/index-numbers-and-base-years/"
+      "url_en": "https://guides.fundyourfreedom.in/index-numbers-and-base-years/"
     },
     "inflation-rates-growth-dials": {
       "title": "Inflation, Rates and Growth: How the Three Dials Interact",
@@ -1002,7 +1002,7 @@
         "Reading Economy Dials Together"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/inflation-rates-growth-dials/"
+      "url_en": "https://guides.fundyourfreedom.in/inflation-rates-growth-dials/"
     },
     "lakh-crore-million-billion": {
       "title": "Lakh, Crore, Million and Billion: Reading Big Numbers",
@@ -1016,7 +1016,7 @@
         "Reading Economic Big Numbers"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/lakh-crore-million-billion/"
+      "url_en": "https://guides.fundyourfreedom.in/lakh-crore-million-billion/"
     },
     "leverage-and-margin": {
       "title": "Leverage and Margin: Why Small Deposits Create Big Exposure",
@@ -1032,7 +1032,7 @@
       "leads_to": [
         "futures-hedgers-speculators-arbitrageurs"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/leverage-and-margin/"
+      "url_en": "https://guides.fundyourfreedom.in/leverage-and-margin/"
     },
     "longevity-and-life-expectancy": {
       "title": "Living Longer Than Planned: Choosing the Age Your Plan Runs To",
@@ -1048,7 +1048,7 @@
         "Longevity Risk"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/longevity-and-life-expectancy/"
+      "url_en": "https://guides.fundyourfreedom.in/longevity-and-life-expectancy/"
     },
     "macro-data-and-long-term-plans": {
       "title": "Macro Data and a Long-Term Plan: What Deserves Attention and What Is Noise",
@@ -1062,7 +1062,7 @@
         "Staying Grounded During Data Cycles"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/macro-data-and-long-term-plans/"
+      "url_en": "https://guides.fundyourfreedom.in/macro-data-and-long-term-plans/"
     },
     "market-participants": {
       "title": "Who Is in the Market: Retail, Institutions, FPIs and DIIs",
@@ -1079,7 +1079,7 @@
         "futures-hedgers-speculators-arbitrageurs",
         "reading-fii-dii-sip-flows"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/market-participants/"
+      "url_en": "https://guides.fundyourfreedom.in/market-participants/"
     },
     "mf-aum-to-gdp": {
       "title": "Industry Size in Context: MF AUM Relative to GDP",
@@ -1093,7 +1093,7 @@
         "Financialisation of Household Savings"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/mf-aum-to-gdp/"
+      "url_en": "https://guides.fundyourfreedom.in/mf-aum-to-gdp/"
     },
     "money-market-instruments": {
       "title": "Money Market Instruments: T-Bills, CPs, CDs and Repos",
@@ -1107,7 +1107,7 @@
         "Short-Term Debt Instruments"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/money-market-instruments/"
+      "url_en": "https://guides.fundyourfreedom.in/money-market-instruments/"
     },
     "nominal-vs-real": {
       "title": "Nominal vs Real: Taking Inflation Out of the Number",
@@ -1121,7 +1121,7 @@
         "Deflating Rupee Figures"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/nominal-vs-real/"
+      "url_en": "https://guides.fundyourfreedom.in/nominal-vs-real/"
     },
     "options-basics": {
       "title": "Options Basics: Calls, Puts, Premium and Strike",
@@ -1137,7 +1137,7 @@
       "leads_to": [
         "implied-vs-realised-volatility-india-vix"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/options-basics/"
+      "url_en": "https://guides.fundyourfreedom.in/options-basics/"
     },
     "passive-funds-and-etfs": {
       "title": "Passive Funds and ETFs: Tracking an Index",
@@ -1151,7 +1151,7 @@
         "Low-Cost Passive Investing"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/passive-funds-and-etfs/"
+      "url_en": "https://guides.fundyourfreedom.in/passive-funds-and-etfs/"
     },
     "percent-percentage-points-basis-points": {
       "title": "Percentages, Percentage Points and Basis Points",
@@ -1169,7 +1169,7 @@
         "direction-vs-width-market-temperament",
         "real-returns-inflation"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/percent-percentage-points-basis-points/"
+      "url_en": "https://guides.fundyourfreedom.in/percent-percentage-points-basis-points/"
     },
     "percentiles-quartiles-ranges": {
       "title": "Percentiles, Quartiles and Ranges",
@@ -1187,7 +1187,7 @@
         "reading-historical-ranges",
         "budgets-rbi-elections-market-behaviour"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/percentiles-quartiles-ranges/"
+      "url_en": "https://guides.fundyourfreedom.in/percentiles-quartiles-ranges/"
     },
     "personal-inflation-vs-cpi": {
       "title": "Your Inflation vs the CPI: Why the Headline Never Matches Your Household",
@@ -1201,7 +1201,7 @@
         "Why Your Inflation Beats Headline CPI"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/personal-inflation-vs-cpi/"
+      "url_en": "https://guides.fundyourfreedom.in/personal-inflation-vs-cpi/"
     },
     "planning-for-lumpsum-goals": {
       "title": "Planning for One-Time Goals: Costs That Arrive After You Stop Working",
@@ -1218,7 +1218,7 @@
         "Present Value of a One-Time Expense"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/planning-for-lumpsum-goals/"
+      "url_en": "https://guides.fundyourfreedom.in/planning-for-lumpsum-goals/"
     },
     "primary-vs-secondary-sources": {
       "title": "Where the Numbers Come From: Primary vs Secondary Sources",
@@ -1232,7 +1232,7 @@
         "Data Attribution & Credibility"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/primary-vs-secondary-sources/"
+      "url_en": "https://guides.fundyourfreedom.in/primary-vs-secondary-sources/"
     },
     "probability-plain-words": {
       "title": "Probability in Plain Words: Odds, Frequency and ‘One in Twenty’",
@@ -1251,7 +1251,7 @@
         "reading-historical-ranges",
         "rsi-tail-days-streaks-weekdays"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/probability-plain-words/"
+      "url_en": "https://guides.fundyourfreedom.in/probability-plain-words/"
     },
     "rate-cycles-and-stance": {
       "title": "Rate Cycles and Stance: Hikes, Cuts, Pauses and What ‘Neutral’ Means",
@@ -1265,7 +1265,7 @@
         "Reading MPC Vote Splits"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/rate-cycles-and-stance/"
+      "url_en": "https://guides.fundyourfreedom.in/rate-cycles-and-stance/"
     },
     "rates-and-debt-funds": {
       "title": "How Rate Changes Reach Debt Mutual Funds: Accrual, Duration and Price",
@@ -1279,7 +1279,7 @@
         "Debt Fund NAV Sensitivity"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/rates-and-debt-funds/"
+      "url_en": "https://guides.fundyourfreedom.in/rates-and-debt-funds/"
     },
     "rbi-inflation-target": {
       "title": "The Inflation Target: What the RBI Is Aiming For",
@@ -1293,7 +1293,7 @@
         "RBI MPC Mandate"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/rbi-inflation-target/"
+      "url_en": "https://guides.fundyourfreedom.in/rbi-inflation-target/"
     },
     "reading-category-flows": {
       "title": "Reading Category Flows: Gross, Net and What Each Category Counts",
@@ -1307,7 +1307,7 @@
         "Why Category Flows Are Not Signals"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/reading-category-flows/"
+      "url_en": "https://guides.fundyourfreedom.in/reading-category-flows/"
     },
     "reading-charts-axes-scales": {
       "title": "Reading a Chart: Axes, Scales and Time Windows",
@@ -1323,7 +1323,7 @@
       "leads_to": [
         "waterfall-calendar-bridges-moving-averages"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/reading-charts-axes-scales/"
+      "url_en": "https://guides.fundyourfreedom.in/reading-charts-axes-scales/"
     },
     "reading-gdp-growth": {
       "title": "How to Read GDP: Real vs Nominal, GVA and Growth Rates",
@@ -1337,7 +1337,7 @@
         "Quarterly vs Annual GDP Prints"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/reading-gdp-growth/"
+      "url_en": "https://guides.fundyourfreedom.in/reading-gdp-growth/"
     },
     "reading-outlooks-and-forecasts": {
       "title": "Forecasts vs Data: How to Read an Outlook Report or Investor Presentation",
@@ -1351,7 +1351,7 @@
         "Questioning Consensus Forecasts"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/reading-outlooks-and-forecasts/"
+      "url_en": "https://guides.fundyourfreedom.in/reading-outlooks-and-forecasts/"
     },
     "real-interest-rates": {
       "title": "Real Interest Rates: Rates After Inflation",
@@ -1365,7 +1365,7 @@
         "Real Return on Fixed Deposits"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/real-interest-rates/"
+      "url_en": "https://guides.fundyourfreedom.in/real-interest-rates/"
     },
     "release-calendar-explained": {
       "title": "Why Data Arrives When It Does: Reading the Release Calendar",
@@ -1379,7 +1379,7 @@
         "Using Macro Calendars Calmly"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/release-calendar-explained/"
+      "url_en": "https://guides.fundyourfreedom.in/release-calendar-explained/"
     },
     "repo-rate-explained": {
       "title": "The Repo Rate: What It Is and How It Reaches Loans and Deposits",
@@ -1393,7 +1393,7 @@
         "External Benchmark Linked Rates (EBLR)"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/repo-rate-explained/"
+      "url_en": "https://guides.fundyourfreedom.in/repo-rate-explained/"
     },
     "retirement-corpus-and-withdrawal-phase": {
       "title": "Retirement Corpus and the Withdrawal Phase: How a Pot of Money Is Drawn Down",
@@ -1415,7 +1415,7 @@
         "longevity-and-life-expectancy",
         "sequence-of-returns-risk"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/retirement-corpus-and-withdrawal-phase/"
+      "url_en": "https://guides.fundyourfreedom.in/retirement-corpus-and-withdrawal-phase/"
     },
     "risk-volatility-and-loss": {
       "title": "Risk, Volatility and Loss Are Different Things",
@@ -1436,7 +1436,7 @@
         "emergency-funds",
         "sequence-of-returns-risk"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/risk-volatility-and-loss/"
+      "url_en": "https://guides.fundyourfreedom.in/risk-volatility-and-loss/"
     },
     "samples-windows-overlap": {
       "title": "Samples, Windows and Overlap: How Much History Is Enough?",
@@ -1455,7 +1455,7 @@
         "reading-historical-ranges",
         "rsi-tail-days-streaks-weekdays"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/samples-windows-overlap/"
+      "url_en": "https://guides.fundyourfreedom.in/samples-windows-overlap/"
     },
     "seasonality-in-data": {
       "title": "Seasonality: Why Some Months Always Look Strong or Weak",
@@ -1469,7 +1469,7 @@
         "Comparing Like-for-Like Months"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/seasonality-in-data/"
+      "url_en": "https://guides.fundyourfreedom.in/seasonality-in-data/"
     },
     "sebi-mf-categories": {
       "title": "SEBI’s Mutual Fund Categories",
@@ -1483,7 +1483,7 @@
         "Large, Mid and Small Cap Definitions"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/sebi-mf-categories/"
+      "url_en": "https://guides.fundyourfreedom.in/sebi-mf-categories/"
     },
     "sequence-of-returns-risk": {
       "title": "Sequence-of-Returns Risk: Why the Order of Returns Matters When You Withdraw",
@@ -1501,7 +1501,7 @@
         "Average Return vs Actual Journey"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/sequence-of-returns-risk/"
+      "url_en": "https://guides.fundyourfreedom.in/sequence-of-returns-risk/"
     },
     "short-selling-basics": {
       "title": "Short Selling and Going Short",
@@ -1515,7 +1515,7 @@
         "Short Squeeze Risk"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/short-selling-basics/"
+      "url_en": "https://guides.fundyourfreedom.in/short-selling-basics/"
     },
     "simple-vs-compound-interest": {
       "title": "Simple vs Compound Interest",
@@ -1533,7 +1533,7 @@
         "price-index-vs-tri-dividend-yield",
         "step-up-sips"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/simple-vs-compound-interest/"
+      "url_en": "https://guides.fundyourfreedom.in/simple-vs-compound-interest/"
     },
     "sip-mechanics": {
       "title": "SIP Mechanics: Rupee-Cost Averaging and Cash-Flow Timing",
@@ -1551,7 +1551,7 @@
         "reading-fii-dii-sip-flows",
         "step-up-sips"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/sip-mechanics/"
+      "url_en": "https://guides.fundyourfreedom.in/sip-mechanics/"
     },
     "sip-numbers-explained": {
       "title": "The Four ‘SIP Numbers’: Contributions, Accounts, Registrations and SIP AUM",
@@ -1565,7 +1565,7 @@
         "Decoding AMFI SIP Headlines"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/sip-numbers-explained/"
+      "url_en": "https://guides.fundyourfreedom.in/sip-numbers-explained/"
     },
     "sip-registrations-and-stoppages": {
       "title": "SIP Registrations and Stoppages: Reading the Churn Behind the Headline",
@@ -1579,7 +1579,7 @@
         "SIP Churn in Mutual Funds"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/sip-registrations-and-stoppages/"
+      "url_en": "https://guides.fundyourfreedom.in/sip-registrations-and-stoppages/"
     },
     "spread-and-standard-deviation": {
       "title": "Spread and Standard Deviation: How Much Numbers Vary",
@@ -1596,7 +1596,7 @@
         "daily-standard-deviation-sigma",
         "direction-vs-width-market-temperament"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/spread-and-standard-deviation/"
+      "url_en": "https://guides.fundyourfreedom.in/spread-and-standard-deviation/"
     },
     "step-up-sips": {
       "title": "Step-Up SIPs: Raising the Instalment as Income Rises",
@@ -1613,7 +1613,7 @@
         "Percentage vs Fixed Amount Step-Up"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/step-up-sips/"
+      "url_en": "https://guides.fundyourfreedom.in/step-up-sips/"
     },
     "system-liquidity-explained": {
       "title": "System Liquidity: Why Surplus and Deficit Matter",
@@ -1627,7 +1627,7 @@
         "Liquidity Impact on Short-Term Yields"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/system-liquidity-explained/"
+      "url_en": "https://guides.fundyourfreedom.in/system-liquidity-explained/"
     },
     "time-value-of-money": {
       "title": "Time Value of Money: Present and Future Value",
@@ -1648,7 +1648,7 @@
         "planning-for-lumpsum-goals",
         "retirement-corpus-and-withdrawal-phase"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/time-value-of-money/"
+      "url_en": "https://guides.fundyourfreedom.in/time-value-of-money/"
     },
     "trade-basics": {
       "title": "Trade Basics: Exports, Imports and Deficits",
@@ -1662,7 +1662,7 @@
         "Merchandise vs Services Trade"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/trade-basics/"
+      "url_en": "https://guides.fundyourfreedom.in/trade-basics/"
     },
     "us-yields-and-the-dollar": {
       "title": "US Yields and the Dollar: Two Global Dials",
@@ -1676,7 +1676,7 @@
         "Emerging Market Financial Conditions"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/us-yields-and-the-dollar/"
+      "url_en": "https://guides.fundyourfreedom.in/us-yields-and-the-dollar/"
     },
     "what-is-a-mutual-fund-nav": {
       "title": "What a Mutual Fund Is: Units, NAV and the Structure",
@@ -1690,7 +1690,7 @@
         "AMC, Trustee and Custodian Structure"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/what-is-a-mutual-fund-nav/"
+      "url_en": "https://guides.fundyourfreedom.in/what-is-a-mutual-fund-nav/"
     },
     "what-is-inflation": {
       "title": "What Inflation Is: Purchasing Power in Plain Words",
@@ -1708,7 +1708,7 @@
         "planning-for-lumpsum-goals",
         "retirement-corpus-and-withdrawal-phase"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/what-is-inflation/"
+      "url_en": "https://guides.fundyourfreedom.in/what-is-inflation/"
     },
     "what-the-rbi-does": {
       "title": "What a Central Bank Does: The RBI in Plain Words",
@@ -1724,7 +1724,7 @@
       "leads_to": [
         "budgets-rbi-elections-market-behaviour"
       ],
-      "url_en": "https://markets.fundyourfreedom.in/guides/what-the-rbi-does/"
+      "url_en": "https://guides.fundyourfreedom.in/what-the-rbi-does/"
     },
     "who-regulates-what": {
       "title": "Who Regulates What: SEBI, RBI, AMFI, IRDAI and PFRDA",
@@ -1738,7 +1738,7 @@
         "Acts vs Circulars vs Guidelines"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/who-regulates-what/"
+      "url_en": "https://guides.fundyourfreedom.in/who-regulates-what/"
     },
     "why-india-watches-the-fed": {
       "title": "Why India Watches the US Fed",
@@ -1752,7 +1752,7 @@
         "Global Liquidity Spillovers"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/why-india-watches-the-fed/"
+      "url_en": "https://guides.fundyourfreedom.in/why-india-watches-the-fed/"
     },
     "why-the-rupee-moves": {
       "title": "Why the Rupee Moves: Dollar Demand, Oil, Flows and the RBI",
@@ -1766,7 +1766,7 @@
         "Capital Flows and Rupee Volatility"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/why-the-rupee-moves/"
+      "url_en": "https://guides.fundyourfreedom.in/why-the-rupee-moves/"
     },
     "yield-curve-explained": {
       "title": "The Yield Curve: Shape, Slope and the 10-Year Minus 1-Year Gap",
@@ -1780,7 +1780,7 @@
         "Term Structure of Interest Rates"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/yield-curve-explained/"
+      "url_en": "https://guides.fundyourfreedom.in/yield-curve-explained/"
     },
     "yoy-vs-mom": {
       "title": "Year-on-Year vs Month-on-Month: Two Ways to Compare",
@@ -1794,7 +1794,7 @@
         "Comparing Annual vs Monthly Prints"
       ],
       "leads_to": [],
-      "url_en": "https://markets.fundyourfreedom.in/guides/yoy-vs-mom/"
+      "url_en": "https://guides.fundyourfreedom.in/yoy-vs-mom/"
     }
   }
 }

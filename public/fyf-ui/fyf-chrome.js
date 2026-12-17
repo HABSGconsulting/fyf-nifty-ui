@@ -15,6 +15,7 @@
 
   var navItems = [
     { id: "main", label: "Home", url: "https://fundyourfreedom.in/" },
+    { id: "guides", label: "Guides", url: "https://guides.fundyourfreedom.in/" },
     { id: "learn", label: "Learn", url: "https://learn.fundyourfreedom.in/" },
     { id: "storybooks", label: "Storybooks", url: "https://storybooks.fundyourfreedom.in/" },
     { id: "tools", label: "Math & Tools", url: "https://math.fundyourfreedom.in/" },
@@ -52,6 +53,7 @@
             '<span>Fund Your Freedom<span class="fyf-brand-sub" style="color:#9ee6da">Win Back Your Tomorrows.</span></span>' +
           '</a>' +
           '<div style="display:flex;gap:16px;flex-wrap:wrap;font-weight:600">' +
+            '<a href="https://guides.fundyourfreedom.in/">Guides</a>' +
             '<a href="https://fundyourfreedom.in/legal/disclosures/">Disclosures</a>' +
             '<a href="https://fundyourfreedom.in/legal/disclaimer/">Disclaimer</a>' +
             '<a href="https://fundyourfreedom.in/legal/grievance/">Grievance Redressal</a>' +

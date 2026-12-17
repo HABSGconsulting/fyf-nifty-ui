@@ -78,8 +78,9 @@ class Hindi(unittest.TestCase):
     def test_hindi_page_links_hindi_guides_and_has_no_english_prose(self):
         body = be.render(self.reg, be.guide_titles("hi"), self.hi, "hi")
         self.assertEqual(body.count('class="econ-card"'), len(self.reg["indicators"]))
-        self.assertIn('/hi/guides/', body)
+        self.assertIn('https://guides.fundyourfreedom.in/hi/', body)
         self.assertNotIn('href="/guides/', body)
+        self.assertNotIn('/hi/guides/', body)
         for phrase in ("Education, not advice", "Read the guide", "How to read this tile", "Watch for"):
             self.assertNotIn(phrase, body)
 
@@ -230,7 +231,7 @@ class TestLinks(unittest.TestCase):
                 self.assertIn(k, cfg[lang]["labels"])
             for k in cfg["en"]["ui"]:
                 self.assertIn(k, cfg[lang]["ui"])
-        be.links_text("en", be.guide_titles("en"), "/guides/")
+        be.links_text("en", be.guide_titles("en"), "https://guides.fundyourfreedom.in/")
 
     def test_no_forbidden_words_in_section_text(self):
         import economy_links as el
