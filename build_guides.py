@@ -765,7 +765,29 @@ def main():
         encoding="utf-8",
     )
 
-    print(f"Compiled Economy shells, Methodology, {len(GLOSSARY_TERMS)} glossary terms, JSON exports, and Cloudflare 301 _redirects.")
+    sitemap_urls = [
+        "https://markets.fundyourfreedom.in/",
+        "https://markets.fundyourfreedom.in/economy/",
+        "https://markets.fundyourfreedom.in/hi/economy/",
+        "https://markets.fundyourfreedom.in/debt/",
+        "https://markets.fundyourfreedom.in/methodology/",
+        "https://markets.fundyourfreedom.in/hi/methodology/",
+        "https://markets.fundyourfreedom.in/glossary/",
+        "https://markets.fundyourfreedom.in/hi/glossary/",
+    ]
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"  <url><loc>{html.escape(u)}</loc></url>\n" for u in sitemap_urls)
+        + "</urlset>\n"
+    )
+    (PUBLIC_DIR / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+    (PUBLIC_DIR / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\n\nSitemap: https://markets.fundyourfreedom.in/sitemap.xml\n",
+        encoding="utf-8",
+    )
+
+    print(f"Compiled Economy shells, Methodology, {len(GLOSSARY_TERMS)} glossary terms, JSON exports, sitemap.xml, robots.txt, and Cloudflare 301 _redirects.")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://markets.fundyourfreedom.in/</loc>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://markets.fundyourfreedom.in/</loc></url>
+  <url><loc>https://markets.fundyourfreedom.in/economy/</loc></url>
+  <url><loc>https://markets.fundyourfreedom.in/hi/economy/</loc></url>
+  <url><loc>https://markets.fundyourfreedom.in/debt/</loc></url>
+  <url><loc>https://markets.fundyourfreedom.in/methodology/</loc></url>
+  <url><loc>https://markets.fundyourfreedom.in/hi/methodology/</loc></url>
+  <url><loc>https://markets.fundyourfreedom.in/glossary/</loc></url>
+  <url><loc>https://markets.fundyourfreedom.in/hi/glossary/</loc></url>
 </urlset>
