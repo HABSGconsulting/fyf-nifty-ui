@@ -66,3 +66,27 @@ def test_economy_policy_box_has_a_cue():
     page = read("economy", "index.html")
     assert 'data-sec="policy"' in page
     assert '"policy": {"title"' in page
+
+
+def test_sitemap_and_robots_txt():
+    import xml.etree.ElementTree as ET
+    robots = read("robots.txt")
+    assert "Sitemap: https://markets.fundyourfreedom.in/sitemap.xml" in robots
+    root = ET.fromstring(read("sitemap.xml"))
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    locs = [el.text for el in root.findall("s:url/s:loc", ns)]
+    assert locs == [
+        "https://markets.fundyourfreedom.in/",
+        "https://markets.fundyourfreedom.in/economy/",
+        "https://markets.fundyourfreedom.in/hi/economy/",
+        "https://markets.fundyourfreedom.in/debt/",
+        "https://markets.fundyourfreedom.in/methodology/",
+        "https://markets.fundyourfreedom.in/hi/methodology/",
+        "https://markets.fundyourfreedom.in/glossary/",
+        "https://markets.fundyourfreedom.in/hi/glossary/",
+    ]
+    for u in locs:
+        assert "/guides/" not in u
+        rel = u.removeprefix("https://markets.fundyourfreedom.in/").strip("/")
+        target = os.path.join(PUB, rel, "index.html") if rel else os.path.join(PUB, "index.html")
+        assert os.path.isfile(target), f"Missing 200-OK HTML file for sitemap URL {u}"
