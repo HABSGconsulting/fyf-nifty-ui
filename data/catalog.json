@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-18T21:25Z",
+ "generated": "2026-12-19T09:28Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -71,10 +71,10 @@
    "source": "Yahoo Finance",
    "unit": "INR per USD",
    "present": true,
-   "bytes": 209606,
+   "bytes": 209652,
    "first": "2007-09-17",
-   "last": "2026-12-18",
-   "rows": 4994
+   "last": "2026-12-19",
+   "rows": 4995
   },
   {
    "id": "macro.brent",
@@ -85,7 +85,7 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 200721,
+   "bytes": 200720,
    "first": "2007-09-17",
    "last": "2026-12-18",
    "rows": 4795
@@ -113,7 +113,7 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186298,
+   "bytes": 186294,
    "first": "2007-09-17",
    "last": "2026-12-18",
    "rows": 4848
@@ -126,7 +126,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219304,
+   "bytes": 219307,
    "first": "2007-09-17",
    "last": "2026-12-18",
    "rows": 4847
@@ -152,7 +152,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 172993,
+   "bytes": 172986,
    "first": "2008-03-03",
    "last": "2026-12-18",
    "rows": 4605
@@ -165,7 +165,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 270997,
+   "bytes": 271002,
    "first": "2007-09-17",
    "last": "2026-12-18",
    "rows": 4724
@@ -266,7 +266,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 243474,
+   "bytes": 243479,
    "first": "2007-09-26",
    "last": "2026-12-18",
    "rows": 4690
