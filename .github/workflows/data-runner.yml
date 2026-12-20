@@ -237,8 +237,8 @@ jobs:
           done
           echo "Could not push after 3 attempts"; exit 1
 
-      - name: Market booklet PDF (non-critical; end-of-day run only)
-        if: ${{ always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '0 15 * * 1-5') }}
+      - name: Market booklet PDF (non-critical; backup and late evening runs, so a failed build is retried the same night)
+        if: ${{ always() && (github.event_name == 'workflow_dispatch' || github.event.schedule == '17 15 * * 1-5' || github.event.schedule == '47 17 * * 1-5') }}
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}

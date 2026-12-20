@@ -1,45 +1,53 @@
-/* Fund Your Freedom: sign-in gate for downloads.
-   Today there is no sign-in yet, so FYF.auth.user() is always null and a gated button shows the "sign in" note.
-   When the login is built (Clerk, see docs/FYF_LOGIN_AND_REPORTS.md), only user() and signIn() change here.
-   The PDF itself is served by /api/pdf/<name>, which must check the session on the server; this file is not protection. */
+/* Fund Your Freedom: the PDF buttons on the markets and economy pages.
+   Each button carries data-pdf="<name>" (market, weekly, economy). A tap opens /pdf/<file>, which public/_redirects
+   (written by build_guides.py) sends to the newest report on the repository's booklet-latest release.
+
+   Sign-in is not handled here. The shared header (fyf-main /fyf-ui/header.js) moves these buttons into the header and
+   marks them data-fyf-gate="pdf"; the shared sign-in script from accounts.fundyourfreedom.in then checks the visitor
+   in the capture phase, before this listener runs. Signed out, it stops the tap and opens its pop-up; once signed
+   in, it taps the button again and this listener opens the file. If that script is not on the page, the PDFs open
+   directly. This file never sets window.FYF.auth, which belongs to the shared sign-in script.
+
+   The old version sent the browser to /pdf names that did not exist, so Cloudflare Pages answered with the
+   terminal's own HTML page and that page was saved instead of the PDF. */
 (function () {
   "use strict";
-  var FYF = (window.FYF = window.FYF || {});
-  var PDF_ROUTE = "/api/pdf/";           // server function, to be built with the login
-  var TEXT = {
-    en: { h: "Sign in to download", p: "The PDF reports are free for signed-in members. Sign-in is opening soon.", b: "Close" },
-    hi: { h: "डाउनलोड के लिए साइन इन करें", p: "PDF रिपोर्ट साइन इन किए हुए सदस्यों के लिए निःशुल्क हैं। साइन इन जल्द शुरू होगा।", b: "बंद करें" }
+  var FILES = {
+    market: "fyf-market-booklet.pdf",
+    weekly: "fyf-weekly-review.pdf",
+    economy: "fyf-economy-report.pdf"
   };
-  function lang() { return (document.documentElement.lang || "en").slice(0, 2) === "hi" ? "hi" : "en"; }
+  var FYF = (window.FYF = window.FYF || {});
 
-  function note() {
-    var t = TEXT[lang()], old = document.getElementById("fyfAuthNote");
-    if (old) old.remove();
-    var d = document.createElement("div");
-    d.id = "fyfAuthNote"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true");
-    d.style.cssText = "position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.45);padding:16px";
-    d.innerHTML = '<div style="background:var(--fyf-card,#fff);color:var(--fyf-ink,#111);max-width:380px;width:100%;border-radius:14px;padding:22px;box-shadow:0 10px 40px rgba(0,0,0,.3);font-family:var(--fyf-sans,system-ui)">' +
-      '<h3 style="margin:0 0 8px;font-size:18px"></h3><p style="margin:0 0 16px;line-height:1.5"></p>' +
-      '<button type="button" style="padding:9px 16px;border-radius:9px;border:1px solid var(--fyf-line,#ccc);background:var(--fyf-soft,#f3f3f3);color:inherit;font-weight:600;cursor:pointer"></button></div>';
-    d.querySelector("h3").textContent = t.h; d.querySelector("p").textContent = t.p; d.querySelector("button").textContent = t.b;
-    function close() { d.remove(); document.removeEventListener("keydown", esc); }
-    function esc(e) { if (e.key === "Escape") close(); }
-    d.addEventListener("click", function (e) { if (e.target === d || e.target.tagName === "BUTTON") close(); });
-    document.addEventListener("keydown", esc);
-    document.body.appendChild(d);
-    d.querySelector("button").focus();
+  function url(name) { var f = FILES[name]; return f ? "/pdf/" + f : ""; }
+
+  function open(name) {
+    var u = url(name);
+    if (!u) return false;
+    var a = document.createElement("a");
+    a.href = u; a.setAttribute("download", FILES[name]); a.rel = "noopener";
+    a.setAttribute("data-fyf-pass", "1");            // already checked: the shared sign-in lets it through
+    a.style.display = "none";
+    document.body.appendChild(a); a.click(); a.remove();
+    return true;
   }
 
-  FYF.auth = {
-    user: function () { return null; },                       // replaced when the login is wired
-    requireLogin: function (action) { if (FYF.auth.user()) return action(); note(); },
-    download: function (name) { FYF.auth.requireLogin(function () { window.location.href = PDF_ROUTE + encodeURIComponent(name); }); }
-  };
+  // Tell the shared sign-in which file each button gives, so "My account" lists the real file name.
+  function mark() {
+    var els = document.querySelectorAll("[data-pdf]");
+    for (var i = 0; i < els.length; i++) {
+      var u = url(els[i].getAttribute("data-pdf"));
+      if (u && !els[i].hasAttribute("data-fyf-file")) els[i].setAttribute("data-fyf-file", location.origin + u);
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mark); else mark();
+
+  FYF.pdf = { files: FILES, url: url, open: open };
 
   document.addEventListener("click", function (ev) {
     var el = ev.target.closest && ev.target.closest("[data-pdf]");
-    if (!el) return;
+    if (!el || !url(el.getAttribute("data-pdf"))) return;
     ev.preventDefault();
-    FYF.auth.download(el.getAttribute("data-pdf"));
+    open(el.getAttribute("data-pdf"));
   });
 })();
