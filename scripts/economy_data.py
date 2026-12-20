@@ -333,9 +333,32 @@ def cpi_series(ind):
                 series[f"{r['year']}-{r['month']}"] = float(r["inflation"])
             except ValueError:
                 pass
+    series.update(cpi2024_months(f))                           # base-2024 series from the MoSPI API, January 2026 onward
     ex = extracted_rows(ind.get("_id", ""))
-    series.update({k: v[0] for k, v in ex.items()})
+    series.update({k: v[0] for k, v in ex.items()})            # press-release figures win where both exist (same numbers, release rounding)
     return series
+
+
+def cpi2024_months(feed):
+    """Year-on-year % from data/economy/cpi2024_allindia.csv (official MoSPI API, base 2024) for the months the headline
+    series has used this base, i.e. January 2026 onward. Without this the card depended only on the AI reader."""
+    want = feed.get("cpi2024")
+    path = os.path.join(ROOT, "data", "economy", "cpi2024_allindia.csv")
+    if not want or not os.path.isfile(path):
+        return {}
+    out = {}
+    with open(path, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r["division"] != want.get("division") or r["group"] != want.get("group", ""):
+                continue
+            k = f"{r['year']}-{r['month']}"
+            if k < "2026-01":
+                continue
+            try:
+                out[k] = float(r["inflation"])
+            except (TypeError, ValueError):
+                pass
+    return out
 
 
 def cpi_entry(ind, today):
@@ -346,6 +369,8 @@ def cpi_entry(ind, today):
     e = monthly_entry(sorted(series.items()), ind, today)
     if e and ex and max(ex) >= max(series):
         e["source_url"] = ex[max(ex)][1]
+    elif e:
+        e["source_url"] = "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi"
     return e
 
 
@@ -387,6 +412,29 @@ def real_repo_entry(ind, today, reg):
     return e
 
 
+def wpi2022_yoy():
+    """Year-on-year % of the all-commodities WPI on base 2022-23 (data/economy/wpi2022_headline.csv, MoSPI API).
+    Both months of each pair come from the same base, so the two series are never mixed."""
+    path = os.path.join(ROOT, "data", "economy", "wpi2022_headline.csv")
+    if not os.path.isfile(path):
+        return {}
+    idx = {}
+    with open(path, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r["group"] or r["majorgroup"].strip().lower() not in ("wholesale price index", "all commodities", "wpi"):
+                continue
+            try:
+                idx[f"{r['year']}-{r['month']}"] = float(r["index"])
+            except ValueError:
+                pass
+    out = {}
+    for k, v in idx.items():
+        base = idx.get(f"{int(k[:4]) - 1}-{k[5:]}")
+        if base:
+            out[k] = (v / base - 1) * 100
+    return out
+
+
 def wpi_entry(ind, today):
     path = os.path.join(ROOT, "data", "economy", "wpi_headline.csv")
     if not os.path.isfile(path):
@@ -406,6 +454,8 @@ def wpi_entry(ind, today):
             yoy.append((k, (v / base - 1) * 100))
     ex = extracted_rows(ind.get("_id", ""))
     series = dict(yoy)
+    for k, v in wpi2022_yoy().items():                           # new base 2022-23: only for months the old base does not cover
+        series.setdefault(k, v)
     series.update({k: v[0] for k, v in ex.items()})
     e = monthly_entry(sorted(series.items()), ind, today)
     if e and ex and max(ex) >= max(series):

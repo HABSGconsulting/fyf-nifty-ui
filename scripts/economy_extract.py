@@ -548,6 +548,7 @@ def main(argv=None):
         print("model check skipped:", type(e).__name__)
     s = requests.Session(); s.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"})
     rows = []
+    credit_warned = False
     if "--discover" in a:
         return run_discover(ids, key, models, s, dry)
     if "--latest" in a:                                        # monthly update on the free keys: saved pages, patterns and index links
@@ -563,7 +564,12 @@ def main(argv=None):
             print(f"{i}: already have {h}, nothing newer expected yet"); continue
         model, text, raw = ask(models, key, PROMPT.format(today=date.today().isoformat(), what=t["what"], unit=t["unit"], expected=months_back(date.today(), t.get("lag", 1)), oldest=months_back(date.today(), t.get("lag", 1) + 1)))
         if not model:
-            print(f"{i}: no answer ({text[:200]})"); continue
+            print(f"{i}: no answer ({text[:200]})")
+            if "402" in text[:40] and not credit_warned:
+                credit_warned = True
+                print("::warning::Gemini paid key (GEMINI_API_KEY_DATA) has no prepaid credit left; the AI reader is off until it is topped up. "
+                      "CPI and WPI still update from MoSPI's own data.")
+            continue
         item = parse_model_json(text)
         print(f"{i}: model={model} answer={json.dumps(item, ensure_ascii=False)[:420] if item else text[:200]!r}")
         if not item or item.get("value") is None:

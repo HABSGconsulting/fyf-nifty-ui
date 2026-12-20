@@ -141,7 +141,8 @@
    ],
    "feed": {
     "kind": "mospi_cpi",
-    "group": "General"
+    "group": "General",
+    "cpi2024": {"division": "CPI (General)", "group": ""}
    },
    "mechanism": "Each month the statistics office prices a fixed basket of goods and services and compares its cost with the same month a year earlier. Because the comparison is with last year, a price jump or fall twelve months ago changes today's figure even if prices were flat since.",
    "prompt": "When the headline number changes, do you check whether prices moved this month, or whether last year's base moved?"
@@ -187,7 +188,8 @@
    "feed": {
     "kind": "mospi_cpi",
     "group": "Consumer Food Price",
-    "subgroup_ends": "Overall"
+    "subgroup_ends": "Overall",
+    "cpi2024": {"division": "Food and beverages", "group": "Food"}
    },
    "mechanism": "Food has a large weight in the Indian CPI basket, so a handful of items such as vegetables can move the headline. Their prices follow harvests and the monsoon, and often reverse within a few months.",
    "prompt": "Is the change spread across many food items, or driven by one or two that tend to reverse?"
