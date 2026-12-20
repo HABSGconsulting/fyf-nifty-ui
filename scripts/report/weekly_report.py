@@ -12,6 +12,7 @@ import kit as K  # noqa: E402
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 J = lambda *p: json.load(open(os.path.join(ROOT, *p), encoding="utf-8"))
 SITE = "https://markets.fundyourfreedom.in/"
+TEAL_LINE = "#0F766E"
 
 
 def series(name):
@@ -37,50 +38,83 @@ def sector_week():
     return sh.weekly_changes(sh.load())
 
 
-def dates_block(now=None):
-    """Next published release dates, from the agencies' own calendars (config/release_calendar.json). Empty if none are left."""
-    try:
-        sys.path.insert(0, os.path.join(ROOT, "scripts"))
-        import release_calendar as rc
-        cal = rc.load()
-        today = (now or datetime.now()).date()
-        ev = rc.upcoming(cal, today, 5)
-    except Exception:
-        return ""
-    left = (date.fromisoformat(rc.covered_until(cal)) - today).days
-    if left < 30:
-        print(f"WARNING: config/release_calendar.json covers only {max(left, 0)} more day(s); refresh it from the MoSPI and RBI calendars.")
-    if not ev:
-        return ""
-    rows = [(date.fromisoformat(e["date"]).strftime("%a") + ", " + K.dstr(e["date"]), K.e(e["what"]), K.e(cal["sources"][e["source"]]["name"].split(" (")[0].split(":")[0])) for e in ev]
-    return ('<h2>Dates the agencies have published</h2>' + K.table(["Date", "Release", "Calendar"], rows)
-            + f'<p class="note">{K.e(cal["note"])}</p>')
-
-
-def flows_line():
-    """One sentence on five-session net FII and DII flows, once five sessions are stored; empty before that."""
+def flows_tiles():
+    """Two tiles with five-session net FII and DII cash-market flows, once five sessions are stored; None before that."""
     try:
         sys.path.insert(0, os.path.join(ROOT, "scripts"))
         import flows_feed as ff
         rows = ff.load()
     except Exception:
-        return ""
+        return None
     f, d = ff.window_sum(rows, "FII", 5), ff.window_sum(rows, "DII", 5)
     if not f or not d:
-        return ""
-    cr = lambda v: ("+" if v >= 0 else "−") + f"₹{abs(v):,.0f} crore"
-    return (f'<p>Over the five sessions to {K.dstr(f[2], "d M")}, foreign portfolio investors’ net cash-market flow was <b>{cr(f[0])}</b> and domestic institutions’ was <b>{cr(d[0])}</b> '
-            '(NSE provisional figures; saved by this site since it began storing them).</p>')
+        return None
+    cr = lambda v: ("+" if v >= 0 else "−") + f"₹{abs(v):,.0f} cr"
+    tiles = [("Foreign investors (FII)", cr(f[0]), "Bought more than they sold" if f[0] >= 0 else "Sold more than they bought", "" if f[0] >= 0 else "loss"),
+             ("Indian institutions (DII)", cr(d[0]), "Bought more than they sold" if d[0] >= 0 else "Sold more than they bought", "" if d[0] >= 0 else "loss")]
+    return tiles, f"Five days to {K.dstr(f[2], 'd M')}. NSE provisional figures, saved by this site since it began storing them; cr = crore."
+
+
+def policy_state():
+    """Latest RBI policy decision stored by the MPC capture (data/policy/<date>.json); None if none."""
+    d = os.path.join(ROOT, "data", "policy")
+    try:
+        files = sorted(f for f in os.listdir(d) if f[:4].isdigit() and f.endswith(".json"))
+        return json.load(open(os.path.join(d, files[-1]), encoding="utf-8")) if files else None
+    except Exception:
+        return None
+
+
+def calendar_rows(now, days=45):
+    """Agency dates in the next `days` days, plus the next RBI policy date even when it is further away."""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import release_calendar as rc
+        cal = rc.load()
+    except Exception:
+        return [], ""
+    today = (now or datetime.now()).date()
+    left = (date.fromisoformat(rc.covered_until(cal)) - today).days
+    if left < 30:
+        print(f"WARNING: config/release_calendar.json covers only {max(left, 0)} more day(s); refresh it from the MoSPI and RBI calendars.")
+    ev = rc.upcoming(cal, today, 50)
+    pick = [x for x in ev if (date.fromisoformat(x["date"]) - today).days <= days][:6]
+    rbi = next((x for x in ev if x["source"] == "rbi"), None)
+    if rbi and rbi not in pick:
+        pick.append(rbi)
+    who = lambda x: "RBI" if x["source"] == "rbi" else "MoSPI"
+    rows = [(date.fromisoformat(x["date"]).strftime("%a") + ", " + K.dstr(x["date"]), K.e(x["what"]), who(x)) for x in pick]
+    return rows, cal["note"]
+
+
+def pick_guides(g, moves):
+    """Guides that explain what moved most this week; the NIFTY basics guide fills any gap."""
+    want = []
+    if moves.get("sector_spread", 0) >= 4:
+        want.append("direction-vs-width-market-temperament")
+    if abs(moves.get("vix", 0)) >= 1:
+        want.append("implied-vs-realised-volatility-india-vix")
+    if moves.get("flows"):
+        want.append("reading-fii-dii-sip-flows")
+    if abs(moves.get("brent", 0)) >= 3:
+        want.append("crude-oil-and-india")
+    if abs(moves.get("us10y", 0)) >= 0.08 or abs(moves.get("dxy", 0)) >= 0.7:
+        want.append("us-yields-and-the-dollar")
+    want += ["nifty-pe-march-2021-shift", "percentiles-quartiles-ranges", "what-is-nifty-50"]
+    out = []
+    for k in want:
+        if k in g and k not in out:
+            out.append(k)
+    return out[:4]
 
 
 def build(now=None):
     now = now or datetime.now(timezone(timedelta(hours=5, minutes=30)))
     c, arch, g = J("public", "chart-data.json"), J("data", "history_archive.json"), J("public", "guide-graph.json")["guides"]
     eco = J("public", "economy", "data.json")["indicators"]
+    cfg = J("config", "economy_indicators.json")["indicators"]
     tr = [h for h in c["history"] if h.get("close") and h.get("pct_change") is not None]
-    wk = tr[-5:]
-    base = tr[-6]
-    asof = tr[-1]["date"]
+    wk, base, asof = tr[-5:], tr[-6], tr[-1]["date"]
     ctx = dict(doc="Weekly Market Review", asof=K.dstr(asof), generated=K.dstr(now.strftime("%Y-%m-%d")))
     close = tr[-1]["close"]
     wpct = (close / base["close"] - 1) * 100
@@ -90,62 +124,130 @@ def build(now=None):
     pctile = sum(1 for x in r5 if x < wpct) / len(r5) * 100
     up = sum(1 for h in wk if h["pct_change"] > 0)
     hi, lo = max(h["high"] for h in wk), min(h["low"] for h in wk)
-    ch = K.bars([h["pct_change"] for h in wk], [K.dstr(h["date"], "d M") for h in wk], h=(95 if sector_week() else 150), label_fmt=lambda x: f"{x:+.2f}%", yfmt=lambda x: f"{x:.1f}%")
+    big = max(wk, key=lambda h: abs(h["pct_change"]))
+    word = "rose" if wpct >= 0 else "fell"
 
-    # linked markets and rates
-    rows = []
-    for name, lab, kind in [("midcap50", "NIFTY Midcap 50", "pct"), ("smallcap250", "NIFTY Smallcap 250", "pct"), ("sp500", "S&P 500", "pct"), ("gold", "Gold (USD)", "pct"), ("brent", "Brent crude (USD)", "pct"), ("dxy", "US dollar index", "pct"), ("usdinr", "USD/INR", "pct"), ("us10y", "US 10-year yield", "pp"), ("vix", "India VIX", "lvl")]:
+    # ---------------------------------------------------------------- page 1: the week
+    ch = K.bars([h["pct_change"] for h in wk], [K.dstr(h["date"], "d M") + " · " + h.get("weekday_short", "") for h in wk], h=150, label_fmt=lambda x: f"{x:+.2f}%", yfmt=lambda x: f"{x:.1f}%")
+    sp = [(date.fromisoformat(d).toordinal(), v) for d, v in c["analytics"]["hero_sparkline_3m"]]
+    wk_pts = [p for p in sp if p[0] >= date.fromisoformat(base["date"]).toordinal()]
+    step = max(1, len(sp) // 6)
+    line = K.line_chart([{"pts": sp, "color": TEAL_LINE, "width": 1.5}, {"pts": wk_pts, "color": K.AMBER, "width": 2.6}], h=150,
+                        xticks=[(sp[i][0], K.dstr(date.fromordinal(sp[i][0]).isoformat(), "d M")) for i in range(0, len(sp), step)],
+                        marks=[(sp[-1][0], sp[-1][1], f"{close:,.0f}", K.INK)])
+    lower_in_100 = int(round(pctile))
+    p1 = (f'<div class="kick">Week ended {K.dstr(asof)}</div><h1>NIFTY 50 weekly review</h1>'
+          f'<div style="display:flex;gap:6mm;align-items:center;margin:0 0 3mm"><div style="width:20mm;flex:none">{K.qr_svg(SITE)}</div><div class="lead" style="margin:0">NIFTY 50 {word} <b>{abs(wpct):.2f}%</b> this week and closed at <b>{close:,.2f}</b>. <a href="{SITE}" style="color:{K.TEAL_D};font-weight:700">{SITE.replace("https://", "")}</a> has the live numbers; scan the code or tap the link.</div></div>'
+          + K.kpis([("This week", K.pct(wpct), f"From {base['close']:,.2f} on {K.dstr(base['date'], 'd M')}", "" if wpct >= 0 else "loss"),
+                    ("This year so far", K.pct(ytd), "Since the last close of 2025", "" if ytd >= 0 else "loss"),
+                    ("Days the index rose", f"{up} of 5", f"Lowest {lo:,.0f}, highest {hi:,.0f}")], 3)
+          + '<h2>Day by day <small>change from the day before, per cent</small></h2>' + K.fig(ch)
+          + '<h2>The last three months <small>closing level; this week in amber</small></h2>' + K.fig(line)
+          + K.reading("Reading this week", [
+              f"NIFTY 50 moved from {base['close']:,.2f} to {close:,.2f}, a change of {K.pct(wpct)}. The biggest single day was {K.dstr(big['date'], 'd M')}, at {K.pct(big['pct_change'])}.",
+              f"Is a week like this unusual? Since 2007 there have been {len(r5):,} five-day stretches. About {lower_in_100} in every 100 of them did worse than this week (the {K.nth(pctile)} percentile), so this was {'an ordinary' if 20 <= pctile <= 80 else 'an unusual'} week."],
+              "One week tells you what happened, not what comes next."))
+
+    # ---------------------------------------------------------------- page 2: inside the market
+    sec = sector_week()
+    mk = {}
+    for name in ["midcap50", "smallcap250", "sp500", "gold", "brent", "dxy", "usdinr", "us10y", "vix"]:
         try:
-            (d1, v1), (d0, v0) = week_change(series(name), asof)
+            mk[name] = week_change(series(name), asof)
         except Exception:
-            continue
-        chg = (v1 / v0 - 1) * 100 if kind == "pct" else v1 - v0
-        rows.append((lab, K.dstr(d1), f"{v1:,.2f}", f"{v0:,.2f}", f"<span class='{K.cls(chg)}'>{K.pct(chg) if kind == 'pct' else K.num(chg, 2, True) + (' pp' if kind == 'pp' else '')}</span>"))
+            pass
+    chg = lambda n: (mk[n][0][1] / mk[n][1][1] - 1) * 100
+    pts_ = lambda n: mk[n][0][1] - mk[n][1][1]
+    tiles = []
+    for n, lab in [("midcap50", "Midcap 50"), ("smallcap250", "Smallcap 250")]:
+        if n in mk:
+            tiles.append((lab, K.pct(chg(n)), f"{mk[n][0][1]:,.2f} · NIFTY 50 {K.pct(wpct)}", "" if chg(n) >= 0 else "loss"))
+    if "vix" in mk:
+        v1, v0 = mk["vix"][0][1], mk["vix"][1][1]
+        tiles.append(("India VIX", f"{v1:.2f}", f"{'Down' if v1 < v0 else 'Up'} from {v0:.2f} a week earlier", "amber"))
+    sec_html, spread, sec_txt = "", 0, ""
+    if sec:
+        spread = sec[0]["pct"] - sec[-1]["pct"]
+        sec_html = ('<h2>Sectors over the week <small>five days, per cent; dashed line is NIFTY 50</small></h2>'
+                    + K.fig(K.hbars([(x["sector"], x["pct"]) for x in sec], ref=wpct))
+                    + f'<div class="cap">Closes from {K.dstr(sec[0]["from"], "d M")} to {K.dstr(sec[0]["to"], "d M")}, saved by this site.</div>')
+        sec_txt = (f"{sec[0]['sector']} was the strongest sector at {K.pct(sec[0]['pct'])} and {sec[-1]['sector']} the weakest at {K.pct(sec[-1]['pct'])}. "
+                   f"That gap of {spread:.1f} percentage points is far wider than NIFTY 50's own move of {K.pct(wpct)}: big moves inside the index can cancel each other out.")
+    fl = flows_tiles()
+    p2 = ('<div class="kick">Inside the market</div><h1>Who moved, and by how much</h1>'
+          '<p class="lead">The index is an average. This page shows the parts: sectors, smaller companies, the market’s own fear gauge, and big investors’ buying and selling.</p>'
+          + sec_html
+          + ('<h2>Smaller companies and the fear gauge <small>against a week earlier</small></h2>' + K.kpis(tiles, len(tiles)) if tiles else "")
+          + (('<h2>Big investors’ net buying <small>five days, cash market</small></h2>' + K.kpis(fl[0], 2) + f'<p class="note">{fl[1]}</p>') if fl else "")
+          + K.reading("Reading this page", [x for x in [sec_txt,
+              (f"India VIX, a measure of how much movement traders expect over the next month, {'eased' if mk['vix'][0][1] < mk['vix'][1][1] else 'rose'} to {mk['vix'][0][1]:.2f}. A lower number means traders expected calmer days." if "vix" in mk else "")] if x],
+              "Flows and sector moves describe the week; they are not a signal to buy or sell anything."))
+
+    # ---------------------------------------------------------------- page 3: valuation, rates and the world
+    v = J("public", "deep", "valuation.json")["current"]
+    pol = policy_state()
+    dec = (pol or {}).get("decision") or {}
+    meet = (pol or {}).get("meeting") or {}
+    p3_k = K.kpis([("P/E ratio", f"{v['pe']:.2f}", f"{K.nth(v['pe_pctile_post'])} percentile since Apr 2021 · middle value {v['pe_median_post']:.1f}"),
+                   ("Price to book", f"{v['pb']:.2f}", f"{K.nth(v['pb_pctile_all'])} percentile of its history"),
+                   ("Dividend yield", f"{v['dy']:.2f}%", f"{K.nth(v['dy_pctile_all'])} percentile of its history")], 3)
     rates = []
-    for k, lab in [("repo", "RBI repo rate"), ("gsec10", "10-year G-Sec yield (FBIL)"), ("curve", "Yield-curve slope (10-year minus 364-day bill)")]:
-        d = eco.get(k)
-        if d:
-            prev = None if d.get("chg_1m") is None else d["value"] - d["chg_1m"]
-            rates.append((lab, K.dstr(d["asof"]), f"{d['value']:.2f}%" if k != "curve" else f"{d['value']:.2f} pp", "–" if prev is None else (f"{prev:.2f}" + ("%" if k != "curve" else " pp")), "–" if d.get("chg_1m") is None else K.num(d["chg_1m"], 2, True) + " pp (4 weeks)"))
+    rp = eco.get("repo")
+    if rp:
+        moved = dec.get("change_bps")
+        rates.append(("RBI repo rate", f"<b>{rp['value']:.2f}%</b>", K.dstr(meet.get("end", rp["asof"])),
+                      ("Raised by " if (moved or 0) > 0 else "Cut by " if (moved or 0) < 0 else "No change") + (f"{abs(moved) / 100:.2f} percentage point" if moved else "") + " at the last policy meeting"))
+    gs = eco.get("gsec10")
+    if gs:
+        rates.append(("10-year government bond yield", f"<b>{gs['value']:.2f}%</b>", "Week ended " + K.dstr(gs["asof"]),
+                      "–" if gs.get("chg_1m") is None else f"{K.num(gs['chg_1m'], 2, True)} points over four weeks"))
+    world = []
+    for n, lab, kind, what in [("sp500", "S&P 500 (US shares)", "pct", "US share prices"), ("gold", "Gold, US$ an ounce", "pct", "Gold price"),
+                               ("brent", "Brent crude, US$ a barrel", "pct", "India buys most of its oil abroad"), ("usdinr", "Rupees per US dollar", "pct", "Higher means a weaker rupee"),
+                               ("dxy", "US dollar index", "pct", "The dollar against major currencies"), ("us10y", "US 10-year bond yield", "pp", "US borrowing cost")]:
+        if n in mk:
+            x = chg(n) if kind == "pct" else pts_(n)
+            world.append((lab, f"{mk[n][0][1]:,.2f}", f"<span class='{K.cls(x)}'>{K.pct(x) if kind == 'pct' else K.num(x, 2, True) + ' points'}</span>", K.e(what)))
     rel = []
     for k in ["cpi_headline", "wpi", "iip", "gdp", "gst"]:
         d = eco.get(k)
         if d:
-            rel.append((k, d))
-    cfg = J("config", "economy_indicators.json")["indicators"]
-    rrows = [(K.e(cfg[k]["title"]), K.dstr(d["asof"], "M Y") if d["asof"][-2:] != "04" or True else "", f"<b>{d['value']:,.{d.get('decimals', 2)}f}</b>", K.e(cfg[k]["unit"]), "–" if d.get("chg_1m") is None else (K.num(d["chg_1m"], 2, True) + (" pp" if d.get("chg_kind") == "pp" else "%" if d.get("chg_kind") == "pct" else ""))) for k, d in rel]
+            cv = d.get("chg_1m")
+            ck = d.get("chg_kind")
+            ctxt = "–" if cv is None else (K.num(cv, 2, True) + " points" if ck == "pp" else K.pct(cv) if ck == "pct" else K.num(cv, 2, True))
+            rel.append((K.e(cfg[k]["title"]), K.dstr(d["asof"], "M Y"), f"<b>{d['value']:,.{d.get('decimals', 2)}f}</b> <small>{K.e(cfg[k]['unit'])}</small>", ctxt))
+    ey = v.get("earnings_yield")
+    p3 = ('<div class="kick">Valuation, rates and the world</div><h1>Price, interest rates and other markets</h1>'
+          '<p class="lead">How expensive the index is against its own past, where interest rates stand, and how other markets that affect India moved this week.</p>'
+          + '<h2>How the index is priced <small>as of ' + K.dstr(v["as_of"]) + '</small></h2>' + p3_k
+          + '<h2>Interest rates</h2>' + K.table(["Rate", "Latest", "As of", "Change"], rates, right=(1,))
+          + '<h2>Other markets <small>against a week earlier</small></h2>' + K.table(["Market", "Latest", "Change", "Why it is here"], world, right=(1, 2))
+          + '<h2>Latest official figures</h2>' + K.table(["Figure", "For", "Latest", "Change on previous"], rel, right=(3,))
+          + K.reading("Reading this page", [
+              f"The P/E ratio of {v['pe']:.2f} means buyers paid about ₹{v['pe']:.0f} for every ₹1 of yearly profit of NIFTY 50 companies. Since April 2021, it was lower than today on about {int(round(v['pe_pctile_post']))} days in every 100.",
+              (f"The RBI’s repo rate is {rp['value']:.2f}%. The index’s earnings yield (profit ÷ price) is {ey:.2f}%, so it is {abs(v['ey_minus_repo']):.2f} points {'below' if v['ey_minus_repo'] < 0 else 'above'} the repo rate." if rp and ey else "")],
+              "A low or high P/E describes the price today. It does not say what returns will be."))
 
-    sec = sector_week()
-    sec_html = ""
-    if sec:
-        sec_html = ('<h2>Sectors over the week <small>five sessions, per cent</small></h2>'
-                    + K.table(["Sector", "Change"], [(K.e(x["sector"]), K.pct(x["pct"])) for x in sec], right=(1,))
-                    + f'<p class="note">Closes from {K.dstr(sec[0]["from"], "d M")} to {K.dstr(sec[0]["to"], "d M")}, stored by this site since it began saving them.</p>')
-    p1 = (f'<div class="kick">Week ended {K.dstr(asof)}</div><h1>NIFTY 50 weekly review</h1>'
-          f'<div style="display:flex;gap:6mm;align-items:center;margin:0 0 3mm"><div style="width:20mm;flex:none">{K.qr_svg(SITE)}</div><div class="lead" style="margin:0">The index closed at <b>{close:,.2f}</b>, {"up" if wpct >= 0 else "down"} {abs(wpct):.2f}% on the week. <a href="{SITE}" style="color:{K.TEAL_D};font-weight:700">{SITE.replace("https://", "")}</a> has the live terminal; scan the code or tap the link.</div></div>'
-          + K.kpis([("Week", K.pct(wpct), f"From {base['close']:,.2f} on {K.dstr(base['date'], 'd M')}"), ("Year to date", K.pct(ytd), "Since the last close of 2025"), ("Sessions rising", f"{up} of 5", f"Range {lo:,.0f} to {hi:,.0f}")], 3)
-          + '<h2>The five sessions <small>daily change, per cent</small></h2>' + K.fig(ch, "Each bar is one session’s change from the previous close.")
-          + f'<p>A five-session change of {K.pct(wpct)} sits at the {K.nth(pctile)} percentile of all {len(r5):,} five-session windows since 2007: {pctile:.0f}% of them were lower.</p>'
-          + sec_html
-          + K.insight("The index’s last five sessions, and how unusual a week of this size has been over the record.", "A weekly view is quieter than a daily one but still moves a lot by chance.", "Five sessions is a short window; it tells you what happened, not what comes next."))
-    p2 = ('<div class="kick">Markets and rates</div><h1>Against a week earlier</h1>'
-          '<p class="lead">Linked markets are compared with the close one week before their latest reading. Rates come from the RBI weekly statistical supplement.</p>'
-          + K.table(["Market", "As of", "Latest", "A week earlier", "Change"], rows, right=(2, 3, 4))
-          + '<h2>Interest rates</h2>' + K.table(["Rate", "Week ended", "Latest", "Four weeks earlier", "Change"], rates, right=(2, 3, 4))
-          + '<h2>Latest official releases</h2>' + K.table(["Indicator", "For", "Latest", "Unit", "Change on previous"], rrows, right=(2, 4))
-          + flows_line()
-          + '<p class="note">US markets close after India, so a US reading is the latest before this report. Releases are the most recent available; some arrive weekly or monthly and may be older than the week.</p>'
-          + K.insight("How the markets that move alongside NIFTY, and the key interest rates, stand against a week earlier, plus the latest official data releases.", "India’s market moves with the dollar, oil and US yields as well as with its own news.", "A one-week change is a snapshot; it does not show whether a trend has begun."))
+    # ---------------------------------------------------------------- page 4: week ahead, guides, disclosures
+    moves = {"sector_spread": spread, "vix": pts_("vix") if "vix" in mk else 0, "flows": bool(fl), "brent": chg("brent") if "brent" in mk else 0,
+             "us10y": pts_("us10y") if "us10y" in mk else 0, "dxy": chg("dxy") if "dxy" in mk else 0}
     gh = ""
-    for s_ in ["daily-standard-deviation-sigma", "what-is-nifty-50"]:
+    for s_ in pick_guides(g, moves):
         gi = g[s_]
-        gh += f'<div class="guide"><div class="gq">{K.qr_svg(gi["url_en"])}</div><div><div class="tag">{K.e(gi.get("track", "Guide"))}</div><h3>{K.e(gi["title"])}</h3><a href="{K.e(gi["url_en"])}">{K.e(gi["url_en"])}</a></div></div>'
+        gh += f'<div class="guide" style="padding:2.6mm 0"><div class="gq" style="width:18mm;height:18mm">{K.qr_svg(gi["url_en"])}</div><div><div class="tag">{K.e(gi.get("track", "Guide"))}</div><h3 style="font-size:10.5pt">{K.e(gi["title"])}</h3><a href="{K.e(gi["url_en"])}">{K.e(gi["url_en"])}</a></div></div>'
+    crow, cnote = calendar_rows(now)
+    cal_html = ('<h2>Dates ahead <small>from the agencies’ own published calendars</small></h2>' + K.table(["Date", "Release", "By"], crow) + f'<p class="note">{K.e(cnote)}</p>') if crow else ""
     legal = ('<h2>Disclosures</h2><div class="legal"><p><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b></p>'
              '<p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till ' + VALID_EN + '), EUIN E-136766. This review is for education and historical perspective. It describes past data and is not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future. Nothing in it is a forecast.</p>'
-             '<p>Sources: NSE index data, public market data for linked markets, RBI weekly statistical supplement, and official releases named on the economy page. Disclosures: fundyourfreedom.in/legal/disclosures/. Verify the ARN at amfiindia.com/locate-distributor. Grievances: SEBI SCORES (scores.sebi.gov.in) and SMART ODR (smartodr.in).</p></div>')
-    p3 = ('<div class="kick">Read more</div><h1>Go deeper on the website</h1><p class="lead">The guides explain how each number here is measured. Scan a code or tap a link.</p>' + gh + dates_block(now) + legal)
-    return ctx, [("The week", "The week", p1, K.more(*[(g["daily-standard-deviation-sigma"]["title"], g["daily-standard-deviation-sigma"]["url_en"])][0])),
-                 ("Markets and rates", "Markets and rates", p2, K.more(g["correlation-is-not-cause"]["title"], g["correlation-is-not-cause"]["url_en"])), ("Read more", "Read more", p3, "")]
+             '<p>Sources: NSE index data, public market data for other markets, RBI weekly statistical supplement and policy statements, NSE provisional flow figures, and official releases named on the economy page. Disclosures: fundyourfreedom.in/legal/disclosures/. Verify the ARN at amfiindia.com/locate-distributor. Grievances: SEBI SCORES (scores.sebi.gov.in) and SMART ODR (smartodr.in).</p></div>')
+    p4 = ('<div class="kick">Week ahead and learn more</div><h1>What comes next on the calendar</h1>'
+          '<p class="lead">Official dates that are already published, and short guides that explain what moved this week.</p>'
+          + cal_html + '<h2>Guides for this week <small>scan a code or tap a link</small></h2>' + gh + legal)
+    gm = lambda k: (g[k]["title"], g[k]["url_en"])
+    return ctx, [("The week", "The week", p1, K.more(*gm("percentiles-quartiles-ranges" if "percentiles-quartiles-ranges" in g else "daily-standard-deviation-sigma"))),
+                 ("Inside the market", "Inside the market", p2, K.more(*gm("reading-fii-dii-sip-flows" if "reading-fii-dii-sip-flows" in g else "what-is-nifty-50"))),
+                 ("Valuation and rates", "Valuation and rates", p3, K.more(*gm("nifty-pe-march-2021-shift" if "nifty-pe-march-2021-shift" in g else "correlation-is-not-cause"))),
+                 ("Week ahead", "Week ahead", p4, "")]
 
 
 def render(out_html, now=None):
