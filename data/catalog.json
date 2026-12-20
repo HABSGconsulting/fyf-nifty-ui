@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-19T09:28Z",
+ "generated": "2026-12-20T10:09Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -71,10 +71,10 @@
    "source": "Yahoo Finance",
    "unit": "INR per USD",
    "present": true,
-   "bytes": 209652,
+   "bytes": 209692,
    "first": "2007-09-17",
-   "last": "2026-12-19",
-   "rows": 4995
+   "last": "2026-12-20",
+   "rows": 4996
   },
   {
    "id": "macro.brent",
