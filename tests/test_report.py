@@ -30,6 +30,27 @@ class ReportTest(unittest.TestCase):
         self.assertEqual(sorted(v for v in M.COVERS.values() if v not in titles), [])
 
 
+    def test_builds_both_with_and_without_a_confirmed_final_bar(self):
+        # deep_analytics drops the open/high/low/gap/range readings when the latest bar is unconfirmed (volume 0).
+        # The booklet must still build either way; on 20 Dec 2026 it crashed on the missing "range_pct".
+        import copy, market_report as M
+        real = M.load
+        D = real()
+        full = copy.deepcopy(D); full["l"]["today"].update(dict(open=100.0, high=110.0, low=95.0, gap_pct=0.1, intraday_pct=0.2,
+                                gap_share_pct=30, close_location=0.6, range_pct=1.2, range_pctile_1y=55)); full["l"]["today"].pop("bar_unconfirmed", None)
+        cut = copy.deepcopy(D)
+        for k in ("open", "high", "low", "gap_pct", "intraday_pct", "gap_share_pct", "close_location", "range_pct", "range_pctile_1y"):
+            cut["l"]["today"].pop(k, None)
+        cut["l"]["today"]["bar_unconfirmed"] = True
+        try:
+            for d, want in ((full, "Where the move came from"), (cut, "confirmed final bar")):
+                M.load = lambda d=d: d
+                html = "".join(p[2] for p in M.build()[1])
+                self.assertIn(want, html)
+        finally:
+            M.load = real
+
+
 class EconomyReportTest(unittest.TestCase):
     def test_builds(self):
         import economy_report as E
