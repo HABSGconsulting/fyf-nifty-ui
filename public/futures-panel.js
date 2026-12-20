@@ -25,6 +25,7 @@
     var v = Number(n);
     return (v > 0 ? "+" : v < 0 ? "−" : "") + num(Math.abs(v), d) + (unit || "");
   }
+  function ord(v) { v = Math.round(v); var s = ["th", "st", "nd", "rd"], m = v % 100; return v + (s[(m - 20) % 10] || s[m] || s[0]); }
   function pct(n, d) { return (n === null || n === undefined || isNaN(n)) ? "—" : num(n, d) + "%"; }
   var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   function dShort(iso) {
@@ -332,8 +333,8 @@
     var n1 = L.n_1y || 0, minObs = 120;
     var pctTxt, pctSub;
     if (L.pct_1y != null) {
-      pctTxt = num(L.pct_1y, 0) + "th";
-      pctSub = "of the past " + n1 + " sessions were at or below today's gap" + (L.pct_all != null ? " · " + num(L.pct_all, 0) + "th across the whole record" : "");
+      pctTxt = ord(L.pct_1y);
+      pctSub = "of the past " + n1 + " sessions were at or below today's gap" + (L.pct_all != null ? " · " + ord(L.pct_all) + " across the whole record" : "");
     } else {
       pctTxt = "Building";
       pctSub = n1 + " of " + minObs + " sessions needed for a percentile";
