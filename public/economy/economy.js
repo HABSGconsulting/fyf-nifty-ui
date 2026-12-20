@@ -30,10 +30,12 @@
         if (chg(x.chg_1y, x.chg_kind)) chips.push(U.c1y + " " + chg(x.chg_1y, x.chg_kind));
       }
       var unit = U_unit(k);
-      card.querySelector("[data-val]").innerHTML = '<span class="econ-big">' + fmtNum(x.value, x.decimals) + "<small>" + esc(unit) + "</small></span>" +
+      var wk = C.inds[k] && C.inds[k].weekly_note && U.weekly_note;
+      card.querySelector("[data-val]").innerHTML = '<span class="econ-big">' + fmtNum(x.value, x.decimals) + "<small>" + esc(unit) + "</small>" + (wk ? '<sup class="econ-ast" aria-hidden="true">*</sup>' : "") + "</span>" +
         '<span class="econ-sub">' + U.asof_prefix + " " + fmtDate(x.asof) + (chips.length ? " · " + chips.join(" · ") : "") + "</span>" +
         (x.stale ? '<span class="econ-warn">' + esc(U.stale) + "</span>" : "") +
-        (x.note_key === "verify" ? '<span class="econ-warn">' + esc(U.verify) + "</span>" : "");
+        (x.note_key === "verify" ? '<span class="econ-warn">' + esc(U.verify) + "</span>" : "") +
+        (wk ? '<span class="econ-footnote">' + esc(U.weekly_note.replace("{date}", fmtDate(x.asof))) + "</span>" : "");
       card.querySelector("[data-spark]").innerHTML = spark(x.spark);
       card.classList.add("has-data");
       var s = document.querySelector('[data-strip="' + k + '"]');

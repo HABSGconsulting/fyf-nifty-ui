@@ -212,3 +212,7 @@ main > article.duck-prose > h1,main > article.duck-prose > p:not(.econ-note):not
 .mpc-src{margin:14px 0 0;font-size:12.5px;color:#7A8A85}
 @media (max-width:760px){.mpc-topics,.mpc-watch{grid-template-columns:minmax(0,1fr)}.mpc-body{padding:4px 14px 16px}}
 .mpc-tbl td:nth-child(3):last-child{color:#122B25;font-weight:700}
+
+/* weekly figures (G-sec): asterisk and a short note on why the figure is a week old */
+.econ-ast{font-size:15px;font-weight:600;color:#5B6E68;margin-left:2px;vertical-align:super}
+.econ-footnote{font-size:11.5px;line-height:1.45;color:#5B6E68}

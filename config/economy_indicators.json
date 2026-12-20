@@ -142,7 +142,10 @@
    "feed": {
     "kind": "mospi_cpi",
     "group": "General",
-    "cpi2024": {"division": "CPI (General)", "group": ""}
+    "cpi2024": {
+     "division": "CPI (General)",
+     "group": ""
+    }
    },
    "mechanism": "Each month the statistics office prices a fixed basket of goods and services and compares its cost with the same month a year earlier. Because the comparison is with last year, a price jump or fall twelve months ago changes today's figure even if prices were flat since.",
    "prompt": "When the headline number changes, do you check whether prices moved this month, or whether last year's base moved?"
@@ -189,7 +192,10 @@
     "kind": "mospi_cpi",
     "group": "Consumer Food Price",
     "subgroup_ends": "Overall",
-    "cpi2024": {"division": "Food and beverages", "group": "Food"}
+    "cpi2024": {
+     "division": "Food and beverages",
+     "group": "Food"
+    }
    },
    "mechanism": "Food has a large weight in the Indian CPI basket, so a handful of items such as vegetables can move the headline. Their prices follow harvests and the monsoon, and often reverse within a few months.",
    "prompt": "Is the change spread across many food items, or driven by one or two that tend to reverse?"
@@ -366,7 +372,7 @@
    "caution": "Yield and price move in opposite directions. The benchmark bond changes from time to time.",
    "source": {
     "name": "RBI weekly statistical supplement (FBIL par yield)",
-    "url": "https://www.ccilindia.com/"
+    "url": "https://www.rbi.org.in/Scripts/BS_NSDPDisplay.aspx?param=4"
    },
    "guides": [
     "bond-prices-and-yields",
@@ -380,7 +386,8 @@
     "decimals": 2
    },
    "mechanism": "A bond's price and its yield move in opposite directions. When demand for bonds rises, the price rises and the yield falls. The 10-year yield summarises what lenders currently ask for lending to the government for a decade.",
-   "prompt": "Do you hold bonds or debt funds whose price would move when this yield changes?"
+   "prompt": "Do you hold bonds or debt funds whose price would move when this yield changes?",
+   "weekly_note": true
   },
   "curve": {
    "priority": "can",
@@ -392,7 +399,7 @@
    "caution": "Slope describes the shape of today's yields. It is not a schedule for future rates. The short end here is the 364-day Treasury bill yield (primary auction), used as the one-year rate.",
    "source": {
     "name": "RBI weekly statistical supplement (FBIL par yield)",
-    "url": "https://www.fbil.org.in/"
+    "url": "https://www.rbi.org.in/Scripts/BS_NSDPDisplay.aspx?param=4"
    },
    "guides": [
     "yield-curve-explained",
@@ -405,7 +412,8 @@
     "decimals": 2
    },
    "mechanism": "The curve joins yields across maturities. A large gap between long and short yields gives a steep curve; a small or negative gap gives a flat or inverted one. The shape describes today's pricing across time, not a path.",
-   "prompt": "Is the slope changing because short yields moved, long yields moved, or both?"
+   "prompt": "Is the slope changing because short yields moved, long yields moved, or both?",
+   "weekly_note": true
   },
   "credit": {
    "priority": "can",
@@ -716,7 +724,8 @@
     "decimals": 2
    },
    "mechanism": "Investors compare yields across countries. The gap is one of several things that change how attractive one country's bonds look next to another's; the rupee, inflation and policy also matter.",
-   "prompt": "Has the gap widened because Indian yields rose, US yields fell, or both?"
+   "prompt": "Has the gap widened because Indian yields rose, US yields fell, or both?",
+   "weekly_note": true
   },
   "gfcf": {
    "priority": "can",

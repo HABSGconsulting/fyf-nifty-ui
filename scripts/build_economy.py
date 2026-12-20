@@ -47,7 +47,8 @@ UI_EN = {
     "method_guides": "Guides on reading data", "method_sources": "Sources",
     "sec_cue": "Read insight →", "sec_what": "What this section covers",
     "asof_prefix": "As of", "c1m": "1M", "c1y": "1Y", "stale": "Older than expected; a newer release is awaited",
-    "verify": "Awaiting verification against the RBI press release", "nochg": "No change at the last meeting", "pp": " pp",
+    "verify": "Awaiting verification against the RBI press release",
+    "weekly_note": "* A weekly figure, as of {date}, from data the RBI publishes for everyone. Daily bond yields belong to the organisations that publish them and need their permission to republish, so we show only figures we are free to share.", "nochg": "No change at the last meeting", "pp": " pp",
     "built": "Data file built {date}. Each card shows its own as-of date.",
     "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
     "cue_aria": "Open insight: {title}",
@@ -129,7 +130,7 @@ def content_json(reg, titles, T, gp, lang="en"):
         inds[k] = {"title": T.ind(k, "title"), "unit": T.ind(k, "unit"), "freq": T.ind(k, "freq"), "lag": T.ind(k, "lag"),
                    "what": T.ind(k, "what"), "caution": T.ind(k, "caution"), "mechanism": T.ind(k, "mechanism"), "prompt": T.ind(k, "prompt"),
                    "source": T.src_name(k), "sourceUrl": i["source"].get("url"), "section": T.sec(sec, "title"),
-                   "guides": glinks(i["guides"])}
+                   "guides": glinks(i["guides"]), "weekly_note": bool(i.get("weekly_note"))}
     secs = {s["id"]: {"title": T.sec(s, "title"), "blurb": T.sec(s, "blurb"), "guides": glinks(s.get("guides", []))} for s in reg["sections"]}
     if lang == "en":   # the RBI policy box is English-only; its pop-up uses the same section drawer as the others
         secs["policy"] = {"title": "RBI monetary policy: what it said, what to watch",
