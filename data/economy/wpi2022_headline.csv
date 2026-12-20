@@ -1,0 +1,783 @@
+year,month,majorgroup,group,index,base_year
+2025,01,Food Index,,111.8,2022-23
+2025,01,Fuel & Power,,91.5,2022-23
+2025,01,Fuel & Power,Coal And Lignite,89.7,2022-23
+2025,01,Fuel & Power,Crude Petroleum & Natural Gas,98.5,2022-23
+2025,01,Fuel & Power,Electricity,96.7,2022-23
+2025,01,Fuel & Power,Mineral Oils,88.3,2022-23
+2025,01,Manufactured Products,,99.2,2022-23
+2025,01,Manufactured Products,Manufacture Of Basic Metals,90.5,2022-23
+2025,01,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.5,2022-23
+2025,01,Manufactured Products,Manufacture Of Beverages,104.0,2022-23
+2025,01,Manufactured Products,Manufacture Of Chemicals And Chemical Products,91.3,2022-23
+2025,01,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",99.9,2022-23
+2025,01,Manufactured Products,Manufacture Of Electrical Equipment,101.7,2022-23
+2025,01,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",98.4,2022-23
+2025,01,Manufactured Products,Manufacture Of Food Products,105.3,2022-23
+2025,01,Manufactured Products,Manufacture Of Furniture,102.6,2022-23
+2025,01,Manufactured Products,Manufacture Of Leather And Related Products,102.2,2022-23
+2025,01,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.1,2022-23
+2025,01,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.5,2022-23
+2025,01,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,96.6,2022-23
+2025,01,Manufactured Products,Manufacture Of Other Transport Equipment,102.7,2022-23
+2025,01,Manufactured Products,Manufacture Of Paper And Paper Products,90.9,2022-23
+2025,01,Manufactured Products,Manufacture Of Rubber And Plastics Products,96.7,2022-23
+2025,01,Manufactured Products,Manufacture Of Textiles,92.4,2022-23
+2025,01,Manufactured Products,Manufacture Of Tobacco Products,108.4,2022-23
+2025,01,Manufactured Products,Manufacture Of Wearing Apparel,105.9,2022-23
+2025,01,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",106.6,2022-23
+2025,01,Manufactured Products,Other Manufacturing,115.0,2022-23
+2025,01,Manufactured Products,Printing And Reproduction Of Recorded Media,103.6,2022-23
+2025,01,Primary Articles,,112.2,2022-23
+2025,01,Primary Articles,Food Articles,115.4,2022-23
+2025,01,Primary Articles,Minerals,111.6,2022-23
+2025,01,Primary Articles,Non-Food Articles,102.9,2022-23
+2025,01,Wholesale Price Index,,101.1,2022-23
+2025,02,Food Index,,109.9,2022-23
+2025,02,Fuel & Power,,92.1,2022-23
+2025,02,Fuel & Power,Coal And Lignite,88.6,2022-23
+2025,02,Fuel & Power,Crude Petroleum & Natural Gas,97.6,2022-23
+2025,02,Fuel & Power,Electricity,96.2,2022-23
+2025,02,Fuel & Power,Mineral Oils,89.7,2022-23
+2025,02,Manufactured Products,,99.6,2022-23
+2025,02,Manufactured Products,Manufacture Of Basic Metals,91.3,2022-23
+2025,02,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.3,2022-23
+2025,02,Manufactured Products,Manufacture Of Beverages,103.3,2022-23
+2025,02,Manufactured Products,Manufacture Of Chemicals And Chemical Products,91.6,2022-23
+2025,02,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",100.6,2022-23
+2025,02,Manufactured Products,Manufacture Of Electrical Equipment,102.4,2022-23
+2025,02,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.2,2022-23
+2025,02,Manufactured Products,Manufacture Of Food Products,105.8,2022-23
+2025,02,Manufactured Products,Manufacture Of Furniture,102.7,2022-23
+2025,02,Manufactured Products,Manufacture Of Leather And Related Products,102.2,2022-23
+2025,02,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.0,2022-23
+2025,02,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",104.5,2022-23
+2025,02,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,97.0,2022-23
+2025,02,Manufactured Products,Manufacture Of Other Transport Equipment,103.4,2022-23
+2025,02,Manufactured Products,Manufacture Of Paper And Paper Products,91.2,2022-23
+2025,02,Manufactured Products,Manufacture Of Rubber And Plastics Products,97.0,2022-23
+2025,02,Manufactured Products,Manufacture Of Textiles,92.6,2022-23
+2025,02,Manufactured Products,Manufacture Of Tobacco Products,109.0,2022-23
+2025,02,Manufactured Products,Manufacture Of Wearing Apparel,106.2,2022-23
+2025,02,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",106.8,2022-23
+2025,02,Manufactured Products,Other Manufacturing,118.9,2022-23
+2025,02,Manufactured Products,Printing And Reproduction Of Recorded Media,103.5,2022-23
+2025,02,Primary Articles,,109.8,2022-23
+2025,02,Primary Articles,Food Articles,112.2,2022-23
+2025,02,Primary Articles,Minerals,110.5,2022-23
+2025,02,Primary Articles,Non-Food Articles,102.5,2022-23
+2025,02,Wholesale Price Index,,100.9,2022-23
+2025,03,Food Index,,109.4,2022-23
+2025,03,Fuel & Power,,90.6,2022-23
+2025,03,Fuel & Power,Coal And Lignite,88.5,2022-23
+2025,03,Fuel & Power,Crude Petroleum & Natural Gas,94.9,2022-23
+2025,03,Fuel & Power,Electricity,93.1,2022-23
+2025,03,Fuel & Power,Mineral Oils,89.1,2022-23
+2025,03,Manufactured Products,,99.9,2022-23
+2025,03,Manufactured Products,Manufacture Of Basic Metals,92.2,2022-23
+2025,03,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.7,2022-23
+2025,03,Manufactured Products,Manufacture Of Beverages,103.4,2022-23
+2025,03,Manufactured Products,Manufacture Of Chemicals And Chemical Products,91.3,2022-23
+2025,03,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",102.6,2022-23
+2025,03,Manufactured Products,Manufacture Of Electrical Equipment,102.8,2022-23
+2025,03,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.3,2022-23
+2025,03,Manufactured Products,Manufacture Of Food Products,106.4,2022-23
+2025,03,Manufactured Products,Manufacture Of Furniture,102.6,2022-23
+2025,03,Manufactured Products,Manufacture Of Leather And Related Products,102.2,2022-23
+2025,03,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.2,2022-23
+2025,03,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",104.9,2022-23
+2025,03,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,96.9,2022-23
+2025,03,Manufactured Products,Manufacture Of Other Transport Equipment,103.4,2022-23
+2025,03,Manufactured Products,Manufacture Of Paper And Paper Products,91.3,2022-23
+2025,03,Manufactured Products,Manufacture Of Rubber And Plastics Products,96.7,2022-23
+2025,03,Manufactured Products,Manufacture Of Textiles,91.9,2022-23
+2025,03,Manufactured Products,Manufacture Of Tobacco Products,109.6,2022-23
+2025,03,Manufactured Products,Manufacture Of Wearing Apparel,106.8,2022-23
+2025,03,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",106.7,2022-23
+2025,03,Manufactured Products,Other Manufacturing,119.5,2022-23
+2025,03,Manufactured Products,Printing And Reproduction Of Recorded Media,103.6,2022-23
+2025,03,Primary Articles,,108.6,2022-23
+2025,03,Primary Articles,Food Articles,111.1,2022-23
+2025,03,Primary Articles,Minerals,110.7,2022-23
+2025,03,Primary Articles,Non-Food Articles,100.7,2022-23
+2025,03,Wholesale Price Index,,100.6,2022-23
+2025,04,Food Index,,109.4,2022-23
+2025,04,Fuel & Power,,88.8,2022-23
+2025,04,Fuel & Power,Coal And Lignite,89.1,2022-23
+2025,04,Fuel & Power,Crude Petroleum & Natural Gas,88.8,2022-23
+2025,04,Fuel & Power,Electricity,93.2,2022-23
+2025,04,Fuel & Power,Mineral Oils,86.4,2022-23
+2025,04,Manufactured Products,,100.3,2022-23
+2025,04,Manufactured Products,Manufacture Of Basic Metals,93.5,2022-23
+2025,04,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.7,2022-23
+2025,04,Manufactured Products,Manufacture Of Beverages,104.0,2022-23
+2025,04,Manufactured Products,Manufacture Of Chemicals And Chemical Products,90.8,2022-23
+2025,04,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",102.9,2022-23
+2025,04,Manufactured Products,Manufacture Of Electrical Equipment,103.2,2022-23
+2025,04,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.4,2022-23
+2025,04,Manufactured Products,Manufacture Of Food Products,106.0,2022-23
+2025,04,Manufactured Products,Manufacture Of Furniture,101.7,2022-23
+2025,04,Manufactured Products,Manufacture Of Leather And Related Products,103.3,2022-23
+2025,04,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.2,2022-23
+2025,04,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.8,2022-23
+2025,04,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,97.3,2022-23
+2025,04,Manufactured Products,Manufacture Of Other Transport Equipment,102.7,2022-23
+2025,04,Manufactured Products,Manufacture Of Paper And Paper Products,91.7,2022-23
+2025,04,Manufactured Products,Manufacture Of Rubber And Plastics Products,96.3,2022-23
+2025,04,Manufactured Products,Manufacture Of Textiles,92.4,2022-23
+2025,04,Manufactured Products,Manufacture Of Tobacco Products,109.3,2022-23
+2025,04,Manufactured Products,Manufacture Of Wearing Apparel,107.7,2022-23
+2025,04,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",106.6,2022-23
+2025,04,Manufactured Products,Other Manufacturing,124.4,2022-23
+2025,04,Manufactured Products,Printing And Reproduction Of Recorded Media,103.8,2022-23
+2025,04,Primary Articles,,108.5,2022-23
+2025,04,Primary Articles,Food Articles,111.3,2022-23
+2025,04,Primary Articles,Minerals,110.0,2022-23
+2025,04,Primary Articles,Non-Food Articles,100.0,2022-23
+2025,04,Wholesale Price Index,,100.5,2022-23
+2025,05,Food Index,,109.1,2022-23
+2025,05,Fuel & Power,,86.7,2022-23
+2025,05,Fuel & Power,Coal And Lignite,88.6,2022-23
+2025,05,Fuel & Power,Crude Petroleum & Natural Gas,84.7,2022-23
+2025,05,Fuel & Power,Electricity,92.0,2022-23
+2025,05,Fuel & Power,Mineral Oils,83.9,2022-23
+2025,05,Manufactured Products,,100.3,2022-23
+2025,05,Manufactured Products,Manufacture Of Basic Metals,92.7,2022-23
+2025,05,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.0,2022-23
+2025,05,Manufactured Products,Manufacture Of Beverages,103.6,2022-23
+2025,05,Manufactured Products,Manufacture Of Chemicals And Chemical Products,90.3,2022-23
+2025,05,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",103.6,2022-23
+2025,05,Manufactured Products,Manufacture Of Electrical Equipment,102.5,2022-23
+2025,05,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.6,2022-23
+2025,05,Manufactured Products,Manufacture Of Food Products,105.8,2022-23
+2025,05,Manufactured Products,Manufacture Of Furniture,100.4,2022-23
+2025,05,Manufactured Products,Manufacture Of Leather And Related Products,104.0,2022-23
+2025,05,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.0,2022-23
+2025,05,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",106.2,2022-23
+2025,05,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,97.9,2022-23
+2025,05,Manufactured Products,Manufacture Of Other Transport Equipment,102.2,2022-23
+2025,05,Manufactured Products,Manufacture Of Paper And Paper Products,91.4,2022-23
+2025,05,Manufactured Products,Manufacture Of Rubber And Plastics Products,95.9,2022-23
+2025,05,Manufactured Products,Manufacture Of Textiles,92.0,2022-23
+2025,05,Manufactured Products,Manufacture Of Tobacco Products,108.9,2022-23
+2025,05,Manufactured Products,Manufacture Of Wearing Apparel,107.6,2022-23
+2025,05,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",107.9,2022-23
+2025,05,Manufactured Products,Other Manufacturing,130.3,2022-23
+2025,05,Manufactured Products,Printing And Reproduction Of Recorded Media,104.0,2022-23
+2025,05,Primary Articles,,108.3,2022-23
+2025,05,Primary Articles,Food Articles,111.0,2022-23
+2025,05,Primary Articles,Minerals,114.1,2022-23
+2025,05,Primary Articles,Non-Food Articles,99.0,2022-23
+2025,05,Wholesale Price Index,,100.2,2022-23
+2025,06,Food Index,,109.1,2022-23
+2025,06,Fuel & Power,,87.2,2022-23
+2025,06,Fuel & Power,Coal And Lignite,89.3,2022-23
+2025,06,Fuel & Power,Crude Petroleum & Natural Gas,89.2,2022-23
+2025,06,Fuel & Power,Electricity,92.6,2022-23
+2025,06,Fuel & Power,Mineral Oils,83.9,2022-23
+2025,06,Manufactured Products,,100.3,2022-23
+2025,06,Manufactured Products,Manufacture Of Basic Metals,91.8,2022-23
+2025,06,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.4,2022-23
+2025,06,Manufactured Products,Manufacture Of Beverages,103.9,2022-23
+2025,06,Manufactured Products,Manufacture Of Chemicals And Chemical Products,90.8,2022-23
+2025,06,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",104.3,2022-23
+2025,06,Manufactured Products,Manufacture Of Electrical Equipment,103.4,2022-23
+2025,06,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.6,2022-23
+2025,06,Manufactured Products,Manufacture Of Food Products,105.5,2022-23
+2025,06,Manufactured Products,Manufacture Of Furniture,101.3,2022-23
+2025,06,Manufactured Products,Manufacture Of Leather And Related Products,104.8,2022-23
+2025,06,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.2,2022-23
+2025,06,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.3,2022-23
+2025,06,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,97.8,2022-23
+2025,06,Manufactured Products,Manufacture Of Other Transport Equipment,102.4,2022-23
+2025,06,Manufactured Products,Manufacture Of Paper And Paper Products,90.9,2022-23
+2025,06,Manufactured Products,Manufacture Of Rubber And Plastics Products,96.6,2022-23
+2025,06,Manufactured Products,Manufacture Of Textiles,92.2,2022-23
+2025,06,Manufactured Products,Manufacture Of Tobacco Products,108.9,2022-23
+2025,06,Manufactured Products,Manufacture Of Wearing Apparel,109.1,2022-23
+2025,06,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",107.2,2022-23
+2025,06,Manufactured Products,Other Manufacturing,129.9,2022-23
+2025,06,Manufactured Products,Printing And Reproduction Of Recorded Media,104.4,2022-23
+2025,06,Primary Articles,,108.5,2022-23
+2025,06,Primary Articles,Food Articles,111.2,2022-23
+2025,06,Primary Articles,Minerals,114.3,2022-23
+2025,06,Primary Articles,Non-Food Articles,99.4,2022-23
+2025,06,Wholesale Price Index,,100.3,2022-23
+2025,07,Food Index,,109.8,2022-23
+2025,07,Fuel & Power,,87.8,2022-23
+2025,07,Fuel & Power,Coal And Lignite,88.9,2022-23
+2025,07,Fuel & Power,Crude Petroleum & Natural Gas,90.4,2022-23
+2025,07,Fuel & Power,Electricity,91.4,2022-23
+2025,07,Fuel & Power,Mineral Oils,85.5,2022-23
+2025,07,Manufactured Products,,100.1,2022-23
+2025,07,Manufactured Products,Manufacture Of Basic Metals,90.8,2022-23
+2025,07,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,98.9,2022-23
+2025,07,Manufactured Products,Manufacture Of Beverages,104.1,2022-23
+2025,07,Manufactured Products,Manufacture Of Chemicals And Chemical Products,90.7,2022-23
+2025,07,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",105.1,2022-23
+2025,07,Manufactured Products,Manufacture Of Electrical Equipment,103.7,2022-23
+2025,07,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.4,2022-23
+2025,07,Manufactured Products,Manufacture Of Food Products,105.7,2022-23
+2025,07,Manufactured Products,Manufacture Of Furniture,101.4,2022-23
+2025,07,Manufactured Products,Manufacture Of Leather And Related Products,104.6,2022-23
+2025,07,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.3,2022-23
+2025,07,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.6,2022-23
+2025,07,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,97.3,2022-23
+2025,07,Manufactured Products,Manufacture Of Other Transport Equipment,103.1,2022-23
+2025,07,Manufactured Products,Manufacture Of Paper And Paper Products,91.3,2022-23
+2025,07,Manufactured Products,Manufacture Of Rubber And Plastics Products,96.3,2022-23
+2025,07,Manufactured Products,Manufacture Of Textiles,92.2,2022-23
+2025,07,Manufactured Products,Manufacture Of Tobacco Products,110.0,2022-23
+2025,07,Manufactured Products,Manufacture Of Wearing Apparel,108.0,2022-23
+2025,07,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",107.9,2022-23
+2025,07,Manufactured Products,Other Manufacturing,128.2,2022-23
+2025,07,Manufactured Products,Printing And Reproduction Of Recorded Media,104.6,2022-23
+2025,07,Primary Articles,,108.0,2022-23
+2025,07,Primary Articles,Food Articles,112.1,2022-23
+2025,07,Primary Articles,Minerals,110.7,2022-23
+2025,07,Primary Articles,Non-Food Articles,95.7,2022-23
+2025,07,Wholesale Price Index,,100.2,2022-23
+2025,08,Food Index,,110.7,2022-23
+2025,08,Fuel & Power,,88.1,2022-23
+2025,08,Fuel & Power,Coal And Lignite,89.1,2022-23
+2025,08,Fuel & Power,Crude Petroleum & Natural Gas,89.5,2022-23
+2025,08,Fuel & Power,Electricity,92.5,2022-23
+2025,08,Fuel & Power,Mineral Oils,85.5,2022-23
+2025,08,Manufactured Products,,100.4,2022-23
+2025,08,Manufactured Products,Manufacture Of Basic Metals,91.0,2022-23
+2025,08,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.9,2022-23
+2025,08,Manufactured Products,Manufacture Of Beverages,103.7,2022-23
+2025,08,Manufactured Products,Manufacture Of Chemicals And Chemical Products,90.9,2022-23
+2025,08,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",105.3,2022-23
+2025,08,Manufactured Products,Manufacture Of Electrical Equipment,104.4,2022-23
+2025,08,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.8,2022-23
+2025,08,Manufactured Products,Manufacture Of Food Products,106.7,2022-23
+2025,08,Manufactured Products,Manufacture Of Furniture,100.4,2022-23
+2025,08,Manufactured Products,Manufacture Of Leather And Related Products,105.0,2022-23
+2025,08,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.7,2022-23
+2025,08,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.4,2022-23
+2025,08,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,97.2,2022-23
+2025,08,Manufactured Products,Manufacture Of Other Transport Equipment,103.5,2022-23
+2025,08,Manufactured Products,Manufacture Of Paper And Paper Products,90.9,2022-23
+2025,08,Manufactured Products,Manufacture Of Rubber And Plastics Products,96.6,2022-23
+2025,08,Manufactured Products,Manufacture Of Textiles,92.6,2022-23
+2025,08,Manufactured Products,Manufacture Of Tobacco Products,110.1,2022-23
+2025,08,Manufactured Products,Manufacture Of Wearing Apparel,109.0,2022-23
+2025,08,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",107.5,2022-23
+2025,08,Manufactured Products,Other Manufacturing,126.2,2022-23
+2025,08,Manufactured Products,Printing And Reproduction Of Recorded Media,105.3,2022-23
+2025,08,Primary Articles,,109.6,2022-23
+2025,08,Primary Articles,Food Articles,112.9,2022-23
+2025,08,Primary Articles,Minerals,115.3,2022-23
+2025,08,Primary Articles,Non-Food Articles,98.7,2022-23
+2025,08,Wholesale Price Index,,100.8,2022-23
+2025,09,Food Index,,110.8,2022-23
+2025,09,Fuel & Power,,87.8,2022-23
+2025,09,Fuel & Power,Coal And Lignite,87.0,2022-23
+2025,09,Fuel & Power,Crude Petroleum & Natural Gas,90.2,2022-23
+2025,09,Fuel & Power,Electricity,92.4,2022-23
+2025,09,Fuel & Power,Mineral Oils,85.2,2022-23
+2025,09,Manufactured Products,,100.4,2022-23
+2025,09,Manufactured Products,Manufacture Of Basic Metals,90.8,2022-23
+2025,09,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.8,2022-23
+2025,09,Manufactured Products,Manufacture Of Beverages,104.4,2022-23
+2025,09,Manufactured Products,Manufacture Of Chemicals And Chemical Products,90.8,2022-23
+2025,09,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",100.1,2022-23
+2025,09,Manufactured Products,Manufacture Of Electrical Equipment,104.8,2022-23
+2025,09,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.9,2022-23
+2025,09,Manufactured Products,Manufacture Of Food Products,107.0,2022-23
+2025,09,Manufactured Products,Manufacture Of Furniture,100.5,2022-23
+2025,09,Manufactured Products,Manufacture Of Leather And Related Products,105.2,2022-23
+2025,09,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.7,2022-23
+2025,09,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.3,2022-23
+2025,09,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,96.8,2022-23
+2025,09,Manufactured Products,Manufacture Of Other Transport Equipment,104.6,2022-23
+2025,09,Manufactured Products,Manufacture Of Paper And Paper Products,91.3,2022-23
+2025,09,Manufactured Products,Manufacture Of Rubber And Plastics Products,95.8,2022-23
+2025,09,Manufactured Products,Manufacture Of Textiles,92.4,2022-23
+2025,09,Manufactured Products,Manufacture Of Tobacco Products,110.1,2022-23
+2025,09,Manufactured Products,Manufacture Of Wearing Apparel,109.2,2022-23
+2025,09,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",108.8,2022-23
+2025,09,Manufactured Products,Other Manufacturing,131.0,2022-23
+2025,09,Manufactured Products,Printing And Reproduction Of Recorded Media,105.4,2022-23
+2025,09,Primary Articles,,110.7,2022-23
+2025,09,Primary Articles,Food Articles,113.0,2022-23
+2025,09,Primary Articles,Minerals,114.6,2022-23
+2025,09,Primary Articles,Non-Food Articles,103.1,2022-23
+2025,09,Wholesale Price Index,,101.0,2022-23
+2025,10,Food Index,,110.7,2022-23
+2025,10,Fuel & Power,,87.1,2022-23
+2025,10,Fuel & Power,Coal And Lignite,87.7,2022-23
+2025,10,Fuel & Power,Crude Petroleum & Natural Gas,87.0,2022-23
+2025,10,Fuel & Power,Electricity,89.3,2022-23
+2025,10,Fuel & Power,Mineral Oils,85.8,2022-23
+2025,10,Manufactured Products,,100.6,2022-23
+2025,10,Manufactured Products,Manufacture Of Basic Metals,91.2,2022-23
+2025,10,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.9,2022-23
+2025,10,Manufactured Products,Manufacture Of Beverages,103.8,2022-23
+2025,10,Manufactured Products,Manufacture Of Chemicals And Chemical Products,90.7,2022-23
+2025,10,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",100.1,2022-23
+2025,10,Manufactured Products,Manufacture Of Electrical Equipment,105.8,2022-23
+2025,10,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.7,2022-23
+2025,10,Manufactured Products,Manufacture Of Food Products,107.2,2022-23
+2025,10,Manufactured Products,Manufacture Of Furniture,100.4,2022-23
+2025,10,Manufactured Products,Manufacture Of Leather And Related Products,103.5,2022-23
+2025,10,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.6,2022-23
+2025,10,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.7,2022-23
+2025,10,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,96.4,2022-23
+2025,10,Manufactured Products,Manufacture Of Other Transport Equipment,104.9,2022-23
+2025,10,Manufactured Products,Manufacture Of Paper And Paper Products,90.8,2022-23
+2025,10,Manufactured Products,Manufacture Of Rubber And Plastics Products,95.7,2022-23
+2025,10,Manufactured Products,Manufacture Of Textiles,92.2,2022-23
+2025,10,Manufactured Products,Manufacture Of Tobacco Products,111.0,2022-23
+2025,10,Manufactured Products,Manufacture Of Wearing Apparel,109.1,2022-23
+2025,10,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",109.2,2022-23
+2025,10,Manufactured Products,Other Manufacturing,135.9,2022-23
+2025,10,Manufactured Products,Printing And Reproduction Of Recorded Media,104.9,2022-23
+2025,10,Primary Articles,,110.4,2022-23
+2025,10,Primary Articles,Food Articles,112.6,2022-23
+2025,10,Primary Articles,Minerals,112.3,2022-23
+2025,10,Primary Articles,Non-Food Articles,103.5,2022-23
+2025,10,Wholesale Price Index,,100.9,2022-23
+2025,11,Food Index,,112.3,2022-23
+2025,11,Fuel & Power,,88.4,2022-23
+2025,11,Fuel & Power,Coal And Lignite,87.5,2022-23
+2025,11,Fuel & Power,Crude Petroleum & Natural Gas,85.9,2022-23
+2025,11,Fuel & Power,Electricity,94.2,2022-23
+2025,11,Fuel & Power,Mineral Oils,85.5,2022-23
+2025,11,Manufactured Products,,100.6,2022-23
+2025,11,Manufactured Products,Manufacture Of Basic Metals,90.9,2022-23
+2025,11,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.8,2022-23
+2025,11,Manufactured Products,Manufacture Of Beverages,102.6,2022-23
+2025,11,Manufactured Products,Manufacture Of Chemicals And Chemical Products,90.5,2022-23
+2025,11,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",100.1,2022-23
+2025,11,Manufactured Products,Manufacture Of Electrical Equipment,106.3,2022-23
+2025,11,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",99.8,2022-23
+2025,11,Manufactured Products,Manufacture Of Food Products,107.1,2022-23
+2025,11,Manufactured Products,Manufacture Of Furniture,101.0,2022-23
+2025,11,Manufactured Products,Manufacture Of Leather And Related Products,103.7,2022-23
+2025,11,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.5,2022-23
+2025,11,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.7,2022-23
+2025,11,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,96.2,2022-23
+2025,11,Manufactured Products,Manufacture Of Other Transport Equipment,105.0,2022-23
+2025,11,Manufactured Products,Manufacture Of Paper And Paper Products,90.3,2022-23
+2025,11,Manufactured Products,Manufacture Of Rubber And Plastics Products,95.6,2022-23
+2025,11,Manufactured Products,Manufacture Of Textiles,92.3,2022-23
+2025,11,Manufactured Products,Manufacture Of Tobacco Products,111.8,2022-23
+2025,11,Manufactured Products,Manufacture Of Wearing Apparel,110.3,2022-23
+2025,11,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",110.0,2022-23
+2025,11,Manufactured Products,Other Manufacturing,137.0,2022-23
+2025,11,Manufactured Products,Printing And Reproduction Of Recorded Media,104.3,2022-23
+2025,11,Primary Articles,,112.3,2022-23
+2025,11,Primary Articles,Food Articles,115.2,2022-23
+2025,11,Primary Articles,Minerals,111.8,2022-23
+2025,11,Primary Articles,Non-Food Articles,104.0,2022-23
+2025,11,Wholesale Price Index,,101.5,2022-23
+2025,12,Food Index,,111.7,2022-23
+2025,12,Fuel & Power,,89.0,2022-23
+2025,12,Fuel & Power,Coal And Lignite,86.7,2022-23
+2025,12,Fuel & Power,Crude Petroleum & Natural Gas,85.5,2022-23
+2025,12,Fuel & Power,Electricity,95.6,2022-23
+2025,12,Fuel & Power,Mineral Oils,86.0,2022-23
+2025,12,Manufactured Products,,101.1,2022-23
+2025,12,Manufactured Products,Manufacture Of Basic Metals,91.8,2022-23
+2025,12,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.9,2022-23
+2025,12,Manufactured Products,Manufacture Of Beverages,102.5,2022-23
+2025,12,Manufactured Products,Manufacture Of Chemicals And Chemical Products,90.4,2022-23
+2025,12,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",101.1,2022-23
+2025,12,Manufactured Products,Manufacture Of Electrical Equipment,107.1,2022-23
+2025,12,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",100.1,2022-23
+2025,12,Manufactured Products,Manufacture Of Food Products,106.7,2022-23
+2025,12,Manufactured Products,Manufacture Of Furniture,101.8,2022-23
+2025,12,Manufactured Products,Manufacture Of Leather And Related Products,104.0,2022-23
+2025,12,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.8,2022-23
+2025,12,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.5,2022-23
+2025,12,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,96.1,2022-23
+2025,12,Manufactured Products,Manufacture Of Other Transport Equipment,105.2,2022-23
+2025,12,Manufactured Products,Manufacture Of Paper And Paper Products,89.9,2022-23
+2025,12,Manufactured Products,Manufacture Of Rubber And Plastics Products,95.3,2022-23
+2025,12,Manufactured Products,Manufacture Of Textiles,92.4,2022-23
+2025,12,Manufactured Products,Manufacture Of Tobacco Products,110.8,2022-23
+2025,12,Manufactured Products,Manufacture Of Wearing Apparel,110.4,2022-23
+2025,12,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",109.3,2022-23
+2025,12,Manufactured Products,Other Manufacturing,147.7,2022-23
+2025,12,Manufactured Products,Printing And Reproduction Of Recorded Media,104.7,2022-23
+2025,12,Primary Articles,,112.0,2022-23
+2025,12,Primary Articles,Food Articles,114.5,2022-23
+2025,12,Primary Articles,Minerals,111.4,2022-23
+2025,12,Primary Articles,Non-Food Articles,105.1,2022-23
+2025,12,Wholesale Price Index,,101.9,2022-23
+2026,01,Food Index,,111.4,2022-23
+2026,01,Fuel & Power,,88.0,2022-23
+2026,01,Fuel & Power,Coal And Lignite,86.2,2022-23
+2026,01,Fuel & Power,Crude Petroleum & Natural Gas,88.7,2022-23
+2026,01,Fuel & Power,Electricity,94.5,2022-23
+2026,01,Fuel & Power,Mineral Oils,84.6,2022-23
+2026,01,Manufactured Products,,102.0,2022-23
+2026,01,Manufactured Products,Manufacture Of Basic Metals,95.2,2022-23
+2026,01,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.6,2022-23
+2026,01,Manufactured Products,Manufacture Of Beverages,102.9,2022-23
+2026,01,Manufactured Products,Manufacture Of Chemicals And Chemical Products,91.0,2022-23
+2026,01,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",101.2,2022-23
+2026,01,Manufactured Products,Manufacture Of Electrical Equipment,108.5,2022-23
+2026,01,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",100.9,2022-23
+2026,01,Manufactured Products,Manufacture Of Food Products,107.0,2022-23
+2026,01,Manufactured Products,Manufacture Of Furniture,102.0,2022-23
+2026,01,Manufactured Products,Manufacture Of Leather And Related Products,104.3,2022-23
+2026,01,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,103.9,2022-23
+2026,01,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.9,2022-23
+2026,01,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,96.3,2022-23
+2026,01,Manufactured Products,Manufacture Of Other Transport Equipment,105.1,2022-23
+2026,01,Manufactured Products,Manufacture Of Paper And Paper Products,90.1,2022-23
+2026,01,Manufactured Products,Manufacture Of Rubber And Plastics Products,95.5,2022-23
+2026,01,Manufactured Products,Manufacture Of Textiles,93.3,2022-23
+2026,01,Manufactured Products,Manufacture Of Tobacco Products,110.6,2022-23
+2026,01,Manufactured Products,Manufacture Of Wearing Apparel,109.9,2022-23
+2026,01,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",109.9,2022-23
+2026,01,Manufactured Products,Other Manufacturing,152.4,2022-23
+2026,01,Manufactured Products,Printing And Reproduction Of Recorded Media,104.8,2022-23
+2026,01,Primary Articles,,112.1,2022-23
+2026,01,Primary Articles,Food Articles,113.9,2022-23
+2026,01,Primary Articles,Minerals,111.1,2022-23
+2026,01,Primary Articles,Non-Food Articles,107.0,2022-23
+2026,01,Wholesale Price Index,,102.3,2022-23
+2026,02,Food Index,,111.3,2022-23
+2026,02,Fuel & Power,,89.0,2022-23
+2026,02,Fuel & Power,Coal And Lignite,86.5,2022-23
+2026,02,Fuel & Power,Crude Petroleum & Natural Gas,92.4,2022-23
+2026,02,Fuel & Power,Electricity,94.7,2022-23
+2026,02,Fuel & Power,Mineral Oils,85.8,2022-23
+2026,02,Manufactured Products,,103.2,2022-23
+2026,02,Manufactured Products,Manufacture Of Basic Metals,98.0,2022-23
+2026,02,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,99.6,2022-23
+2026,02,Manufactured Products,Manufacture Of Beverages,102.6,2022-23
+2026,02,Manufactured Products,Manufacture Of Chemicals And Chemical Products,91.8,2022-23
+2026,02,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",101.5,2022-23
+2026,02,Manufactured Products,Manufacture Of Electrical Equipment,110.2,2022-23
+2026,02,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",102.0,2022-23
+2026,02,Manufactured Products,Manufacture Of Food Products,108.0,2022-23
+2026,02,Manufactured Products,Manufacture Of Furniture,102.6,2022-23
+2026,02,Manufactured Products,Manufacture Of Leather And Related Products,104.9,2022-23
+2026,02,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,104.3,2022-23
+2026,02,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",106.4,2022-23
+2026,02,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,96.1,2022-23
+2026,02,Manufactured Products,Manufacture Of Other Transport Equipment,105.2,2022-23
+2026,02,Manufactured Products,Manufacture Of Paper And Paper Products,90.6,2022-23
+2026,02,Manufactured Products,Manufacture Of Rubber And Plastics Products,96.3,2022-23
+2026,02,Manufactured Products,Manufacture Of Textiles,94.4,2022-23
+2026,02,Manufactured Products,Manufacture Of Tobacco Products,122.7,2022-23
+2026,02,Manufactured Products,Manufacture Of Wearing Apparel,109.8,2022-23
+2026,02,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",110.0,2022-23
+2026,02,Manufactured Products,Other Manufacturing,156.4,2022-23
+2026,02,Manufactured Products,Printing And Reproduction Of Recorded Media,105.1,2022-23
+2026,02,Primary Articles,,111.6,2022-23
+2026,02,Primary Articles,Food Articles,113.1,2022-23
+2026,02,Primary Articles,Minerals,112.0,2022-23
+2026,02,Primary Articles,Non-Food Articles,107.3,2022-23
+2026,02,Wholesale Price Index,,103.1,2022-23
+2026,03,Food Index,,111.5,2022-23
+2026,03,Fuel & Power,,93.5,2022-23
+2026,03,Fuel & Power,Coal And Lignite,87.8,2022-23
+2026,03,Fuel & Power,Crude Petroleum & Natural Gas,119.7,2022-23
+2026,03,Fuel & Power,Electricity,91.2,2022-23
+2026,03,Fuel & Power,Mineral Oils,92.9,2022-23
+2026,03,Manufactured Products,,104.7,2022-23
+2026,03,Manufactured Products,Manufacture Of Basic Metals,100.1,2022-23
+2026,03,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,100.8,2022-23
+2026,03,Manufactured Products,Manufacture Of Beverages,102.7,2022-23
+2026,03,Manufactured Products,Manufacture Of Chemicals And Chemical Products,96.5,2022-23
+2026,03,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",102.0,2022-23
+2026,03,Manufactured Products,Manufacture Of Electrical Equipment,111.0,2022-23
+2026,03,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",102.7,2022-23
+2026,03,Manufactured Products,Manufacture Of Food Products,109.1,2022-23
+2026,03,Manufactured Products,Manufacture Of Furniture,102.8,2022-23
+2026,03,Manufactured Products,Manufacture Of Leather And Related Products,105.5,2022-23
+2026,03,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,104.3,2022-23
+2026,03,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",105.9,2022-23
+2026,03,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,96.8,2022-23
+2026,03,Manufactured Products,Manufacture Of Other Transport Equipment,105.4,2022-23
+2026,03,Manufactured Products,Manufacture Of Paper And Paper Products,91.4,2022-23
+2026,03,Manufactured Products,Manufacture Of Rubber And Plastics Products,101.9,2022-23
+2026,03,Manufactured Products,Manufacture Of Textiles,96.4,2022-23
+2026,03,Manufactured Products,Manufacture Of Tobacco Products,122.6,2022-23
+2026,03,Manufactured Products,Manufacture Of Wearing Apparel,109.9,2022-23
+2026,03,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",112.1,2022-23
+2026,03,Manufactured Products,Other Manufacturing,158.8,2022-23
+2026,03,Manufactured Products,Printing And Reproduction Of Recorded Media,105.8,2022-23
+2026,03,Primary Articles,,111.4,2022-23
+2026,03,Primary Articles,Food Articles,112.8,2022-23
+2026,03,Primary Articles,Minerals,110.8,2022-23
+2026,03,Primary Articles,Non-Food Articles,107.4,2022-23
+2026,03,Wholesale Price Index,,104.6,2022-23
+2026,04,Food Index,,113.0,2022-23
+2026,04,Fuel & Power,,111.0,2022-23
+2026,04,Fuel & Power,Coal And Lignite,87.7,2022-23
+2026,04,Fuel & Power,Crude Petroleum & Natural Gas,138.8,2022-23
+2026,04,Fuel & Power,Electricity,90.8,2022-23
+2026,04,Fuel & Power,Mineral Oils,121.6,2022-23
+2026,04,Manufactured Products,,107.0,2022-23
+2026,04,Manufactured Products,Manufacture Of Basic Metals,103.5,2022-23
+2026,04,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,102.3,2022-23
+2026,04,Manufactured Products,Manufacture Of Beverages,104.4,2022-23
+2026,04,Manufactured Products,Manufacture Of Chemicals And Chemical Products,102.6,2022-23
+2026,04,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",101.7,2022-23
+2026,04,Manufactured Products,Manufacture Of Electrical Equipment,112.7,2022-23
+2026,04,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",104.4,2022-23
+2026,04,Manufactured Products,Manufacture Of Food Products,111.0,2022-23
+2026,04,Manufactured Products,Manufacture Of Furniture,105.6,2022-23
+2026,04,Manufactured Products,Manufacture Of Leather And Related Products,107.3,2022-23
+2026,04,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,105.1,2022-23
+2026,04,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",106.7,2022-23
+2026,04,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,99.0,2022-23
+2026,04,Manufactured Products,Manufacture Of Other Transport Equipment,106.0,2022-23
+2026,04,Manufactured Products,Manufacture Of Paper And Paper Products,93.7,2022-23
+2026,04,Manufactured Products,Manufacture Of Rubber And Plastics Products,106.0,2022-23
+2026,04,Manufactured Products,Manufacture Of Textiles,99.1,2022-23
+2026,04,Manufactured Products,Manufacture Of Tobacco Products,122.5,2022-23
+2026,04,Manufactured Products,Manufacture Of Wearing Apparel,111.0,2022-23
+2026,04,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",115.2,2022-23
+2026,04,Manufactured Products,Other Manufacturing,157.0,2022-23
+2026,04,Manufactured Products,Printing And Reproduction Of Recorded Media,107.0,2022-23
+2026,04,Primary Articles,,112.8,2022-23
+2026,04,Primary Articles,Food Articles,114.2,2022-23
+2026,04,Primary Articles,Minerals,118.8,2022-23
+2026,04,Primary Articles,Non-Food Articles,107.6,2022-23
+2026,04,Wholesale Price Index,,108.9,2022-23
+2026,05,Food Index,,114.1,2022-23
+2026,05,Fuel & Power,,113.4,2022-23
+2026,05,Fuel & Power,Coal And Lignite,86.6,2022-23
+2026,05,Fuel & Power,Crude Petroleum & Natural Gas,136.8,2022-23
+2026,05,Fuel & Power,Electricity,91.5,2022-23
+2026,05,Fuel & Power,Mineral Oils,125.7,2022-23
+2026,05,Manufactured Products,,108.0,2022-23
+2026,05,Manufactured Products,Manufacture Of Basic Metals,104.9,2022-23
+2026,05,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,102.9,2022-23
+2026,05,Manufactured Products,Manufacture Of Beverages,104.9,2022-23
+2026,05,Manufactured Products,Manufacture Of Chemicals And Chemical Products,103.6,2022-23
+2026,05,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",102.7,2022-23
+2026,05,Manufactured Products,Manufacture Of Electrical Equipment,114.2,2022-23
+2026,05,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",105.9,2022-23
+2026,05,Manufactured Products,Manufacture Of Food Products,112.4,2022-23
+2026,05,Manufactured Products,Manufacture Of Furniture,105.6,2022-23
+2026,05,Manufactured Products,Manufacture Of Leather And Related Products,108.4,2022-23
+2026,05,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,105.3,2022-23
+2026,05,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",107.0,2022-23
+2026,05,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,99.2,2022-23
+2026,05,Manufactured Products,Manufacture Of Other Transport Equipment,106.4,2022-23
+2026,05,Manufactured Products,Manufacture Of Paper And Paper Products,94.1,2022-23
+2026,05,Manufactured Products,Manufacture Of Rubber And Plastics Products,106.3,2022-23
+2026,05,Manufactured Products,Manufacture Of Textiles,102.1,2022-23
+2026,05,Manufactured Products,Manufacture Of Tobacco Products,122.8,2022-23
+2026,05,Manufactured Products,Manufacture Of Wearing Apparel,111.6,2022-23
+2026,05,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",115.0,2022-23
+2026,05,Manufactured Products,Other Manufacturing,158.2,2022-23
+2026,05,Manufactured Products,Printing And Reproduction Of Recorded Media,108.1,2022-23
+2026,05,Primary Articles,,114.0,2022-23
+2026,05,Primary Articles,Food Articles,115.1,2022-23
+2026,05,Primary Articles,Minerals,121.0,2022-23
+2026,05,Primary Articles,Non-Food Articles,109.1,2022-23
+2026,05,Wholesale Price Index,,110.1,2022-23
+2026,06,Food Index,,115.9,2022-23
+2026,06,Fuel & Power,,110.9,2022-23
+2026,06,Fuel & Power,Coal And Lignite,87.9,2022-23
+2026,06,Fuel & Power,Crude Petroleum & Natural Gas,120.2,2022-23
+2026,06,Fuel & Power,Electricity,91.2,2022-23
+2026,06,Fuel & Power,Mineral Oils,122.9,2022-23
+2026,06,Manufactured Products,,108.1,2022-23
+2026,06,Manufactured Products,Manufacture Of Basic Metals,101.6,2022-23
+2026,06,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,102.8,2022-23
+2026,06,Manufactured Products,Manufacture Of Beverages,105.1,2022-23
+2026,06,Manufactured Products,Manufacture Of Chemicals And Chemical Products,103.8,2022-23
+2026,06,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",103.4,2022-23
+2026,06,Manufactured Products,Manufacture Of Electrical Equipment,115.0,2022-23
+2026,06,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",106.1,2022-23
+2026,06,Manufactured Products,Manufacture Of Food Products,113.5,2022-23
+2026,06,Manufactured Products,Manufacture Of Furniture,105.8,2022-23
+2026,06,Manufactured Products,Manufacture Of Leather And Related Products,108.9,2022-23
+2026,06,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,105.5,2022-23
+2026,06,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",108.7,2022-23
+2026,06,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,99.8,2022-23
+2026,06,Manufactured Products,Manufacture Of Other Transport Equipment,107.2,2022-23
+2026,06,Manufactured Products,Manufacture Of Paper And Paper Products,93.8,2022-23
+2026,06,Manufactured Products,Manufacture Of Rubber And Plastics Products,106.7,2022-23
+2026,06,Manufactured Products,Manufacture Of Textiles,103.4,2022-23
+2026,06,Manufactured Products,Manufacture Of Tobacco Products,124.8,2022-23
+2026,06,Manufactured Products,Manufacture Of Wearing Apparel,111.9,2022-23
+2026,06,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",115.4,2022-23
+2026,06,Manufactured Products,Other Manufacturing,156.8,2022-23
+2026,06,Manufactured Products,Printing And Reproduction Of Recorded Media,108.0,2022-23
+2026,06,Primary Articles,,116.1,2022-23
+2026,06,Primary Articles,Food Articles,117.2,2022-23
+2026,06,Primary Articles,Minerals,123.8,2022-23
+2026,06,Primary Articles,Non-Food Articles,111.0,2022-23
+2026,06,Wholesale Price Index,,110.3,2022-23
+2026,07,Food Index,,117.0,2022-23
+2026,07,Fuel & Power,,105.2,2022-23
+2026,07,Fuel & Power,Coal And Lignite,88.4,2022-23
+2026,07,Fuel & Power,Crude Petroleum & Natural Gas,114.8,2022-23
+2026,07,Fuel & Power,Electricity,91.8,2022-23
+2026,07,Fuel & Power,Mineral Oils,113.2,2022-23
+2026,07,Manufactured Products,,108.4,2022-23
+2026,07,Manufactured Products,Manufacture Of Basic Metals,102.0,2022-23
+2026,07,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,103.2,2022-23
+2026,07,Manufactured Products,Manufacture Of Beverages,104.6,2022-23
+2026,07,Manufactured Products,Manufacture Of Chemicals And Chemical Products,103.0,2022-23
+2026,07,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",103.2,2022-23
+2026,07,Manufactured Products,Manufacture Of Electrical Equipment,115.5,2022-23
+2026,07,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",106.6,2022-23
+2026,07,Manufactured Products,Manufacture Of Food Products,114.9,2022-23
+2026,07,Manufactured Products,Manufacture Of Furniture,105.7,2022-23
+2026,07,Manufactured Products,Manufacture Of Leather And Related Products,108.7,2022-23
+2026,07,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,106.2,2022-23
+2026,07,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",109.1,2022-23
+2026,07,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,100.0,2022-23
+2026,07,Manufactured Products,Manufacture Of Other Transport Equipment,108.1,2022-23
+2026,07,Manufactured Products,Manufacture Of Paper And Paper Products,94.4,2022-23
+2026,07,Manufactured Products,Manufacture Of Rubber And Plastics Products,106.6,2022-23
+2026,07,Manufactured Products,Manufacture Of Textiles,103.9,2022-23
+2026,07,Manufactured Products,Manufacture Of Tobacco Products,125.1,2022-23
+2026,07,Manufactured Products,Manufacture Of Wearing Apparel,111.9,2022-23
+2026,07,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",115.9,2022-23
+2026,07,Manufactured Products,Other Manufacturing,154.2,2022-23
+2026,07,Manufactured Products,Printing And Reproduction Of Recorded Media,108.0,2022-23
+2026,07,Primary Articles,,117.3,2022-23
+2026,07,Primary Articles,Food Articles,118.2,2022-23
+2026,07,Primary Articles,Minerals,125.8,2022-23
+2026,07,Primary Articles,Non-Food Articles,112.6,2022-23
+2026,07,Wholesale Price Index,,110.0,2022-23
+2026,08,Food Index,,117.8,2022-23
+2026,08,Fuel & Power,,108.5,2022-23
+2026,08,Fuel & Power,Coal And Lignite,90.5,2022-23
+2026,08,Fuel & Power,Crude Petroleum & Natural Gas,120.3,2022-23
+2026,08,Fuel & Power,Electricity,91.4,2022-23
+2026,08,Fuel & Power,Mineral Oils,118.4,2022-23
+2026,08,Manufactured Products,,108.9,2022-23
+2026,08,Manufactured Products,Manufacture Of Basic Metals,102.7,2022-23
+2026,08,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,102.6,2022-23
+2026,08,Manufactured Products,Manufacture Of Beverages,105.3,2022-23
+2026,08,Manufactured Products,Manufacture Of Chemicals And Chemical Products,104.0,2022-23
+2026,08,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",103.6,2022-23
+2026,08,Manufactured Products,Manufacture Of Electrical Equipment,116.1,2022-23
+2026,08,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",106.8,2022-23
+2026,08,Manufactured Products,Manufacture Of Food Products,116.5,2022-23
+2026,08,Manufactured Products,Manufacture Of Furniture,105.4,2022-23
+2026,08,Manufactured Products,Manufacture Of Leather And Related Products,108.7,2022-23
+2026,08,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,106.2,2022-23
+2026,08,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",109.5,2022-23
+2026,08,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,99.6,2022-23
+2026,08,Manufactured Products,Manufacture Of Other Transport Equipment,108.1,2022-23
+2026,08,Manufactured Products,Manufacture Of Paper And Paper Products,94.7,2022-23
+2026,08,Manufactured Products,Manufacture Of Rubber And Plastics Products,107.1,2022-23
+2026,08,Manufactured Products,Manufacture Of Textiles,104.0,2022-23
+2026,08,Manufactured Products,Manufacture Of Tobacco Products,125.2,2022-23
+2026,08,Manufactured Products,Manufacture Of Wearing Apparel,112.2,2022-23
+2026,08,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",115.6,2022-23
+2026,08,Manufactured Products,Other Manufacturing,154.2,2022-23
+2026,08,Manufactured Products,Printing And Reproduction Of Recorded Media,108.0,2022-23
+2026,08,Primary Articles,,117.4,2022-23
+2026,08,Primary Articles,Food Articles,118.5,2022-23
+2026,08,Primary Articles,Minerals,125.4,2022-23
+2026,08,Primary Articles,Non-Food Articles,112.4,2022-23
+2026,08,Wholesale Price Index,,110.8,2022-23
+2026,09,Food Index,,120.0,2022-23
+2026,09,Fuel & Power,,111.4,2022-23
+2026,09,Fuel & Power,Coal And Lignite,95.1,2022-23
+2026,09,Fuel & Power,Crude Petroleum & Natural Gas,141.9,2022-23
+2026,09,Fuel & Power,Electricity,94.6,2022-23
+2026,09,Fuel & Power,Mineral Oils,119.3,2022-23
+2026,09,Manufactured Products,,110.0,2022-23
+2026,09,Manufactured Products,Manufacture Of Basic Metals,106.0,2022-23
+2026,09,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,103.3,2022-23
+2026,09,Manufactured Products,Manufacture Of Beverages,105.7,2022-23
+2026,09,Manufactured Products,Manufacture Of Chemicals And Chemical Products,105.7,2022-23
+2026,09,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",104.0,2022-23
+2026,09,Manufactured Products,Manufacture Of Electrical Equipment,117.0,2022-23
+2026,09,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",107.1,2022-23
+2026,09,Manufactured Products,Manufacture Of Food Products,116.8,2022-23
+2026,09,Manufactured Products,Manufacture Of Furniture,105.9,2022-23
+2026,09,Manufactured Products,Manufacture Of Leather And Related Products,109.0,2022-23
+2026,09,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,106.6,2022-23
+2026,09,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",110.0,2022-23
+2026,09,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,100.6,2022-23
+2026,09,Manufactured Products,Manufacture Of Other Transport Equipment,108.7,2022-23
+2026,09,Manufactured Products,Manufacture Of Paper And Paper Products,95.2,2022-23
+2026,09,Manufactured Products,Manufacture Of Rubber And Plastics Products,108.6,2022-23
+2026,09,Manufactured Products,Manufacture Of Textiles,105.1,2022-23
+2026,09,Manufactured Products,Manufacture Of Tobacco Products,124.4,2022-23
+2026,09,Manufactured Products,Manufacture Of Wearing Apparel,112.7,2022-23
+2026,09,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",115.3,2022-23
+2026,09,Manufactured Products,Other Manufacturing,155.6,2022-23
+2026,09,Manufactured Products,Printing And Reproduction Of Recorded Media,108.3,2022-23
+2026,09,Primary Articles,,120.0,2022-23
+2026,09,Primary Articles,Food Articles,121.8,2022-23
+2026,09,Primary Articles,Minerals,125.4,2022-23
+2026,09,Primary Articles,Non-Food Articles,113.6,2022-23
+2026,09,Wholesale Price Index,,112.5,2022-23
+2026,10,Food Index,,120.2,2022-23
+2026,10,Fuel & Power,,115.7,2022-23
+2026,10,Fuel & Power,Coal And Lignite,96.9,2022-23
+2026,10,Fuel & Power,Crude Petroleum & Natural Gas,148.6,2022-23
+2026,10,Fuel & Power,Electricity,96.5,2022-23
+2026,10,Fuel & Power,Mineral Oils,124.9,2022-23
+2026,10,Manufactured Products,,110.2,2022-23
+2026,10,Manufactured Products,Manufacture Of Basic Metals,106.9,2022-23
+2026,10,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,102.9,2022-23
+2026,10,Manufactured Products,Manufacture Of Beverages,106.0,2022-23
+2026,10,Manufactured Products,Manufacture Of Chemicals And Chemical Products,106.6,2022-23
+2026,10,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",104.3,2022-23
+2026,10,Manufactured Products,Manufacture Of Electrical Equipment,116.8,2022-23
+2026,10,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",107.4,2022-23
+2026,10,Manufactured Products,Manufacture Of Food Products,117.1,2022-23
+2026,10,Manufactured Products,Manufacture Of Furniture,106.8,2022-23
+2026,10,Manufactured Products,Manufacture Of Leather And Related Products,109.3,2022-23
+2026,10,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,106.7,2022-23
+2026,10,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",110.3,2022-23
+2026,10,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,100.2,2022-23
+2026,10,Manufactured Products,Manufacture Of Other Transport Equipment,108.7,2022-23
+2026,10,Manufactured Products,Manufacture Of Paper And Paper Products,96.9,2022-23
+2026,10,Manufactured Products,Manufacture Of Rubber And Plastics Products,109.0,2022-23
+2026,10,Manufactured Products,Manufacture Of Textiles,104.8,2022-23
+2026,10,Manufactured Products,Manufacture Of Tobacco Products,125.7,2022-23
+2026,10,Manufactured Products,Manufacture Of Wearing Apparel,112.7,2022-23
+2026,10,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",115.4,2022-23
+2026,10,Manufactured Products,Other Manufacturing,152.1,2022-23
+2026,10,Manufactured Products,Printing And Reproduction Of Recorded Media,108.3,2022-23
+2026,10,Primary Articles,,120.6,2022-23
+2026,10,Primary Articles,Food Articles,121.9,2022-23
+2026,10,Primary Articles,Minerals,126.5,2022-23
+2026,10,Primary Articles,Non-Food Articles,115.6,2022-23
+2026,10,Wholesale Price Index,,113.3,2022-23
+2026,11,Food Index,,121.9,2022-23
+2026,11,Fuel & Power,,116.0,2022-23
+2026,11,Fuel & Power,Coal And Lignite,95.9,2022-23
+2026,11,Fuel & Power,Crude Petroleum & Natural Gas,130.5,2022-23
+2026,11,Fuel & Power,Electricity,101.8,2022-23
+2026,11,Fuel & Power,Mineral Oils,124.3,2022-23
+2026,11,Manufactured Products,,109.7,2022-23
+2026,11,Manufactured Products,Manufacture Of Basic Metals,106.0,2022-23
+2026,11,Manufactured Products,Manufacture Of Basic Pharmaceutical Products And Pharmaceutical Preparations,102.7,2022-23
+2026,11,Manufactured Products,Manufacture Of Beverages,105.9,2022-23
+2026,11,Manufactured Products,Manufacture Of Chemicals And Chemical Products,105.9,2022-23
+2026,11,Manufactured Products,"Manufacture Of Computer, Electronic And Optical Products",103.6,2022-23
+2026,11,Manufactured Products,Manufacture Of Electrical Equipment,116.4,2022-23
+2026,11,Manufactured Products,"Manufacture Of Fabricated Metal Products, Except Machinery And Equipment",106.8,2022-23
+2026,11,Manufactured Products,Manufacture Of Food Products,117.7,2022-23
+2026,11,Manufactured Products,Manufacture Of Furniture,106.1,2022-23
+2026,11,Manufactured Products,Manufacture Of Leather And Related Products,109.1,2022-23
+2026,11,Manufactured Products,Manufacture Of Machinery And Equipment N.E.C.,106.5,2022-23
+2026,11,Manufactured Products,"Manufacture Of Motor Vehicles, Trailers And Semi-Trailers",110.3,2022-23
+2026,11,Manufactured Products,Manufacture Of Other Non-Metallic Mineral Products,100.4,2022-23
+2026,11,Manufactured Products,Manufacture Of Other Transport Equipment,108.7,2022-23
+2026,11,Manufactured Products,Manufacture Of Paper And Paper Products,96.6,2022-23
+2026,11,Manufactured Products,Manufacture Of Rubber And Plastics Products,109.2,2022-23
+2026,11,Manufactured Products,Manufacture Of Textiles,105.1,2022-23
+2026,11,Manufactured Products,Manufacture Of Tobacco Products,124.8,2022-23
+2026,11,Manufactured Products,Manufacture Of Wearing Apparel,112.0,2022-23
+2026,11,Manufactured Products,"Manufacture Of Wood And Products Of Wood And Cork, Except Furniture; Manufacture Of Articles Of Straw And Plaiting Materials",115.1,2022-23
+2026,11,Manufactured Products,Other Manufacturing,144.3,2022-23
+2026,11,Manufactured Products,Printing And Reproduction Of Recorded Media,108.5,2022-23
+2026,11,Primary Articles,,122.8,2022-23
+2026,11,Primary Articles,Food Articles,124.2,2022-23
+2026,11,Primary Articles,Minerals,125.1,2022-23
+2026,11,Primary Articles,Non-Food Articles,118.4,2022-23
+2026,11,Wholesale Price Index,,113.6,2022-23
