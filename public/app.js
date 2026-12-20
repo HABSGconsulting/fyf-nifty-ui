@@ -1094,9 +1094,7 @@
   });
 
   if ($("btnExportCsv")) $("btnExportCsv").addEventListener("click", exportHistoryCsv);
-  // PDF reports are for signed-in members: the buttons ask FYF.auth (public/fyf-ui/fyf-auth.js) to check the session first.
-  function gatedPdf(id, name) { if ($(id)) $(id).addEventListener("click", function () { if (window.FYF && FYF.auth) FYF.auth.download(name); }); }
-  gatedPdf("btnPrintPdf", "market"); gatedPdf("btnWeeklyPdf", "weekly");
+  // The PDF buttons (data-pdf="market" / "weekly") are handled by public/fyf-ui/fyf-auth.js; the shared sign-in checks the visitor first.
   $("btnDrawerClose").addEventListener("click", closeDrawer);
   $("drawerBackdrop").addEventListener("click", closeDrawer);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });

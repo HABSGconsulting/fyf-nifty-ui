@@ -5,6 +5,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 CONTENT_GUIDES = ROOT / "content" / "guides"
 PUBLIC_DIR = ROOT / "public"
+# PDF reports served at /pdf/<file> (see the _redirects step below and public/fyf-ui/fyf-auth.js).
+PDF_RELEASE = "https://github.com/HABSGconsulting/fyf-nifty-ui/releases/download/booklet-latest/"
+PDF_FILES = ("fyf-market-booklet.pdf", "fyf-weekly-review.pdf", "fyf-economy-report.pdf")
 RELATED_JSON = ROOT / "data" / "guide_related_posts.json"
 
 GUIDES_META = [
@@ -758,10 +761,14 @@ def main():
     }
     (PUBLIC_DIR / "guide-graph.json").write_text(json.dumps({"count": len(graph_export), "guides": graph_export}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    # Cloudflare Pages 301 cutover redirects to guides.fundyourfreedom.in
+    # Cloudflare Pages 301 cutover redirects to guides.fundyourfreedom.in, and the PDF downloads.
+    # The PDFs are built by the Data Runner and kept on the repository's booklet-latest release (not committed),
+    # so /pdf/<file> sends the browser to that file. Without these lines Pages answers /pdf/... with the
+    # terminal's HTML page, and the PDF button saves a web page instead of the report.
     (PUBLIC_DIR / "_redirects").write_text(
         "/guides/* https://guides.fundyourfreedom.in/:splat 301\n"
-        "/hi/guides/* https://guides.fundyourfreedom.in/hi/:splat 301\n",
+        "/hi/guides/* https://guides.fundyourfreedom.in/hi/:splat 301\n"
+        + "".join(f"/pdf/{f} {PDF_RELEASE}{f} 302\n" for f in PDF_FILES),
         encoding="utf-8",
     )
 
