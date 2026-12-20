@@ -4,6 +4,17 @@ sys.path.insert(0, os.path.join(ROOT, "scripts", "report"))
 
 
 class ReportTest(unittest.TestCase):
+    def test_ordinal_suffixes(self):
+        import kit as K
+        self.assertEqual([K.nth(x) for x in (1, 2, 3, 4, 11, 12, 13, 21, 22, 32, 101, 111)],
+                         ["1st", "2nd", "3rd", "4th", "11th", "12th", "13th", "21st", "22nd", "32nd", "101st", "111th"])
+
+    def test_weekly_uses_right_ordinal(self):
+        import re, weekly_report as W
+        html = "".join(p[2] for p in W.build()[1])
+        for n, suf in re.findall(r"(\d+)(st|nd|rd|th) percentile", html):
+            self.assertEqual(n + suf, __import__("kit").nth(int(n)))
+
     def test_builds_all_pages_with_links_and_footer(self):
         import market_report as M
         out = os.path.join(ROOT, "public", "booklet", "_t.html")

@@ -36,9 +36,7 @@ def sample(pts, n=700):
 
 
 def pctile_word(p):
-    p = int(round(p))
-    suf = "th" if 10 <= p % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(p % 10, "th")
-    return f"{p}{suf} percentile"
+    return f"{K.nth(p)} percentile"
 
 
 def load():

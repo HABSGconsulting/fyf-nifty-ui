@@ -98,6 +98,13 @@ def pct(x, d=2, sign=True):
     return "–" if x is None else num(x, d, sign) + "%"
 
 
+def nth(p):
+    """Whole number with its English ordinal suffix: 1st, 2nd, 3rd, 4th, 11th, 12th, 13th, 21st, 32nd."""
+    p = int(round(p))
+    suf = "th" if 10 <= p % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(p % 10, "th")
+    return f"{p}{suf}"
+
+
 def cls(x):
     return "pos" if (x or 0) > 0 else "neg" if (x or 0) < 0 else ""
 

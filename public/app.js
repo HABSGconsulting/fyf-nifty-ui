@@ -12,6 +12,7 @@
 
   function $(id) { return document.getElementById(id); }
 
+  function ord(v) { v = Math.round(v); var s = ["th", "st", "nd", "rd"], m = v % 100; return v + (s[(m - 20) % 10] || s[m] || s[0]); }
   function fmtNum(n, dec) {
     if (n === null || n === undefined || isNaN(n)) return "—";
     return Number(n).toLocaleString("en-IN", { minimumFractionDigits: dec, maximumFractionDigits: dec });
@@ -609,11 +610,11 @@
     if (!v || !v.available || !$("valuationPanel")) return;
     $("valuationPanel").hidden = false;
     $("valKicker").textContent = "VALUATION CONTEXT · CONSOLIDATED BASELINE (" + v.baseline_start.slice(0, 4) + "–" + v.as_of.slice(0, 4) + " · AS OF " + v.as_of + ")";
-    $("valZoneBadge").textContent = v.zone + " (" + v.pe.percentile + "th pct)";
+    $("valZoneBadge").textContent = v.zone + " (" + ord(v.pe.percentile) + " pct)";
     $("valGrid").innerHTML =
-      '<div class="tm-val-card"><span>Trailing P/E (Consolidated)</span><strong class="mono">' + fmtNum(v.pe.current, 2) + '×</strong><small>Post-2021 Median: ' + fmtNum(v.pe.median, 2) + '× · ' + v.pe.percentile + 'th pct</small></div>' +
-      '<div class="tm-val-card"><span>Price-to-Book (P/B)</span><strong class="mono">' + fmtNum(v.pb.current, 2) + '×</strong><small>Post-2021 Median: ' + fmtNum(v.pb.median, 2) + '×' + (v.pb.percentile !== null ? (' · ' + v.pb.percentile + 'th pct') : '') + '</small></div>' +
-      '<div class="tm-val-card"><span>Dividend Yield</span><strong class="mono">' + fmtNum(v.div_yield.current, 2) + '%</strong><small>Post-2021 Median: ' + fmtNum(v.div_yield.median, 2) + '%' + (v.div_yield.percentile !== null ? (' · ' + v.div_yield.percentile + 'th pct') : '') + '</small></div>';
+      '<div class="tm-val-card"><span>Trailing P/E (Consolidated)</span><strong class="mono">' + fmtNum(v.pe.current, 2) + '×</strong><small>Post-2021 Median: ' + fmtNum(v.pe.median, 2) + '× · ' + ord(v.pe.percentile) + ' pct</small></div>' +
+      '<div class="tm-val-card"><span>Price-to-Book (P/B)</span><strong class="mono">' + fmtNum(v.pb.current, 2) + '×</strong><small>Post-2021 Median: ' + fmtNum(v.pb.median, 2) + '×' + (v.pb.percentile !== null ? (' · ' + ord(v.pb.percentile) + ' pct') : '') + '</small></div>' +
+      '<div class="tm-val-card"><span>Dividend Yield</span><strong class="mono">' + fmtNum(v.div_yield.current, 2) + '%</strong><small>Post-2021 Median: ' + fmtNum(v.div_yield.median, 2) + '%' + (v.div_yield.percentile !== null ? (' · ' + ord(v.div_yield.percentile) + ' pct') : '') + '</small></div>';
     document.querySelectorAll(".tm-val-zones .vz").forEach(function (el) {
       el.classList.toggle("is-active", el.getAttribute("data-vz") === v.zone);
     });
@@ -699,7 +700,7 @@
     // 10Y+ Volatility Percentile in Temperament card
     if (lh.percentiles && lh.percentiles.vol_20d_percentile !== null && $("volPctileCell")) {
       $("volPctileCell").hidden = false;
-      $("statVolPctile").textContent = lh.percentiles.vol_20d_percentile + "th pct (±" + fmtNum(lh.percentiles.expected_1sigma_monthly_pct, 1) + "% 1σ/mo)";
+      $("statVolPctile").textContent = ord(lh.percentiles.vol_20d_percentile) + " pct (±" + fmtNum(lh.percentiles.expected_1sigma_monthly_pct, 1) + "% 1σ/mo)";
     }
 
     // Rolling Returns & SIP XIRR
@@ -840,7 +841,7 @@
         "3-PILLAR VALUATION CONTEXT",
         "Reading P/E, P/B & Dividend Yield Together",
         [
-          ["Trailing P/E", val.pe ? (fmtNum(val.pe.current, 2) + "× (" + val.pe.percentile + "th pct)") : "—"],
+          ["Trailing P/E", val.pe ? (fmtNum(val.pe.current, 2) + "× (" + ord(val.pe.percentile) + " pct)") : "—"],
           ["Post-2021 Median P/E", val.pe ? (fmtNum(val.pe.median, 2) + "×") : "—"],
           ["Price-to-Book (P/B)", val.pb ? (fmtNum(val.pb.current, 2) + "×") : "—"],
           ["Dividend Yield", val.div_yield ? (fmtNum(val.div_yield.current, 2) + "%") : "—"]

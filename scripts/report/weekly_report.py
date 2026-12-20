@@ -125,7 +125,7 @@ def build(now=None):
           f'<div style="display:flex;gap:6mm;align-items:center;margin:0 0 3mm"><div style="width:20mm;flex:none">{K.qr_svg(SITE)}</div><div class="lead" style="margin:0">The index closed at <b>{close:,.2f}</b>, {"up" if wpct >= 0 else "down"} {abs(wpct):.2f}% on the week. <a href="{SITE}" style="color:{K.TEAL_D};font-weight:700">{SITE.replace("https://", "")}</a> has the live terminal; scan the code or tap the link.</div></div>'
           + K.kpis([("Week", K.pct(wpct), f"From {base['close']:,.2f} on {K.dstr(base['date'], 'd M')}"), ("Year to date", K.pct(ytd), "Since the last close of 2025"), ("Sessions rising", f"{up} of 5", f"Range {lo:,.0f} to {hi:,.0f}")], 3)
           + '<h2>The five sessions <small>daily change, per cent</small></h2>' + K.fig(ch, "Each bar is one session’s change from the previous close.")
-          + f'<p>A five-session change of {K.pct(wpct)} sits at the {int(round(pctile))}th percentile of all {len(r5):,} five-session windows since 2007: {pctile:.0f}% of them were lower.</p>'
+          + f'<p>A five-session change of {K.pct(wpct)} sits at the {K.nth(pctile)} percentile of all {len(r5):,} five-session windows since 2007: {pctile:.0f}% of them were lower.</p>'
           + sec_html
           + K.insight("The index’s last five sessions, and how unusual a week of this size has been over the record.", "A weekly view is quieter than a daily one but still moves a lot by chance.", "Five sessions is a short window; it tells you what happened, not what comes next."))
     p2 = ('<div class="kick">Markets and rates</div><h1>Against a week earlier</h1>'
