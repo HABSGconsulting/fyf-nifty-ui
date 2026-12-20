@@ -132,17 +132,27 @@ def build(now=None):
     sig = A["sigma"]["std_1y_pct"]
     bchart = K.bars(daily, [K.dstr(h["date"], "d M") if i % 5 == 0 else "" for i, h in enumerate(last30)], h=170, yfmt=lambda x: f"{x:.1f}%", label_fmt=None)
     ov = T["overnight_vs_intraday"]
-    inner = (f'<div class="kick">Latest session</div><h1>{K.dstr(T["date"])} in context</h1>'
-             f'<p class="lead">The index moved {K.pct(T["ret_pct"])}. Measured against how much it usually moves in a day, that is {T["fixed_z"]:.2f} standard deviations; a move this size or larger happened on about 1 session in {T["one_in_n_1y"]:.1f} over the past year.</p>'
-             + K.kpis([("Daily move", K.pct(T["ret_pct"]), f"Rank {T['rank_abs_1y']:.0f}% of the past year’s moves by size"),
-                       ("In standard deviations", f"{T['fixed_z']:.2f}σ", f"One-year σ {T['fixed_sigma_pct']:.2f}% · recent-weighted σ {T['ewma_sigma_pct']:.2f}%"),
-                       ("Day’s range", K.pct(T["range_pct"], 2, False), f"Wider than {T['range_pctile_1y']:.0f}% of days in the past year")], 3)
-             + '<div class="cols"><div><h2>The session in numbers</h2>'
+    # When the latest bar is not confirmed yet (for example volume 0), deep_analytics leaves out the open, high, low,
+    # gap and range readings, as the terminal does. The report then shows the close only and says why.
+    if T.get("bar_unconfirmed") or "range_pct" not in T:
+        day_range_kpi = ("Day’s range", "—", "Waiting for the confirmed final bar")
+        session_detail = (f'<h2>The session in numbers</h2>'
+                          + K.table(["", "Level"], [("Close", f"{T['close']:,.2f}"), ("Previous close", f"{T['prev_close']:,.2f}")], right=(1,))
+                          + '<p class="note">The day’s open, high, low, opening gap and range are left out until the exchange’s final bar for this session is confirmed.</p>')
+    else:
+        day_range_kpi = ("Day’s range", K.pct(T["range_pct"], 2, False), f"Wider than {T['range_pctile_1y']:.0f}% of days in the past year")
+        session_detail = ('<div class="cols"><div><h2>The session in numbers</h2>'
              + K.table(["", "Level"], [("Open", f"{T['open']:,.2f}"), ("High", f"{T['high']:,.2f}"), ("Low", f"{T['low']:,.2f}"), ("Close", f"{T['close']:,.2f}"), ("Previous close", f"{T['prev_close']:,.2f}")], right=(1,))
              + '</div><div><h2>Where the move came from</h2>'
              + K.table(["", "Value"], [("Opening gap", f"<span class='{K.cls(T['gap_pct'])}'>{K.pct(T['gap_pct'])}</span>"), ("Open to close", f"<span class='{K.cls(T['intraday_pct'])}'>{K.pct(T['intraday_pct'])}</span>"),
                                        ("Gap as share of the day’s move", f"{T['gap_share_pct']:.0f}%"), ("Close within the day’s range", f"{T['close_location'] * 100:.0f}% <span style='color:{K.MUTED}'>(0 = low, 100 = high)</span>")], right=(1,))
-             + '</div></div>'
+             + '</div></div>')
+    inner = (f'<div class="kick">Latest session</div><h1>{K.dstr(T["date"])} in context</h1>'
+             f'<p class="lead">The index moved {K.pct(T["ret_pct"])}. Measured against how much it usually moves in a day, that is {T["fixed_z"]:.2f} standard deviations; a move this size or larger happened on about 1 session in {T["one_in_n_1y"]:.1f} over the past year.</p>'
+             + K.kpis([("Daily move", K.pct(T["ret_pct"]), f"Rank {T['rank_abs_1y']:.0f}% of the past year’s moves by size"),
+                       ("In standard deviations", f"{T['fixed_z']:.2f}σ", f"One-year σ {T['fixed_sigma_pct']:.2f}% · recent-weighted σ {T['ewma_sigma_pct']:.2f}%"),
+                       day_range_kpi], 3)
+             + session_detail
              + '<h2>The last 30 sessions <small>daily change, per cent</small></h2>' + K.fig(bchart, f"Bars show each session’s change. For scale, one standard deviation of daily moves over the past year is ±{sig:.2f}%.")
              + '<h2>Overnight against daytime <small>past year, ' + f"{ov['n']} sessions</small></h2>"
              + f'<p>Adding up only the overnight gaps gives {K.pct(ov["overnight_cum_pct"], 1)}; adding up only the open-to-close moves gives {K.pct(ov["intraday_cum_pct"], 1)}. Overnight and daytime moves each varied at about {ov["overnight_vol_ann_pct"]:.0f}% a year, and on {ov["gap_dominated_days_pct"]:.0f}% of days the opening gap was the larger part of the move.</p>')
