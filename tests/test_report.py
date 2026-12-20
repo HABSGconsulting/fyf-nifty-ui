@@ -83,9 +83,12 @@ class WeeklyReportTest(unittest.TestCase):
         n = W.render(out)
         html = open(out, encoding="utf-8").read()
         os.remove(out)
-        self.assertEqual(n, 3)
+        self.assertEqual(n, 4)
         self.assertIn("markets.fundyourfreedom.in", html)
         self.assertIn("ARN-76668", html)
+        pages = html.split('<section class="pg')[1:]
+        for i, pg in enumerate(pages, 1):
+            self.assertIn("Mutual Fund investments are subject to market risks", pg, f"page {i} has no market-risk line")
 
 
 if __name__ == "__main__":

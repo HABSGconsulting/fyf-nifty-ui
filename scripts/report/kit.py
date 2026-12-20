@@ -40,7 +40,7 @@ body { font-family: 'Noto Sans', sans-serif; color: %(BODY)s; font-size: 9.4pt; 
 .hd { flex: 0 0 15mm; background: %(INK)s; color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 14mm; }
 .hd b { font-family: 'Fraunces', serif; font-size: 11.5pt; font-weight: 600; letter-spacing: .01em; } .hd small { display: block; font-size: 6.8pt; color: #9EE6DA; letter-spacing: .04em; }
 .hd .r { text-align: right; font-size: 7.4pt; color: #D7E6E1; line-height: 1.4; }
-.ft { flex: 0 0 13mm; background: %(INK)s; color: #D7E6E1; display: flex; align-items: center; justify-content: space-between; padding: 0 14mm; font-size: 6.9pt; gap: 8mm; line-height: 1.4; }
+.ft { flex: 0 0 15mm; background: %(INK)s; color: #D7E6E1; display: flex; align-items: center; justify-content: space-between; padding: 0 14mm; font-size: 6.9pt; gap: 8mm; line-height: 1.4; }
 .ft strong { color: #fff; } .ft .n { color: #9EE6DA; font-weight: 700; white-space: nowrap; font-size: 7.4pt; }
 .bd { flex: 1; padding: 9mm 14mm 5mm; overflow: hidden; position: relative; }
 .kick { font-size: 7.2pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: %(AMBER)s; margin: 0 0 1.6mm; }
@@ -66,7 +66,7 @@ td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; } tr.hl td {
 .box.am { background: %(AMBER_S)s; }
 ul.pts { margin: 0 0 2mm; padding: 0; list-style: none; } ul.pts li { padding: 0 0 1.8mm 5mm; position: relative; } ul.pts li:before { content: ''; position: absolute; left: 0; top: 2.1mm; width: 2mm; height: 2mm; border-radius: 50%%; background: %(TEAL)s; }
 .ins { border-left: 1.1mm solid %(TEAL)s; background: %(SOFT)s; padding: 2.4mm 3.4mm; margin: 3.2mm 0 0; border-radius: 0 1.6mm 1.6mm 0; font-size: 8.3pt; line-height: 1.42; color: %(BODY)s; }
-.ins b { color: %(TEAL_D)s; }
+.ins b { color: %(TEAL_D)s; } .ins p { margin: 0 0 1.2mm; } .ins p:last-child { margin: 0; }
 .ins .t { font: 700 6.9pt "Noto Sans"; letter-spacing: .12em; text-transform: uppercase; color: %(AMBER)s; margin-bottom: .8mm; }
 .more { position: absolute; left: 14mm; right: 14mm; bottom: 4mm; border-top: .25mm solid %(LINE)s; padding-top: 2mm; font-size: 7.6pt; color: %(MUTED)s; display: flex; justify-content: space-between; gap: 6mm; }
 .more a { color: %(TEAL_D)s; font-weight: 600; text-decoration: none; }
@@ -244,6 +244,31 @@ def bars(values, labels, w=680, h=170, colors=None, yfmt=lambda v: f"{v:,.0f}", 
     return "".join(o)
 
 
+def hbars(rows, ref=None, w=680, row_h=22, fmt=lambda v: f"{v:+.2f}%", ref_label="NIFTY 50"):
+    """rows: [(label, value)] as horizontal bars from a zero line, gains teal and falls red. ref draws a dashed line for a benchmark."""
+    vals = [v for _, v in rows] + ([ref] if ref is not None else []) + [0]
+    lo, hi = min(vals), max(vals)
+    pad = (hi - lo) * .12 or 1
+    lo, hi = lo - pad, hi + pad
+    xl, xr, top = 92, w - 12, 16
+    h = top + len(rows) * row_h + 6
+    X = lambda v: xl + (v - lo) / ((hi - lo) or 1) * (xr - xl)
+    o = [f'<svg viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" role="img">']
+    o.append(f'<line x1="{X(0):.1f}" x2="{X(0):.1f}" y1="{top - 4}" y2="{h - 4}" stroke="{INK}" stroke-width=".8"/>')
+    for i, (lab, v) in enumerate(rows):
+        y = top + i * row_h
+        a, b = sorted((X(0), X(v)))
+        o.append(f'<text x="0" y="{y + row_h / 2 + 3:.1f}" font-size="9.6" font-weight="600" fill="{INK}" font-family="Noto Sans">{e(lab)}</text>')
+        o.append(f'<rect x="{a:.1f}" y="{y + 4:.1f}" width="{max(b - a, .8):.1f}" height="{row_h - 8}" rx="1.5" fill="{TEAL if v >= 0 else LOSS}"/>')
+        tx, anc = (b + 4, "start") if v >= 0 else (a - 4, "end")
+        o.append(f'<text x="{tx:.1f}" y="{y + row_h / 2 + 3:.1f}" text-anchor="{anc}" font-size="8.8" font-weight="600" fill="{INK}" font-family="Noto Sans">{e(fmt(v))}</text>')
+    if ref is not None:
+        o.append(f'<line x1="{X(ref):.1f}" x2="{X(ref):.1f}" y1="{top - 6}" y2="{h - 2}" stroke="{AMBER}" stroke-width="1.2" stroke-dasharray="4 3"/>')
+        o.append(f'<text x="{X(ref):.1f}" y="{top - 8}" text-anchor="middle" font-size="8.6" font-weight="700" fill="{AMBER}" font-family="Noto Sans">{e(ref_label)} {e(fmt(ref))}</text>')
+    o.append("</svg>")
+    return "".join(o)
+
+
 def scatter(points_xy, xline=None, trend=None, w=680, h=220, xlabel="", yfmt=lambda v: f"{v:.0f}%"):
     x0, x1, y0, y1 = 46, w - 14, 14, h - 34
     xs = [p[0] for p in points_xy]
@@ -306,12 +331,18 @@ def heat_months(monthly):
 def page(inner, n, total, title, ctx, cls_="", more_html=""):
     hd = (f'<div class="hd"><div><b>Markets</b><small>By Fund Your Freedom</small></div>'
           f'<div class="r"><b style="font-size:8pt;color:#fff;font-family:Noto Sans">{e(ctx["doc"])}</b><br>Data as of {e(ctx["asof"])} · Generated {e(ctx["generated"])}</div></div>')
-    ft = (f'<div class="ft"><span><strong>Fund Your Freedom</strong> · Akhilesh Gururani · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766<br>Education, not advice. Descriptive statistics of past data; not a forecast or recommendation.</span><span class="n">Page {n} of {total}</span></div>')
+    ft = (f'<div class="ft"><span><strong>Fund Your Freedom</strong> · Akhilesh Gururani · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766<br><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b><br>Education, not advice. Descriptive statistics of past data; not a forecast or recommendation.</span><span class="n">Page {n} of {total}</span></div>')
     return f'<section class="pg {cls_}">{hd}<div class="bd" data-title="{e(title)}">{inner}{more_html}</div>{ft}</section>'
 
 
 def document(pages_html, title="Report"):
     return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title><style>{font_css()}{CSS}</style></head><body>{"".join(pages_html)}</body></html>'
+
+
+def reading(title, paras, keep=""):
+    """A plain-words box that quotes the page's own numbers (the report's version of a Read insight)."""
+    body = "".join(f"<p>{x}</p>" for x in paras)
+    return (f'<div class="ins"><div class="t">{e(title)}</div>{body}' + (f'<p><b>Keep in mind.</b> {keep}</p>' if keep else "") + '</div>')
 
 
 def insight(shows, matters, limit):
