@@ -8,7 +8,7 @@ on:
         description: 'probe = reachability table; explore = page structure of candidate sources'
         default: 'explore'
         type: choice
-        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi', 'mospi-feed', 'pib', 'extract', 'cpi2024', 'cpi2024-feed', 'bonds_probe', 'bonds_probe2', 'bonds_probe3', 'bonds', 'indices_probe', 'nas_probe', 'nas_probe2', 'nas_probe3', 'nas_feed', 'flows_probe', 'gsec_daily_probe']
+        options: ['probe', 'explore', 'explore2', 'feeds', 'mospi', 'mospi-feed', 'pib', 'extract', 'cpi2024', 'cpi2024-feed', 'bonds_probe', 'bonds_probe2', 'bonds_probe3', 'bonds', 'indices_probe', 'nas_probe', 'nas_probe2', 'nas_probe3', 'nas_feed', 'flows_probe']
 
 permissions:
   contents: read
