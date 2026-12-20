@@ -91,7 +91,7 @@ def pick_guides(g, moves):
     """Guides that explain what moved most this week; the NIFTY basics guide fills any gap."""
     want = []
     if moves.get("sector_spread", 0) >= 4:
-        want.append("direction-vs-width-market-temperament")
+        want.append("what-is-nifty-50")
     if abs(moves.get("vix", 0)) >= 1:
         want.append("implied-vs-realised-volatility-india-vix")
     if moves.get("flows"):
@@ -105,7 +105,7 @@ def pick_guides(g, moves):
     for k in want:
         if k in g and k not in out:
             out.append(k)
-    return out[:4]
+    return out[:3]
 
 
 def build(now=None):
@@ -128,7 +128,7 @@ def build(now=None):
     word = "rose" if wpct >= 0 else "fell"
 
     # ---------------------------------------------------------------- page 1: the week
-    ch = K.bars([h["pct_change"] for h in wk], [K.dstr(h["date"], "d M") + " · " + h.get("weekday_short", "") for h in wk], h=150, label_fmt=lambda x: f"{x:+.2f}%", yfmt=lambda x: f"{x:.1f}%")
+    ch = K.bars([h["pct_change"] for h in wk], [K.dstr(h["date"], "d M") + " · " + h.get("weekday_short", "") for h in wk], h=150, label_fmt=lambda x: K.pct(x), yfmt=lambda x: f"{x:.1f}%")
     sp = [(date.fromisoformat(d).toordinal(), v) for d, v in c["analytics"]["hero_sparkline_3m"]]
     wk_pts = [p for p in sp if p[0] >= date.fromisoformat(base["date"]).toordinal()]
     step = max(1, len(sp) // 6)
@@ -169,7 +169,7 @@ def build(now=None):
     if sec:
         spread = sec[0]["pct"] - sec[-1]["pct"]
         sec_html = ('<h2>Sectors over the week <small>five days, per cent; dashed line is NIFTY 50</small></h2>'
-                    + K.fig(K.hbars([(x["sector"], x["pct"]) for x in sec], ref=wpct))
+                    + K.fig(K.hbars([(x["sector"], x["pct"]) for x in sec], ref=wpct, fmt=K.pct))
                     + f'<div class="cap">Closes from {K.dstr(sec[0]["from"], "d M")} to {K.dstr(sec[0]["to"], "d M")}, saved by this site.</div>')
         sec_txt = (f"{sec[0]['sector']} was the strongest sector at {K.pct(sec[0]['pct'])} and {sec[-1]['sector']} the weakest at {K.pct(sec[-1]['pct'])}. "
                    f"That gap of {spread:.1f} percentage points is far wider than NIFTY 50's own move of {K.pct(wpct)}: big moves inside the index can cancel each other out.")
@@ -204,7 +204,7 @@ def build(now=None):
     world = []
     for n, lab, kind, what in [("sp500", "S&P 500 (US shares)", "pct", "US share prices"), ("gold", "Gold, US$ an ounce", "pct", "Gold price"),
                                ("brent", "Brent crude, US$ a barrel", "pct", "India buys most of its oil abroad"), ("usdinr", "Rupees per US dollar", "pct", "Higher means a weaker rupee"),
-                               ("dxy", "US dollar index", "pct", "The dollar against major currencies"), ("us10y", "US 10-year bond yield", "pp", "US borrowing cost")]:
+                               ("us10y", "US 10-year bond yield", "pp", "US borrowing cost")]:
         if n in mk:
             x = chg(n) if kind == "pct" else pts_(n)
             world.append((lab, f"{mk[n][0][1]:,.2f}", f"<span class='{K.cls(x)}'>{K.pct(x) if kind == 'pct' else K.num(x, 2, True) + ' points'}</span>", K.e(what)))
@@ -218,7 +218,7 @@ def build(now=None):
             rel.append((K.e(cfg[k]["title"]), K.dstr(d["asof"], "M Y"), f"<b>{d['value']:,.{d.get('decimals', 2)}f}</b> <small>{K.e(cfg[k]['unit'])}</small>", ctxt))
     ey = v.get("earnings_yield")
     p3 = ('<div class="kick">Valuation, rates and the world</div><h1>Price, interest rates and other markets</h1>'
-          '<p class="lead">How expensive the index is against its own past, where interest rates stand, and how other markets that affect India moved this week.</p>'
+          '<p class="lead">How the index is priced against its own past, where interest rates stand, and how other markets moved.</p>'
           + '<h2>How the index is priced <small>as of ' + K.dstr(v["as_of"]) + '</small></h2>' + p3_k
           + '<h2>Interest rates</h2>' + K.table(["Rate", "Latest", "As of", "Change"], rates, right=(1,))
           + '<h2>Other markets <small>against a week earlier</small></h2>' + K.table(["Market", "Latest", "Change", "Why it is here"], world, right=(1, 2))
