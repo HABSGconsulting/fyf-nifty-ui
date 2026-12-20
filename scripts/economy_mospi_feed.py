@@ -129,6 +129,36 @@ def run_wpi(api, dry):
         write(path, ["year", "month", "majorgroup", "group", "index", "base_year"], store)
 
 
+def run_wpi2022(api, dry):
+    """WPI on the new base 2022-23 (the series the Office of the Economic Adviser publishes from May 2026; the API's default
+    call still returns the old 2011-12 base, which stops at April 2026). Headline, major groups and groups only, last two years."""
+    path = os.path.join(OUT, "wpi2022_headline.csv")
+    store = load(path, lambda r: (r["year"], r["month"], r["majorgroup"], r["group"]))
+    this = date.today().year
+    new, names = 0, set()
+    for y in range(this - 1, this + 1):
+        rows = api.pages("/api/wpi/getWpiRecords", {"year": str(y), "base_year": "2022-23"})
+        keep = 0
+        for x in rows:
+            if x.get("sub_group") or x.get("sub_sub_group") or x.get("item") or x.get("subgroup") or x.get("sub_subgroup"):
+                continue
+            m = mnum(x.get("month"))
+            if not m:
+                continue
+            mg = x.get("major_group") or x.get("majorgroup") or ""
+            names.add(mg)
+            k = (str(x["year"]), f"{m:02d}", mg, x.get("group") or "")
+            if k not in store:
+                new += 1
+            store[k] = {"year": k[0], "month": k[1], "majorgroup": k[2], "group": k[3], "index": x.get("index_value") or "", "base_year": x.get("base_year") or "2022-23"}
+            keep += 1
+        print(f"WPI 2022-23 base, {y}: {len(rows)} rows read, {keep} kept")
+    ym = sorted({(v["year"], v["month"]) for v in store.values()})
+    print(f"WPI 2022-23 base: {len(store)} rows, {ym[0] if ym else ''} → {ym[-1] if ym else ''}; new {new}; calls {api.calls}; major groups {sorted(names)[:8]}")
+    if not dry and store:
+        write(path, ["year", "month", "majorgroup", "group", "index", "base_year"], store)
+
+
 def main(argv=None):
     a = [x for x in (argv or sys.argv[1:])]
     dry = "--dry" in a
@@ -137,10 +167,16 @@ def main(argv=None):
         print("usage: economy_mospi_feed.py cpi|wpi [--dry]"); return 2
     try:
         api = Api()
-        (run_cpi if feed == "cpi" else run_wpi)(api, dry)
     except Exception as e:
-        print(f"MoSPI {feed}: skipped, {type(e).__name__}: {str(e)[:120]}")
-    return 0
+        print(f"MoSPI {feed}: skipped, {type(e).__name__}: {str(e)[:120]}"); return 1
+    bad = 0
+    for fn in ((run_cpi,) if feed == "cpi" else (run_wpi, run_wpi2022)):
+        try:
+            fn(api, dry)
+        except Exception as e:
+            bad += 1
+            print(f"::warning::MoSPI {fn.__name__}: failed, {type(e).__name__}: {str(e)[:120]}")
+    return 1 if bad else 0
 
 
 if __name__ == "__main__":

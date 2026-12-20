@@ -60,7 +60,7 @@ jobs:
       - name: Unit tests
         id: tests
         continue-on-error: true
-        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_yahoo_chart tests.test_price_gap_fill tests.test_valuation tests.test_valuation_nse_daily tests.test_economy tests.test_economy_feeds tests.test_catalog tests.test_gemini_models tests.test_economy_extract
+        run: python -m unittest tests.test_futures_module tests.test_deep_analytics tests.test_deep_analytics2 tests.test_snapshot_rules tests.test_yahoo_chart tests.test_price_gap_fill tests.test_valuation tests.test_valuation_nse_daily tests.test_economy tests.test_economy_feeds tests.test_catalog tests.test_gemini_models tests.test_economy_extract tests.test_economy_due
 
       # ---------------- Prices, VIX, valuation (engine/) ----------------
       - name: Stage snapshots & archives
@@ -196,24 +196,40 @@ jobs:
           GEMINI_API_KEY_FREE_1: ${{ secrets.GEMINI_API_KEY_FREE_1 }}
           GEMINI_API_KEY_FREE_2: ${{ secrets.GEMINI_API_KEY_FREE_2 }}
         run: |
-          # MoSPI history changes monthly: refresh on Mondays, or whenever the files are missing
-          if [ "$(date -u +%u)" = "1" ] || [ ! -f data/economy/cpi_allindia.csv ] || [ ! -f data/economy/cpi2024_allindia.csv ]; then
-            python scripts/economy_mospi_feed.py cpi || true
-            python scripts/economy_mospi_feed.py wpi || true
-            python scripts/economy_cpi2024_feed.py || true
+          # Each official feed runs on Mondays (history revisions) and every run from its usual release day until the new
+          # month is stored (CPI from the 12th, WPI from the 14th, GDP in its quarterly window); see scripts/economy_due.py.
+          # A feed that fails is logged as a warning and listed in the run summary instead of passing silently.
+          FAILED=""
+          run() { echo "::group::$*"; "$@" || FAILED="$FAILED $(basename "$2")"; echo "::endgroup::"; }
+          if python scripts/economy_due.py mospi || [ ! -f data/economy/cpi_allindia.csv ]; then
+            run python scripts/economy_cpi2024_feed.py
+            [ "$(date -u +%u)" = "1" ] || [ ! -f data/economy/cpi_allindia.csv ] && run python scripts/economy_mospi_feed.py cpi
           fi
-          if [ "$(date -u +%u)" = "1" ] || [ ! -f data/economy/nas_quarterly.csv ]; then
-            python scripts/economy_nas_feed.py || true
+          if python scripts/economy_due.py wpi; then
+            run python scripts/economy_mospi_feed.py wpi
           fi
-          python scripts/economy_feeds.py amfi --months 3 || true
-          python scripts/economy_bonds.py || true
-          python scripts/economy_feeds.py rbi || true
+          if python scripts/economy_due.py nas; then
+            run python scripts/economy_nas_feed.py
+          fi
+          run python scripts/economy_feeds.py amfi --months 3
+          run python scripts/economy_bonds.py
+          run python scripts/economy_feeds.py rbi
           python scripts/economy_extract.py --latest || true   # free keys: saved pages, date-pattern PDFs, newest index links
           python scripts/economy_extract.py || true
           python scripts/economy_data.py
           python scripts/sync_arn.py || true          # follow the ARN date kept in fyf-main
           python scripts/economy_links.py || true     # history pairs and correlation table for the Economy page
           python scripts/build_catalog.py
+          [ -n "$FAILED" ] && echo "::warning::Economy feeds that failed this run:$FAILED"
+          true
+
+      - name: Economy freshness (lists cards whose new figure should be out by now)
+        id: econ_fresh
+        if: always()
+        continue-on-error: true
+        run: |
+          python scripts/economy_due.py report --md /tmp/economy_overdue.md
+          { echo "### Economy cards"; if [ -s /tmp/economy_overdue.md ]; then cat /tmp/economy_overdue.md; else echo "All cards are as new as their release calendar allows."; fi; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Data health (writes public/status.json)
         id: health
@@ -278,6 +294,23 @@ jobs:
             if (open.some(i => i.title === title)) return;
             await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo, title,
               body: `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\n\nThe step summary lists which dataset is stale.`});
+
+      - name: Open or close the overdue Economy cards issue
+        if: always()
+        continue-on-error: true
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            let body = ''; try { body = fs.readFileSync('/tmp/economy_overdue.md', 'utf8').trim(); } catch (e) { return; }
+            const title = '[Economy data] Cards overdue for a new figure';
+            const open = await github.paginate(github.rest.issues.listForRepo, {owner: context.repo.owner, repo: context.repo.repo, state: 'open', per_page: 100});
+            const ex = open.find(i => i.title === title);
+            const run = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            if (!body) { if (ex) await github.rest.issues.update({owner: context.repo.owner, repo: context.repo.repo, issue_number: ex.number, state: 'closed'}); return; }
+            const text = `These Economy cards should have a newer figure by now (checked ${new Date().toISOString().slice(0,16)} UTC):\n\n${body}\n\nRun: ${run}`;
+            if (ex) { await github.rest.issues.update({owner: context.repo.owner, repo: context.repo.repo, issue_number: ex.number, body: text}); return; }
+            await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo, title, body: text});
 
       - name: Open a reminder issue when manual upkeep is due
         if: always()
