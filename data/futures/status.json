@@ -1,7 +1,7 @@
 {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "last_success_date": "2026-12-21",
-  "last_error": "",
+  "last_error": "Failed to download https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261222_F_0000.csv.zip: HTTP 403 from NSE",
   "repo_staleness_warning": "",
-  "last_attempt_utc": "2026-12-21T20:28:55+00:00"
+  "last_attempt_utc": "2026-12-21T23:50:10+00:00"
 }
