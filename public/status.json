@@ -1,19 +1,19 @@
 {
-  "checked_at_utc": "2026-12-20T11:24:12+00:00",
+  "checked_at_utc": "2026-12-21T20:36:05+00:00",
   "datasets": [
     {
       "id": "nifty_price",
       "label": "NIFTY 50 prices",
-      "last_data_date": "2026-12-18",
-      "expected_latest": "2026-12-18",
+      "last_data_date": "2026-12-21",
+      "expected_latest": "2026-12-21",
       "age_trading_days": 0,
       "fresh": true
     },
     {
       "id": "nifty_futures",
       "label": "NIFTY futures term structure",
-      "last_data_date": "2026-12-18",
-      "expected_latest": "2026-12-18",
+      "last_data_date": "2026-12-21",
+      "expected_latest": "2026-12-21",
       "age_trading_days": 0,
       "fresh": true
     }
