@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-21T23:55Z",
+ "generated": "2026-12-22T10:32Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -12,10 +12,10 @@
    "source": "NSE India",
    "unit": "index points and ratios",
    "present": true,
-   "bytes": 258730,
+   "bytes": 259342,
    "first": "2025-04-01",
-   "last": "2026-12-21",
-   "rows": 425
+   "last": "2026-12-22",
+   "rows": 426
   },
   {
    "id": "market.history_archive",
@@ -71,10 +71,10 @@
    "source": "Yahoo Finance",
    "unit": "INR per USD",
    "present": true,
-   "bytes": 209732,
+   "bytes": 209777,
    "first": "2007-09-17",
-   "last": "2026-12-21",
-   "rows": 4997
+   "last": "2026-12-22",
+   "rows": 4998
   },
   {
    "id": "macro.brent",
@@ -85,10 +85,10 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 200759,
+   "bytes": 200803,
    "first": "2007-09-17",
-   "last": "2026-12-21",
-   "rows": 4796
+   "last": "2026-12-22",
+   "rows": 4797
   },
   {
    "id": "macro.us10y",
@@ -113,10 +113,10 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186340,
+   "bytes": 186382,
    "first": "2007-09-17",
-   "last": "2026-12-21",
-   "rows": 4849
+   "last": "2026-12-22",
+   "rows": 4850
   },
   {
    "id": "macro.gold",
@@ -126,10 +126,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219364,
+   "bytes": 219415,
    "first": "2007-09-17",
-   "last": "2026-12-21",
-   "rows": 4848
+   "last": "2026-12-22",
+   "rows": 4849
   },
   {
    "id": "macro.sp500",
@@ -152,10 +152,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 172986,
+   "bytes": 173068,
    "first": "2008-03-03",
-   "last": "2026-12-18",
-   "rows": 4605
+   "last": "2026-12-22",
+   "rows": 4607
   },
   {
    "id": "macro.nifty_yahoo",
@@ -165,10 +165,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 271002,
+   "bytes": 271123,
    "first": "2007-09-17",
-   "last": "2026-12-18",
-   "rows": 4724
+   "last": "2026-12-22",
+   "rows": 4726
   },
   {
    "id": "mf.amfi_monthly",
@@ -195,10 +195,10 @@
    "unit": "₹ crore, %",
    "provenance": "fetched_at column",
    "present": true,
-   "bytes": 393,
+   "bytes": 437,
    "first": "2026-12-10",
-   "last": "2026-12-20",
-   "rows": 8
+   "last": "2026-12-21",
+   "rows": 9
   },
   {
    "id": "policy.repo_rate",
@@ -266,10 +266,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 243479,
+   "bytes": 243598,
    "first": "2007-09-26",
-   "last": "2026-12-18",
-   "rows": 4690
+   "last": "2026-12-22",
+   "rows": 4692
   },
   {
    "id": "macro.smallcap250",
@@ -279,10 +279,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 246033,
+   "bytes": 246149,
    "first": "2007-09-17",
-   "last": "2026-12-18",
-   "rows": 4739
+   "last": "2026-12-22",
+   "rows": 4741
   }
  ]
 }
