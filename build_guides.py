@@ -465,7 +465,7 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
         pdf_attr = ' data-pdf-from=".econ-hdr-btn"'
 
     footer_body = (
-        """<p><strong>म्यूचुअल फंड निवेश बाज़ार के जोखिमों के अधीन हैं, योजना से जुड़े सभी दस्तावेज़ों को ध्यान से पढ़ें।</strong></p>
+        """<p><strong>म्यूचुअल फंड निवेश बाजार जोखिमों के अधीन है, योजना से जुड़े सभी दस्तावेजों को ध्यान से पढ़ें।</strong></p>
         <p>अखिलेश गुरुरानी, AMFI-पंजीकृत म्यूचुअल फंड वितरक, ARN-76668, EUIN E-136766। <a href="https://guides.fundyourfreedom.in/" style="color:#DDF2EC">Guides</a> · <a href="https://fundyourfreedom.in/hi/legal/disclosures/" style="color:#DDF2EC">प्रकटीकरण</a></p>"""
         if is_hi else
         """<p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
