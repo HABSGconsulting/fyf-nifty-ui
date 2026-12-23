@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-23T18:22Z",
+ "generated": "2026-12-23T20:47Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 4322691
+   "bytes": 2506086
   },
   {
    "id": "macro.usdinr",
@@ -113,7 +113,7 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186427,
+   "bytes": 186428,
    "first": "2007-09-17",
    "last": "2026-12-23",
    "rows": 4851
@@ -126,7 +126,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219466,
+   "bytes": 219469,
    "first": "2007-09-17",
    "last": "2026-12-23",
    "rows": 4850
@@ -139,7 +139,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 282161,
+   "bytes": 282162,
    "first": "2007-09-17",
    "last": "2026-12-23",
    "rows": 4849
