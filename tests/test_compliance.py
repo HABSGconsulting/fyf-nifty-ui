@@ -39,13 +39,20 @@ def test_no_banned_phrase_own_warning_or_nukta():
 
 
 def test_no_public_debt_yield_page():
-    """AMFI code 4(g): a distributor may not publish indicative yields. The figures stay in data/debt for private use."""
+    """AMFI code 4(g): a distributor may not publish indicative yields. This repository is public, so the figures and the job that reads them live elsewhere."""
     assert not os.path.exists(os.path.join(PUB, "debt"))
     for rel, text in published():
         assert "debtData" not in text, rel
     for rel in ("index.html", "economy/index.html", "hi/economy/index.html", "sitemap.xml"):
         assert "/debt/" not in open(os.path.join(PUB, rel), encoding="utf-8").read(), rel
-    assert "public/debt" not in open(os.path.join(ROOT, ".github", "workflows", "debt-yields.yml"), encoding="utf-8").read()
+    for rel in ("data/debt", "internal/debt", "worker/debt-email", "scripts/debt_yields_ingest.py", "scripts/build_debt.py", ".github/workflows/debt-yields.yml"):
+        assert not os.path.exists(os.path.join(ROOT, rel)), rel
+
+
+def test_the_three_pdf_downloads_still_redirect():
+    rules = open(os.path.join(PUB, "_redirects"), encoding="utf-8").read()
+    for name in ("fyf-market-booklet", "fyf-weekly-review", "fyf-economy-report"):
+        assert f"/pdf/{name}.pdf https://github.com/HABSGconsulting/fyf-nifty-ui/releases/download/booklet-latest/{name}.pdf 302" in rules
 
 
 def test_reports_carry_the_identity_and_warning_at_12pt():

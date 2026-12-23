@@ -3,4 +3,3 @@ __pycache__/
 data/futures/derived_nifty_futures.csv
 data/futures/_spot_from_archive.csv
 public/booklet/
-internal/debt/index.html
