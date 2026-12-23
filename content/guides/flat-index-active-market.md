@@ -32,7 +32,7 @@ A recent session shows the pattern. On 9 December 2026, the Nifty 50 closed up 0
 
 That last figure also explains Aarav's cousin. A single bank stock can fall on a day its sector index rises, because an index is an average of many stocks. None of this is a view on any stock or sector.
 
-*Source: market-data provider closing prices, retrieved 9 December 2026. The IT and FMCG figures use the ICICI Prudential ETFs as proxies for the sector indices.*
+*Source: market-data provider closing prices, retrieved 9 December 2026. The IT and FMCG figures use exchange-traded funds as proxies for the sector indices.*
 
 ---
 

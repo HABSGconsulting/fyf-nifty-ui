@@ -1,7 +1,8 @@
 name: Debt yields
 
 # Triggered by a new file in data/debt/inbox/ (written by worker/debt-email) or by hand. Checks the numbers, updates data/debt/yields.json,
-# rebuilds /debt/ and publishes ("direct" commits to the branch, "pr" opens a pull request: config/debt_settings.json).
+# and saves them ("direct" commits to the branch, "pr" opens a pull request: config/debt_settings.json).
+# Private use only: nothing from this job goes into public/ (AMFI code 4(g): no indicative yields on the website).
 on:
   push:
     paths: ['data/debt/inbox/*.json']
@@ -43,7 +44,7 @@ jobs:
           [ -z "$F" ] && F=$(ls -1 data/debt/inbox/*.json | sort | tail -1)
           echo "file=$F" >> "$GITHUB_OUTPUT"
           python scripts/debt_yields_ingest.py "$F"
-      - name: Rebuild the page
+      - name: Check that the private page still builds
         run: |
           python scripts/build_debt.py
       - name: Publish
@@ -51,7 +52,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "fyf-data-bot"; git config user.email "fyf-data-bot@users.noreply.github.com"
-          git add data/debt/yields.json public/debt/index.html
+          git add data/debt/yields.json
           git diff --cached --quiet && { echo "Nothing changed."; exit 0; }
           MSG="Debt yields updated ($(date -u +%F))"
           MODE=$(python -c "import json;print(json.load(open('config/debt_settings.json')).get('publish','direct'))")

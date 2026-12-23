@@ -1,6 +1,6 @@
 // Email Worker: you email the daily yield-table image to an address on your own domain; this reads it and
 // sends ONLY the numbers to the repo (data/debt/inbox/<date>.json). The image itself is never stored.
-// The GitHub Action (.github/workflows/debt-yields.yml) then checks the numbers and updates /debt/.
+// The GitHub Action (.github/workflows/debt-yields.yml) then checks the numbers and updates data/debt/yields.json. Private use only; no web page shows them.
 //
 // Secrets and variables (set in Cloudflare, never in chat or in the repo):
 //   GEMINI_API_KEY   a free-tier key         (secret)

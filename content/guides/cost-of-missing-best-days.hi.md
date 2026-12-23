@@ -1,5 +1,5 @@
 ---
-title: "बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं"
+title: "बाजार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं"
 slug: "cost-of-missing-best-days"
 description: "बड़ी बढ़त और बड़ी गिरावट के दिन एक ही सप्ताहों में क्यों आते हैं, और पुराने आँकड़े क्या दिखाते हैं कि कुछ ही दिन दीर्घकालिक प्रतिफल को कैसे आकार देते हैं।"
 lang: "hi"
@@ -14,7 +14,7 @@ prerequisites: ["arithmetic-vs-geometric-returns", "probability-plain-words", "s
 also_covers: ["Volatility Clustering in Equities", "Market Timing Risk", "Best and Worst Trading Days"]
 ---
 
-# बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं
+# बाजार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं
 
 *इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि बड़ी बढ़त और बड़ी गिरावट के दिन एक ही सप्ताहों में क्यों आते हैं, और आँकड़े दीर्घकालिक प्रतिफल पर कुछ दिनों के प्रभाव के बारे में क्या दिखाते हैं।*
 
@@ -40,7 +40,7 @@ also_covers: ["Volatility Clustering in Equities", "Market Timing Risk", "Best a
 ---
 
 <figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/cost-of-missing-best-days.hi.svg" alt="बाज़ार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <img src="/guides/assets/svgs/cost-of-missing-best-days.hi.svg" alt="बाजार के सर्वोत्तम और सबसे कमजोर दिन प्रायः साथ क्यों आते हैं" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
 </figure>
 
 ## वे साथ क्यों चलते हैं
@@ -97,7 +97,7 @@ also_covers: ["Volatility Clustering in Equities", "Market Timing Risk", "Best a
 
 ---
 
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह पिछले बाज़ार आँकड़ों का वर्णन करती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
+*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह पिछले बाजार आँकड़ों का वर्णन करती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
 
 ### आगे पढ़ें
 

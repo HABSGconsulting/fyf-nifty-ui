@@ -44,4 +44,4 @@ Fund Your Freedom study note, based on SEBI's scheme categorisation (October 201
 
 ## Compliance line
 
-This is an educational summary, not a recommendation of any category or scheme. Figures are indicative and change with yields and portfolios; check the scheme information document and the latest factsheet. Mutual fund investments are subject to market risks; read all scheme related documents carefully.
+This is an educational summary, not a recommendation of any category or scheme. Figures are indicative and change with yields and portfolios; check the scheme information document and the latest factsheet. Mutual Fund investments are subject to market risks, read all scheme related documents carefully.

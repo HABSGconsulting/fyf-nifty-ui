@@ -1,4 +1,5 @@
 /guides/* https://guides.fundyourfreedom.in/:splat 301
+/debt/* https://guides.fundyourfreedom.in/rates-and-debt-funds/ 301
 /hi/guides/* https://guides.fundyourfreedom.in/hi/:splat 301
 /pdf/fyf-market-booklet.pdf https://github.com/HABSGconsulting/fyf-nifty-ui/releases/download/booklet-latest/fyf-market-booklet.pdf 302
 /pdf/fyf-weekly-review.pdf https://github.com/HABSGconsulting/fyf-nifty-ui/releases/download/booklet-latest/fyf-weekly-review.pdf 302

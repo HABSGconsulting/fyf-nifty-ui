@@ -1,1 +1,1 @@
-{"publish":"direct","note":"direct = update the page straight away after the checks pass; pr = open a pull request for review first"}
+{"publish":"direct","note":"direct = save the numbers straight away after the checks pass; no public page shows them; pr = open a pull request for review first"}

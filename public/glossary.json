@@ -11,8 +11,8 @@
     },
     {
       "id": "index-rebalancing",
-      "term_en": "Index Rebalancing",
-      "term_hi": "सूचकांक पुनर्संतुलन",
+      "term_en": "Index Review",
+      "term_hi": "सूचकांक समीक्षा",
       "definition_en": "Periodic review in which index constituents and weights are updated based on liquidity and free-float criteria.",
       "guide_slug": "what-is-nifty-50",
       "url_en": "https://markets.fundyourfreedom.in/glossary/#index-rebalancing"
@@ -76,7 +76,7 @@
     {
       "id": "market-temperament",
       "term_en": "Market Temperament",
-      "term_hi": "बाज़ार स्वभाव",
+      "term_hi": "बाजार स्वभाव",
       "definition_en": "A 2-axis view combining 30-day direction (Rising, Sideways, Falling) with intraday swing width (Calm, Elevated, High).",
       "guide_slug": "direction-vs-width-market-temperament",
       "url_en": "https://markets.fundyourfreedom.in/glossary/#market-temperament"
@@ -100,7 +100,7 @@
     {
       "id": "realised-volatility",
       "term_en": "Realised Volatility",
-      "term_hi": "रियलाइज़्ड वोलैटिलिटी",
+      "term_hi": "रियलाइज्ड वोलैटिलिटी",
       "definition_en": "Actual historical price dispersion recorded over a past window.",
       "guide_slug": "implied-vs-realised-volatility-india-vix",
       "url_en": "https://markets.fundyourfreedom.in/glossary/#realised-volatility"

@@ -29,7 +29,7 @@ body > *:not(#booklet) { display: none !important; }
 .pg-h b { font-size: 12pt; letter-spacing: .01em; } .pg-h small { color: #9EE6DA; font-size: 8.5pt; display: block; }
 .pg-h .t { font-weight: 700; font-size: 12pt; text-align: center; flex: 1; }
 .pg-h .d { text-align: right; font-size: 8.5pt; color: #D7E6E1; line-height: 1.35; }
-.pg-f { flex: 0 0 11mm; flex-shrink: 0; background: #122B25; color: #D7E6E1; display: flex; align-items: center; justify-content: space-between; padding: 0 12mm; font-size: 7.6pt; gap: 6mm; }
+.pg-f { flex: 0 0 15mm; flex-shrink: 0; line-height: 1.25; background: #122B25; color: #D7E6E1; display: flex; align-items: center; justify-content: space-between; padding: 0 12mm; font-size: 7.6pt; gap: 6mm; } .pg-f .id { font-size: 12pt; color: #fff; }
 .pg-f strong { color: #fff; } .pg-f .n { color: #9EE6DA; font-weight: 700; white-space: nowrap; }
 .pg-b { flex: 1; position: relative; overflow: hidden; padding: 6mm 12mm 4mm; box-sizing: border-box; }
 .pg-in { transform-origin: 0 0; position: absolute; left: 12mm; top: 6mm; --surface: #FAF7F2; }
@@ -112,7 +112,7 @@ body > *:not(#booklet) { display: none !important; }
     const mk = (cls, t) => {
       const pg = document.createElement("section"); pg.className = "pg " + (cls || "");
       pg.innerHTML = `<div class="pg-h"><div><b>Markets</b><small>By Fund Your Freedom</small></div><div class="t">${t || ""}</div><div class="d">NIFTY 50 · data as of ${asofNice}<br>Generated ${gen}</div></div><div class="pg-b"></div>` +
-        `<div class="pg-f"><span><strong>Fund Your Freedom</strong> · Akhilesh Gururani · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766 · Education, not advice</span><span class="n"></span></div>`;
+        `<div class="pg-f"><span><span class="id"><strong>Akhilesh Gururani · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766</strong><br>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</span><br>Education, not advice</span><span class="n"></span></div>`;
       return pg;
     };
     const pages = [], toc = [];
@@ -152,7 +152,7 @@ body > *:not(#booklet) { display: none !important; }
     pages.forEach((p, i) => { p.pg.querySelector(".n").textContent = `Page ${i + 2}`; });
     const last = mk("last", "Disclosures"); $(".pg-b", last).innerHTML = `<div class="box"><h2>Important information</h2>
       <p><strong>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</strong></p>
-      <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till ${ARN_VALID}), EUIN E-136766. This booklet is strictly for investor education and historical perspective: it describes past data, is not investment advice and is not a recommendation of any scheme or security. Past performance may or may not be sustained in the future.</p>
+      <p>Akhilesh Gururani is an AMFI-registered Mutual Fund Distributor, ARN-76668 (valid till ${ARN_VALID}), EUIN E-136766. This booklet is strictly for investor education and historical perspective: it describes past data, is not investment advice and is not a recommendation of any scheme or security. Past performance may or may not be sustained in future and is not a guarantee of any future returns.</p>
       <p>Every figure is a descriptive statistic of past data with its sample size. Nothing here is a forecast. Sources are named on the live terminal at markets.fundyourfreedom.in; the methodology page explains each measure.</p>
       <p>Disclosures and disclaimer: fundyourfreedom.in/legal · Verify the ARN at amfiindia.com/locate-distributor · SEBI SCORES: scores.sebi.gov.in</p></div>`;
     wrap.insertBefore(cover, wrap.firstChild); wrap.appendChild(last);

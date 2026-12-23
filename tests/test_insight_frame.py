@@ -79,7 +79,6 @@ def test_sitemap_and_robots_txt():
         "https://markets.fundyourfreedom.in/",
         "https://markets.fundyourfreedom.in/economy/",
         "https://markets.fundyourfreedom.in/hi/economy/",
-        "https://markets.fundyourfreedom.in/debt/",
         "https://markets.fundyourfreedom.in/methodology/",
         "https://markets.fundyourfreedom.in/hi/methodology/",
         "https://markets.fundyourfreedom.in/glossary/",

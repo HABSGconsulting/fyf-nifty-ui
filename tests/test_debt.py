@@ -2,7 +2,9 @@ import copy, json, os, re, subprocess, sys, unittest
 from datetime import date
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import build_debt
 import debt_yields_ingest as di
+PAGE = "<main>" + build_debt.main_html(*build_debt.load()) + "</main>"
 CATS = json.load(open(os.path.join(ROOT, "config", "debt_categories.json"), encoding="utf-8"))
 HELD = json.load(open(os.path.join(ROOT, "data", "debt", "yields.json"), encoding="utf-8"))
 BANNED = re.compile(r"\b(bullish|bearish|aggressive|overheated|cheap|expensive|sentiment|signal|recommend\w*|guarantee\w*|safe|safest|best|should|will|shall)\b", re.I)
@@ -34,15 +36,15 @@ class Data(unittest.TestCase):
             self.assertTrue(3 < y < 15 and 0 <= d < 15)
 
     def test_no_scheme_or_amc_names(self):
-        blob = json.dumps(HELD) + json.dumps(CATS) + open(os.path.join(ROOT, "public", "debt", "index.html"), encoding="utf-8").read()
+        blob = json.dumps(HELD) + json.dumps(CATS) + PAGE
         self.assertNotRegex(blob.lower(), r"\b(nippon|hdfc|icici|sbi|kotak|aditya birla)\b")
 
     def test_page_wording(self):
-        t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", open(os.path.join(ROOT, "public", "debt", "index.html"), encoding="utf-8").read(), flags=re.S)
+        t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", PAGE, flags=re.S)
         main = re.search(r"<main>(.*)</main>", t, re.S).group(1)
         text = re.sub(r"<[^>]+>", " ", main)
         self.assertIsNone(BANNED.search(text), BANNED.search(text))
-        js = open(os.path.join(ROOT, "public", "debt", "debt.js"), encoding="utf-8").read()
+        js = open(os.path.join(ROOT, "internal", "debt", "debt.js"), encoding="utf-8").read()
         strings = " ".join(re.findall(r'"([^"]{20,})"', js))
         self.assertIsNone(BANNED.search(strings), BANNED.search(strings))
         self.assertIn("Education, not advice", text)
@@ -50,7 +52,7 @@ class Data(unittest.TestCase):
 
 class Maths(unittest.TestCase):
     def js(self, expr):
-        code = "const L=require('./public/debt/debt.js');console.log(JSON.stringify(" + expr + "))"
+        code = "const L=require('./internal/debt/debt.js');console.log(JSON.stringify(" + expr + "))"
         return json.loads(subprocess.check_output(["node", "-e", code], cwd=ROOT))
 
     def test_rate_effect(self):

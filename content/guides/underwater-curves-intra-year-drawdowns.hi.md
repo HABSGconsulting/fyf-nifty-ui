@@ -104,9 +104,9 @@ also_covers: ["Peak-to-Trough Market Fall", "Maximum Drawdown & Recovery Time", 
 
 ---
 
-*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह पिछली बाज़ार गिरावटों का वर्णन करती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
+*यह मार्गदर्शिका केवल सामान्य शैक्षिक उद्देश्य के लिए है। यह पिछली बाजार गिरावटों का वर्णन करती है और व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।*
 
 ### आगे पढ़ें
 
-- **संबंधित मार्गदर्शिकाएँ:** [दिशा बनाम विस्तार: 'उच्च उतार-चढ़ाव' का अर्थ गिरता बाज़ार क्यों नहीं है](/hi/guides/direction-vs-width-market-temperament/) · [प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल](/hi/guides/price-index-vs-tri-dividend-yield/) · [रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं](/hi/guides/rolling-returns-and-sip-xirr/)
+- **संबंधित मार्गदर्शिकाएँ:** [दिशा बनाम विस्तार: 'उच्च उतार-चढ़ाव' का अर्थ गिरता बाजार क्यों नहीं है](/hi/guides/direction-vs-width-market-temperament/) · [प्राइस इंडेक्स बनाम टोटल रिटर्न (TRI) और डिविडेंड यील्ड के जाल](/hi/guides/price-index-vs-tri-dividend-yield/) · [रोलिंग रिटर्न और SIP XIRR पूरी चित्र क्यों दिखाते हैं](/hi/guides/rolling-returns-and-sip-xirr/)
 - **शब्दकोश पद:** [शिखर से गिरावट](/hi/glossary/#drawdown) · [शिखर से नीचे का वक्र](/hi/glossary/#underwater-curve)

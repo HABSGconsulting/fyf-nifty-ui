@@ -1,5 +1,5 @@
 ---
-title: "बजट, RBI बैठकें और चुनाव: इनके आसपास बाज़ार का व्यवहार कैसा रहा"
+title: "बजट, RBI बैठकें और चुनाव: इनके आसपास बाजार का व्यवहार कैसा रहा"
 slug: "budgets-rbi-elections-market-behaviour"
 description: "सामान्य दिनों की तुलना में पिछले बजट दिनों, RBI नीति दिनों और चुनाव परिणाम दिनों पर निफ्टी की चालें कितनी चौड़ी रही हैं, नमूने के आकार सहित।"
 lang: "hi"
@@ -14,11 +14,11 @@ prerequisites: ["percentiles-quartiles-ranges", "what-the-rbi-does", "budget-and
 also_covers: ["Event-Day Volatility", "Union Budget & Election Market Moves", "Scheduled Policy Events"]
 ---
 
-# बजट, RBI बैठकें और चुनाव: इनके आसपास बाज़ार का व्यवहार कैसा रहा
+# बजट, RBI बैठकें और चुनाव: इनके आसपास बाजार का व्यवहार कैसा रहा
 
 *इस मार्गदर्शिका को पढ़ने के बाद आप जान जाएँगे कि सामान्य दिनों की तुलना में पिछले निर्धारित घटना दिनों पर निफ्टी की चालें कितनी चौड़ी रही हैं, और औसत की तुलना में सीमा अधिक सच्चा क्यों होता है।*
 
-बजट का दिन है और सबकी दृष्टि स्क्रीन पर है। ज़ोया के पिता कहते हैं, "आज बाज़ार सदैव शीघ्रता से झूलता है।" ज़ोया पूछती है, "किसकी तुलना में, और कितनी बार?"
+बजट का दिन है और सबकी दृष्टि स्क्रीन पर है। जोया के पिता कहते हैं, "आज बाजार सदैव शीघ्रता से झूलता है।" जोया पूछती है, "किसकी तुलना में, और कितनी बार?"
 
 ---
 
@@ -31,7 +31,7 @@ also_covers: ["Event-Day Volatility", "Union Budget & Election Market Moves", "S
 ---
 
 <figure class="fyf-guide-visual">
-  <img src="/guides/assets/svgs/budgets-rbi-elections-market-behaviour.hi.svg" alt="बजट, RBI बैठकें और चुनाव: इनके आसपास बाज़ार का व्यवहार कैसा रहा" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
+  <img src="/guides/assets/svgs/budgets-rbi-elections-market-behaviour.hi.svg" alt="बजट, RBI बैठकें और चुनाव: इनके आसपास बाजार का व्यवहार कैसा रहा" loading="lazy" width="1200" height="630" style="width:100%;height:auto;border-radius:8px;">
 </figure>
 
 ## अतीत क्या दिखाता है
@@ -83,9 +83,9 @@ also_covers: ["Event-Day Volatility", "Union Budget & Election Market Moves", "S
 
 ---
 
-## ज़ोया के पिता पर वापसी
+## जोया के पिता पर वापसी
 
-ज़ोया पिता को तालिका दिखाती है। "बजट दिन औसत रूप से बड़े रहे हैं," वह कहती है, "पर आठ में से एक दिन अधिकतर काम कर देता है।" वे सिर हिलाते हैं। "तो 'सदैव तेज़' कहना आँकड़ों से आगे की बात है।"
+जोया पिता को तालिका दिखाती है। "बजट दिन औसत रूप से बड़े रहे हैं," वह कहती है, "पर आठ में से एक दिन अधिकतर काम कर देता है।" वे सिर हिलाते हैं। "तो 'सदैव तेज' कहना आँकड़ों से आगे की बात है।"
 
 ---
 
@@ -104,4 +104,4 @@ also_covers: ["Event-Day Volatility", "Union Budget & Election Market Moves", "S
 ### आगे पढ़ें
 
 - **संबंधित मार्गदर्शिकाएँ:** [ऐतिहासिक सीमाएँ को भविष्यवाणी बनाए बिना कैसे पढ़ें](/hi/guides/reading-historical-ranges/) · [FII, DII और SIP प्रवाह को कारण का अनुमान लगाए बिना कैसे पढ़ें](/hi/guides/reading-fii-dii-sip-flows/)
-- **शब्दकोश पद:** [रियलाइज़्ड वोलैटिलिटी](/hi/glossary/#realised-volatility) · [मध्यिका](/hi/glossary/#median) · [नमूने का आकार](/hi/glossary/#sample-size)
+- **शब्दकोश पद:** [रियलाइज्ड वोलैटिलिटी](/hi/glossary/#realised-volatility) · [मध्यिका](/hi/glossary/#median) · [नमूने का आकार](/hi/glossary/#sample-size)

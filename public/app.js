@@ -541,7 +541,7 @@
     $("gapDefNote").textContent = r4.gap_definition ? ("Gap Basis: " + r4.gap_definition) : "";
 
     var rsi = Number(latest.rsi_14);
-    var rsiZone = isNaN(rsi) ? "" : (rsi >= 70 ? "Stretched / Overbought (≥70)" : (rsi <= 30 ? "Compressed / Oversold (≤30)" : "Neutral zone (30–70)"));
+    var rsiZone = isNaN(rsi) ? "" : (rsi >= 70 ? "70 or above on the 0–100 scale" : (rsi <= 30 ? "30 or below on the 0–100 scale" : "Between 30 and 70"));
     var sma200 = Number(latest.sma_200);
     var dist200 = (latest.close && sma200) ? fmtSignedPct(((latest.close - sma200) / sma200) * 100) : "—";
 

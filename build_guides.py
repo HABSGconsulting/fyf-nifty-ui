@@ -198,14 +198,14 @@ TRACKS_HI = {
     "Volatility & Risk": "अस्थिरता और जोखिम",
     "Returns & Compounding": "प्रतिफल और चक्रवृद्धि",
     "Valuation": "मूल्यांकन",
-    "Market Structure": "बाज़ार संरचना",
+    "Market Structure": "बाजार संरचना",
     "Charts": "चार्ट समझना",
     "Retirement Planning": "सेवानिवृत्ति की योजना",
 }
 
 GLOSSARY_TERMS = [
     ("free-float", "Free-Float Market Cap", "मुक्त-प्रवाह बाजार पूंजीकरण", "Total value of a company's shares readily available for public trading, excluding promoter and insider holdings.", "what-is-nifty-50"),
-    ("index-rebalancing", "Index Rebalancing", "सूचकांक पुनर्संतुलन", "Periodic review in which index constituents and weights are updated based on liquidity and free-float criteria.", "what-is-nifty-50"),
+    ("index-rebalancing", "Index Review", "सूचकांक समीक्षा", "Periodic review in which index constituents and weights are updated based on liquidity and free-float criteria.", "what-is-nifty-50"),
     ("index-weight", "Index Weight", "सूचकांक भार", "The percentage share a company holds in an index, determining how much its move affects the headline level.", "flat-index-active-market"),
     ("absolute-return", "Absolute Return", "पूर्ण प्रतिफल", "Total percentage gain or loss from start to end without adjusting for the time period held.", "absolute-cagr-xirr"),
     ("cagr", "CAGR", "चक्रवृद्धि वार्षिक वृद्धि दर", "Compound Annual Growth Rate: the steady annualised rate that connects a starting lump sum to its ending value.", "absolute-cagr-xirr"),
@@ -213,10 +213,10 @@ GLOSSARY_TERMS = [
     ("standard-deviation", "Standard Deviation", "मानक विचलन", "A measure of how far daily returns typically spread around their average over a chosen window.", "daily-standard-deviation-sigma"),
     ("fat-tails", "Fat Tails", "भारी पूँछ (असामान्य बड़े झटके)", "The tendency of real financial markets to experience more extreme daily moves than a tidy bell curve predicts.", "daily-standard-deviation-sigma"),
     ("daily-range", "Daily Range", "दिन के भीतर विस्तार", "The gap between a session's intraday high and intraday low.", "direction-vs-width-market-temperament"),
-    ("market-temperament", "Market Temperament", "बाज़ार स्वभाव", "A 2-axis view combining 30-day direction (Rising, Sideways, Falling) with intraday swing width (Calm, Elevated, High).", "direction-vs-width-market-temperament"),
+    ("market-temperament", "Market Temperament", "बाजार स्वभाव", "A 2-axis view combining 30-day direction (Rising, Sideways, Falling) with intraday swing width (Calm, Elevated, High).", "direction-vs-width-market-temperament"),
     ("options", "Options", "ऑप्शन", "Contracts giving the buyer the right, but not the obligation, to buy or sell an underlying asset at a set price.", "implied-vs-realised-volatility-india-vix"),
     ("implied-volatility", "Implied Volatility", "इंप्लाइड वोलैटिलिटी", "Expected future price swing implied by current option prices.", "implied-vs-realised-volatility-india-vix"),
-    ("realised-volatility", "Realised Volatility", "रियलाइज़्ड वोलैटिलिटी", "Actual historical price dispersion recorded over a past window.", "implied-vs-realised-volatility-india-vix"),
+    ("realised-volatility", "Realised Volatility", "रियलाइज्ड वोलैटिलिटी", "Actual historical price dispersion recorded over a past window.", "implied-vs-realised-volatility-india-vix"),
     ("india-vix", "India VIX", "इंडिया VIX", "An annualised index derived from NIFTY option prices reflecting expected volatility over the next 30 calendar days.", "implied-vs-realised-volatility-india-vix"),
     ("futures", "Futures", "फ्यूचर्स", "Standardised exchange contracts to buy or sell an underlying asset at a predetermined price on a future expiry date.", "futures-hedgers-speculators-arbitrageurs"),
     ("cost-of-carry", "Cost of Carry", "वहन लागत", "The net financing cost of holding an underlying position until futures expiry, adjusted for expected dividends.", "futures-hedgers-speculators-arbitrageurs"),
@@ -437,13 +437,11 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
         "<b>Akhilesh Gururani</b> · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766"
     )
     verify_lbl = "AMFI पर ARN सत्यापित करें ↗" if is_hi else "Verify ARN on AMFI ↗"
-    site_title = "बाज़ार और अर्थव्यवस्था" if is_hi else "Markets & Economy"
-    site_sub = "फ़ंड योर फ़्रीडम द्वारा" if is_hi else "by Fund Your Freedom"
+    site_title = "बाजार और अर्थव्यवस्था" if is_hi else "Markets & Economy"
+    site_sub = "फंड योर फ्रीडम द्वारा" if is_hi else "by Fund Your Freedom"
     n_term = "टर्मिनल" if is_hi else "Terminal"
     n_econ = "अर्थव्यवस्था" if is_hi else "Economy"
     n_guides = "मार्गदर्शिकाएँ" if is_hi else "Guides"
-    n_debt = "ऋण फ़ंड" if is_hi else "Debt funds"
-    debt_href = "/debt/"  # English page until a Hindi page is published
     n_meth = "कार्यप्रणाली" if is_hi else "Methodology"
     n_gloss = "शब्दकोश" if is_hi else "Glossary"
     econ_href = "/hi/economy/" if is_hi else "/economy/"
@@ -520,7 +518,6 @@ def blog_page_shell(title, description, canonical, main_html, is_hi=False, en_ur
     <ul class="fyfh-own">
       <li><a data-inline href="/"{' aria-current="page"' if active_nav == "terminal" else ""}>{n_term}</a></li>
       <li><a data-inline href="{econ_href}"{' aria-current="page"' if active_nav == "economy" else ""}>{n_econ}</a></li>
-      <li><a data-inline href="{debt_href}"{' aria-current="page"' if active_nav == "debt" else ""}>{n_debt}</a></li>
       <li><a data-inline href="{guides_href}"{' aria-current="page"' if active_nav == "guides" else ""}>{n_guides}</a></li>
       <li><a href="{meth_href}"{' aria-current="page"' if active_nav == "methodology" else ""}>{n_meth}</a></li>
       <li><a href="{gloss_href}"{' aria-current="page"' if active_nav == "glossary" else ""}>{n_gloss}</a></li>
@@ -688,7 +685,7 @@ def main():
         <div class="econ-tile"><span class="kicker">म्यूचुअल फंड उद्योग</span><h3>SIP, AUM और श्रेणी प्रवाह</h3><p>मासिक AMFI SIP योगदान, श्रेणी-वार प्रवाह, फोलियो और डीमैट सहभागिता।</p><a href="https://guides.fundyourfreedom.in/hi/">मार्गदर्शिकाएँ देखें →</a></div>
       </div>
     </article>"""
-    write_page("hi/economy/index.html", blog_page_shell("अर्थव्यवस्था और उद्योग संकेतक | फंड योर फ़्रीडम", "भारतीय महँगाई, जीडीपी, आरबीआई दरें और म्यूचुअल फंड उद्योग के प्रमुख संकेतक।", "https://markets.fundyourfreedom.in/hi/economy/", econ_hi, True, "/economy/", "/hi/economy/", "economy"))
+    write_page("hi/economy/index.html", blog_page_shell("अर्थव्यवस्था और उद्योग संकेतक | फंड योर फ्रीडम", "भारतीय महँगाई, जीडीपी, आरबीआई दरें और म्यूचुअल फंड उद्योग के प्रमुख संकेतक।", "https://markets.fundyourfreedom.in/hi/economy/", econ_hi, True, "/economy/", "/hi/economy/", "economy"))
 
     # Methodology pages (Duck.ai prose + Economy sources)
     meth_en = """<article class="duck-prose">
@@ -730,7 +727,7 @@ def main():
       <hr>
       <p>यह सामग्री केवल सामान्य शैक्षिक उद्देश्य के लिए है; यह व्यक्तिगत वित्तीय, निवेश या कर परामर्श नहीं है।</p>
     </article>"""
-    write_page("hi/methodology/index.html", blog_page_shell("कार्यप्रणाली | बाज़ार और अर्थव्यवस्था", "बाज़ार और अर्थव्यवस्था टर्मिनल की गणना विधि, स्रोत और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/", "/hi/methodology/", "methodology"))
+    write_page("hi/methodology/index.html", blog_page_shell("कार्यप्रणाली | बाजार और अर्थव्यवस्था", "बाजार और अर्थव्यवस्था टर्मिनल की गणना विधि, स्रोत और सीमाएँ।", "https://markets.fundyourfreedom.in/hi/methodology/", meth_hi, True, "/methodology/", "/hi/methodology/", "methodology"))
 
     # Unified Glossary (EN + HI) + JSON exports
     g_items_en, g_items_hi, glossary_export = [], [], []
@@ -742,7 +739,7 @@ def main():
         glossary_export.append({"id": anchor, "term_en": term_en, "term_hi": term_hi, "definition_en": def_en, "guide_slug": g_slug, "url_en": f"https://markets.fundyourfreedom.in/glossary/#{anchor}"})
 
     write_page("glossary/index.html", blog_page_shell("Glossary | Markets & Economy · Fund Your Freedom", "Plain definitions of market, economic, and mutual fund terms used across the guides.", "https://markets.fundyourfreedom.in/glossary/", f'<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px"><section class="blog-hero" style="padding-top:12px;padding-bottom:20px"><span class="blog-kicker">{len(GLOSSARY_TERMS)} Terms</span><h1>Glossary</h1><p>Plain definitions of market, economic, and mutual fund industry terms used across the guides.</p></section><div class="gd-hub-grid">{"".join(g_items_en)}</div></div>', False, "/glossary/", "/hi/glossary/", "glossary"))
-    write_page("hi/glossary/index.html", blog_page_shell("शब्दकोश | बाज़ार और अर्थव्यवस्था", "बाज़ार और अर्थव्यवस्था मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px"><section class="blog-hero" style="padding-top:12px;padding-bottom:20px"><span class="blog-kicker">{len(GLOSSARY_TERMS)} पद</span><h1>शब्दकोश</h1><p>मार्गदर्शिकाओं में प्रयुक्त प्रमुख बाज़ार, आर्थिक और सांख्यिकीय पदों के सरल अर्थ।</p></section><div class="gd-hub-grid">{"".join(g_items_hi)}</div></div>', True, "/glossary/", "/hi/glossary/", "glossary"))
+    write_page("hi/glossary/index.html", blog_page_shell("शब्दकोश | बाजार और अर्थव्यवस्था", "बाजार और अर्थव्यवस्था मार्गदर्शिकाओं में प्रयुक्त प्रमुख पदों के सरल अर्थ।", "https://markets.fundyourfreedom.in/hi/glossary/", f'<div class="fyf-wrap" style="padding-top:36px;padding-bottom:44px"><section class="blog-hero" style="padding-top:12px;padding-bottom:20px"><span class="blog-kicker">{len(GLOSSARY_TERMS)} पद</span><h1>शब्दकोश</h1><p>मार्गदर्शिकाओं में प्रयुक्त प्रमुख बाजार, आर्थिक और सांख्यिकीय पदों के सरल अर्थ।</p></section><div class="gd-hub-grid">{"".join(g_items_hi)}</div></div>', True, "/glossary/", "/hi/glossary/", "glossary"))
 
     # Export public/glossary.json and public/guide-graph.json for cross-site syndication
     (PUBLIC_DIR / "glossary.json").write_text(json.dumps({"count": len(glossary_export), "terms": glossary_export}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -767,6 +764,8 @@ def main():
     # terminal's HTML page, and the PDF button saves a web page instead of the report.
     (PUBLIC_DIR / "_redirects").write_text(
         "/guides/* https://guides.fundyourfreedom.in/:splat 301\n"
+        # The debt-yield page is no longer public (AMFI code 4(g): no indicative yields).
+        "/debt/* https://guides.fundyourfreedom.in/rates-and-debt-funds/ 301\n"
         "/hi/guides/* https://guides.fundyourfreedom.in/hi/:splat 301\n"
         + "".join(f"/pdf/{f} {PDF_RELEASE}{f} 302\n" for f in PDF_FILES),
         encoding="utf-8",
@@ -776,7 +775,6 @@ def main():
         "https://markets.fundyourfreedom.in/",
         "https://markets.fundyourfreedom.in/economy/",
         "https://markets.fundyourfreedom.in/hi/economy/",
-        "https://markets.fundyourfreedom.in/debt/",
         "https://markets.fundyourfreedom.in/methodology/",
         "https://markets.fundyourfreedom.in/hi/methodology/",
         "https://markets.fundyourfreedom.in/glossary/",

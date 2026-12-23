@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Render /debt/ (the debt fund lab) from config/debt_categories.json and data/debt/yields.json.
+"""Render the debt fund lab, for private use only, from config/debt_categories.json and data/debt/yields.json.
 
-Writes public/debt/index.html. The yield snapshot is embedded as JSON (#debtData); debt.js does the arithmetic in the browser.
+Writes internal/debt/index.html. It shows indicative yields, which a distributor may not publish (AMFI code 4(g)), so it must
+never be written under public/ (tests/test_compliance.py checks this). The yield snapshot is embedded as JSON (#debtData); debt.js does the arithmetic in the browser.
 Run after build_guides.py (the shell comes from there). Education only: descriptive wording, no forecasts, no scheme names.
 """
 import html, json, os, sys
@@ -11,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 CAT = os.path.join(ROOT, "config", "debt_categories.json")
 YLD = os.path.join(ROOT, "data", "debt", "yields.json")
-OUT = os.path.join(ROOT, "public", "debt", "index.html")
+OUT = os.path.join(ROOT, "internal", "debt", "index.html")
 GUIDES = os.path.join(ROOT, "content", "guides")
 e = html.escape
 
@@ -58,7 +59,7 @@ def main_html(cats, y):
     data = json.dumps({"categories": cats["categories"], "yields": {"band_bp": band, "categories": y["categories"]}, "notes": cats["notes"]},
                       ensure_ascii=False).replace("</", "<\\/")
     return f"""
-<link rel="stylesheet" href="/debt/debt.css">
+<link rel="stylesheet" href="debt.css">
 <div class="dl">
   <h1>Debt funds: sixteen categories, and what moves them</h1>
   <p class="lead">Debt funds are not one thing. SEBI sets sixteen open-ended categories, from one-day money to ten-year government bonds. Move the levers below to see how a change in yields or credit spreads <em>could</em> affect each one, and how long the income might take to make it up.</p>
@@ -121,10 +122,10 @@ def main_html(cats, y):
   <h2>Read more</h2>
   <div class="dl-links">{links}</div>
 
-  <div class="dl-disc"><b>Education, not advice.</b> This page illustrates arithmetic and general ideas about debt funds. It is not a forecast, an offer or a view on any scheme, and no figure here is a promise of any return. Yields are indicative and dated; actual portfolios, yields and durations change daily and differ by scheme. Mutual fund investments are subject to market risks, read all scheme related documents carefully. Akhilesh Gururani, AMFI-registered Mutual Fund Distributor, ARN-76668, EUIN E-136766. Speak to a qualified professional about your own situation.</div>
+  <div class="dl-disc"><b>Education, not advice.</b> This page illustrates arithmetic and general ideas about debt funds. It is not a forecast, an offer or a view on any scheme, and no figure here is a promise of any return. Yields are indicative and dated; actual portfolios, yields and durations change daily and differ by scheme. Mutual Fund investments are subject to market risks, read all scheme related documents carefully. Akhilesh Gururani, AMFI-registered Mutual Fund Distributor, ARN-76668, EUIN E-136766. Speak to a qualified professional about your own situation.</div>
 </div>
 <script id="debtData" type="application/json">{data}</script>
-<script src="/debt/debt.js" defer></script>
+<script src="debt.js" defer></script>
 """
 
 
@@ -135,9 +136,10 @@ def main():
     page = bg.blog_page_shell(
         "Debt funds: the sixteen SEBI categories and what moves them | Fund Your Freedom",
         "Sixteen SEBI debt fund categories with duration, risk classes and a lever to see how yield and credit spread moves could affect each. Education, not advice.",
-        "https://markets.fundyourfreedom.in/debt/", main_html(cats, y), is_hi=False,
-        en_url="/debt/", hi_url="/debt/", active_nav="debt")
+        "https://markets.fundyourfreedom.in/", main_html(cats, y), is_hi=False,
+        en_url="/", hi_url="/", active_nav="")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    page = page.replace("<head>", '<head>\n  <meta name="robots" content="noindex,nofollow">', 1)
     open(OUT, "w", encoding="utf-8").write(page)
     print("wrote", os.path.relpath(OUT, ROOT))
 

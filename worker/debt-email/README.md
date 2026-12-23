@@ -8,6 +8,6 @@
 5. Each day: email the image from your own address to that address, with your subject word anywhere in the subject.
 
 What happens: the Worker reads the image with Gemini and writes only the numbers to `data/debt/inbox/<date>.json`. The image is not stored. The workflow
-`debt-yields.yml` checks them (`scripts/debt_yields_ingest.py`: date, ranges, no wild jumps, every label known) and updates `data/debt/yields.json` and `/debt/`.
+`debt-yields.yml` checks them (`scripts/debt_yields_ingest.py`: date, ranges, no wild jumps, every label known) and updates `data/debt/yields.json`. The numbers are for private use; no public page shows them.
 If a check fails nothing changes and an issue is opened. If the table changes a row label, add it to `config/debt_aliases.json`.
 To enter numbers by hand, put a file of the same shape in `data/debt/inbox/`.
