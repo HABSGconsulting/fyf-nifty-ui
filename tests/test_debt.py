@@ -1,4 +1,4 @@
-import json, os, re, subprocess, unittest
+import hashlib, json, os, re, subprocess, unittest
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 CATS = json.load(open(os.path.join(ROOT, "config", "debt_categories.json"), encoding="utf-8"))
 HELD = json.load(open(os.path.join(ROOT, "data", "debt", "durations.json"), encoding="utf-8"))
@@ -76,6 +76,12 @@ class NoYields(unittest.TestCase):
 
     def test_script_works_out_no_after_holding_result(self):
         self.assertNotRegex(self.read("public", "debt", "debt.js"), r"after \" \+|S\.months|DATA\.yields|\blMo\b")
+
+    def test_assets_are_versioned(self):
+        page = self.read("public", "debt", "index.html")
+        for name in ("debt.css", "debt.js"):
+            with open(os.path.join(ROOT, "public", "debt", name), "rb") as f:
+                self.assertIn(f"/debt/{name}?v={hashlib.sha1(f.read()).hexdigest()[:8]}", page)
 
     def test_no_yield_data_or_job(self):
         self.assertFalse(os.path.exists(os.path.join(ROOT, "data", "debt", "yields.json")))

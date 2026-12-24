@@ -5,7 +5,7 @@ Writes public/debt/index.html. Durations are embedded as JSON (#debtData); debt.
 The page shows no yield for any category or index: do not add one without the site owner asking for it.
 Run after build_guides.py (the shell comes from there). Education only: descriptive wording, no forecasts, no scheme names.
 """
-import html, json, os, sys
+import hashlib, html, json, os, sys
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -30,6 +30,12 @@ def load():
     return json.load(open(CAT, encoding="utf-8")), json.load(open(DUR, encoding="utf-8"))
 
 
+def asset(name):
+    """/debt/<name> with a short hash of its content, so a changed script or stylesheet is never served from a visitor's old cache."""
+    with open(os.path.join(ROOT, "public", "debt", name), "rb") as f:
+        return f"/debt/{name}?v={hashlib.sha1(f.read()).hexdigest()[:8]}"
+
+
 def nice_date(iso):
     d = date.fromisoformat(iso)
     return f"{d.day} {d.strftime('%b %Y')}"
@@ -50,7 +56,7 @@ def main_html(cats, d):
     data = json.dumps({"categories": cats["categories"], "durations": d["durations"], "notes": cats["notes"]},
                       ensure_ascii=False).replace("</", "<\\/")
     return f"""
-<link rel="stylesheet" href="/debt/debt.css">
+<link rel="stylesheet" href="{asset("debt.css")}">
 <div class="dl">
   <h1>Debt funds: sixteen categories, and what moves them</h1>
   <p class="lead">Debt funds are not one thing. SEBI sets sixteen open-ended categories, from one-day money to ten-year government bonds. Move the levers below to see how a change in yields or credit spreads <em>could</em> affect each one.</p>
@@ -111,7 +117,7 @@ def main_html(cats, d):
   <div class="dl-disc"><b>Education, not advice.</b> This page illustrates arithmetic and general ideas about debt funds. It is not a forecast, an offer or a view on any scheme, and no figure here is a promise of any return. Durations are dated; actual portfolios, yields and durations change daily and differ by scheme. Mutual fund investments are subject to market risks, read all scheme related documents carefully. Akhilesh Gururani, AMFI-registered Mutual Fund Distributor, ARN-76668, EUIN E-136766. Speak to a qualified professional about your own situation.</div>
 </div>
 <script id="debtData" type="application/json">{data}</script>
-<script src="/debt/debt.js" defer></script>
+<script src="{asset("debt.js")}" defer></script>
 """
 
 
