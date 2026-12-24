@@ -3,7 +3,7 @@
  * Model (all approximations, stated on the page):
  *   price effect  = -D x dy + 1/2 x C x dy^2        (D modified duration, C approx D x (D+1), dy as a fraction)
  *   spread effect = -D x share x dspread            (only the corporate share of the portfolio carries the spread)
- *   carry         = (yield + dy + share x dspread) x months / 12    (earned at the new yield, no roll-down)
+ * No category yield is held or shown, so income earned after a move is not worked out here.
  */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();
@@ -12,17 +12,12 @@
   "use strict";
 
   function convexity(D) { return D * (D + 1); }
-  /** dyBp, dsBp in basis points; yieldPct in percent; months holding. Returns fractions (0.01 = 1%). */
+  /** dyBp, dsBp in basis points. Returns price effects as fractions (0.01 = 1%). */
   function scenario(o) {
-    var D = o.md, d = (o.dyBp || 0) / 10000, ds = (o.dsBp || 0) / 10000, sh = o.share || 0, y = (o.yieldPct || 0) / 100, m = o.months === undefined ? 12 : o.months;
+    var D = o.md, d = (o.dyBp || 0) / 10000, ds = (o.dsBp || 0) / 10000, sh = o.share || 0;
     var rate = -D * d + 0.5 * convexity(D) * d * d;
     var spread = -D * sh * ds;
-    var price = rate + spread;
-    var newYield = Math.max(0, y + d + sh * ds);
-    var carry = newYield * m / 12;
-    var net = price + carry;
-    var months = price < 0 && newYield > 0 ? (-price) / (newYield / 12) : 0;
-    return { rate: rate, spread: spread, price: price, carry: carry, net: net, newYield: newYield, monthsToRecover: months };
+    return { rate: rate, spread: spread, price: rate + spread };
   }
 
   /** price of a bond (face 100, annual coupon c %, yield y %) with n whole years left */
@@ -56,31 +51,28 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function pc(x, d) { var v = x * 100; if (Math.abs(v) < 0.05) v = 0; return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(d === undefined ? 1 : d) + "%"; }
   function sgnBp(n) { return (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n) + " bp"; }
-  var DATA = null, S = { dy: 100, ds: 50, months: 12 };
+  var DATA = null, S = { dy: 100, ds: 50 };
 
   function rows() {
-    var Y = DATA.yields, band = Y.band_bp / 100;
+    var M = DATA.durations;
     return DATA.categories.map(function (c) {
-      var snap = Y.categories[c.id], mid = (c.md_lo + c.md_hi) / 2;
-      var md = snap ? snap[1] : mid;
-      return { c: c, md: md, mdFromSnapshot: !!snap, yieldPct: snap ? snap[0] : null, band: band };
+      var has = M[c.id] !== undefined;
+      return { c: c, md: has ? M[c.id] : (c.md_lo + c.md_hi) / 2, mdFromSnapshot: has };
     });
   }
 
   function drawTable() {
-    var R = rows(), res = R.map(function (r) { return scenario({ md: r.md, dyBp: S.dy, dsBp: S.ds, share: r.c.corp_share, yieldPct: r.yieldPct === null ? 7.5 : r.yieldPct, months: S.months }); });
-    var mx = 0.001; res.forEach(function (x) { mx = Math.max(mx, Math.abs(x.price), Math.abs(x.net)); });
+    var R = rows(), res = R.map(function (r) { return scenario({ md: r.md, dyBp: S.dy, dsBp: S.ds, share: r.c.corp_share }); });
+    var mx = 0.001; res.forEach(function (x) { mx = Math.max(mx, Math.abs(x.price)); });
     $("dlRows").innerHTML = R.map(function (r, k) {
-      var x = res[k], w = function (v) { return Math.min(50, Math.abs(v) / mx * 50).toFixed(1); };
-      var fall = x.price < 0 ? "dn" : "up", netc = x.net < 0 ? "dn" : "up";
-      var yTxt = r.yieldPct === null ? "—" : r.yieldPct.toFixed(2) + "%" + '<small>' + (r.yieldPct - r.band).toFixed(2) + "–" + (r.yieldPct + r.band).toFixed(2) + "</small>";
+      var x = res[k], w = Math.min(50, Math.abs(x.price) / mx * 50).toFixed(1);
+      var fall = x.price < 0 ? "dn" : "up";
       return '<details class="dl-row"><summary><span class="dl-n"><b>' + esc(r.c.name) + '</b><em>' + esc(r.c.irisk) + ' rate risk · ' + esc(r.c.crisk.split(" (")[0]) + ' credit risk</em></span>' +
-        '<span class="dl-y">' + yTxt + '</span><span class="dl-d">' + r.md.toFixed(2) + (r.mdFromSnapshot ? "" : "*") + '</span>' +
-        '<span class="dl-bar" role="img" aria-label="' + esc(r.c.name) + ': price effect ' + pc(x.price) + ', after holding ' + pc(x.net) + '"><i class="zero"></i><i class="b ' + fall + '" style="' + (x.price < 0 ? "right:50%;width:" + w(x.price) + "%" : "left:50%;width:" + w(x.price) + "%") + '"></i>' +
-        '<i class="m ' + netc + '" style="left:' + (50 + (x.net < 0 ? -1 : 1) * Number(w(x.net))).toFixed(1) + '%"></i></span>' +
-        '<span class="dl-v"><b class="' + fall + '">' + pc(x.price) + '</b><small>' + pc(x.net) + ' after ' + S.months + ' mo</small></span></summary>' +
+        '<span class="dl-d">' + r.md.toFixed(2) + (r.mdFromSnapshot ? "" : "*") + '</span>' +
+        '<span class="dl-bar" role="img" aria-label="' + esc(r.c.name) + ': price effect ' + pc(x.price) + '"><i class="zero"></i><i class="b ' + fall + '" style="' + (x.price < 0 ? "right:50%;width:" + w + "%" : "left:50%;width:" + w + "%") + '"></i></span>' +
+        '<span class="dl-v"><b class="' + fall + '">' + pc(x.price) + '</b></span></summary>' +
         '<div class="dl-more"><dl><dt>SEBI rule</dt><dd>' + esc(r.c.rule) + '</dd><dt>Typical modified duration</dt><dd>' + esc(r.c.md_text) + '</dd><dt>Common risk class</dt><dd>' + esc(r.c.prc) + '</dd><dt>Common riskometer</dt><dd>' + esc(r.c.riskometer) + '</dd><dt>Road in the book</dt><dd>' + esc(r.c.road) + '</dd></dl>' +
-        '<p>' + (x.price < 0 ? "On these levers the price could be about " + pc(-x.price) .replace("+", "") + " lower at the start. Earning " + (x.newYield * 100).toFixed(2) + "% a year, it could take about " + (x.monthsToRecover < 1 ? "under a month" : x.monthsToRecover.toFixed(0) + " months") + " of income to make that up." : "On these levers the price could be about " + pc(x.price) + " higher at the start.") + '</p>' +
+        '<p>' + (x.price < 0 ? "On these levers the price could be about " + pc(-x.price).replace("+", "") + " lower at the start." : "On these levers the price could be about " + pc(x.price) + " higher at the start.") + '</p>' +
         (r.c.id === "gilt_10y" ? '<p class="dl-w">' + esc(DATA.notes.gilt_10y) + "</p>" : "") + "</div></details>";
     }).join("");
   }
@@ -121,7 +113,7 @@
   }
 
   function bind() {
-    [["lDy", "dy", "lDyv", sgnBp], ["lDs", "ds", "lDsv", sgnBp], ["lMo", "months", "lMov", function (v) { return v + " months"; }]].forEach(function (a) {
+    [["lDy", "dy", "lDyv", sgnBp], ["lDs", "ds", "lDsv", sgnBp]].forEach(function (a) {
       var el = $(a[0]); el.addEventListener("input", function () { S[a[1]] = +el.value; $(a[2]).textContent = a[3](S[a[1]]); drawTable(); });
       el.value = S[a[1]]; $(a[2]).textContent = a[3](S[a[1]]);
     });

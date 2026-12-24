@@ -1,9 +1,0 @@
-name = "fyf-debt-email"
-main = "index.js"
-compatibility_date = "2026-01-01"
-
-[vars]
-ALLOWED_SENDER = "you@example.com"          # change to your own address
-REPO = "HABSGconsulting/fyf-nifty-ui"
-BRANCH = "main"
-# Secrets (run once each):  npx wrangler secret put GEMINI_API_KEY | GITHUB_TOKEN | SUBJECT_TOKEN

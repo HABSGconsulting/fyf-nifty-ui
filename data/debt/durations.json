@@ -1,0 +1,25 @@
+{
+ "as_of": "2026-12-11",
+ "source": "One large fund house's debt schemes, dated 11 Dec 2026. Durations only, reduced to category level; no scheme names, AUM or yields.",
+ "method": "Modified duration of one representative scheme per category. Not an industry average: individual schemes differ. Yields are not held or shown.",
+ "durations": {
+  "overnight": 0.01,
+  "liquid": 0.13,
+  "money_market": 0.27,
+  "ultra_short": 0.46,
+  "low_duration": 0.86,
+  "short": 2.35,
+  "medium": 3.34,
+  "medium_long": 6.55,
+  "long": 10.18,
+  "dynamic": 3.03,
+  "corporate": 2.98,
+  "credit_risk": 1.8,
+  "banking_psu": 2.86,
+  "gilt": 7.92,
+  "floater": 2.1
+ },
+ "not_in_source": [
+  "gilt_10y"
+ ]
+}

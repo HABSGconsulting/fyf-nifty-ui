@@ -1,1 +1,0 @@
-{ "name": "fyf-debt-email", "private": true, "type": "module", "dependencies": { "postal-mime": "^2.4.0" }, "scripts": { "deploy": "wrangler deploy" } }
