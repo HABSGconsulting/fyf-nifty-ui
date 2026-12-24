@@ -127,7 +127,7 @@
 
     <!-- TOP HERO DECK -->
     <section class="tm-hero-deck">
-      <div class="tm-panel tm-quote-panel tm-clickable" id="hero-quote" data-drawer="closing" tabindex="0" role="button" aria-label="Open Closing Level and Standard Deviation insight">
+      <div class="tm-panel tm-quote-panel tm-clickable" id="hero-quote" data-drawer="closing">
         <button type="button" class="tm-ri" data-drawer-btn="closing">Read insight →</button>
 
         <div class="tm-card-top-row">
@@ -165,7 +165,7 @@
         </div>
       </div>
 
-      <div class="tm-panel tm-regime-panel tm-clickable" id="regimePanel" data-drawer="temperament" tabindex="0" role="button" aria-label="Open Market Temperament insight">
+      <div class="tm-panel tm-regime-panel tm-clickable" id="regimePanel" data-drawer="temperament">
         <button type="button" class="tm-ri" data-drawer-btn="temperament">Read insight →</button>
 
         <div class="tm-regime-top">
@@ -234,7 +234,7 @@
 
 
     <!-- 3-PILLAR VALUATION CONTEXT (POST-MAR 2021 CONSOLIDATED BASELINE) -->
-    <section class="tm-panel tm-val-panel tm-clickable" id="valuationPanel" data-drawer="valuation" tabindex="0" role="button" hidden>
+    <section class="tm-panel tm-val-panel tm-clickable" id="valuationPanel" data-drawer="valuation" hidden>
         <button type="button" class="tm-ri" data-drawer-btn="valuation">Read insight →</button>
 
       <div class="tm-section-head">
@@ -259,7 +259,7 @@
     </section>
 
     <!-- UNDER THE HOOD: SECTOR PULSE (AUTO-SHOWN WHEN SECTOR DATA AVAILABLE) -->
-    <section class="tm-panel tm-sector-panel tm-clickable" id="sectorPanel" data-drawer="sectors" tabindex="0" role="button" hidden>
+    <section class="tm-panel tm-sector-panel tm-clickable" id="sectorPanel" data-drawer="sectors" hidden>
         <button type="button" class="tm-ri" data-drawer-btn="sectors">Read insight →</button>
 
       <div class="tm-section-head">
@@ -339,7 +339,7 @@
         <span class="fp-span-note mono" id="futSpanNote"></span>
       </div>
       <div class="fp-grid" id="futGrid"></div>
-      <div class="fp-table-wrap"><table class="fp-table mono" id="futTable"></table></div>
+      <div class="fp-table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table class="fp-table mono" id="futTable"></table></div>
       <div class="fp-notes">
         <h3>How to read this page</h3>
         <ul id="futNotes"></ul>
@@ -381,7 +381,7 @@
           <p class="tm-card-desc">Distribution of annualized returns across all historical rolling windows — replacing point-to-point snapshots with full range and consistency.</p>
         </div>
       </div>
-      <div class="tm-table-wrap">
+      <div class="tm-table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways">
         <table class="tm-data-table" id="rollingTable">
           <thead>
             <tr>
@@ -421,7 +421,7 @@
       </div>
       <details class="tm-sub-collapse">
         <summary>View Top 10 Largest Historical Drawdowns &amp; Recovery Times ▾</summary>
-        <div class="tm-table-wrap" style="margin-top:10px">
+        <div class="tm-table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways" style="margin-top:10px">
           <table class="tm-data-table">
             <thead>
               <tr>
@@ -477,7 +477,7 @@
             <p class="tm-card-desc" id="condStateDesc">Subsequent annualized return ranges following historical sessions with a similar drawdown &amp; volatility state.</p>
           </div>
         </div>
-        <div class="tm-table-wrap">
+        <div class="tm-table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways">
           <table class="tm-data-table">
             <thead>
               <tr>
@@ -494,7 +494,7 @@
           </table>
         </div>
         <div class="tm-inline-disclaimer">
-          <strong>Not a forecast or recommendation:</strong> Historical ranges reflect past cycles only; effective independent periods adjust for overlapping windows. Mutual fund investments are subject to market risks.
+          <strong>Not a forecast or recommendation:</strong> Historical ranges reflect past cycles only; effective independent periods adjust for overlapping windows. Mutual Fund investments are subject to market risks, read all scheme related documents carefully.
         </div>
       </div>
     </section>
@@ -512,7 +512,7 @@
             <p class="tm-card-desc">Current annualized realized volatility compared against its full historical range across 1M, 3M, 6M, and 12M windows.</p>
           </div>
         </div>
-        <div class="tm-table-wrap">
+        <div class="tm-table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways">
           <table class="tm-data-table">
             <thead>
               <tr>
@@ -539,7 +539,7 @@
             <p class="tm-card-desc" id="rfNote">Computed using a 6.5% annualized risk-free rate proxy (price index only; excludes dividends).</p>
           </div>
         </div>
-        <div class="tm-table-wrap">
+        <div class="tm-table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways">
           <table class="tm-data-table">
             <thead>
               <tr>
@@ -627,7 +627,7 @@
     </section>
 
     <!-- MONTHLY RETURNS HEATMAP -->
-    <section class="tm-panel tm-clickable" data-drawer="monthly" tabindex="0" role="button">
+    <section class="tm-panel tm-clickable" data-drawer="monthly">
         <button type="button" class="tm-ri" data-drawer-btn="monthly">Read insight →</button>
 
       <div class="tm-section-head">
@@ -643,7 +643,7 @@
 
     <!-- STREAKS, GAPS & TREND / DISPERSION SNAPSHOT -->
     <section class="tm-two-col">
-      <div class="tm-panel tm-clickable" data-drawer="streaks" tabindex="0" role="button">
+      <div class="tm-panel tm-clickable" data-drawer="streaks">
         <button type="button" class="tm-ri" data-drawer-btn="streaks">Read insight →</button>
 
         <div class="tm-card-top-row">
@@ -654,7 +654,7 @@
         <p class="tm-foot-note" id="gapDefNote"></p>
       </div>
 
-      <div class="tm-panel tm-clickable" data-drawer="dispersion" tabindex="0" role="button">
+      <div class="tm-panel tm-clickable" data-drawer="dispersion">
         <button type="button" class="tm-ri" data-drawer-btn="dispersion">Read insight →</button>
 
         <div class="tm-card-top-row">
@@ -700,7 +700,7 @@
 
   <!-- SLIDE-OVER INSIGHT DRAWER -->
   <div class="tm-drawer-backdrop" id="drawerBackdrop" hidden></div>
-  <aside class="tm-drawer" id="insightDrawer" aria-hidden="true" aria-labelledby="drawerTitle">
+  <aside class="tm-drawer" id="insightDrawer" aria-hidden="true" inert aria-labelledby="drawerTitle">
     <div class="tm-drawer-head">
       <div>
         <span class="tm-panel-kicker" id="drawerKicker">INSIGHT BRIEFING</span>
@@ -711,7 +711,7 @@
     <div class="tm-drawer-body" id="drawerBody"></div>
   </aside>
 
-  <script>window.FYF_FOOTER_NOTE = {en: "This market data terminal is strictly for investor education and historical perspective, not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in the future."};</script>
+  <script>window.FYF_FOOTER_NOTE = {en: "This market data terminal is strictly for investor education and historical perspective, not investment advice or a recommendation of any scheme or security. Past performance may or may not be sustained in future and is not a guarantee of any future returns."};</script>
   <div id="fyf-footer">
     <footer class="tm-footer">
       <div class="tm-wrap">
@@ -724,7 +724,7 @@
 
   <script src="/fyf-ui/fyf-auth.js" defer></script>
   <script src="./deep-insights.js?v=1" defer></script>
-  <script src="./app.js?v=9" defer></script>
+  <script src="./app.js?v=10" defer></script>
   <script src="./futures-panel.js?v=2" defer></script>
   <script src="./deep-panel.js?v=1" defer></script>
   <script src="./deep-panel2.js?v=1" defer></script>

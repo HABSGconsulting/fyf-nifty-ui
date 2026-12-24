@@ -40,8 +40,8 @@ body { font-family: 'Noto Sans', sans-serif; color: %(BODY)s; font-size: 9.4pt; 
 .hd { flex: 0 0 15mm; background: %(INK)s; color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 14mm; }
 .hd b { font-family: 'Fraunces', serif; font-size: 11.5pt; font-weight: 600; letter-spacing: .01em; } .hd small { display: block; font-size: 6.8pt; color: #9EE6DA; letter-spacing: .04em; }
 .hd .r { text-align: right; font-size: 7.4pt; color: #D7E6E1; line-height: 1.4; }
-.ft { flex: 0 0 15mm; background: %(INK)s; color: #D7E6E1; display: flex; align-items: center; justify-content: space-between; padding: 0 14mm; font-size: 6.9pt; gap: 8mm; line-height: 1.4; }
-.ft strong { color: #fff; } .ft .n { color: #9EE6DA; font-weight: 700; white-space: nowrap; font-size: 7.4pt; }
+.ft { flex: 0 0 15mm; position: relative; background: %(INK)s; color: #D7E6E1; display: flex; flex-direction: column; justify-content: center; padding: 0 14mm; font-size: 6.9pt; line-height: 1.3; }
+.ft strong { color: #fff; } .ft .id { font-size: 12pt; line-height: 1.2; color: #fff; white-space: nowrap; } .ft .w { font-size: 8pt; font-weight: 700; color: #fff; } .ft .n { position: absolute; right: 14mm; bottom: 1.4mm; color: #9EE6DA; font-weight: 700; white-space: nowrap; font-size: 7.4pt; }
 .bd { flex: 1; padding: 9mm 14mm 5mm; overflow: hidden; position: relative; }
 .kick { font-size: 7.2pt; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: %(AMBER)s; margin: 0 0 1.6mm; }
 h1 { font-family: 'Fraunces', serif; font-weight: 600; font-size: 21pt; line-height: 1.15; color: %(INK)s; margin: 0 0 2mm; letter-spacing: -.005em; }
@@ -331,7 +331,7 @@ def heat_months(monthly):
 def page(inner, n, total, title, ctx, cls_="", more_html=""):
     hd = (f'<div class="hd"><div><b>Markets</b><small>By Fund Your Freedom</small></div>'
           f'<div class="r"><b style="font-size:8pt;color:#fff;font-family:Noto Sans">{e(ctx["doc"])}</b><br>Data as of {e(ctx["asof"])} · Generated {e(ctx["generated"])}</div></div>')
-    ft = (f'<div class="ft"><span><strong>Fund Your Freedom</strong> · Akhilesh Gururani · AMFI-registered Mutual Fund Distributor · ARN-76668 · EUIN E-136766<br><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b><br>Education, not advice. Descriptive statistics of past data; not a forecast or recommendation.</span><span class="n">Page {n} of {total}</span></div>')
+    ft = (f'<div class="ft"><span class="id">Akhilesh Gururani · AMFI-registered Mutual Fund Distributor · ARN-76668</span><span class="w">Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</span><span>EUIN E-136766 · Education, not advice. Descriptive statistics of past data; not a forecast or recommendation.</span><span class="n">Page {n} of {total}</span></div>')
     return f'<section class="pg {cls_}">{hd}<div class="bd" data-title="{e(title)}">{inner}{more_html}</div>{ft}</section>'
 
 
