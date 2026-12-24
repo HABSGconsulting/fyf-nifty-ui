@@ -541,12 +541,11 @@
     $("gapDefNote").textContent = r4.gap_definition ? ("Gap Basis: " + r4.gap_definition) : "";
 
     var rsi = Number(latest.rsi_14);
-    var rsiZone = isNaN(rsi) ? "" : (rsi >= 70 ? "Stretched / Overbought (≥70)" : (rsi <= 30 ? "Compressed / Oversold (≤30)" : "Neutral zone (30–70)"));
     var sma200 = Number(latest.sma_200);
     var dist200 = (latest.close && sma200) ? fmtSignedPct(((latest.close - sma200) / sma200) * 100) : "—";
 
     $("techGrid").innerHTML =
-      '<div class="tm-kv-item"><span>RSI (14-Day Momentum)</span><strong class="mono">' + fmtNum(latest.rsi_14, 1) + '</strong><small>' + rsiZone + '</small></div>' +
+      '<div class="tm-kv-item"><span>RSI (14-Day Momentum)</span><strong class="mono">' + fmtNum(latest.rsi_14, 1) + '</strong><small>Reference lines: 30 and 70</small></div>' +
       '<div class="tm-kv-item"><span>200-Day Trend Line</span><strong class="mono">' + dist200 + ' vs SMA200</strong><small>' + (latest.above_sma_200 ? "Above" : "Below") + ' ' + fmtNum(sma200, 0) + '</small></div>' +
       '<div class="tm-kv-item"><span>30D Swing Breakdown</span><strong class="mono">' + (r5.high_vol_days || 0) + ' Wide / ' + (r5.calm_days || 0) + ' Quiet</strong><small>Relative to 1Y normal swing</small></div>' +
       '<div class="tm-kv-item"><span>Swing Ratio vs 1Y</span><strong class="mono">' + fmtNum(r5.swing_ratio, 2) + '×</strong><small>1.00× = 1-year average swing</small></div>';
@@ -1100,16 +1099,39 @@
   $("drawerBackdrop").addEventListener("click", closeDrawer);
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDrawer(); });
 
+  // A closed side panel cannot take focus; an open one takes it and hands it back on closing (every opener is covered).
+  var drawer = $("insightDrawer"), opener = null;
+  new MutationObserver(function () {
+    var open = drawer.classList.contains("is-open");
+    if (open === !drawer.inert) return;
+    if (open) { opener = document.activeElement; drawer.inert = false; $("btnDrawerClose").focus(); }
+    else { drawer.inert = true; if (opener && opener.focus) opener.focus(); }
+  }).observe(drawer, { attributes: true, attributeFilter: ["class"] });
+
+  // Wide tables built by the panels must be reachable by keyboard: a box that scrolls sideways takes focus.
+  var scrollTimer;
+  function focusableScrollers() {
+    document.querySelectorAll("table").forEach(function (t) {
+      for (var el = t.parentElement; el && el !== document.body; el = el.parentElement) {
+        var ox = getComputedStyle(el).overflowX;
+        if (ox !== "auto" && ox !== "scroll") continue;
+        if (el.scrollWidth > el.clientWidth + 1 && !el.hasAttribute("tabindex")) {
+          el.tabIndex = 0;
+          if (!el.hasAttribute("role")) { el.setAttribute("role", "region"); el.setAttribute("aria-label", "Table, scrolls sideways"); }
+        }
+        return;
+      }
+    });
+  }
+  function laterScrollers() { clearTimeout(scrollTimer); scrollTimer = setTimeout(focusableScrollers, 300); }
+  new MutationObserver(laterScrollers).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden", "open"] });
+  window.addEventListener("resize", laterScrollers);
+  laterScrollers();
+
   document.querySelectorAll("[data-drawer]").forEach(function (card) {
     card.addEventListener("click", function (e) {
       if (e.target.closest("[data-stop-drawer]")) return;
       openDrawer(card.getAttribute("data-drawer"));
-    });
-    card.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") {
-        e.preventDefault();
-        openDrawer(card.getAttribute("data-drawer"));
-      }
     });
   });
 
