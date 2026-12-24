@@ -1,5 +1,5 @@
 FYF ECONOMY PAGE: DATA STATUS (written by scripts/economy_data.py on every run; do not edit by hand)
-Generated: 2026-12-23T22:19:48Z
+Generated: 2026-12-24T10:48:08Z
 Wanted: 29   Showing: 27   Not available yet: 2   Showing but stale: 1
 
 NOT AVAILABLE YET (hidden on the page; each appears automatically once its figure is stored):
