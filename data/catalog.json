@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-24T10:48Z",
+ "generated": "2026-12-24T18:02Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -37,10 +37,10 @@
    "source": "NSE India index close file (ind_close_all)",
    "unit": "x, x, %",
    "present": true,
-   "bytes": 39184,
+   "bytes": 39211,
    "first": "2021-04-01",
-   "last": "2026-12-23",
-   "rows": 1413
+   "last": "2026-12-24",
+   "rows": 1414
   },
   {
    "id": "market.valuation_archive",
@@ -50,7 +50,7 @@
    "frequency": "daily",
    "source": "derived from market.valuation_daily",
    "present": true,
-   "bytes": 43409
+   "bytes": 43439
   },
   {
    "id": "market.futures",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 2506086
+   "bytes": 4324182
   },
   {
    "id": "macro.usdinr",
@@ -71,7 +71,7 @@
    "source": "Yahoo Finance",
    "unit": "INR per USD",
    "present": true,
-   "bytes": 209870,
+   "bytes": 209871,
    "first": "2007-09-17",
    "last": "2026-12-24",
    "rows": 5000
@@ -85,7 +85,7 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 200884,
+   "bytes": 200885,
    "first": "2007-09-17",
    "last": "2026-12-24",
    "rows": 4799
@@ -99,10 +99,10 @@
    "source": "Yahoo Finance",
    "unit": "%",
    "present": true,
-   "bytes": 182063,
+   "bytes": 182100,
    "first": "2007-09-17",
-   "last": "2026-12-23",
-   "rows": 4847
+   "last": "2026-12-24",
+   "rows": 4848
   },
   {
    "id": "macro.dxy",
@@ -113,7 +113,7 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186464,
+   "bytes": 186465,
    "first": "2007-09-17",
    "last": "2026-12-24",
    "rows": 4852
@@ -126,7 +126,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219529,
+   "bytes": 219526,
    "first": "2007-09-17",
    "last": "2026-12-24",
    "rows": 4851
@@ -139,10 +139,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 282162,
+   "bytes": 282224,
    "first": "2007-09-17",
-   "last": "2026-12-23",
-   "rows": 4849
+   "last": "2026-12-24",
+   "rows": 4850
   },
   {
    "id": "macro.vix",

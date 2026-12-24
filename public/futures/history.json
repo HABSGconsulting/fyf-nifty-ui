@@ -1,18 +1,9 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "window_days": 250,
   "p25_excess_1y": -1.98,
-  "p75_excess_1y": 1.79,
+  "p75_excess_1y": 1.77,
   "series": [
-    {
-      "date": "2025-12-17",
-      "spot": 25818.55,
-      "headline_ann_basis": 8.62,
-      "repo_rate": 5.25,
-      "excess_over_repo_pp": 3.37,
-      "headline_expiry": "2025-12-30",
-      "rolled": false
-    },
     {
       "date": "2025-12-18",
       "spot": 25815.55,
@@ -2253,6 +2244,15 @@
       "excess_over_repo_pp": 0.12,
       "headline_expiry": "2027-01-25",
       "rolled": true
+    },
+    {
+      "date": "2026-12-24",
+      "spot": 25280.4,
+      "headline_ann_basis": 7.39,
+      "repo_rate": 6.0,
+      "excess_over_repo_pp": 1.39,
+      "headline_expiry": "2027-01-25",
+      "rolled": false
     }
   ]
 }

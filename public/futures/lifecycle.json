@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "current_expiry": "2026-12-29",
   "contracts": [
     {
@@ -3691,6 +3691,12 @@
           "dte": 6,
           "basis_pts": -23.8,
           "basis_pct": -0.093
+        },
+        {
+          "trade_date": "2026-12-24",
+          "dte": 5,
+          "basis_pts": 29.4,
+          "basis_pct": 0.116
         }
       ]
     },
@@ -3930,6 +3936,12 @@
           "dte": 33,
           "basis_pts": 141.2,
           "basis_pct": 0.553
+        },
+        {
+          "trade_date": "2026-12-24",
+          "dte": 32,
+          "basis_pts": 163.9,
+          "basis_pct": 0.648
         }
       ]
     },
@@ -4061,6 +4073,12 @@
           "dte": 62,
           "basis_pts": 311.3,
           "basis_pct": 1.22
+        },
+        {
+          "trade_date": "2026-12-24",
+          "dte": 61,
+          "basis_pts": 321.3,
+          "basis_pct": 1.271
         }
       ]
     }
@@ -4193,8 +4211,8 @@
     },
     {
       "dte": 61,
-      "median_basis_pts": 263.65,
-      "n": 9
+      "median_basis_pts": 274.05,
+      "n": 10
     },
     {
       "dte": 60,
@@ -4318,8 +4336,8 @@
     },
     {
       "dte": 32,
-      "median_basis_pts": 123.1,
-      "n": 9
+      "median_basis_pts": 126.08,
+      "n": 10
     },
     {
       "dte": 31,
@@ -4433,8 +4451,8 @@
     },
     {
       "dte": 5,
-      "median_basis_pts": 11.35,
-      "n": 9
+      "median_basis_pts": 17.5,
+      "n": 10
     },
     {
       "dte": 4,
