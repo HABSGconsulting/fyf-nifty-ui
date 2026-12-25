@@ -154,7 +154,7 @@ def render_html(docs):
             h.append('<h4>Since the previous policy</h4><table class="mpc-tbl"><thead><tr><th></th><th>Before</th><th>Now</th></tr></thead><tbody>' +
                      "".join(f"<tr><th>{_e(a)}</th><td>{_e(b)}</td><td>{_e(c)}</td></tr>" for a, b, c in rows) + "</tbody></table>")
         qs = sorted({q for k in ("cpi", "gdp") for q in d["projections"][k]["q"]}, key=lambda x: (x.split()[1], x.split()[0]))
-        h.append('<h4>What the RBI projects</h4><div class="mpc-scroll"><table class="mpc-tbl"><thead><tr><th>Per cent</th><th>This year</th>' +
+        h.append('<h4>What the RBI projects</h4><div class="mpc-scroll" tabindex="0" role="region" aria-label="What the RBI projects"><table class="mpc-tbl"><thead><tr><th>Per cent</th><th>This year</th>' +
                  "".join(f"<th>{_e(q)}</th>" for q in qs) + "<th>Risks</th></tr></thead><tbody>")
         for k, lab in (("cpi", "CPI inflation"), ("gdp", "Real GDP growth")):
             pr = d["projections"][k]

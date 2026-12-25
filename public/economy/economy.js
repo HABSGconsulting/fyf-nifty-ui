@@ -318,7 +318,7 @@
     INSIGHT.matrix = { title: u.table_h, kick: (L.ex && L.ex.kick) || "",
       html: dsec(u.idea, m.idea) + dsec(u.read, m.caution) + guideBlock(m.guides || []) + '<div class="econ-boundary">' + U.boundary + "</div>" };
     var h = '<article class="econ-lpanel"><button type="button" class="econ-ri econ-ri-abs" data-insight="matrix">' + esc((L.ex && L.ex.cta) || U.cue) + "</button><h3>" + esc(u.table_h) + "</h3>" +
-      '<div class="econ-mx-wrap"><table class="econ-mx"><caption>' + esc(u.table_unit.replace("{from}", monthLabel(M.from, L)).replace("{to}", monthLabel(M.to, L))) + "</caption><thead><tr><th></th>" +
+      '<div class="econ-mx-wrap" tabindex="0" role="region" aria-label="' + esc(u.table_h) + '"><table class="econ-mx"><caption>' + esc(u.table_unit.replace("{from}", monthLabel(M.from, L)).replace("{to}", monthLabel(M.to, L))) + "</caption><thead><tr><th></th>" +
       M.keys.map(function (k) { return "<th scope=\"col\">" + esc(L.keys[k]) + "</th>"; }).join("") + "</tr></thead><tbody>";
     M.cells.forEach(function (row, i) {
       h += '<tr><th scope="row">' + esc(L.keys[M.keys[i]]) + "</th>" + row.map(function (v, j) {
