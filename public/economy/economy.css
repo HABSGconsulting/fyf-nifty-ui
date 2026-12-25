@@ -82,6 +82,7 @@ a.econ-method-btn{display:inline-block;text-decoration:none}.econ-pdf{margin:6px
 .econ-leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.82rem;margin:4px 0 2px}
 .econ-leg i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
 .econ-mx-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.econ-mx-wrap:focus-visible,.mpc-scroll:focus-visible{outline:2px solid #0F766E;outline-offset:2px}
 .econ-mx{border-collapse:collapse;font-size:.8rem;min-width:560px;width:100%}
 .econ-mx caption{text-align:left;font-size:.82rem;color:var(--fyf-muted,#777);padding:4px 0}
 .econ-mx th,.econ-mx td{padding:5px 6px;text-align:center;border:1px solid var(--fyf-line,#e5e0d6)}

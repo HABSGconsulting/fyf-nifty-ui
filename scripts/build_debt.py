@@ -43,7 +43,7 @@ def nice_date(iso):
 
 def check(cats, durs):
     ids = [c["id"] for c in cats["categories"]]
-    assert len(ids) == 16 and len(set(ids)) == 16, "need 16 unique categories"
+    assert len(ids) == 17 and len(set(ids)) == 17, "need 17 unique categories"
     for k in durs["durations"]:
         assert k in ids, f"duration for unknown category {k}"
     for s, _ in LINK_SLUGS:
@@ -58,8 +58,8 @@ def main_html(cats, d):
     return f"""
 <link rel="stylesheet" href="{asset("debt.css")}">
 <div class="dl">
-  <h1>Debt funds: sixteen categories, and what moves them</h1>
-  <p class="lead">Debt funds are not one thing. SEBI sets sixteen open-ended categories, from one-day money to ten-year government bonds. Move the levers below to see how a change in yields or credit spreads <em>could</em> affect each one.</p>
+  <h1>Debt funds: seventeen categories, and what moves them</h1>
+  <p class="lead">Debt funds are not one thing. SEBI sets seventeen open-ended categories, from one-day money to ten-year government bonds. Move the levers below to see how a change in yields or credit spreads <em>could</em> affect each one.</p>
   <span class="dl-chip">Durations dated {e(asof)} · illustrative arithmetic</span><span class="dl-edu">Education, not advice</span>
 
   <h2>Try a move</h2>
@@ -104,12 +104,12 @@ def main_html(cats, d):
   </div>
   <div class="dl-out" id="cOut"></div>
 
-  <h2>All sixteen, side by side</h2>
+  <h2>All seventeen, side by side</h2>
   <p class="lead">Each category has a rule on how long its bonds may run. The rule, not the name, tells you where it sits on the road.</p>
   <div class="tw"><table><thead><tr><th>Category</th><th>SEBI rule</th><th>Duration</th><th>Rate risk</th><th>Credit risk</th><th>Risk class</th><th>Riskometer</th><th>Road</th></tr></thead><tbody>
   {''.join(f"<tr><td><b>{e(c['name'])}</b></td><td>{e(c['rule'])}</td><td>{e(c['md_text'])}</td><td>{e(c['irisk'])}</td><td>{e(c['crisk'])}</td><td>{e(c['prc'])}</td><td>{e(c['riskometer'])}</td><td>{e(c['road'])}</td></tr>" for c in cats['categories'])}
   </tbody></table></div>
-  <p class="dl-key">Risk class (potential risk class matrix) and riskometer levels are the common ones for the category; a scheme's own documents state its actual class and riskometer. Target maturity funds are passive index funds, not a seventeenth category.</p>
+  <p class="dl-key">Risk class (potential risk class matrix) and riskometer levels are the common ones for the category; a scheme's own documents state its actual class and riskometer. Target maturity funds are passive index funds, not an eighteenth category.</p>
 
   <h2>Read more</h2>
   <div class="dl-links">{links}</div>
@@ -126,8 +126,8 @@ def main():
     cats, d = load()
     check(cats, d)
     page = bg.blog_page_shell(
-        "Debt funds: the sixteen SEBI categories and what moves them | Fund Your Freedom",
-        "Sixteen SEBI debt fund categories with duration, risk classes and a lever to see how yield and credit spread moves could affect each. Education, not advice.",
+        "Debt funds: the seventeen SEBI categories and what moves them | Fund Your Freedom",
+        "Seventeen SEBI debt fund categories with duration, risk classes and a lever to see how yield and credit spread moves could affect each. Education, not advice.",
         "https://markets.fundyourfreedom.in/debt/", main_html(cats, d), is_hi=False,
         en_url="/debt/", hi_url="/debt/", active_nav="debt")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

@@ -4,9 +4,9 @@ CATS = json.load(open(os.path.join(ROOT, "config", "debt_categories.json"), enco
 HELD = json.load(open(os.path.join(ROOT, "data", "debt", "durations.json"), encoding="utf-8"))
 BANNED = re.compile(r"\b(bullish|bearish|aggressive|overheated|cheap|expensive|sentiment|signal|recommend\w*|guarantee\w*|safe|safest|best|should|will|shall)\b", re.I)
 class Data(unittest.TestCase):
-    def test_sixteen_unique_categories(self):
+    def test_seventeen_unique_categories(self):
         ids = [c["id"] for c in CATS["categories"]]
-        self.assertEqual(len(ids), 16); self.assertEqual(len(set(ids)), 16)
+        self.assertEqual(len(ids), 17); self.assertEqual(len(set(ids)), 17)
 
     def test_fields_and_ranges(self):
         for c in CATS["categories"]:

@@ -1,6 +1,6 @@
 {
- "source": "docs/debt_fund_categories.md (Fund Your Freedom study note, based on SEBI scheme categorisation, October 2017 circular as amended)",
- "prepared": "2026-12-14",
+ "source": "docs/debt_fund_categories.md (Fund Your Freedom study note, based on SEBI's circular of 26 February 2026 on scheme categorisation)",
+ "prepared": "2026-12-25",
  "notes": {
   "corp_share": "Assumed share of the portfolio that carries a corporate spread, used only by the spread lever. Illustrative, set by us, not a SEBI rule or any scheme's holding.",
   "gilt_10y": "SEBI's wording sets Macaulay duration at 10 years (modified about 9.5 to 9.7); many schemes hold bonds around the 10-year benchmark and report a lower figure. Check the factsheet."
@@ -36,7 +36,7 @@
   },
   {
    "id": "ultra_short",
-   "name": "Ultra Short Duration",
+   "name": "Ultra Short Term",
    "rule": "Macaulay duration 3 to 6 months",
    "md_text": "About 0.25 to 0.5 years",
    "md_lo": 0.25,
@@ -50,7 +50,7 @@
   },
   {
    "id": "low_duration",
-   "name": "Low Duration",
+   "name": "Ultra Short to Short Term",
    "rule": "Macaulay duration 6 to 12 months",
    "md_text": "About 0.5 to 0.95 years",
    "md_lo": 0.5,
@@ -78,7 +78,7 @@
   },
   {
    "id": "short",
-   "name": "Short Duration",
+   "name": "Short Term",
    "rule": "Macaulay duration 1 to 3 years",
    "md_text": "About 1 to 2.9 years",
    "md_lo": 1.0,
@@ -92,7 +92,7 @@
   },
   {
    "id": "medium",
-   "name": "Medium Duration",
+   "name": "Medium Term",
    "rule": "Macaulay duration 3 to 4 years (1 to 4 years when the fund manager takes an adverse view)",
    "md_text": "About 2.9 to 3.9 years",
    "md_lo": 2.9,
@@ -106,7 +106,7 @@
   },
   {
    "id": "medium_long",
-   "name": "Medium to Long Duration",
+   "name": "Medium to Long Term",
    "rule": "Macaulay duration 4 to 7 years (1 to 7 years under an adverse view)",
    "md_text": "About 3.9 to 6.8 years",
    "md_lo": 3.9,
@@ -120,7 +120,7 @@
   },
   {
    "id": "long",
-   "name": "Long Duration",
+   "name": "Long Term",
    "rule": "Macaulay duration above 7 years",
    "md_text": "Above about 6.8 years, often 8 to 12",
    "md_lo": 6.8,
@@ -134,7 +134,7 @@
   },
   {
    "id": "dynamic",
-   "name": "Dynamic Bond",
+   "name": "Dynamic Term",
    "rule": "Investment across durations",
    "md_text": "Varies widely, about 1 to 10 years with the manager's rate view",
    "md_lo": 1.0,
@@ -176,7 +176,7 @@
   },
   {
    "id": "banking_psu",
-   "name": "Banking and PSU",
+   "name": "Banking and PSU Debt",
    "rule": "At least 80% in debt of banks, public sector undertakings, public financial institutions and municipal bonds",
    "md_text": "Commonly about 1.5 to 4 years",
    "md_lo": 1.5,
@@ -204,7 +204,7 @@
   },
   {
    "id": "gilt_10y",
-   "name": "Gilt with 10-year Constant Duration",
+   "name": "10-year Constant Maturity Gilt",
    "rule": "At least 80% in government securities, portfolio Macaulay duration equal to 10 years",
    "md_text": "High; see note",
    "md_lo": 9.5,
@@ -218,7 +218,7 @@
   },
   {
    "id": "floater",
-   "name": "Floater",
+   "name": "Floating Interest Rates",
    "rule": "At least 65% in floating rate instruments, including fixed-rate bonds swapped to floating",
    "md_text": "Often low, about 0.5 to 2 years, though some run longer",
    "md_lo": 0.5,
@@ -229,6 +229,20 @@
    "riskometer": "Low to Moderate / Moderate",
    "road": "Cantonment road",
    "corp_share": 0.6
+  },
+  {
+   "id": "sectoral",
+   "name": "Sectoral",
+   "rule": "At least 80% in the debt of one sector (financial services, energy, infrastructure, housing or real estate), rated AA+ and above",
+   "md_text": "No duration rule; set by the holdings",
+   "md_lo": 1.0,
+   "md_hi": 4.0,
+   "irisk": "Moderate",
+   "crisk": "Low to moderate",
+   "prc": "A-III or B-III",
+   "riskometer": "Moderate",
+   "road": "Single-lane road",
+   "corp_share": 1.0
   }
  ]
 }
