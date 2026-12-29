@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-12-29T01:22:51+00:00",
+  "checked_at_utc": "2026-12-29T11:22:52+00:00",
   "datasets": [
     {
       "id": "nifty_price",
       "label": "NIFTY 50 prices",
-      "last_data_date": "2026-12-28",
+      "last_data_date": "2026-12-29",
       "expected_latest": "2026-12-28",
       "age_trading_days": 0,
       "fresh": true
