@@ -137,11 +137,11 @@
     }
   ],
   "rolled_today": false,
-  "stale": false,
+  "stale": true,
   "data_badge": "Official NSE data",
   "wording": {
     "live_sentence": "The January Nifty future closed at 25,526.40 on 28 December 2026, 135.75 points above the index. Over 28 days to expiry that is 6.97% a year, against an RBI repo rate of 6.00%. Gaps like this reflect dividends, funding and margin costs and demand for leveraged exposure; they are not a forecast.",
-    "stale_banner": "",
+    "stale_banner": "Futures data not updated since 28 December 2026. NSE’s end-of-day file had not been published or could not be read; showing the last verified values.",
     "main_popup": {
       "kicker": "FUTURES TERM STRUCTURE",
       "title": "Futures Premium Explained",
