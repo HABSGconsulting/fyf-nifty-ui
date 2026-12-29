@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-29T00:20Z",
+ "generated": "2026-12-29T01:22Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -85,7 +85,7 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 200923,
+   "bytes": 200924,
    "first": "2007-09-17",
    "last": "2026-12-28",
    "rows": 4800
@@ -126,7 +126,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219570,
+   "bytes": 219573,
    "first": "2007-09-17",
    "last": "2026-12-28",
    "rows": 4852
