@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-30T11:04Z",
+ "generated": "2026-12-30T18:51Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -37,10 +37,10 @@
    "source": "NSE India index close file (ind_close_all)",
    "unit": "x, x, %",
    "present": true,
-   "bytes": 39266,
+   "bytes": 39294,
    "first": "2021-04-01",
-   "last": "2026-12-29",
-   "rows": 1416
+   "last": "2026-12-30",
+   "rows": 1417
   },
   {
    "id": "market.valuation_archive",
@@ -50,7 +50,7 @@
    "frequency": "daily",
    "source": "derived from market.valuation_daily",
    "present": true,
-   "bytes": 43500
+   "bytes": 43531
   },
   {
    "id": "market.futures",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 2509265
+   "bytes": 4320125
   },
   {
    "id": "macro.usdinr",
@@ -85,7 +85,7 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 201005,
+   "bytes": 200996,
    "first": "2007-09-17",
    "last": "2026-12-30",
    "rows": 4802
@@ -99,10 +99,10 @@
    "source": "Yahoo Finance",
    "unit": "%",
    "present": true,
-   "bytes": 182176,
+   "bytes": 182213,
    "first": "2007-09-17",
-   "last": "2026-12-29",
-   "rows": 4850
+   "last": "2026-12-30",
+   "rows": 4851
   },
   {
    "id": "macro.dxy",
@@ -126,7 +126,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219678,
+   "bytes": 219662,
    "first": "2007-09-17",
    "last": "2026-12-30",
    "rows": 4854
@@ -139,10 +139,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 282348,
+   "bytes": 282410,
    "first": "2007-09-17",
-   "last": "2026-12-29",
-   "rows": 4852
+   "last": "2026-12-30",
+   "rows": 4853
   },
   {
    "id": "macro.vix",

@@ -1,372 +1,7 @@
 {
-  "as_of": "2026-12-29",
-  "current_expiry": "2026-12-29",
+  "as_of": "2026-12-30",
+  "current_expiry": "2027-01-25",
   "contracts": [
-    {
-      "expiry_date": "2026-03-30",
-      "points": [
-        {
-          "trade_date": "2025-12-31",
-          "dte": 89,
-          "basis_pts": 487.5,
-          "basis_pct": 1.866
-        },
-        {
-          "trade_date": "2026-01-01",
-          "dte": 88,
-          "basis_pts": 474.45,
-          "basis_pct": 1.815
-        },
-        {
-          "trade_date": "2026-01-02",
-          "dte": 87,
-          "basis_pts": 444.05,
-          "basis_pct": 1.687
-        },
-        {
-          "trade_date": "2026-01-05",
-          "dte": 84,
-          "basis_pts": 407.1,
-          "basis_pct": 1.551
-        },
-        {
-          "trade_date": "2026-01-06",
-          "dte": 83,
-          "basis_pts": 431.8,
-          "basis_pct": 1.649
-        },
-        {
-          "trade_date": "2026-01-07",
-          "dte": 82,
-          "basis_pts": 426.95,
-          "basis_pct": 1.633
-        },
-        {
-          "trade_date": "2026-01-08",
-          "dte": 81,
-          "basis_pts": 450.55,
-          "basis_pct": 1.741
-        },
-        {
-          "trade_date": "2026-01-09",
-          "dte": 80,
-          "basis_pts": 441.7,
-          "basis_pct": 1.72
-        },
-        {
-          "trade_date": "2026-01-12",
-          "dte": 77,
-          "basis_pts": 407.95,
-          "basis_pct": 1.582
-        },
-        {
-          "trade_date": "2026-01-13",
-          "dte": 76,
-          "basis_pts": 376.7,
-          "basis_pct": 1.464
-        },
-        {
-          "trade_date": "2026-01-14",
-          "dte": 75,
-          "basis_pts": 381.3,
-          "basis_pct": 1.486
-        },
-        {
-          "trade_date": "2026-01-16",
-          "dte": 73,
-          "basis_pts": 376.75,
-          "basis_pct": 1.466
-        },
-        {
-          "trade_date": "2026-01-19",
-          "dte": 70,
-          "basis_pts": 339.2,
-          "basis_pct": 1.326
-        },
-        {
-          "trade_date": "2026-01-20",
-          "dte": 69,
-          "basis_pts": 360.2,
-          "basis_pct": 1.428
-        },
-        {
-          "trade_date": "2026-01-21",
-          "dte": 68,
-          "basis_pts": 342.2,
-          "basis_pct": 1.36
-        },
-        {
-          "trade_date": "2026-01-22",
-          "dte": 67,
-          "basis_pts": 398.5,
-          "basis_pct": 1.576
-        },
-        {
-          "trade_date": "2026-01-23",
-          "dte": 66,
-          "basis_pts": 339.05,
-          "basis_pct": 1.354
-        },
-        {
-          "trade_date": "2026-01-27",
-          "dte": 62,
-          "basis_pts": 393.9,
-          "basis_pct": 1.565
-        },
-        {
-          "trade_date": "2026-01-28",
-          "dte": 61,
-          "basis_pts": 287.55,
-          "basis_pct": 1.135
-        },
-        {
-          "trade_date": "2026-01-29",
-          "dte": 60,
-          "basis_pts": 288.2,
-          "basis_pct": 1.134
-        },
-        {
-          "trade_date": "2026-01-30",
-          "dte": 59,
-          "basis_pts": 262.15,
-          "basis_pct": 1.035
-        },
-        {
-          "trade_date": "2026-02-02",
-          "dte": 56,
-          "basis_pts": 209.0,
-          "basis_pct": 0.833
-        },
-        {
-          "trade_date": "2026-02-03",
-          "dte": 55,
-          "basis_pts": 249.15,
-          "basis_pct": 0.968
-        },
-        {
-          "trade_date": "2026-02-04",
-          "dte": 54,
-          "basis_pts": 237.1,
-          "basis_pct": 0.92
-        },
-        {
-          "trade_date": "2026-02-05",
-          "dte": 53,
-          "basis_pts": 248.7,
-          "basis_pct": 0.97
-        },
-        {
-          "trade_date": "2026-02-06",
-          "dte": 52,
-          "basis_pts": 198.2,
-          "basis_pct": 0.771
-        },
-        {
-          "trade_date": "2026-02-09",
-          "dte": 49,
-          "basis_pts": 201.5,
-          "basis_pct": 0.779
-        },
-        {
-          "trade_date": "2026-02-10",
-          "dte": 48,
-          "basis_pts": 203.55,
-          "basis_pct": 0.785
-        },
-        {
-          "trade_date": "2026-02-11",
-          "dte": 47,
-          "basis_pts": 197.15,
-          "basis_pct": 0.76
-        },
-        {
-          "trade_date": "2026-02-12",
-          "dte": 46,
-          "basis_pts": 218.1,
-          "basis_pct": 0.845
-        },
-        {
-          "trade_date": "2026-02-13",
-          "dte": 45,
-          "basis_pts": 217.5,
-          "basis_pct": 0.854
-        },
-        {
-          "trade_date": "2026-02-16",
-          "dte": 42,
-          "basis_pts": 196.25,
-          "basis_pct": 0.764
-        },
-        {
-          "trade_date": "2026-02-17",
-          "dte": 41,
-          "basis_pts": 173.3,
-          "basis_pct": 0.674
-        },
-        {
-          "trade_date": "2026-02-18",
-          "dte": 40,
-          "basis_pts": 164.65,
-          "basis_pct": 0.638
-        },
-        {
-          "trade_date": "2026-02-19",
-          "dte": 39,
-          "basis_pts": 145.65,
-          "basis_pct": 0.572
-        },
-        {
-          "trade_date": "2026-02-20",
-          "dte": 38,
-          "basis_pts": 171.35,
-          "basis_pct": 0.67
-        },
-        {
-          "trade_date": "2026-02-23",
-          "dte": 35,
-          "basis_pts": 146.7,
-          "basis_pct": 0.571
-        },
-        {
-          "trade_date": "2026-02-24",
-          "dte": 34,
-          "basis_pts": 175.65,
-          "basis_pct": 0.691
-        },
-        {
-          "trade_date": "2026-02-25",
-          "dte": 33,
-          "basis_pts": 146.3,
-          "basis_pct": 0.574
-        },
-        {
-          "trade_date": "2026-02-26",
-          "dte": 32,
-          "basis_pts": 139.25,
-          "basis_pct": 0.546
-        },
-        {
-          "trade_date": "2026-02-27",
-          "dte": 31,
-          "basis_pts": 159.95,
-          "basis_pct": 0.635
-        },
-        {
-          "trade_date": "2026-03-02",
-          "dte": 28,
-          "basis_pts": 116.5,
-          "basis_pct": 0.469
-        },
-        {
-          "trade_date": "2026-03-04",
-          "dte": 26,
-          "basis_pts": 104.2,
-          "basis_pct": 0.426
-        },
-        {
-          "trade_date": "2026-03-05",
-          "dte": 25,
-          "basis_pts": 88.4,
-          "basis_pct": 0.357
-        },
-        {
-          "trade_date": "2026-03-06",
-          "dte": 24,
-          "basis_pts": 95.25,
-          "basis_pct": 0.39
-        },
-        {
-          "trade_date": "2026-03-09",
-          "dte": 21,
-          "basis_pts": 94.45,
-          "basis_pct": 0.393
-        },
-        {
-          "trade_date": "2026-03-10",
-          "dte": 20,
-          "basis_pts": 132.0,
-          "basis_pct": 0.544
-        },
-        {
-          "trade_date": "2026-03-11",
-          "dte": 19,
-          "basis_pts": 72.25,
-          "basis_pct": 0.303
-        },
-        {
-          "trade_date": "2026-03-12",
-          "dte": 18,
-          "basis_pts": 89.35,
-          "basis_pct": 0.378
-        },
-        {
-          "trade_date": "2026-03-13",
-          "dte": 17,
-          "basis_pts": 48.2,
-          "basis_pct": 0.208
-        },
-        {
-          "trade_date": "2026-03-16",
-          "dte": 14,
-          "basis_pts": 20.4,
-          "basis_pct": 0.087
-        },
-        {
-          "trade_date": "2026-03-17",
-          "dte": 13,
-          "basis_pts": 36.25,
-          "basis_pct": 0.154
-        },
-        {
-          "trade_date": "2026-03-18",
-          "dte": 12,
-          "basis_pts": -1.4,
-          "basis_pct": -0.006
-        },
-        {
-          "trade_date": "2026-03-19",
-          "dte": 11,
-          "basis_pts": 52.65,
-          "basis_pct": 0.229
-        },
-        {
-          "trade_date": "2026-03-20",
-          "dte": 10,
-          "basis_pts": 26.0,
-          "basis_pct": 0.112
-        },
-        {
-          "trade_date": "2026-03-23",
-          "dte": 7,
-          "basis_pts": 2.25,
-          "basis_pct": 0.01
-        },
-        {
-          "trade_date": "2026-03-24",
-          "dte": 6,
-          "basis_pts": 16.0,
-          "basis_pct": 0.07
-        },
-        {
-          "trade_date": "2026-03-25",
-          "dte": 5,
-          "basis_pts": -6.45,
-          "basis_pct": -0.028
-        },
-        {
-          "trade_date": "2026-03-27",
-          "dte": 3,
-          "basis_pts": -3.0,
-          "basis_pct": -0.013
-        },
-        {
-          "trade_date": "2026-03-30",
-          "dte": 0,
-          "basis_pts": 0.0,
-          "basis_pct": 0.0
-        }
-      ]
-    },
     {
       "expiry_date": "2026-04-28",
       "points": [
@@ -3966,6 +3601,12 @@
           "dte": 27,
           "basis_pts": 129.75,
           "basis_pct": 0.513
+        },
+        {
+          "trade_date": "2026-12-30",
+          "dte": 26,
+          "basis_pts": 170.95,
+          "basis_pct": 0.682
         }
       ]
     },
@@ -4115,6 +3756,23 @@
           "dte": 56,
           "basis_pts": 269.45,
           "basis_pct": 1.066
+        },
+        {
+          "trade_date": "2026-12-30",
+          "dte": 55,
+          "basis_pts": 312.45,
+          "basis_pct": 1.246
+        }
+      ]
+    },
+    {
+      "expiry_date": "2027-03-30",
+      "points": [
+        {
+          "trade_date": "2026-12-30",
+          "dte": 90,
+          "basis_pts": 474.05,
+          "basis_pct": 1.89
         }
       ]
     }
@@ -4122,23 +3780,23 @@
   "median_path": [
     {
       "dte": 90,
-      "median_basis_pts": 352.95,
-      "n": 9
+      "median_basis_pts": 375.42,
+      "n": 10
     },
     {
       "dte": 89,
-      "median_basis_pts": 357.35,
-      "n": 11
+      "median_basis_pts": 349.9,
+      "n": 10
     },
     {
       "dte": 88,
-      "median_basis_pts": 415.8,
-      "n": 9
+      "median_basis_pts": 410.52,
+      "n": 8
     },
     {
       "dte": 87,
-      "median_basis_pts": 395.05,
-      "n": 3
+      "median_basis_pts": 347.27,
+      "n": 2
     },
     {
       "dte": 85,
@@ -4147,28 +3805,28 @@
     },
     {
       "dte": 84,
-      "median_basis_pts": 317.85,
-      "n": 11
+      "median_basis_pts": 315.43,
+      "n": 10
     },
     {
       "dte": 83,
-      "median_basis_pts": 319.33,
-      "n": 12
+      "median_basis_pts": 303.6,
+      "n": 11
     },
     {
       "dte": 82,
-      "median_basis_pts": 328.6,
-      "n": 12
+      "median_basis_pts": 304.6,
+      "n": 11
     },
     {
       "dte": 81,
-      "median_basis_pts": 328.35,
-      "n": 12
+      "median_basis_pts": 322.05,
+      "n": 11
     },
     {
       "dte": 80,
-      "median_basis_pts": 364.3,
-      "n": 3
+      "median_basis_pts": 300.68,
+      "n": 2
     },
     {
       "dte": 78,
@@ -4177,18 +3835,18 @@
     },
     {
       "dte": 77,
-      "median_basis_pts": 337.4,
-      "n": 11
+      "median_basis_pts": 320.52,
+      "n": 10
     },
     {
       "dte": 76,
-      "median_basis_pts": 305.25,
-      "n": 11
+      "median_basis_pts": 298.12,
+      "n": 10
     },
     {
       "dte": 75,
-      "median_basis_pts": 313.88,
-      "n": 12
+      "median_basis_pts": 290.65,
+      "n": 11
     },
     {
       "dte": 74,
@@ -4197,8 +3855,8 @@
     },
     {
       "dte": 73,
-      "median_basis_pts": 330.2,
-      "n": 3
+      "median_basis_pts": 309.05,
+      "n": 2
     },
     {
       "dte": 71,
@@ -4207,28 +3865,28 @@
     },
     {
       "dte": 70,
-      "median_basis_pts": 314.62,
-      "n": 10
+      "median_basis_pts": 314.6,
+      "n": 9
     },
     {
       "dte": 69,
-      "median_basis_pts": 287.1,
-      "n": 12
+      "median_basis_pts": 275.5,
+      "n": 11
     },
     {
       "dte": 68,
-      "median_basis_pts": 270.93,
-      "n": 12
+      "median_basis_pts": 254.9,
+      "n": 11
     },
     {
       "dte": 67,
-      "median_basis_pts": 272.75,
-      "n": 12
+      "median_basis_pts": 269.9,
+      "n": 11
     },
     {
       "dte": 66,
-      "median_basis_pts": 303.2,
-      "n": 3
+      "median_basis_pts": 268.3,
+      "n": 2
     },
     {
       "dte": 64,
@@ -4242,23 +3900,23 @@
     },
     {
       "dte": 62,
-      "median_basis_pts": 240.65,
-      "n": 11
-    },
-    {
-      "dte": 61,
-      "median_basis_pts": 274.05,
+      "median_basis_pts": 235.3,
       "n": 10
     },
     {
-      "dte": 60,
-      "median_basis_pts": 278.75,
+      "dte": 61,
+      "median_basis_pts": 263.65,
       "n": 9
     },
     {
+      "dte": 60,
+      "median_basis_pts": 259.23,
+      "n": 8
+    },
+    {
       "dte": 59,
-      "median_basis_pts": 246.1,
-      "n": 3
+      "median_basis_pts": 241.35,
+      "n": 2
     },
     {
       "dte": 57,
@@ -4267,8 +3925,8 @@
     },
     {
       "dte": 56,
-      "median_basis_pts": 195.65,
-      "n": 10
+      "median_basis_pts": 182.3,
+      "n": 9
     },
     {
       "dte": 55,
@@ -4277,18 +3935,18 @@
     },
     {
       "dte": 54,
-      "median_basis_pts": 207.85,
-      "n": 11
-    },
-    {
-      "dte": 53,
-      "median_basis_pts": 217.55,
+      "median_basis_pts": 199.47,
       "n": 10
     },
     {
+      "dte": 53,
+      "median_basis_pts": 216.05,
+      "n": 9
+    },
+    {
       "dte": 52,
-      "median_basis_pts": 257.05,
-      "n": 2
+      "median_basis_pts": 315.9,
+      "n": 1
     },
     {
       "dte": 50,
@@ -4297,28 +3955,28 @@
     },
     {
       "dte": 49,
-      "median_basis_pts": 192.3,
-      "n": 10
+      "median_basis_pts": 183.1,
+      "n": 9
     },
     {
       "dte": 48,
-      "median_basis_pts": 166.95,
-      "n": 11
+      "median_basis_pts": 163.12,
+      "n": 10
     },
     {
       "dte": 47,
-      "median_basis_pts": 163.55,
-      "n": 11
+      "median_basis_pts": 149.0,
+      "n": 10
     },
     {
       "dte": 46,
-      "median_basis_pts": 186.6,
-      "n": 11
+      "median_basis_pts": 176.45,
+      "n": 10
     },
     {
       "dte": 45,
-      "median_basis_pts": 217.5,
-      "n": 3
+      "median_basis_pts": 229.82,
+      "n": 2
     },
     {
       "dte": 43,
@@ -4327,28 +3985,28 @@
     },
     {
       "dte": 42,
-      "median_basis_pts": 182.38,
-      "n": 10
+      "median_basis_pts": 178.5,
+      "n": 9
     },
     {
       "dte": 41,
-      "median_basis_pts": 153.0,
-      "n": 11
+      "median_basis_pts": 148.95,
+      "n": 10
     },
     {
       "dte": 40,
-      "median_basis_pts": 160.75,
-      "n": 11
+      "median_basis_pts": 147.03,
+      "n": 10
     },
     {
       "dte": 39,
-      "median_basis_pts": 133.9,
-      "n": 11
+      "median_basis_pts": 132.6,
+      "n": 10
     },
     {
       "dte": 38,
-      "median_basis_pts": 171.35,
-      "n": 3
+      "median_basis_pts": 175.45,
+      "n": 2
     },
     {
       "dte": 36,
@@ -4357,28 +4015,28 @@
     },
     {
       "dte": 35,
-      "median_basis_pts": 138.38,
-      "n": 10
-    },
-    {
-      "dte": 34,
-      "median_basis_pts": 119.25,
-      "n": 10
-    },
-    {
-      "dte": 33,
-      "median_basis_pts": 123.0,
+      "median_basis_pts": 137.15,
       "n": 9
     },
     {
+      "dte": 34,
+      "median_basis_pts": 117.75,
+      "n": 9
+    },
+    {
+      "dte": 33,
+      "median_basis_pts": 118.75,
+      "n": 8
+    },
+    {
       "dte": 32,
-      "median_basis_pts": 126.08,
-      "n": 10
+      "median_basis_pts": 123.1,
+      "n": 9
     },
     {
       "dte": 31,
-      "median_basis_pts": 110.62,
-      "n": 2
+      "median_basis_pts": 61.3,
+      "n": 1
     },
     {
       "dte": 29,
@@ -4387,8 +4045,8 @@
     },
     {
       "dte": 28,
-      "median_basis_pts": 127.65,
-      "n": 10
+      "median_basis_pts": 135.75,
+      "n": 9
     },
     {
       "dte": 27,
@@ -4402,13 +4060,13 @@
     },
     {
       "dte": 25,
-      "median_basis_pts": 88.4,
-      "n": 7
+      "median_basis_pts": 97.83,
+      "n": 6
     },
     {
       "dte": 24,
-      "median_basis_pts": 70.53,
-      "n": 2
+      "median_basis_pts": 45.8,
+      "n": 1
     },
     {
       "dte": 22,
@@ -4417,28 +4075,28 @@
     },
     {
       "dte": 21,
-      "median_basis_pts": 57.55,
-      "n": 10
+      "median_basis_pts": 41.6,
+      "n": 9
     },
     {
       "dte": 20,
-      "median_basis_pts": 45.3,
-      "n": 10
+      "median_basis_pts": 30.15,
+      "n": 9
     },
     {
       "dte": 19,
-      "median_basis_pts": 58.77,
-      "n": 10
+      "median_basis_pts": 56.15,
+      "n": 9
     },
     {
       "dte": 18,
-      "median_basis_pts": 74.03,
-      "n": 10
+      "median_basis_pts": 63.7,
+      "n": 9
     },
     {
       "dte": 17,
-      "median_basis_pts": 25.12,
-      "n": 2
+      "median_basis_pts": 2.05,
+      "n": 1
     },
     {
       "dte": 15,
@@ -4447,28 +4105,28 @@
     },
     {
       "dte": 14,
-      "median_basis_pts": 45.15,
-      "n": 9
+      "median_basis_pts": 56.97,
+      "n": 8
     },
     {
       "dte": 13,
-      "median_basis_pts": 34.55,
-      "n": 9
+      "median_basis_pts": 30.17,
+      "n": 8
     },
     {
       "dte": 12,
-      "median_basis_pts": 17.07,
-      "n": 10
+      "median_basis_pts": 23.65,
+      "n": 9
     },
     {
       "dte": 11,
-      "median_basis_pts": 23.27,
-      "n": 10
+      "median_basis_pts": 14.45,
+      "n": 9
     },
     {
       "dte": 10,
-      "median_basis_pts": 26.35,
-      "n": 2
+      "median_basis_pts": 26.7,
+      "n": 1
     },
     {
       "dte": 8,
@@ -4477,18 +4135,18 @@
     },
     {
       "dte": 7,
-      "median_basis_pts": 7.9,
-      "n": 9
+      "median_basis_pts": 18.15,
+      "n": 8
     },
     {
       "dte": 6,
-      "median_basis_pts": 6.3,
-      "n": 10
+      "median_basis_pts": 3.1,
+      "n": 9
     },
     {
       "dte": 5,
-      "median_basis_pts": 17.5,
-      "n": 10
+      "median_basis_pts": 23.65,
+      "n": 9
     },
     {
       "dte": 4,
@@ -4497,8 +4155,8 @@
     },
     {
       "dte": 3,
-      "median_basis_pts": -14.15,
-      "n": 2
+      "median_basis_pts": -25.3,
+      "n": 1
     },
     {
       "dte": 1,
@@ -4508,7 +4166,7 @@
     {
       "dte": 0,
       "median_basis_pts": 0.0,
-      "n": 10
+      "n": 9
     }
   ]
 }
