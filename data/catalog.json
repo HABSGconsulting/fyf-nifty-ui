@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-31T11:18Z",
+ "generated": "2026-12-31T19:11Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -37,10 +37,10 @@
    "source": "NSE India index close file (ind_close_all)",
    "unit": "x, x, %",
    "present": true,
-   "bytes": 39294,
+   "bytes": 39322,
    "first": "2021-04-01",
-   "last": "2026-12-30",
-   "rows": 1417
+   "last": "2026-12-31",
+   "rows": 1418
   },
   {
    "id": "market.valuation_archive",
@@ -50,7 +50,7 @@
    "frequency": "daily",
    "source": "derived from market.valuation_daily",
    "present": true,
-   "bytes": 43531
+   "bytes": 43562
   },
   {
    "id": "market.futures",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 2501671
+   "bytes": 4321609
   },
   {
    "id": "macro.usdinr",
@@ -85,7 +85,7 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 201036,
+   "bytes": 201037,
    "first": "2007-09-17",
    "last": "2026-12-31",
    "rows": 4803
@@ -99,10 +99,10 @@
    "source": "Yahoo Finance",
    "unit": "%",
    "present": true,
-   "bytes": 182214,
+   "bytes": 182252,
    "first": "2007-09-17",
-   "last": "2026-12-30",
-   "rows": 4851
+   "last": "2026-12-31",
+   "rows": 4852
   },
   {
    "id": "macro.dxy",
@@ -113,7 +113,7 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186630,
+   "bytes": 186629,
    "first": "2007-09-17",
    "last": "2026-12-31",
    "rows": 4856
@@ -126,7 +126,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219713,
+   "bytes": 219710,
    "first": "2007-09-17",
    "last": "2026-12-31",
    "rows": 4855
@@ -139,10 +139,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 282411,
+   "bytes": 282473,
    "first": "2007-09-17",
-   "last": "2026-12-30",
-   "rows": 4853
+   "last": "2026-12-31",
+   "rows": 4854
   },
   {
    "id": "macro.vix",
