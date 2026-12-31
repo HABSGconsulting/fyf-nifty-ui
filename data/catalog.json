@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-31T21:27Z",
+ "generated": "2026-12-31T22:56Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -113,7 +113,7 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186628,
+   "bytes": 186629,
    "first": "2007-09-17",
    "last": "2026-12-31",
    "rows": 4856
@@ -126,7 +126,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219710,
+   "bytes": 219713,
    "first": "2007-09-17",
    "last": "2026-12-31",
    "rows": 4855
