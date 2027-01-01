@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2026-12-31T22:56Z",
+ "generated": "2027-01-01T11:27Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -12,10 +12,10 @@
    "source": "NSE India",
    "unit": "index points and ratios",
    "present": true,
-   "bytes": 263023,
+   "bytes": 263632,
    "first": "2025-04-01",
-   "last": "2026-12-31",
-   "rows": 432
+   "last": "2027-01-01",
+   "rows": 433
   },
   {
    "id": "market.history_archive",
@@ -71,10 +71,10 @@
    "source": "Yahoo Finance",
    "unit": "INR per USD",
    "present": true,
-   "bytes": 210127,
+   "bytes": 210171,
    "first": "2007-09-17",
-   "last": "2026-12-31",
-   "rows": 5006
+   "last": "2027-01-01",
+   "rows": 5007
   },
   {
    "id": "macro.brent",
@@ -85,7 +85,7 @@
    "source": "Yahoo Finance",
    "unit": "USD per barrel",
    "present": true,
-   "bytes": 201037,
+   "bytes": 201048,
    "first": "2007-09-17",
    "last": "2026-12-31",
    "rows": 4803
@@ -113,7 +113,7 @@
    "source": "Yahoo Finance",
    "unit": "index",
    "present": true,
-   "bytes": 186629,
+   "bytes": 186626,
    "first": "2007-09-17",
    "last": "2026-12-31",
    "rows": 4856
@@ -126,7 +126,7 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 219713,
+   "bytes": 219730,
    "first": "2007-09-17",
    "last": "2026-12-31",
    "rows": 4855
@@ -152,10 +152,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 173293,
+   "bytes": 173328,
    "first": "2008-03-03",
-   "last": "2026-12-31",
-   "rows": 4613
+   "last": "2027-01-01",
+   "rows": 4614
   },
   {
    "id": "macro.nifty_yahoo",
@@ -165,10 +165,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 271488,
+   "bytes": 271548,
    "first": "2007-09-17",
-   "last": "2026-12-31",
-   "rows": 4732
+   "last": "2027-01-01",
+   "rows": 4733
   },
   {
    "id": "mf.amfi_monthly",
@@ -266,10 +266,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 243972,
+   "bytes": 244033,
    "first": "2007-09-26",
-   "last": "2026-12-31",
-   "rows": 4698
+   "last": "2027-01-01",
+   "rows": 4699
   },
   {
    "id": "macro.smallcap250",
@@ -279,10 +279,10 @@
    "frequency": "daily",
    "source": "Yahoo Finance",
    "present": true,
-   "bytes": 246486,
+   "bytes": 246541,
    "first": "2007-09-17",
-   "last": "2026-12-31",
-   "rows": 4747
+   "last": "2027-01-01",
+   "rows": 4748
   }
  ]
 }
