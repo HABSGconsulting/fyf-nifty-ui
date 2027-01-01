@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2027-01-01T19:12Z",
+ "generated": "2027-01-01T21:48Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 4323084
+   "bytes": 2503712
   },
   {
    "id": "macro.usdinr",
