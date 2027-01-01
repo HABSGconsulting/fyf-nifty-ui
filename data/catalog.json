@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "private": true,
- "generated": "2027-01-01T11:27Z",
+ "generated": "2027-01-01T19:12Z",
  "datasets": [
   {
    "id": "market.nifty_snapshots",
@@ -37,10 +37,10 @@
    "source": "NSE India index close file (ind_close_all)",
    "unit": "x, x, %",
    "present": true,
-   "bytes": 39322,
+   "bytes": 39350,
    "first": "2021-04-01",
-   "last": "2026-12-31",
-   "rows": 1418
+   "last": "2027-01-01",
+   "rows": 1419
   },
   {
    "id": "market.valuation_archive",
@@ -50,7 +50,7 @@
    "frequency": "daily",
    "source": "derived from market.valuation_daily",
    "present": true,
-   "bytes": 43562
+   "bytes": 43593
   },
   {
    "id": "market.futures",
@@ -60,7 +60,7 @@
    "frequency": "daily",
    "source": "NSE India",
    "present": true,
-   "bytes": 2502692
+   "bytes": 4323084
   },
   {
    "id": "macro.usdinr",
